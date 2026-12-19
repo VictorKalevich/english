@@ -1,0 +1,28 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "english-coach",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "upload_source_maps": true,
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "english-coach",
+      // Настоящий id появится при первом выкате (tasks.md, T107): npx wrangler d1 create english-coach
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // Адрес выкатки на workers.dev; локально его заменяет .dev.vars
+    "BETTER_AUTH_URL": "https://english-coach.workers.dev"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

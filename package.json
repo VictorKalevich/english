@@ -1,0 +1,42 @@
+{
+  "name": "english-coach",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Тренажёр разговорного английского B1 → C1: устные занятия с интервальными повторениями",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "npm run content:build && vite dev",
+    "build": "npm run content:build && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler deploy",
+    "typecheck": "wrangler types && tsc -p tsconfig.json && tsc -p tsconfig.worker.json && tsc -p tsconfig.node.json",
+    "content:check": "node scripts/content-check.ts",
+    "content:build": "node scripts/content-build.ts",
+    "test": "npm run typecheck && npm run content:check && npm run content:build && vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.12.0",
+    "better-auth": "^1.7.31",
+    "hono": "^5.0.3",
+    "idb-keyval": "^6.3.0",
+    "preact": "^11.3.0",
+    "preact-iso": "^2.12.2",
+    "ts-fsrs": "^6.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.72.3",
+    "@cloudflare/vitest-plugin": "^1.13.0",
+    "@playwright/test": "^1.66.1",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.176.0"
+  }
+}

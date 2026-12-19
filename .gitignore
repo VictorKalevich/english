@@ -1,0 +1,24 @@
+# Зависимости и локальные артефакты
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+*.log
+test-results/
+dist/
+
+# Секреты никогда не коммитим
+.env
+.env.*
+
+# Локальные настройки агента (могут содержать личные данные)
+.claude/settings.local.json
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Выгрузки базы (wrangler d1 export): в них ответы, истории и заметки пользователей.
+# Схема — только миграции, они в git остаются.
+*.sql
+!migrations/*.sql

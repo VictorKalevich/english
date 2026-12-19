@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { indexItems, sortTopics, topicEntry } from '../src/shared/content/manifest.ts';
 import type { ItemIndexEntry, Manifest, WorkerContentIndex } from '../src/shared/content/types.ts';
 import { formatError, validateContent } from '../src/shared/content/validate.ts';
 import { loadContent, repoRoot } from './content-lib.ts';
@@ -28,30 +29,9 @@ function emit(dir: string, name: string, data: unknown): string {
   return file;
 }
 
-const topics = [...content.topics].sort((a, b) => a.stage - b.stage || a.order - b.order);
-const items: ItemIndexEntry[] = [];
-const topicEntries = topics.map((topic) => {
-  for (const item of topic.items) {
-    items.push({
-      id: item.id,
-      topic: topic.id,
-      stage: topic.stage,
-      group: item.group,
-      why: item.why,
-      kind: item.kind,
-      ...(item.errorKind ? { errorKind: item.errorKind } : {}),
-    });
-  }
-  return {
-    id: topic.id,
-    stage: topic.stage,
-    order: topic.order,
-    title: topic.title,
-    benefit: topic.benefit,
-    items: topic.items.map((item) => item.id),
-    file: emit('topics', topic.id, topic),
-  };
-});
+const topics = sortTopics(content.topics);
+const items: ItemIndexEntry[] = indexItems(topics);
+const topicEntries = topics.map((topic) => topicEntry(topic, emit('topics', topic.id, topic)));
 
 const speakingFiles: Record<string, string> = {};
 for (const stage of content.stages) {

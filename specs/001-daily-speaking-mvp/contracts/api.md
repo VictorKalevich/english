@@ -81,7 +81,7 @@
   "rejected": [{ "id": "…", "reason": "unknown_subject" }],
   "states": [ /* обновлённые memory_state по затронутым subjectId */ ],
   "learner": { /* как в /api/state */ },
-  "day": { /* study_day затронутого дня */ }
+  "days": [ /* study_day затронутых дней */ ]
 }
 ```
 

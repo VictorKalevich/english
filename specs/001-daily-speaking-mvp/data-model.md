@@ -143,7 +143,7 @@
 | `due` | TEXT | Следующий срок |
 | `card` | TEXT (JSON) | Карточка ts-fsrs целиком (поля зависят от версии модели, для FSRS-7 есть `stabilityFast`); `null` у `known_pending` |
 | `scheduled_days` | INTEGER | Текущий интервал (копия из карточки для запросов) |
-| `reps`, `lapses` | INTEGER | Копии из карточки; `lapses` считает и провалы до `relearn` |
+| `reps`, `lapses` | INTEGER | `reps` — все ответы; `lapses` — провалы с последнего `relearn` (для FR-021) |
 | `last_review` | TEXT? | |
 | `last_answered_at` | TEXT | Время последнего применённого события; для обнаружения событий не по порядку |
 | `variant_cursor` | INTEGER | Счётчик для смены вариантов подсказок и примеров |

@@ -1,0 +1,24 @@
+{
+  "stage": 1,
+  "tasks": [
+    {
+      "id": "s1.control.everyday-topics",
+      "stage": 1,
+      "format": "stage_control",
+      "topic": { "en": "Five everyday topics", "ru": "Пять бытовых тем" },
+      "prompt": {
+        "en": "Talk for two minutes on each topic: your typical day; your last weekend; your job; your plans for next month; something you like doing in your free time.",
+        "ru": "Говори по две минуты на каждую тему: твой обычный день; прошлые выходные; твоя работа; планы на следующий месяц; чем ты любишь заниматься в свободное время."
+      },
+      "seconds": [120, 120, 120, 120, 120],
+      "model": "On a typical day I get up at around seven, grab a coffee and check my messages. I usually start work at nine. The first thing I do is look at the tasks for the day.",
+      "keyPhrases": [],
+      "checklist": [
+        { "en": "Two minutes on each topic", "ru": "По две минуты на каждую тему" },
+        { "en": "Past, present and future forms without long pauses", "ru": "Прошедшее, настоящее и будущее без долгих пауз" },
+        { "en": "At least three phrases from the course in each answer", "ru": "Не меньше трёх выражений из курса в каждом ответе" },
+        { "en": "Linkers between ideas: actually, so, anyway", "ru": "Связки между мыслями: actually, so, anyway" }
+      ]
+    }
+  ]
+}

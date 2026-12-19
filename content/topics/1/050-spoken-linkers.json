@@ -1,0 +1,1072 @@
+{
+  "id": "spoken-linkers",
+  "stage": 1,
+  "order": 50,
+  "title": {
+    "en": "Words that connect your speech",
+    "ru": "Слова-связки в устной речи"
+  },
+  "benefit": {
+    "en": "Correct yourself, change the topic and build an answer step by step, so your speech sounds connected.",
+    "ru": "Поправить себя, сменить тему и выстроить ответ по шагам — так, чтобы речь звучала связно."
+  },
+  "items": [
+    {
+      "id": "spoken-linkers.actually",
+      "kind": "linker",
+      "form": "actually",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Actually means 'in fact' or 'in reality'. Use it to correct someone or to add a surprising fact. It doesn't mean 'current' or 'relevant': for that, say current, relevant or up to date.",
+        "ru": "Actually значит «на самом деле», «вообще-то». Им поправляют собеседника или сообщают неожиданный факт. Это не «актуально»: «актуальный» — current, relevant или up to date."
+      },
+      "cues": [
+        {
+          "en": "A friend thinks you had a crazy weekend. Correct them: you stayed home and slept a lot.",
+          "ru": "Друг думает, что у тебя были бурные выходные. Поправь его: ты сидел дома и много спал.",
+          "answer": "Actually, I stayed home and slept most of the weekend."
+        },
+        {
+          "en": "Your manager thinks the app crashes on the new login screen. You found out the problem is in an old library. Tell them.",
+          "ru": "Менеджер думает, что приложение падает на новом экране входа. Ты выяснил, что проблема в старой библиотеке. Скажи ему.",
+          "answer": "Actually, the crash isn't in the login screen. It's in an old library."
+        },
+        {
+          "en": "Someone guesses that you're a designer. You're a developer. Correct them politely.",
+          "ru": "Тебя приняли за дизайнера, а ты разработчик. Вежливо поправь.",
+          "answer": "Actually, I'm a developer. But I work with designers a lot."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It looks hard, but it's ___ pretty easy.",
+          "answer": "It looks hard, but it's actually pretty easy.",
+          "ru": "Выглядит сложно, но на самом деле это довольно просто."
+        },
+        {
+          "text": "— You don't like coffee, right? — ___, I love it.",
+          "answer": "— You don't like coffee, right? — Actually, I love it.",
+          "ru": "— Ты ведь не любишь кофе? — Вообще-то я его обожаю."
+        },
+        {
+          "text": "I thought the test was broken, but ___ the code was wrong.",
+          "answer": "I thought the test was broken, but actually the code was wrong.",
+          "ru": "Я думал, что сломан тест, а на самом деле ошибка была в коде."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a stand-up, a teammate says your pull request is still waiting for review. It was merged an hour ago. Correct them in a friendly way.",
+          "ru": "На стендапе коллега говорит, что твой пул-реквест всё ещё ждёт ревью. А его смёржили час назад. Дружелюбно поправь.",
+          "model": "Actually, it got merged about an hour ago, so we're all good."
+        },
+        {
+          "en": "A friend says, \"You must hate winter!\" You love it: snow, skiing, hot tea. Answer.",
+          "ru": "Друг говорит: «Ты, наверное, ненавидишь зиму!» А ты её любишь: снег, лыжи, горячий чай. Ответь.",
+          "model": "Actually, I love winter. Snow, skiing, hot tea — what's not to like?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound like a polite correction.",
+            "ru": "Преврати это в вежливую поправку."
+          },
+          "source": "No, the meeting is at four.",
+          "model": "Actually, the meeting is at four."
+        }
+      ],
+      "own": {
+        "en": "Say something people often think about you that isn't true, and correct it.",
+        "ru": "Назови то, что о тебе часто думают, хотя это неправда, — и поправь."
+      },
+      "examples": [
+        {
+          "en": "I thought Kotlin would be hard, but it's actually really nice.",
+          "ru": "Я думал, Kotlin будет сложным, а он на самом деле очень приятный."
+        },
+        {
+          "en": "— Is the meeting at three? — Actually, they moved it to four.",
+          "ru": "— Встреча в три? — Вообще-то её перенесли на четыре."
+        },
+        {
+          "en": "Actually, I've never been to New York. I've only seen it in movies.",
+          "ru": "Вообще-то я никогда не был в Нью-Йорке. Только в кино видел."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.i-mean",
+      "kind": "linker",
+      "form": "I mean",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You said the meeting is on Tuesday, but it's on Thursday. Fix it right away.",
+          "ru": "Ты сказал, что встреча во вторник, а она в четверг. Сразу исправься.",
+          "answer": "The meeting is on Tuesday. I mean, Thursday. Sorry!"
+        },
+        {
+          "en": "You said the app is slow. Explain more clearly: it takes about ten seconds to open.",
+          "ru": "Ты сказал, что приложение медленное. Поясни точнее: оно открывается секунд десять.",
+          "answer": "The app is slow. I mean, it takes about ten seconds to open."
+        },
+        {
+          "en": "You told a friend the movie was okay. Make it clear that you didn't really enjoy it.",
+          "ru": "Ты сказал другу, что фильм нормальный. Уточни, что он тебе не особо понравился.",
+          "answer": "It was okay. I mean, I wouldn't watch it again."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll send it today — ___, tonight, after dinner.",
+          "answer": "I'll send it today — I mean, tonight, after dinner.",
+          "ru": "Пришлю сегодня — в смысле, вечером, после ужина."
+        },
+        {
+          "text": "It's not bad. ___, it works, but it could be faster.",
+          "answer": "It's not bad. I mean, it works, but it could be faster.",
+          "ru": "Неплохо. То есть работает, но могло бы быть и быстрее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you say you have five years of Android experience. Then you remember it's four and a half. Correct yourself smoothly.",
+          "ru": "На собеседовании ты говоришь, что у тебя пять лет опыта в Android, и тут вспоминаешь, что четыре с половиной. Плавно поправься.",
+          "model": "I've been doing Android for five years — I mean, four and a half, to be exact."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say something about your week, then make it clearer or fix a detail.",
+        "ru": "Скажи что-нибудь о своей неделе, а потом уточни или поправь деталь."
+      },
+      "examples": [
+        {
+          "en": "We need more people. I mean, at least one more tester.",
+          "ru": "Нам нужно больше людей. В смысле, хотя бы ещё один тестировщик."
+        },
+        {
+          "en": "I love this city. I mean, the weather is awful, but the people are great.",
+          "ru": "Я люблю этот город. Ну то есть погода ужасная, но люди классные."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.the-thing-is",
+      "kind": "linker",
+      "form": "the thing is",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend invites you to a party tonight. You'd like to go, but you have to be at work early tomorrow. Explain the problem.",
+          "ru": "Друг зовёт тебя вечером на вечеринку. Ты бы пошёл, но завтра рано на работу. Объясни, в чём загвоздка.",
+          "answer": "I'd love to. The thing is, I have to be at work at eight tomorrow."
+        },
+        {
+          "en": "Your manager asks why the release is late. Explain the main reason: the API changed last week.",
+          "ru": "Менеджер спрашивает, почему задерживается релиз. Объясни главную причину: на прошлой неделе поменялся API.",
+          "answer": "The thing is, the API changed last week, so we had to redo some screens."
+        },
+        {
+          "en": "An interviewer asks why you want to change jobs. Give the real reason: you want to work on a bigger product.",
+          "ru": "Интервьюер спрашивает, почему ты хочешь сменить работу. Назови настоящую причину: хочется работать над продуктом побольше.",
+          "answer": "I like my team. The thing is, I want to work on a bigger product."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I want to help. ___, I don't have access to that server.",
+          "answer": "I want to help. The thing is, I don't have access to that server.",
+          "ru": "Я хочу помочь. Проблема в том, что у меня нет доступа к этому серверу."
+        },
+        {
+          "text": "The idea is good. ___, we don't have time for it.",
+          "answer": "The idea is good. The thing is, we don't have time for it.",
+          "ru": "Идея хорошая. Дело в том, что у нас на неё нет времени."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Why did you move that project to Jetpack Compose?\" Start with the main problem you had with the old UI.",
+          "ru": "На собеседовании: «Почему вы перевели тот проект на Jetpack Compose?» Начни с главной проблемы старого интерфейса.",
+          "model": "The thing is, our old XML layouts were really hard to change, and every small update took days."
+        },
+        {
+          "en": "Your neighbor asks why you never drive your car. Explain the main reason.",
+          "ru": "Сосед спрашивает, почему ты никогда не ездишь на своей машине. Объясни главную причину.",
+          "model": "The thing is, parking downtown is a nightmare, so I just take the subway."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a softer way: first show you'd like to, then give the real reason.",
+            "ru": "Скажи мягче: сначала покажи, что ты бы хотел, а потом назови настоящую причину."
+          },
+          "source": "I can't come because I'm working on Saturday.",
+          "model": "I'd love to come. The thing is, I'm working on Saturday."
+        }
+      ],
+      "own": {
+        "en": "Name something you'd like to do but can't right now, and explain why.",
+        "ru": "Назови то, что хотел бы сделать, но пока не можешь, и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "The thing is, nobody wrote tests for this module, so every change is risky.",
+          "ru": "Беда в том, что на этот модуль никто не писал тестов, и любое изменение — риск."
+        },
+        {
+          "en": "I'd love to travel more. The thing is, flights are so expensive right now.",
+          "ru": "Я бы с радостью путешествовал чаще. Но дело в том, что билеты сейчас очень дорогие."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.anyway",
+      "kind": "linker",
+      "form": "anyway",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You told a long story about your cat. Now go back to what you were saying about your new job.",
+          "ru": "Ты долго рассказывал про своего кота. Теперь вернись к тому, что говорил о новой работе.",
+          "answer": "Anyway, about my new job — I start on Monday."
+        },
+        {
+          "en": "You and a friend are arguing about which pizza place is better. Stop the argument and suggest ordering now.",
+          "ru": "Вы с другом спорите, какая пиццерия лучше. Закрой спор и предложи уже заказать.",
+          "answer": "Anyway, let's just order. I'm starving."
+        },
+        {
+          "en": "The bus was late and it was raining, but you made it to the meeting on time. Say that this didn't stop you.",
+          "ru": "Автобус опоздал, шёл дождь, но ты успел на встречу вовремя. Скажи, что это тебе не помешало.",
+          "answer": "The bus was late and it was raining, but I made it on time anyway."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, that's not important. Let's get back to the plan.",
+          "answer": "Anyway, that's not important. Let's get back to the plan.",
+          "ru": "Ладно, это неважно. Давай вернёмся к плану."
+        },
+        {
+          "text": "It might not work, but let's try it ___.",
+          "answer": "It might not work, but let's try it anyway.",
+          "ru": "Может, и не сработает, но давай всё равно попробуем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're telling a friend about your trip to Rome, but you've been talking about the airline food for too long. Go back to the main story.",
+          "ru": "Ты рассказываешь другу о поездке в Рим, но слишком долго говоришь о еде в самолёте. Вернись к основной истории.",
+          "model": "Anyway, we finally got to Rome at midnight, and the hotel was closed."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Start a small side story, then go back to your main point.",
+        "ru": "Начни небольшое отступление, а потом вернись к главной мысли."
+      },
+      "examples": [
+        {
+          "en": "Anyway, enough about me. How was your trip?",
+          "ru": "Ладно, хватит обо мне. Как съездил?"
+        },
+        {
+          "en": "The docs were outdated, but we figured it out anyway.",
+          "ru": "Документация была устаревшая, но мы всё равно разобрались."
+        },
+        {
+          "en": "Anyway, I should go. Talk to you later!",
+          "ru": "Ну всё, мне пора. Созвонимся!"
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.by-the-way",
+      "kind": "linker",
+      "form": "by the way",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're talking about the weekend with a colleague. Suddenly you remember to tell them the office is closed on Friday.",
+          "ru": "Вы с коллегой говорите о выходных, и ты вдруг вспоминаешь, что надо сказать: в пятницу офис закрыт.",
+          "answer": "By the way, the office is closed on Friday."
+        },
+        {
+          "en": "While chatting with a friend, quickly mention that you saw their brother yesterday.",
+          "ru": "Болтая с другом, мимоходом упомяни, что вчера видел его брата.",
+          "answer": "Oh, by the way, I saw your brother yesterday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, did you get my message?",
+          "answer": "By the way, did you get my message?",
+          "ru": "Кстати, ты получил моё сообщение?"
+        },
+        {
+          "text": "Great talk! Oh, and ___, your mic was a bit quiet.",
+          "answer": "Great talk! Oh, and by the way, your mic was a bit quiet.",
+          "ru": "Классное выступление! И кстати, у тебя микрофон был тихий."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're on the phone with your mom, talking about her garden. You remember you're coming to visit next weekend. Mention it.",
+          "ru": "Ты говоришь с мамой по телефону о её огороде и вспоминаешь, что приедешь в гости в следующие выходные. Упомяни это.",
+          "model": "Oh, by the way, I'm coming to visit next weekend. Is that okay?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Add a quick side note about something that happened to you today.",
+        "ru": "Мимоходом добавь короткую новость о том, что сегодня с тобой случилось."
+      },
+      "examples": [
+        {
+          "en": "By the way, I fixed that crash on Android 12.",
+          "ru": "Кстати, я поправил тот краш на Android 12."
+        },
+        {
+          "en": "By the way, have you tried the new café downstairs?",
+          "ru": "Кстати, ты уже был в новом кафе внизу?"
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.so",
+      "kind": "linker",
+      "form": "so",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You meet a friend you haven't seen for a month. Start the conversation and ask about her new apartment.",
+          "ru": "Ты встретился с подругой, которую месяц не видел. Начни разговор и спроси про её новую квартиру.",
+          "answer": "So, how's the new apartment?"
+        },
+        {
+          "en": "The tests pass and the designer is happy. Make the conclusion: the feature is ready to ship.",
+          "ru": "Тесты проходят, дизайнер доволен. Сделай вывод: фичу можно выпускать.",
+          "answer": "The tests pass, and the designer is happy. So we can ship it."
+        },
+        {
+          "en": "It's raining hard and you don't have an umbrella. Say what you're going to do because of that: take a taxi.",
+          "ru": "Льёт дождь, а зонта нет. Скажи, что ты из-за этого сделаешь: поедешь на такси.",
+          "answer": "It's pouring and I don't have an umbrella, so I'm taking a taxi."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, what are your plans for the weekend?",
+          "answer": "So, what are your plans for the weekend?",
+          "ru": "Ну что, какие планы на выходные?"
+        },
+        {
+          "text": "The server was down, ___ nobody could log in.",
+          "answer": "The server was down, so nobody could log in.",
+          "ru": "Сервер лежал, поэтому никто не мог войти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says: \"Tell me about your current project.\" Start your answer in a relaxed, natural way.",
+          "ru": "Интервьюер говорит: «Расскажите о своём текущем проекте». Начни ответ спокойно и естественно.",
+          "model": "So, right now I'm working on a banking app, mostly on the Android side."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Join the two sentences into one.",
+            "ru": "Соедини два предложения в одно."
+          },
+          "source": "The app crashed. I restarted my phone.",
+          "model": "The app crashed, so I restarted my phone."
+        }
+      ],
+      "own": {
+        "en": "Tell about one thing that happened this week and what you did because of it.",
+        "ru": "Расскажи об одном событии этой недели и о том, что ты из-за него сделал."
+      },
+      "examples": [
+        {
+          "en": "So, where were we? Oh right, your trip to Spain.",
+          "ru": "Так, на чём мы остановились? А, точно, твоя поездка в Испанию."
+        },
+        {
+          "en": "I missed the train, so I worked from home.",
+          "ru": "Я опоздал на поезд, так что работал из дома."
+        },
+        {
+          "en": "So, how did it go?",
+          "ru": "Ну что, как всё прошло?"
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.well",
+      "kind": "linker",
+      "form": "well",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Someone asks if you liked a book. You liked some parts, but not all. Give yourself a second before you answer.",
+          "ru": "Тебя спрашивают, понравилась ли книга. Что-то понравилось, но не всё. Дай себе секунду перед ответом.",
+          "answer": "Well, I liked the first half, but the ending was kind of weak."
+        },
+        {
+          "en": "Your boss asks if the feature will be ready on Friday. It's not that simple. Start your answer carefully.",
+          "ru": "Начальник спрашивает, будет ли фича готова к пятнице. Всё не так просто. Начни ответ осторожно.",
+          "answer": "Well, it depends on the API team. If they're done by Wednesday, then yes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Are you a morning person? — ___, not really.",
+          "answer": "— Are you a morning person? — Well, not really.",
+          "ru": "— Ты жаворонок? — Ну, не особо."
+        },
+        {
+          "text": "— Why did you choose Android? — ___, I had an Android phone, and I wanted to build apps for it.",
+          "answer": "— Why did you choose Android? — Well, I had an Android phone, and I wanted to build apps for it.",
+          "ru": "— Почему ты выбрал Android? — Ну, у меня был телефон на Android, и захотелось делать для него приложения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: \"What's your biggest weakness?\" Start your answer without rushing.",
+          "ru": "Интервьюер спрашивает: «Какая ваша самая большая слабость?» Начни ответ, не торопясь.",
+          "model": "Well, sometimes I spend too much time polishing code that's already good enough."
+        },
+        {
+          "en": "A friend asks if you want to go hiking at 6 a.m. on Saturday. You're not excited about it. Answer gently.",
+          "ru": "Друг зовёт в поход в субботу в шесть утра. Тебя это не радует. Ответь мягко.",
+          "model": "Well, six is a bit early for me. How about nine?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Answer this question truthfully, starting slowly: \"Do you like your job?\"",
+        "ru": "Правдиво ответь на вопрос «Тебе нравится твоя работа?», начав не спеша."
+      },
+      "examples": [
+        {
+          "en": "Well, that's a good question. Let me think.",
+          "ru": "Хм, хороший вопрос. Дайте подумать."
+        },
+        {
+          "en": "— Did you enjoy the trip? — Well, the hotel was bad, but the food was amazing.",
+          "ru": "— Понравилась поездка? — Ну, отель был так себе, зато еда потрясающая."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.basically",
+      "kind": "linker",
+      "form": "basically",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You told a long story about moving to a new city. Now sum it up in one short sentence.",
+          "ru": "Ты долго рассказывал о переезде в новый город. Теперь подведи итог одной короткой фразой.",
+          "answer": "Basically, I needed a change, and I found a good job there."
+        },
+        {
+          "en": "A friend who isn't in IT asks what an API is. Explain it in a very simple way.",
+          "ru": "Друг, далёкий от IT, спрашивает, что такое API. Объясни очень просто.",
+          "answer": "Basically, it's a way for two programs to talk to each other."
+        },
+        {
+          "en": "An interviewer asks what your app does. Give the main idea in one sentence.",
+          "ru": "Интервьюер спрашивает, что делает ваше приложение. Объясни главную идею одной фразой.",
+          "answer": "Basically, it helps people book a doctor's appointment from their phone."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the bug happens when the user rotates the screen.",
+          "answer": "Basically, the bug happens when the user rotates the screen.",
+          "ru": "По сути, баг возникает, когда пользователь поворачивает экран."
+        },
+        {
+          "text": "It's ___ the same phone, just with a better camera.",
+          "answer": "It's basically the same phone, just with a better camera.",
+          "ru": "Это, по сути, тот же телефон, только камера лучше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Tell me about your role on the team.\" Give a short, simple summary first.",
+          "ru": "На собеседовании: «Расскажите о своей роли в команде». Сначала дай короткое и простое резюме.",
+          "model": "Basically, I own the Android app: I build new features, review code and help the junior developers."
+        },
+        {
+          "en": "Your friend missed the first season of a TV show. Tell them what it's about in one or two simple sentences.",
+          "ru": "Друг пропустил первый сезон сериала. Расскажи, о чём он, в одном-двух простых предложениях.",
+          "model": "Basically, it's about a family that runs a restaurant and keeps getting into trouble."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it shorter and simpler.",
+            "ru": "Скажи короче и проще."
+          },
+          "source": "What we do is we take the data from the server, we save it on the phone, and we show it when there's no internet.",
+          "model": "Basically, we save the data on the phone, so the app works offline."
+        }
+      ],
+      "own": {
+        "en": "Explain in one or two simple sentences what you do at work.",
+        "ru": "Объясни в одном-двух простых предложениях, чем ты занимаешься на работе."
+      },
+      "examples": [
+        {
+          "en": "Basically, we rewrote the whole app in Kotlin.",
+          "ru": "Короче, мы переписали всё приложение на Kotlin."
+        },
+        {
+          "en": "The movie is basically about a guy who can't stop lying.",
+          "ru": "Фильм, по сути, про парня, который не может перестать врать."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.to-be-honest",
+      "kind": "linker",
+      "form": "to be honest",
+      "variants": ["honestly"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you liked their new song. You didn't love it. Answer gently, but don't pretend.",
+          "ru": "Друг спрашивает, понравилась ли тебе его новая песня. Не особо. Ответь мягко, но не притворяйся.",
+          "answer": "To be honest, it's not really my style, but the guitar part is great."
+        },
+        {
+          "en": "Someone asks if you've read a popular book everyone is talking about. Admit you haven't.",
+          "ru": "Тебя спрашивают, читал ли ты популярную книгу, о которой все говорят. Признайся, что нет.",
+          "answer": "To be honest, I haven't read it yet."
+        },
+        {
+          "en": "Your teammate asks if the new architecture is clear to you. Admit you're still a little lost.",
+          "ru": "Коллега спрашивает, понятна ли тебе новая архитектура. Признай, что ты в ней пока немного путаешься.",
+          "answer": "To be honest, I'm still a bit lost. Can we go through it together?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I don't really like big parties.",
+          "answer": "To be honest, I don't really like big parties.",
+          "ru": "Если честно, я не очень люблю большие вечеринки."
+        },
+        {
+          "text": "The meeting was, ___, a waste of time.",
+          "answer": "The meeting was, to be honest, a waste of time.",
+          "ru": "Совещание было, честно говоря, пустой тратой времени."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview you're asked: \"Have you worked with Flutter?\" You've only tried it a little. Answer openly.",
+          "ru": "На собеседовании спрашивают: «Работали с Flutter?» Ты только немного пробовал. Ответь откровенно.",
+          "model": "To be honest, only a little. I built a small demo app, but most of my experience is native Android."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer and more personal.",
+            "ru": "Скажи мягче и от себя."
+          },
+          "source": "This plan is bad.",
+          "model": "To be honest, I'm not a big fan of this plan."
+        }
+      ],
+      "own": {
+        "en": "Admit one thing you don't like, even though most people seem to love it.",
+        "ru": "Признайся, что тебе не нравится то, что, кажется, обожают почти все."
+      },
+      "examples": [
+        {
+          "en": "To be honest, I was nervous before my first stand-up in English.",
+          "ru": "Честно говоря, перед первым стендапом на английском я волновался."
+        },
+        {
+          "en": "Honestly, I liked the book more than the movie.",
+          "ru": "Если честно, книга мне понравилась больше, чем фильм."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.first-of-all",
+      "kind": "linker",
+      "form": "first of all",
+      "variants": ["first off"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks why you want this job. You have two reasons. Start with the main one: the product.",
+          "ru": "Интервьюер спрашивает, почему ты хочешь эту работу. У тебя две причины. Начни с главной — с продукта.",
+          "answer": "First of all, I really like your product. I use it every day."
+        },
+        {
+          "en": "Your friend wants to buy a used car. Give your number-one piece of advice: check the documents.",
+          "ru": "Друг хочет купить подержанную машину. Дай свой главный совет: проверить документы.",
+          "answer": "First of all, check the documents. Then take it to a mechanic."
+        },
+        {
+          "en": "A friend asks how to start learning English. Give the most important tip: speak every day.",
+          "ru": "Друг спрашивает, с чего начать учить английский. Дай самый важный совет: говорить каждый день.",
+          "answer": "First of all, speak every day, even for five minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, thanks for having me. I'm excited to be here.",
+          "answer": "First of all, thanks for having me. I'm excited to be here.",
+          "ru": "Прежде всего, спасибо, что пригласили. Очень рад здесь быть."
+        },
+        {
+          "text": "___, we need to fix the crash. Then we can work on the new design.",
+          "answer": "First of all, we need to fix the crash. Then we can work on the new design.",
+          "ru": "Сначала нужно починить краш. Потом можно браться за новый дизайн."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: \"How would you speed up a slow app?\" Begin your step-by-step answer.",
+          "ru": "Интервьюер спрашивает: «Как бы вы ускорили медленное приложение?» Начни ответ по шагам.",
+          "model": "First of all, I'd use the profiler to see where the time goes. Then I'd start with the slowest part."
+        },
+        {
+          "en": "Your friend asks why you don't want to move abroad. Start with your main reason.",
+          "ru": "Друг спрашивает, почему ты не хочешь переезжать за границу. Начни с главной причины.",
+          "model": "First of all, my family is here. And second, I really like my job."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make this answer sound more structured.",
+            "ru": "Сделай ответ более структурным."
+          },
+          "source": "I like the product and the team is strong.",
+          "model": "First of all, I like the product. And second, the team is really strong."
+        }
+      ],
+      "own": {
+        "en": "Give two reasons why you're learning English. Start with the most important one.",
+        "ru": "Назови две причины, по которым ты учишь английский. Начни с самой важной."
+      },
+      "examples": [
+        {
+          "en": "First of all, I'd like to thank the whole team.",
+          "ru": "Прежде всего хочу поблагодарить всю команду."
+        },
+        {
+          "en": "First off, you'll need comfortable shoes. The hike is long.",
+          "ru": "Во-первых, понадобится удобная обувь. Поход длинный."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.you-know",
+      "kind": "linker",
+      "form": "you know",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Mention a place your friend has surely seen: the small café near the station. Check that they remember it.",
+          "ru": "Упомяни место, которое друг точно видел, — маленькое кафе у вокзала. Проверь, помнит ли он его.",
+          "answer": "You know that small café near the station? It's closed now."
+        },
+        {
+          "en": "You can't find the right word for the feeling before an exam. Keep talking while you look for it.",
+          "ru": "Ты не можешь подобрать слово для чувства перед экзаменом. Продолжай говорить, пока его ищешь.",
+          "answer": "It's that feeling when, you know, your hands are cold and you can't think."
+        },
+        {
+          "en": "Explain to a friend why you like working at night: it's quiet, and nobody messages you. Keep it casual.",
+          "ru": "Объясни другу, почему тебе нравится работать ночью: тихо, никто не дёргает. Говори непринуждённо.",
+          "answer": "I like working at night. It's quiet, and, you know, nobody pings you on Slack."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I was, ___, a little nervous before the call.",
+          "answer": "I was, you know, a little nervous before the call.",
+          "ru": "Я был, ну, немного на нервах перед созвоном."
+        },
+        {
+          "text": "___ that guy from the design team? He's leaving.",
+          "answer": "You know that guy from the design team? He's leaving.",
+          "ru": "Помнишь того парня из команды дизайна? Он уходит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're telling a friend about a bad flight. Describe the moment the plane started shaking, and keep the story flowing.",
+          "ru": "Ты рассказываешь другу о неудачном перелёте. Опиши момент, когда самолёт начало трясти, не прерывая рассказ.",
+          "model": "And then the plane started shaking, and everyone just went quiet, you know?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a short story about a funny moment from your week, and keep it flowing.",
+        "ru": "Расскажи короткую историю о смешном моменте этой недели, говоря легко и без пауз."
+      },
+      "examples": [
+        {
+          "en": "You know Sam from the gym? He's moving to Denver.",
+          "ru": "Знаешь Сэма из спортзала? Он переезжает в Денвер."
+        },
+        {
+          "en": "It was just, you know, a really long day.",
+          "ru": "Просто был, ну, очень длинный день."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.on-the-other-hand",
+      "kind": "linker",
+      "form": "on the other hand",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Talk about living in a big city: there are lots of jobs, but everything is expensive. Give the plus, then the minus.",
+          "ru": "Поговори о жизни в большом городе: работы много, но всё дорого. Назови плюс, а потом минус.",
+          "answer": "There are lots of jobs in a big city. On the other hand, everything is expensive."
+        },
+        {
+          "en": "Compare working from home and from the office: at home it's quiet, but you miss your team.",
+          "ru": "Сравни работу из дома и из офиса: дома тихо, но не хватает команды.",
+          "answer": "Working from home is quiet. On the other hand, I miss seeing my team."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new phone is fast. ___, the battery doesn't last long.",
+          "answer": "The new phone is fast. On the other hand, the battery doesn't last long.",
+          "ru": "Новый телефон быстрый. С другой стороны, батарея быстро садится."
+        },
+        {
+          "text": "A startup pays less. ___, you learn a lot really fast.",
+          "answer": "A startup pays less. On the other hand, you learn a lot really fast.",
+          "ru": "В стартапе платят меньше. Зато там очень быстро многому учишься."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend can't decide between a cheap apartment far from the center and an expensive one downtown. Help them weigh it.",
+          "ru": "Друг не может выбрать между дешёвой квартирой далеко от центра и дорогой в центре. Помоги ему взвесить.",
+          "model": "The cheap one saves you money. On the other hand, you'll spend an hour on the bus every day."
+        },
+        {
+          "en": "An interviewer asks: \"Compose or XML for a new screen?\" Name one plus of Compose, then one reason to keep XML.",
+          "ru": "Интервьюер спрашивает: «Compose или XML для нового экрана?» Назови плюс Compose, а потом причину оставить XML.",
+          "model": "Compose is faster to write. On the other hand, XML might be easier if the rest of the app still uses views."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Join the two ideas and show the contrast.",
+            "ru": "Соедини две мысли и покажи контраст."
+          },
+          "source": "Big cities have great jobs. Big cities are expensive.",
+          "model": "Big cities have great jobs. On the other hand, they're really expensive."
+        }
+      ],
+      "own": {
+        "en": "Talk about something in your life that has a good side and a bad side.",
+        "ru": "Расскажи о чём-то в своей жизни, у чего есть и хорошая, и плохая сторона."
+      },
+      "examples": [
+        {
+          "en": "Remote work saves a lot of time. On the other hand, it can feel lonely.",
+          "ru": "Удалёнка экономит кучу времени. С другой стороны, бывает одиноко."
+        },
+        {
+          "en": "Kotlin Multiplatform sounds great. On the other hand, the tooling is still pretty young.",
+          "ru": "Kotlin Multiplatform звучит здорово. С другой стороны, инструменты пока сыроваты."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.as-far-as-i-know",
+      "kind": "linker",
+      "form": "as far as I know",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker asks if the office is open on Monday. You think it is, but you're not 100% sure.",
+          "ru": "Коллега спрашивает, работает ли офис в понедельник. Ты думаешь, что да, но не уверен на сто процентов.",
+          "answer": "As far as I know, it's open. But check the email to be sure."
+        },
+        {
+          "en": "A friend asks if the museum is free on Sundays. Share what you've heard, but show you might be wrong.",
+          "ru": "Друг спрашивает, бесплатный ли музей по воскресеньям. Скажи, что слышал, но дай понять, что можешь ошибаться.",
+          "answer": "As far as I know, it's free on the first Sunday of the month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, nobody is working on that bug yet.",
+          "answer": "As far as I know, nobody is working on that bug yet.",
+          "ru": "Насколько я знаю, этим багом пока никто не занимается."
+        },
+        {
+          "text": "He still lives in Boston, ___.",
+          "answer": "He still lives in Boston, as far as I know.",
+          "ru": "Он, насколько я знаю, до сих пор живёт в Бостоне."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A tourist asks you if the last train to the airport leaves at midnight. You think so, but you're not sure.",
+          "ru": "Турист спрашивает, уходит ли последний поезд в аэропорт в полночь. Ты думаешь, что да, но не уверен.",
+          "model": "As far as I know, yes. But you'd better check the app."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share some news about a friend or your city that you're not completely sure about.",
+        "ru": "Поделись новостью о друге или своём городе, в которой ты не до конца уверен."
+      },
+      "examples": [
+        {
+          "en": "As far as I know, the release is still planned for May.",
+          "ru": "Насколько я знаю, релиз всё ещё запланирован на май."
+        },
+        {
+          "en": "As far as I know, you don't need a visa for that.",
+          "ru": "Насколько я знаю, виза для этого не нужна."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.in-general",
+      "kind": "linker",
+      "form": "in general",
+      "variants": ["generally"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Someone asks how you like your new job. There are a few small problems, but you're happy there. Say that.",
+          "ru": "Тебя спрашивают, как тебе новая работа. Есть мелкие проблемы, но ты доволен. Скажи это.",
+          "answer": "There are a few small problems, but in general I'm really happy there."
+        },
+        {
+          "en": "A friend asks what kind of movies you like. Talk about your usual taste, not one specific film.",
+          "ru": "Друг спрашивает, какое кино ты любишь. Расскажи о своих обычных вкусах, а не о конкретном фильме.",
+          "answer": "In general, I like comedies and sci-fi. Nothing too serious."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, our users prefer dark mode.",
+          "answer": "In general, our users prefer dark mode.",
+          "ru": "В целом наши пользователи предпочитают тёмную тему."
+        },
+        {
+          "text": "I don't like fast food ___, but this burger is great.",
+          "answer": "I don't like fast food in general, but this burger is great.",
+          "ru": "Вообще я не люблю фастфуд, но этот бургер отличный."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how your vacation was. The flight was delayed, but the rest was great. Answer.",
+          "ru": "Друг спрашивает, как прошёл отпуск. Рейс задержали, но всё остальное было отлично. Ответь.",
+          "model": "The flight was delayed, but in general it was a great vacation."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your usual weekend, not one special weekend.",
+        "ru": "Опиши свои обычные выходные, а не какие-то особенные."
+      },
+      "examples": [
+        {
+          "en": "In general, I try not to work on weekends.",
+          "ru": "Вообще я стараюсь не работать по выходным."
+        },
+        {
+          "en": "The interview was hard, but in general it went well.",
+          "ru": "Собеседование было трудным, но в целом прошло хорошо."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.kind-of",
+      "kind": "linker",
+      "form": "kind of …",
+      "variants": ["kinda …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Put 'kind of' before a word to make it softer or less exact: It's kind of slow = a little slow. It sounds friendly and relaxed. In fast speech it often sounds like 'kinda'.",
+        "ru": "Kind of перед словом смягчает его: It's kind of slow — «какой-то медленный», «медленноват». Звучит дружелюбно и непринуждённо. В быстрой речи часто сливается в «kinda». Это не «вид» и не «тип»."
+      },
+      "cues": [
+        {
+          "en": "A friend asks about your new neighborhood. It's a little boring in the evenings, but you don't want to sound too negative.",
+          "ru": "Друг спрашивает про твой новый район. По вечерам там скучновато, но ты не хочешь звучать слишком негативно.",
+          "answer": "It's nice, but it's kind of boring in the evenings."
+        },
+        {
+          "en": "Your teammate asks how the new library is. It works, but the setup is a bit confusing. Say it softly.",
+          "ru": "Коллега спрашивает, как тебе новая библиотека. Работает, но настройка немного запутанная. Скажи это мягко.",
+          "answer": "It works, but the setup is kind of confusing."
+        },
+        {
+          "en": "Someone asks if you're hungry. You are, a little. Answer casually.",
+          "ru": "Тебя спрашивают, голоден ли ты. Немного да. Ответь непринуждённо.",
+          "answer": "Yeah, I'm kind of hungry, actually."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new design is ___ strange, but I'll get used to it.",
+          "answer": "The new design is kind of strange, but I'll get used to it.",
+          "ru": "Новый дизайн какой-то странный, но я привыкну."
+        },
+        {
+          "text": "I ___ forgot about the meeting. Sorry!",
+          "answer": "I kind of forgot about the meeting. Sorry!",
+          "ru": "Я как-то забыл про встречу. Извини!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a stand-up you're asked about your task. You're stuck, but you don't want to make it sound like a big deal.",
+          "ru": "На стендапе тебя спрашивают про задачу. Ты застрял, но не хочешь раздувать из этого проблему.",
+          "model": "I'm kind of stuck on the caching part, but I should figure it out today."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your city or your job in a soft way, with one small minus.",
+        "ru": "Мягко опиши свой город или работу, упомянув один небольшой минус."
+      },
+      "examples": [
+        {
+          "en": "The test is kind of flaky. It fails maybe once a week.",
+          "ru": "Тест какой-то нестабильный. Падает где-то раз в неделю."
+        },
+        {
+          "en": "I kind of like rainy days, to be honest.",
+          "ru": "Мне, если честно, даже нравятся дождливые дни."
+        }
+      ]
+    },
+    {
+      "id": "spoken-linkers.in-the-end",
+      "kind": "linker",
+      "form": "in the end",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "In the end means 'after everything, as a result': In the end, we stayed home. At the end of is about the last part of something: at the end of the movie, at the end of May.",
+        "ru": "In the end значит «в итоге», «в конце концов»: In the end, we stayed home. А at the end of — про последнюю часть чего-то: at the end of the movie — «в конце фильма», at the end of May — «в конце мая»."
+      },
+      "cues": [
+        {
+          "en": "You wanted to go to the beach, but it rained all day. Say how it all turned out: you watched movies at home.",
+          "ru": "Ты хотел поехать на пляж, но весь день лил дождь. Скажи, чем всё закончилось: смотрел фильмы дома.",
+          "answer": "It rained all day, so in the end we just watched movies at home."
+        },
+        {
+          "en": "Your team argued for a week about which database to use. Tell how it turned out: you chose Room.",
+          "ru": "Команда неделю спорила, какую базу данных выбрать. Расскажи, к чему пришли: выбрали Room.",
+          "answer": "We argued for a week, but in the end we went with Room."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It was a hard bug, but ___ we found it.",
+          "answer": "It was a hard bug, but in the end we found it.",
+          "ru": "Баг был сложный, но в итоге мы его нашли."
+        },
+        {
+          "text": "I almost said no, but ___ I took the job.",
+          "answer": "I almost said no, but in the end I took the job.",
+          "ru": "Я чуть не отказался, но в конце концов согласился на эту работу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview you're asked about a hard project. Say there were a lot of problems with deadlines, but the app still came out on time.",
+          "ru": "На собеседовании тебя спрашивают о сложном проекте. Скажи, что со сроками было много проблем, но приложение всё-таки вышло вовремя.",
+          "model": "We had a lot of problems with deadlines, but in the end we released the app on time."
+        },
+        {
+          "en": "A friend asks if you bought the jacket you wanted. It was too expensive, so you got a cheaper one. Tell how it turned out.",
+          "ru": "Друг спрашивает, купил ли ты куртку, которую хотел. Она была слишком дорогой, и ты взял подешевле. Расскажи, чем всё кончилось.",
+          "model": "It was way too expensive, so in the end I got a cheaper one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a plan that changed. How did it turn out?",
+        "ru": "Расскажи о планах, которые поменялись. Чем всё закончилось?"
+      },
+      "examples": [
+        {
+          "en": "In the end, the whole problem was one missing permission.",
+          "ru": "В итоге всё дело было в одном забытом разрешении."
+        },
+        {
+          "en": "We looked at five apartments, and in the end we took the first one.",
+          "ru": "Мы посмотрели пять квартир и в итоге взяли первую."
+        }
+      ]
+    }
+  ]
+}

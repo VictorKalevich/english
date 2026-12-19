@@ -1,0 +1,1149 @@
+{
+  "id": "small-talk-basics",
+  "stage": 1,
+  "order": 10,
+  "title": {
+    "en": "Small talk basics",
+    "ru": "Основы small talk"
+  },
+  "benefit": {
+    "en": "Open a chat or a video call, talk about the weekend and plans, and end the conversation politely.",
+    "ru": "Начать разговор или созвон, поболтать о выходных и планах и вежливо закончить беседу."
+  },
+  "items": [
+    {
+      "id": "small-talk-basics.how-is-it-going",
+      "kind": "formula",
+      "form": "How's it going?",
+      "variants": ["How is it going?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You see a coworker by the coffee machine in the morning. Say hi and ask about their day in a casual way.",
+          "ru": "Утром ты встречаешь коллегу у кофемашины. Поздоровайся и непринуждённо спроси, как у него день.",
+          "answer": "Hey, how's it going?"
+        },
+        {
+          "en": "A friend calls you. Answer the phone and ask how things are with them.",
+          "ru": "Тебе звонит друг. Ответь и спроси, как у него жизнь.",
+          "answer": "Hi! How's it going?"
+        },
+        {
+          "en": "You join the daily stand-up a little early. One teammate is already there. Greet them in a relaxed way.",
+          "ru": "Ты пришёл на дейли чуть раньше, там уже один коллега. Поздоровайся с ним по-простому.",
+          "answer": "Hey Sam, how's it going?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hey Mike! How's it ___?",
+          "answer": "Hey Mike! How's it going?",
+          "ru": "Привет, Майк! Как жизнь?"
+        },
+        {
+          "text": "___? Haven't seen you all week.",
+          "answer": "How's it going? Haven't seen you all week.",
+          "ru": "Как дела? Всю неделю тебя не видел."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You start a one-on-one call with your team lead. The video connects and you can see them. What do you say first?",
+          "ru": "Начинается встреча один на один с тимлидом. Видео подключилось, ты его видишь. Что скажешь первым?",
+          "model": "Hi Anna! How's it going?"
+        },
+        {
+          "en": "You meet your neighbor in the elevator. You know each other a little. Say something friendly.",
+          "ru": "Ты встречаешь соседа в лифте, вы немного знакомы. Скажи что-нибудь дружелюбное.",
+          "model": "Oh, hi! How's it going?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more relaxed, casual way.",
+            "ru": "Скажи то же самое проще и непринуждённее."
+          },
+          "source": "Hello. How are you?",
+          "model": "Hey, how's it going?"
+        }
+      ],
+      "own": {
+        "en": "Greet someone you'll talk to today with this question, and add a few words about your own day.",
+        "ru": "Поприветствуй этим вопросом человека, с которым сегодня будешь говорить, и добавь пару слов о своём дне."
+      },
+      "examples": [
+        {
+          "en": "— Hey, how's it going? — Pretty good. Busy day, but okay.",
+          "ru": "— Привет, как жизнь? — Нормально. День загруженный, но ничего."
+        },
+        {
+          "en": "How's it going with the new project?",
+          "ru": "Как продвигается новый проект?"
+        },
+        {
+          "en": "Hi everyone, how's it going? Let's wait one more minute for Dan.",
+          "ru": "Всем привет, как дела? Подождём Дэна ещё минутку."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.can-you-hear-me-okay",
+      "kind": "formula",
+      "form": "Can you hear me okay?",
+      "variants": ["Can you hear me OK?", "Can you hear me all right?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You just joined a video call and turned on your microphone. Check that the others can hear you.",
+          "ru": "Ты только что подключился к видеозвонку и включил микрофон. Проверь, что тебя слышно.",
+          "answer": "Hi everyone, can you hear me okay?"
+        },
+        {
+          "en": "You're using new headphones on a call for the first time. Ask if your sound is fine.",
+          "ru": "Ты впервые на созвоне в новых наушниках. Спроси, всё ли в порядке со звуком.",
+          "answer": "I've got new headphones. Can you hear me okay?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hi, this is Alex. ___ My internet is a bit slow today.",
+          "answer": "Hi, this is Alex. Can you hear me okay? My internet is a bit slow today.",
+          "ru": "Здравствуйте, это Алекс. Меня хорошо слышно? Интернет сегодня немного тормозит."
+        },
+        {
+          "text": "Sorry, I switched to my phone. Can you hear me ___ now?",
+          "answer": "Sorry, I switched to my phone. Can you hear me okay now?",
+          "ru": "Извините, я переключился на телефон. Теперь меня нормально слышно?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your interview starts. The interviewer smiles but says nothing for a few seconds. Greet them and check your audio.",
+          "ru": "Начинается собеседование. Интервьюер улыбается, но несколько секунд молчит. Поздоровайся и проверь звук.",
+          "model": "Hi, nice to meet you! Can you hear me okay?"
+        },
+        {
+          "en": "Your Wi-Fi dropped in the middle of the stand-up. You're back on the call now.",
+          "ru": "Посреди дейли у тебя отвалился Wi-Fi. Ты снова подключился к звонку.",
+          "model": "Sorry, my Wi-Fi dropped. Can you hear me okay now?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine your next video call is starting. Greet the people, say who you are, and check your sound.",
+        "ru": "Представь, что начинается твой следующий созвон. Поздоровайся, представься и проверь, слышно ли тебя."
+      },
+      "examples": [
+        {
+          "en": "— Can you hear me okay? — Yes, loud and clear.",
+          "ru": "— Меня хорошо слышно? — Да, отлично слышно."
+        },
+        {
+          "en": "Can you hear me all right? I'm in a café, so it might be a little noisy.",
+          "ru": "Меня нормально слышно? Я в кафе, так что может быть шумновато."
+        },
+        {
+          "en": "Before we start, can you hear me okay? I just switched mics.",
+          "ru": "Прежде чем начнём: меня хорошо слышно? Я только что сменил микрофон."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.nice-to-meet-you",
+      "kind": "formula",
+      "form": "Nice to meet you",
+      "variants": ["Great to meet you", "Good to meet you"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter starts a video call and introduces herself. Say your name and greet her politely.",
+          "ru": "Рекрутер начинает видеозвонок и представляется. Назови своё имя и вежливо поздоровайся.",
+          "answer": "Hi, I'm Alex. Nice to meet you."
+        },
+        {
+          "en": "Your friend introduces you to his sister at a party. Say hello to her.",
+          "ru": "На вечеринке друг знакомит тебя со своей сестрой. Поздоровайся с ней.",
+          "answer": "Hi, nice to meet you!"
+        },
+        {
+          "en": "A new developer joins your team today. You're talking to them for the first time.",
+          "ru": "Сегодня в команду пришёл новый разработчик. Ты впервые с ним говоришь.",
+          "answer": "Hey, welcome to the team! Nice to meet you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hi, I'm Alex. ___. I've heard a lot about you.",
+          "answer": "Hi, I'm Alex. Nice to meet you. I've heard a lot about you.",
+          "ru": "Привет, я Алекс. Приятно познакомиться. Много о тебе слышал."
+        },
+        {
+          "text": "— This is Daniel, our new QA engineer. — Hi Daniel, nice to ___ you.",
+          "answer": "— This is Daniel, our new QA engineer. — Hi Daniel, nice to meet you.",
+          "ru": "— Это Дэниел, наш новый тестировщик. — Привет, Дэниел, приятно познакомиться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your technical interview begins. Two engineers are on the call, and one of them says, 'Hi, I'm Mark, and this is Lisa.' Respond.",
+          "ru": "Начинается техническое собеседование. На звонке два инженера, и один говорит: «Hi, I'm Mark, and this is Lisa». Ответь.",
+          "model": "Hi Mark, hi Lisa. Nice to meet you both."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Introduce yourself to a new person: say your name and what you do, and greet them with this phrase.",
+        "ru": "Представься новому человеку: скажи, как тебя зовут и чем ты занимаешься, и поздоровайся этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Hi, I'm Alex, I'm an Android developer. Nice to meet you.",
+          "ru": "Привет, я Алекс, Android-разработчик. Приятно познакомиться."
+        },
+        {
+          "en": "— I'm Jen, Tom's roommate. — Oh, great to meet you! Tom talks about you a lot.",
+          "ru": "— Я Джен, живу с Томом. — О, очень приятно! Том часто о тебе рассказывает."
+        },
+        {
+          "en": "Nice to meet you in person — we've only talked on video calls.",
+          "ru": "Рад познакомиться вживую — мы же только по видео общались."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.thanks-for-taking-the-time",
+      "kind": "formula",
+      "form": "Thanks for taking the time",
+      "variants": ["Thank you for taking the time"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your interview is starting. The interviewer is a very busy person. Thank them at the start of the conversation.",
+          "ru": "Начинается собеседование. Интервьюер — очень занятой человек. Поблагодари его в начале разговора.",
+          "answer": "Hi, thanks for taking the time to talk with me today."
+        },
+        {
+          "en": "A senior colleague from another team agreed to help you with a tricky bug. Thank them before you begin.",
+          "ru": "Опытный коллега из другой команды согласился помочь тебе со сложным багом. Поблагодари его, прежде чем начать.",
+          "answer": "Thanks for taking the time. I know you're busy."
+        },
+        {
+          "en": "Your interview is over. Thank the people on the call for the meeting.",
+          "ru": "Собеседование закончилось. Поблагодари участников звонка за встречу.",
+          "answer": "Thank you for taking the time to meet with me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hi Sarah, ___ to talk with me today.",
+          "answer": "Hi Sarah, thanks for taking the time to talk with me today.",
+          "ru": "Здравствуйте, Сара, спасибо, что нашли время поговорить со мной."
+        },
+        {
+          "text": "Thank you for ___ the time. It was a great conversation.",
+          "answer": "Thank you for taking the time. It was a great conversation.",
+          "ru": "Спасибо, что уделили время. Было очень интересно поговорить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A hiring manager joins the call five minutes late and apologizes: they had another meeting. Greet them and show you value their time.",
+          "ru": "Нанимающий менеджер подключается на пять минут позже и извиняется: была другая встреча. Поздоровайся и покажи, что ценишь его время.",
+          "model": "No problem at all! Thanks for taking the time to meet with me."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a warmer way that shows you know they're busy.",
+            "ru": "Скажи теплее, показав, что понимаешь: у человека мало времени."
+          },
+          "source": "Thank you for the meeting.",
+          "model": "Thanks for taking the time to meet with me."
+        }
+      ],
+      "own": {
+        "en": "Think of someone who helped you recently with work or study. Thank them with this phrase and say what you talked about.",
+        "ru": "Вспомни, кто недавно помог тебе с работой или учёбой. Поблагодари его этой фразой и скажи, о чём вы говорили."
+      },
+      "examples": [
+        {
+          "en": "Thanks for taking the time to review my pull request so quickly.",
+          "ru": "Спасибо, что так быстро посмотрел мой пулреквест."
+        },
+        {
+          "en": "Thank you for taking the time to talk with me today. I enjoyed learning about your team.",
+          "ru": "Спасибо, что нашли время поговорить со мной. Было интересно узнать о вашей команде."
+        },
+        {
+          "en": "I know you're swamped, so thanks for taking the time.",
+          "ru": "Знаю, что у тебя завал, так что спасибо, что выделил время."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.im-doing-well",
+      "kind": "formula",
+      "form": "I'm doing well",
+      "variants": ["I am doing well", "I'm doing good", "Doing well"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At the start of an interview, the interviewer asks how you are today. Answer politely and ask them back.",
+          "ru": "В начале собеседования интервьюер спрашивает, как у тебя дела. Ответь вежливо и спроси в ответ.",
+          "answer": "I'm doing well, thank you. How are you?"
+        },
+        {
+          "en": "Your manager asks how you've been since your vacation. Say things are good.",
+          "ru": "Руководитель спрашивает, как ты после отпуска. Скажи, что всё хорошо.",
+          "answer": "I'm doing well, thanks. I feel really rested."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— How are you today? — ___, thank you. And you?",
+          "answer": "— How are you today? — I'm doing well, thank you. And you?",
+          "ru": "— Как вы сегодня? — Всё хорошо, спасибо. А вы?"
+        },
+        {
+          "text": "I'm doing ___, thanks. Just a little tired after the trip.",
+          "answer": "I'm doing well, thanks. Just a little tired after the trip.",
+          "ru": "У меня всё хорошо, спасибо. Только немного устал после поездки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You call your bank about your card. The agent says, 'Hi, thanks for calling. How are you doing today?' Answer before you explain the problem.",
+          "ru": "Ты звонишь в банк насчёт карты. Оператор говорит: «Hi, thanks for calling. How are you doing today?» Ответь, прежде чем объяснять проблему.",
+          "model": "I'm doing well, thanks. I'm calling about my credit card."
+        },
+        {
+          "en": "It's your final-round interview. The CTO joins and says, 'Hi again! How are you?'",
+          "ru": "Финальный этап собеседования. Подключается технический директор и говорит: «Hi again! How are you?»",
+          "model": "Hi! I'm doing well, thank you. How are you?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Answer the question 'How are you?' with this phrase and add one real detail about your week.",
+        "ru": "Ответь на «How are you?» этой фразой и добавь одну реальную деталь о своей неделе."
+      },
+      "examples": [
+        {
+          "en": "— How are you? — I'm doing well, thanks. How about you?",
+          "ru": "— Как дела? — Хорошо, спасибо. А у тебя?"
+        },
+        {
+          "en": "I'm doing well. I finally finished the big database migration last week.",
+          "ru": "У меня всё хорошо. На прошлой неделе наконец закончил большую миграцию базы."
+        },
+        {
+          "en": "Doing well, thanks! Just got back from a trip to the mountains.",
+          "ru": "Отлично, спасибо! Только вернулся из поездки в горы."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.pretty-good-thanks",
+      "kind": "formula",
+      "form": "Pretty good, thanks",
+      "variants": ["Pretty good, thank you"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker asks how your day is going. It's a normal, okay day. Answer in a relaxed way.",
+          "ru": "Коллега спрашивает, как проходит твой день. День обычный, всё нормально. Ответь непринуждённо.",
+          "answer": "Pretty good, thanks. How about you?"
+        },
+        {
+          "en": "A cashier you see every week asks how you're doing. Give a short, friendly answer.",
+          "ru": "Кассир, которого ты видишь каждую неделю, спрашивает, как дела. Ответь коротко и дружелюбно.",
+          "answer": "Pretty good, thanks! You?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— How's your day going? — ___. Just had a really good lunch.",
+          "answer": "— How's your day going? — Pretty good, thanks. Just had a really good lunch.",
+          "ru": "— Как день? — Неплохо, спасибо. Только что очень вкусно пообедал."
+        },
+        {
+          "text": "Pretty ___, thanks. The release went out on time.",
+          "answer": "Pretty good, thanks. The release went out on time.",
+          "ru": "Неплохо, спасибо. Релиз вышел вовремя."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The stand-up starts, and your team lead asks, 'How's everyone doing?' Answer for yourself and add one small detail.",
+          "ru": "Начинается дейли, и тимлид спрашивает: «How's everyone doing?» Ответь за себя и добавь одну деталь.",
+          "model": "Pretty good, thanks. I'm almost done with the login screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Someone just asked how you're doing. Answer with this phrase and say one good thing that happened today.",
+        "ru": "Тебя только что спросили, как дела. Ответь этой фразой и расскажи об одной хорошей вещи за сегодня."
+      },
+      "examples": [
+        {
+          "en": "— How are things? — Pretty good, thanks. Can't wait for the weekend.",
+          "ru": "— Как оно? — Неплохо, спасибо. Скорее бы выходные."
+        },
+        {
+          "en": "Pretty good, thanks! My tests are finally green.",
+          "ru": "Неплохо, спасибо! Тесты наконец-то зелёные."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.busy-but-good",
+      "kind": "formula",
+      "form": "Busy, but good",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks how work is going. You have tons of tasks this month, but you like what you do. Give a short answer.",
+          "ru": "Друг спрашивает, как работа. В этом месяце куча задач, но работа тебе нравится. Ответь коротко.",
+          "answer": "Busy, but good!"
+        },
+        {
+          "en": "An old classmate asks how life has been. You moved and started a new job. It's a lot, but you're happy.",
+          "ru": "Бывший одноклассник спрашивает, как жизнь. Ты переехал и вышел на новую работу — дел много, но ты доволен.",
+          "answer": "Busy, but good. I just started a new job."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— How's the new job? — ___. I'm learning a lot.",
+          "answer": "— How's the new job? — Busy, but good. I'm learning a lot.",
+          "ru": "— Как новая работа? — Дел много, но всё хорошо. Узнаю много нового."
+        },
+        {
+          "text": "Busy, but ___! We're getting ready for a big release.",
+          "answer": "Busy, but good! We're getting ready for a big release.",
+          "ru": "Загружен, но всё отлично! Готовимся к большому релизу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a break at a meetup, another developer asks, 'So how's work these days?' Your team is launching a new app soon.",
+          "ru": "В перерыве на митапе другой разработчик спрашивает: «So how's work these days?» Твоя команда скоро выпускает новое приложение.",
+          "model": "Busy, but good. We're launching a new app next month."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your week with this phrase and explain what keeps you busy.",
+        "ru": "Опиши свою неделю этой фразой и объясни, чем ты так занят."
+      },
+      "examples": [
+        {
+          "en": "— How have you been? — Busy, but good. Work is crazy, but I like it.",
+          "ru": "— Как ты? — Дел много, но всё хорошо. На работе завал, но мне нравится."
+        },
+        {
+          "en": "It's been busy, but good — three interviews this week!",
+          "ru": "Неделя насыщенная, но хорошая — три собеседования!"
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.how-was-your-weekend",
+      "kind": "formula",
+      "form": "How was your weekend?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "It's Monday morning. A coworker just sat down next to you. Ask what their days off were like.",
+          "ru": "Утро понедельника. Рядом сел коллега. Спроси, как он отдохнул.",
+          "answer": "Morning! How was your weekend?"
+        },
+        {
+          "en": "The Monday stand-up hasn't started yet. Make small talk with the teammate who joined first.",
+          "ru": "Дейли в понедельник ещё не началось. Заведи лёгкий разговор с коллегой, который подключился первым.",
+          "answer": "Hi Tom! How was your weekend?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hey, ___? Did you do anything fun?",
+          "answer": "Hey, how was your weekend? Did you do anything fun?",
+          "ru": "Привет, как выходные? Делал что-нибудь интересное?"
+        },
+        {
+          "text": "How was your ___? I heard you went camping.",
+          "answer": "How was your weekend? I heard you went camping.",
+          "ru": "Как выходные? Слышал, ты ходил в поход."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On Monday you meet a friend for lunch. You know she had a birthday party on Saturday.",
+          "ru": "В понедельник ты обедаешь с подругой. Ты знаешь, что в субботу она праздновала день рождения.",
+          "model": "So how was your weekend? How was the party?"
+        },
+        {
+          "en": "On a Monday call, the recruiter asks if you had a nice weekend. Say it was relaxing, then ask them the same.",
+          "ru": "На созвоне в понедельник рекрутер спрашивает, хорошо ли ты провёл выходные. Скажи, что отдохнул, и спроси о том же.",
+          "model": "Yes, it was really relaxing, thanks. How was your weekend?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask the same thing as an open question, so the person tells you more.",
+            "ru": "Задай тот же вопрос открыто, чтобы человек рассказал подробнее."
+          },
+          "source": "Did you have a good weekend?",
+          "model": "How was your weekend?"
+        }
+      ],
+      "own": {
+        "en": "Imagine it's Monday. Ask a friend about their weekend, then tell them about yours.",
+        "ru": "Представь, что сегодня понедельник. Спроси друга о его выходных и расскажи о своих."
+      },
+      "examples": [
+        {
+          "en": "— How was your weekend? — Really nice. We drove to the lake.",
+          "ru": "— Как выходные? — Отлично. Съездили на озеро."
+        },
+        {
+          "en": "How was your weekend? Did you get some rest?",
+          "ru": "Как выходные? Удалось отдохнуть?"
+        },
+        {
+          "en": "— How was your weekend? — Too short, as always!",
+          "ru": "— Как выходные? — Слишком короткие, как всегда!"
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.any-plans-for-the-weekend",
+      "kind": "formula",
+      "form": "Any plans for the weekend?",
+      "variants": ["Any big plans for the weekend?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "It's Friday afternoon. Ask a coworker what they're going to do on Saturday and Sunday.",
+          "ru": "Пятница, вторая половина дня. Спроси коллегу, что он собирается делать в субботу и воскресенье.",
+          "answer": "Any plans for the weekend?"
+        },
+        {
+          "en": "The Friday team call is almost over. Start some friendly small talk about the next two days off.",
+          "ru": "Пятничный созвон команды почти закончился. Заведи дружескую беседу о двух ближайших выходных днях.",
+          "answer": "Before we go — any plans for the weekend?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Happy Friday! ___",
+          "answer": "Happy Friday! Any plans for the weekend?",
+          "ru": "С пятницей! Есть планы на выходные?"
+        },
+        {
+          "text": "Any plans for the ___? I'm just going to sleep in.",
+          "answer": "Any plans for the weekend? I'm just going to sleep in.",
+          "ru": "Есть планы на выходные? Я вот собираюсь просто отоспаться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're having coffee with your neighbor on Friday evening. Keep the conversation going and ask about the next two days.",
+          "ru": "В пятницу вечером ты пьёшь кофе с соседом. Поддержи разговор и спроси о ближайших двух днях.",
+          "model": "So, any big plans for the weekend?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it short and casual, the way people ask at work on Friday.",
+            "ru": "Скажи коротко и непринуждённо, как спрашивают на работе в пятницу."
+          },
+          "source": "What are you going to do on Saturday and Sunday?",
+          "model": "Any plans for the weekend?"
+        }
+      ],
+      "own": {
+        "en": "Ask a friend about their plans, then say what you're going to do this weekend.",
+        "ru": "Спроси друга о планах, а потом расскажи, что сам собираешься делать в эти выходные."
+      },
+      "examples": [
+        {
+          "en": "— Any plans for the weekend? — Not really. Maybe a movie.",
+          "ru": "— Есть планы на выходные? — Да не особо. Может, сходим в кино."
+        },
+        {
+          "en": "Any big plans for the weekend, or just resting?",
+          "ru": "Какие-то большие планы на выходные или просто отдыхаешь?"
+        },
+        {
+          "en": "— Any plans for the weekend? — I'm finishing my pet project.",
+          "ru": "— Какие планы на выходные? — Доделываю свой пет-проект."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.what-have-you-been-up-to",
+      "kind": "formula",
+      "form": "What have you been up to?",
+      "variants": ["What've you been up to?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You meet a friend you haven't talked to in a couple of months. Ask what's been going on in their life.",
+          "ru": "Ты встречаешь друга, с которым не общался пару месяцев. Спроси, что у него происходило всё это время.",
+          "answer": "Hey! What have you been up to?"
+        },
+        {
+          "en": "A former coworker calls you after a long time. Ask about their life lately.",
+          "ru": "Бывший коллега звонит тебе спустя долгое время. Расспроси, как он жил последнее время.",
+          "answer": "So nice to hear from you! What have you been up to?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Long time no see! What have you ___?",
+          "answer": "Long time no see! What have you been up to?",
+          "ru": "Сто лет не виделись! Чем занимался всё это время?"
+        },
+        {
+          "text": "___ since you left the company?",
+          "answer": "What have you been up to since you left the company?",
+          "ru": "Чем занимаешься с тех пор, как ушёл из компании?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You join a call with a client you last spoke to in the spring. Start with a little small talk before the business part.",
+          "ru": "Ты подключаешься к звонку с клиентом, с которым последний раз говорил весной. Начни с лёгкой беседы, прежде чем перейти к делу.",
+          "model": "Hi Mark, good to see you again! What have you been up to since we last talked?"
+        },
+        {
+          "en": "At a wedding, you see a cousin you haven't seen for a year.",
+          "ru": "На свадьбе ты встречаешь двоюродного брата, которого не видел год.",
+          "model": "Wow, it's been a whole year! What have you been up to?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine an old friend calls. Ask them this question, then tell them what's new in your life.",
+        "ru": "Представь, что звонит старый друг. Задай ему этот вопрос, а потом расскажи, что нового у тебя."
+      },
+      "examples": [
+        {
+          "en": "— What have you been up to? — Mostly work. I'm learning Kotlin Multiplatform.",
+          "ru": "— Чем занимался? — В основном работал. Изучаю Kotlin Multiplatform."
+        },
+        {
+          "en": "What've you been up to lately? I haven't seen you at the gym.",
+          "ru": "Как ты последнее время? Что-то тебя в зале не видно."
+        },
+        {
+          "en": "— What have you been up to? — Not much, just traveling a bit.",
+          "ru": "— Чем занимаешься? — Да ничего особенного, немного путешествую."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.not-much-you",
+      "kind": "formula",
+      "form": "Not much, you?",
+      "variants": ["Not much. How about you?", "Not much. What about you?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend says, 'Hey, what's up?' Nothing special is happening. Answer and return the question.",
+          "ru": "Друг говорит: «Hey, what's up?» Ничего особенного не происходит. Ответь и задай вопрос в ответ.",
+          "answer": "Not much, you?"
+        },
+        {
+          "en": "A coworker passes your desk and asks what's new. Your day is quiet. Reply casually and ask about them.",
+          "ru": "Коллега проходит мимо и спрашивает, что нового. День у тебя спокойный. Ответь по-простому и спроси, как у него.",
+          "answer": "Oh, not much. How about you?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Hey, what's up? — ___",
+          "answer": "— Hey, what's up? — Not much, you?",
+          "ru": "— Привет, как оно? — Да ничего, а ты как?"
+        },
+        {
+          "text": "Not ___, you? How was the trip?",
+          "answer": "Not much, you? How was the trip?",
+          "ru": "Да ничего нового, а у тебя? Как съездил?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Before a meeting starts, a teammate asks, 'So, what's new with you?' Your week has been quiet. Answer and keep the talk going.",
+          "ru": "Перед началом встречи коллега спрашивает: «So, what's new with you?» Неделя у тебя спокойная. Ответь и поддержи разговор.",
+          "model": "Oh, not much. How about you? How was your vacation?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "A friend asks what's new. Answer with this phrase and ask about their week.",
+        "ru": "Друг спрашивает, что нового. Ответь этой фразой и спроси, как прошла его неделя."
+      },
+      "examples": [
+        {
+          "en": "— What's up? — Not much, you? — Just fixing a bug before lunch.",
+          "ru": "— Как оно? — Да ничего, а ты? — Чиню баг до обеда."
+        },
+        {
+          "en": "— Anything new? — Not much. How about you?",
+          "ru": "— Что нового? — Да ничего особенного. А у тебя?"
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.long-time-no-see",
+      "kind": "idiom",
+      "form": "Long time no see",
+      "variants": [],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You run into an old friend at the supermarket. You haven't seen each other for years. Greet them happily.",
+          "ru": "Ты случайно встречаешь старого друга в супермаркете. Вы не виделись несколько лет. Радостно поздоровайся.",
+          "answer": "Hey, long time no see!"
+        },
+        {
+          "en": "A colleague who was on parental leave for a year comes back to the office. Greet them.",
+          "ru": "В офис возвращается коллега, который год был в декрете. Поздоровайся с ним.",
+          "answer": "Long time no see! Welcome back!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Mike! ___! How have you been?",
+          "answer": "Mike! Long time no see! How have you been?",
+          "ru": "Майк! Сто лет не виделись! Как ты?"
+        },
+        {
+          "text": "Long time no ___. You look great!",
+          "answer": "Long time no see. You look great!",
+          "ru": "Давно не виделись. Отлично выглядишь!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You join a video call and see a developer you worked with three years ago at another company.",
+          "ru": "Ты подключаешься к созвону и видишь разработчика, с которым три года назад работал в другой компании.",
+          "model": "Oh wow, Daniel! Long time no see! How are you?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone you haven't seen for a long time. Greet them with this phrase and ask one question.",
+        "ru": "Вспомни человека, которого давно не видел. Поприветствуй его этой фразой и задай один вопрос."
+      },
+      "examples": [
+        {
+          "en": "Long time no see! Are you still at the same company?",
+          "ru": "Сколько лет, сколько зим! Ты всё ещё в той же компании?"
+        },
+        {
+          "en": "Long time no see! How's the new apartment?",
+          "ru": "Сто лет не виделись! Как новая квартира?"
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.good-to-see-you",
+      "kind": "formula",
+      "form": "Good to see you",
+      "variants": ["Great to see you", "Nice to see you"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend arrives at the café where you're waiting. Greet them warmly.",
+          "ru": "Друг приходит в кафе, где ты его ждёшь. Тепло поприветствуй его.",
+          "answer": "Hey! Good to see you!"
+        },
+        {
+          "en": "You're back in the office after two weeks of remote work and meet your team in person. Greet them warmly.",
+          "ru": "Ты вернулся в офис после двух недель удалёнки и встретил команду вживую. Тепло поздоровайся.",
+          "answer": "Hi guys, it's good to see you!"
+        },
+        {
+          "en": "Your second-round interviewer is the same person from the first round. Greet them warmly on the call.",
+          "ru": "На втором этапе тебя собеседует тот же человек, что и на первом. Тепло поздоровайся на созвоне.",
+          "answer": "Hi Emma, good to see you again!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hi Anna! ___ again.",
+          "answer": "Hi Anna! Good to see you again.",
+          "ru": "Привет, Анна! Рад снова тебя видеть."
+        },
+        {
+          "text": "It's so good to ___ you! Come in.",
+          "answer": "It's so good to see you! Come in.",
+          "ru": "Как же я рад тебя видеть! Заходи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your parents visit you in your new city. You meet them at the airport.",
+          "ru": "Родители приезжают к тебе в новый город. Ты встречаешь их в аэропорту.",
+          "model": "Mom, Dad! It's so good to see you! How was the flight?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a person you'd love to meet this month. Say how you'll greet them when you meet.",
+        "ru": "Вспомни человека, с которым очень хочешь увидеться в этом месяце. Скажи, как поприветствуешь его при встрече."
+      },
+      "examples": [
+        {
+          "en": "Good to see you! It's been way too long.",
+          "ru": "Как здорово тебя видеть! Давно не виделись."
+        },
+        {
+          "en": "Great to see you all in person after so many calls.",
+          "ru": "Как приятно наконец увидеть всех вживую после стольких созвонов."
+        },
+        {
+          "en": "— Good to see you, Sam. — You too! Come on in.",
+          "ru": "— Рад тебя видеть, Сэм. — Я тебя тоже! Проходи."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.its-so-nice-out",
+      "kind": "formula",
+      "form": "It's so nice out",
+      "variants": ["It's nice out", "It is so nice out"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You step outside with a coworker for lunch. The sun is shining and it's warm. Comment on the weather.",
+          "ru": "Ты выходишь с коллегой на обед. Светит солнце, тепло. Скажи что-нибудь о погоде.",
+          "answer": "Wow, it's so nice out today!"
+        },
+        {
+          "en": "After a week of rain, the weather is finally beautiful. Mention it to your neighbor.",
+          "ru": "После недели дождей наконец-то прекрасная погода. Скажи об этом соседу.",
+          "answer": "It's so nice out! Finally some sun."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ today. Let's eat lunch outside.",
+          "answer": "It's so nice out today. Let's eat lunch outside.",
+          "ru": "Сегодня на улице так хорошо. Давай пообедаем на свежем воздухе."
+        },
+        {
+          "text": "It's so nice ___! Want to go for a walk after work?",
+          "answer": "It's so nice out! Want to go for a walk after work?",
+          "ru": "На улице такая погода! Пойдём прогуляемся после работы?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a video call, a colleague from another city asks about the weather where you are. It's sunny and warm.",
+          "ru": "На созвоне коллега из другого города спрашивает, какая у тебя погода. Солнечно и тепло.",
+          "model": "It's so nice out here today — sunny and warm."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe a day when the weather was perfect, using this phrase, and say what you did that day.",
+        "ru": "Опиши день с идеальной погодой, используя эту фразу, и скажи, что ты в тот день делал."
+      },
+      "examples": [
+        {
+          "en": "It's so nice out. Too bad we're stuck in meetings all day.",
+          "ru": "На улице так хорошо. Жаль, что мы весь день сидим на встречах."
+        },
+        {
+          "en": "— It's nice out, huh? — Yeah, finally spring!",
+          "ru": "— Хорошая погодка, да? — Ага, наконец-то весна!"
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.i-should-get-going",
+      "kind": "formula",
+      "form": "I should get going",
+      "variants": ["I should probably get going", "I'd better get going"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're chatting with a neighbor, but you need to pick up your son from school. Politely end the conversation.",
+          "ru": "Ты болтаешь с соседом, но тебе нужно забрать сына из школы. Вежливо закончи разговор.",
+          "answer": "Sorry, I should get going. I have to pick up my son."
+        },
+        {
+          "en": "It's late at a friend's party, and you have work tomorrow. Softly let your friends know you're leaving soon.",
+          "ru": "Уже поздно, ты на вечеринке у друга, а завтра на работу. Мягко дай друзьям понять, что скоро уйдёшь.",
+          "answer": "Okay, I should probably get going. Early meeting tomorrow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's almost six. I should ___. See you tomorrow!",
+          "answer": "It's almost six. I should get going. See you tomorrow!",
+          "ru": "Уже почти шесть. Мне пора. До завтра!"
+        },
+        {
+          "text": "This was fun, but ___ — I've got a train to catch.",
+          "answer": "This was fun, but I should get going — I've got a train to catch.",
+          "ru": "Было здорово, но мне пора бежать — у меня поезд."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're talking with a developer after a meetup, and you realize your last bus leaves in ten minutes.",
+          "ru": "Ты разговариваешь с разработчиком после митапа и вдруг понимаешь, что последний автобус уходит через десять минут.",
+          "model": "Oh no, my last bus leaves in ten minutes. I should get going. It was great talking to you!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more softly and politely.",
+            "ru": "Скажи мягче и вежливее."
+          },
+          "source": "I have to go now.",
+          "model": "I should probably get going."
+        }
+      ],
+      "own": {
+        "en": "Imagine you're at a friend's place in the evening. Use this phrase and give a real reason why you need to leave.",
+        "ru": "Представь, что ты вечером в гостях у друга. Скажи эту фразу и назови реальную причину, почему уходишь."
+      },
+      "examples": [
+        {
+          "en": "Well, I should get going. Thanks for the coffee!",
+          "ru": "Ну, мне пора. Спасибо за кофе!"
+        },
+        {
+          "en": "I'd better get going before the traffic gets bad.",
+          "ru": "Поеду-ка я, пока не начались пробки."
+        },
+        {
+          "en": "Sorry, I should get going — I have a call at three.",
+          "ru": "Извини, мне пора: в три у меня созвон."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.talk-to-you-later",
+      "kind": "formula",
+      "form": "Talk to you later",
+      "variants": ["Talk to you soon"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're finishing a quick phone call with a friend. You'll talk again in the evening. Say goodbye.",
+          "ru": "Ты заканчиваешь короткий разговор с другом по телефону. Вечером вы ещё созвонитесь. Попрощайся.",
+          "answer": "Okay, talk to you later!"
+        },
+        {
+          "en": "A teammate helped you on a short call, and you'll update them after lunch. End the call.",
+          "ru": "Коллега помог тебе на коротком созвоне, а после обеда ты расскажешь ему, что получилось. Заверши звонок.",
+          "answer": "Thanks a lot! Talk to you later."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Okay, I'll send you the logs after lunch. ___!",
+          "answer": "Okay, I'll send you the logs after lunch. Talk to you later!",
+          "ru": "Ладно, после обеда скину тебе логи. Созвонимся!"
+        },
+        {
+          "text": "Talk to you ___. Bye!",
+          "answer": "Talk to you later. Bye!",
+          "ru": "Потом поговорим. Пока!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your mom calls while you're in a store. You can't talk right now, but you'll call her when you get home.",
+          "ru": "Мама звонит, пока ты в магазине. Сейчас говорить неудобно, но ты перезвонишь, когда будешь дома.",
+          "model": "Mom, I'm at the store right now. I'll call you when I get home. Talk to you later!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say goodbye in a friendlier way that shows the conversation isn't over for good.",
+            "ru": "Попрощайся дружелюбнее, показав, что разговор ещё продолжится."
+          },
+          "source": "Bye.",
+          "model": "Okay, talk to you later!"
+        }
+      ],
+      "own": {
+        "en": "Think of someone you'll talk to again today or tomorrow. Say goodbye to them with this phrase and mention when you'll talk.",
+        "ru": "Вспомни, с кем ты ещё поговоришь сегодня или завтра. Попрощайся с ним этой фразой и скажи, когда вы поговорите."
+      },
+      "examples": [
+        {
+          "en": "Gotta run. Talk to you later!",
+          "ru": "Всё, бегу. Потом поговорим!"
+        },
+        {
+          "en": "Okay, I'll ping you when the build is ready. Talk to you soon.",
+          "ru": "Хорошо, напишу тебе, когда сборка будет готова. На связи."
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.have-a-good-one",
+      "kind": "formula",
+      "form": "Have a good one",
+      "variants": [],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're leaving a coffee shop. Say a friendly goodbye to the barista.",
+          "ru": "Ты выходишь из кофейни. Дружелюбно попрощайся с бариста.",
+          "answer": "Thanks! Have a good one!"
+        },
+        {
+          "en": "A coworker is leaving the office at the end of the day. Wish them something nice as they go.",
+          "ru": "Коллега уходит из офиса в конце дня. Пожелай ему чего-нибудь хорошего на прощание.",
+          "answer": "See you tomorrow! Have a good one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for your help. ___!",
+          "answer": "Thanks for your help. Have a good one!",
+          "ru": "Спасибо за помощь. Всего хорошего!"
+        },
+        {
+          "text": "Okay, that's all for today's stand-up. Have a good ___, everyone!",
+          "answer": "Okay, that's all for today's stand-up. Have a good one, everyone!",
+          "ru": "Всё, на сегодня дейли закончили. Всем хорошего дня!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A delivery driver brings your package and says, 'Here you go!' Thank them and say goodbye.",
+          "ru": "Курьер приносит посылку и говорит: «Here you go!» Поблагодари его и попрощайся.",
+          "model": "Thank you so much! Have a good one!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a place you go often, like a shop or a gym. Say goodbye to someone there with this phrase.",
+        "ru": "Вспомни место, куда ты часто ходишь, — магазин или спортзал. Попрощайся там с кем-нибудь этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Here's your receipt. — Thanks, have a good one!",
+          "ru": "— Вот ваш чек. — Спасибо, всего доброго!"
+        },
+        {
+          "en": "Okay, I'm logging off. Have a good one, guys!",
+          "ru": "Ладно, я отключаюсь. Всем хорошего вечера!"
+        }
+      ]
+    },
+    {
+      "id": "small-talk-basics.nice-talking-to-you",
+      "kind": "formula",
+      "form": "Nice talking to you",
+      "variants": ["Great talking to you"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "At a party, you had a long, fun chat with someone new. Now they're leaving. Say goodbye nicely.",
+          "ru": "На вечеринке ты долго и интересно болтал с новым знакомым. Теперь он уходит. Тепло попрощайся.",
+          "answer": "It was nice talking to you!"
+        },
+        {
+          "en": "A networking call with a developer from another company is ending. Finish the conversation on a warm note.",
+          "ru": "Заканчивается звонок-знакомство с разработчиком из другой компании. Заверши разговор на тёплой ноте.",
+          "answer": "Thanks, Ben. It was really nice talking to you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It was ___ to you. Good luck with the move!",
+          "answer": "It was nice talking to you. Good luck with the move!",
+          "ru": "Было приятно поболтать. Удачи с переездом!"
+        },
+        {
+          "text": "Great ___ you! Let's grab lunch sometime.",
+          "answer": "Great talking to you! Let's grab lunch sometime.",
+          "ru": "Здорово было поговорить! Давай как-нибудь пообедаем вместе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your interview is over. The interviewer says, 'Thanks, we'll be in touch soon.' Say goodbye politely.",
+          "ru": "Собеседование закончилось. Интервьюер говорит: «Thanks, we'll be in touch soon». Вежливо попрощайся.",
+          "model": "Thank you! It was really nice talking to you. Have a great day!"
+        },
+        {
+          "en": "On a flight, you chatted with the person next to you. The plane has just landed.",
+          "ru": "В самолёте ты разговорился с соседом. Самолёт только что приземлился.",
+          "model": "Well, it was nice talking to you. Enjoy your trip!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of the last interesting person you talked to. Say goodbye to them with this phrase and add a wish.",
+        "ru": "Вспомни последнего интересного собеседника. Попрощайся с ним этой фразой и добавь пожелание."
+      },
+      "examples": [
+        {
+          "en": "It was nice talking to you. Good luck with the interview!",
+          "ru": "Приятно было поговорить. Удачи на собеседовании!"
+        },
+        {
+          "en": "Great talking to you, Sarah. I'll send you the link to the repo.",
+          "ru": "Было здорово пообщаться, Сара. Пришлю тебе ссылку на репозиторий."
+        }
+      ]
+    }
+  ]
+}

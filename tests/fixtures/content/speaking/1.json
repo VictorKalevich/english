@@ -1,0 +1,56 @@
+{
+  "stage": 1,
+  "tasks": [
+    {
+      "id": "s1.monologue.my-day",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My day",
+        "ru": "Мой день"
+      },
+      "prompt": {
+        "en": "Describe your day.",
+        "ru": "Опиши свой день."
+      },
+      "seconds": [
+        180,
+        120,
+        60
+      ],
+      "model": "Usually I start at nine.",
+      "keyPhrases": [
+        "greetings.hi-there"
+      ],
+      "checklist": [
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.control.everyday-topics",
+      "stage": 1,
+      "format": "stage_control",
+      "topic": {
+        "en": "Everyday topics",
+        "ru": "Бытовые темы"
+      },
+      "prompt": {
+        "en": "Talk for two minutes on each topic.",
+        "ru": "Говори по две минуты на каждую тему."
+      },
+      "seconds": [
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "model": "Let me tell you about my weekend.",
+      "keyPhrases": [],
+      "checklist": []
+    }
+  ]
+}

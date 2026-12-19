@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — компоненты v1.0.0
+ * English Coach Design System — компоненты v1.1.0
  * Только var(--ds-*) из tokens.css: здесь нет «сырых» цветов и px.
  * Именование: .ds-<блок>, .ds-<блок>__<элемент>, .ds-<блок>--<модификатор>.
  * Ширина 30rem в @media — граница «телефон / шире»: в условиях @media переменные CSS не работают.
@@ -174,10 +174,19 @@
 .ds-btn--ghost { background: none; color: var(--ds-color-link); }
 .ds-btn--danger { background: none; color: var(--ds-color-danger); border-color: var(--ds-color-separator); }
 .ds-btn--sm { min-height: var(--ds-size-control-sm); padding: 0 var(--ds-space-3); font-size: var(--ds-text-sm); }
+/* Вход через Google: нейтральная кнопка с логотипом по правилам Google Sign-In */
+.ds-btn--google { background: var(--ds-color-surface); color: var(--ds-color-text); border-color: var(--ds-color-separator); }
+.ds-btn--google::before {
+  content: '';
+  flex: none;
+  width: var(--ds-size-icon-sm);
+  height: var(--ds-size-icon-sm);
+  background: url('icons/google.svg') center / contain no-repeat;
+}
 @media (hover: hover) {
   .ds-btn:hover:not(:disabled) { background: var(--ds-color-accent-hover); }
   .ds-btn--secondary:hover:not(:disabled) { background: var(--ds-color-fill-strong); }
-  .ds-btn--ghost:hover:not(:disabled), .ds-btn--danger:hover:not(:disabled) { background: var(--ds-color-fill); }
+  .ds-btn--ghost:hover:not(:disabled), .ds-btn--danger:hover:not(:disabled), .ds-btn--google:hover:not(:disabled) { background: var(--ds-color-fill); }
 }
 .ds-icon-btn {
   display: inline-flex;

@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — токены v1.0.0
+ * English Coach Design System — токены v1.1.0
  * Единственное место, где разрешены «сырые» значения цветов и размеров.
  * Компоненты (components.css) и страницы используют только var(--ds-*).
  * Тема по умолчанию — системная; data-theme="light" | "dark" на <html> задаёт её явно.

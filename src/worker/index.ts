@@ -1,10 +1,26 @@
 import { Hono } from 'hono';
 import pkg from '../../package.json';
+import { createAuth } from './auth.ts';
 import type { AppEnv } from './env.ts';
+import { requireAdmin, requireSession } from './middleware/session.ts';
+import { devRoutes } from './routes/dev.ts';
 
 const app = new Hono<AppEnv>().basePath('/api');
 
 app.get('/health', (c) => c.json({ ok: true, version: pkg.version }));
+
+app.on(['GET', 'POST'], '/auth/*', (c) => createAuth(c.env).handler(c.req.raw));
+
+app.route('/dev', devRoutes);
+
+app.use('/state', requireSession);
+app.use('/events', requireSession);
+app.use('/me/*', requireSession);
+app.use('/me', requireSession);
+app.use('/reports', requireSession);
+app.use('/admin/*', requireSession, requireAdmin);
+
+app.get('/me', (c) => c.json({ user: c.get('user'), isAdmin: c.get('isAdmin') }));
 
 app.notFound((c) => c.json({ error: 'not_found' }, 404));
 

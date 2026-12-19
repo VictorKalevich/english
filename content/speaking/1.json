@@ -2,22 +2,369 @@
   "stage": 1,
   "tasks": [
     {
+      "id": "s1.monologue.my-typical-workday",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My typical workday",
+        "ru": "Мой обычный рабочий день"
+      },
+      "prompt": {
+        "en": "Describe a typical workday: how you start, what you work on, who you talk to and how the day ends. Tell the same story three times, faster each time.",
+        "ru": "Опиши обычный рабочий день: как он начинается, над чем работаешь, с кем общаешься и чем день заканчивается. Расскажи одно и то же три раза, каждый раз быстрее."
+      },
+      "seconds": [
+        180,
+        120,
+        60
+      ],
+      "model": "So, my day usually starts at around nine. First I grab a coffee and check Slack. At ten we have a stand-up, basically fifteen minutes where everyone says what they're working on. Then I work on my tasks. Right now it's mostly a new payments screen in Compose. Actually, a big part of my day is code review, I mean reading other people's pull requests. After lunch I usually have a call or two. Anyway, I try to finish at six and not open my laptop in the evening.",
+      "keyPhrases": [
+        "spoken-linkers.so",
+        "spoken-linkers.basically",
+        "spoken-linkers.actually",
+        "spoken-linkers.i-mean",
+        "spoken-linkers.anyway"
+      ],
+      "checklist": [
+        {
+          "en": "Morning, work, people, evening — all four parts",
+          "ru": "Утро, работа, люди, вечер — все четыре части"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "At least three linkers: so, actually, anyway…",
+          "ru": "Не меньше трёх связок: so, actually, anyway…"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.my-last-weekend",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My last weekend",
+        "ru": "Мои прошлые выходные"
+      },
+      "prompt": {
+        "en": "Tell a friend about your last weekend: what you did, who you saw and how you felt about it.",
+        "ru": "Расскажи другу о прошлых выходных: что ты делал, с кем виделся и как тебе это понравилось."
+      },
+      "seconds": [
+        180,
+        120,
+        60
+      ],
+      "model": "Well, it was a pretty quiet weekend. On Saturday I slept in, and then I met some old friends in the city center. We hadn't seen each other for months, so we talked for hours. By the way, we found a really nice new café near the river. On Sunday I wanted to go hiking, but it was raining all day. In the end I just stayed home and watched a series. To be honest, I feel like I needed that rest.",
+      "keyPhrases": [
+        "spoken-linkers.well",
+        "spoken-linkers.by-the-way",
+        "spoken-linkers.in-the-end",
+        "spoken-linkers.to-be-honest",
+        "opinions-basics.i-feel-like"
+      ],
+      "checklist": [
+        {
+          "en": "Past tense in every sentence about the weekend",
+          "ru": "Прошедшее время во всех фразах о выходных"
+        },
+        {
+          "en": "What, who and how you felt",
+          "ru": "Что, с кем и как тебе было"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.remote-or-office",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Remote work or the office?",
+        "ru": "Удалёнка или офис?"
+      },
+      "prompt": {
+        "en": "Say what you prefer — working from home or from the office — and explain why. Mention at least one downside of your choice.",
+        "ru": "Скажи, что тебе ближе — работа из дома или из офиса, — и объясни почему. Назови хотя бы один минус своего выбора."
+      },
+      "seconds": [
+        180,
+        120,
+        60
+      ],
+      "model": "In my opinion, it depends on the team. For me, a mix works best. I prefer working from home to commuting every day, and the main reason is focus: at home nobody interrupts me. On the other hand, I really miss people sometimes. I think a few days a week in the office is great for meetings and lunch with colleagues. So if you ask me, the ideal is two days in the office and three at home.",
+      "keyPhrases": [
+        "opinions-basics.in-my-opinion",
+        "opinions-basics.it-depends-on",
+        "opinions-basics.i-prefer-to",
+        "opinions-basics.the-main-reason-is",
+        "spoken-linkers.on-the-other-hand"
+      ],
+      "checklist": [
+        {
+          "en": "A clear opinion in the first sentence",
+          "ru": "Ясное мнение в первой фразе"
+        },
+        {
+          "en": "At least one reason and one downside",
+          "ru": "Хотя бы одна причина и один минус"
+        },
+        {
+          "en": "A short conclusion at the end",
+          "ru": "Короткий вывод в конце"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.tell-me-about-yourself",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Tell me about yourself",
+        "ru": "Расскажи о себе"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Can you tell me a little about yourself?\" Answer in about 90 seconds: who you are, your experience, what you work on now and what you're looking for.",
+        "ru": "Интервьюер спрашивает: «Расскажите немного о себе». Ответь примерно за 90 секунд: кто ты, опыт, над чем работаешь сейчас и что ищешь."
+      },
+      "seconds": [
+        90
+      ],
+      "model": "Sure. I'm an Android developer, and I've been building mobile apps for several years. Basically, I've worked on e-commerce and banking apps, and some of them had millions of users. Right now I'm working on a big redesign, and I'm responsible for a set of shared Compose components. I mean, I really enjoy clean UI and good architecture. So now I'm looking for a team where I can grow and work on a product people use every day.",
+      "keyPhrases": [
+        "spoken-linkers.basically",
+        "spoken-linkers.i-mean",
+        "spoken-linkers.so"
+      ],
+      "checklist": [
+        {
+          "en": "Who you are, experience, now, what you're looking for",
+          "ru": "Кто ты, опыт, сейчас, что ищешь"
+        },
+        {
+          "en": "Numbers or results: years, users, scale",
+          "ru": "Цифры и результат: годы, пользователи, масштаб"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.favorite-language",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Your favorite programming language",
+        "ru": "Любимый язык программирования"
+      },
+      "prompt": {
+        "en": "A colleague asks: \"What's your favorite programming language, and why?\" Answer in about 60 seconds.",
+        "ru": "Коллега спрашивает: «Какой твой любимый язык программирования и почему?» Ответь примерно за 60 секунд."
+      },
+      "seconds": [
+        60
+      ],
+      "model": "I'd say Kotlin. To be honest, I started with Java, but the main reason I switched is that Kotlin is much shorter and safer. Null safety alone saves me a lot of bugs. I also like coroutines, I think they make async code really readable. On the other hand, compile times can be slow on big projects. But in general, I'm very happy with it.",
+      "keyPhrases": [
+        "opinions-basics.i-would-say",
+        "spoken-linkers.to-be-honest",
+        "opinions-basics.the-main-reason-is",
+        "spoken-linkers.on-the-other-hand"
+      ],
+      "checklist": [
+        {
+          "en": "A clear answer in the first sentence",
+          "ru": "Ясный ответ в первой фразе"
+        },
+        {
+          "en": "Two reasons and one minus",
+          "ru": "Две причины и один минус"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.explain-unknown-topic",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "A question you can't fully answer",
+        "ru": "Вопрос, на который нет полного ответа"
+      },
+      "prompt": {
+        "en": "An interviewer asks about a library you've never used in production: \"Have you worked with Ktor on the client side?\" Buy a little time, admit what you don't know, and reason about it anyway. About 60 seconds.",
+        "ru": "Интервьюер спрашивает о библиотеке, с которой ты не работал в продакшене: «Вы работали с Ktor на клиенте?» Возьми паузу, честно скажи, чего не знаешь, и всё равно порассуждай. Примерно 60 секунд."
+      },
+      "seconds": [
+        60
+      ],
+      "model": "That's a good question. Let me think for a second. I haven't worked with Ktor on the client, but I've used Retrofit with OkHttp for years. As far as I know, Ktor is also built around coroutines, so I'd expect the main ideas to be similar: a client, request builders, serialization. I'm not sure about the details of its plugins, but I'd start with the official docs and a small prototype.",
+      "keyPhrases": [
+        "asking-to-repeat-and-clarify.thats-a-good-question",
+        "asking-to-repeat-and-clarify.let-me-think-for-a-second",
+        "asking-to-repeat-and-clarify.i-havent-worked-with",
+        "spoken-linkers.as-far-as-i-know",
+        "asking-to-repeat-and-clarify.im-not-sure-but"
+      ],
+      "checklist": [
+        {
+          "en": "Took a pause with a phrase, not silence",
+          "ru": "Взял паузу фразой, а не молчанием"
+        },
+        {
+          "en": "Honestly said what you don't know",
+          "ru": "Честно сказал, чего не знаешь"
+        },
+        {
+          "en": "Connected it to what you do know",
+          "ru": "Связал с тем, что знаешь"
+        },
+        {
+          "en": "Ended with a plan",
+          "ru": "Закончил планом действий"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.clarify-the-task",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Clarify a vague task",
+        "ru": "Уточнить расплывчатую задачу"
+      },
+      "prompt": {
+        "en": "In a technical interview you hear: \"Design an offline mode for our app.\" Don't solve it yet — ask clarifying questions and repeat the task in your own words. About 60 seconds.",
+        "ru": "На техническом собеседовании звучит: «Спроектируйте офлайн-режим для нашего приложения». Пока не решай — задай уточняющие вопросы и перескажи задачу своими словами. Примерно 60 секунд."
+      },
+      "seconds": [
+        60
+      ],
+      "model": "Okay, just to make sure I got it right: users should be able to use the app without a connection, and the data should sync later? What do you mean by offline mode exactly — only reading, or also creating and editing data? Do you mean all screens or just the main ones? And if I understand correctly, conflicts between devices are possible, right?",
+      "keyPhrases": [
+        "asking-to-repeat-and-clarify.just-to-make-sure-i-got-it-right",
+        "asking-to-repeat-and-clarify.what-do-you-mean-by",
+        "asking-to-repeat-and-clarify.do-you-mean",
+        "asking-to-repeat-and-clarify.if-i-understand-correctly"
+      ],
+      "checklist": [
+        {
+          "en": "Repeated the task in your own words",
+          "ru": "Пересказал задачу своими словами"
+        },
+        {
+          "en": "At least three clarifying questions",
+          "ru": "Не меньше трёх уточняющих вопросов"
+        },
+        {
+          "en": "Did not start solving too early",
+          "ru": "Не начал решать раньше времени"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.weekend-small-talk",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Small talk before a meeting",
+        "ru": "Small talk перед встречей"
+      },
+      "prompt": {
+        "en": "A colleague joins the call early and asks: \"Hey, how was your weekend?\" Answer, react to their story about a concert, and ask about their plans. About 60 seconds.",
+        "ru": "Коллега подключился к звонку раньше и спрашивает: «Привет, как выходные?» Ответь, отреагируй на его рассказ о концерте и спроси о его планах. Примерно 60 секунд."
+      },
+      "seconds": [
+        60
+      ],
+      "model": "Hey! Pretty good, thanks. Pretty quiet, actually — I just stayed home and relaxed. How about you? Oh, you went to a concert? No way! That sounds great. Who was playing? Good for you, I haven't been to a concert in ages. Any plans for the next weekend?",
+      "keyPhrases": [
+        "small-talk-basics.pretty-good-thanks",
+        "reactions-and-agreement.no-way",
+        "reactions-and-agreement.that-sounds-great",
+        "reactions-and-agreement.good-for-you",
+        "small-talk-basics.any-plans-for-the-weekend"
+      ],
+      "checklist": [
+        {
+          "en": "Answered and asked back",
+          "ru": "Ответил и спросил в ответ"
+        },
+        {
+          "en": "Reacted with interest",
+          "ru": "Отреагировал с интересом"
+        },
+        {
+          "en": "Sounded relaxed, not like an exam",
+          "ru": "Звучал непринуждённо, а не как на экзамене"
+        }
+      ]
+    },
+    {
       "id": "s1.control.everyday-topics",
       "stage": 1,
       "format": "stage_control",
-      "topic": { "en": "Five everyday topics", "ru": "Пять бытовых тем" },
+      "topic": {
+        "en": "Five everyday topics",
+        "ru": "Пять бытовых тем"
+      },
       "prompt": {
         "en": "Talk for two minutes on each topic: your typical day; your last weekend; your job; your plans for next month; something you like doing in your free time.",
         "ru": "Говори по две минуты на каждую тему: твой обычный день; прошлые выходные; твоя работа; планы на следующий месяц; чем ты любишь заниматься в свободное время."
       },
-      "seconds": [120, 120, 120, 120, 120],
+      "seconds": [
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
       "model": "On a typical day I get up at around seven, grab a coffee and check my messages. I usually start work at nine. The first thing I do is look at the tasks for the day.",
       "keyPhrases": [],
       "checklist": [
-        { "en": "Two minutes on each topic", "ru": "По две минуты на каждую тему" },
-        { "en": "Past, present and future forms without long pauses", "ru": "Прошедшее, настоящее и будущее без долгих пауз" },
-        { "en": "At least three phrases from the course in each answer", "ru": "Не меньше трёх выражений из курса в каждом ответе" },
-        { "en": "Linkers between ideas: actually, so, anyway", "ru": "Связки между мыслями: actually, so, anyway" }
+        {
+          "en": "Two minutes on each topic",
+          "ru": "По две минуты на каждую тему"
+        },
+        {
+          "en": "Past, present and future forms without long pauses",
+          "ru": "Прошедшее, настоящее и будущее без долгих пауз"
+        },
+        {
+          "en": "At least three phrases from the course in each answer",
+          "ru": "Не меньше трёх выражений из курса в каждом ответе"
+        },
+        {
+          "en": "Linkers between ideas: actually, so, anyway",
+          "ru": "Связки между мыслями: actually, so, anyway"
+        }
       ]
     }
   ]

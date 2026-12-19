@@ -5,19 +5,40 @@
       "id": "s2.control.mock-interview",
       "stage": 2,
       "format": "stage_control",
-      "topic": { "en": "Mock interview", "ru": "Пробное собеседование" },
+      "topic": {
+        "en": "Mock interview",
+        "ru": "Пробное собеседование"
+      },
       "prompt": {
         "en": "Answer five interview questions, two minutes each: tell me about yourself; your current project; a hard bug you fixed; a disagreement with a teammate; why you want this job.",
         "ru": "Ответь на пять вопросов собеседования, по две минуты на каждый: расскажи о себе; текущий проект; сложный баг, который ты исправил; несогласие с коллегой; почему ты хочешь эту работу."
       },
-      "seconds": [120, 120, 120, 120, 120],
-      "model": "Sure. I'm an Android developer with seven years of experience, mostly in fintech. Right now I'm working on a banking app with more than ten million users, where I'm responsible for the payments module.",
+      "seconds": [
+        120,
+        120,
+        120,
+        120,
+        120
+      ],
+      "model": "Sure. I'm an Android developer with several years of experience in product companies. Right now I'm working on a large consumer app, where I'm responsible for one of the core modules.",
       "keyPhrases": [],
       "checklist": [
-        { "en": "Clear structure in every answer", "ru": "Понятная структура в каждом ответе" },
-        { "en": "Specific details: numbers and results", "ru": "Конкретика: цифры и результат" },
-        { "en": "No long pauses", "ru": "Без долгих пауз" },
-        { "en": "A clear conclusion at the end", "ru": "Ясный вывод в конце" }
+        {
+          "en": "Clear structure in every answer",
+          "ru": "Понятная структура в каждом ответе"
+        },
+        {
+          "en": "Specific details: numbers and results",
+          "ru": "Конкретика: цифры и результат"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        },
+        {
+          "en": "A clear conclusion at the end",
+          "ru": "Ясный вывод в конце"
+        }
       ]
     }
   ]

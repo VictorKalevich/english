@@ -1,0 +1,1201 @@
+{
+  "id": "opinions-basics",
+  "stage": 1,
+  "order": 40,
+  "title": {
+    "en": "Giving and asking for opinions",
+    "ru": "Мнение: высказать и спросить"
+  },
+  "benefit": {
+    "en": "Say what you think, ask for someone else's view and explain your choice — in a chat or at an interview.",
+    "ru": "Высказать своё мнение, спросить чужое и объяснить свой выбор — в разговоре или на собеседовании."
+  },
+  "items": [
+    {
+      "id": "opinions-basics.i-think",
+      "kind": "pattern",
+      "form": "I think …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks which of two phones to buy. Give your personal view on the better choice.",
+          "ru": "Друг выбирает между двумя телефонами. Скажи, какой вариант, по-твоему, лучше.",
+          "answer": "I think you should get the cheaper one. The camera is almost the same."
+        },
+        {
+          "en": "Your team is choosing a library for network calls. Share your view: Retrofit is the safer option.",
+          "ru": "Команда выбирает библиотеку для сетевых запросов. Выскажи своё мнение: Retrofit — более надёжный вариант.",
+          "answer": "I think Retrofit is the safer option. Everybody on the team already knows it."
+        },
+        {
+          "en": "You and a friend are looking at the forecast. Say what weather you expect on Saturday.",
+          "ru": "Вы с другом смотрите прогноз. Скажи, какая, по-твоему, будет погода в субботу.",
+          "answer": "I think it's going to rain on Saturday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the meeting will be short today. There's only one item on the agenda.",
+          "answer": "I think the meeting will be short today. There's only one item on the agenda.",
+          "ru": "Думаю, сегодня встреча будет короткой: в повестке всего один пункт."
+        },
+        {
+          "text": "— Is this café any good? — Yeah, ___ it's one of the best in town.",
+          "answer": "— Is this café any good? — Yeah, I think it's one of the best in town.",
+          "ru": "— Это кафе хорошее? — Да, по-моему, одно из лучших в городе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview they ask: “Why do you want to work with Kotlin?” Give your honest view in one or two sentences.",
+          "ru": "На собеседовании спрашивают: «Почему вы хотите работать с Kotlin?» Ответь честно, одной-двумя фразами.",
+          "model": "I think Kotlin is just more pleasant to work with. The code is shorter, and null safety saves me from a lot of bugs."
+        },
+        {
+          "en": "Your friend can't choose between two apartments: one is cheap but far away, the other is expensive but close to work. Say which is better and why.",
+          "ru": "Друг выбирает между двумя квартирами: одна дешёвая, но далеко, другая дорогая, но рядом с работой. Скажи, какая лучше и почему.",
+          "model": "I think the one close to work is better. You'll save two hours a day."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound like your personal opinion, not a fact.",
+            "ru": "Подай это как своё мнение, а не как факт."
+          },
+          "source": "Remote work is better for developers.",
+          "model": "I think remote work is better for developers."
+        }
+      ],
+      "own": {
+        "en": "Share one opinion you have about your current project or your city.",
+        "ru": "Выскажи одно своё мнение о текущем проекте или о своём городе."
+      },
+      "examples": [
+        {
+          "en": "I think the new design looks much cleaner.",
+          "ru": "По-моему, новый дизайн выглядит гораздо аккуратнее."
+        },
+        {
+          "en": "I think we should merge this after lunch.",
+          "ru": "Думаю, это лучше смержить после обеда."
+        },
+        {
+          "en": "I think she's right about the budget.",
+          "ru": "Мне кажется, насчёт бюджета она права."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.i-dont-think",
+      "kind": "pattern",
+      "form": "I don't think …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "English usually puts the “not” on think: I don't think it's a good idea — not I think it's not a good idea. The second version isn't wrong, but it sounds harsh and a bit foreign. The same goes for believe: I don't believe she's ready.",
+        "ru": "В английском отрицание обычно ставят к think: I don't think it's a good idea, а не I think it's not a good idea. Второй вариант не ошибка, но звучит резко и не по-английски. Так же с believe: I don't believe she's ready."
+      },
+      "cues": [
+        {
+          "en": "A friend wants to quit his job tomorrow with no plan. Gently tell him it doesn't look smart to you.",
+          "ru": "Друг хочет завтра уволиться, не имея никакого плана. Мягко скажи, что, по-твоему, это неразумно.",
+          "answer": "I don't think it's a good idea to quit without a plan."
+        },
+        {
+          "en": "Your manager asks if the feature will be ready by Friday. You doubt it.",
+          "ru": "Менеджер спрашивает, будет ли фича готова к пятнице. Ты в этом сомневаешься.",
+          "answer": "I don't think it'll be ready by Friday. We still need to test it."
+        },
+        {
+          "en": "A friend asks if the new action movie is worth seeing. You didn't enjoy it.",
+          "ru": "Друг спрашивает, стоит ли идти на новый боевик. Тебе он не понравился.",
+          "answer": "I don't think it's worth it. The story is pretty weak."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we need another library for this. We can do it with what we have.",
+          "answer": "I don't think we need another library for this. We can do it with what we have.",
+          "ru": "Вряд ли нам для этого нужна ещё одна библиотека. Справимся тем, что есть."
+        },
+        {
+          "text": "I ___ he's coming tonight. He looked really tired.",
+          "answer": "I don't think he's coming tonight. He looked really tired.",
+          "ru": "Не думаю, что он сегодня придёт: он выглядел очень уставшим."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, you see that a teammate put all the logic into one huge Activity. Politely say you don't like this approach.",
+          "ru": "На код-ревью ты видишь, что коллега сложил всю логику в одну огромную Activity. Вежливо скажи, что тебе не нравится такой подход.",
+          "model": "I don't think it's a good idea to keep all the logic in the Activity. Maybe we could move it to a ViewModel?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it the way native speakers usually do.",
+            "ru": "Скажи так, как обычно говорят носители."
+          },
+          "source": "I think it's not a good idea.",
+          "model": "I don't think it's a good idea."
+        },
+        {
+          "instruction": {
+            "en": "Move the negative to the right place.",
+            "ru": "Перенеси отрицание туда, где его ставят в английском."
+          },
+          "source": "I think she doesn't like sushi.",
+          "model": "I don't think she likes sushi."
+        }
+      ],
+      "own": {
+        "en": "Name something popular that you personally don't find useful, and say so.",
+        "ru": "Назови что-то популярное, что лично тебе кажется бесполезным, и скажи об этом."
+      },
+      "examples": [
+        {
+          "en": "I don't think it's a good idea to deploy on a Friday evening.",
+          "ru": "Выкатывать релиз в пятницу вечером — так себе идея, по-моему."
+        },
+        {
+          "en": "I don't think she knows about the meeting.",
+          "ru": "Кажется, она не в курсе встречи."
+        },
+        {
+          "en": "Sorry, I don't think we've met. I'm Alex.",
+          "ru": "Простите, кажется, мы не знакомы. Я Алекс."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.i-think-so",
+      "kind": "formula",
+      "form": "I think so",
+      "variants": ["I don't think so"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "To answer a yes/no question with your opinion, say I think so or I don't think so — never I think yes or I think no. It works the same way with hope and guess: I hope so, I guess so.",
+        "ru": "Чтобы ответить на вопрос «да или нет» своим мнением, говорят I think so или I don't think so, но не I think yes / I think no. Так же с hope и guess: I hope so, I guess so."
+      },
+      "cues": [
+        {
+          "en": "A coworker asks: “Is the build working again?” You believe it is, but you're not 100% sure.",
+          "ru": "Коллега спрашивает: «Сборка снова работает?» Ты считаешь, что да, но не уверен на все сто.",
+          "answer": "I think so. It was green ten minutes ago."
+        },
+        {
+          "en": "A friend asks: “Will it be cold tomorrow?” You expect it won't. Give a short answer.",
+          "ru": "Друг спрашивает: «Завтра будет холодно?» Тебе кажется, что нет. Ответь коротко.",
+          "answer": "I don't think so. They said it'll be sunny."
+        },
+        {
+          "en": "Your roommate asks: “Did I lock the door?” You remember hearing the click.",
+          "ru": "Сосед по квартире спрашивает: «Я закрыл дверь?» Ты вроде слышал щелчок замка.",
+          "answer": "Yeah, I think so. I heard it click."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Do we have a meeting at three? — ___. Let me check the calendar.",
+          "answer": "— Do we have a meeting at three? — I think so. Let me check the calendar.",
+          "ru": "— У нас встреча в три? — Вроде да. Сейчас гляну календарь."
+        },
+        {
+          "text": "— Will they hire someone new this year? — I don't ___. The budget is tight.",
+          "answer": "— Will they hire someone new this year? — I don't think so. The budget is tight.",
+          "ru": "— Они наймут кого-нибудь в этом году? — Вряд ли. С бюджетом туго."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “Can this be done without a database?” You believe it can, but you'd need to check one detail.",
+          "ru": "Интервьюер спрашивает: «Можно сделать это без базы данных?» Ты считаешь, что можно, но одну деталь надо проверить.",
+          "model": "I think so. We could keep the data in memory, but I'd need to check how big it gets."
+        },
+        {
+          "en": "A friend asks if the shop on the corner is open on Sundays. You're fairly sure it isn't.",
+          "ru": "Друг спрашивает, работает ли магазин на углу по воскресеньям. Ты почти уверен, что нет.",
+          "model": "I don't think so. Last time I went there on a Sunday, it was closed."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the answer so it sounds natural.",
+            "ru": "Исправь ответ, чтобы он звучал естественно."
+          },
+          "source": "— Is it going to rain? — I think no.",
+          "model": "— Is it going to rain? — I don't think so."
+        }
+      ],
+      "own": {
+        "en": "Someone asks: “Will you speak English well a year from now?” Answer honestly and add one reason.",
+        "ru": "Тебя спрашивают: «Через год ты будешь хорошо говорить по-английски?» Ответь честно и добавь одну причину."
+      },
+      "examples": [
+        {
+          "en": "— Is Anna coming with us? — I think so. She said she'd try.",
+          "ru": "— Анна идёт с нами? — Думаю, да. Сказала, что постарается."
+        },
+        {
+          "en": "— Is this bug serious? — I don't think so. It only happens on old devices.",
+          "ru": "— Баг серьёзный? — Вряд ли. Он вылезает только на старых устройствах."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.in-my-opinion",
+      "kind": "formula",
+      "form": "In my opinion, …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "It's in my opinion — not on my opinion or in my mind. One opinion marker is enough: In my opinion, it's too long — not In my opinion, I think it's too long.",
+        "ru": "Правильно in my opinion — не on my opinion и не in my mind. Одного «по-моему» достаточно: In my opinion, it's too long, а не In my opinion, I think it's too long."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what makes a good code review. Start your answer so it's clear this is your personal view.",
+          "ru": "Интервьюер спрашивает, каким должно быть хорошее код-ревью. Начни ответ так, чтобы было ясно: это твоя точка зрения.",
+          "answer": "In my opinion, a good code review is short, polite and about the code, not the person."
+        },
+        {
+          "en": "Friends are arguing about the best time to visit your city. Give your view in a slightly more formal way.",
+          "ru": "Друзья спорят, когда лучше приезжать в твой город. Выскажи своё мнение чуть официальнее обычного.",
+          "answer": "In my opinion, the best time to visit is early fall."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the first version of the app should be simple.",
+          "answer": "In my opinion, the first version of the app should be simple.",
+          "ru": "По-моему, первая версия приложения должна быть простой."
+        },
+        {
+          "text": "In my ___, this movie is way too long.",
+          "answer": "In my opinion, this movie is way too long.",
+          "ru": "На мой взгляд, этот фильм слишком затянут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a team meeting, everyone wants to add five new features before the release. You believe the old bugs come first. Say so.",
+          "ru": "На встрече команда хочет добавить пять новых фич перед релизом. Ты считаешь, что сначала надо починить старые баги. Скажи об этом.",
+          "model": "In my opinion, we should fix the old bugs first and add new features after the release."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it clear this is just your view.",
+            "ru": "Дай понять, что это только твоё мнение."
+          },
+          "source": "Unit tests are more important than UI tests.",
+          "model": "In my opinion, unit tests are more important than UI tests."
+        }
+      ],
+      "own": {
+        "en": "Give your view on the best way to learn a new programming language.",
+        "ru": "Скажи, как, на твой взгляд, лучше всего учить новый язык программирования."
+      },
+      "examples": [
+        {
+          "en": "In my opinion, Kotlin is easier for beginners than Java.",
+          "ru": "По-моему, новичкам Kotlin даётся легче, чем Java."
+        },
+        {
+          "en": "In my opinion, the second hotel was much better.",
+          "ru": "На мой взгляд, второй отель был гораздо лучше."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.for-me",
+      "kind": "formula",
+      "form": "For me, …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For me, … is the natural way to give a personal view. As for me means “and talking about me” when you move from other people to yourself: They went home. As for me, I stayed. Don't use it to mean “I think”.",
+        "ru": "For me, … — естественный способ сказать о своём взгляде. As for me значит «а что касается меня», когда переходишь от других к себе: They went home. As for me, I stayed. В значении «по-моему» его не используют."
+      },
+      "cues": [
+        {
+          "en": "A friend asks what matters most to you in a job. Answer about yourself.",
+          "ru": "Друг спрашивает, что тебе важнее всего в работе. Ответь про себя.",
+          "answer": "For me, the most important thing is a good team."
+        },
+        {
+          "en": "A colleague says mornings are the best time to code. You work better at night. Share your own experience.",
+          "ru": "Коллега говорит, что лучше всего писать код утром. А ты лучше работаешь ночью. Расскажи, как у тебя.",
+          "answer": "For me, it's the opposite. I write my best code at night."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the hardest part of English is listening.",
+          "answer": "For me, the hardest part of English is listening.",
+          "ru": "Самое трудное в английском лично для меня — понимать на слух."
+        },
+        {
+          "text": "Coffee is fine, but for ___, tea is better in the evening.",
+          "answer": "Coffee is fine, but for me, tea is better in the evening.",
+          "ru": "Кофе — это неплохо, но вечером мне больше подходит чай."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you enjoy most about Android development?” Answer from your own experience.",
+          "ru": "На собеседовании: «Что вам больше всего нравится в Android-разработке?» Ответь, исходя из своего опыта.",
+          "model": "For me, it's seeing my work on a real phone. I like building things that people use every day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe what a perfect weekend looks like in your case.",
+        "ru": "Опиши, какими были бы идеальные выходные в твоём случае."
+      },
+      "examples": [
+        {
+          "en": "For me, remote work is the only option. I live too far from the office.",
+          "ru": "Мне подходит только удалёнка: я живу слишком далеко от офиса."
+        },
+        {
+          "en": "For me, ten minutes a day is enough. Any longer and I get bored.",
+          "ru": "Мне хватает десяти минут в день. Дольше — и становится скучно."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.i-would-say",
+      "kind": "formula",
+      "form": "I'd say …",
+      "variants": ["I would say …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your manager asks how long the task will take. You're not sure, but give a rough estimate.",
+          "ru": "Менеджер спрашивает, сколько займёт задача. Точно ты не знаешь, но назови примерную оценку.",
+          "answer": "I'd say about three days, maybe four."
+        },
+        {
+          "en": "A tourist asks how far the train station is. Give your best guess.",
+          "ru": "Турист спрашивает, далеко ли до вокзала. Прикинь на глаз.",
+          "answer": "I'd say it's about fifteen minutes on foot."
+        },
+        {
+          "en": "An interviewer asks about your strongest skill. Answer softly, without sounding too sure of yourself.",
+          "ru": "Интервьюер спрашивает о твоей самой сильной стороне. Ответь мягко, без самоуверенности.",
+          "answer": "I'd say my strongest skill is debugging. I'm good at finding the real cause of a problem."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— How old is he? — ___ he's about forty.",
+          "answer": "— How old is he? — I'd say he's about forty.",
+          "ru": "— Сколько ему лет? — На вид около сорока."
+        },
+        {
+          "text": "— Is the app fast enough? — I'd ___ it's fine for now, but not for big lists.",
+          "answer": "— Is the app fast enough? — I'd say it's fine for now, but not for big lists.",
+          "ru": "— Приложение достаточно быстрое? — Пока, пожалуй, нормально, но для больших списков — нет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How much of your time goes to code reviews?” You've never tracked it exactly. Give an estimate.",
+          "ru": "На собеседовании: «Сколько времени у вас уходит на код-ревью?» Ты точно не считал. Дай оценку.",
+          "model": "I'd say around twenty percent of my time, a bit more before a release."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer, like an estimate.",
+            "ru": "Скажи мягче, как примерную оценку."
+          },
+          "source": "It takes two weeks.",
+          "model": "I'd say it takes about two weeks."
+        }
+      ],
+      "own": {
+        "en": "Estimate how many hours a week you spend on your phone.",
+        "ru": "Прикинь, сколько часов в неделю ты проводишь в телефоне."
+      },
+      "examples": [
+        {
+          "en": "I'd say the migration will take one sprint, maybe two.",
+          "ru": "Думаю, на миграцию уйдёт спринт, а то и два."
+        },
+        {
+          "en": "— How was the trip? — I'd say it was the best one we've had.",
+          "ru": "— Как съездили? — Пожалуй, это была наша лучшая поездка."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.if-you-ask-me",
+      "kind": "formula",
+      "form": "If you ask me, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Friends are talking about a new phone that costs $1,500. Give your honest, slightly critical view.",
+          "ru": "Друзья обсуждают новый телефон за 1500 долларов. Выскажи честное и немного критичное мнение.",
+          "answer": "If you ask me, it's way too expensive for what it does."
+        },
+        {
+          "en": "Your team is complaining about too many meetings. Share your view, even though nobody asked you directly.",
+          "ru": "Команда жалуется, что встреч слишком много. Выскажи своё мнение, хотя тебя напрямую не спрашивали.",
+          "answer": "If you ask me, half of these meetings could be an email."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the old version of the app was better.",
+          "answer": "If you ask me, the old version of the app was better.",
+          "ru": "Как по мне, старая версия приложения была лучше."
+        },
+        {
+          "text": "If you ___ me, he's not ready to lead the team.",
+          "answer": "If you ask me, he's not ready to lead the team.",
+          "ru": "По-моему, он не готов руководить командой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend says you have to move to a big city to find a good job. You see it differently. Give your view.",
+          "ru": "Друг говорит, что ради хорошей работы надо переезжать в большой город. Ты смотришь на это иначе. Выскажи своё мнение.",
+          "model": "If you ask me, you don't have to move anywhere. With remote work, you can live in a small town and still have a great job."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give your honest view on social media: does it do more good or more harm?",
+        "ru": "Выскажи честное мнение о соцсетях: от них больше пользы или вреда?"
+      },
+      "examples": [
+        {
+          "en": "If you ask me, this restaurant is overrated.",
+          "ru": "Как по мне, этот ресторан переоценён."
+        },
+        {
+          "en": "If you ask me, we're adding too many libraries to this project.",
+          "ru": "По-моему, мы тащим в проект слишком много библиотек."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.i-feel-like",
+      "kind": "pattern",
+      "form": "I feel like …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "I feel like + a full sentence means “I think”, but softer and more personal: I feel like we're rushing this. I feel like + a noun or an -ing word means “I want”: I feel like pizza. I feel like going for a walk.",
+        "ru": "I feel like + целое предложение — мягкое «мне кажется»: I feel like we're rushing this. А I feel like + существительное или -ing — «хочется»: I feel like pizza. I feel like going for a walk."
+      },
+      "cues": [
+        {
+          "en": "The sprint has too many tasks. Share your feeling that the team is taking on too much.",
+          "ru": "В спринте слишком много задач. Поделись ощущением, что команда взяла на себя лишнего.",
+          "answer": "I feel like we're trying to do too much this sprint."
+        },
+        {
+          "en": "You and a friend are watching a long movie. Say softly that it drags on.",
+          "ru": "Вы с другом смотрите длинный фильм. Мягко скажи, что он затянут.",
+          "answer": "I feel like this movie is way too long."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ nobody really reads the documentation.",
+          "answer": "I feel like nobody really reads the documentation.",
+          "ru": "Такое ощущение, что документацию никто толком не читает."
+        },
+        {
+          "text": "I ___ like the city has changed a lot in the last few years.",
+          "answer": "I feel like the city has changed a lot in the last few years.",
+          "ru": "Мне кажется, город сильно изменился за последние несколько лет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a call, a teammate asks how it went. You sense the client wasn't happy, though nobody said it directly.",
+          "ru": "После созвона коллега спрашивает, как всё прошло. У тебя ощущение, что клиент остался недоволен, хотя прямо никто не сказал.",
+          "model": "I feel like the client wasn't very happy. They didn't ask a single question."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer and more personal.",
+            "ru": "Скажи мягче и более лично."
+          },
+          "source": "The app is getting slower.",
+          "model": "I feel like the app is getting slower."
+        }
+      ],
+      "own": {
+        "en": "Share a feeling you have about your English these days: is it getting better?",
+        "ru": "Поделись ощущением: становится ли твой английский лучше?"
+      },
+      "examples": [
+        {
+          "en": "I feel like people work more now that they work from home.",
+          "ru": "Такое чувство, что на удалёнке люди стали работать больше."
+        },
+        {
+          "en": "I feel like I've seen this guy somewhere before.",
+          "ru": "Такое ощущение, что я где-то уже видел этого парня."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.it-seems-to-me-that",
+      "kind": "pattern",
+      "form": "It seems to me that …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your colleague's code works, but it's hard to read. Point it out softly, as your impression.",
+          "ru": "Код коллеги работает, но читать его трудно. Мягко скажи об этом как о своём впечатлении.",
+          "answer": "It seems to me that this function is doing too many things."
+        },
+        {
+          "en": "Prices in your favorite café went up again. Share your impression with a friend.",
+          "ru": "В любимом кафе снова подняли цены. Поделись впечатлением с другом.",
+          "answer": "It seems to me that everything here gets more expensive every month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the problem is on the server, not in the app.",
+          "answer": "It seems to me that the problem is on the server, not in the app.",
+          "ru": "Мне кажется, проблема на сервере, а не в приложении."
+        },
+        {
+          "text": "It ___ to me that she isn't happy at her new job.",
+          "answer": "It seems to me that she isn't happy at her new job.",
+          "ru": "По-моему, ей не очень нравится на новой работе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Users say the app is slow, but only on cheap phones. At the team meeting, share your guess about the cause.",
+          "ru": "Пользователи жалуются, что приложение тормозит, но только на дешёвых телефонах. Поделись на встрече догадкой о причине.",
+          "model": "It seems to me that the images are too big. On cheap phones, they just take too long to load."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share your impression of how people in your city spend their free time.",
+        "ru": "Поделись впечатлением: как люди в твоём городе проводят свободное время?"
+      },
+      "examples": [
+        {
+          "en": "It seems to me that he doesn't really want this job.",
+          "ru": "Мне кажется, ему не особо нужна эта работа."
+        },
+        {
+          "en": "It seems to me that we're solving the wrong problem.",
+          "ru": "По-моему, мы решаем не ту проблему."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.the-way-i-see-it",
+      "kind": "formula",
+      "form": "The way I see it, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team is arguing about writing tests. Explain your position: tests save time in the long run.",
+          "ru": "Команда спорит о тестах. Объясни свою позицию: в долгую тесты экономят время.",
+          "answer": "The way I see it, tests save us time later, even if they slow us down now."
+        },
+        {
+          "en": "A friend asks why you rent instead of buying an apartment. Explain how you look at it.",
+          "ru": "Друг спрашивает, почему ты снимаешь жильё, а не покупаешь. Объясни, как ты на это смотришь.",
+          "answer": "The way I see it, renting gives me freedom. I can move whenever I want."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, a junior developer needs a mentor more than a high salary.",
+          "answer": "The way I see it, a junior developer needs a mentor more than a high salary.",
+          "ru": "Я считаю так: джуну наставник нужнее, чем высокая зарплата."
+        },
+        {
+          "text": "The way I ___ it, we have two options: fix it now or delay the release.",
+          "answer": "The way I see it, we have two options: fix it now or delay the release.",
+          "ru": "Как я понимаю, у нас два варианта: чинить сейчас или переносить релиз."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Should a developer know a bit about design?” Give your position and one reason.",
+          "ru": "На собеседовании: «Должен ли разработчик немного разбираться в дизайне?» Выскажи позицию и одну причину.",
+          "model": "The way I see it, yes. If you understand design, you ask better questions and build better screens."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Explain your position: working in an office or working from home?",
+        "ru": "Объясни свою позицию: работа в офисе или из дома?"
+      },
+      "examples": [
+        {
+          "en": "The way I see it, a bad meeting is worse than no meeting.",
+          "ru": "По мне, плохая встреча хуже, чем никакой."
+        },
+        {
+          "en": "The way I see it, Compose is the future of Android UI.",
+          "ru": "Я считаю, что будущее UI в Android — за Compose."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.i-prefer-to",
+      "kind": "pattern",
+      "form": "I prefer … to …",
+      "variants": ["I prefer … over …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Compare with to or over, not than: I prefer Kotlin to Java, or I prefer Kotlin over Java. With actions, use -ing on both sides: I prefer working from home to working in the office.",
+        "ru": "Сравнивают через to или over, а не than: I prefer Kotlin to Java или I prefer Kotlin over Java. С действиями — -ing в обеих частях: I prefer working from home to working in the office."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks: Kotlin or Java? Name your favorite and compare it with the other one.",
+          "ru": "Интервьюер спрашивает: Kotlin или Java? Назови, что тебе ближе, и сравни со вторым.",
+          "answer": "I prefer Kotlin to Java. It's shorter and safer."
+        },
+        {
+          "en": "A friend asks: the beach or the mountains? Say which one you like more.",
+          "ru": "Друг спрашивает: море или горы? Скажи, что тебе нравится больше.",
+          "answer": "I prefer the mountains to the beach. I get bored lying in the sun."
+        },
+        {
+          "en": "HR asks about your ideal work format. Say that home works better for you than the office.",
+          "ru": "HR спрашивает об идеальном формате работы. Скажи, что дома тебе работается лучше, чем в офисе.",
+          "answer": "I prefer working from home to working in the office."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ tea to coffee, especially in the evening.",
+          "answer": "I prefer tea to coffee, especially in the evening.",
+          "ru": "Чай я люблю больше, чем кофе, особенно вечером."
+        },
+        {
+          "text": "I prefer Compose ___ XML layouts. It's much faster to build screens.",
+          "answer": "I prefer Compose to XML layouts. It's much faster to build screens.",
+          "ru": "Compose мне нравится больше, чем XML-разметка: экраны собираются гораздо быстрее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Do you like working alone or in a team?” Make your choice and give a short reason.",
+          "ru": "На собеседовании: «Вам больше нравится работать одному или в команде?» Сделай выбор и коротко объясни.",
+          "model": "I prefer working in a team to working alone. I learn a lot from code reviews and discussions."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I prefer books than movies.",
+          "model": "I prefer books to movies."
+        }
+      ],
+      "own": {
+        "en": "Compare two things from your life — two cities, two apps or two dishes — and say which one wins.",
+        "ru": "Сравни две вещи из своей жизни — два города, два приложения или два блюда — и скажи, что тебе ближе."
+      },
+      "examples": [
+        {
+          "en": "I prefer small teams to big ones. Decisions are faster.",
+          "ru": "Мне больше нравятся маленькие команды: решения принимаются быстрее."
+        },
+        {
+          "en": "I prefer trains over planes. You see so much more from the window.",
+          "ru": "Я лучше поеду поездом, чем полечу: из окна столько всего видно."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.the-main-reason-is",
+      "kind": "pattern",
+      "form": "The main reason is …",
+      "variants": ["The main reason was …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks why you want to leave your current job. Start with what matters most to you.",
+          "ru": "Интервьюер спрашивает, почему ты хочешь уйти с нынешней работы. Начни с того, что для тебя важнее всего.",
+          "answer": "The main reason is that I want to work on a bigger product."
+        },
+        {
+          "en": "A friend asks why you moved to another city. Explain what pushed you most.",
+          "ru": "Друг спрашивает, почему ты переехал в другой город. Объясни, что повлияло сильнее всего.",
+          "answer": "The main reason was the job. I got a great offer there."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We chose Kotlin for the new app. ___ null safety.",
+          "answer": "We chose Kotlin for the new app. The main reason is null safety.",
+          "ru": "Для нового приложения мы выбрали Kotlin. Главная причина — защита от null."
+        },
+        {
+          "text": "The main ___ is the price. Everything else is fine.",
+          "answer": "The main reason is the price. Everything else is fine.",
+          "ru": "Главная причина — цена. Всё остальное устраивает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you choose Android and not iOS or web?” Give your main reason and maybe one more.",
+          "ru": "На собеседовании: «Почему вы выбрали Android, а не iOS или веб?» Назови самое важное и, может быть, ещё одну причину.",
+          "model": "The main reason is that I've always used Android myself. Also, I really like Kotlin."
+        },
+        {
+          "en": "A friend asks why you practice English every day. Explain.",
+          "ru": "Друг спрашивает, зачем ты каждый день занимаешься английским. Объясни.",
+          "model": "The main reason is interviews. I want to apply to international companies."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say why you chose your profession — start with what matters most.",
+        "ru": "Скажи, почему ты выбрал свою профессию, — начни с самого важного."
+      },
+      "examples": [
+        {
+          "en": "The main reason is time. I just don't have enough of it.",
+          "ru": "Главная причина — время. Мне его просто не хватает."
+        },
+        {
+          "en": "The main reason is simple: the old library isn't supported anymore.",
+          "ru": "Главная причина простая: старую библиотеку больше не поддерживают."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.it-depends-on",
+      "kind": "pattern",
+      "form": "It depends on …",
+      "variants": ["It all depends on …", "It really depends on …", "That depends on …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Depend takes on, never from: It depends on the project. You can also stop after It depends — that's a complete answer — and then explain.",
+        "ru": "После depend всегда on, а не from: It depends on the project. Можно сказать и просто It depends — это законченный ответ, а дальше объяснить."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks: “Should every app use Clean Architecture?” Answer that the size of the app decides.",
+          "ru": "Интервьюер спрашивает: «Нужна ли Clean Architecture в каждом приложении?» Ответь, что всё решает размер приложения.",
+          "answer": "It depends on the size of the app. For a small app, it's too much."
+        },
+        {
+          "en": "A friend asks how long it takes to drive to the airport. Say the traffic decides.",
+          "ru": "Друг спрашивает, сколько ехать до аэропорта. Скажи, что всё решают пробки.",
+          "answer": "It depends on the traffic. Usually about forty minutes."
+        },
+        {
+          "en": "Someone asks if you work on weekends. Say it's different from project to project, and sometimes you do before a release.",
+          "ru": "Тебя спрашивают, работаешь ли ты по выходным. Скажи, что на разных проектах по-разному, а перед релизом иногда работаешь.",
+          "answer": "It depends on the project. Before a release, sometimes I do."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Are you coming to the party? — ___ how I feel after work.",
+          "answer": "— Are you coming to the party? — It depends on how I feel after work.",
+          "ru": "— Придёшь на вечеринку? — Посмотрю, как буду себя чувствовать после работы."
+        },
+        {
+          "text": "— How much is a room? — It depends ___ the season.",
+          "answer": "— How much is a room? — It depends on the season.",
+          "ru": "— Сколько стоит номер? — Зависит от сезона."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Which is better, LiveData or StateFlow?” You don't think there's one right answer. Explain what affects the choice.",
+          "ru": "На собеседовании: «Что лучше — LiveData или StateFlow?» Ты считаешь, что единственно верного ответа нет. Объясни, что влияет на выбор.",
+          "model": "It depends on the project. In new code, I'd use StateFlow, but LiveData is fine in older projects."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "It depends from the situation.",
+          "model": "It depends on the situation."
+        }
+      ],
+      "own": {
+        "en": "Someone asks: “Do you like your job?” Give an honest answer that isn't a simple yes or no.",
+        "ru": "Тебя спрашивают: «Тебе нравится твоя работа?» Ответь честно, но не просто «да» или «нет»."
+      },
+      "examples": [
+        {
+          "en": "— How long does a code review take? — It depends on the size of the pull request.",
+          "ru": "— Сколько длится код-ревью? — Зависит от размера пул-реквеста."
+        },
+        {
+          "en": "— Do you cook at home? — It depends on the day. Mostly on weekends.",
+          "ru": "— Ты готовишь дома? — Когда как. В основном по выходным."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.im-not-sure-about",
+      "kind": "pattern",
+      "form": "I'm not sure about …",
+      "variants": ["I am not sure about …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A teammate suggests rewriting the whole app from scratch. You have doubts about this plan.",
+          "ru": "Коллега предлагает переписать всё приложение с нуля. У тебя есть сомнения насчёт этого плана.",
+          "answer": "I'm not sure about rewriting everything. It could take months."
+        },
+        {
+          "en": "A friend wants to book a cheap hotel with bad reviews. Politely show that you have doubts.",
+          "ru": "Друг хочет забронировать дешёвый отель с плохими отзывами. Вежливо покажи, что сомневаешься.",
+          "answer": "Hmm, I'm not sure about this hotel. The reviews look pretty bad."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The color is nice, but ___ the size. It looks a bit small.",
+          "answer": "The color is nice, but I'm not sure about the size. It looks a bit small.",
+          "ru": "Цвет хороший, а вот с размером сомневаюсь: кажется, маловат."
+        },
+        {
+          "text": "I'm not ___ about this library. It hasn't been updated in two years.",
+          "answer": "I'm not sure about this library. It hasn't been updated in two years.",
+          "ru": "Сомневаюсь я в этой библиотеке: её два года не обновляли."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they describe a project with a lot of overtime. You're interested, but you have doubts. Say it politely.",
+          "ru": "На собеседовании описывают проект с частыми переработками. Тебе интересно, но есть сомнения. Скажи об этом вежливо.",
+          "model": "The project sounds interesting, but I'm not sure about the overtime. How often does it happen?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer: show doubt, not a clear no.",
+            "ru": "Скажи мягче: покажи сомнение, а не твёрдое «нет»."
+          },
+          "source": "I don't like this plan.",
+          "model": "I'm not sure about this plan."
+        }
+      ],
+      "own": {
+        "en": "Name something you have doubts about right now — a plan, a purchase or a decision.",
+        "ru": "Назови то, в чём ты сейчас сомневаешься: план, покупку или решение."
+      },
+      "examples": [
+        {
+          "en": "I'm not sure about the deadline. It feels too tight.",
+          "ru": "Насчёт дедлайна я сомневаюсь: слишком сжатый."
+        },
+        {
+          "en": "I'm not sure about the new manager yet. Let's see how it goes.",
+          "ru": "Насчёт нового менеджера пока не знаю. Посмотрим, как пойдёт."
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.what-do-you-think-about",
+      "kind": "pattern",
+      "form": "What do you think about …?",
+      "variants": ["What do you think of …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Ask What do you think?, not How do you think? With how, the question is about the way something happens: How do you think they built it? About and of both work here.",
+        "ru": "«Как ты думаешь?» по-английски — What do you think?, а не How do you think? С how вопрос значит «каким образом»: How do you think they built it? — Как, по-твоему, они это сделали? About и of здесь равноправны."
+      },
+      "cues": [
+        {
+          "en": "You just showed a friend your new haircut. Ask for their opinion.",
+          "ru": "Ты показал другу новую стрижку. Спроси его мнение.",
+          "answer": "So, what do you think about my new haircut?"
+        },
+        {
+          "en": "You want a teammate's view on moving the project to Compose.",
+          "ru": "Тебе интересно мнение коллеги о переводе проекта на Compose.",
+          "answer": "What do you think about moving the project to Compose?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new office? Do you like it?",
+          "answer": "What do you think about the new office? Do you like it?",
+          "ru": "Как тебе новый офис? Нравится?"
+        },
+        {
+          "text": "What do you ___ of this plan? Be honest.",
+          "answer": "What do you think of this plan? Be honest.",
+          "ru": "Что скажешь об этом плане? Только честно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you can ask a question. Ask the interviewer for their view on remote work in their team.",
+          "ru": "В конце собеседования можно задать вопрос. Спроси интервьюера, как он оценивает удалённую работу в их команде.",
+          "model": "What do you think about remote work on your team? Does it work well for you?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask for the other person's opinion instead.",
+            "ru": "Вместо своего мнения спроси мнение собеседника."
+          },
+          "source": "I like the new design.",
+          "model": "What do you think about the new design?"
+        }
+      ],
+      "own": {
+        "en": "Ask a friend for their opinion on something you're planning this month.",
+        "ru": "Спроси друга, что он скажет о твоих планах на этот месяц."
+      },
+      "examples": [
+        {
+          "en": "What do you think about Kotlin Multiplatform? Is it ready for real projects?",
+          "ru": "Как тебе Kotlin Multiplatform? Он уже годится для настоящих проектов?"
+        },
+        {
+          "en": "What do you think of the book so far?",
+          "ru": "Ну как тебе пока книга?"
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.do-you-think",
+      "kind": "pattern",
+      "form": "Do you think …?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After Do you think, use normal word order, like in a statement: Do you think it'll rain? — not Do you think will it rain? With a question word, it goes like this: Where do you think he is?",
+        "ru": "После Do you think порядок слов обычный, как в утверждении: Do you think it'll rain?, а не Do you think will it rain? С вопросительным словом — так: Where do you think he is? — Как думаешь, где он?"
+      },
+      "cues": [
+        {
+          "en": "You're planning a picnic for tomorrow. Ask a friend if they expect rain.",
+          "ru": "Вы планируете пикник на завтра. Спроси друга, будет ли, по его мнению, дождь.",
+          "answer": "Do you think it'll rain tomorrow?"
+        },
+        {
+          "en": "You found a bug an hour before the release. Ask your lead for their view: should you move the release?",
+          "ru": "За час до релиза ты нашёл баг. Спроси у лида, стоит ли, по его мнению, переносить релиз.",
+          "answer": "Do you think we should delay the release?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I need a jacket, or is it warm outside?",
+          "answer": "Do you think I need a jacket, or is it warm outside?",
+          "ru": "Как думаешь, мне нужна куртка или на улице тепло?"
+        },
+        {
+          "text": "Do you ___ this approach will scale?",
+          "answer": "Do you think this approach will scale?",
+          "ru": "Думаешь, этот подход выдержит рост нагрузки?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're not sure your English is good enough for an interview next month. Ask a friend who works abroad for an honest opinion.",
+          "ru": "Ты не уверен, что твоего английского хватит для собеседования через месяц. Спроси честное мнение у друга, который работает за границей.",
+          "model": "Do you think my English is good enough for the interview? Be honest."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a question about the other person's opinion.",
+            "ru": "Преврати это в вопрос о мнении собеседника."
+          },
+          "source": "It'll be ready by Friday.",
+          "model": "Do you think it'll be ready by Friday?"
+        }
+      ],
+      "own": {
+        "en": "Ask a question about the future of something you care about.",
+        "ru": "Задай вопрос о будущем того, что тебе небезразлично."
+      },
+      "examples": [
+        {
+          "en": "Do you think they'll hire a junior this year?",
+          "ru": "Как думаешь, в этом году возьмут джуна?"
+        },
+        {
+          "en": "Do you think this place is open on Sundays?",
+          "ru": "Как думаешь, тут открыто по воскресеньям?"
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.how-do-you-feel-about",
+      "kind": "pattern",
+      "form": "How do you feel about …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your manager wants to move the daily meeting to 8 a.m. Ask a teammate if they're OK with the idea.",
+          "ru": "Менеджер хочет перенести дейли на 8 утра. Узнай у коллеги, нормально ли ему это.",
+          "answer": "How do you feel about having the daily at eight?"
+        },
+        {
+          "en": "Your friend's company is switching to a four-day week. Ask about their reaction: are they happy or worried?",
+          "ru": "Компания друга переходит на четырёхдневку. Спроси о его реакции: он рад или переживает?",
+          "answer": "How do you feel about the four-day week? Are you happy about it?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ working with a new team? Is it stressful?",
+          "answer": "How do you feel about working with a new team? Is it stressful?",
+          "ru": "Как тебе работать с новой командой? Не напряжно?"
+        },
+        {
+          "text": "How do you ___ about moving to another country?",
+          "answer": "How do you feel about moving to another country?",
+          "ru": "Как ты относишься к переезду в другую страну?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend was offered a team lead role but looks unsure. Ask about their reaction to this big change.",
+          "ru": "Другу предложили стать тимлидом, но он, кажется, сомневается. Расспроси, как он воспринимает такую большую перемену.",
+          "model": "How do you feel about becoming a team lead? It's a big change."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a change in your life this year. Ask a friend for their honest reaction to it.",
+        "ru": "Вспомни перемену в своей жизни за этот год. Спроси друга, как он к ней относится."
+      },
+      "examples": [
+        {
+          "en": "How do you feel about AI tools writing code for us?",
+          "ru": "Как ты относишься к тому, что код за нас пишут AI-инструменты?"
+        },
+        {
+          "en": "So how do you feel about the move? Excited?",
+          "ru": "Ну как тебе переезд? Ждёшь?"
+        }
+      ]
+    },
+    {
+      "id": "opinions-basics.whats-your-take-on",
+      "kind": "formula",
+      "form": "What's your take on …?",
+      "variants": ["What is your take on …?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You're talking to a senior developer. Ask for their view on MVI architecture.",
+          "ru": "Ты разговариваешь с сеньором. Узнай его мнение об архитектуре MVI.",
+          "answer": "What's your take on MVI? Is it worth it for a small app?"
+        },
+        {
+          "en": "A friend has read a lot about a new diet. Ask what they make of it.",
+          "ru": "Друг много читал о новой диете. Спроси, что он о ней скажет.",
+          "answer": "What's your take on this diet? Does it really work?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new version of Android? Any changes you like?",
+          "answer": "What's your take on the new version of Android? Any changes you like?",
+          "ru": "Что скажешь о новой версии Android? Есть изменения, которые нравятся?"
+        },
+        {
+          "text": "What's your ___ on hiring juniors right now?",
+          "answer": "What's your take on hiring juniors right now?",
+          "ru": "Как вы смотрите на то, чтобы сейчас брать джунов?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of the interview, you want to hear the interviewer's view on how code reviews should work. Ask them.",
+          "ru": "В конце собеседования ты хочешь узнать мнение интервьюера о том, как должно проходить код-ревью. Спроси его.",
+          "model": "What's your take on code reviews? How do they work on your team?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a colleague for their view on a tool or technology you've been thinking about.",
+        "ru": "Спроси мнение коллеги об инструменте или технологии, о которой ты давно думаешь."
+      },
+      "examples": [
+        {
+          "en": "— What's your take on dependency injection? — I think it's a must for testing.",
+          "ru": "— Ваше мнение о DI? — Думаю, для тестов без него никак."
+        },
+        {
+          "en": "What's your take on the ending? I didn't really get it.",
+          "ru": "Что скажешь о концовке? Я так и не понял, что там было."
+        }
+      ]
+    }
+  ]
+}

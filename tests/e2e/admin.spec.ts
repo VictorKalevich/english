@@ -1,7 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('сообщение о проблеме доходит до администратора; регистрация переключается', async ({ browser }, info) => {
-  test.skip(info.project.name !== 'chromium', 'сценарий администратора достаточно проверить в одном браузере');
+test('сообщение о проблеме доходит до администратора; регистрация переключается', async ({ browser }) => {
   const learnerContext = await browser.newContext();
   const learner = await learnerContext.newPage();
   await learner.request.post('/api/dev/login', { data: { email: `reporter-${Date.now()}@example.test` } });

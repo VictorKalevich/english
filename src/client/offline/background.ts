@@ -1,3 +1,4 @@
+import { flushReports } from './reports.ts';
 import { flush } from './sync.ts';
 
 /**
@@ -5,11 +6,15 @@ import { flush } from './sync.ts';
  * возврате на экран. `onReturn` — обновить прогресс с других устройств.
  */
 export function startBackgroundSync(onReturn: () => void): void {
-  void flush();
-  window.addEventListener('online', () => void flush());
+  const send = () => {
+    void flush();
+    void flushReports();
+  };
+  send();
+  window.addEventListener('online', send);
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState !== 'visible') return;
-    void flush();
+    send();
     onReturn();
   });
   void requestPersistence();

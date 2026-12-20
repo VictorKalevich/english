@@ -6,6 +6,8 @@ import { requireAdmin, requireSession } from './middleware/session.ts';
 import { devRoutes } from './routes/dev.ts';
 import { eventRoutes } from './routes/events.ts';
 import { meRoutes } from './routes/me.ts';
+import { adminRoutes } from './routes/admin.ts';
+import { reportRoutes } from './routes/reports.ts';
 import { stateRoutes } from './routes/state.ts';
 
 const app = new Hono<AppEnv>().basePath('/api');
@@ -26,6 +28,8 @@ app.use('/admin/*', requireSession, requireAdmin);
 app.route('/state', stateRoutes);
 app.route('/events', eventRoutes);
 app.route('/me', meRoutes);
+app.route('/reports', reportRoutes);
+app.route('/admin', adminRoutes);
 
 app.get('/me', (c) => c.json({ user: c.get('user'), isAdmin: c.get('isAdmin') }));
 

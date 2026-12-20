@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — компоненты v1.4.0
+ * English Coach Design System — компоненты v1.5.0
  * Только var(--ds-*) из tokens.css: здесь нет «сырых» цветов и px.
  * Именование: .ds-<блок>, .ds-<блок>__<элемент>, .ds-<блок>--<модификатор>.
  * Ширина 30rem в @media — граница «телефон / шире»: в условиях @media переменные CSS не работают.
@@ -261,6 +261,19 @@
   font: inherit;
   font-size: var(--ds-text-base);
 }
+.ds-textarea {
+  width: 100%;
+  min-height: calc(var(--ds-size-control) * 2);
+  padding: var(--ds-space-2) var(--ds-space-3);
+  border: var(--ds-size-border) solid var(--ds-color-separator);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-color-surface);
+  color: var(--ds-color-text);
+  font: inherit;
+  font-size: var(--ds-text-base);
+  resize: vertical;
+}
+.ds-textarea:focus-visible { outline: var(--ds-size-focus) solid var(--ds-color-focus); outline-offset: var(--ds-space-0-5); }
 .ds-select:focus-visible { outline: var(--ds-size-focus) solid var(--ds-color-focus); outline-offset: var(--ds-space-0-5); }
 .ds-field { display: grid; gap: var(--ds-space-1); }
 .ds-field__label { font-size: var(--ds-text-sm); font-weight: var(--ds-weight-semibold); }

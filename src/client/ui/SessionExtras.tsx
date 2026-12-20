@@ -1,6 +1,8 @@
 import { useState } from 'preact/hooks';
 import type { ErrorKind } from '../../shared/content/types.ts';
-import { itemTitle, leech, markKnown, reportOtherError, resolveLeech } from '../session/engine.ts';
+import { current, itemTitle, leech, markKnown, reportOtherError, resolveLeech } from '../session/engine.ts';
+import { sendReport, type ReportKind } from '../offline/reports.ts';
+import { showToast } from './Toast.tsx';
 import { manifest } from '../store/data.ts';
 import { RuToggle } from './Exercise.tsx';
 import { Sheet } from './Sheet.tsx';
@@ -14,6 +16,52 @@ const ERROR_KINDS: Array<{ kind: ErrorKind; label: string; hint: string }> = [
   { kind: 'other', label: 'Другое', hint: 'просто отметить' },
 ];
 
+const REPORT_KINDS: Array<{ kind: ReportKind; label: string }> = [
+  { kind: 'unnatural', label: 'Неестественный английский' },
+  { kind: 'translation', label: 'Ошибка в переводе' },
+  { kind: 'unclear', label: 'Непонятное задание' },
+  { kind: 'audio', label: 'Ошибка озвучки' },
+  { kind: 'other', label: 'Другое' },
+];
+
+/** «Сообщить о проблеме» в задании (FR-012): вид проблемы и необязательный комментарий. */
+export function ReportProblem({ subjectId }: { subjectId: string }) {
+  const [open, setOpen] = useState(false);
+  const [kind, setKind] = useState<ReportKind>('unnatural');
+  const [comment, setComment] = useState('');
+  const submit = async () => {
+    setOpen(false);
+    await sendReport({ id: crypto.randomUUID(), subjectId, kind, comment: comment.trim() || undefined });
+    setComment('');
+    showToast('Спасибо! Сообщение сохранено');
+  };
+  return (
+    <>
+      <button class="ds-link-btn" type="button" onClick={() => setOpen(true)}>
+        Сообщить о проблеме
+      </button>
+      {open && (
+        <Sheet title="Что не так с заданием?" onClose={() => setOpen(false)}>
+          <div class="ds-row ds-row--wrap">
+            {REPORT_KINDS.map((option) => (
+              <button class="ds-toggle" type="button" aria-pressed={kind === option.kind} onClick={() => setKind(option.kind)}>
+                {option.label}
+              </button>
+            ))}
+          </div>
+          <label class="ds-field">
+            <span class="ds-field__label">Комментарий (необязательно)</span>
+            <textarea class="ds-textarea" maxLength={500} value={comment} onInput={(e) => setComment((e.target as HTMLTextAreaElement).value)} />
+          </label>
+          <button class="ds-btn ds-btn--block" type="button" onClick={() => void submit()}>
+            Отправить
+          </button>
+        </Sheet>
+      )}
+    </>
+  );
+}
+
 /** Кнопки под оценкой: «Другая ошибка» и «Я это знаю» (FR-011, FR-020). */
 export function AnswerExtras() {
   const [open, setOpen] = useState(false);
@@ -25,6 +73,7 @@ export function AnswerExtras() {
       <button class="ds-link-btn" type="button" onClick={() => void markKnown()}>
         Я это знаю
       </button>
+      {current.value && <ReportProblem subjectId={current.value.task.subjectId} />}
       {open && (
         <Sheet title="Где была ошибка?" onClose={() => setOpen(false)}>
           <p class="ds-text-sm ds-text-muted">Текущее выражение это не затронет — на ошибку придёт отдельное упражнение.</p>

@@ -220,14 +220,14 @@ quickstart.md
 
 ### Обслуживание
 
-- [ ] T077 [P] [US7] Написать `tests/worker/admin.test.ts` и `tests/worker/reports.test.ts`: `POST /api/reports` идемпотентен по problem_report.id, problem_report.comment ≤ 500, список администратора без problem_report.user_id, смена problem_report.status, переключение регистрации, `runway`
-- [ ] T078 [P] [US7] Написать `tests/unit/runway.test.ts`: запас = невведённые выражения открытых этапов ÷ средние новые в день за 14 дней; предупреждение при < 14 днях
-- [ ] T079 [US7] Реализовать `src/shared/plan/runway.ts` и предупреждение на `src/client/screens/Home.tsx` (`ds-card--accent`); пустой запас — «ждём новую партию»
-- [ ] T080 [US7] Реализовать `POST /api/reports` в `src/worker/routes/reports.ts` (problem_report.kind, problem_report.comment, problem_report.status = `open`)
-- [ ] T081 [P] [US7] Добавить в дизайн-систему многострочное поле `ds-textarea` (токены → `design-system/components.css` → `design-system/preview.html` → `design-system/README.md`)
-- [ ] T082 [US7] Добавить кнопку «Сообщить о проблеме» в `src/client/screens/Session.tsx`: лист с видами проблемы и необязательным комментарием, отправка через очередь (работает без сети)
-- [ ] T083 [US7] Реализовать `src/worker/routes/admin.ts` по contracts/api.md: список сообщений без данных автора, смена статуса, `GET/PUT /api/admin/settings` (app_setting.value для `registration_open`), `GET /api/admin/runway`
-- [ ] T084 [US7] Сделать экран `src/client/screens/Admin.tsx`: сообщения о проблемах с переходом к элементу, переключатель регистрации, наименьший запас контента; пункт меню только для администратора
+- [X] T077 [P] [US7] Написать `tests/worker/admin.test.ts` и `tests/worker/reports.test.ts`: `POST /api/reports` идемпотентен по problem_report.id, problem_report.comment ≤ 500, список администратора без problem_report.user_id, смена problem_report.status, переключение регистрации, `runway`
+- [X] T078 [P] [US7] Написать `tests/unit/runway.test.ts`: запас = невведённые выражения открытых этапов ÷ средние новые в день за 14 дней; предупреждение при < 14 днях
+- [X] T079 [US7] Реализовать `src/shared/plan/runway.ts` и предупреждение на `src/client/screens/Home.tsx` (`ds-card--accent`); пустой запас — «ждём новую партию»
+- [X] T080 [US7] Реализовать `POST /api/reports` в `src/worker/routes/reports.ts` (problem_report.kind, problem_report.comment, problem_report.status = `open`)
+- [X] T081 [P] [US7] Добавить в дизайн-систему многострочное поле `ds-textarea` (токены → `design-system/components.css` → `design-system/preview.html` → `design-system/README.md`)
+- [X] T082 [US7] Добавить кнопку «Сообщить о проблеме» в `src/client/screens/Session.tsx`: лист с видами проблемы и необязательным комментарием, отправка через очередь (работает без сети)
+- [X] T083 [US7] Реализовать `src/worker/routes/admin.ts` по contracts/api.md: список сообщений без данных автора, смена статуса, `GET/PUT /api/admin/settings` (app_setting.value для `registration_open`), `GET /api/admin/runway`
+- [X] T084 [US7] Сделать экран `src/client/screens/Admin.tsx`: сообщения о проблемах с переходом к элементу, переключатель регистрации, наименьший запас контента; пункт меню только для администратора
 
 ### Первая партия контента (после ворот «пилот контента проверен»)
 

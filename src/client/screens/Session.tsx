@@ -6,7 +6,7 @@ import { useSessionKeys } from '../session/keyboard.ts';
 import { ExerciseCard } from '../ui/Exercise.tsx';
 import { SpeakingCard } from '../ui/Speaking.tsx';
 import { SyncBadge } from '../ui/SyncBadge.tsx';
-import { AnswerExtras, LeechSheet, TopicLine } from '../ui/SessionExtras.tsx';
+import { AnswerExtras, LeechSheet, ReportProblem, TopicLine } from '../ui/SessionExtras.tsx';
 import { VolumeLine } from '../ui/HomeBlocks.tsx';
 import { todayDone } from '../store/volume.ts';
 import { Summary } from './Summary.tsx';
@@ -111,7 +111,7 @@ export function SessionScreen() {
           onReveal={reveal}
           onRate={(r) => void rate(r)}
           onSkip={() => void skip()}
-          extra={isCheck ? undefined : <AnswerExtras />}
+          extra={isCheck ? <ReportProblem subjectId={c.task.subjectId} /> : <AnswerExtras />}
         />
       )}
       <LeechSheet />

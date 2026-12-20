@@ -8,6 +8,7 @@ import { SyncBadge } from '../ui/SyncBadge.tsx';
 import { Sheet } from '../ui/Sheet.tsx';
 import { StageCard, TodayCard, WeekCard } from '../ui/HomeBlocks.tsx';
 import { NextSessionCard } from '../ui/NextSessionCard.tsx';
+import { RunwayCard } from '../ui/RunwayCard.tsx';
 
 export function Home() {
   const { route } = useLocation();
@@ -37,6 +38,7 @@ export function Home() {
       {manifest.value ? (
         <>
           <NextSessionCard />
+          <RunwayCard />
           <TodayCard />
           <WeekCard />
           <StageCard />
@@ -56,9 +58,16 @@ export function Home() {
         Минимальный день · 10 минут
       </button>
       <div class="ds-row ds-row--between">
-        <button class="ds-link-btn" type="button" onClick={() => route('/settings')}>
-          Настройки
-        </button>
+        <span class="ds-row">
+          <button class="ds-link-btn" type="button" onClick={() => route('/settings')}>
+            Настройки
+          </button>
+          {me.value?.isAdmin && (
+            <button class="ds-link-btn" type="button" onClick={() => route('/admin')}>
+              Администратор
+            </button>
+          )}
+        </span>
         <button
           class="ds-link-btn"
           type="button"

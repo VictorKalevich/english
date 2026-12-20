@@ -1,0 +1,756 @@
+{
+  "id": "phrasal-verbs-talking-and-ideas",
+  "stage": 1,
+  "order": 200,
+  "title": {
+    "en": "Phrasal verbs for talking and ideas",
+    "ru": "Фразовые глаголы: разговор и идеи"
+  },
+  "benefit": {
+    "en": "Share news, bring up a topic, suggest an idea and tell how things turned out — in a chat, at a meeting or in an interview.",
+    "ru": "Делиться новостями, поднимать тему, предлагать идеи и рассказывать, чем всё кончилось, — в беседе, на встрече и на собеседовании."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-talking-and-ideas.find-out",
+      "kind": "phrasal",
+      "form": "find out",
+      "variants": ["found out", "finding out", "finds out"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Find out = learn a fact or get information you didn't have: find out the price, find out what happened. When you look for a thing, like your keys, just say find.",
+        "ru": "Find out — узнать, выяснить факт или информацию: find out the price — узнать цену, find out what happened — выяснить, что случилось. Если ищешь вещь, например ключи, — просто find."
+      },
+      "cues": [
+        {
+          "en": "A friend asks when the concert starts. You don't know, but you'll check the website.",
+          "ru": "Друг спрашивает, во сколько начинается концерт. Ты не знаешь, но посмотришь на сайте.",
+          "answer": "I'm not sure. Let me check the website and find out."
+        },
+        {
+          "en": "You read in the news that your favorite café is closing. Tell a coworker how you know.",
+          "ru": "Ты прочитал в новостях, что твоё любимое кафе закрывается. Скажи коллеге, откуда ты это знаешь.",
+          "answer": "I found out from the news this morning. I can't believe it."
+        },
+        {
+          "en": "A tester says the app crashes on some phones. Say you'll check which phones and why.",
+          "ru": "Тестировщик говорит, что приложение падает на некоторых телефонах. Скажи, что разберёшься, на каких и почему.",
+          "answer": "I'll find out which phones it is and why it happens."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "How did you ___ about this job?",
+          "answer": "How did you find out about this job?",
+          "ru": "Как вы узнали об этой вакансии?"
+        },
+        {
+          "text": "We found ___ that the bug was in the payment library.",
+          "answer": "We found out that the bug was in the payment library.",
+          "ru": "Мы выяснили, что баг был в платёжной библиотеке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: \"How did you hear about our company?\" A friend who works there told you about it.",
+          "ru": "Интервьюер спрашивает: «Как вы узнали о нашей компании?» Тебе рассказал друг, который там работает.",
+          "model": "I found out about you from a friend who works here. He really likes the team."
+        },
+        {
+          "en": "Your friend's birthday party was supposed to be a surprise, but a day before, he already knew everything. Tell what happened.",
+          "ru": "Вечеринка на день рождения друга должна была стать сюрпризом, но за день до праздника он уже всё знал. Расскажи, как так вышло.",
+          "model": "It was supposed to be a surprise, but he found out a day before. His sister told him by accident."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a question with how.",
+            "ru": "Преврати это в вопрос со словом how."
+          },
+          "source": "She found out about the party.",
+          "model": "How did she find out about the party?"
+        }
+      ],
+      "own": {
+        "en": "Tell about some news you learned recently and where you learned it.",
+        "ru": "Расскажи о новости, которую ты недавно узнал, и о том, откуда ты её узнал."
+      },
+      "examples": [
+        {
+          "en": "I just found out that my flight is delayed.",
+          "ru": "Я только что узнал, что мой рейс задерживается."
+        },
+        {
+          "en": "Let's find out what users really want before we build it.",
+          "ru": "Давай сначала выясним, чего на самом деле хотят пользователи, а потом будем делать."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.come-up-with",
+      "kind": "phrasal",
+      "form": "come up with",
+      "variants": ["came up with", "coming up with", "comes up with"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Come up with = think of an idea, a plan, a name or an answer: come up with a solution. All three words stay together, and the idea goes after them.",
+        "ru": "Come up with — придумать идею, план, название или ответ: come up with a solution — найти решение. Все три слова всегда вместе, а то, что придумали, идёт после них."
+      },
+      "cues": [
+        {
+          "en": "Your team needs a name for the new app. A coworker asks if you have any ideas. You thought of one last night.",
+          "ru": "Команде нужно название для нового приложения. Коллега спрашивает, есть ли у тебя идеи. Вчера вечером одна пришла в голову.",
+          "answer": "I came up with a name last night. What do you think of Pocket Coach?"
+        },
+        {
+          "en": "An interviewer asks what you did when the app was too slow. Caching the images was your idea.",
+          "ru": "Интервьюер спрашивает, что ты сделал, когда приложение тормозило. Кешировать картинки предложил ты.",
+          "answer": "I came up with the idea of caching the images, and the app got twice as fast."
+        },
+        {
+          "en": "Your friend wants a fun plan for Saturday but has no ideas. Promise to think of something.",
+          "ru": "Другу нужен интересный план на субботу, но у него нет идей. Пообещай что-нибудь сочинить.",
+          "answer": "Leave it to me. I'll come up with something fun."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need to ___ a better plan.",
+          "answer": "We need to come up with a better plan.",
+          "ru": "Нам нужно придумать план получше."
+        },
+        {
+          "text": "Who came up ___ this crazy idea?",
+          "answer": "Who came up with this crazy idea?",
+          "ru": "Кто придумал эту безумную идею?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Tell me about a time you solved a problem in a creative way.\" Users kept forgetting passwords, and you suggested login by email link.",
+          "ru": "На собеседовании: «Расскажите, как вы решили проблему нестандартно». Пользователи постоянно забывали пароли, и ты предложил вход по ссылке из письма.",
+          "model": "Users kept forgetting their passwords, so I came up with login by email link. Support tickets dropped by half."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask who did it.",
+            "ru": "Спроси, кто это сделал."
+          },
+          "source": "She came up with the idea.",
+          "model": "Who came up with the idea?"
+        }
+      ],
+      "own": {
+        "en": "Tell about a good idea you had recently, at work or at home.",
+        "ru": "Расскажи о хорошей идее, которая недавно пришла тебе в голову на работе или дома."
+      },
+      "examples": [
+        {
+          "en": "She always comes up with great names for things.",
+          "ru": "Она всегда придумывает отличные названия."
+        },
+        {
+          "en": "We came up with a simple fix in ten minutes.",
+          "ru": "Мы за десять минут придумали простое исправление."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.come-up",
+      "kind": "phrasal",
+      "form": "come up",
+      "variants": ["came up", "coming up", "comes up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Come up = happen or appear when you don't expect it: Sorry, something came up. It also means 'be mentioned': Your name came up at the meeting. Don't confuse it with come up with = think of an idea.",
+        "ru": "Come up — внезапно возникнуть: Sorry, something came up — «Извини, кое-что случилось». Ещё — «всплыть в разговоре»: Your name came up at the meeting. Не путай с come up with — «придумать»."
+      },
+      "cues": [
+        {
+          "en": "You have to cancel dinner with a friend because of an urgent family matter. Don't give details.",
+          "ru": "Тебе нужно отменить ужин с другом из-за срочного семейного дела. Не вдавайся в подробности.",
+          "answer": "I'm so sorry, something came up. Can we do dinner next week?"
+        },
+        {
+          "en": "A coworker asks if anyone talked about the new office at the meeting. Yes, near the end.",
+          "ru": "Коллега спрашивает, говорили ли на встрече про новый офис. Да, ближе к концу.",
+          "answer": "Yeah, it came up at the end of the meeting."
+        },
+        {
+          "en": "Your manager asks why the task took longer. A few problems nobody expected appeared during testing.",
+          "ru": "Менеджер спрашивает, почему задача заняла больше времени. При тестировании появилось несколько проблем, которых никто не ждал.",
+          "answer": "A few problems came up during testing, so it took two more days."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, I can't make it tonight. Something ___.",
+          "answer": "Sorry, I can't make it tonight. Something came up.",
+          "ru": "Извини, сегодня не получится. Кое-что случилось."
+        },
+        {
+          "text": "This question comes ___ in almost every Android interview.",
+          "answer": "This question comes up in almost every Android interview.",
+          "ru": "Этот вопрос всплывает почти на каждом собеседовании по Android."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks if there were any problems during the release. There was one small issue with push notifications, and you fixed it fast.",
+          "ru": "Менеджер спрашивает, были ли проблемы во время релиза. Была одна мелкая — с пуш-уведомлениями, и вы быстро её исправили.",
+          "model": "Just one small issue came up with push notifications, but we fixed it in an hour."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time your plans changed because something unexpected happened.",
+        "ru": "Расскажи, как твои планы изменились из-за чего-то неожиданного."
+      },
+      "examples": [
+        {
+          "en": "If anything comes up, just call me.",
+          "ru": "Если что-то случится, просто позвони."
+        },
+        {
+          "en": "Your name came up when we talked about the new team lead.",
+          "ru": "Когда мы говорили о новом тимлиде, всплыло твоё имя."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.bring-up",
+      "kind": "phrasal",
+      "form": "bring … up",
+      "variants": ["brought … up", "bringing … up", "brings … up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Bring up = start talking about a topic: bring up a problem at the meeting. With it, the small word goes in the middle: Don't bring it up. Bring up a child means 'raise a child' — a different meaning.",
+        "ru": "Bring up — поднять тему, заговорить о чём-то: bring up a problem at the meeting. С it — в середине: Don't bring it up — «Не поднимай эту тему». Bring up a child — «вырастить ребёнка», это другое значение."
+      },
+      "cues": [
+        {
+          "en": "You want to talk to your manager about a raise, but you don't know when. Ask a friend for advice.",
+          "ru": "Ты хочешь поговорить с менеджером о повышении зарплаты, но не знаешь когда. Спроси совета у друга.",
+          "answer": "When is a good time to bring up a raise with my manager?"
+        },
+        {
+          "en": "Your friend's divorce is a painful topic. Warn another friend before dinner.",
+          "ru": "Развод друга — болезненная тема. Предупреди другую подругу перед ужином.",
+          "answer": "Please don't bring up his divorce tonight. He's still upset."
+        },
+        {
+          "en": "Code reviews on your team take too long. Say you'll talk about it at the retro.",
+          "ru": "Код-ревью в вашей команде идут слишком долго. Скажи, что заговоришь об этом на ретро.",
+          "answer": "I'll bring it up at the retro on Friday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I didn't want to ___ money at dinner.",
+          "answer": "I didn't want to bring up money at dinner.",
+          "ru": "Мне не хотелось заводить разговор о деньгах за ужином."
+        },
+        {
+          "text": "Thanks for bringing that ___. It's an important point.",
+          "answer": "Thanks for bringing that up. It's an important point.",
+          "ru": "Спасибо, что подняли этот вопрос. Это важный момент."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"How do you deal with problems in a team?\" Say you talk about them early and openly.",
+          "ru": "На собеседовании: «Как вы решаете проблемы в команде?» Скажи, что говоришь о них рано и открыто.",
+          "model": "I try to bring up problems early, at the stand-up or in a one-on-one, before they get bigger."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a topic you avoid at family dinners, and say why.",
+        "ru": "Назови тему, которую ты не поднимаешь за семейным ужином, и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "He brought up a great point about testing.",
+          "ru": "Он высказал дельную мысль про тестирование."
+        },
+        {
+          "en": "Every time I bring it up, she changes the subject.",
+          "ru": "Каждый раз, когда я завожу об этом разговор, она меняет тему."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.point-out",
+      "kind": "phrasal",
+      "form": "point out",
+      "variants": ["pointed out", "pointing out", "points out"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Point out = tell someone a fact they didn't notice: point out a mistake, point out that the meeting is at three. Usually a noun or that comes right after it.",
+        "ru": "Point out — обратить чьё-то внимание на факт: point out a mistake — указать на ошибку, point out that… — заметить, что… Обычно сразу после него идёт существительное или that."
+      },
+      "cues": [
+        {
+          "en": "In a code review, a teammate noticed a memory leak in your code. Thank them at the stand-up.",
+          "ru": "На код-ревью коллега заметил утечку памяти в твоём коде. Поблагодари его на стендапе.",
+          "answer": "Thanks to Kate for pointing out the memory leak in my code."
+        },
+        {
+          "en": "Your friend wants to buy a cheap flight. Make sure they notice it has two long stops.",
+          "ru": "Друг хочет купить дешёвый билет. Обрати его внимание, что там две долгие пересадки.",
+          "answer": "I just want to point out that it has two long layovers."
+        },
+        {
+          "en": "Your manager likes your plan, but you see one risk. Mention it politely.",
+          "ru": "Менеджеру нравится твой план, но ты видишь один риск. Вежливо скажи о нём.",
+          "answer": "I like the plan, but I should point out one risk: the API isn't ready yet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My manager ___ that I talk too fast in meetings.",
+          "answer": "My manager pointed out that I talk too fast in meetings.",
+          "ru": "Менеджер заметил, что я слишком быстро говорю на встречах."
+        },
+        {
+          "text": "Thanks for pointing ___ the typo.",
+          "answer": "Thanks for pointing out the typo.",
+          "ru": "Спасибо, что заметил опечатку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"How do you give feedback in code reviews?\" Say you mention problems kindly and also say what's good.",
+          "ru": "На собеседовании: «Как вы даёте обратную связь на код-ревью?» Скажи, что деликатно говоришь о проблемах и отмечаешь хорошее.",
+          "model": "I point out problems kindly, I explain why, and I always mention what's good in the code too."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time someone showed you a mistake you didn't see.",
+        "ru": "Расскажи, как кто-то показал тебе ошибку, которую ты сам не замечал."
+      },
+      "examples": [
+        {
+          "en": "She pointed out that we had forgotten about tablets.",
+          "ru": "Она заметила, что мы забыли про планшеты."
+        },
+        {
+          "en": "As my friend pointed out, the hotel is pretty far from the beach.",
+          "ru": "Как заметил мой друг, отель довольно далеко от пляжа."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.turn-out",
+      "kind": "phrasal",
+      "form": "turn out",
+      "variants": ["turned out", "turns out", "turning out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Turn out = end in a certain way, or be true in the end, often as a surprise: It turned out (that) the bug was on the server. Turn out to be + noun: He turned out to be great. In fast speech people often start with Turns out…",
+        "ru": "Turn out — оказаться, выясниться (часто неожиданно): It turned out (that) the bug was on the server — «Оказалось, что баг был на сервере». Turn out to be: He turned out to be great. В быстрой речи часто просто Turns out…"
+      },
+      "cues": [
+        {
+          "en": "You thought the app crashed because of your code, but the problem was on the server. Tell your team.",
+          "ru": "Ты думал, что приложение падает из-за твоего кода, а дело было в сервере. Расскажи команде.",
+          "answer": "It turned out the problem was on the server, not in the app."
+        },
+        {
+          "en": "You didn't want to go to the office party, but you had a great time. Tell a friend.",
+          "ru": "Тебе не хотелось идти на корпоратив, но ты отлично провёл время. Расскажи другу.",
+          "answer": "I didn't want to go, but it turned out to be really fun."
+        },
+        {
+          "en": "A friend asks about the cake you baked for the first time.",
+          "ru": "Друг спрашивает про торт, который ты испёк впервые.",
+          "answer": "It turned out great! Everyone wanted the recipe."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new guy ___ to be a really good developer.",
+          "answer": "The new guy turned out to be a really good developer.",
+          "ru": "Новенький оказался очень хорошим разработчиком."
+        },
+        {
+          "text": "We'll see how it turns ___.",
+          "answer": "We'll see how it turns out.",
+          "ru": "Посмотрим, что из этого выйдет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Tell me about a decision you made with too little information.\" You had one day to choose a library, and it was a good choice.",
+          "ru": "На собеседовании: «Расскажите о решении, которое пришлось принимать почти без информации». У тебя был день на выбор библиотеки, и выбор был удачным.",
+          "model": "We had one day to choose a library. It turned out to be a good choice: we still use it two years later."
+        },
+        {
+          "en": "You were sure you'd lost your wallet, but it was in your other jacket all along. Tell your friend.",
+          "ru": "Ты был уверен, что потерял кошелёк, а он всё это время лежал в другой куртке. Расскажи другу.",
+          "model": "I was sure I'd lost it, but it turns out it was in my other jacket the whole time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something that went better or worse than you expected.",
+        "ru": "Расскажи о чём-то, что прошло лучше или хуже, чем ты ожидал."
+      },
+      "examples": [
+        {
+          "en": "Turns out the meeting was canceled. Nobody told me.",
+          "ru": "Оказывается, встречу отменили. Мне никто не сказал."
+        },
+        {
+          "en": "The weather turned out nice, so we ate outside.",
+          "ru": "Погода в итоге выдалась хорошая, и мы поели на улице."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.end-up",
+      "kind": "phrasal",
+      "form": "end up",
+      "variants": ["ended up", "ending up", "ends up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "End up = be in a place or situation at the end, often without planning it: We ended up staying home. After end up, use an -ing verb or a place: end up working late, end up in Boston.",
+        "ru": "End up — в итоге оказаться где-то или сделать что-то, часто не по плану: We ended up staying home — «В итоге мы остались дома». После end up — глагол на -ing или место: end up working late, end up in Boston."
+      },
+      "cues": [
+        {
+          "en": "You planned to leave work at six, but you were still there at nine. Tell your family why you're so late.",
+          "ru": "Ты собирался уйти с работы в шесть, а в девять всё ещё был там. Объясни дома, почему так поздно.",
+          "answer": "I ended up working until nine. Sorry!"
+        },
+        {
+          "en": "You went to the store for milk and came back with a full bag. Explain.",
+          "ru": "Ты пошёл в магазин за молоком, а вернулся с полным пакетом. Объясни.",
+          "answer": "I went for milk and ended up buying half the store."
+        },
+        {
+          "en": "A friend asks how you became a developer. You studied economics, but life went a different way.",
+          "ru": "Друг спрашивает, как ты стал разработчиком. Ты учился на экономиста, но жизнь повернулась иначе.",
+          "answer": "I studied economics, but I ended up in mobile development."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We got lost and ___ in a tiny village.",
+          "answer": "We got lost and ended up in a tiny village.",
+          "ru": "Мы заблудились и в итоге оказались в крошечной деревне."
+        },
+        {
+          "text": "If you don't test it, you'll end ___ fixing bugs all weekend.",
+          "answer": "If you don't test it, you'll end up fixing bugs all weekend.",
+          "ru": "Если не протестируешь, придётся все выходные чинить баги."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Why did you choose Android?\" You wanted to do web, but your first job was on an Android team, and you loved it.",
+          "ru": "На собеседовании: «Почему вы выбрали Android?» Ты хотел заниматься вебом, но первая работа оказалась в Android-команде, и тебе понравилось.",
+          "model": "I actually wanted to do web, but I ended up on an Android team at my first job, and I loved it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a day or a trip that didn't go as planned. Where were you at the end?",
+        "ru": "Расскажи о дне или поездке, которые пошли не по плану. Где ты оказался в конце?"
+      },
+      "examples": [
+        {
+          "en": "We wanted to go to the beach, but we ended up at the mall.",
+          "ru": "Мы хотели на пляж, а в итоге оказались в торговом центре."
+        },
+        {
+          "en": "The quick fix ended up taking three days.",
+          "ru": "Быстрый фикс в итоге занял три дня."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.hold-on",
+      "kind": "phrasal",
+      "form": "hold on",
+      "variants": ["holding on", "held on"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Hold on = wait a moment. People say it on the phone, on calls, or to stop someone who is talking: Hold on a sec. It sounds more relaxed than wait a moment.",
+        "ru": "Hold on — подожди секунду. Так говорят по телефону, на созвоне или чтобы остановить собеседника: Hold on a sec. Звучит проще, чем wait a moment."
+      },
+      "cues": [
+        {
+          "en": "You're on the phone, and someone rings the doorbell. Ask the caller to give you a moment.",
+          "ru": "Ты говоришь по телефону, и тут звонят в дверь. Попроси собеседника дать тебе минутку.",
+          "answer": "Hold on a second, someone's at the door."
+        },
+        {
+          "en": "A coworker is explaining something too fast, and you're lost. Stop them politely.",
+          "ru": "Коллега объясняет слишком быстро, и ты запутался. Вежливо останови его.",
+          "answer": "Hold on, can you go back a step? I'm lost."
+        },
+        {
+          "en": "Your friend is about to pay the bill, but you see a mistake on it. Stop them.",
+          "ru": "Друг собирается оплатить счёт, но ты замечаешь в нём ошибку. Останови его.",
+          "answer": "Hold on! They charged us for three pizzas, not two."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a sec, let me find the link.",
+          "answer": "Hold on a sec, let me find the link.",
+          "ru": "Секунду, сейчас найду ссылку."
+        },
+        {
+          "text": "Can you hold ___? I'll check with my manager.",
+          "answer": "Can you hold on? I'll check with my manager.",
+          "ru": "Можете подождать? Я уточню у менеджера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're sharing your screen at a meeting, but the wrong window is showing. Ask everyone to wait.",
+          "ru": "Ты показываешь экран на встрече, но открыто не то окно. Попроси всех подождать.",
+          "model": "Oh, hold on, wrong window. Give me a second."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more casual way.",
+            "ru": "Скажи проще, по-разговорному."
+          },
+          "source": "Please wait a moment.",
+          "model": "Hold on a sec."
+        }
+      ],
+      "own": {
+        "en": "Tell about a time you had to ask someone to wait, and why.",
+        "ru": "Расскажи о ситуации, когда тебе пришлось попросить кого-то подождать, и почему."
+      },
+      "examples": [
+        {
+          "en": "Hold on, I think I know what the problem is.",
+          "ru": "Погоди, кажется, я понял, в чём проблема."
+        },
+        {
+          "en": "Hold on, let me write that down.",
+          "ru": "Подожди, дай запишу."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.carry-on",
+      "kind": "phrasal",
+      "form": "carry on",
+      "variants": ["carried on", "carrying on", "carries on"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Carry on = continue: carry on working, carry on with the meeting. Sorry, carry on! is a polite way to let someone continue after you interrupted.",
+        "ru": "Carry on — продолжать: carry on working, carry on with the meeting. Sorry, carry on! — вежливое «Извините, продолжайте», когда ты кого-то перебил."
+      },
+      "cues": [
+        {
+          "en": "You interrupted a colleague's presentation with a question, and they answered it. Let them continue.",
+          "ru": "Ты перебил презентацию коллеги вопросом, и он ответил. Дай ему продолжить.",
+          "answer": "Thanks, that's clear. Sorry, carry on."
+        },
+        {
+          "en": "You walk into a meeting late, and everyone stops talking. Ask them not to stop because of you.",
+          "ru": "Ты опоздал на встречу, и при твоём появлении все замолчали. Попроси не останавливаться из-за тебя.",
+          "answer": "Sorry I'm late. Please carry on."
+        },
+        {
+          "en": "A friend asks what you did when it started raining during your bike ride. You just kept riding.",
+          "ru": "Друг спрашивает, что вы сделали, когда во время велопрогулки пошёл дождь. Вы просто ехали дальше.",
+          "answer": "We just carried on. We were already wet anyway."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's take a short break and ___ in ten minutes.",
+          "answer": "Let's take a short break and carry on in ten minutes.",
+          "ru": "Давайте сделаем короткий перерыв и продолжим через десять минут."
+        },
+        {
+          "text": "He just carried ___ talking, like nothing happened.",
+          "answer": "He just carried on talking, like nothing happened.",
+          "ru": "А он просто продолжил говорить, как будто ничего не случилось."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're explaining your app's architecture in an interview. The interviewer asks a quick question, and you answer it. Now return to your explanation.",
+          "ru": "Ты рассказываешь об архитектуре приложения на собеседовании. Интервьюер задаёт короткий вопрос, ты отвечаешь. Теперь вернись к рассказу.",
+          "model": "So that's how we cache the data. Let me carry on with the network layer."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something hard you didn't stop doing, even when you wanted to.",
+        "ru": "Расскажи о чём-то трудном, что ты не бросил, хотя хотелось."
+      },
+      "examples": [
+        {
+          "en": "If we carry on like this, we'll miss the deadline.",
+          "ru": "Если так пойдёт и дальше, мы сорвём срок."
+        },
+        {
+          "en": "The power went out, but the band carried on playing.",
+          "ru": "Свет погас, но группа продолжала играть."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.come-across",
+      "kind": "phrasal",
+      "form": "come across",
+      "variants": ["came across", "coming across", "comes across"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Come across = find or see something by chance, without looking for it: I came across an old photo. Come across as is about the impression someone makes: He comes across as shy.",
+        "ru": "Come across — случайно наткнуться на что-то: I came across an old photo — «Я наткнулся на старую фотографию». Come across as — о впечатлении: He comes across as shy — «Он кажется застенчивым»."
+      },
+      "cues": [
+        {
+          "en": "While cleaning your closet, you found your old school notebook. Tell a friend.",
+          "ru": "Разбирая шкаф, ты нашёл свою старую школьную тетрадь. Расскажи другу.",
+          "answer": "I came across my old school notebook while I was cleaning the closet."
+        },
+        {
+          "en": "You saw a great article about Kotlin coroutines by accident. Share it with your team.",
+          "ru": "Тебе случайно попалась отличная статья про корутины в Kotlin. Поделись с командой.",
+          "answer": "I came across a great article about Kotlin coroutines. I'll drop the link in the chat."
+        },
+        {
+          "en": "A teammate asks if you've ever seen a bug like this before. You've seen one only once.",
+          "ru": "Коллега спрашивает, видел ли ты раньше такой баг. Тебе такой попадался только однажды.",
+          "answer": "I've come across something like this only once, on an old Samsung."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ a really nice café near the station yesterday.",
+          "answer": "I came across a really nice café near the station yesterday.",
+          "ru": "Вчера я случайно набрёл на очень милое кафе возле станции."
+        },
+        {
+          "text": "If you come ___ any good books about design, let me know.",
+          "answer": "If you come across any good books about design, let me know.",
+          "ru": "Если попадутся хорошие книги про дизайн — скажи мне."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"What's the hardest bug you've seen?\" You saw it in your second year as a developer. Begin your story.",
+          "ru": "На собеседовании: «Какой самый сложный баг вам встречался?» Он попался тебе на втором году работы. Начни рассказ.",
+          "model": "The hardest one I came across was in my second year: the app crashed only on one phone model, and only at night."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something interesting you found online by chance this week.",
+        "ru": "Расскажи о чём-то интересном, на что ты случайно наткнулся в интернете на этой неделе."
+      },
+      "examples": [
+        {
+          "en": "I came across your profile on LinkedIn.",
+          "ru": "Я наткнулся на ваш профиль в LinkedIn."
+        },
+        {
+          "en": "We came across a little lake on our hike.",
+          "ru": "Во время похода мы случайно вышли к маленькому озеру."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-talking-and-ideas.go-over",
+      "kind": "phrasal",
+      "form": "go over",
+      "variants": ["went over", "going over", "goes over", "gone over"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Go over = look at or talk through something carefully, step by step: go over the plan, go over your notes. The object always comes after over: go over it, not go it over.",
+        "ru": "Go over — внимательно просмотреть или пройтись по чему-то шаг за шагом: go over the plan — обсудить план, go over your notes — просмотреть записи. Дополнение всегда после over: go over it, а не go it over."
+      },
+      "cues": [
+        {
+          "en": "Before the release, you want to check the list of changes with your team one more time.",
+          "ru": "Перед релизом ты хочешь ещё раз пройтись с командой по списку изменений.",
+          "answer": "Before we release, let's go over the list of changes one more time."
+        },
+        {
+          "en": "Your friend has a job interview tomorrow. Offer to practice their answers together tonight.",
+          "ru": "У друга завтра собеседование. Предложи вечером вместе разобрать его ответы.",
+          "answer": "Want to go over your answers together tonight?"
+        },
+        {
+          "en": "The new developer didn't understand the architecture. Offer to explain it again, step by step.",
+          "ru": "Новый разработчик не понял архитектуру. Предложи объяснить её ещё раз, по шагам.",
+          "answer": "No problem. Let's go over it again, step by step."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can we ___ the budget before the meeting?",
+          "answer": "Can we go over the budget before the meeting?",
+          "ru": "Можем пройтись по бюджету до встречи?"
+        },
+        {
+          "text": "I went ___ my notes on the train.",
+          "answer": "I went over my notes on the train.",
+          "ru": "Я просмотрел свои записи в поезде."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you're asked about the architecture of your last project. Offer to walk through the main parts.",
+          "ru": "На собеседовании тебя спрашивают об архитектуре последнего проекта. Предложи пройтись по основным частям.",
+          "model": "Sure. Let me go over the main parts: the UI layer, the domain layer and the data layer."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell what you check carefully before an important day: a trip, an exam or a release.",
+        "ru": "Расскажи, что ты внимательно проверяешь перед важным днём: поездкой, экзаменом или релизом."
+      },
+      "examples": [
+        {
+          "en": "We went over the plan twice and still forgot the tickets.",
+          "ru": "Мы дважды обсудили план и всё равно забыли билеты."
+        },
+        {
+          "en": "Let's go over the test results after lunch.",
+          "ru": "Давай после обеда разберём результаты тестов."
+        }
+      ]
+    }
+  ]
+}

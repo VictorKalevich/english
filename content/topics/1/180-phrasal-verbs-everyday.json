@@ -1,0 +1,829 @@
+{
+  "id": "phrasal-verbs-everyday",
+  "stage": 1,
+  "order": 180,
+  "title": {
+    "en": "Phrasal verbs for every day",
+    "ru": "Фразовые глаголы на каждый день"
+  },
+  "benefit": {
+    "en": "Talk about your morning, clothes, devices, leaving and coming home — with the short verbs Americans use all the time.",
+    "ru": "Рассказывать про утро, одежду, технику, уходы и возвращения короткими глаголами, которые американцы говорят постоянно."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-everyday.wake-up",
+      "kind": "phrasal",
+      "form": "wake up",
+      "variants": ["woke up", "waking up", "wakes up", "woken up", "wake … up", "woke … up"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks why you look so tired. Your neighbor's dog started barking at 5 a.m. Explain.",
+          "ru": "Друг спрашивает, почему ты такой уставший. Соседская собака начала лаять в пять утра. Объясни.",
+          "answer": "The neighbor's dog woke me up at five this morning."
+        },
+        {
+          "en": "A coworker asks if you're a morning person. Say your day starts at six, even without an alarm.",
+          "ru": "Коллега спрашивает, жаворонок ли ты. Скажи, что в шесть ты уже не спишь, даже без будильника.",
+          "answer": "Yeah, I usually wake up at six, even without an alarm."
+        },
+        {
+          "en": "You didn't hear your alarm and missed the bus. Tell your manager why you're late.",
+          "ru": "Ты не услышал будильник и пропустил автобус. Объясни менеджеру, почему опаздываешь.",
+          "answer": "Sorry, I didn't hear my alarm and woke up late. I'll be there by ten."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ at seven, but I don't get out of bed until 7:30.",
+          "answer": "I wake up at seven, but I don't get out of bed until 7:30.",
+          "ru": "Я просыпаюсь в семь, но встаю только в полвосьмого."
+        },
+        {
+          "text": "Shh, don't wake him ___. He just fell asleep.",
+          "answer": "Shh, don't wake him up. He just fell asleep.",
+          "ru": "Тише, не разбуди его. Он только что заснул."
+        },
+        {
+          "text": "A server alert woke me ___ at three in the morning.",
+          "answer": "A server alert woke me up at three in the morning.",
+          "ru": "Меня в три часа ночи разбудил алерт с сервера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team works across time zones. A teammate asks why you missed the 7 a.m. call. You were asleep until eight.",
+          "ru": "Твоя команда в разных часовых поясах. Коллега спрашивает, почему ты пропустил созвон в семь утра. Ты спал до восьми.",
+          "model": "I'm so sorry, I didn't wake up until eight. Can we do it later today?"
+        },
+        {
+          "en": "A friend asks how your first night in the new apartment went. Trains kept passing by all night.",
+          "ru": "Друг спрашивает, как прошла первая ночь в новой квартире. Всю ночь мимо ездили поезда.",
+          "model": "Not great, honestly. The trains woke me up like three times."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past.",
+            "ru": "Скажи в прошедшем времени."
+          },
+          "source": "I wake up at six.",
+          "model": "I woke up at six."
+        }
+      ],
+      "own": {
+        "en": "Tell when your morning usually starts and how you feel at that moment.",
+        "ru": "Расскажи, во сколько обычно начинается твоё утро и как ты себя в этот момент чувствуешь."
+      },
+      "examples": [
+        {
+          "en": "I woke up at four and couldn't fall back asleep.",
+          "ru": "Я проснулся в четыре и так и не смог уснуть."
+        },
+        {
+          "en": "The build takes forever. Wake me up when it's done.",
+          "ru": "Сборка идёт целую вечность. Разбуди, когда закончится."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.get-up",
+      "kind": "phrasal",
+      "form": "get up",
+      "variants": ["got up", "getting up", "gets up", "gotten up"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Wake up means you stop sleeping. Get up means you get out of bed: you can wake up at seven and get up at 7:30. People also say get up when they stand up from a chair or the floor.",
+        "ru": "Wake up — проснуться, get up — встать с постели: можно проснуться в семь, а встать в полвосьмого. Get up говорят и когда встают со стула или с пола."
+      },
+      "cues": [
+        {
+          "en": "Your doctor asks about your sleep. Your eyes open at seven, but you stay in bed with your phone until eight. Explain.",
+          "ru": "Врач спрашивает про твой сон. Глаза ты открываешь в семь, но до восьми лежишь в кровати с телефоном. Объясни.",
+          "answer": "I wake up at seven, but I don't get up until eight. I just lie there with my phone."
+        },
+        {
+          "en": "A friend asks why you look so sleepy on Monday. You had to leave for the airport at 5 a.m.",
+          "ru": "Друг спрашивает, почему ты такой сонный в понедельник. В пять утра нужно было выезжать в аэропорт.",
+          "answer": "I had to get up at four to catch my flight."
+        },
+        {
+          "en": "You're sitting on the floor and your back hurts. Ask a friend to give you a hand.",
+          "ru": "Ты сидишь на полу, и у тебя болит спина. Попроси друга подать тебе руку.",
+          "answer": "Can you help me get up? My back is killing me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "On weekends I ___ late, around ten.",
+          "answer": "On weekends I get up late, around ten.",
+          "ru": "По выходным я встаю поздно, часов в десять."
+        },
+        {
+          "text": "I got ___ early to finish the release notes before the stand-up.",
+          "answer": "I got up early to finish the release notes before the stand-up.",
+          "ru": "Я встал пораньше, чтобы дописать релиз-ноуты до стендапа."
+        },
+        {
+          "text": "What time do you usually ___?",
+          "answer": "What time do you usually get up?",
+          "ru": "Во сколько ты обычно встаёшь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how you find time to learn new things. You study every morning before work.",
+          "ru": "Интервьюер спрашивает, как ты находишь время учиться новому. Ты занимаешься каждое утро до работы.",
+          "model": "I get up an hour early and study before work. It's the only quiet time I have."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a question for a friend.",
+            "ru": "Преврати это в вопрос к другу."
+          },
+          "source": "I get up at seven.",
+          "model": "What time do you get up?"
+        }
+      ],
+      "own": {
+        "en": "Compare your weekday and weekend mornings: when does your day really start?",
+        "ru": "Сравни утро в будни и в выходные: когда на самом деле начинается твой день?"
+      },
+      "examples": [
+        {
+          "en": "I hate getting up when it's still dark outside.",
+          "ru": "Терпеть не могу вставать, когда на улице ещё темно."
+        },
+        {
+          "en": "She got up, said thanks and left the meeting.",
+          "ru": "Она встала, сказала спасибо и ушла со встречи."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.sit-down",
+      "kind": "phrasal",
+      "form": "sit down",
+      "variants": ["sat down", "sitting down", "sits down"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A guest comes into your apartment and is still standing by the door. Make them feel at home.",
+          "ru": "Гость зашёл в квартиру и всё ещё стоит у двери. Помоги ему почувствовать себя как дома.",
+          "answer": "Come in, please sit down. Can I get you some tea?"
+        },
+        {
+          "en": "You've been walking around the city all day. Tell your friend you need a break on that bench.",
+          "ru": "Вы весь день гуляли по городу. Скажи другу, что тебе нужна передышка вон на той скамейке.",
+          "answer": "I need a break. Let's sit down on that bench for a minute."
+        },
+        {
+          "en": "Your manager wants to talk about the new project. Suggest finding a free room for ten minutes and going through it together.",
+          "ru": "Менеджер хочет обсудить новый проект. Предложи найти свободную переговорку минут на десять и вместе всё разобрать.",
+          "answer": "Let's find a free room and sit down for ten minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please, ___. The doctor will see you in a few minutes.",
+          "answer": "Please, sit down. The doctor will see you in a few minutes.",
+          "ru": "Присаживайтесь, пожалуйста. Врач примет вас через несколько минут."
+        },
+        {
+          "text": "We sat ___ and planned the whole sprint in an hour.",
+          "answer": "We sat down and planned the whole sprint in an hour.",
+          "ru": "Мы сели и за час спланировали весь спринт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're interviewing a junior developer in your office. The candidate is standing and looks nervous. Welcome them.",
+          "ru": "Ты проводишь собеседование с джуном у себя в офисе. Кандидат стоит и заметно нервничает. Встреть его.",
+          "model": "Hi, nice to meet you! Please sit down. Would you like some water?"
+        },
+        {
+          "en": "Your friend just got bad news and looks shaky. Tell them to take a moment.",
+          "ru": "Друг только что получил плохие новости, его трясёт. Скажи ему, чтобы перевёл дух.",
+          "model": "Hey, sit down for a second. Do you want some water?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe the first thing you do when you get home after a long day.",
+        "ru": "Опиши, что ты делаешь первым делом, когда приходишь домой после долгого дня."
+      },
+      "examples": [
+        {
+          "en": "I finally sat down at eleven and wrote the whole feature in one go.",
+          "ru": "Я наконец сел за работу в одиннадцать и написал всю фичу за один заход."
+        },
+        {
+          "en": "Do you mind if I sit down here?",
+          "ru": "Ничего, если я здесь сяду?"
+        },
+        {
+          "en": "Let's sit down after lunch and talk about the release.",
+          "ru": "Давай после обеда сядем и обсудим релиз."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.put-on",
+      "kind": "phrasal",
+      "form": "put … on",
+      "variants": ["putting … on", "puts … on"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Put on = start wearing clothes, shoes or glasses. With a noun, both orders work: put on your coat or put your coat on. With it or them, the small word goes in the middle: put it on, not put on it. The past is also put.",
+        "ru": "Put on — надеть одежду, обувь, очки. С существительным годятся оба порядка: put on your coat и put your coat on. С it и them — только в середине: put it on, а не put on it. Прошедшее время тоже put."
+      },
+      "cues": [
+        {
+          "en": "It's freezing outside, and your son is about to go out in a T-shirt. Tell him what to do.",
+          "ru": "На улице мороз, а сын собирается выйти в футболке. Скажи ему, что делать.",
+          "answer": "It's freezing out there! Put on a jacket."
+        },
+        {
+          "en": "You can't read the menu because the letters are too small. Your glasses are in your bag.",
+          "ru": "Ты не можешь прочитать меню: буквы слишком мелкие. Очки у тебя в сумке.",
+          "answer": "Hold on, let me put my glasses on."
+        },
+        {
+          "en": "Before a video interview, you changed from a T-shirt into a nice shirt. Tell a friend about it.",
+          "ru": "Перед видеособеседованием ты сменил футболку на приличную рубашку. Расскажи об этом другу.",
+          "answer": "I put on a nice shirt for the interview. Just the top half, of course."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Wait, I need to ___ my shoes.",
+          "answer": "Wait, I need to put on my shoes.",
+          "ru": "Подожди, мне надо обуться."
+        },
+        {
+          "text": "This sweater looks great. Put it ___!",
+          "answer": "This sweater looks great. Put it on!",
+          "ru": "Классный свитер. Надень его!"
+        },
+        {
+          "text": "I always put ___ headphones when I need to focus on code.",
+          "answer": "I always put on headphones when I need to focus on code.",
+          "ru": "Когда нужно сосредоточиться на коде, я всегда надеваю наушники."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You and a friend are about to leave for a hike. The forecast says rain. Give your friend some advice before you go.",
+          "ru": "Вы с другом выходите в поход, а по прогнозу дождь. Дай другу совет перед выходом.",
+          "model": "It's going to rain. Put on your rain jacket, and grab a warm hat too."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Replace the noun with it.",
+            "ru": "Замени существительное на it."
+          },
+          "source": "Put on your helmet.",
+          "model": "Put it on."
+        }
+      ],
+      "own": {
+        "en": "Describe how you get ready to go out on a cold winter day.",
+        "ru": "Опиши, как ты собираешься на улицу в холодный зимний день."
+      },
+      "examples": [
+        {
+          "en": "Put your coat on, we're leaving in five minutes.",
+          "ru": "Одевайся, через пять минут выходим."
+        },
+        {
+          "en": "I put on my headphones, and nobody bothers me.",
+          "ru": "Я надеваю наушники — и никто меня не дёргает."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.take-off",
+      "kind": "phrasal",
+      "form": "take … off",
+      "variants": ["took … off", "taking … off", "takes … off", "taken … off"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Take off = remove clothes, shoes or glasses. With it or them, the small word goes in the middle: take it off. About a plane, take off means 'leave the ground'.",
+        "ru": "Take off — снять одежду, обувь, очки. С it и them — только в середине: take it off. О самолёте take off значит «взлететь»."
+      },
+      "cues": [
+        {
+          "en": "You're visiting a friend's home. Everyone inside is in socks. Ask about your shoes.",
+          "ru": "Ты пришёл к другу в гости. Все дома в носках. Спроси про свою обувь.",
+          "answer": "Should I take off my shoes?"
+        },
+        {
+          "en": "You came into a warm café in a heavy coat, and now you're too hot. Tell your friend.",
+          "ru": "Ты зашёл в тёплое кафе в тяжёлом пальто, и теперь тебе жарко. Скажи другу.",
+          "answer": "It's so hot in here. I need to take my coat off."
+        },
+        {
+          "en": "At airport security, the line was slow: everyone had to put their belts and watches in a box. Tell a friend about it.",
+          "ru": "На досмотре в аэропорту очередь шла медленно: все складывали ремни и часы в лоток. Расскажи другу.",
+          "answer": "We all had to take off our belts and watches, so the line was really slow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please ___ your shoes at the door.",
+          "answer": "Please take off your shoes at the door.",
+          "ru": "Пожалуйста, разувайтесь у двери."
+        },
+        {
+          "text": "Your hat is wet. Take it ___.",
+          "answer": "Your hat is wet. Take it off.",
+          "ru": "У тебя шапка мокрая. Сними её."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've been on a video call for two hours, and your ears hurt from the headphones. Tell your team you'll use the laptop speaker.",
+          "ru": "Ты уже два часа на созвоне, и уши устали от наушников. Скажи команде, что переключишься на динамик ноутбука.",
+          "model": "Give me a second, I'm going to take off my headphones. My ears hurt."
+        },
+        {
+          "en": "Your little nephew comes in from the snow with wet gloves. Tell him what to do.",
+          "ru": "Маленький племянник пришёл с улицы в мокрых от снега перчатках. Скажи ему, что делать.",
+          "model": "Take your gloves off and put them by the heater."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Replace the noun with them.",
+            "ru": "Замени существительное на them."
+          },
+          "source": "Take off your boots.",
+          "model": "Take them off."
+        }
+      ],
+      "own": {
+        "en": "Tell what you do with your coat, shoes and bag when you get home.",
+        "ru": "Расскажи, что ты делаешь с курткой, обувью и сумкой, когда приходишь домой."
+      },
+      "examples": [
+        {
+          "en": "In our office, people take off their shoes and walk around in socks.",
+          "ru": "У нас в офисе все снимают обувь и ходят в носках."
+        },
+        {
+          "en": "I took my jacket off because the room was really warm.",
+          "ru": "Я снял куртку: в комнате было очень тепло."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.turn-on",
+      "kind": "phrasal",
+      "form": "turn … on",
+      "variants": ["turned … on", "turning … on", "turns … on"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use turn on and turn off for lights, devices and settings. With a noun, both orders work: turn on the light or turn the light on. With it or them, the small word goes in the middle: turn it on, turn them off.",
+        "ru": "Turn on и turn off — включить и выключить свет, технику, настройки. С существительным годятся оба порядка: turn on the light и turn the light on. С it и them — только в середине: turn it on, turn them off."
+      },
+      "cues": [
+        {
+          "en": "It's getting dark in the room, and you can't see your keyboard. Ask your roommate to help.",
+          "ru": "В комнате темнеет, и ты уже не видишь клавиатуру. Попроси соседа помочь.",
+          "answer": "Can you turn on the light? I can't see a thing."
+        },
+        {
+          "en": "Your team can't see your face on the video call. Say you'll fix it right away.",
+          "ru": "Команда не видит твоего лица на созвоне. Скажи, что сейчас исправишь.",
+          "answer": "Sorry, let me turn on my camera."
+        },
+        {
+          "en": "A friend asks about your new phone. You bought it yesterday, but it's still in the box.",
+          "ru": "Друг спрашивает про твой новый телефон. Ты купил его вчера, но он до сих пор лежит в коробке.",
+          "answer": "I haven't even turned it on yet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's hot in here. Can I ___ the air conditioning?",
+          "answer": "It's hot in here. Can I turn on the air conditioning?",
+          "ru": "Здесь жарко. Можно я включу кондиционер?"
+        },
+        {
+          "text": "To test it, turn ___ dark mode and open the settings screen.",
+          "answer": "To test it, turn on dark mode and open the settings screen.",
+          "ru": "Чтобы проверить, включи тёмную тему и открой экран настроек."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A tester says the new feature isn't in the app. You know it's hidden behind a feature flag. Explain what to do.",
+          "ru": "Тестировщик говорит, что новой фичи нет в приложении. Ты знаешь, что она спрятана за фича-флагом. Объясни, что делать.",
+          "model": "It's behind a feature flag. Turn it on in the debug menu and restart the app."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a polite request.",
+            "ru": "Преврати это в вежливую просьбу."
+          },
+          "source": "Turn on the heat.",
+          "model": "Could you turn on the heat, please?"
+        }
+      ],
+      "own": {
+        "en": "Name the first device you use in the morning and say what you do with it.",
+        "ru": "Назови первое устройство, которым ты пользуешься утром, и скажи, что ты с ним делаешь."
+      },
+      "examples": [
+        {
+          "en": "I turn on the coffee machine before I'm even awake.",
+          "ru": "Я включаю кофемашину, ещё толком не проснувшись."
+        },
+        {
+          "en": "Turn on notifications in the settings, or you'll miss the messages.",
+          "ru": "Включи уведомления в настройках, а то пропустишь сообщения."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.turn-off",
+      "kind": "phrasal",
+      "form": "turn … off",
+      "variants": ["turned … off", "turning … off", "turns … off"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're leaving for a week. Your roommate asks if the stove and the iron are safe. Say you checked them.",
+          "ru": "Ты уезжаешь на неделю. Сосед по квартире спрашивает, всё ли в порядке с плитой и утюгом. Скажи, что проверил.",
+          "answer": "Don't worry, I turned off the stove and the iron."
+        },
+        {
+          "en": "You're at the movies, and the film is starting. Remind your friend about their phone.",
+          "ru": "Вы в кино, фильм начинается. Напомни другу про телефон.",
+          "answer": "The movie's starting. Turn off your phone."
+        },
+        {
+          "en": "There's a lot of street noise during your call. Tell the team they won't hear you while you're not speaking.",
+          "ru": "Во время созвона за окном шумно. Скажи команде, что, пока ты не говоришь, тебя слышно не будет.",
+          "answer": "Sorry, it's really loud here. I'll turn off my mic when I'm not talking."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't forget to ___ the lights when you leave.",
+          "answer": "Don't forget to turn off the lights when you leave.",
+          "ru": "Не забудь выключить свет, когда будешь уходить."
+        },
+        {
+          "text": "The music is too loud. Can you turn it ___?",
+          "answer": "The music is too loud. Can you turn it off?",
+          "ru": "Музыка слишком громкая. Можешь её выключить?"
+        },
+        {
+          "text": "We turned ___ the old API after everyone moved to the new one.",
+          "answer": "We turned off the old API after everyone moved to the new one.",
+          "ru": "Мы отключили старый API, когда все перешли на новый."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Users complain that the app sends too many notifications. Your manager asks what they can do right now.",
+          "ru": "Пользователи жалуются, что приложение шлёт слишком много уведомлений. Менеджер спрашивает, что они могут сделать прямо сейчас.",
+          "model": "They can turn them off in the settings. But we should send fewer anyway."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past.",
+            "ru": "Скажи в прошедшем времени."
+          },
+          "source": "I turn off my phone at ten.",
+          "model": "I turned off my phone at ten."
+        }
+      ],
+      "own": {
+        "en": "Say what you do with your phone and laptop before you go to sleep.",
+        "ru": "Скажи, что ты делаешь с телефоном и ноутбуком перед сном."
+      },
+      "examples": [
+        {
+          "en": "I turn off Slack notifications after seven.",
+          "ru": "После семи вечера я отключаю уведомления в Slack."
+        },
+        {
+          "en": "Did you turn the oven off?",
+          "ru": "Ты выключил духовку?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.pick-up",
+      "kind": "phrasal",
+      "form": "pick … up",
+      "variants": ["picked … up", "picking … up", "picks … up"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Pick up = go and get someone or something: pick up the kids, pick up a package. It's also 'answer the phone': He's not picking up. With a pronoun, it goes in the middle: I'll pick you up at six.",
+        "ru": "Pick up — заехать или зайти за кем-то или чем-то: pick up the kids — забрать детей, pick up a package — забрать посылку. Ещё это «взять трубку»: He's not picking up. Местоимение — в середине: I'll pick you up at six."
+      },
+      "cues": [
+        {
+          "en": "Your friend lands at the airport at nine tonight. Offer to meet them there with your car.",
+          "ru": "Друг прилетает сегодня в девять вечера. Предложи встретить его в аэропорту на машине.",
+          "answer": "I can pick you up at the airport. Just text me when you land."
+        },
+        {
+          "en": "You've called a coworker three times, but they don't answer. Tell your manager.",
+          "ru": "Ты трижды звонил коллеге, но он не отвечает. Скажи менеджеру.",
+          "answer": "I called Alex three times, but he's not picking up."
+        },
+        {
+          "en": "Your order is waiting at the post office, and you'll stop there on the way home. Tell your roommate why you'll be late.",
+          "ru": "Твой заказ ждёт на почте, и ты зайдёшь туда по дороге домой. Скажи соседу, почему задержишься.",
+          "answer": "I'll be a bit late. I have to pick up a package at the post office."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can you ___ some milk on your way home?",
+          "answer": "Can you pick up some milk on your way home?",
+          "ru": "Можешь взять молока по дороге домой?"
+        },
+        {
+          "text": "I'll pick you ___ at seven, okay?",
+          "answer": "I'll pick you up at seven, okay?",
+          "ru": "Я за тобой заеду в семь, хорошо?"
+        },
+        {
+          "text": "The phone rang five times, but nobody picked ___.",
+          "answer": "The phone rang five times, but nobody picked up.",
+          "ru": "Телефон прозвонил пять раз, но никто не взял трубку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague asks if you can stay for a quick call at 5:30. At six you have to be at daycare to get your kid.",
+          "ru": "Коллега просит остаться на короткий созвон в 17:30. А в шесть тебе нужно быть в садике за ребёнком.",
+          "model": "Sorry, I can't today. I have to pick up my kid from daycare at six. Can we do it tomorrow morning?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about the last time you met someone at the airport or a station, or someone met you.",
+        "ru": "Расскажи, когда ты в последний раз встречал кого-то в аэропорту или на вокзале — или встречали тебя."
+      },
+      "examples": [
+        {
+          "en": "I'll pick up the test phones from the office tomorrow.",
+          "ru": "Завтра заберу тестовые телефоны из офиса."
+        },
+        {
+          "en": "Can you pick me up from the station?",
+          "ru": "Можешь забрать меня со станции?"
+        },
+        {
+          "en": "He never picks up when I call.",
+          "ru": "Он никогда не берёт трубку, когда я звоню."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.come-back",
+      "kind": "phrasal",
+      "form": "come back",
+      "variants": ["came back", "coming back", "comes back"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Come back = return to the place where the speaker is: Come back soon! Go back = return to a place where you were before: I want to go back to Spain. Both are 'вернуться' in Russian, so think about where you are.",
+        "ru": "Come back — вернуться туда, где сейчас говорящий: Come back soon! — «Приезжай ещё!». Go back — вернуться туда, где ты был раньше: I want to go back to Spain — «Хочу снова в Испанию». По-русски оба — «вернуться», поэтому смотри, где ты сам."
+      },
+      "cues": [
+        {
+          "en": "A coworker comes to your desk, but you're about to go into a meeting. Ask them to stop by again in half an hour.",
+          "ru": "Коллега подошёл к твоему столу, а тебе пора на встречу. Попроси его заглянуть через полчаса.",
+          "answer": "I have a meeting now. Can you come back in half an hour?"
+        },
+        {
+          "en": "A friend has been traveling in Asia for three months. Ask when they'll be home.",
+          "ru": "Друг уже три месяца путешествует по Азии. Спроси, когда он будет дома.",
+          "answer": "When are you coming back? We miss you!"
+        },
+        {
+          "en": "You loved a small hotel so much that you want to stay there again next summer. Tell the owner.",
+          "ru": "Тебе так понравился маленький отель, что следующим летом хочешь снова там остановиться. Скажи хозяину.",
+          "answer": "We loved it here. We'll definitely come back next summer!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She left the company last year, but now she wants to ___.",
+          "answer": "She left the company last year, but now she wants to come back.",
+          "ru": "Она ушла из компании в прошлом году, а теперь хочет вернуться."
+        },
+        {
+          "text": "The bug came ___ after the last update.",
+          "answer": "The bug came back after the last update.",
+          "ru": "После последнего обновления баг вернулся."
+        },
+        {
+          "text": "Thanks for stopping by! Come ___ soon!",
+          "answer": "Thanks for stopping by! Come back soon!",
+          "ru": "Спасибо, что заглянули! Приходите ещё!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks about a gap in your work history. You spent a year traveling and then got back into Android development.",
+          "ru": "Рекрутер спрашивает про перерыв в карьере. Ты год путешествовал, а потом снова занялся Android-разработкой.",
+          "model": "I took a year off to travel, and then I came back to Android development with a lot of energy."
+        },
+        {
+          "en": "Your neighbor asks where you've been. You were visiting your parents and have only been home since yesterday.",
+          "ru": "Сосед спрашивает, куда ты пропал. Ты гостил у родителей и дома только со вчерашнего дня.",
+          "model": "I was visiting my parents. I just came back yesterday."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past.",
+            "ru": "Скажи в прошедшем времени."
+          },
+          "source": "He comes back at six.",
+          "model": "He came back at six."
+        }
+      ],
+      "own": {
+        "en": "Tell about the last time you were away from home: where you went and when you got home.",
+        "ru": "Расскажи, когда ты в последний раз уезжал из дома: куда и когда вернулся."
+      },
+      "examples": [
+        {
+          "en": "Let's come back to this question after lunch.",
+          "ru": "Давай вернёмся к этому вопросу после обеда."
+        },
+        {
+          "en": "When I came back from vacation, I had 300 unread emails.",
+          "ru": "Когда я вернулся из отпуска, меня ждали 300 непрочитанных писем."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.go-back",
+      "kind": "phrasal",
+      "form": "go back",
+      "variants": ["went back", "going back", "goes back", "gone back"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You visited Lisbon five years ago and loved it. Say you'd like to see it again someday.",
+          "ru": "Пять лет назад ты был в Лиссабоне и влюбился в этот город. Скажи, что хотел бы когда-нибудь там снова побывать.",
+          "answer": "I'd love to go back to Lisbon someday."
+        },
+        {
+          "en": "Your phone woke you up at 5 a.m., but you could sleep two more hours. Tell your friend what you did.",
+          "ru": "Телефон разбудил тебя в пять утра, а спать можно было ещё два часа. Расскажи другу, что ты сделал.",
+          "answer": "I just went back to sleep for two more hours."
+        },
+        {
+          "en": "The new version of the app is full of bugs. Suggest using the old version again for now.",
+          "ru": "Новая версия приложения полна багов. Предложи пока снова выпускать старую.",
+          "answer": "Let's go back to the old version until we fix it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I forgot my charger. I have to ___ home.",
+          "answer": "I forgot my charger. I have to go back home.",
+          "ru": "Я забыл зарядку. Придётся вернуться домой."
+        },
+        {
+          "text": "After the break, everyone went ___ to work.",
+          "answer": "After the break, everyone went back to work.",
+          "ru": "После перерыва все вернулись к работе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: \"Would you work in a big company again?\" You've worked in one and didn't enjoy it.",
+          "ru": "Интервьюер спрашивает: «Пошли бы вы снова работать в большую компанию?» Ты уже работал в такой, и тебе не понравилось.",
+          "model": "Honestly, I don't think I'd go back. I like how fast things move in smaller teams."
+        },
+        {
+          "en": "At a meeting, the discussion moved on, but you still have a question about the first point. Bring the group to it again.",
+          "ru": "На встрече обсуждение ушло дальше, а у тебя остался вопрос по первому пункту. Попроси снова к нему обратиться.",
+          "model": "Can we go back to the first point for a second? I have a quick question."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a place from your past you'd like to visit again, and say why.",
+        "ru": "Назови место из прошлого, где ты хотел бы побывать снова, и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "After the meeting, I went back to my desk and fixed the bug.",
+          "ru": "После встречи я вернулся за свой стол и поправил баг."
+        },
+        {
+          "en": "We're going back to Italy this summer.",
+          "ru": "Этим летом мы снова едем в Италию."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-everyday.look-for",
+      "kind": "phrasal",
+      "form": "look for",
+      "variants": ["looked for", "looking for", "looks for"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Look for = try to find. Find is the result: I looked for my keys for an hour, and then I found them. Don't confuse it with look after, which means 'take care of'.",
+        "ru": "Look for — искать, find — найти (результат): I looked for my keys for an hour, and then I found them. Не путай с look after — это «присматривать, заботиться»."
+      },
+      "cues": [
+        {
+          "en": "A store clerk asks if you need help. You need a charger for your phone.",
+          "ru": "Продавец спрашивает, чем помочь. Тебе нужна зарядка для телефона.",
+          "answer": "Yes, I'm looking for a phone charger."
+        },
+        {
+          "en": "A recruiter messages you. Say you're interested in a new Android job right now.",
+          "ru": "Тебе пишет рекрутер. Скажи, что сейчас ты не против новой работы в Android-разработке.",
+          "answer": "Yes, I'm looking for a new Android role right now."
+        },
+        {
+          "en": "Your roommate asks why the living room is a mess. You've been trying to find your passport all morning.",
+          "ru": "Сосед спрашивает, почему в гостиной бардак. Ты всё утро пытаешься отыскать паспорт.",
+          "answer": "Sorry, I've been looking for my passport all morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "What are you ___? Maybe I can help.",
+          "answer": "What are you looking for? Maybe I can help.",
+          "ru": "Что ищешь? Может, я помогу."
+        },
+        {
+          "text": "We're looking ___ a senior Android developer.",
+          "answer": "We're looking for a senior Android developer.",
+          "ru": "Мы ищем сеньор Android-разработчика."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks what matters most to you in your next job. Name two things.",
+          "ru": "Интервьюер спрашивает, что для тебя важнее всего на следующей работе. Назови две вещи.",
+          "model": "I'm looking for a strong team and a product that people really use."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you're trying to find these days: a job, an apartment, a good book or something else.",
+        "ru": "Скажи, что ты сейчас пытаешься найти: работу, квартиру, хорошую книгу или что-то ещё."
+      },
+      "examples": [
+        {
+          "en": "I spent an hour looking for the bug, and it was just a typo.",
+          "ru": "Я час искал баг, а это была просто опечатка."
+        },
+        {
+          "en": "Are you still looking for an apartment?",
+          "ru": "Ты всё ещё ищешь квартиру?"
+        }
+      ]
+    }
+  ]
+}

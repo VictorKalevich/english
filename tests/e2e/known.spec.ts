@@ -10,7 +10,9 @@ test('проверка темы на «Легко» засчитывает те�
     else await page.keyboard.press('Digit4');
   }
   await expect(page.getByText('Тема засчитана')).toBeVisible();
-  await expect(page.getByText('Занятие закончено')).toBeVisible();
+  // Новые выражения темы убраны из занятия — дальше сразу говорение.
+  await expect(page.getByRole('button', { name: /^Начать ·/ })).toBeVisible();
+  await expect(page.getByText('Проверка перед темой')).toBeHidden();
 });
 
 test('«Я это знаю» и «Другая ошибка» во время занятия', async ({ page }, info) => {

@@ -16,7 +16,7 @@
     "content:check": "node scripts/content-check.ts",
     "content:build": "node scripts/content-build.ts",
     "test": "npm run typecheck && npm run content:check && npm run content:build && vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "npm run content:build && playwright test"
   },
   "dependencies": {
     "@preact/signals": "^2.12.0",

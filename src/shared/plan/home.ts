@@ -1,5 +1,5 @@
 import type { Manifest } from '../content/types.ts';
-import type { MemoryState } from '../srs/apply-event.ts';
+import { isHeld, type MemoryState } from '../srs/apply-event.ts';
 import { addDays, dayKey, daysBetween } from './day.ts';
 import { TASK_SECONDS } from './queue.ts';
 
@@ -54,4 +54,46 @@ export function nextSession(input: NextSessionInput): NextSession {
   const reviews = [...perDay.entries()].filter(([key]) => key > today && key <= day).reduce((sum, [, n]) => sum + n, 0);
   const news = input.hasUnintroduced ? input.newPerDay : 0;
   return { when: daysBetween(today, day) === 1 ? 'tomorrow' : 'later', dayKey: day, reviews, news, minutes: minutes(reviews, news) };
+}
+
+export interface WeekDay {
+  dayKey: string;
+  reviews: number;
+}
+
+/** Повторы по дням на 7 дней вперёд; просроченное — на сегодня (FR-029). */
+export function weekLoad(now: Date, tzOffset: number, manifest: Pick<Manifest, 'items'>, states: ReadonlyMap<string, MemoryState>): WeekDay[] {
+  const today = dayKey(now, tzOffset);
+  const keys = Array.from({ length: 7 }, (_, i) => addDays(today, i));
+  const counts = new Map(keys.map((key) => [key, 0]));
+  const items = new Set(manifest.items.map((item) => item.id));
+  for (const state of states.values()) {
+    if (!items.has(state.subjectId)) continue;
+    const day = dueDay(state, tzOffset);
+    const key = day < today ? today : day;
+    if (counts.has(key)) counts.set(key, counts.get(key)! + 1);
+  }
+  return keys.map((key) => ({ dayKey: key, reviews: counts.get(key)! }));
+}
+
+export interface StageProgress {
+  stage: number;
+  core: number;
+  held: number;
+  share: number;
+  /** Сколько выражений ядра осталось до порога этапа. */
+  toGate: number;
+}
+
+/** Доля ядра этапа, которая держится в памяти: интервал ≥ 21 дня или «Я это знаю» (FR-029, FR-034). */
+export function stageProgress(
+  manifest: Pick<Manifest, 'items'>,
+  states: ReadonlyMap<string, MemoryState>,
+  stage: number,
+  gateShare = 0.8,
+): StageProgress {
+  const core = manifest.items.filter((item) => item.stage === stage && item.group === 'core');
+  const held = core.filter((item) => isHeld(states.get(item.id))).length;
+  const share = core.length ? held / core.length : 0;
+  return { stage, core: core.length, held, share, toGate: Math.max(0, Math.ceil(core.length * gateShare) - held) };
 }

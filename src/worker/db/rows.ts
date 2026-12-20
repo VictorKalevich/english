@@ -1,3 +1,4 @@
+import type { Learner, StudyDay } from '../../shared/api.ts';
 import type { AnswerEvent } from '../../shared/events.ts';
 import type { MemoryState } from '../../shared/srs/apply-event.ts';
 import type { Rung } from '../../shared/srs/rungs.ts';
@@ -40,13 +41,6 @@ export interface EventRow {
   answered_at: string;
 }
 
-export interface Learner {
-  firstDay: string | null;
-  currentStage: 1 | 2;
-  voiceUri: string | null;
-  autoplay: boolean;
-}
-
 export interface LearnerRow {
   first_day: string | null;
   current_stage: number;
@@ -61,17 +55,6 @@ export function learnerFromRow(row: LearnerRow | null): Learner {
     voiceUri: row?.voice_uri ?? null,
     autoplay: row ? row.autoplay === 1 : true,
   };
-}
-
-export interface StudyDay {
-  dayKey: string;
-  portions: number;
-  activeSeconds: number;
-  reviews: number;
-  news: number;
-  speaking: number;
-  recommendedPortions: number | null;
-  minimal: boolean;
 }
 
 export interface StudyDayRow {
@@ -97,3 +80,5 @@ export function dayFromRow(row: StudyDayRow): StudyDay {
     minimal: row.minimal === 1,
   };
 }
+
+export type { Learner, StudyDay };

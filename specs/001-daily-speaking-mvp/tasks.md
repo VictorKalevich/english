@@ -107,15 +107,15 @@ quickstart.md
 - [X] T037 [US1] Реализовать `POST /api/events` в `src/worker/routes/events.ts` по contracts/api.md: проверка T019, отказ для неизвестного answer_event.subject_id по индексу контента, применение T021 или пересборка T022 (если answer_event.answered_at < memory_state.last_answered_at), study_day.portions как число пар (`session_id`, `portion_no`), study_day.active_seconds, study_day.reviews / study_day.news, learner.first_day при первом событии; не больше 5 обращений к D1
 - [X] T038 [P] [US1] Реализовать выбор упражнения `src/shared/content/exercise.ts`: по memory_state.rung — знакомство (`shadow`, `cue`), закрепление (`cue`, `cloze`), перенос (`situation`, `transform`), свободное (`own`); `Item.kind = mistake` → `fix`; вариант по memory_state.variant_cursor (FR-015, FR-017)
 - [X] T039 [US1] Реализовать сборщик занятия `src/shared/plan/queue.ts`: разминка (3–5 знакомых фраз повтором за диктором), повторы по сроку (просроченное ядро первым по вероятности вспомнить), новые выражения одной темы по `Topic.order` (8 в день до калибровки), нарезка на порции ~6 минут по оценке длительности (research.md R9), повторный показ после оценки 1 в той же порции
-- [ ] T040 [P] [US1] Реализовать загрузку контента `src/client/content/loader.ts`: манифест и файлы тем по `contentVersion`, кеш в памяти и IndexedDB, предзагрузка текстов всей порции перед её началом
-- [ ] T041 [P] [US1] Реализовать озвучку `src/client/speech/voices.ts` и `src/client/speech/speak.ts` по research.md R10: только en-US с нормализацией, отбрасывание некорректных имён, ранжирование предпочтительных голосов, первый `speak()` по нажатию, сторож `cancel()` + один повтор, состояние «голоса нет»
-- [ ] T042 [US1] Реализовать очередь ответов `src/client/offline/outbox.ts` (idb-keyval: добавить, взять пачку ≤ 50, удалить по `accepted`/`duplicates`/`rejected`) и `src/client/offline/sync.ts` (отправка после каждого ответа и при старте; ответ сервера обновляет локальные состояния)
-- [ ] T043 [US1] Реализовать движок занятия `src/client/session/engine.ts` на сигналах: текущее задание, «Показать ответ», оценка → событие answer_event с answer_event.active_ms (паузы дольше 2 минут не считаются, FR-027), локальное применение T021 для решений внутри порции, конец порции, «Ещё порцию?»
-- [ ] T044 [P] [US1] Реализовать клавиатуру `src/client/session/keyboard.ts` по research.md R11: `Digit1–4`/`Numpad1–4` без модификаторов — оценка, пробел/Enter — «Показать ответ»
-- [ ] T045 [US1] Сделать экран занятия `src/client/screens/Session.tsx` из `ds-exercise`, `ds-rating`, `ds-audio-btn`, `ds-toggle`, `ds-rule`, `ds-progress`, `ds-portions`: подсказка на английском, «По-русски», эталон текстом и голосом с повтором, 4 кнопки оценки с памяткой, метка `Item.why`
-- [ ] T046 [US1] Сделать экран итога `src/client/screens/Summary.tsx` (`ds-next`, `ds-list`): трудные выражения, дата и примерный объём следующего занятия (FR-030)
-- [ ] T047 [US1] Сделать начальный главный экран `src/client/screens/Home.tsx`: кнопка «Начать занятие» и строка «Следующее занятие» (расширяется в US2)
-- [ ] T048 [US1] Написать сквозной тест `tests/e2e/session.spec.ts`: dev-вход, порция с новыми выражениями, «По-русски», «Показать ответ», оценки клавишами (Chromium) и нажатиями (WebKit iPhone), итог с датой следующего занятия
+- [X] T040 [P] [US1] Реализовать загрузку контента `src/client/content/loader.ts`: манифест и файлы тем по `contentVersion`, кеш в памяти и IndexedDB, предзагрузка текстов всей порции перед её началом
+- [X] T041 [P] [US1] Реализовать озвучку `src/client/speech/voices.ts` и `src/client/speech/speak.ts` по research.md R10: только en-US с нормализацией, отбрасывание некорректных имён, ранжирование предпочтительных голосов, первый `speak()` по нажатию, сторож `cancel()` + один повтор, состояние «голоса нет»
+- [X] T042 [US1] Реализовать очередь ответов `src/client/offline/outbox.ts` (idb-keyval: добавить, взять пачку ≤ 50, удалить по `accepted`/`duplicates`/`rejected`) и `src/client/offline/sync.ts` (отправка после каждого ответа и при старте; ответ сервера обновляет локальные состояния)
+- [X] T043 [US1] Реализовать движок занятия `src/client/session/engine.ts` на сигналах: текущее задание, «Показать ответ», оценка → событие answer_event с answer_event.active_ms (паузы дольше 2 минут не считаются, FR-027), локальное применение T021 для решений внутри порции, конец порции, «Ещё порцию?»
+- [X] T044 [P] [US1] Реализовать клавиатуру `src/client/session/keyboard.ts` по research.md R11: `Digit1–4`/`Numpad1–4` без модификаторов — оценка, пробел/Enter — «Показать ответ»
+- [X] T045 [US1] Сделать экран занятия `src/client/screens/Session.tsx` из `ds-exercise`, `ds-rating`, `ds-audio-btn`, `ds-toggle`, `ds-rule`, `ds-progress`, `ds-portions`: подсказка на английском, «По-русски», эталон текстом и голосом с повтором, 4 кнопки оценки с памяткой, метка `Item.why`
+- [X] T046 [US1] Сделать экран итога `src/client/screens/Summary.tsx` (`ds-next`, `ds-list`): трудные выражения, дата и примерный объём следующего занятия (FR-030)
+- [X] T047 [US1] Сделать начальный главный экран `src/client/screens/Home.tsx`: кнопка «Начать занятие» и строка «Следующее занятие» (расширяется в US2)
+- [X] T048 [US1] Написать сквозной тест `tests/e2e/session.spec.ts`: dev-вход, порция с новыми выражениями, «По-русски», «Показать ответ», оценки клавишами (Chromium) и нажатиями (WebKit iPhone), итог с датой следующего занятия
 
 **Checkpoint**: История 1 работает самостоятельно — это MVP
 
@@ -129,10 +129,10 @@ quickstart.md
 **Independent Test**: после занятия — дата, повторы и минуты следующего занятия; график недели совпадает со сроками;
 ответ «когда прийти» есть в любом состоянии
 
-- [ ] T049 [P] [US2] Написать `tests/unit/home.test.ts`: новый аккаунт, всё сделано на сегодня, долг, пройденный контент — в каждом есть «следующее занятие» (SC-005); нагрузка на 7 дней = число сроков по дням; доля ядра этапа по правилу «держится в памяти» из data-model.md (memory_state.mode, memory_state.scheduled_days)
-- [ ] T050 [US2] Реализовать `src/shared/plan/home.ts`: следующее занятие (сегодня / завтра / дата, повторы, минуты), нагрузка на 7 дней по memory_state.due и study_day, объём на сегодня (рекомендация, минимум, сделано), текущий этап по learner.current_stage и доля его ядра (FR-028, FR-029, FR-034)
-- [ ] T051 [P] [US2] Добавить в дизайн-систему нагрузку недели `ds-week` (столбики по 7 дням с подписями; токены → `design-system/components.css` → `design-system/preview.html` → `design-system/README.md`)
-- [ ] T052 [US2] Расширить `src/client/screens/Home.tsx`: блоки «Следующее занятие», «Сегодня», `ds-week`, этап и доля ядра (`ds-progress`), состояние «на сегодня всё»
+- [X] T049 [P] [US2] Написать `tests/unit/home.test.ts`: новый аккаунт, всё сделано на сегодня, долг, пройденный контент — в каждом есть «следующее занятие» (SC-005); нагрузка на 7 дней = число сроков по дням; доля ядра этапа по правилу «держится в памяти» из data-model.md (memory_state.mode, memory_state.scheduled_days)
+- [X] T050 [US2] Реализовать `src/shared/plan/home.ts`: следующее занятие (сегодня / завтра / дата, повторы, минуты), нагрузка на 7 дней по memory_state.due и study_day, объём на сегодня (рекомендация, минимум, сделано), текущий этап по learner.current_stage и доля его ядра (FR-028, FR-029, FR-034)
+- [X] T051 [P] [US2] Добавить в дизайн-систему нагрузку недели `ds-week` (столбики по 7 дням с подписями; токены → `design-system/components.css` → `design-system/preview.html` → `design-system/README.md`)
+- [X] T052 [US2] Расширить `src/client/screens/Home.tsx`: блоки «Следующее занятие», «Сегодня», `ds-week`, этап и доля ядра (`ds-progress`), состояние «на сегодня всё»
 
 **Checkpoint**: истории 1 и 2 работают вместе и по отдельности
 

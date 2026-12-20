@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — компоненты v1.1.0
+ * English Coach Design System — компоненты v1.2.0
  * Только var(--ds-*) из tokens.css: здесь нет «сырых» цветов и px.
  * Именование: .ds-<блок>, .ds-<блок>__<элемент>, .ds-<блок>--<модификатор>.
  * Ширина 30rem в @media — граница «телефон / шире»: в условиях @media переменные CSS не работают.
@@ -383,6 +383,13 @@
 /* ========== Сводки ========== */
 .ds-next { display: flex; flex-direction: column; gap: var(--ds-space-1); }
 .ds-next__when { font-size: var(--ds-text-xl); font-weight: var(--ds-weight-bold); line-height: var(--ds-leading-tight); }
+/* Нагрузка на неделю: столбик на день, высота — через --ds-week (0–100%) */
+.ds-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--ds-space-2); align-items: end; }
+.ds-week__day { display: flex; flex-direction: column; align-items: center; gap: var(--ds-space-1); min-width: 0; font-size: var(--ds-text-xs); color: var(--ds-color-text-muted); }
+.ds-week__day--today { color: var(--ds-color-text); font-weight: var(--ds-weight-semibold); }
+.ds-week__count { font-variant-numeric: tabular-nums; }
+.ds-week__bar { display: flex; align-items: flex-end; width: 100%; height: var(--ds-size-week-bar); border-radius: var(--ds-radius-sm); background: var(--ds-color-fill); overflow: hidden; }
+.ds-week__fill { width: 100%; height: var(--ds-week, 0%); background: var(--ds-color-accent); }
 .ds-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--ds-space-3); }
 .ds-stat { display: flex; flex-direction: column; gap: var(--ds-space-0-5); min-width: 0; }
 .ds-stat__value {

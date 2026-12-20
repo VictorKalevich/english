@@ -1,0 +1,123 @@
+import { useState } from 'preact/hooks';
+import type { ExerciseView } from '../../shared/content/exercise.ts';
+import type { Item } from '../../shared/content/types.ts';
+import type { Rating } from '../../shared/events.ts';
+import { speak, speakingText, speechStatus } from '../speech/speak.ts';
+import { Highlight } from './Highlight.tsx';
+import { EXERCISE_LABEL, RATINGS, WHY_LABEL } from './labels.ts';
+
+export function AudioButton({ text, label = 'Послушать' }: { text: string; label?: string }) {
+  const playing = speakingText.value === text;
+  return (
+    <button class={`ds-audio-btn${playing ? ' ds-audio-btn--playing' : ''}`} type="button" onClick={() => void speak(text)}>
+      <svg class="ds-audio-btn__icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M8 5v14l11-7z" fill="currentColor" />
+      </svg>
+      {label}
+    </button>
+  );
+}
+
+function RuToggle({ id, text }: { id: string; text: string }) {
+  const [open, setOpen] = useState(false);
+  return (
+    <>
+      <div class="ds-exercise__tools">
+        <button class="ds-toggle" type="button" aria-pressed={open} aria-controls={id} onClick={() => setOpen(!open)}>
+          По-русски
+        </button>
+      </div>
+      <p class="ds-exercise__translation" id={id} hidden={!open}>
+        {text}
+      </p>
+    </>
+  );
+}
+
+export interface ExerciseCardProps {
+  item: Item;
+  view: ExerciseView;
+  revealed: boolean;
+  warmup?: boolean;
+  onReveal: () => void;
+  onRate: (rating: Rating) => void;
+  onSkip?: () => void;
+  extra?: preact.ComponentChildren;
+}
+
+/** Карточка упражнения по витрине дизайн-системы: подсказка → «Показать ответ» → эталон и оценка. */
+export function ExerciseCard({ item, view, revealed, warmup, onReveal, onRate, onSkip, extra }: ExerciseCardProps) {
+  const why = WHY_LABEL[item.why];
+  const isShadow = view.exercise === 'shadow';
+  return (
+    <article class="ds-card ds-exercise">
+      <div class="ds-exercise__meta">
+        <span class="ds-eyebrow">{warmup ? 'Разминка' : EXERCISE_LABEL[view.exercise]}</span>
+        <span class={why.className}>{why.text}</span>
+        <span class="ds-level">{item.cefr}</span>
+      </div>
+      <p class="ds-exercise__prompt" lang="en">
+        {view.prompt.en}
+      </p>
+      {view.source && (
+        <p class="ds-exercise__answer-text" lang="en">
+          {view.exercise === 'fix' ? <s>{view.source}</s> : isShadow ? <Highlight text={view.source} forms={view.forms} /> : view.source}
+        </p>
+      )}
+      {isShadow && <AudioButton text={view.answer} />}
+      <RuToggle id={`ru-${item.id}-${view.exercise}`} text={view.prompt.ru} />
+      {isShadow && view.rule && (
+        <div class="ds-rule">
+          <p lang="en">
+            {view.rule.en}
+          </p>
+          <RuToggle id={`rule-${item.id}`} text={view.rule.ru} />
+        </div>
+      )}
+      {warmup ? (
+        <button class="ds-btn ds-btn--block" type="button" onClick={onSkip}>
+          Дальше
+        </button>
+      ) : !revealed ? (
+        <button class="ds-btn ds-btn--block" type="button" onClick={onReveal}>
+          Показать ответ
+        </button>
+      ) : (
+        <div class="ds-stack">
+          <div class="ds-exercise__answer">
+            <p class="ds-exercise__answer-text" lang="en">
+              <Highlight text={view.answer} forms={view.forms} />
+            </p>
+            {view.note && <p class="ds-exercise__note">{view.note}</p>}
+            {view.mistake && (
+              <p class="ds-exercise__note" lang="en">
+                {view.mistake.note.en}
+              </p>
+            )}
+            {!isShadow && (
+              <div>
+                <AudioButton text={view.answer} />
+              </div>
+            )}
+            {speechStatus.value === 'no-voice' && (
+              <p class="ds-exercise__note">
+                В браузере нет американского голоса. Установите голос English (United States) в настройках устройства — а пока
+                ответ виден текстом.
+              </p>
+            )}
+          </div>
+          <div class="ds-rating" role="group" aria-label="Оценка ответа">
+            {RATINGS.map(({ rating, label, hint, modifier }) => (
+              <button class={`ds-rating__btn ds-rating__btn--${modifier}`} type="button" aria-pressed="false" onClick={() => onRate(rating)}>
+                {label}
+                <span class="ds-rating__hint">{hint}</span>
+                <span class="ds-rating__key ds-kbd">{rating}</span>
+              </button>
+            ))}
+          </div>
+          {extra && <div class="ds-exercise__extra">{extra}</div>}
+        </div>
+      )}
+    </article>
+  );
+}

@@ -1,16 +1,10 @@
 import { useEffect } from 'preact/hooks';
 import { LocationProvider, Route, Router, useLocation } from 'preact-iso';
+import { flush } from './offline/sync.ts';
+import { Home } from './screens/Home.tsx';
 import { Login } from './screens/Login.tsx';
+import { SessionScreen } from './screens/Session.tsx';
 import { loadMe, me } from './store/session.ts';
-
-function Home() {
-  return (
-    <main class="ds-page ds-stack">
-      <h1 class="ds-title">English Coach</h1>
-      <p class="ds-text-muted">Скоро здесь будут занятия.</p>
-    </main>
-  );
-}
 
 function Splash() {
   return (
@@ -34,7 +28,9 @@ function Guard() {
 
 export function App() {
   useEffect(() => {
-    void loadMe();
+    void loadMe().then(() => {
+      if (me.value) void flush();
+    });
   }, []);
 
   if (me.value === undefined) return <Splash />;
@@ -44,6 +40,7 @@ export function App() {
       <Guard />
       <Router>
         <Route path="/login" component={Login} />
+        <Route path="/session" component={SessionScreen} />
         <Route path="/" component={Home} />
         <Route default component={Home} />
       </Router>

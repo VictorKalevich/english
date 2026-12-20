@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — токены v1.1.0
+ * English Coach Design System — токены v1.2.0
  * Единственное место, где разрешены «сырые» значения цветов и размеров.
  * Компоненты (components.css) и страницы используют только var(--ds-*).
  * Тема по умолчанию — системная; data-theme="light" | "dark" на <html> задаёт её явно.
@@ -123,6 +123,7 @@
   --ds-size-border-strong: 3px;
   --ds-size-focus: 3px;
   --ds-size-swatch: 56px;
+  --ds-size-week-bar: 64px;
 
   /* ---------- Безопасные зоны iPhone ---------- */
   --ds-safe-top: env(safe-area-inset-top, 0px);

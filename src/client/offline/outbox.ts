@@ -1,0 +1,34 @@
+import { signal } from '@preact/signals';
+import { createStore, del, delMany, entries, set } from 'idb-keyval';
+import { compareEvents, MAX_BATCH, type AnswerEvent } from '../../shared/events.ts';
+
+const store = createStore('english-coach-outbox', 'events');
+
+/** Число неотправленных ответов — для метки на экране (FR-037). */
+export const pendingCount = signal(0);
+
+async function refreshCount(): Promise<void> {
+  pendingCount.value = (await entries(store).catch(() => [])).length;
+}
+
+export async function enqueue(event: AnswerEvent): Promise<void> {
+  await set(event.id, event, store);
+  await refreshCount();
+}
+
+export async function pendingEvents(): Promise<AnswerEvent[]> {
+  const all = (await entries<string, AnswerEvent>(store).catch(() => [])).map(([, event]) => event);
+  return all.sort(compareEvents);
+}
+
+export async function nextBatch(): Promise<AnswerEvent[]> {
+  return (await pendingEvents()).slice(0, MAX_BATCH);
+}
+
+export async function removeEvents(ids: string[]): Promise<void> {
+  if (ids.length === 1) await del(ids[0]!, store);
+  else if (ids.length > 1) await delMany(ids, store);
+  await refreshCount();
+}
+
+void refreshCount();

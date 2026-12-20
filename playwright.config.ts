@@ -13,7 +13,7 @@ export default defineConfig({
     { name: 'webkit-iphone', use: { ...devices['iPhone 15'] } },
   ],
   webServer: {
-    command: 'npm run dev',
+    command: 'npx vite dev --port 5173 --strictPort',
     url: 'http://localhost:5173/api/health',
     reuseExistingServer: true,
     timeout: 120_000,

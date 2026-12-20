@@ -4,6 +4,7 @@ import { PORTION_SECONDS } from '../../shared/plan/queue.ts';
 import { continuePortion, current, finish, leech, phase, rate, reveal, session, skip, start } from '../session/engine.ts';
 import { useSessionKeys } from '../session/keyboard.ts';
 import { ExerciseCard } from '../ui/Exercise.tsx';
+import { SpeakingCard } from '../ui/Speaking.tsx';
 import { SyncBadge } from '../ui/SyncBadge.tsx';
 import { AnswerExtras, LeechSheet, TopicLine } from '../ui/SessionExtras.tsx';
 import { VolumeLine } from '../ui/HomeBlocks.tsx';
@@ -43,7 +44,7 @@ export function SessionScreen() {
 
   const c = current.value;
   useSessionKeys({
-    onRate: c?.revealed && c.task.kind !== 'warmup' && !leech.value ? (r) => void rate(r) : undefined,
+    onRate: c?.revealed && c.task.kind !== 'warmup' && c.task.kind !== 'speaking' && !leech.value ? (r) => void rate(r) : undefined,
     onReveal: c && !c.revealed ? (c.task.kind === 'warmup' ? () => void skip() : reveal) : undefined,
   });
 
@@ -97,18 +98,22 @@ export function SessionScreen() {
     <main class="ds-page ds-stack">
       <PortionHeader />
       {(isCheck || c.task.kind === 'new') && <TopicLine topicId={c.task.topicId} />}
-      <ExerciseCard
-        key={`${c.task.subjectId}-${c.shownAt}`}
-        item={c.item}
-        view={c.view}
-        revealed={c.revealed}
-        warmup={c.task.kind === 'warmup'}
-        label={isCheck ? 'Проверка перед темой' : undefined}
-        onReveal={reveal}
-        onRate={(r) => void rate(r)}
-        onSkip={() => void skip()}
-        extra={isCheck ? undefined : <AnswerExtras />}
-      />
+      {c.speaking ? (
+        <SpeakingCard key={c.shownAt} task={c.speaking} phrases={c.phrases ?? []} onRate={(r) => void rate(r)} />
+      ) : (
+        <ExerciseCard
+          key={`${c.task.subjectId}-${c.shownAt}`}
+          item={c.item!}
+          view={c.view!}
+          revealed={c.revealed}
+          warmup={c.task.kind === 'warmup'}
+          label={isCheck ? 'Проверка перед темой' : undefined}
+          onReveal={reveal}
+          onRate={(r) => void rate(r)}
+          onSkip={() => void skip()}
+          extra={isCheck ? undefined : <AnswerExtras />}
+        />
+      )}
       <LeechSheet />
       <button class="ds-link-btn" type="button" onClick={() => void finish()}>
         Закончить на сегодня

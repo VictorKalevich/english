@@ -1,7 +1,7 @@
 import { signal } from '@preact/signals';
 import { createStore, del, get, set } from 'idb-keyval';
 import { chooseExercise, type ExerciseView } from '../../shared/content/exercise.ts';
-import type { Item } from '../../shared/content/types.ts';
+import type { Item, SpeakingTask } from '../../shared/content/types.ts';
 import type { AnswerEvent, Rating } from '../../shared/events.ts';
 import { dayKey } from '../../shared/plan/day.ts';
 import { planDay } from '../../shared/plan/queue.ts';
@@ -23,7 +23,7 @@ import {
 } from '../../shared/plan/session.ts';
 import type { MemoryState } from '../../shared/srs/apply-event.ts';
 import { getSchedulers } from '../../shared/srs/scheduler.ts';
-import { loadItems } from '../content/loader.ts';
+import { loadItems, loadSpeaking } from '../content/loader.ts';
 import { deviceKind, tzOffset } from '../device.ts';
 import { enqueue } from '../offline/outbox.ts';
 import { flush } from '../offline/sync.ts';
@@ -41,8 +41,11 @@ export type Phase = 'idle' | 'loading' | 'task' | 'portion-end' | 'finished' | '
 
 export interface CurrentTask {
   task: SessionTask;
-  item: Item;
-  view: ExerciseView;
+  /** Выражение и упражнение; у говорения — `speaking` и формы опорных выражений. */
+  item?: Item;
+  view?: ExerciseView;
+  speaking?: SpeakingTask;
+  phrases?: string[];
   revealed: boolean;
   shownAt: number;
 }
@@ -58,9 +61,18 @@ export const LEECH_LAPSES = 6;
 const store = createStore('english-coach-session', 'session');
 const KEY = 'current';
 let items = new Map<string, Item>();
+let speakingTasks = new Map<string, SpeakingTask>();
 
 function today(): string {
   return dayKey(new Date(), tzOffset());
+}
+
+/** Задания на говорение всех открытых этапов. */
+export async function loadSpeakingTasks(): Promise<Map<string, SpeakingTask>> {
+  const m = manifest.value!;
+  const stage = learner.value?.currentStage ?? 1;
+  const lists = await Promise.all(m.stages.filter((st) => st.id <= stage).map((st) => loadSpeaking(m, st.id)));
+  return new Map(lists.flat().map((task) => [task.id, task]));
 }
 
 async function persist(): Promise<void> {
@@ -76,8 +88,14 @@ function show(): void {
     void del(KEY, store).catch(() => undefined);
     return;
   }
-  const item = items.get(task.subjectId)!;
-  current.value = { task, item, view: chooseExercise(item, memory.value.get(task.subjectId) ?? null, task.kind), revealed: false, shownAt: Date.now() };
+  if (task.kind === 'speaking') {
+    const speaking = speakingTasks.get(task.subjectId)!;
+    const phrases = speaking.keyPhrases.map((id) => items.get(id)?.form).filter((form): form is string => Boolean(form));
+    current.value = { task, speaking, phrases, revealed: true, shownAt: Date.now() };
+  } else {
+    const item = items.get(task.subjectId)!;
+    current.value = { task, item, view: chooseExercise(item, memory.value.get(task.subjectId) ?? null, task.kind), revealed: false, shownAt: Date.now() };
+  }
   phase.value = 'task';
 }
 
@@ -106,6 +124,7 @@ export async function start(options: { minimal?: boolean } = {}): Promise<void> 
       newAllowance: options.minimal ? 0 : limits.newAllowance,
       maxReviews: options.minimal ? MIN_DAY_REVIEWS : limits.maxReviews,
       warmupSize: options.minimal ? 0 : undefined,
+      speaking: !options.minimal,
     });
     if (plan.tasks.length === 0) {
       phase.value = 'empty';
@@ -114,7 +133,11 @@ export async function start(options: { minimal?: boolean } = {}): Promise<void> 
     s = createSession(crypto.randomUUID(), today(), plan);
     if (options.minimal) await record(event(DAY_SUBJECT, s, { kind: 'day_minimal' }));
   }
-  items = await loadItems(m, s.queue.map((task) => task.topicId));
+  speakingTasks = await loadSpeakingTasks();
+  const topicIds = s.queue.flatMap((task) =>
+    task.kind === 'speaking' ? (speakingTasks.get(task.subjectId)?.keyPhrases ?? []).map((id) => id.split('.')[0]!) : [task.topicId],
+  );
+  items = await loadItems(m, topicIds);
   session.value = s;
   await persist();
   void flush();
@@ -125,7 +148,7 @@ export function reveal(): void {
   const c = current.value;
   if (!c || c.revealed) return;
   current.value = { ...c, revealed: true };
-  if (learner.value?.autoplay !== false) void speak(c.view.answer);
+  if (learner.value?.autoplay !== false && c.view) void speak(c.view.answer);
 }
 
 async function advance(next: Session): Promise<void> {
@@ -141,7 +164,7 @@ async function advance(next: Session): Promise<void> {
   show();
 }
 
-function event(subjectId: string, s: Session, fields: Pick<AnswerEvent, 'kind'> & Partial<AnswerEvent>): AnswerEvent {
+function event(subjectId: string, s: Pick<Session, 'id' | 'dayKey' | 'portionNo'>, fields: Pick<AnswerEvent, 'kind'> & Partial<AnswerEvent>): AnswerEvent {
   return {
     id: crypto.randomUUID(),
     subjectId,
@@ -195,8 +218,9 @@ export async function rate(rating: Rating): Promise<void> {
   const s = session.value;
   if (!c || !s || !c.revealed) return;
   const now = new Date();
-  const kind = c.task.kind === 'known_check' ? 'known_check' : c.task.kind === 'entry_check' ? 'entry_check' : 'review';
-  const state = await record(event(c.task.subjectId, s, { kind, exercise: c.view.exercise, rating, answeredAt: now.toISOString(), activeMs: Math.min(MAX_ACTIVE_MS, Date.now() - c.shownAt) }));
+  const kind = c.task.kind === 'known_check' || c.task.kind === 'entry_check' || c.task.kind === 'speaking' ? c.task.kind : 'review';
+  const exercise = c.view?.exercise ?? c.speaking!.format;
+  const state = await record(event(c.task.subjectId, s, { kind, exercise, rating, answeredAt: now.toISOString(), activeMs: Math.min(MAX_ACTIVE_MS, Date.now() - c.shownAt) }));
   let next = answer(s, rating, state, now);
   if (c.task.kind === 'entry_check') next = await applyEntryCheck(next, c.task.topicId);
   if (rating === 1 && c.task.kind !== 'entry_check' && state && state.lapses >= LEECH_LAPSES) leech.value = c.task.subjectId;
@@ -218,7 +242,7 @@ export async function reportOtherError(errorKind: ErrorKind): Promise<void> {
   const c = current.value;
   const s = session.value;
   if (!c || !s) return;
-  await record(event(c.task.subjectId, s, { kind: 'other_error', errorKind, exercise: c.view.exercise }));
+  await record(event(c.task.subjectId, s, { kind: 'other_error', errorKind, exercise: c.view?.exercise ?? null }));
   const m = manifest.value!;
   const queued = new Set(s.queue.slice(s.index).map((task) => task.subjectId));
   const pick = pickMistakeItem(m.items, memory.value, errorKind, queued);
@@ -272,5 +296,12 @@ export async function finish(): Promise<void> {
 }
 
 export function itemTitle(subjectId: string): string {
-  return items.get(subjectId)?.form ?? subjectId;
+  return items.get(subjectId)?.form ?? speakingTasks.get(subjectId)?.topic.en ?? subjectId;
+}
+
+/** Контрольное задание этапа вне занятия: пройдено — 3, не пройдено — 1 (FR-032). */
+export async function recordControl(taskId: string, passed: boolean): Promise<void> {
+  const s = { id: `control-${crypto.randomUUID()}`, dayKey: today(), portionNo: 0 };
+  await record(event(taskId, s, { kind: 'stage_control', exercise: 'stage_control', rating: passed ? 3 : 1 }));
+  await flush();
 }

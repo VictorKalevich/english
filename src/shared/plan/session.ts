@@ -66,8 +66,8 @@ export function answer(session: Session, rating: Rating | null, state: MemorySta
     const at = Math.min(queue.length, session.index + 1 + gap);
     queue.splice(at, 0, { subjectId: task.subjectId, topicId: task.topicId, kind: 'review', attempt: task.attempt + 1 });
   };
-  // Проверка темы не планирует повторов: её ответы решают, учить ли тему.
-  if (task.kind !== 'entry_check') {
+  // Проверка темы и говорение не повторяются внутри занятия: у них свои правила.
+  if (task.kind !== 'entry_check' && task.kind !== 'speaking') {
     if (rating === 1) repeat(AGAIN_GAP);
     else if (rating !== null && state && state.mode === 'learning' && Date.parse(state.due) - now.getTime() <= LEARNING_WINDOW_MS) repeat(LEARNING_GAP);
   }

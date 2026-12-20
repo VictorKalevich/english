@@ -14,9 +14,11 @@ export interface PlannedTask {
 export interface PlanInput {
   now: Date;
   tzOffset: number;
-  manifest: Pick<Manifest, 'items' | 'topics'>;
+  manifest: Pick<Manifest, 'items' | 'topics'> & Partial<Pick<Manifest, 'speaking'>>;
   states: ReadonlyMap<string, MemoryState>;
   schedulers: Schedulers;
+  /** Добавить говорение в конец занятия (не в минимальный день). */
+  speaking?: boolean;
   currentStage: StageId;
   /** Сколько новых выражений можно ввести сегодня (с учётом уже введённых). */
   newAllowance: number;
@@ -32,7 +34,9 @@ export interface DayPlan {
 }
 
 /** Секунды на задание для нарезки порций (research.md R9), пока нет своей статистики ученика. */
-export const TASK_SECONDS: Record<TaskKind, number> = { warmup: 15, review: 25, known_check: 25, entry_check: 20, new: 90 };
+export const TASK_SECONDS: Record<TaskKind, number> = { warmup: 15, review: 25, known_check: 25, entry_check: 20, new: 90, speaking: 300 };
+/** Доля новых выражений из следующего этапа (принцип III, FR-033). */
+export const NEXT_STAGE_SHARE = 0.2;
 export const PORTION_SECONDS = 6 * 60;
 
 export function endOfToday(now: Date, tzOffset: number): Date {
@@ -74,6 +78,33 @@ export function unintroduced(manifest: Pick<Manifest, 'items' | 'topics'>, state
   );
 }
 
+/**
+ * Новые выражения дня: около 80% — текущий этап (недоученное из прошлых — после него), около 20% — следующий, если
+ * он есть в контенте (FR-033). Не хватает одного — добираем из другого.
+ */
+export function pickNew(manifest: Pick<Manifest, 'items' | 'topics'>, states: ReadonlyMap<string, MemoryState>, currentStage: StageId, count: number): ItemIndexEntry[] {
+  if (count <= 0) return [];
+  const all = unintroduced(manifest, states, 2);
+  const current = [...all.filter((item) => item.stage === currentStage), ...all.filter((item) => item.stage < currentStage)];
+  const next = all.filter((item) => item.stage === currentStage + 1);
+  const nextCount = Math.min(next.length, Math.round(count * NEXT_STAGE_SHARE));
+  const fromCurrent = current.slice(0, count - nextCount);
+  const fromNext = next.slice(0, count - fromCurrent.length);
+  return [...fromCurrent, ...fromNext];
+}
+
+/** Говорение в конце занятия: сначала то, что пора повторить, иначе новое задание текущего этапа (FR-031). */
+export function pickSpeaking(input: Pick<PlanInput, 'now' | 'tzOffset' | 'states' | 'currentStage'> & { speaking: Manifest['speaking'] }): PlannedTask | null {
+  const limit = endOfToday(input.now, input.tzOffset).getTime();
+  const tasks = input.speaking.filter((task) => task.format !== 'stage_control' && task.stage <= input.currentStage);
+  const due = tasks
+    .map((task) => ({ task, state: input.states.get(task.id) }))
+    .filter(({ state }) => state && effectiveMode(state, input.now) !== 'suspended' && Date.parse(state.due) <= limit)
+    .sort((a, b) => Date.parse(a.state!.due) - Date.parse(b.state!.due));
+  const chosen = due[0]?.task ?? tasks.find((task) => !input.states.has(task.id));
+  return chosen ? { subjectId: chosen.id, topicId: 'speaking', kind: 'speaking' } : null;
+}
+
 /** План дня: разминка → повторы → новые выражения по темам (FR-018, FR-022). */
 export function planDay(input: PlanInput): DayPlan {
   const reviews = dueToday(input).slice(0, input.maxReviews ?? Number.POSITIVE_INFINITY);
@@ -86,9 +117,9 @@ export function planDay(input: PlanInput): DayPlan {
     .slice(0, input.warmupSize ?? 4)
     .map((state): PlannedTask => ({ subjectId: state.subjectId, topicId: index.get(state.subjectId)!.topic, kind: 'warmup' }));
 
-  const news = unintroduced(input.manifest, input.states, input.currentStage)
-    .slice(0, Math.max(0, input.newAllowance))
-    .map((item): PlannedTask => ({ subjectId: item.id, topicId: item.topic, kind: 'new' }));
+  const news = pickNew(input.manifest, input.states, input.currentStage, input.newAllowance).map(
+    (item): PlannedTask => ({ subjectId: item.id, topicId: item.topic, kind: 'new' }),
+  );
 
   // Перед первой новой порцией ещё не начатой темы — проверка из 5 заданий (FR-019).
   const withChecks: PlannedTask[] = [];
@@ -103,7 +134,13 @@ export function planDay(input: PlanInput): DayPlan {
     withChecks.push(task);
   }
 
-  return { tasks: [...(warmup.length >= 3 ? warmup : []), ...reviews, ...withChecks], dueCount: reviews.length, newCount: news.length };
+  const speaking = input.speaking && input.manifest.speaking ? pickSpeaking({ ...input, speaking: input.manifest.speaking }) : null;
+
+  return {
+    tasks: [...(warmup.length >= 3 ? warmup : []), ...reviews, ...withChecks, ...(speaking ? [speaking] : [])],
+    dueCount: reviews.length,
+    newCount: news.length,
+  };
 }
 
 /** Индекс в очереди, куда вернуть выражение после «Не вспомнил» или шага обучения (FR-016). */

@@ -158,4 +158,22 @@ describe('POST /api/events', () => {
     expect(fifteenth.body.days[0]).toMatchObject({ dayKey: dayKeyOf(14) });
     expect(fifteenth.body.days[0].recommendedPortions).toBeGreaterThanOrEqual(2);
   });
+
+  it('говорение получает свой интервал; пройденное контрольное задание открывает этап 2', async () => {
+    const { cookie } = await login('events12@example.test');
+    const speaking = await send(cookie, [event({ subjectId: 's1.monologue.my-typical-workday', kind: 'speaking', exercise: 'monologue_321', rating: 3 })]);
+    expect(speaking.body.states[0]).toMatchObject({ subjectId: 's1.monologue.my-typical-workday', reps: 1 });
+    expect(speaking.body.days[0].speaking).toBe(1);
+    const failed = await send(cookie, [event({ subjectId: 's1.control.everyday-topics', kind: 'stage_control', exercise: 'stage_control', rating: 1 })]);
+    expect(failed.body.learner.currentStage).toBe(1);
+    const passed = await send(cookie, [event({ subjectId: 's1.control.everyday-topics', kind: 'stage_control', exercise: 'stage_control', rating: 3 })]);
+    expect(passed.body.learner.currentStage).toBe(2);
+    expect(passed.body.states).toEqual([]);
+  });
+
+  it('контрольное задание: оценка только 1 или 3', async () => {
+    const { cookie } = await login('events13@example.test');
+    const e = event({ subjectId: 's1.control.everyday-topics', kind: 'stage_control', exercise: 'stage_control', rating: 4 });
+    expect((await send(cookie, [e])).body.rejected).toEqual([{ id: e.id, reason: 'invalid' }]);
+  });
 });

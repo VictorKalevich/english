@@ -97,3 +97,8 @@ export function stageProgress(
   const share = core.length ? held / core.length : 0;
   return { stage, core: core.length, held, share, toGate: Math.max(0, Math.ceil(core.length * gateShare) - held) };
 }
+
+/** Контрольное задание этапа доступно, когда держится в памяти не меньше доли ядра из порога (FR-032). */
+export function controlAvailable(progress: StageProgress, gateShare: number): boolean {
+  return progress.core > 0 && progress.share >= gateShare;
+}

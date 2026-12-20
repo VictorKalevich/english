@@ -4,6 +4,7 @@ import { tzOffset } from '../device.ts';
 import { days, learner, manifest, memory } from '../store/data.ts';
 import { todayVolume } from '../store/volume.ts';
 import { PORTION_SECONDS } from '../../shared/plan/queue.ts';
+import { useLocation } from 'preact-iso';
 import { plural } from './labels.ts';
 
 const WEEKDAYS = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
@@ -82,6 +83,7 @@ export function WeekCard() {
 
 /** Текущий этап и доля его ядра, которая держится в памяти. */
 export function StageCard() {
+  const { route } = useLocation();
   const m = manifest.value;
   if (!m) return null;
   const stageId = learner.value?.currentStage ?? 1;
@@ -108,6 +110,11 @@ export function StageCard() {
           ? `До следующего этапа: ещё ${progress.toGate} ${plural(progress.toGate, 'выражение', 'выражения', 'выражений')} ядра с интервалом от 3 недель`
           : 'Порог этапа достигнут — можно пройти контрольное задание'}
       </span>
+      <div>
+        <button class="ds-link-btn" type="button" onClick={() => route('/stage')}>
+          Подробнее об этапе
+        </button>
+      </div>
     </div>
   );
 }

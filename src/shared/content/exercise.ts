@@ -2,7 +2,7 @@ import type { Exercise } from '../events.ts';
 import type { MemoryState } from '../srs/apply-event.ts';
 import type { Bilingual, Item } from './types.ts';
 
-export type TaskKind = 'warmup' | 'new' | 'review' | 'known_check' | 'entry_check';
+export type TaskKind = 'warmup' | 'new' | 'review' | 'known_check' | 'entry_check' | 'speaking';
 
 export interface ExerciseView {
   subjectId: string;

@@ -199,12 +199,12 @@ quickstart.md
 **Independent Test**: говорение появляется в занятии и возвращается позже; при пороге ядра доступно контрольное
 задание; после него текущий этап — 2
 
-- [ ] T071 [P] [US6] Написать `tests/unit/stage.test.ts`: доля ядра и порог Stage.gate.coreShare / Stage.gate.minIntervalDays, контрольное задание недоступно ниже порога, смесь новых 80/20 и откат на текущий этап, если следующего нет в контенте (FR-032, FR-033)
-- [ ] T072 [P] [US6] Добавить в дизайн-систему чек-лист `ds-checklist` (токены → `design-system/components.css` → `design-system/preview.html` → `design-system/README.md`)
-- [ ] T073 [US6] Реализовать `src/shared/plan/stage.ts` (прогресс этапа, доступность контрольного задания, текущий этап из learner.current_stage) и смесь 80/20 новых в `src/shared/plan/queue.ts`; говорение в конце занятия по сроку (SpeakingTask с удержанием 0.90)
-- [ ] T074 [US6] В `src/shared/srs/apply-event.ts` и `src/worker/routes/events.ts` обработать `speaking` и `stage_control` (пройдено → learner.current_stage + 1) с тестами в `tests/worker/events.test.ts`
-- [ ] T075 [US6] Сделать `src/client/screens/Speaking.tsx`: монолог 3/2/1 (`ds-timer`, три подхода по SpeakingTask.seconds), вопрос с таймером, образец SpeakingTask.model, опорные выражения SpeakingTask.keyPhrases, `ds-checklist` по SpeakingTask.checklist, самооценка
-- [ ] T076 [US6] Сделать `src/client/screens/Stage.tsx`: доля ядра и сколько осталось до порога, запуск контрольного задания (5 тем по 2 минуты), результат
+- [X] T071 [P] [US6] Написать `tests/unit/stage.test.ts`: доля ядра и порог Stage.gate.coreShare / Stage.gate.minIntervalDays, контрольное задание недоступно ниже порога, смесь новых 80/20 и откат на текущий этап, если следующего нет в контенте (FR-032, FR-033)
+- [X] T072 [P] [US6] Добавить в дизайн-систему чек-лист `ds-checklist` (токены → `design-system/components.css` → `design-system/preview.html` → `design-system/README.md`)
+- [X] T073 [US6] Реализовать `src/shared/plan/stage.ts` (прогресс этапа, доступность контрольного задания, текущий этап из learner.current_stage) и смесь 80/20 новых в `src/shared/plan/queue.ts`; говорение в конце занятия по сроку (SpeakingTask с удержанием 0.90)
+- [X] T074 [US6] В `src/shared/srs/apply-event.ts` и `src/worker/routes/events.ts` обработать `speaking` и `stage_control` (пройдено → learner.current_stage + 1) с тестами в `tests/worker/events.test.ts`
+- [X] T075 [US6] Сделать `src/client/screens/Speaking.tsx`: монолог 3/2/1 (`ds-timer`, три подхода по SpeakingTask.seconds), вопрос с таймером, образец SpeakingTask.model, опорные выражения SpeakingTask.keyPhrases, `ds-checklist` по SpeakingTask.checklist, самооценка
+- [X] T076 [US6] Сделать `src/client/screens/Stage.tsx`: доля ядра и сколько осталось до порога, запуск контрольного задания (5 тем по 2 минуты), результат
 
 **Checkpoint**: история 6 проверяется отдельно
 

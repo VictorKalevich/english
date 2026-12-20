@@ -255,9 +255,9 @@ quickstart.md
 
 **Independent Test**: выгрузка содержит все ответы; после удаления вход начинается с пустого прогресса
 
-- [ ] T098 [P] [US8] Написать `tests/worker/me.test.ts`: выгрузка содержит learner, answer_event, study_day, problem_report только своего пользователя; удаление без `{ confirm: "DELETE" }` — `400`; после удаления строк пользователя нет ни в одной таблице
-- [ ] T099 [US8] Реализовать `GET /api/me/export` и `DELETE /api/me` в `src/worker/routes/me.ts` по contracts/api.md (удаление одной пачкой `batch()` по всем таблицам data-model.md, затем `user`, сброс cookie)
-- [ ] T100 [US8] Сделать экран `src/client/screens/Me.tsx`: выгрузка файлом, удаление с подтверждением (`ds-sheet`), выход из аккаунта
+- [X] T098 [P] [US8] Написать `tests/worker/me.test.ts`: выгрузка содержит learner, answer_event, study_day, problem_report только своего пользователя; удаление без `{ confirm: "DELETE" }` — `400`; после удаления строк пользователя нет ни в одной таблице
+- [X] T099 [US8] Реализовать `GET /api/me/export` и `DELETE /api/me` в `src/worker/routes/me.ts` по contracts/api.md (удаление одной пачкой `batch()` по всем таблицам data-model.md, затем `user`, сброс cookie)
+- [X] T100 [US8] Сделать экран `src/client/screens/Me.tsx`: выгрузка файлом, удаление с подтверждением (`ds-sheet`), выход из аккаунта
 
 **Checkpoint**: все истории работают
 

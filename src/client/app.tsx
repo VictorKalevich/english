@@ -6,6 +6,7 @@ import { ensureData } from './store/data.ts';
 import { Settings } from './screens/Settings.tsx';
 import { StageScreen } from './screens/Stage.tsx';
 import { Admin } from './screens/Admin.tsx';
+import { MeScreen } from './screens/Me.tsx';
 import { Home } from './screens/Home.tsx';
 import { Login } from './screens/Login.tsx';
 import { SessionScreen } from './screens/Session.tsx';
@@ -54,6 +55,7 @@ export function App() {
         <Route path="/settings" component={Settings} />
         <Route path="/stage" component={StageScreen} />
         <Route path="/admin" component={Admin} />
+        <Route path="/me" component={MeScreen} />
         <Route path="/" component={Home} />
         <Route default component={Home} />
       </Router>

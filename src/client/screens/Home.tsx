@@ -62,6 +62,9 @@ export function Home() {
           <button class="ds-link-btn" type="button" onClick={() => route('/settings')}>
             Настройки
           </button>
+          <button class="ds-link-btn" type="button" onClick={() => route('/me')}>
+            Мои данные
+          </button>
           {me.value?.isAdmin && (
             <button class="ds-link-btn" type="button" onClick={() => route('/admin')}>
               Администратор

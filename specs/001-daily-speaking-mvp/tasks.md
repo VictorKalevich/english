@@ -179,14 +179,14 @@ quickstart.md
 **Independent Test**: одна и та же порция на трёх платформах; при отключённой сети порция заканчивается, после
 возврата сети ответы видны на другом устройстве
 
-- [ ] T063 [P] [US5] Написать `tests/e2e/offline.spec.ts`: сеть отключается посреди порции (`context.setOffline`), порция заканчивается, видна метка неотправленных ответов, после возврата сети очередь пуста и на сервере нет дублей (SC-004)
-- [ ] T064 [P] [US5] Создать иконки приложения: исходник `public/icons/icon.svg` и скрипт `scripts/make-icons.ts` (рендер PNG 180/192/512 и maskable через Playwright) → `public/icons/*.png`
-- [ ] T065 [P] [US5] Создать `public/manifest.webmanifest`: `id`, `start_url: /`, `display: standalone`, `name`/`short_name` по-русски, `theme_color`/`background_color` из токенов, иконки из T064
-- [ ] T066 [US5] Написать `public/sw.js` по research.md R5 (навигация — сеть с откатом на кеш `index.html`; `/assets/*` и `/content/*` — кеш; `/api/*` не перехватывается) и регистрацию в `src/client/main.tsx`
-- [ ] T067 [US5] Расширить `src/client/offline/sync.ts`: отправка на `online`, на `visibilitychange` → видимая, `navigator.storage.persist()` при первом запуске, обработка `QuotaExceededError`; обновление состояния с сервера при возврате на экран (общий прогресс устройств)
-- [ ] T068 [P] [US5] Добавить в дизайн-систему метку неотправленных ответов `ds-sync`, выбор из списка `ds-select` (токены → `design-system/components.css` → `design-system/preview.html` → `design-system/README.md`)
-- [ ] T069 [US5] Показать `ds-sync` в шапке занятия и главного экрана; предупреждение при выходе из аккаунта с неотправленными ответами в `src/client/app.tsx`
-- [ ] T070 [US5] Реализовать `PUT /api/me/settings` в `src/worker/routes/me.ts` (learner.voice_uri, learner.autoplay) и экран `src/client/screens/Settings.tsx`: выбор голоса из доступных en-US с пробным прослушиванием, автопроигрывание эталона, подсказка, как установить голос (FR-039)
+- [X] T063 [P] [US5] Написать `tests/e2e/offline.spec.ts`: сеть отключается посреди порции (`context.setOffline`), порция заканчивается, видна метка неотправленных ответов, после возврата сети очередь пуста и на сервере нет дублей (SC-004)
+- [X] T064 [P] [US5] Создать иконки приложения: исходник `public/icons/icon.svg` и скрипт `scripts/make-icons.ts` (рендер PNG 180/192/512 и maskable через Playwright) → `public/icons/*.png`
+- [X] T065 [P] [US5] Создать `public/manifest.webmanifest`: `id`, `start_url: /`, `display: standalone`, `name`/`short_name` по-русски, `theme_color`/`background_color` из токенов, иконки из T064
+- [X] T066 [US5] Написать `public/sw.js` по research.md R5 (навигация — сеть с откатом на кеш `index.html`; `/assets/*` и `/content/*` — кеш; `/api/*` не перехватывается) и регистрацию в `src/client/main.tsx`
+- [X] T067 [US5] Расширить `src/client/offline/sync.ts`: отправка на `online`, на `visibilitychange` → видимая, `navigator.storage.persist()` при первом запуске, обработка `QuotaExceededError`; обновление состояния с сервера при возврате на экран (общий прогресс устройств)
+- [X] T068 [P] [US5] Добавить в дизайн-систему метку неотправленных ответов `ds-sync`, выбор из списка `ds-select` (токены → `design-system/components.css` → `design-system/preview.html` → `design-system/README.md`)
+- [X] T069 [US5] Показать `ds-sync` в шапке занятия и главного экрана; предупреждение при выходе из аккаунта с неотправленными ответами в `src/client/app.tsx`
+- [X] T070 [US5] Реализовать `PUT /api/me/settings` в `src/worker/routes/me.ts` (learner.voice_uri, learner.autoplay) и экран `src/client/screens/Settings.tsx`: выбор голоса из доступных en-US с пробным прослушиванием, автопроигрывание эталона, подсказка, как установить голос (FR-039)
 
 **Checkpoint**: история 5 проверяется отдельно (без ручной проверки на устройствах — она в Phase 11)
 

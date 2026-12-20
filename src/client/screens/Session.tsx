@@ -1,10 +1,10 @@
 import { useEffect } from 'preact/hooks';
 import { useLocation } from 'preact-iso';
 import { PORTION_SECONDS } from '../../shared/plan/queue.ts';
-import { pendingCount } from '../offline/outbox.ts';
 import { continuePortion, current, finish, leech, phase, rate, reveal, session, skip, start } from '../session/engine.ts';
 import { useSessionKeys } from '../session/keyboard.ts';
 import { ExerciseCard } from '../ui/Exercise.tsx';
+import { SyncBadge } from '../ui/SyncBadge.tsx';
 import { AnswerExtras, LeechSheet, TopicLine } from '../ui/SessionExtras.tsx';
 import { VolumeLine } from '../ui/HomeBlocks.tsx';
 import { todayDone } from '../store/volume.ts';
@@ -22,9 +22,9 @@ function PortionHeader() {
             <span class={`ds-portions__dot${i + 1 < s.portionNo ? ' ds-portions__dot--done' : ' ds-portions__dot--current'}`} />
           ))}
         </div>
-        <span class="ds-text-sm ds-text-muted">
-          Порция {s.portionNo}
-          {pendingCount.value > 0 ? ` · не отправлено: ${pendingCount.value}` : ''}
+        <span class="ds-row">
+          <SyncBadge />
+          <span class="ds-text-sm ds-text-muted">Порция {s.portionNo}</span>
         </span>
       </div>
       <div class="ds-progress">

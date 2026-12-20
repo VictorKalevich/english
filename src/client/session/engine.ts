@@ -159,7 +159,13 @@ function event(subjectId: string, s: Session, fields: Pick<AnswerEvent, 'kind'> 
 }
 
 async function record(e: AnswerEvent): Promise<MemoryState | null> {
-  await enqueue(e);
+  try {
+    await enqueue(e);
+  } catch (error) {
+    // Память устройства заполнена: ответ всё равно применяем, но сохранить его в очередь не вышло.
+    console.error(error);
+    showToast('Не хватает памяти устройства: ответ не сохранён. Освободите место и обновите страницу.');
+  }
   const state = await applyLocal(e);
   void flush();
   return state;

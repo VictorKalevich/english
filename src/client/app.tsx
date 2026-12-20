@@ -1,6 +1,9 @@
 import { useEffect } from 'preact/hooks';
 import { LocationProvider, Route, Router, useLocation } from 'preact-iso';
-import { flush } from './offline/sync.ts';
+import { startBackgroundSync } from './offline/background.ts';
+import { phase } from './session/engine.ts';
+import { ensureData } from './store/data.ts';
+import { Settings } from './screens/Settings.tsx';
 import { Home } from './screens/Home.tsx';
 import { Login } from './screens/Login.tsx';
 import { SessionScreen } from './screens/Session.tsx';
@@ -30,7 +33,11 @@ function Guard() {
 export function App() {
   useEffect(() => {
     void loadMe().then(() => {
-      if (me.value) void flush();
+      if (!me.value) return;
+      // Вернулись в приложение вне занятия — подтянуть прогресс с других устройств (FR-036).
+      startBackgroundSync(() => {
+        if (me.value && phase.value !== 'task' && phase.value !== 'portion-end') void ensureData(true).catch(() => undefined);
+      });
     });
   }, []);
 
@@ -42,6 +49,7 @@ export function App() {
       <Router>
         <Route path="/login" component={Login} />
         <Route path="/session" component={SessionScreen} />
+        <Route path="/settings" component={Settings} />
         <Route path="/" component={Home} />
         <Route default component={Home} />
       </Router>

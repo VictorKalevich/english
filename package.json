@@ -15,6 +15,7 @@
     "typecheck": "wrangler types && tsc -p tsconfig.json && tsc -p tsconfig.worker.json && tsc -p tsconfig.node.json",
     "content:check": "node scripts/content-check.ts",
     "content:build": "node scripts/content-build.ts",
+    "icons": "node scripts/make-icons.ts",
     "test": "npm run typecheck && npm run content:check && npm run content:build && vitest run",
     "test:e2e": "npm run content:build && playwright test"
   },

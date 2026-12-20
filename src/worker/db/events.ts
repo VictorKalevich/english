@@ -29,6 +29,8 @@ export function insertEvents(db: D1Database, userId: string, events: AnswerEvent
 
 export interface DayDelta {
   dayKey: string;
+  /** Рекомендация, действующая в этот день; пишется только при создании строки дня (FR-024). */
+  recommendedPortions: number | null;
   activeSeconds: number;
   reviews: number;
   news: number;
@@ -43,9 +45,10 @@ export function upsertDays(db: D1Database, userId: string, deltas: DayDelta[]): 
   return [
     db
       .prepare(
-        `INSERT INTO study_day (user_id, day_key, active_seconds, reviews, news, speaking, minimal)
+        `INSERT INTO study_day (user_id, day_key, active_seconds, reviews, news, speaking, minimal, recommended_portions)
          SELECT ?1, json_extract(value, '$.dayKey'), json_extract(value, '$.activeSeconds'), json_extract(value, '$.reviews'),
-                json_extract(value, '$.news'), json_extract(value, '$.speaking'), json_extract(value, '$.minimal')
+                json_extract(value, '$.news'), json_extract(value, '$.speaking'), json_extract(value, '$.minimal'),
+                json_extract(value, '$.recommendedPortions')
          FROM json_each(?2) WHERE true
          ON CONFLICT (user_id, day_key) DO UPDATE SET
            active_seconds = active_seconds + excluded.active_seconds,

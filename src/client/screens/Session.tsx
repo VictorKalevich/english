@@ -6,6 +6,8 @@ import { continuePortion, current, finish, leech, phase, rate, reveal, session, 
 import { useSessionKeys } from '../session/keyboard.ts';
 import { ExerciseCard } from '../ui/Exercise.tsx';
 import { AnswerExtras, LeechSheet, TopicLine } from '../ui/SessionExtras.tsx';
+import { VolumeLine } from '../ui/HomeBlocks.tsx';
+import { todayDone } from '../store/volume.ts';
 import { Summary } from './Summary.tsx';
 
 function PortionHeader() {
@@ -33,9 +35,10 @@ function PortionHeader() {
 }
 
 export function SessionScreen() {
-  const { route } = useLocation();
+  const { route, query } = useLocation();
   useEffect(() => {
-    if (phase.value === 'idle' || phase.value === 'finished' || phase.value === 'empty') void start();
+    if (query.minimal === '1') void start({ minimal: true });
+    else if (phase.value === 'idle' || phase.value === 'finished' || phase.value === 'empty') void start();
   }, []);
 
   const c = current.value;
@@ -75,7 +78,8 @@ export function SessionScreen() {
         <PortionHeader />
         <div class="ds-card ds-stack">
           <h1 class="ds-title">Порция готова</h1>
-          <p class="ds-text-muted">Все ответы сохранены. Можно остановиться — или сделать ещё 5–7 минут.</p>
+          <p class="ds-text-muted">Все ответы сохранены. Ещё порцию? Это 5–7 минут — а можно остановиться.</p>
+          <VolumeLine done={(todayDone()?.portions ?? 0)} />
         </div>
         <button class="ds-btn ds-btn--block" type="button" onClick={continuePortion}>
           Ещё порцию

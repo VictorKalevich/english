@@ -144,4 +144,18 @@ describe('POST /api/events', () => {
     expect(postpone.body.states[0].mode).toBe('suspended');
     expect(Date.parse(postpone.body.states[0].due) - (base + 180_000)).toBe(30 * 86_400_000);
   });
+
+  it('рекомендация дня записывается с первым событием дня: в калибровке — нет, с 15-го дня — есть', async () => {
+    const { cookie } = await login('events11@example.test');
+    const start = Date.parse('2026-11-20T10:00:00Z');
+    const dayKeyOf = (i: number) => new Date(start + i * 86_400_000).toISOString().slice(0, 10);
+    const events = Array.from({ length: 15 }, (_, i) =>
+      event({ dayKey: dayKeyOf(i), answeredAt: new Date(start + i * 86_400_000).toISOString(), sessionId: `day-${i}`, portionNo: 1 }),
+    );
+    const first = await send(cookie, events.slice(0, 14));
+    expect(first.body.days.every((d: { recommendedPortions: number | null }) => d.recommendedPortions === null)).toBe(true);
+    const fifteenth = await send(cookie, events.slice(14));
+    expect(fifteenth.body.days[0]).toMatchObject({ dayKey: dayKeyOf(14) });
+    expect(fifteenth.body.days[0].recommendedPortions).toBeGreaterThanOrEqual(2);
+  });
 });

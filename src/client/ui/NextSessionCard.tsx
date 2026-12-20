@@ -1,22 +1,23 @@
 import { nextSession } from '../../shared/plan/home.ts';
 import { unintroduced } from '../../shared/plan/queue.ts';
 import { tzOffset } from '../device.ts';
-import { NEW_PER_DAY, newLeftToday } from '../session/engine.ts';
-import { learner, manifest, memory } from '../store/data.ts';
+import { learner, manifest, memory, schedulersSync } from '../store/data.ts';
+import { todayLimits, todayVolume } from '../store/volume.ts';
 import { dayLabel, plural } from './labels.ts';
 
 /** «Следующее занятие»: всегда отвечает, когда прийти снова (FR-028, SC-005). */
 export function NextSessionCard() {
   const m = manifest.value;
-  if (!m) return null;
+  const schedulers = schedulersSync();
+  if (!m || !schedulers) return null;
   const hasUnintroduced = unintroduced(m, memory.value, learner.value?.currentStage ?? 1).length > 0;
   const next = nextSession({
     now: new Date(),
     tzOffset: tzOffset(),
     manifest: m,
     states: memory.value,
-    newLeftToday: newLeftToday(),
-    newPerDay: NEW_PER_DAY,
+    newLeftToday: todayLimits(schedulers).newAllowance,
+    newPerDay: todayVolume().newPerDay,
     hasUnintroduced,
   });
   const when = next.when === 'today' ? 'Сегодня' : next.when === 'tomorrow' ? 'Завтра' : dayLabel(next.dayKey);

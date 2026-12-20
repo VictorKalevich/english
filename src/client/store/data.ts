@@ -3,7 +3,7 @@ import type { EventsResponse, Learner, StateResponse, StudyDay } from '../../sha
 import type { Manifest } from '../../shared/content/types.ts';
 import type { AnswerEvent } from '../../shared/events.ts';
 import { applyEvent, type MemoryState } from '../../shared/srs/apply-event.ts';
-import { getSchedulers, retentionFor, type RetentionClass } from '../../shared/srs/scheduler.ts';
+import { getSchedulers, retentionFor, type RetentionClass, type Schedulers } from '../../shared/srs/scheduler.ts';
 import { api } from '../api/client.ts';
 import { loadManifest } from '../content/loader.ts';
 import { pendingEvents } from '../offline/outbox.ts';
@@ -15,6 +15,12 @@ export const days = signal<StudyDay[]>([]);
 export const manifest = signal<Manifest | null>(null);
 
 let loading: Promise<void> | null = null;
+let loadedSchedulers: Schedulers | null = null;
+
+/** Планировщики после загрузки данных — для синхронных расчётов на экранах. */
+export function schedulersSync(): Schedulers | null {
+  return loadedSchedulers;
+}
 
 /** Данные для занятия и главного экрана; загружаются один раз, `reload` — принудительно. */
 export function ensureData(reload = false): Promise<void> {
@@ -42,6 +48,7 @@ async function replayPending(map: Map<string, MemoryState>, events: AnswerEvent[
 
 async function loadData(): Promise<void> {
   const state = await api<StateResponse>('/state');
+  loadedSchedulers = await getSchedulers();
   const m = await loadManifest(state.contentVersion);
   const map = new Map(state.states.map((s) => [s.subjectId, s]));
   await replayPending(map, await pendingEvents(), m);

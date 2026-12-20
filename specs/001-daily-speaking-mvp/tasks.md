@@ -163,10 +163,10 @@ quickstart.md
 **Independent Test**: в первые 14 дней рекомендации нет; с 15-го дня она в пределах одной порции от факта; после
 7 дней перерыва объём дня ≤ рекомендации
 
-- [ ] T059 [P] [US4] Написать `tests/unit/volume.test.ts` с подменой времени: калибровка по learner.first_day, начальная рекомендация — медиана порций, ±1 порция по доле выполненных дней (≥ 70% / < 50%), границы 2–12, новые в день, долг распределяется и новые ждут (SC-008, SC-009)
-- [ ] T060 [US4] Реализовать `src/shared/plan/volume.ts` по research.md R9: калибровка, рекомендация из study_day.portions и study_day.recommended_portions, минимальный день, число новых, ёмкость дня и распределение долга; подключить к `src/shared/plan/queue.ts` и `src/shared/plan/home.ts`
-- [ ] T061 [US4] В `src/worker/routes/events.ts` записывать study_day.recommended_portions с первым событием дня и обрабатывать `day_minimal` (study_day.minimal = 1)
-- [ ] T062 [US4] В клиенте: метка «Калибровка: день N из 14» (`ds-card--accent`) и «Ещё порцию?» в `src/client/screens/Session.tsx`, кнопка «Минимальный день» и рекомендация на `src/client/screens/Home.tsx`
+- [X] T059 [P] [US4] Написать `tests/unit/volume.test.ts` с подменой времени: калибровка по learner.first_day, начальная рекомендация — медиана порций, ±1 порция по доле выполненных дней (≥ 70% / < 50%), границы 2–12, новые в день, долг распределяется и новые ждут (SC-008, SC-009)
+- [X] T060 [US4] Реализовать `src/shared/plan/volume.ts` по research.md R9: калибровка, рекомендация из study_day.portions и study_day.recommended_portions, минимальный день, число новых, ёмкость дня и распределение долга; подключить к `src/shared/plan/queue.ts` и `src/shared/plan/home.ts`
+- [X] T061 [US4] В `src/worker/routes/events.ts` записывать study_day.recommended_portions с первым событием дня и обрабатывать `day_minimal` (study_day.minimal = 1)
+- [X] T062 [US4] В клиенте: метка «Калибровка: день N из 14» (`ds-card--accent`) и «Ещё порцию?» в `src/client/screens/Session.tsx`, кнопка «Минимальный день» и рекомендация на `src/client/screens/Home.tsx`
 
 **Checkpoint**: история 4 проверяется отдельно
 

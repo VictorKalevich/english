@@ -2,6 +2,8 @@ import { dayKey } from '../../shared/plan/day.ts';
 import { stageProgress, weekLoad } from '../../shared/plan/home.ts';
 import { tzOffset } from '../device.ts';
 import { days, learner, manifest, memory } from '../store/data.ts';
+import { todayVolume } from '../store/volume.ts';
+import { PORTION_SECONDS } from '../../shared/plan/queue.ts';
 import { plural } from './labels.ts';
 
 const WEEKDAYS = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
@@ -28,7 +30,29 @@ export function TodayCard() {
           <span class="ds-stat__label">ответов</span>
         </div>
       </div>
+      <VolumeLine done={today?.portions ?? 0} />
     </div>
+  );
+}
+
+/** Рекомендация на день или калибровка (FR-024, FR-025). */
+export function VolumeLine({ done }: { done: number }) {
+  const volume = todayVolume();
+  const portionMinutes = Math.round(PORTION_SECONDS / 60);
+  if (volume.calibrating) {
+    return (
+      <p class="ds-text-sm ds-text-muted">
+        Калибровка: день {volume.calibrationDay} из 14. Занимайтесь порциями по {portionMinutes} минут, сколько получится, — так
+        программа узнает ваш реальный темп. Минимум — около 10 минут.
+      </p>
+    );
+  }
+  const recommended = volume.recommended!;
+  return (
+    <p class="ds-text-sm ds-text-muted">
+      Рекомендация на сегодня: {recommended} {plural(recommended, 'порция', 'порции', 'порций')} (≈ {recommended * portionMinutes} мин),
+      минимум — {volume.minimum} (≈ 10 мин).{done >= recommended ? ' Рекомендация выполнена!' : ''}
+    </p>
   );
 }
 

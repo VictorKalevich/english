@@ -6,7 +6,8 @@ import { getSchedulers } from '../../shared/srs/scheduler.ts';
 import { retentionOf, subjectInfo } from '../content.ts';
 import { insertEvents, selectExistingIds, selectSubjectEvents, updateLearnerProgress, upsertDays, type DayDelta } from '../db/events.ts';
 import { dayFromRow, learnerFromRow, stateFromRow, type EventRow, type LearnerRow, type MemoryStateRow, type StudyDayRow } from '../db/rows.ts';
-import { selectDays, selectStates, upsertStates } from '../db/state.ts';
+import { recentDays, selectDays, selectStates, upsertStates } from '../db/state.ts';
+import { recommendVolume } from '../../shared/plan/volume.ts';
 import type { AppEnv } from '../env.ts';
 
 /** `POST /api/events` (contracts/api.md): идемпотентная пачка ответов из очереди устройства. */
@@ -84,7 +85,7 @@ eventRoutes.post('/', async (c) => {
   const deltas = new Map<string, DayDelta>();
   const delta = (dayKey: string): DayDelta => {
     let d = deltas.get(dayKey);
-    if (!d) deltas.set(dayKey, (d = { dayKey, activeSeconds: 0, reviews: 0, news: 0, speaking: 0, minimal: false }));
+    if (!d) deltas.set(dayKey, (d = { dayKey, recommendedPortions: null, activeSeconds: 0, reviews: 0, news: 0, speaking: 0, minimal: false }));
     return d;
   };
   const changed: MemoryState[] = [];
@@ -116,6 +117,17 @@ eventRoutes.post('/', async (c) => {
 
   const dayKeys = [...deltas.keys()];
   const firstDay = fresh.length ? fresh.map((event) => event.dayKey).sort()[0]! : null;
+  if (dayKeys.length) {
+    const [learnerRow, history] = await Promise.all([
+      db.prepare('SELECT first_day FROM learner WHERE user_id = ?').bind(userId).first<{ first_day: string | null }>(),
+      recentDays(db, userId, 42),
+    ]);
+    const known = new Set(history.map((d) => d.dayKey));
+    const start = [learnerRow?.first_day, firstDay].filter((d): d is string => Boolean(d)).sort()[0] ?? null;
+    for (const d of deltas.values()) {
+      if (!known.has(d.dayKey)) d.recommendedPortions = recommendVolume(d.dayKey, start, history).recommended;
+    }
+  }
   const statements: D1PreparedStatement[] = [];
   if (fresh.length) statements.push(insertEvents(db, userId, fresh, now.toISOString()));
   if (changed.length) statements.push(upsertStates(db, userId, changed));

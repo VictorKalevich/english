@@ -43,6 +43,9 @@ export function Home() {
       <button class="ds-btn ds-btn--block" type="button" onClick={() => route('/session')} disabled={!manifest.value}>
         Начать занятие
       </button>
+      <button class="ds-btn ds-btn--secondary ds-btn--block" type="button" onClick={() => route('/session?minimal=1')} disabled={!manifest.value}>
+        Минимальный день · 10 минут
+      </button>
       <button
         class="ds-link-btn"
         type="button"

@@ -29,10 +29,11 @@ import { enqueue } from '../offline/outbox.ts';
 import { flush } from '../offline/sync.ts';
 import { speak, stopSpeaking } from '../speech/speak.ts';
 import { showToast } from '../ui/Toast.tsx';
-import { applyLocal, days, ensureData, learner, manifest, memory } from '../store/data.ts';
+import { applyLocal, ensureData, learner, manifest, memory } from '../store/data.ts';
+import { todayLimits } from '../store/volume.ts';
+import { DAY_SUBJECT } from '../../shared/events.ts';
+import { MIN_DAY_REVIEWS } from '../../shared/plan/volume.ts';
 
-/** Новых выражений в день, пока идёт калибровка (research.md R9). */
-export const NEW_PER_DAY = 8;
 /** Пауза дольше 2 минут не считается активным временем (FR-027). */
 const MAX_ACTIVE_MS = 120_000;
 
@@ -62,11 +63,6 @@ function today(): string {
   return dayKey(new Date(), tzOffset());
 }
 
-export function newLeftToday(): number {
-  const done = days.value.find((d) => d.dayKey === today())?.news ?? 0;
-  return Math.max(0, NEW_PER_DAY - done);
-}
-
 async function persist(): Promise<void> {
   if (session.value) await set(KEY, session.value, store).catch(() => undefined);
 }
@@ -85,30 +81,38 @@ function show(): void {
   phase.value = 'task';
 }
 
-/** Начать или продолжить сегодняшнее занятие (FR-018, FR-023). */
-export async function start(): Promise<void> {
+/**
+ * Начать или продолжить сегодняшнее занятие (FR-018, FR-023). Минимальный день — около 10 минут повторов самого
+ * важного без новых выражений (FR-025).
+ */
+export async function start(options: { minimal?: boolean } = {}): Promise<void> {
   phase.value = 'loading';
   await ensureData();
   const m = manifest.value!;
-  const saved = await get<Session>(KEY, store).catch(() => undefined);
+  const saved = options.minimal ? undefined : await get<Session>(KEY, store).catch(() => undefined);
   let s: Session;
   if (saved && saved.dayKey === today() && !isFinished(saved)) {
     s = saved;
   } else {
+    const schedulers = await getSchedulers();
+    const limits = todayLimits(schedulers);
     const plan = planDay({
       now: new Date(),
       tzOffset: tzOffset(),
       manifest: m,
       states: memory.value,
-      schedulers: await getSchedulers(),
+      schedulers,
       currentStage: learner.value?.currentStage ?? 1,
-      newAllowance: newLeftToday(),
+      newAllowance: options.minimal ? 0 : limits.newAllowance,
+      maxReviews: options.minimal ? MIN_DAY_REVIEWS : limits.maxReviews,
+      warmupSize: options.minimal ? 0 : undefined,
     });
     if (plan.tasks.length === 0) {
       phase.value = 'empty';
       return;
     }
     s = createSession(crypto.randomUUID(), today(), plan);
+    if (options.minimal) await record(event(DAY_SUBJECT, s, { kind: 'day_minimal' }));
   }
   items = await loadItems(m, s.queue.map((task) => task.topicId));
   session.value = s;

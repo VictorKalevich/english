@@ -267,7 +267,7 @@ quickstart.md
 
 **Purpose**: безопасность, производительность, документация, выкат и ручная проверка
 
-- [ ] T101 [P] Добавить заголовки безопасности в `src/worker/index.ts` (CSP только `self` + Google для входа, `X-Content-Type-Options`, `Referrer-Policy`) и тест `tests/worker/headers.test.ts`
+- [X] T101 [P] Добавить заголовки безопасности в `src/worker/index.ts` (CSP только `self` + Google для входа, `X-Content-Type-Options`, `Referrer-Policy`) и тест `tests/worker/headers.test.ts`
 - [ ] T102 [P] Проверить размер клиента (`npm run build`): начальная загрузка без контента тем ≤ 150 КБ gzip; записать в `CHANGELOG.md`
 - [ ] T103 [P] Проверить контраст и зоны нажатия всех новых элементов дизайн-системы в обеих темах (SC-014) скриншотами витрины `design-system/preview.html` на ширине 390 и 1280
 - [ ] T104 Обновить `README.md` (что это, локальный запуск, тесты, выкат, как пользоваться) и `CLAUDE.md` (команды проекта, структура `src/`)

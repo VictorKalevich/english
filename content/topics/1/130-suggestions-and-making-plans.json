@@ -1,0 +1,1003 @@
+{
+  "id": "suggestions-and-making-plans",
+  "stage": 1,
+  "order": 130,
+  "title": {
+    "en": "Suggestions and making plans",
+    "ru": "Предложения и планы"
+  },
+  "benefit": {
+    "en": "Suggest an idea, agree on a day and time, move a meeting and say yes to a plan.",
+    "ru": "Предложить идею, договориться о дне и времени, перенести встречу и согласиться с планом."
+  },
+  "items": [
+    {
+      "id": "suggestions-and-making-plans.how-about",
+      "kind": "pattern",
+      "form": "How about …?",
+      "variants": ["What about …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After How about, use a noun or the -ing form: How about pizza? How about going for a walk? In casual American speech you'll also hear How about we + verb: How about we leave at six?",
+        "ru": "После How about идёт существительное или глагол с -ing: How about pizza? How about going for a walk? В разговорной американской речи говорят и How about we + глагол: How about we leave at six?"
+      },
+      "cues": [
+        {
+          "en": "You and a friend can't decide what to eat tonight. Suggest Thai food.",
+          "ru": "Вы с другом не можете решить, что взять на ужин. Предложи тайскую еду.",
+          "answer": "How about Thai food?"
+        },
+        {
+          "en": "Your team needs to pick a day for the retro. Suggest Thursday afternoon.",
+          "ru": "Команде нужно выбрать день для ретро. Предложи четверг после обеда.",
+          "answer": "How about Thursday after lunch?"
+        },
+        {
+          "en": "It's a sunny Saturday, and your friend is bored at home. Suggest a bike ride.",
+          "ru": "Солнечная суббота, а друг скучает дома. Предложи покататься на велосипедах.",
+          "answer": "How about going for a bike ride?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Where should we meet? — ___ the café near the station?",
+          "answer": "— Where should we meet? — How about the café near the station?",
+          "ru": "— Где встретимся? — Может, в кафе у вокзала?"
+        },
+        {
+          "text": "How ___ splitting this screen into two smaller ones?",
+          "answer": "How about splitting this screen into two smaller ones?",
+          "ru": "А что, если разбить этот экран на два поменьше?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At planning, nobody wants the boring task of updating old libraries. Suggest doing it together on Friday.",
+          "ru": "На планировании никто не хочет браться за скучную задачу — обновлять старые библиотеки. Предложи сделать это вместе в пятницу.",
+          "model": "How about we do it together on Friday? It'll go faster."
+        },
+        {
+          "en": "Your friend wants to see a movie, but you're tired of the cinema. Suggest something else.",
+          "ru": "Друг хочет в кино, а тебе кино надоело. Предложи что-нибудь другое.",
+          "model": "Hmm, how about bowling instead? We haven't been in ages."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn this into a friendly suggestion.",
+            "ru": "Преврати это в дружеское предложение."
+          },
+          "source": "We can order pizza.",
+          "model": "How about ordering pizza?"
+        }
+      ],
+      "own": {
+        "en": "Suggest a plan for this weekend to a friend or your family.",
+        "ru": "Предложи другу или семье план на эти выходные."
+      },
+      "examples": [
+        {
+          "en": "— I'm so hungry. — How about a quick lunch downstairs?",
+          "ru": "— Умираю с голоду. — Может, быстро пообедаем внизу?"
+        },
+        {
+          "en": "How about we push the release to Monday?",
+          "ru": "А давайте перенесём релиз на понедельник?"
+        },
+        {
+          "en": "What about Sunday? Are you around?",
+          "ru": "А как насчёт воскресенья? Ты будешь в городе?"
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.why-dont-we",
+      "kind": "pattern",
+      "form": "Why don't we …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "It's not a real question about reasons. It's a friendly suggestion: Why don't we take a break? means 'Let's take a break.'",
+        "ru": "Это не вопрос о причине, а дружеское предложение: Why don't we take a break? значит «давай сделаем перерыв»."
+      },
+      "cues": [
+        {
+          "en": "You've been in a meeting for two hours, and everyone looks tired. Suggest a short break.",
+          "ru": "Вы два часа сидите на встрече, все устали. Предложи короткий перерыв.",
+          "answer": "Why don't we take a ten-minute break?"
+        },
+        {
+          "en": "It's your friend's birthday soon, and you have no idea what to get her. Suggest asking her sister.",
+          "ru": "Скоро день рождения подруги, а вы понятия не имеете, что подарить. Предложи спросить у её сестры.",
+          "answer": "Why don't we ask her sister?"
+        },
+        {
+          "en": "The bug only happens on one phone model. Suggest testing on that exact phone.",
+          "ru": "Баг воспроизводится только на одной модели телефона. Предложи протестировать именно на ней.",
+          "answer": "Why don't we test it on that exact phone?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's such a nice day. ___ eat outside?",
+          "answer": "It's such a nice day. Why don't we eat outside?",
+          "ru": "Такой хороший день. Может, поедим на улице?"
+        },
+        {
+          "text": "Why don't ___ ask the backend team? They know this API better.",
+          "answer": "Why don't we ask the backend team? They know this API better.",
+          "ru": "Давай спросим бэкендеров? Они лучше знают этот API."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team keeps arguing about two designs in the chat. Suggest a quick call to decide.",
+          "ru": "Команда спорит в чате о двух вариантах дизайна. Предложи быстро созвониться и решить.",
+          "model": "Why don't we jump on a quick call and decide together?"
+        },
+        {
+          "en": "You and a friend are lost in a new city, and your phones are dead. Suggest asking someone.",
+          "ru": "Вы с другом заблудились в незнакомом городе, телефоны сели. Предложи у кого-нибудь спросить.",
+          "model": "Why don't we just ask someone? That guy looks local."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make this suggestion softer and friendlier.",
+            "ru": "Предложи мягче и дружелюбнее."
+          },
+          "source": "We need to start again.",
+          "model": "Why don't we start again?"
+        }
+      ],
+      "own": {
+        "en": "Suggest one thing you could do with your family or friends this month.",
+        "ru": "Предложи одно занятие, которым можно заняться с семьёй или друзьями в этом месяце."
+      },
+      "examples": [
+        {
+          "en": "Why don't we meet halfway? There's a nice café in the center.",
+          "ru": "Может, встретимся посередине? В центре есть хорошее кафе."
+        },
+        {
+          "en": "Why don't we add a loading spinner here?",
+          "ru": "Давайте добавим здесь индикатор загрузки?"
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.lets",
+      "kind": "pattern",
+      "form": "Let's …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Everyone has joined the call. Say it's time to begin.",
+          "ru": "Все подключились к созвону. Скажи, что пора начинать.",
+          "answer": "Okay, everyone's here. Let's get started."
+        },
+        {
+          "en": "You and your friend are hungry and standing next to a pizza place. Suggest going in.",
+          "ru": "Вы с другом голодны и стоите у пиццерии. Предложи зайти.",
+          "answer": "Let's go in. I'm starving."
+        },
+        {
+          "en": "A teammate wants to add one more feature on release day. You think it's risky. Suggest leaving it for later.",
+          "ru": "Коллега хочет добавить ещё одну фичу в день релиза. Ты считаешь, что это рискованно. Предложи отложить.",
+          "answer": "Let's leave it for the next release."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's getting late. ___ call it a day.",
+          "answer": "It's getting late. Let's call it a day.",
+          "ru": "Уже поздно. Давай на сегодня закончим."
+        },
+        {
+          "text": "___ not argue about it now. We can decide tomorrow.",
+          "answer": "Let's not argue about it now. We can decide tomorrow.",
+          "ru": "Давай не будем сейчас спорить. Решим завтра."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you get a coding task. You want to begin by writing down the requirements. Tell the interviewer.",
+          "ru": "На собеседовании тебе дают задачу. Ты хочешь начать с того, чтобы записать требования. Скажи это интервьюеру.",
+          "model": "Okay, let's start with the requirements. I'll write them down first."
+        },
+        {
+          "en": "Friends are visiting your city for one day. Suggest what you'll all do first.",
+          "ru": "Друзья приехали в твой город на один день. Предложи, с чего начнёте.",
+          "model": "Let's go to the old town first, and then we can have lunch by the river."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn this into a suggestion for both of you.",
+            "ru": "Преврати это в предложение для вас обоих."
+          },
+          "source": "We should go home.",
+          "model": "Let's go home."
+        }
+      ],
+      "own": {
+        "en": "Suggest one thing to do together with someone close to you this week.",
+        "ru": "Предложи близкому человеку одно совместное дело на этой неделе."
+      },
+      "examples": [
+        {
+          "en": "Let's grab lunch after the demo.",
+          "ru": "Давай пообедаем после демо."
+        },
+        {
+          "en": "Let's not take the car. Parking downtown is a nightmare.",
+          "ru": "Давай не на машине. С парковкой в центре кошмар."
+        },
+        {
+          "en": "Let's keep it simple for the first version.",
+          "ru": "Давайте в первой версии сделаем попроще."
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.shall-we",
+      "kind": "pattern",
+      "form": "Shall we …?",
+      "variants": ["Should we …?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "In American English, shall is rare. People mostly use it in short suggestions like Shall we start? or Shall we go? In other questions they say should: Should we invite Tom?",
+        "ru": "В американском английском shall встречается редко — в основном в коротких предложениях вроде Shall we start? или Shall we go? В остальных вопросах говорят should: Should we invite Tom?"
+      },
+      "cues": [
+        {
+          "en": "It's 10:00, and everyone is on the call. Politely suggest starting.",
+          "ru": "Уже 10:00, все на созвоне. Вежливо предложи начинать.",
+          "answer": "It's ten. Shall we start?"
+        },
+        {
+          "en": "You've finished dinner with friends at a restaurant. Suggest leaving.",
+          "ru": "Вы с друзьями закончили ужинать в ресторане. Предложи уходить.",
+          "answer": "Shall we go?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Okay, I think that's everything. ___ wrap up?",
+          "answer": "Okay, I think that's everything. Shall we wrap up?",
+          "ru": "Так, кажется, это всё. Заканчиваем?"
+        },
+        {
+          "text": "Shall ___ order dessert, or are you full?",
+          "answer": "Shall we order dessert, or are you full?",
+          "ru": "Закажем десерт или ты уже наелся?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're running a demo for the team. Everyone is ready, and the app is open on your screen. Begin politely.",
+          "ru": "Ты ведёшь демо для команды. Все готовы, приложение открыто на экране. Вежливо начни.",
+          "model": "Looks like everyone's here. Shall we begin?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a polite question to the group.",
+            "ru": "Задай это как вежливый вопрос всей группе."
+          },
+          "source": "Let's start.",
+          "model": "Shall we start?"
+        }
+      ],
+      "own": {
+        "en": "Imagine you're out with friends, and it's time to move on. Suggest the next place with this phrase.",
+        "ru": "Представь, что ты гуляешь с друзьями и пора идти дальше. Предложи следующее место этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Shall we take a five-minute break?",
+          "ru": "Сделаем пятиминутный перерыв?"
+        },
+        {
+          "en": "It's almost seven. Shall we?",
+          "ru": "Уже почти семь. Идём?"
+        },
+        {
+          "en": "Should we invite Tom too?",
+          "ru": "Может, и Тома позовём?"
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.do-you-want-to",
+      "kind": "pattern",
+      "form": "Do you want to …?",
+      "variants": ["Want to …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "It's lunchtime. Casually invite a teammate to go eat with you.",
+          "ru": "Время обеда. Непринуждённо позови коллегу поесть вместе.",
+          "answer": "Do you want to grab lunch?"
+        },
+        {
+          "en": "You have two tickets to a basketball game on Friday. Ask a friend in a relaxed way.",
+          "ru": "У тебя два билета на баскетбол в пятницу. По-простому спроси друга, не хочет ли он пойти.",
+          "answer": "Do you want to come to the game on Friday? I have an extra ticket."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ watch a movie tonight?",
+          "answer": "Do you want to watch a movie tonight?",
+          "ru": "Хочешь сегодня вечером посмотреть фильм?"
+        },
+        {
+          "text": "I'm going for coffee. Want ___ come?",
+          "answer": "I'm going for coffee. Want to come?",
+          "ru": "Я за кофе. Пойдёшь со мной?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new developer just joined your team. You're about to look at a tricky bug. Invite them to work on it with you.",
+          "ru": "В команду только что пришёл новый разработчик. Ты собираешься разбирать хитрый баг. Позови его поработать вместе.",
+          "model": "I'm about to look at a tricky bug. Do you want to pair with me? It's a good way to learn the code."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Casually invite a friend to do something you enjoy.",
+        "ru": "По-простому позови друга заняться тем, что тебе нравится."
+      },
+      "examples": [
+        {
+          "en": "Do you want to share a taxi to the airport?",
+          "ru": "Хочешь, поедем в аэропорт на одном такси?"
+        },
+        {
+          "en": "— Want to go for a walk? — Sure, let me get my jacket.",
+          "ru": "— Пойдём прогуляемся? — Давай, только куртку возьму."
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.we-could",
+      "kind": "pattern",
+      "form": "We could …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team is deciding how to store user settings. Softly offer one option: DataStore.",
+          "ru": "Команда решает, как хранить настройки пользователя. Мягко предложи один вариант: DataStore.",
+          "answer": "We could use DataStore for that."
+        },
+        {
+          "en": "A friend says the museum is closed on Monday. Softly offer another idea for the day.",
+          "ru": "Друг говорит, что в понедельник музей закрыт. Мягко предложи другой план на день.",
+          "answer": "We could go to the park instead."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If the API is slow, ___ cache the results.",
+          "answer": "If the API is slow, we could cache the results.",
+          "ru": "Если API медленный, можно кешировать результаты."
+        },
+        {
+          "text": "We ___ always order in if it rains.",
+          "answer": "We could always order in if it rains.",
+          "ru": "Если пойдёт дождь, всегда можно заказать еду домой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you'd make a long list scroll faster. Suggest one idea without sounding too sure.",
+          "ru": "На собеседовании спрашивают, как ускорить прокрутку длинного списка. Предложи одну идею, не звуча слишком категорично.",
+          "model": "We could load smaller versions of the images. That usually helps a lot."
+        },
+        {
+          "en": "Your friends want to celebrate your birthday, but you don't want a big party. Suggest something small.",
+          "ru": "Друзья хотят отпраздновать твой день рождения, а тебе не хочется большой вечеринки. Предложи что-нибудь скромное.",
+          "model": "We could just have dinner somewhere quiet, the four of us."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound like an option, not an order.",
+            "ru": "Подай это как вариант, а не как приказ."
+          },
+          "source": "Use a different library.",
+          "model": "We could use a different library."
+        }
+      ],
+      "own": {
+        "en": "Think of a problem at work or at home. Suggest one possible solution with this phrase.",
+        "ru": "Вспомни проблему на работе или дома. Предложи одно возможное решение этой фразой."
+      },
+      "examples": [
+        {
+          "en": "We could start with a simple version and improve it later.",
+          "ru": "Можно начать с простой версии, а потом доработать."
+        },
+        {
+          "en": "We could take the train. It's faster than driving.",
+          "ru": "Можно поехать на поезде. Это быстрее, чем на машине."
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.maybe-we-should",
+      "kind": "pattern",
+      "form": "Maybe we should …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The number of crashes went up after yesterday's release. Carefully suggest rolling it back.",
+          "ru": "После вчерашнего релиза выросло число падений. Осторожно предложи откатить его.",
+          "answer": "Maybe we should roll back the release."
+        },
+        {
+          "en": "Dark clouds are coming, and you're on a hike with friends. Gently suggest going back.",
+          "ru": "Надвигаются тёмные тучи, а вы с друзьями в походе. Мягко предложи повернуть назад.",
+          "answer": "Maybe we should head back before it rains."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This meeting always runs late. ___ make it shorter.",
+          "answer": "This meeting always runs late. Maybe we should make it shorter.",
+          "ru": "Эта встреча вечно затягивается. Может, сделать её короче?"
+        },
+        {
+          "text": "Maybe we ___ book a table. It's Friday night.",
+          "answer": "Maybe we should book a table. It's Friday night.",
+          "ru": "Может, забронируем столик? Вечер пятницы всё-таки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, you see the same code copied in three places. Politely suggest a change.",
+          "ru": "На код-ревью ты видишь один и тот же код, скопированный в трёх местах. Вежливо предложи изменение.",
+          "model": "Maybe we should move this into one function. Then we only fix it in one place."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more softly, as a careful suggestion.",
+            "ru": "Скажи мягче — как осторожное предложение."
+          },
+          "source": "We must ask the client first.",
+          "model": "Maybe we should ask the client first."
+        }
+      ],
+      "own": {
+        "en": "Think of something your family or team could do better. Suggest a change with this phrase.",
+        "ru": "Вспомни, что твоя семья или команда могла бы делать лучше. Предложи изменение этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Maybe we should write a few tests before we change this.",
+          "ru": "Может, напишем пару тестов, прежде чем это менять?"
+        },
+        {
+          "en": "Maybe we should leave early. Traffic is bad on Fridays.",
+          "ru": "Может, выедем пораньше? По пятницам пробки."
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.are-you-free",
+      "kind": "pattern",
+      "form": "Are you free …?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You want to meet a friend this Saturday. First, find out if they have time.",
+          "ru": "Ты хочешь встретиться с другом в эту субботу. Сначала узнай, есть ли у него время.",
+          "answer": "Are you free on Saturday?"
+        },
+        {
+          "en": "You need fifteen minutes with your team lead today. Check if they have time after lunch.",
+          "ru": "Тебе сегодня нужно пятнадцать минут с тимлидом. Узнай, есть ли у него время после обеда.",
+          "answer": "Are you free after lunch? I need fifteen minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ tonight? There's a new bar on our street.",
+          "answer": "Are you free tonight? There's a new bar on our street.",
+          "ru": "Ты сегодня вечером свободен? На нашей улице открылся новый бар."
+        },
+        {
+          "text": "Are you ___ for a quick call around three?",
+          "answer": "Are you free for a quick call around three?",
+          "ru": "Есть время на короткий созвон около трёх?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You want to show a demo to the product manager before Friday. Ask if they have time on Thursday morning.",
+          "ru": "Ты хочешь показать демо продакт-менеджеру до пятницы. Спроси, есть ли у него время в четверг утром.",
+          "model": "Hi Kate, are you free on Thursday morning? I'd like to show you the demo."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone you want to see soon. Ask if they have time on a specific day.",
+        "ru": "Вспомни, с кем хочешь скоро увидеться. Спроси, свободен ли он в конкретный день."
+      },
+      "examples": [
+        {
+          "en": "— Are you free this weekend? — Saturday's busy, but Sunday works.",
+          "ru": "— Ты свободен на выходных? — В субботу занят, а в воскресенье могу."
+        },
+        {
+          "en": "Are you free for lunch tomorrow?",
+          "ru": "Ты завтра свободен пообедать?"
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.what-time-works-for-you",
+      "kind": "formula",
+      "form": "What time works for you?",
+      "variants": ["What time works best for you?", "When works for you?", "What day works for you?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter wants to set up a call. Your week is quite open, so let them choose the time.",
+          "ru": "Рекрутер хочет назначить звонок. На этой неделе ты довольно свободен, так что дай ему выбрать время.",
+          "answer": "I'm pretty flexible this week. What time works for you?"
+        },
+        {
+          "en": "You and a friend want to play tennis tomorrow. Ask when is good for them.",
+          "ru": "Вы с другом хотите завтра сыграть в теннис. Спроси, когда ему удобно.",
+          "answer": "Sure, tennis tomorrow! What time works for you?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's meet tomorrow. ___?",
+          "answer": "Let's meet tomorrow. What time works for you?",
+          "ru": "Давай встретимся завтра. Во сколько тебе удобно?"
+        },
+        {
+          "text": "I'm free all afternoon, so what time works ___ you?",
+          "answer": "I'm free all afternoon, so what time works for you?",
+          "ru": "Я свободен весь день после обеда — когда тебе удобно?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A developer from another team agreed to help you with the build. You want them to pick the time. Ask.",
+          "ru": "Разработчик из другой команды согласился помочь со сборкой. Ты хочешь, чтобы он сам выбрал время. Спроси.",
+          "model": "Thanks so much! What time works for you today?"
+        },
+        {
+          "en": "Your landlord needs to come and check the heating. Ask when he'd like to come.",
+          "ru": "Арендодателю нужно прийти проверить отопление. Спроси, когда ему удобно.",
+          "model": "Sure, no problem. What time works for you?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask in a more polite and flexible way.",
+            "ru": "Спроси вежливее и гибче."
+          },
+          "source": "When can you come?",
+          "model": "What time works for you?"
+        }
+      ],
+      "own": {
+        "en": "Imagine you're planning a call with a friend in another country. Ask about the time and say when you're free.",
+        "ru": "Представь, что договариваешься о созвоне с другом из другой страны. Спроси про время и скажи, когда свободен ты."
+      },
+      "examples": [
+        {
+          "en": "— Can we talk tomorrow? — Sure. What time works for you?",
+          "ru": "— Можем завтра поговорить? — Конечно. Во сколько тебе удобно?"
+        },
+        {
+          "en": "What time works best for you next week?",
+          "ru": "Когда тебе удобнее на следующей неделе?"
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.does-work-for-you",
+      "kind": "pattern",
+      "form": "Does … work for you?",
+      "variants": ["Would … work for you?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You're setting up an interview with a recruiter. Suggest Tuesday at 2 p.m. and check if it's okay for them.",
+          "ru": "Ты согласовываешь время собеседования с рекрутером. Предложи вторник, 14:00, и уточни, удобно ли ему.",
+          "answer": "Does Tuesday at two work for you?"
+        },
+        {
+          "en": "You want to meet your friend at seven near the cinema. Check if that's fine for her.",
+          "ru": "Ты хочешь встретиться с подругой в семь у кинотеатра. Уточни, подходит ли ей.",
+          "answer": "Does seven work for you? We can meet by the cinema."
+        },
+        {
+          "en": "A teammate asked you to review their code. You can only do it tomorrow morning. Suggest that and check.",
+          "ru": "Коллега попросил посмотреть его код. Ты можешь только завтра утром. Предложи это и уточни, устроит ли.",
+          "answer": "I can review it tomorrow morning. Does that work for you?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ next Monday work for you?",
+          "answer": "Does next Monday work for you?",
+          "ru": "Следующий понедельник тебе подходит?"
+        },
+        {
+          "text": "Let's do the call at ten. Does that ___ for you?",
+          "answer": "Let's do the call at ten. Does that work for you?",
+          "ru": "Давай созвонимся в десять. Тебе удобно?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A client wants to see the new version. You can show it on Thursday at eleven. Suggest that time politely.",
+          "ru": "Клиент хочет посмотреть новую версию. Ты можешь показать в четверг в одиннадцать. Вежливо предложи это время.",
+          "model": "We can show you the new version on Thursday. Does eleven work for you?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn this into a polite question.",
+            "ru": "Преврати это в вежливый вопрос."
+          },
+          "source": "We'll meet on Friday.",
+          "model": "Does Friday work for you?"
+        }
+      ],
+      "own": {
+        "en": "Suggest a day and time for your next meeting with a friend, and check if it's okay for them.",
+        "ru": "Предложи день и время следующей встречи с другом и уточни, удобно ли ему."
+      },
+      "examples": [
+        {
+          "en": "Does 3 p.m. work for you, or is it too late?",
+          "ru": "Тебе удобно в три или это слишком поздно?"
+        },
+        {
+          "en": "Would Wednesday work for you instead?",
+          "ru": "А среда вам подойдёт?"
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.let-me-check-my-calendar",
+      "kind": "formula",
+      "form": "Let me check my calendar",
+      "variants": ["Let me check my schedule", "Let me look at my calendar"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter asks if you can do a call on Friday. You aren't sure. Ask for a moment to look.",
+          "ru": "Рекрутер спрашивает, сможешь ли ты созвониться в пятницу. Ты не уверен. Попроси минутку посмотреть.",
+          "answer": "Let me check my calendar. One second."
+        },
+        {
+          "en": "A friend asks if you're free for dinner next Thursday. You don't remember. Answer.",
+          "ru": "Друг спрашивает, свободен ли ты на ужин в следующий четверг. Ты не помнишь. Ответь.",
+          "answer": "Hmm, let me check my calendar and get back to you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Can you join the planning on Monday? — ___. Yes, I'm free.",
+          "answer": "— Can you join the planning on Monday? — Let me check my calendar. Yes, I'm free.",
+          "ru": "— Сможешь прийти на планирование в понедельник? — Сейчас гляну в календарь. Да, свободен."
+        },
+        {
+          "text": "Let me check my ___ and I'll text you tonight.",
+          "answer": "Let me check my calendar and I'll text you tonight.",
+          "ru": "Посмотрю, что у меня в календаре, и вечером тебе напишу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of the first interview, HR asks when you can do the technical round. Answer politely before you name a day.",
+          "ru": "В конце первого собеседования HR спрашивает, когда ты сможешь пройти технический этап. Вежливо ответь, прежде чем назвать день.",
+          "model": "Let me check my calendar. Wednesday or Thursday afternoon would work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Someone asks if you're free next weekend. Answer with this phrase, then say what you really have planned.",
+        "ru": "Тебя спрашивают, свободен ли ты в следующие выходные. Ответь этой фразой, а потом скажи, что у тебя на самом деле запланировано."
+      },
+      "examples": [
+        {
+          "en": "Let me check my calendar. I think I have a dentist appointment that day.",
+          "ru": "Сейчас гляну календарь. Кажется, у меня в тот день стоматолог."
+        },
+        {
+          "en": "Let me check my schedule and send you a few options.",
+          "ru": "Посмотрю своё расписание и пришлю пару вариантов."
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.can-we-move-to",
+      "kind": "pattern",
+      "form": "Can we move … to …?",
+      "variants": ["Could we move … to …?", "Can we push … to …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You have a call with your lead at two, but something urgent came up. Ask to have it at four instead.",
+          "ru": "В два у тебя созвон с тимлидом, но появилось что-то срочное. Попроси перенести на четыре.",
+          "answer": "Can we move our call to four?"
+        },
+        {
+          "en": "You planned dinner with friends on Friday, but you have to work late. Ask to do it on Saturday.",
+          "ru": "Вы с друзьями собирались поужинать в пятницу, но тебе придётся задержаться на работе. Попроси перенести на субботу.",
+          "answer": "Sorry, can we move dinner to Saturday?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the demo to Thursday? We need one more day.",
+          "answer": "Can we move the demo to Thursday? We need one more day.",
+          "ru": "Можно перенести демо на четверг? Нам нужен ещё один день."
+        },
+        {
+          "text": "Can we move the meeting ___ next week?",
+          "answer": "Can we move the meeting to next week?",
+          "ru": "Можно перенести встречу на следующую неделю?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your interview is tomorrow at ten, but your flight is delayed and you'll land at eleven. Call the recruiter and ask for a later time.",
+          "ru": "Собеседование завтра в десять, но рейс задержали, и ты приземлишься в одиннадцать. Позвони рекрутеру и попроси перенести на позже.",
+          "model": "I'm so sorry, my flight was delayed. Can we move the interview to the afternoon?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask more politely.",
+            "ru": "Попроси вежливее."
+          },
+          "source": "Change the meeting to Monday.",
+          "model": "Could we move the meeting to Monday?"
+        }
+      ],
+      "own": {
+        "en": "Think of a plan you had to change recently. Ask for a new time with this phrase.",
+        "ru": "Вспомни план, который недавно пришлось менять. Попроси о новом времени этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Can we push the retro to next week? Half the team is sick.",
+          "ru": "Можно перенести ретро на следующую неделю? Половина команды болеет."
+        },
+        {
+          "en": "Could we move lunch to one? I have a call at twelve.",
+          "ru": "Можем сдвинуть обед на час? У меня в двенадцать звонок."
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.sounds-like-a-plan",
+      "kind": "formula",
+      "form": "Sounds like a plan",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend suggests meeting at the station at six and then getting dinner. You like it. Agree casually.",
+          "ru": "Друг предлагает встретиться у вокзала в шесть, а потом поужинать. Тебя устраивает. Согласись по-простому.",
+          "answer": "Sounds like a plan! See you at six."
+        },
+        {
+          "en": "Your lead says, 'You fix the bug today, and we release tomorrow.' Agree.",
+          "ru": "Тимлид говорит: «Сегодня ты чинишь баг, а завтра релизимся». Согласись.",
+          "answer": "Sounds like a plan."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Pizza and a movie at my place? — ___!",
+          "answer": "— Pizza and a movie at my place? — Sounds like a plan!",
+          "ru": "— Пицца и кино у меня? — Договорились!"
+        },
+        {
+          "text": "— I'll write the tests, and you update the docs. — Sounds like a ___.",
+          "answer": "— I'll write the tests, and you update the docs. — Sounds like a plan.",
+          "ru": "— Я пишу тесты, а ты обновляешь документацию. — Идёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of a call, a colleague sums up: you'll both check the logs and talk again at four. Close the conversation.",
+          "ru": "В конце звонка коллега подводит итог: вы оба смотрите логи и созваниваетесь снова в четыре. Заверши разговор.",
+          "model": "Sounds like a plan. Talk to you at four."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Agree in a more natural, casual way.",
+            "ru": "Согласись естественнее и проще."
+          },
+          "source": "Yes, I agree with this plan.",
+          "model": "Sounds like a plan."
+        }
+      ],
+      "own": {
+        "en": "Imagine a friend suggests a plan for Sunday that you like. Say what it is and agree with this phrase.",
+        "ru": "Представь, что друг предлагает план на воскресенье, который тебе нравится. Перескажи его и согласись этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Let's leave at eight to beat the traffic. — Sounds like a plan.",
+          "ru": "— Давай выедем в восемь, чтобы не попасть в пробки. — Договорились."
+        },
+        {
+          "en": "— Ship it on Monday and fix the small stuff later? — Sounds like a plan.",
+          "ru": "— Выкатываем в понедельник, а мелочи доделаем потом? — Годится."
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.im-up-for",
+      "kind": "pattern",
+      "form": "I'm up for …",
+      "variants": ["I'm totally up for …", "I'm always up for …", "I'm not really up for …", "I'm not up for …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you want to try a new climbing gym on Saturday. You'd love to. Say you're happy to do it.",
+          "ru": "Друг спрашивает, не хочешь ли ты в субботу сходить на новый скалодром. Тебе очень хочется. Скажи, что ты с удовольствием.",
+          "answer": "Sure, I'm up for it!"
+        },
+        {
+          "en": "Coworkers invite you for drinks after work, but you're very tired. Say you don't feel like it today.",
+          "ru": "Коллеги зовут после работы посидеть в баре, но ты очень устал. Скажи, что сегодня тебе не до этого.",
+          "answer": "Thanks, but I'm not really up for it today."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Want to try that new Korean place? — Sure, ___ anything spicy!",
+          "answer": "— Want to try that new Korean place? — Sure, I'm up for anything spicy!",
+          "ru": "— Сходим в новое корейское кафе? — Давай, я за любую острую еду!"
+        },
+        {
+          "text": "I'm ___ for a walk if you want to get some air.",
+          "answer": "I'm up for a walk if you want to get some air.",
+          "ru": "Я не против прогуляться, если хочешь подышать воздухом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your lead asks who wants to be the first to try the new Compose version on a small screen. You'd like to. Answer.",
+          "ru": "Тимлид спрашивает, кто хочет первым попробовать новую версию Compose на небольшом экране. Тебе интересно. Ответь.",
+          "model": "I'm up for it. I can try it on the settings screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name an activity you'd always say yes to, like a hike or a board game night. Use this phrase.",
+        "ru": "Назови занятие, на которое ты всегда согласишься: поход или вечер настолок. Скажи об этом этой фразой."
+      },
+      "examples": [
+        {
+          "en": "I'm always up for a good burger.",
+          "ru": "От хорошего бургера я никогда не откажусь."
+        },
+        {
+          "en": "— Late-night coding session? — I'm not up for it tonight, sorry.",
+          "ru": "— Покодим ночью? — Сегодня я пас, извини."
+        }
+      ]
+    },
+    {
+      "id": "suggestions-and-making-plans.lets-play-it-by-ear",
+      "kind": "formula",
+      "form": "Let's play it by ear",
+      "variants": ["We'll play it by ear", "play it by ear"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "It means 'Let's not make a fixed plan now. We'll decide later, when we see how things go.'",
+        "ru": "Значит «не будем сейчас загадывать — решим по ходу дела, когда станет понятнее»."
+      },
+      "cues": [
+        {
+          "en": "A friend asks what time you'll come to the party. You don't know yet: it depends on work. Say you'll decide later.",
+          "ru": "Друг спрашивает, во сколько ты придёшь на вечеринку. Ты пока не знаешь: зависит от работы. Скажи, что решишь по ходу.",
+          "answer": "I'm not sure yet. Let's play it by ear."
+        },
+        {
+          "en": "You're planning a trip, and your partner wants to plan every day in advance. You'd rather decide on the spot. Say so.",
+          "ru": "Вы планируете поездку, и твоя вторая половинка хочет расписать каждый день заранее. Ты бы предпочёл решать на месте. Скажи это.",
+          "answer": "Let's just book the hotel and play it by ear."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The weather might change, so ___.",
+          "answer": "The weather might change, so let's play it by ear.",
+          "ru": "Погода может поменяться, так что решим по ходу."
+        },
+        {
+          "text": "We don't know how long the release will take. Let's play it by ___.",
+          "answer": "We don't know how long the release will take. Let's play it by ear.",
+          "ru": "Неизвестно, сколько займёт релиз. Посмотрим по обстановке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Teammates ask if you'll stay late tonight to help with the release. That depends on how the tests go. Answer.",
+          "ru": "Коллеги спрашивают, останешься ли ты сегодня допоздна помочь с релизом. Это зависит от того, как пройдут тесты. Ответь.",
+          "model": "Maybe. Let's see how the tests go and play it by ear."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a plan you can't fix yet, like a trip or a weekend. Explain why and use this phrase.",
+        "ru": "Вспомни план, который пока нельзя точно определить: поездку или выходные. Объясни почему и скажи эту фразу."
+      },
+      "examples": [
+        {
+          "en": "— Should we book a restaurant for Saturday? — Let's play it by ear.",
+          "ru": "— Забронируем ресторан на субботу? — Давай по ситуации."
+        },
+        {
+          "en": "We'll play it by ear and see how tired the kids are.",
+          "ru": "Посмотрим по ходу дела, насколько устанут дети."
+        }
+      ]
+    }
+  ]
+}

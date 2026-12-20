@@ -1,0 +1,971 @@
+{
+  "id": "thanks-and-apologies",
+  "stage": 1,
+  "order": 150,
+  "title": {
+    "en": "Thanks and apologies",
+    "ru": "Благодарности и извинения"
+  },
+  "benefit": {
+    "en": "Thank people warmly, answer their thanks, apologize for small and bigger mistakes, and accept an apology.",
+    "ru": "Тепло поблагодарить, ответить на благодарность, извиниться за мелкий и серьёзный промах и принять чужие извинения."
+  },
+  "items": [
+    {
+      "id": "thanks-and-apologies.thanks-a-lot",
+      "kind": "formula",
+      "form": "Thanks a lot",
+      "variants": ["Thanks so much", "Thank you so much", "Thank you very much"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Said warmly, it's real thanks. Said in a flat or annoyed voice, it's sarcastic and means 'You didn't help at all.'",
+        "ru": "Сказанная тепло — искренняя благодарность. Сказанная с раздражением — сарказм: «ну спасибо тебе большое»."
+      },
+      "cues": [
+        {
+          "en": "Your neighbor helped you carry a sofa up to the fourth floor. Thank them warmly.",
+          "ru": "Сосед помог тебе занести диван на четвёртый этаж. Тепло поблагодари его.",
+          "answer": "Thanks a lot! I couldn't do it without you."
+        },
+        {
+          "en": "A teammate sent you the exact link you were looking for. Thank them quickly.",
+          "ru": "Коллега прислал тебе именно ту ссылку, которую ты искал. Коротко поблагодари.",
+          "answer": "That's it! Thanks a lot."
+        },
+        {
+          "en": "A stranger on the street shows you the way to the station. Thank them.",
+          "ru": "Прохожий показал тебе дорогу до вокзала. Поблагодари его.",
+          "answer": "Thanks a lot. Have a nice day!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ for the ride. See you tomorrow!",
+          "answer": "Thanks a lot for the ride. See you tomorrow!",
+          "ru": "Большое спасибо, что подвёз. До завтра!"
+        },
+        {
+          "text": "Thanks a ___! That really helped.",
+          "answer": "Thanks a lot! That really helped.",
+          "ru": "Спасибо огромное! Это очень помогло."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, a QA engineer says she found a serious bug before the release. Thank her in front of the team.",
+          "ru": "На созвоне тестировщица рассказывает, что нашла серьёзный баг до релиза. Поблагодари её перед всей командой.",
+          "model": "Great catch, Lisa. Thanks a lot. That would be really bad in production."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the thanks stronger.",
+            "ru": "Поблагодари сильнее."
+          },
+          "source": "Thanks.",
+          "model": "Thanks a lot!"
+        }
+      ],
+      "own": {
+        "en": "Think of someone who helped you this week. Thank them with this phrase and say what they did.",
+        "ru": "Вспомни, кто помог тебе на этой неделе. Поблагодари его этой фразой и скажи, что он сделал."
+      },
+      "examples": [
+        {
+          "en": "Thanks a lot for the feedback. I'll fix it today.",
+          "ru": "Большое спасибо за замечания. Сегодня исправлю."
+        },
+        {
+          "en": "— Here's your coffee. — Thank you so much!",
+          "ru": "— Ваш кофе. — Огромное спасибо!"
+        },
+        {
+          "en": "Oh great, you ate my lunch. Thanks a lot.",
+          "ru": "Ну отлично, ты съел мой обед. Спасибо тебе большое."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.thanks-for",
+      "kind": "pattern",
+      "form": "Thanks for …",
+      "variants": ["Thank you for …", "Thanks so much for …", "Thanks a lot for …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After Thanks for, use a noun or the -ing form: Thanks for your help, Thanks for helping — not Thanks for help me.",
+        "ru": "После Thanks for идёт существительное или глагол с -ing: Thanks for your help, Thanks for helping, но не Thanks for help me."
+      },
+      "cues": [
+        {
+          "en": "A colleague reviewed your code very quickly. Thank them and name what they did.",
+          "ru": "Коллега очень быстро посмотрел твой код. Поблагодари его и назови, что он сделал.",
+          "answer": "Thanks for the quick review!"
+        },
+        {
+          "en": "Your friend drove you to the airport at 5 a.m. Thank him for it.",
+          "ru": "Друг отвёз тебя в аэропорт в пять утра. Поблагодари его за это.",
+          "answer": "Thanks for driving me so early."
+        },
+        {
+          "en": "The interview is over. Thank the interviewer for the interesting questions.",
+          "ru": "Собеседование закончилось. Поблагодари интервьюера за интересные вопросы.",
+          "answer": "Thank you for the interesting questions."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ waiting. I'm here now.",
+          "answer": "Thanks for waiting. I'm here now.",
+          "ru": "Спасибо, что подождали. Я на месте."
+        },
+        {
+          "text": "Thanks ___ the birthday card. It made my day!",
+          "answer": "Thanks for the birthday card. It made my day!",
+          "ru": "Спасибо за открытку на день рождения. Ты меня очень порадовал!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "After the stand-up, a teammate offers to lend you their test phones. Thank them.",
+          "ru": "После дейли коллега предлагает одолжить тебе свои тестовые телефоны. Поблагодари его.",
+          "model": "Thanks for sharing the phones. I'll bring them back tomorrow."
+        },
+        {
+          "en": "Your neighbor watered your plants while you were away. Thank her.",
+          "ru": "Соседка поливала твои цветы, пока тебя не было. Поблагодари её.",
+          "model": "Thanks so much for watering my plants. They look great!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Thanks for help me.",
+          "model": "Thanks for helping me."
+        }
+      ],
+      "own": {
+        "en": "Thank someone in your life for something specific they did recently.",
+        "ru": "Поблагодари кого-то из близких за конкретное дело, которое он недавно сделал."
+      },
+      "examples": [
+        {
+          "en": "Thanks for your patience. The fix is almost ready.",
+          "ru": "Спасибо за терпение. Исправление почти готово."
+        },
+        {
+          "en": "Thanks for coming, everyone!",
+          "ru": "Спасибо всем, что пришли!"
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.i-really-appreciate-it",
+      "kind": "formula",
+      "form": "I really appreciate it",
+      "variants": ["I appreciate it", "I really appreciate that", "I appreciate that", "I really appreciate your help"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Appreciate needs an object: I appreciate it, I appreciate your help — not just I appreciate. And it's I appreciate, not I'm appreciate.",
+        "ru": "После appreciate нужно дополнение: I appreciate it, I appreciate your help, а не просто I appreciate. И говорят I appreciate, а не I'm appreciate."
+      },
+      "cues": [
+        {
+          "en": "Your manager let you leave early to visit your sick mother. Thank him sincerely.",
+          "ru": "Руководитель отпустил тебя пораньше к заболевшей маме. Искренне поблагодари его.",
+          "answer": "Thank you. I really appreciate it."
+        },
+        {
+          "en": "A friend spent her whole Saturday helping you move. Show how thankful you are.",
+          "ru": "Подруга потратила всю субботу, помогая тебе с переездом. Покажи, как ты ей благодарен.",
+          "answer": "I really appreciate it. Dinner's on me next time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for staying late. ___.",
+          "answer": "Thanks for staying late. I really appreciate it.",
+          "ru": "Спасибо, что задержался. Я очень ценю."
+        },
+        {
+          "text": "I really ___ your help with the migration.",
+          "answer": "I really appreciate your help with the migration.",
+          "ru": "Очень благодарен за помощь с миграцией."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter says she'll pass your CV directly to the hiring manager. Thank her politely.",
+          "ru": "Рекрутер говорит, что передаст твоё резюме напрямую нанимающему менеджеру. Вежливо поблагодари.",
+          "model": "That's great, thank you. I really appreciate it."
+        },
+        {
+          "en": "A stranger found your lost wallet and brought it back. Thank them.",
+          "ru": "Незнакомец нашёл твой потерянный кошелёк и вернул его. Поблагодари.",
+          "model": "Oh, thank you so much! I really appreciate it."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I'm really appreciate it.",
+          "model": "I really appreciate it."
+        }
+      ],
+      "own": {
+        "en": "Think of someone who did something kind for you this year. Thank them with this phrase and say why it mattered.",
+        "ru": "Вспомни человека, который сделал для тебя что-то доброе в этом году. Поблагодари его этой фразой и скажи, почему это было важно."
+      },
+      "examples": [
+        {
+          "en": "I appreciate the feedback. It's really helpful.",
+          "ru": "Спасибо за обратную связь. Это очень полезно."
+        },
+        {
+          "en": "— I can cover your shift. — Really? I really appreciate it.",
+          "ru": "— Могу подменить тебя на смене. — Правда? Огромное спасибо."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.thats-very-kind-of-you",
+      "kind": "formula",
+      "form": "That's very kind of you",
+      "variants": ["That's so kind of you", "That's really kind of you", "That's very nice of you", "That's so nice of you", "That's really nice of you"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "An older neighbor brings you homemade cookies to welcome you to the building. Thank her warmly.",
+          "ru": "Пожилая соседка приносит тебе домашнее печенье по случаю твоего переезда. Тепло поблагодари её.",
+          "answer": "Oh, that's very kind of you. Thank you!"
+        },
+        {
+          "en": "A senior engineer offers to mentor you for a few weeks. Thank them politely.",
+          "ru": "Опытный инженер предлагает несколько недель побыть твоим ментором. Вежливо поблагодари.",
+          "answer": "That's very kind of you. I'd love that."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You brought me soup? ___!",
+          "answer": "You brought me soup? That's very kind of you!",
+          "ru": "Ты принёс мне суп? Как мило с твоей стороны!"
+        },
+        {
+          "text": "That's so ___ of you to remember my birthday.",
+          "answer": "That's so kind of you to remember my birthday.",
+          "ru": "Как приятно, что ты вспомнил о моём дне рождения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the interviewer says she liked your answers and offers to send you some useful articles. Thank her.",
+          "ru": "В конце собеседования интервьюер говорит, что ей понравились твои ответы, и предлагает прислать полезные статьи. Поблагодари её.",
+          "model": "That's very kind of you. Thank you, I'd really like that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time a stranger or someone new did something nice for you. Say how you reacted, using this phrase.",
+        "ru": "Вспомни, как незнакомый или новый человек сделал для тебя что-то хорошее. Скажи, как ты отреагировал, этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Take my umbrella. — That's so nice of you, thanks!",
+          "ru": "— Возьми мой зонт. — Как мило с твоей стороны, спасибо!"
+        },
+        {
+          "en": "That's really kind of you, but I'm fine.",
+          "ru": "Очень мило с твоей стороны, но я справлюсь."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.i-owe-you-one",
+      "kind": "formula",
+      "form": "I owe you one",
+      "variants": ["I owe you big time"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A teammate covered for you at a meeting when you were sick. Thank them and promise to return the favor.",
+          "ru": "Коллега прикрыл тебя на встрече, когда ты болел. Поблагодари и пообещай отплатить тем же.",
+          "answer": "Thanks for covering for me. I owe you one."
+        },
+        {
+          "en": "Your friend picked up your package from the post office. Thank him in a casual way.",
+          "ru": "Друг забрал твою посылку с почты. Поблагодари его по-простому.",
+          "answer": "You got my package? Thanks, I owe you one!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You fixed my laptop? Wow, ___!",
+          "answer": "You fixed my laptop? Wow, I owe you one!",
+          "ru": "Ты починил мне ноутбук? Ого, с меня причитается!"
+        },
+        {
+          "text": "Thanks for the ride. I owe ___ one.",
+          "answer": "Thanks for the ride. I owe you one.",
+          "ru": "Спасибо, что подвёз. Я твой должник."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague from another team quickly fixed an API bug that was blocking your release. Thank them on a call.",
+          "ru": "Коллега из другой команды быстро починил баг в API, который блокировал твой релиз. Поблагодари его на созвоне.",
+          "model": "Thanks so much for the quick fix. I owe you one."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say thank you casually and promise a favor back.",
+            "ru": "Поблагодари по-простому и пообещай ответную услугу."
+          },
+          "source": "Thank you, I will help you too someday.",
+          "model": "Thanks, I owe you one."
+        }
+      ],
+      "own": {
+        "en": "Think of a friend who helped you out recently. Thank them with this phrase and say how you'll pay them back.",
+        "ru": "Вспомни друга, который тебя недавно выручил. Поблагодари этой фразой и скажи, как отплатишь."
+      },
+      "examples": [
+        {
+          "en": "I owe you one. Coffee's on me tomorrow.",
+          "ru": "С меня причитается. Завтра угощаю кофе."
+        },
+        {
+          "en": "You saved my demo. I owe you big time.",
+          "ru": "Ты спас моё демо. Я твой должник."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.no-problem",
+      "kind": "formula",
+      "form": "No problem",
+      "variants": ["Not a problem"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague thanks you for sending a file. Answer that it was easy for you.",
+          "ru": "Коллега благодарит тебя за присланный файл. Ответь, что тебе это не составило труда.",
+          "answer": "No problem!"
+        },
+        {
+          "en": "Your neighbor apologizes for asking you to watch her cat. Tell her it's totally fine.",
+          "ru": "Соседка извиняется, что попросила тебя присмотреть за кошкой. Скажи, что всё в полном порядке.",
+          "answer": "No problem at all. I love cats."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Thanks for the help! — ___. Anytime.",
+          "answer": "— Thanks for the help! — No problem. Anytime.",
+          "ru": "— Спасибо за помощь! — Не за что. Обращайся."
+        },
+        {
+          "text": "— Can you resend the invite? — Sure, no ___.",
+          "answer": "— Can you resend the invite? — Sure, no problem.",
+          "ru": "— Можешь ещё раз отправить приглашение? — Конечно, без проблем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A tourist asks you to take a photo of their family, then thanks you. Answer.",
+          "ru": "Турист просит сфотографировать его семью, а потом благодарит. Ответь.",
+          "model": "No problem. Enjoy your trip!"
+        },
+        {
+          "en": "Your lead asks if your demo can move from Tuesday to Wednesday. That's fine for you. Answer.",
+          "ru": "Тимлид спрашивает, можно ли перенести твоё демо со вторника на среду. Тебе это удобно. Ответь.",
+          "model": "No problem. Wednesday works for me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small favor you did for someone recently. Imagine they thank you, and answer with this phrase.",
+        "ru": "Вспомни небольшую услугу, которую ты недавно кому-то оказал. Представь, что тебя благодарят, и ответь этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Sorry for the trouble. — No problem at all.",
+          "ru": "— Извините за беспокойство. — Да ничего страшного."
+        },
+        {
+          "en": "— Can you check it again after lunch? — Not a problem.",
+          "ru": "— Можешь ещё раз проверить после обеда? — Без проблем."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.happy-to-help",
+      "kind": "formula",
+      "form": "Happy to help",
+      "variants": ["Glad to help", "Glad I could help"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A junior developer thanks you for explaining how coroutines work. Answer warmly.",
+          "ru": "Джуниор благодарит тебя за объяснение, как работают корутины. Тепло ответь.",
+          "answer": "Happy to help! Ask me anytime."
+        },
+        {
+          "en": "A tourist thanks you for showing them the right bus. Answer kindly.",
+          "ru": "Турист благодарит, что ты показал ему нужный автобус. Ответь по-доброму.",
+          "answer": "Happy to help. Enjoy the city!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Thanks, that saved me hours! — ___!",
+          "answer": "— Thanks, that saved me hours! — Happy to help!",
+          "ru": "— Спасибо, ты сэкономил мне кучу времени! — Рад помочь!"
+        },
+        {
+          "text": "Glad I could ___. Let me know how it goes.",
+          "answer": "Glad I could help. Let me know how it goes.",
+          "ru": "Рад, что смог помочь. Расскажи потом, как всё прошло."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you work with junior developers. Say you enjoy helping and give a short example.",
+          "ru": "На собеседовании спрашивают, как ты работаешь с джуниорами. Скажи, что тебе нравится помогать, и приведи короткий пример.",
+          "model": "I'm always happy to help. Last month, I showed a new developer how our build works."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Answer the thanks in a warmer way.",
+            "ru": "Ответь на благодарность теплее."
+          },
+          "source": "You're welcome.",
+          "model": "Happy to help!"
+        }
+      ],
+      "own": {
+        "en": "Think of a time you helped someone with something you're good at. Imagine their thanks and answer with this phrase.",
+        "ru": "Вспомни, как помог кому-то с тем, в чём ты силён. Представь его благодарность и ответь этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Thanks for the tips! — Glad to help.",
+          "ru": "— Спасибо за советы! — Рад помочь."
+        },
+        {
+          "en": "Happy to help. Just send me the logs if it happens again.",
+          "ru": "Рад помочь. Если повторится — просто пришли логи."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.dont-worry-about-it",
+      "kind": "formula",
+      "form": "Don't worry about it",
+      "variants": ["No worries", "Don't worry"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend spilled a little coffee on your table and says sorry. Tell her it's fine.",
+          "ru": "Подруга пролила немного кофе на твой стол и извиняется. Скажи, что ничего страшного.",
+          "answer": "Oh, don't worry about it. It's just coffee."
+        },
+        {
+          "en": "A teammate apologizes for not answering your message yesterday. Tell them it's okay.",
+          "ru": "Коллега извиняется, что вчера не ответил на твоё сообщение. Скажи, что всё нормально.",
+          "answer": "Don't worry about it. I figured it out."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Sorry, I broke your mug. — ___. I have ten more.",
+          "answer": "— Sorry, I broke your mug. — Don't worry about it. I have ten more.",
+          "ru": "— Прости, я разбил твою кружку. — Не переживай. У меня их ещё десять."
+        },
+        {
+          "text": "Don't ___ about it. These things happen.",
+          "answer": "Don't worry about it. These things happen.",
+          "ru": "Не бери в голову. Всякое бывает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior developer's change broke the build, and they keep apologizing. Calm them down.",
+          "ru": "Изменение джуниора сломало сборку, и он без конца извиняется. Успокой его.",
+          "model": "Hey, don't worry about it. It's already fixed. Just run the tests next time."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a warmer, more relaxed way.",
+            "ru": "Скажи теплее и спокойнее."
+          },
+          "source": "It is not important.",
+          "model": "Don't worry about it."
+        }
+      ],
+      "own": {
+        "en": "Remember a time someone apologized to you for a small thing. Answer them with this phrase.",
+        "ru": "Вспомни, как кто-то извинялся перед тобой за мелочь. Ответь ему этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Sorry I'm late. — No worries, we just started.",
+          "ru": "— Извини, что опоздал. — Ничего, мы только начали."
+        },
+        {
+          "en": "— I owe you for lunch. — Don't worry about it.",
+          "ru": "— Я тебе должен за обед. — Да брось."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.sorry-about-that",
+      "kind": "formula",
+      "form": "Sorry about that",
+      "variants": ["Sorry about this"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You sent the wrong file to a colleague. Apologize quickly and send the right one.",
+          "ru": "Ты отправил коллеге не тот файл. Быстро извинись и пришли правильный.",
+          "answer": "Oops, wrong file. Sorry about that. Here's the right one."
+        },
+        {
+          "en": "Your dog jumped on a stranger in the park. Apologize.",
+          "ru": "Твоя собака прыгнула на незнакомца в парке. Извинись.",
+          "answer": "Sorry about that! He's just very friendly."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My mic was off the whole time. ___!",
+          "answer": "My mic was off the whole time. Sorry about that!",
+          "ru": "У меня всё это время был выключен микрофон. Прошу прощения!"
+        },
+        {
+          "text": "Sorry about ___. I'll fix the typo right now.",
+          "answer": "Sorry about that. I'll fix the typo right now.",
+          "ru": "Извини. Сейчас исправлю опечатку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a demo, the app crashes right on your screen. Apologize briefly and try again.",
+          "ru": "Во время демо приложение падает прямо у тебя на экране. Коротко извинись и попробуй снова.",
+          "model": "Sorry about that. Let me restart the app and try again."
+        },
+        {
+          "en": "You called a friend by accident at 6 a.m. Call back later and apologize.",
+          "ru": "Ты случайно позвонил другу в шесть утра. Перезвони позже и извинись.",
+          "model": "Hey, sorry about that call this morning. It was an accident."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small mistake you made this week. Apologize for it with this phrase and say how you fixed it.",
+        "ru": "Вспомни небольшую ошибку, которую ты сделал на этой неделе. Извинись этой фразой и скажи, как исправил."
+      },
+      "examples": [
+        {
+          "en": "There's a lot of noise here. Sorry about that.",
+          "ru": "Тут очень шумно. Прошу прощения."
+        },
+        {
+          "en": "The link didn't work? Sorry about that. Try this one.",
+          "ru": "Ссылка не открылась? Извини. Попробуй вот эту."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.sorry-im-late",
+      "kind": "formula",
+      "form": "Sorry I'm late",
+      "variants": ["Sorry I'm a little late", "Sorry I'm a bit late", "Sorry we're late", "Sorry for being late"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You join the daily stand-up three minutes after it started. Apologize briefly.",
+          "ru": "Ты подключился к дейли через три минуты после начала. Коротко извинись.",
+          "answer": "Hi, sorry I'm late."
+        },
+        {
+          "en": "You arrive at a restaurant where your friends are already eating. The bus was very slow. Apologize.",
+          "ru": "Ты приходишь в ресторан, где друзья уже едят. Автобус тащился очень медленно. Извинись.",
+          "answer": "Sorry I'm late! The bus took forever."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. The traffic was terrible.",
+          "answer": "Sorry I'm late. The traffic was terrible.",
+          "ru": "Извините за опоздание. Были жуткие пробки."
+        },
+        {
+          "text": "Sorry I'm ___! Did I miss anything?",
+          "answer": "Sorry I'm late! Did I miss anything?",
+          "ru": "Простите, что опоздал! Я что-нибудь пропустил?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're two minutes late for an online interview because your laptop restarted. Greet the interviewer and explain.",
+          "ru": "Ты опоздал на онлайн-собеседование на две минуты: ноутбук перезагрузился. Поздоровайся с интервьюером и объясни.",
+          "model": "Hi, I'm so sorry I'm late. My laptop restarted for an update."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember the last time you were late somewhere. Apologize with this phrase and give the reason.",
+        "ru": "Вспомни, когда ты последний раз куда-то опоздал. Извинись этой фразой и объясни причину."
+      },
+      "examples": [
+        {
+          "en": "Sorry I'm a little late. I couldn't find parking.",
+          "ru": "Простите, что немного опоздал. Не мог найти парковку."
+        },
+        {
+          "en": "— Sorry we're late! — No worries, come in.",
+          "ru": "— Извините, что опоздали! — Ничего, проходите."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.sorry-for-the-delay",
+      "kind": "formula",
+      "form": "Sorry for the delay",
+      "variants": ["Sorry about the delay", "Sorry for the late reply", "Sorry for the slow reply"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You promised to share the build yesterday, but you're sharing it only now. Apologize briefly on the call.",
+          "ru": "Ты обещал выложить сборку вчера, а делаешь это только сейчас. Коротко извинись на созвоне.",
+          "answer": "Sorry for the delay. The build is ready now."
+        },
+        {
+          "en": "A friend messaged you three days ago, and you're only calling back now. Apologize.",
+          "ru": "Друг написал тебе три дня назад, а ты перезваниваешь только сейчас. Извинись.",
+          "answer": "Hey, sorry for the late reply. It's been a crazy week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. We had a problem with the server.",
+          "answer": "Sorry for the delay. We had a problem with the server.",
+          "ru": "Извините за задержку. У нас были проблемы с сервером."
+        },
+        {
+          "text": "Sorry for the ___. Your order will arrive tomorrow.",
+          "answer": "Sorry for the delay. Your order will arrive tomorrow.",
+          "ru": "Приносим извинения за задержку. Ваш заказ придёт завтра."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asked for your portfolio last week, and you're only calling about it now. Apologize and explain briefly.",
+          "ru": "Рекрутер просил портфолио на прошлой неделе, а ты звонишь насчёт него только сейчас. Извинись и коротко объясни.",
+          "model": "Hi, sorry for the delay. I wanted to add my latest project. I'm sending the portfolio now."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the apology sound more professional.",
+            "ru": "Извинись профессиональнее."
+          },
+          "source": "Oops, I'm slow, sorry.",
+          "model": "Sorry for the delay."
+        }
+      ],
+      "own": {
+        "en": "Think of a message you answered late. Apologize for the wait with this phrase and say why.",
+        "ru": "Вспомни сообщение, на которое ты поздно ответил. Извинись за ожидание этой фразой и скажи почему."
+      },
+      "examples": [
+        {
+          "en": "Sorry for the delay. I was out sick yesterday.",
+          "ru": "Извини, что не сразу. Вчера болел."
+        },
+        {
+          "en": "Sorry about the delay. The review took longer than I thought.",
+          "ru": "Прошу прощения за задержку. Ревью заняло больше времени, чем я думал."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.sorry-to-bother-you",
+      "kind": "formula",
+      "form": "Sorry to bother you",
+      "variants": ["Sorry to bug you"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You need to ask your busy team lead a quick question. Start politely, before the question.",
+          "ru": "Тебе нужно задать занятому тимлиду быстрый вопрос. Вежливо начни, прежде чем спросить.",
+          "answer": "Hi, sorry to bother you. Do you have a minute?"
+        },
+        {
+          "en": "Your power went out late in the evening, so you knock on your neighbor's door. Start politely.",
+          "ru": "Поздно вечером у тебя отключилось электричество, и ты стучишься к соседу. Вежливо начни разговор.",
+          "answer": "Hi, sorry to bother you so late. Is your power out too?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, but could you check the server? It's not responding.",
+          "answer": "Sorry to bother you, but could you check the server? It's not responding.",
+          "ru": "Извини, что отвлекаю, но не мог бы ты проверить сервер? Он не отвечает."
+        },
+        {
+          "text": "Sorry to ___ you again. I have one more question.",
+          "answer": "Sorry to bother you again. I have one more question.",
+          "ru": "Извините, что снова беспокою. У меня ещё один вопрос."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's Friday evening, and you just found a mistake in the CV you sent. Call the recruiter and start politely.",
+          "ru": "Вечер пятницы, и ты только что нашёл ошибку в отправленном резюме. Позвони рекрутеру и вежливо начни разговор.",
+          "model": "Hi Emma, sorry to bother you on a Friday. I found a small mistake in my CV."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Start more politely.",
+            "ru": "Начни вежливее."
+          },
+          "source": "Hey, I have a question.",
+          "model": "Hi, sorry to bother you. I have a quick question."
+        }
+      ],
+      "own": {
+        "en": "Imagine you need help from a busy person. Start the conversation with this phrase and ask your question.",
+        "ru": "Представь, что тебе нужна помощь занятого человека. Начни разговор этой фразой и задай свой вопрос."
+      },
+      "examples": [
+        {
+          "en": "Sorry to bug you, but where's the printer?",
+          "ru": "Извини, что дёргаю, а где принтер?"
+        },
+        {
+          "en": "Sorry to bother you. Is this seat free?",
+          "ru": "Простите за беспокойство. Это место свободно?"
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.my-bad",
+      "kind": "formula",
+      "form": "My bad",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Very casual: use it with friends and close teammates for small mistakes. With a client, a boss or a serious problem, say Sorry, that was my mistake.",
+        "ru": "Очень разговорное: для мелких промахов с друзьями и близкими коллегами. С клиентом, начальником или при серьёзной ошибке говори Sorry, that was my mistake."
+      },
+      "cues": [
+        {
+          "en": "You sat in your friend's seat at the table by mistake. Admit it casually.",
+          "ru": "Ты по ошибке сел на место друга за столом. По-простому признай это.",
+          "answer": "Oh, my bad. Here you go."
+        },
+        {
+          "en": "A teammate says the test fails because you forgot to push one file. Admit it lightly.",
+          "ru": "Коллега говорит, что тест падает, потому что ты забыл запушить один файл. Легко признай промах.",
+          "answer": "My bad! Pushing it now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I thought the meeting was at three.",
+          "answer": "My bad, I thought the meeting was at three.",
+          "ru": "Виноват, я думал, встреча в три."
+        },
+        {
+          "text": "Oops, my ___. I'll send it again.",
+          "answer": "Oops, my bad. I'll send it again.",
+          "ru": "Ой, моя ошибка. Сейчас отправлю ещё раз."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're playing basketball with friends. You throw the ball too hard, and it hits a friend's arm. React.",
+          "ru": "Вы с друзьями играете в баскетбол. Ты слишком сильно кидаешь мяч и попадаешь другу в руку. Отреагируй.",
+          "model": "Oh, my bad! Are you okay?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a short, casual way.",
+            "ru": "Скажи коротко и по-простому."
+          },
+          "source": "I'm sorry, it was my mistake.",
+          "model": "My bad."
+        }
+      ],
+      "own": {
+        "en": "Think of a small, funny mistake you made with friends. Admit it with this phrase.",
+        "ru": "Вспомни небольшую забавную оплошность в компании друзей. Признай её этой фразой."
+      },
+      "examples": [
+        {
+          "en": "My bad, I didn't see your message.",
+          "ru": "Сорян, не видел твоё сообщение."
+        },
+        {
+          "en": "— You're in my seat. — Oh, my bad!",
+          "ru": "— Ты сидишь на моём месте. — Ой, извини!"
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.i-didnt-mean-to",
+      "kind": "pattern",
+      "form": "I didn't mean to …",
+      "variants": ["I didn't mean it", "I didn't mean that"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "On a call, you started talking while a colleague was still speaking. Apologize.",
+          "ru": "На созвоне ты заговорил, когда коллега ещё не закончил. Извинись.",
+          "answer": "Sorry, I didn't mean to interrupt. Go ahead."
+        },
+        {
+          "en": "Your friend looks upset after your joke about her new haircut. Say you didn't want to hurt her.",
+          "ru": "Подруга расстроилась после твоей шутки про её новую стрижку. Скажи, что не хотел её обидеть.",
+          "answer": "I'm sorry, I didn't mean to hurt you. I really like it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ wake you up. I'll call later.",
+          "answer": "Sorry, I didn't mean to wake you up. I'll call later.",
+          "ru": "Прости, не хотел тебя будить. Позвоню позже."
+        },
+        {
+          "text": "I didn't ___ to delete your branch. Let me restore it.",
+          "answer": "I didn't mean to delete your branch. Let me restore it.",
+          "ru": "Я не хотел удалять твою ветку. Сейчас восстановлю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, your comment sounded rude, and the author is upset. Apologize and explain your real point.",
+          "ru": "На код-ревью твой комментарий прозвучал грубо, и автор расстроился. Извинись и объясни, что ты имел в виду.",
+          "model": "Sorry, I didn't mean to sound rude. I just think this function is a bit long."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time something you did came out wrong. Apologize with this phrase and say what you really wanted.",
+        "ru": "Вспомни, как что-то вышло не так, как ты задумывал. Извинись этой фразой и скажи, чего ты на самом деле хотел."
+      },
+      "examples": [
+        {
+          "en": "I didn't mean to scare you. I thought you heard me come in.",
+          "ru": "Не хотел тебя напугать. Думал, ты слышал, как я вошёл."
+        },
+        {
+          "en": "Sorry, I didn't mean it like that.",
+          "ru": "Прости, я не это имел в виду."
+        }
+      ]
+    },
+    {
+      "id": "thanks-and-apologies.it-wont-happen-again",
+      "kind": "formula",
+      "form": "It won't happen again",
+      "variants": ["This won't happen again", "That won't happen again"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You missed an important meeting because you forgot to check your calendar. Apologize to your manager and promise to do better.",
+          "ru": "Ты пропустил важную встречу, потому что забыл заглянуть в календарь. Извинись перед руководителем и пообещай исправиться.",
+          "answer": "I'm really sorry I missed the meeting. It won't happen again."
+        },
+        {
+          "en": "You came home very late and woke up your roommate. Apologize and make a promise.",
+          "ru": "Ты пришёл домой очень поздно и разбудил соседа по квартире. Извинись и пообещай.",
+          "answer": "Sorry about last night. It won't happen again."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I forgot to run the tests before merging. Sorry, ___.",
+          "answer": "I forgot to run the tests before merging. Sorry, it won't happen again.",
+          "ru": "Я забыл прогнать тесты перед мёрджем. Извините, больше такого не будет."
+        },
+        {
+          "text": "It won't ___ again, I promise.",
+          "answer": "It won't happen again, I promise.",
+          "ru": "Такого больше не повторится, обещаю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You posted a message meant for a friend in the team chat by mistake. Apologize to the team.",
+          "ru": "Ты по ошибке отправил сообщение для друга в общий чат команды. Извинись перед командой.",
+          "model": "Sorry, everyone, that message wasn't for this chat. It won't happen again."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a mistake you don't want to repeat. Apologize for it with this phrase and say what you'll do differently.",
+        "ru": "Вспомни ошибку, которую не хочешь повторить. Извинись за неё этой фразой и скажи, что будешь делать иначе."
+      },
+      "examples": [
+        {
+          "en": "Sorry for the mix-up with the dates. It won't happen again.",
+          "ru": "Простите за путаницу с датами. Больше не повторится."
+        },
+        {
+          "en": "I set a reminder, so this won't happen again.",
+          "ru": "Я поставил напоминание, так что такого больше не будет."
+        }
+      ]
+    }
+  ]
+}

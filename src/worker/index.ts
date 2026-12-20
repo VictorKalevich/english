@@ -12,6 +12,13 @@ import { stateRoutes } from './routes/state.ts';
 
 const app = new Hono<AppEnv>().basePath('/api');
 
+app.use('*', async (c, next) => {
+  await next();
+  c.header('X-Content-Type-Options', 'nosniff');
+  c.header('Referrer-Policy', 'strict-origin-when-cross-origin');
+  if (!c.res.headers.has('Cache-Control')) c.header('Cache-Control', 'no-store');
+});
+
 app.get('/health', (c) => c.json({ ok: true, version: pkg.version }));
 
 app.on(['GET', 'POST'], '/auth/*', (c) => createAuth(c.env).handler(c.req.raw));

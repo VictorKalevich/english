@@ -1,0 +1,981 @@
+{
+  "id": "time-and-frequency",
+  "stage": 1,
+  "order": 160,
+  "title": {
+    "en": "Time and frequency",
+    "ru": "Время и частота"
+  },
+  "benefit": {
+    "en": "Say when something happens, how long it lasts and by what time it will be done — at work and in everyday life.",
+    "ru": "Сказать, когда что-то происходит, сколько длится и к какому сроку будет готово, — на работе и в обычной жизни."
+  },
+  "items": [
+    {
+      "id": "time-and-frequency.lately",
+      "kind": "formula",
+      "form": "lately",
+      "variants": ["recently"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Lately usually goes with the Present Perfect: I've been really busy lately. I haven't slept well lately. It often comes at the end of the sentence.",
+        "ru": "Lately обычно идёт с Present Perfect: I've been really busy lately. I haven't slept well lately. Чаще всего стоит в конце фразы."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you haven't called. You've had a lot of work in the last few weeks. Explain.",
+          "ru": "Друг спрашивает, почему ты не звонил. Последние несколько недель у тебя было много работы. Объясни.",
+          "answer": "Sorry, I've been really busy lately."
+        },
+        {
+          "en": "A coworker asks what you've been learning in the past few weeks. Say it's Jetpack Compose.",
+          "ru": "Коллега спрашивает, что ты изучаешь последние несколько недель. Скажи, что Jetpack Compose.",
+          "answer": "Lately I've been learning Jetpack Compose."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Have you seen Tom ___? He hasn't been at the office.",
+          "answer": "Have you seen Tom lately? He hasn't been at the office.",
+          "ru": "Ты видел Тома в последнее время? Его не было в офисе."
+        },
+        {
+          "text": "The app has been really slow ___. Users keep complaining.",
+          "answer": "The app has been really slow lately. Users keep complaining.",
+          "ru": "Последнее время приложение сильно тормозит. Пользователи постоянно жалуются."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'What have you been working on in the last few months?' Talk about a recent project.",
+          "ru": "На собеседовании спрашивают: «Чем вы занимались последние несколько месяцев?» Расскажи о недавнем проекте.",
+          "model": "Lately I've been working on a new payment screen and moving our old code to Kotlin."
+        },
+        {
+          "en": "A friend says you look tired. You haven't been sleeping well recently. Answer.",
+          "ru": "Друг говорит, что ты выглядишь уставшим. Ты в последнее время плохо спишь. Ответь.",
+          "model": "Yeah, I haven't been sleeping well lately."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Lately I am very busy.",
+          "model": "Lately I've been very busy."
+        }
+      ],
+      "own": {
+        "en": "Say what you've been doing a lot lately — at work or at home.",
+        "ru": "Скажи, чем ты много занимаешься последнее время — на работе или дома."
+      },
+      "examples": [
+        {
+          "en": "Have you talked to Anna lately?",
+          "ru": "Ты в последнее время с Анной общался?"
+        },
+        {
+          "en": "Lately the build has been failing on Mondays.",
+          "ru": "Последнее время сборка падает по понедельникам."
+        },
+        {
+          "en": "I've been cooking a lot more recently.",
+          "ru": "В последнее время я гораздо больше готовлю."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.so-far",
+      "kind": "formula",
+      "form": "so far",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "So far means 'until now.' It usually goes with the Present Perfect: So far I've finished two screens. So far, so good means 'everything is okay until now.'",
+        "ru": "So far значит «пока что, на данный момент». Обычно идёт с Present Perfect: So far I've finished two screens. So far, so good — «пока всё идёт хорошо»."
+      },
+      "cues": [
+        {
+          "en": "Your lead asks how the migration is going. Everything has been fine until now. Answer briefly.",
+          "ru": "Тимлид спрашивает, как идёт миграция. Пока всё нормально. Коротко ответь.",
+          "answer": "So far, so good."
+        },
+        {
+          "en": "A friend asks how you like your new city. You've been there for a month, and you like it. Answer.",
+          "ru": "Друг спрашивает, нравится ли тебе новый город. Ты там месяц, и тебе нравится. Ответь.",
+          "answer": "I really like it so far."
+        },
+        {
+          "en": "At stand-up, say how many of the five bugs you've fixed up to now: three.",
+          "ru": "На дейли скажи, сколько из пяти багов ты уже исправил на данный момент: три.",
+          "answer": "So far I've fixed three of the five bugs."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We've had no complaints ___.",
+          "answer": "We've had no complaints so far.",
+          "ru": "Пока что жалоб не было."
+        },
+        {
+          "text": "How do you like the new job so ___?",
+          "answer": "How do you like the new job so far?",
+          "ru": "Ну как тебе пока новая работа?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about your experience with Kotlin Multiplatform. You've used it in one small project. Answer honestly.",
+          "ru": "На собеседовании спрашивают про опыт с Kotlin Multiplatform. Ты использовал его в одном небольшом проекте. Ответь честно.",
+          "model": "So far I've only used it in one small project, but I liked it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about your English learning: say what you've done so far.",
+        "ru": "Расскажи о своём английском: что ты уже успел сделать на данный момент."
+      },
+      "examples": [
+        {
+          "en": "So far, the new version looks stable.",
+          "ru": "Пока что новая версия выглядит стабильной."
+        },
+        {
+          "en": "— How's the trip? — So far, so good!",
+          "ru": "— Как поездка? — Пока всё отлично!"
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.for-a-while",
+      "kind": "formula",
+      "form": "for a while",
+      "variants": ["in a while"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For a while means 'for some time, quite long': I waited for a while. In negative sentences Americans often say in a while: I haven't seen him in a while.",
+        "ru": "For a while значит «какое-то время, довольно долго»: I waited for a while. В отрицаниях американцы часто говорят in a while: I haven't seen him in a while."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you're new to Kotlin. You've used it for quite some time. Answer.",
+          "ru": "Друг спрашивает, давно ли ты пишешь на Kotlin. Ты используешь его уже довольно долго. Ответь.",
+          "answer": "No, I've been using it for a while."
+        },
+        {
+          "en": "You meet an old classmate. You haven't seen each other for a long time. Say so.",
+          "ru": "Ты встречаешь бывшего одноклассника. Вы давно не виделись. Скажи об этом.",
+          "answer": "Wow, I haven't seen you in a while!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I lived in Spain ___, so I speak a little Spanish.",
+          "answer": "I lived in Spain for a while, so I speak a little Spanish.",
+          "ru": "Я какое-то время жил в Испании, так что немного говорю по-испански."
+        },
+        {
+          "text": "Let's take a break for a ___. We've been coding all morning.",
+          "answer": "Let's take a break for a while. We've been coding all morning.",
+          "ru": "Давай немного передохнём. Мы всё утро пишем код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you've worked with Jetpack Compose. You've used it for about two years. Answer.",
+          "ru": "На собеседовании спрашивают, работал ли ты с Jetpack Compose. Ты используешь его около двух лет. Ответь.",
+          "model": "Yes, I've been using Compose for a while, about two years now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you've been doing for a while, like a hobby or a habit.",
+        "ru": "Назови то, чем ты занимаешься уже довольно давно: хобби или привычку."
+      },
+      "examples": [
+        {
+          "en": "I haven't been to the gym in a while.",
+          "ru": "Я давно не был в спортзале."
+        },
+        {
+          "en": "The server was down for a while, but it's back now.",
+          "ru": "Сервер какое-то время лежал, но сейчас уже работает."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.a-while-ago",
+      "kind": "formula",
+      "form": "a while ago",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A while ago answers 'when?': I met him a while ago — some time in the past. For a while answers 'how long?': I waited for a while.",
+        "ru": "A while ago отвечает на вопрос «когда?»: I met him a while ago — какое-то время назад. For a while — на вопрос «как долго?»: I waited for a while."
+      },
+      "cues": [
+        {
+          "en": "A friend asks when you last went to the movies. It was some time ago; you don't remember exactly. Answer.",
+          "ru": "Друг спрашивает, когда ты последний раз был в кино. Давно, точно не помнишь. Ответь.",
+          "answer": "Hmm, a while ago. I don't even remember the movie."
+        },
+        {
+          "en": "A teammate asks if that bug is new. It isn't: you noticed it some time ago. Answer.",
+          "ru": "Коллега спрашивает, новый ли этот баг. Нет: ты заметил его уже какое-то время назад. Ответь.",
+          "answer": "No, I saw it a while ago."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I read about it ___, but I don't remember the details.",
+          "answer": "I read about it a while ago, but I don't remember the details.",
+          "ru": "Я читал об этом какое-то время назад, но деталей не помню."
+        },
+        {
+          "text": "We moved to the new office a ___ ago.",
+          "answer": "We moved to the new office a while ago.",
+          "ru": "Мы уже давненько переехали в новый офис."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you've ever used RxJava. You did, in an old project some years back. Answer.",
+          "ru": "На собеседовании спрашивают, работал ли ты с RxJava. Работал, в старом проекте несколько лет назад. Ответь.",
+          "model": "Yes, but that was a while ago. Now I mostly use coroutines."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about something you did a while ago that you'd like to do again.",
+        "ru": "Расскажи о том, что ты делал какое-то время назад и хотел бы повторить."
+      },
+      "examples": [
+        {
+          "en": "— Did you call your mom? — Yeah, a while ago.",
+          "ru": "— Ты позвонил маме? — Да, уже давно."
+        },
+        {
+          "en": "They updated the library a while ago, so let's check the new version.",
+          "ru": "Библиотеку обновили уже какое-то время назад, так что давай посмотрим новую версию."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.the-other-day",
+      "kind": "formula",
+      "form": "the other day",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "The other day means 'a few days ago,' not 'on a different day.'",
+        "ru": "The other day значит «на днях, несколько дней назад», а не «в другой день»."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend you saw their brother at the gym a few days ago.",
+          "ru": "Скажи другу, что несколько дней назад видел его брата в спортзале.",
+          "answer": "I saw your brother at the gym the other day."
+        },
+        {
+          "en": "At lunch, start a story about something funny that happened on a call a few days ago.",
+          "ru": "За обедом начни рассказ о забавном случае на созвоне несколько дней назад.",
+          "answer": "Something funny happened on a call the other day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I tried that new café ___. The coffee was great.",
+          "answer": "I tried that new café the other day. The coffee was great.",
+          "ru": "На днях зашёл в то новое кафе. Кофе был отличный."
+        },
+        {
+          "text": "The other ___ my laptop just stopped working.",
+          "answer": "The other day my laptop just stopped working.",
+          "ru": "На днях мой ноутбук просто взял и перестал работать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a meeting, you want to remind the team about a crash you noticed a few days ago. Bring it up.",
+          "ru": "На встрече ты хочешь напомнить команде о падении, которое заметил несколько дней назад. Подними эту тему.",
+          "model": "I noticed a crash on the login screen the other day. Has anyone looked at it?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something interesting that happened to you a few days ago, using this phrase.",
+        "ru": "Расскажи этой фразой о чём-то интересном, что случилось с тобой на днях."
+      },
+      "examples": [
+        {
+          "en": "I ran into Mike the other day. He says hi.",
+          "ru": "На днях встретил Майка. Передаёт привет."
+        },
+        {
+          "en": "The other day we finally fixed that old memory leak.",
+          "ru": "На днях мы наконец починили ту старую утечку памяти."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.most-of-the-time",
+      "kind": "formula",
+      "form": "most of the time",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you cook at home or eat out. You usually cook. Answer.",
+          "ru": "Друг спрашивает, готовишь ли ты дома или ешь в кафе. Обычно готовишь. Ответь.",
+          "answer": "I cook at home most of the time."
+        },
+        {
+          "en": "At an interview: 'Do you work on Android or backend?' It's nearly always Android, and backend only sometimes. Answer.",
+          "ru": "На собеседовании: «Вы занимаетесь Android или бэкендом?» Почти всегда Android, бэкенд — только иногда. Ответь.",
+          "answer": "Android most of the time, but sometimes I help with the backend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I work from home, but on Tuesdays I go to the office.",
+          "answer": "Most of the time I work from home, but on Tuesdays I go to the office.",
+          "ru": "Чаще всего я работаю из дома, но по вторникам езжу в офис."
+        },
+        {
+          "text": "The app works fine most of the ___, but sometimes it freezes.",
+          "answer": "The app works fine most of the time, but sometimes it freezes.",
+          "ru": "Почти всегда приложение работает нормально, но иногда подвисает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new friend asks if you're a calm person. You are, except when you're very hungry. Answer with a smile.",
+          "ru": "Новый знакомый спрашивает, спокойный ли ты человек. Да — кроме тех случаев, когда очень голоден. Ответь с улыбкой.",
+          "model": "Most of the time, yes. Just don't talk to me when I'm hungry!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe how you usually get to work or school, and when it's different.",
+        "ru": "Опиши, как ты обычно добираешься до работы или учёбы и когда бывает иначе."
+      },
+      "examples": [
+        {
+          "en": "Most of the time the tests pass on the first try.",
+          "ru": "Чаще всего тесты проходят с первого раза."
+        },
+        {
+          "en": "It's sunny here most of the time.",
+          "ru": "Здесь почти всегда солнечно."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.in-a-minute",
+      "kind": "formula",
+      "form": "in a minute",
+      "variants": ["in a second", "in a sec"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend is waiting at the door, and you're still putting on your shoes. Say you're almost ready.",
+          "ru": "Друг ждёт у двери, а ты ещё обуваешься. Скажи, что почти готов.",
+          "answer": "I'll be ready in a minute!"
+        },
+        {
+          "en": "A teammate asks you to join a call, but you're finishing a message. Say you'll join very soon.",
+          "ru": "Коллега зовёт тебя на звонок, а ты дописываешь сообщение. Скажи, что скоро подключишься.",
+          "answer": "I'll join in a minute. Just finishing a message."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Dinner will be ready ___. Can you set the table?",
+          "answer": "Dinner will be ready in a minute. Can you set the table?",
+          "ru": "Ужин будет через минуту. Накроешь на стол?"
+        },
+        {
+          "text": "Hang on, I'll be back in a ___.",
+          "answer": "Hang on, I'll be back in a minute.",
+          "ru": "Подожди, я сейчас вернусь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During an interview, your screen sharing stopped working. Tell the interviewer you'll fix it quickly.",
+          "ru": "На собеседовании перестала работать демонстрация экрана. Скажи интервьюеру, что быстро это исправишь.",
+          "model": "Sorry, my screen sharing stopped. I'll fix it in a minute."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you often promise to do 'very soon' at home. Say it with this phrase.",
+        "ru": "Вспомни, что ты дома часто обещаешь сделать «вот-вот». Скажи это этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Are you coming? — In a minute!",
+          "ru": "— Ты идёшь? — Сейчас!"
+        },
+        {
+          "en": "The build will finish in a second.",
+          "ru": "Сборка закончится через секунду."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.right-away",
+      "kind": "formula",
+      "form": "right away",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your lead says there's a crash in production. Say you'll start looking at it immediately.",
+          "ru": "Тимлид говорит, что в проде падение. Скажи, что сразу же начнёшь разбираться.",
+          "answer": "I'll look at it right away."
+        },
+        {
+          "en": "You're hosting a party, and a guest asks for a glass of water. Say you'll bring it immediately.",
+          "ru": "Ты хозяин вечеринки, и гость просит стакан воды. Скажи, что сейчас же принесёшь.",
+          "answer": "Sure, I'll get it right away."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Call me ___ if anything goes wrong.",
+          "answer": "Call me right away if anything goes wrong.",
+          "ru": "Если что-то пойдёт не так, звони сразу."
+        },
+        {
+          "text": "I noticed the problem right ___ and fixed it.",
+          "answer": "I noticed the problem right away and fixed it.",
+          "ru": "Я сразу заметил проблему и исправил её."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'What do you do when you find a serious bug just before a release?' Answer briefly.",
+          "ru": "На собеседовании: «Что вы делаете, если находите серьёзный баг прямо перед релизом?» Ответь коротко.",
+          "model": "I tell the team right away, and then we decide if we need to move the release."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more natural, spoken way.",
+            "ru": "Скажи естественнее, как в живой речи."
+          },
+          "source": "I will do it immediately.",
+          "model": "I'll do it right away."
+        }
+      ],
+      "own": {
+        "en": "Think of something you always do immediately when you get home. Say it with this phrase.",
+        "ru": "Вспомни, что ты всегда делаешь сразу, как приходишь домой. Скажи это этой фразой."
+      },
+      "examples": [
+        {
+          "en": "I liked her right away.",
+          "ru": "Она мне сразу понравилась."
+        },
+        {
+          "en": "The client answered right away, so we can start today.",
+          "ru": "Клиент ответил сразу, так что можем начать сегодня."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.as-soon-as",
+      "kind": "pattern",
+      "form": "as soon as …",
+      "variants": ["as soon as possible"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After as soon as, use the present to talk about the future: I'll call you as soon as I land — not as soon as I will land.",
+        "ru": "После as soon as о будущем говорят в настоящем времени: I'll call you as soon as I land, а не as soon as I will land."
+      },
+      "cues": [
+        {
+          "en": "Your friend asks you to text when you arrive in Berlin. Promise to do it right after landing.",
+          "ru": "Друг просит написать, когда ты прилетишь в Берлин. Пообещай написать сразу после посадки.",
+          "answer": "I'll text you as soon as I land."
+        },
+        {
+          "en": "Your manager asks when the fix will be ready for testing. Say you'll send it the moment the tests pass.",
+          "ru": "Руководитель спрашивает, когда исправление можно будет тестировать. Скажи, что отправишь его, как только пройдут тесты.",
+          "answer": "I'll send it as soon as the tests pass."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let me know ___ you hear from the recruiter.",
+          "answer": "Let me know as soon as you hear from the recruiter.",
+          "ru": "Сообщи, как только рекрутер выйдет на связь."
+        },
+        {
+          "text": "As soon ___ I got home, I fell asleep.",
+          "answer": "As soon as I got home, I fell asleep.",
+          "ru": "Как только я пришёл домой, сразу уснул."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the recruiter says they'll decide next week. Ask them to tell you the result the moment they know.",
+          "ru": "В конце собеседования рекрутер говорит, что решение будет на следующей неделе. Попроси сообщить результат, как только он станет известен.",
+          "model": "Great, thank you. Could you let me know as soon as you decide?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I'll call you as soon as I will finish.",
+          "model": "I'll call you as soon as I finish."
+        }
+      ],
+      "own": {
+        "en": "Say what you'll do as soon as you finish today's lesson.",
+        "ru": "Скажи, что сделаешь, как только закончишь сегодняшнее занятие."
+      },
+      "examples": [
+        {
+          "en": "Please fix it as soon as possible. Users can't log in.",
+          "ru": "Пожалуйста, исправь это как можно скорее. Пользователи не могут войти."
+        },
+        {
+          "en": "As soon as the rain stops, let's go out.",
+          "ru": "Как только дождь закончится, пойдём гулять."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.by",
+      "kind": "pattern",
+      "form": "by …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "By means 'not later than': I'll finish it by Friday — on Friday or earlier. Until means 'up to that moment,' and the action goes on: I'll be at work until six.",
+        "ru": "By значит «не позже чем»: I'll finish it by Friday — к пятнице, а может и раньше. Until — «до этого момента», действие длится: I'll be at work until six."
+      },
+      "cues": [
+        {
+          "en": "Your lead asks when the new screen will be ready. Promise it'll be done no later than Friday.",
+          "ru": "Тимлид спрашивает, когда будет готов новый экран. Пообещай, что он будет готов не позже пятницы.",
+          "answer": "It'll be ready by Friday."
+        },
+        {
+          "en": "A friend asks when you need to be home. Your babysitter leaves at ten, so you must be back no later than that. Answer.",
+          "ru": "Друг спрашивает, когда тебе нужно быть дома. Няня уходит в десять, так что вернуться нужно не позже. Ответь.",
+          "answer": "I need to be home by ten."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please send me your comments ___ Monday.",
+          "answer": "Please send me your comments by Monday.",
+          "ru": "Пришли мне, пожалуйста, замечания к понедельнику."
+        },
+        {
+          "text": "If we leave now, we'll be there ___ seven.",
+          "answer": "If we leave now, we'll be there by seven.",
+          "ru": "Если выедем сейчас, будем на месте к семи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks when you can send the finished test task. You can do it no later than Wednesday. Answer.",
+          "ru": "Рекрутер спрашивает, когда ты пришлёшь выполненное тестовое задание. Ты можешь сделать это не позже среды. Ответь.",
+          "model": "I can send it by Wednesday. Is that okay?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I'll finish the report until Friday.",
+          "model": "I'll finish the report by Friday."
+        }
+      ],
+      "own": {
+        "en": "Name one thing you need to finish soon and give the deadline with this word.",
+        "ru": "Назови одно дело, которое нужно скоро закончить, и назови срок с этим словом."
+      },
+      "examples": [
+        {
+          "en": "We need the designs by the end of the week.",
+          "ru": "Макеты нужны нам к концу недели."
+        },
+        {
+          "en": "I'll be back by lunch.",
+          "ru": "К обеду вернусь."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.on-time",
+      "kind": "formula",
+      "form": "on time",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "On time means 'at the planned time, not late': The train left on time. In time means 'early enough for something': We got there in time for dinner.",
+        "ru": "On time — «вовремя, точно по плану, без опоздания»: The train left on time. In time — «вовремя, успев к чему-то»: We got there in time for dinner."
+      },
+      "cues": [
+        {
+          "en": "Your lead asks if the release will be late. It won't: everything is going according to plan. Answer.",
+          "ru": "Тимлид спрашивает, не задержится ли релиз. Нет: всё идёт по плану. Ответь.",
+          "answer": "No, we're on track. We'll release on time."
+        },
+        {
+          "en": "A friend says you're always late. Promise that this time you'll come at exactly the agreed time.",
+          "ru": "Друг говорит, что ты вечно опаздываешь. Пообещай, что в этот раз придёшь точно к назначенному времени.",
+          "answer": "I promise I'll be on time tomorrow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The meeting started ___, at exactly nine.",
+          "answer": "The meeting started on time, at exactly nine.",
+          "ru": "Встреча началась вовремя, ровно в девять."
+        },
+        {
+          "text": "Our flight is on ___, so we'll land at six.",
+          "answer": "Our flight is on time, so we'll land at six.",
+          "ru": "Наш рейс по расписанию, так что приземлимся в шесть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'How do you handle deadlines?' Say that finishing work at the planned time matters to you, and add how you manage it.",
+          "ru": "На собеседовании: «Как вы работаете со сроками?» Скажи, что для тебя важно сдавать работу вовремя, и добавь, как ты этого добиваешься.",
+          "model": "Delivering on time is important to me. I split big tasks into small ones and warn the team early if something is late."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say if you're usually on time for meetings and appointments, and give an example.",
+        "ru": "Скажи, приходишь ли ты обычно вовремя на встречи и приёмы, и приведи пример."
+      },
+      "examples": [
+        {
+          "en": "The bus is never on time here.",
+          "ru": "Автобус здесь никогда не приходит по расписанию."
+        },
+        {
+          "en": "Thanks to everyone, we shipped the update on time.",
+          "ru": "Спасибо всем — мы выпустили обновление в срок."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.in-time",
+      "kind": "formula",
+      "form": "in time",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "In time means 'early enough, before it's too late': We got to the station just in time. With a noun, use in time for: I'll be back in time for dinner. On time means 'not late, as planned.'",
+        "ru": "In time — «вовремя, пока не поздно, успев»: We got to the station just in time. С существительным — in time for: I'll be back in time for dinner. On time — «точно по плану, без опоздания»."
+      },
+      "cues": [
+        {
+          "en": "You almost missed the train, but you jumped on at the last second. Tell a friend.",
+          "ru": "Ты чуть не опоздал на поезд, но запрыгнул в последнюю секунду. Расскажи другу.",
+          "answer": "I got to the train just in time."
+        },
+        {
+          "en": "Your partner asks if you'll be home for dinner. Promise you'll come early enough.",
+          "ru": "Твоя половинка спрашивает, будешь ли ты дома к ужину. Пообещай, что успеешь.",
+          "answer": "Don't worry, I'll be home in time for dinner."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We found the bug ___, one day before the release.",
+          "answer": "We found the bug in time, one day before the release.",
+          "ru": "Мы успели найти баг — за день до релиза."
+        },
+        {
+          "text": "Will the package arrive in ___ for her birthday?",
+          "answer": "Will the package arrive in time for her birthday?",
+          "ru": "Посылка успеет прийти к её дню рождения?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A user reported a crash on the payment screen on Thursday, and you fixed it before the big sale on Friday. Tell your manager.",
+          "ru": "Пользователь сообщил о падении на экране оплаты в четверг, а ты исправил его до большой распродажи в пятницу. Расскажи руководителю.",
+          "model": "Good news: we fixed the payment crash just in time for the sale."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you almost missed something but made it in the end. Tell about it with this phrase.",
+        "ru": "Вспомни случай, когда ты чуть не опоздал, но в итоге успел. Расскажи об этом этой фразой."
+      },
+      "examples": [
+        {
+          "en": "I finished the slides just in time for the demo.",
+          "ru": "Я доделал слайды как раз к демо."
+        },
+        {
+          "en": "Let's leave now so we're there in time for the start.",
+          "ru": "Давай выйдем сейчас, чтобы успеть к началу."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.in-advance",
+      "kind": "formula",
+      "form": "in advance",
+      "variants": ["ahead of time"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You ask your team to review a big pull request. Thank them before they even start.",
+          "ru": "Ты просишь команду посмотреть большой пулреквест. Поблагодари их заранее, ещё до начала.",
+          "answer": "Thanks in advance, everyone!"
+        },
+        {
+          "en": "Your friend wants to visit the museum on Saturday. Tell him the tickets must be bought earlier, not on the day.",
+          "ru": "Друг хочет в субботу сходить в музей. Скажи, что билеты нужно покупать заранее, а не в тот же день.",
+          "answer": "You need to buy the tickets in advance."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please tell me ___ if you can't come.",
+          "answer": "Please tell me in advance if you can't come.",
+          "ru": "Пожалуйста, предупреди заранее, если не сможешь прийти."
+        },
+        {
+          "text": "We booked the hotel two months in ___.",
+          "answer": "We booked the hotel two months in advance.",
+          "ru": "Мы забронировали отель за два месяца."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'How do you prepare for a release?' Say that you plan the testing well before release day.",
+          "ru": "На собеседовании: «Как вы готовитесь к релизу?» Скажи, что планируешь тестирование задолго до дня релиза.",
+          "model": "We plan the testing in advance, so on release day there are no surprises."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you always plan in advance, like trips or birthdays.",
+        "ru": "Назови то, что ты всегда планируешь заранее: поездки или дни рождения."
+      },
+      "examples": [
+        {
+          "en": "Thanks in advance for your help!",
+          "ru": "Заранее спасибо за помощь!"
+        },
+        {
+          "en": "Let me know ahead of time if the meeting moves.",
+          "ru": "Предупреди заранее, если встречу перенесут."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.for-now",
+      "kind": "formula",
+      "form": "for now",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The team can't fix a bug properly today. Suggest a quick, temporary solution.",
+          "ru": "Команда не может сегодня нормально исправить баг. Предложи быстрое временное решение.",
+          "answer": "Let's just hide the button for now."
+        },
+        {
+          "en": "A waiter asks if you're ready to order food. At the moment, you only want drinks.",
+          "ru": "Официант спрашивает, готовы ли вы заказать еду. Пока ты хочешь только напитки.",
+          "answer": "Just drinks for now, thanks."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That's all ___. See you tomorrow!",
+          "answer": "That's all for now. See you tomorrow!",
+          "ru": "На сегодня всё. До завтра!"
+        },
+        {
+          "text": "I'm living with my parents for ___, until I find an apartment.",
+          "answer": "I'm living with my parents for now, until I find an apartment.",
+          "ru": "Временно живу у родителей, пока не найду квартиру."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'Do you plan to move to iOS development?' You want to stay with Android at this point. Answer.",
+          "ru": "На собеседовании: «Планируете перейти в iOS-разработку?» Пока ты хочешь остаться в Android. Ответь.",
+          "model": "For now, I want to grow as an Android developer. Maybe I'll try Kotlin Multiplatform later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a temporary situation in your life — something that's true only for now.",
+        "ru": "Расскажи о временной ситуации в твоей жизни — о том, что так только пока."
+      },
+      "examples": [
+        {
+          "en": "It works for now, but we need a better solution.",
+          "ru": "Пока это работает, но нужно решение получше."
+        },
+        {
+          "en": "Bye for now! I'll call you later.",
+          "ru": "Пока прощаюсь! Позже позвоню."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.at-the-last-minute",
+      "kind": "formula",
+      "form": "at the last minute",
+      "variants": ["last minute"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend canceled your dinner plans just one hour before. Complain about it to another friend.",
+          "ru": "Друг отменил ваш ужин всего за час. Пожалуйся на это другому другу.",
+          "answer": "Mark canceled dinner at the last minute again."
+        },
+        {
+          "en": "The client changed the design on the day of the release. Tell a friend about it.",
+          "ru": "Клиент поменял дизайн прямо в день релиза. Расскажи об этом другу.",
+          "answer": "The client changed the design at the last minute."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I always pack ___, the night before the flight.",
+          "answer": "I always pack at the last minute, the night before the flight.",
+          "ru": "Я всегда собираю вещи в последний момент — в ночь перед вылетом."
+        },
+        {
+          "text": "They changed the meeting room at the last ___.",
+          "answer": "They changed the meeting room at the last minute.",
+          "ru": "Переговорку поменяли в последний момент."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'Tell me about a stressful situation at work.' Start a story about a requirement that changed just before the deadline.",
+          "ru": "На собеседовании: «Расскажите о стрессовой ситуации на работе». Начни рассказ о требовании, которое поменялось прямо перед дедлайном.",
+          "model": "Once the client changed a key requirement at the last minute, two days before the release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about something you usually do at the last minute, and say if it's a problem.",
+        "ru": "Расскажи, что ты обычно делаешь в последний момент и мешает ли тебе это."
+      },
+      "examples": [
+        {
+          "en": "Sorry for the last-minute change.",
+          "ru": "Извините за изменение в последний момент."
+        },
+        {
+          "en": "He always finishes his tasks at the last minute.",
+          "ru": "Он всегда доделывает задачи в последний момент."
+        }
+      ]
+    },
+    {
+      "id": "time-and-frequency.from-now-on",
+      "kind": "formula",
+      "form": "from now on",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You forgot to run the tests before merging, and the build broke. Promise the team you'll always run them in the future.",
+          "ru": "Ты забыл прогнать тесты перед мёрджем, и сборка сломалась. Пообещай команде, что впредь всегда будешь их запускать.",
+          "answer": "Sorry about that. From now on, I'll always run the tests first."
+        },
+        {
+          "en": "You decided to stop drinking coffee after 4 p.m. Tell a friend about your new rule.",
+          "ru": "Ты решил больше не пить кофе после четырёх. Расскажи другу о своём новом правиле.",
+          "answer": "From now on, no coffee after four."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the stand-up starts at 9:30, not 10.",
+          "answer": "From now on, the stand-up starts at 9:30, not 10.",
+          "ru": "С этого дня дейли начинается в 9:30, а не в 10."
+        },
+        {
+          "text": "From now ___, I'm going to walk to work.",
+          "answer": "From now on, I'm going to walk to work.",
+          "ru": "Теперь я буду ходить на работу пешком."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your landlord says the rent must now be paid on the first day of each month. Agree and repeat the new rule.",
+          "ru": "Арендодатель говорит, что теперь платить за квартиру нужно первого числа каждого месяца. Согласись и повтори новое правило.",
+          "model": "Okay, got it. From now on, I'll pay on the first of the month."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one new habit you want to start. Say it with this phrase.",
+        "ru": "Назови одну новую привычку, которую хочешь завести. Скажи это этой фразой."
+      },
+      "examples": [
+        {
+          "en": "From now on, all new screens are in Compose.",
+          "ru": "С этого момента все новые экраны делаем на Compose."
+        },
+        {
+          "en": "From now on, I'm keeping my phone in another room at night.",
+          "ru": "Теперь на ночь я оставляю телефон в другой комнате."
+        }
+      ]
+    }
+  ]
+}

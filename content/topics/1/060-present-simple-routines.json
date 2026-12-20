@@ -1,0 +1,1118 @@
+{
+  "id": "present-simple-routines",
+  "stage": 1,
+  "order": 60,
+  "title": {
+    "en": "Routines and facts about you",
+    "ru": "Распорядок дня и факты о себе"
+  },
+  "benefit": {
+    "en": "Talk about your usual day, your habits and your job with natural present-tense phrases.",
+    "ru": "Рассказать о своём обычном дне, привычках и работе живыми фразами в настоящем времени."
+  },
+  "items": [
+    {
+      "id": "present-simple-routines.i-usually",
+      "kind": "pattern",
+      "form": "I usually …",
+      "variants": ["Usually I …", "I normally …", "I'm usually …", "I am usually …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Usually, always, often and never go before the main verb: I usually start at nine. With am, is and are they go after it: I'm usually online by ten. Not I go usually, and not I usually am.",
+        "ru": "Usually, always, often и never ставят перед основным глаголом: I usually start at nine. А с am, is, are — после него: I'm usually online by ten. Не I go usually и не I usually am."
+      },
+      "cues": [
+        {
+          "en": "A new teammate asks when you start in the morning. Tell them your normal time.",
+          "ru": "Новый коллега спрашивает, во сколько ты начинаешь работать утром. Назови своё привычное время.",
+          "answer": "I usually start at around nine."
+        },
+        {
+          "en": "A friend asks what you do after work. Describe your normal evening.",
+          "ru": "Друг спрашивает, чем ты занимаешься после работы. Опиши свой обычный вечер.",
+          "answer": "I usually go for a walk and then cook dinner."
+        },
+        {
+          "en": "Someone asks how you get to the office. Name the transport you take most days.",
+          "ru": "Тебя спрашивают, как ты добираешься до офиса. Назови транспорт, на котором ездишь почти каждый день.",
+          "answer": "I usually take the subway. It's faster than the bus."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ have breakfast at home, but today I skipped it.",
+          "answer": "I usually have breakfast at home, but today I skipped it.",
+          "ru": "Обычно я завтракаю дома, но сегодня пропустил."
+        },
+        {
+          "text": "— What do you do on Friday evenings? — I ___ meet friends for dinner.",
+          "answer": "— What do you do on Friday evenings? — I usually meet friends for dinner.",
+          "ru": "— Что ты делаешь в пятницу вечером? — Обычно ужинаю с друзьями."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you organize your tasks. Say what you normally do first thing in the morning.",
+          "ru": "На собеседовании спрашивают, как ты организуешь задачи. Расскажи, что ты делаешь первым делом утром.",
+          "model": "I usually check my messages and the task board first, and then I plan my day."
+        },
+        {
+          "en": "Your team lead wants to set up a weekly call and asks when you're free. Answer.",
+          "ru": "Тимлид хочет поставить еженедельный созвон и спрашивает, когда ты свободен. Ответь.",
+          "model": "I'm usually free after three, so any time in the afternoon works."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Put the word in the right place.",
+            "ru": "Поставь слово на правильное место."
+          },
+          "source": "I go usually to the gym after work.",
+          "model": "I usually go to the gym after work."
+        }
+      ],
+      "own": {
+        "en": "Describe your usual morning in two or three sentences.",
+        "ru": "Опиши своё обычное утро в двух-трёх предложениях."
+      },
+      "examples": [
+        {
+          "en": "I usually work from home on Mondays and Fridays.",
+          "ru": "По понедельникам и пятницам я обычно работаю из дома."
+        },
+        {
+          "en": "I'm usually in bed by eleven, but not on weekends.",
+          "ru": "Обычно к одиннадцати я уже в кровати, но не по выходным."
+        },
+        {
+          "en": "I usually review pull requests right after lunch.",
+          "ru": "Пул-реквесты я обычно смотрю сразу после обеда."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.how-often-do-you",
+      "kind": "pattern",
+      "form": "How often do you …?",
+      "variants": ["How often does …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A new friend says he plays football. Ask about his schedule: is it every day, every week?",
+          "ru": "Новый знакомый говорит, что играет в футбол. Спроси про регулярность: каждый день, раз в неделю?",
+          "answer": "Cool! How often do you play?"
+        },
+        {
+          "en": "At an interview, you want to know about the release schedule in their team. Ask about it.",
+          "ru": "На собеседовании ты хочешь узнать про график релизов в их команде. Спроси.",
+          "answer": "How often do you release a new version?"
+        },
+        {
+          "en": "Your friend works remotely. Find out about their trips to the office.",
+          "ru": "Твой друг работает удалённо. Узнай, бывает ли он в офисе и насколько регулярно.",
+          "answer": "How often do you go to the office?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ work from home? Every day?",
+          "answer": "How often do you work from home? Every day?",
+          "ru": "Как часто ты работаешь из дома? Каждый день?"
+        },
+        {
+          "text": "How ___ do you update your dependencies?",
+          "answer": "How often do you update your dependencies?",
+          "ru": "Как часто вы обновляете зависимости?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a first call with a recruiter, you want to understand how much the team meets in person. Ask.",
+          "ru": "На первом звонке с рекрутером ты хочешь понять, часто ли команда встречается вживую. Спроси.",
+          "model": "How often does the team meet in person?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a question for the other person.",
+            "ru": "Преврати это в вопрос собеседнику."
+          },
+          "source": "I go swimming twice a week.",
+          "model": "How often do you go swimming?"
+        }
+      ],
+      "own": {
+        "en": "Ask a friend or colleague about something they do regularly, then answer the same question about yourself.",
+        "ru": "Спроси друга или коллегу о том, что он делает регулярно, а потом ответь на этот же вопрос о себе."
+      },
+      "examples": [
+        {
+          "en": "— How often do you go to the office? — About twice a week.",
+          "ru": "— Часто бываешь в офисе? — Примерно два раза в неделю."
+        },
+        {
+          "en": "How often do you push updates to the store?",
+          "ru": "Как часто вы выкладываете обновления в стор?"
+        },
+        {
+          "en": "How often does it crash? Every time, or only sometimes?",
+          "ru": "Как часто оно падает? Каждый раз или только иногда?"
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.once-a-week",
+      "kind": "collocation",
+      "form": "once a week",
+      "variants": ["twice a week", "three times a week", "once a month", "twice a month", "once a year"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Say once a week, twice a month, three times a year — with a and without in: not once in a week. The phrase usually goes at the end: I go swimming twice a week.",
+        "ru": "Говорят once a week, twice a month, three times a year — с a и без in: не once in a week. Обычно эта фраза стоит в конце: I go swimming twice a week."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how often you go to the gym. You go on Tuesdays and Thursdays.",
+          "ru": "Друг спрашивает, как часто ты ходишь в спортзал. Ты ходишь по вторникам и четвергам.",
+          "answer": "I go twice a week, on Tuesdays and Thursdays."
+        },
+        {
+          "en": "Someone asks how often your team has planning. It's every Monday.",
+          "ru": "Тебя спрашивают, как часто у вашей команды планирование. Оно каждый понедельник.",
+          "answer": "We have planning once a week, on Mondays."
+        },
+        {
+          "en": "A colleague asks how often you call your parents. It's every Sunday.",
+          "ru": "Коллега спрашивает, как часто ты звонишь родителям. Ты звонишь каждое воскресенье.",
+          "answer": "Once a week, usually on Sunday evening."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We release a new version of the app ___ a month.",
+          "answer": "We release a new version of the app once a month.",
+          "ru": "Новую версию приложения мы выпускаем раз в месяц."
+        },
+        {
+          "text": "I go into the office ___, on Tuesdays and Thursdays.",
+          "answer": "I go into the office twice a week, on Tuesdays and Thursdays.",
+          "ru": "В офис я езжу два раза в неделю — по вторникам и четвергам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about your release cycle. Say how often you ship updates to users.",
+          "ru": "На собеседовании спрашивают про цикл релизов. Скажи, как часто вы выкатываете обновления пользователям.",
+          "model": "We ship a small update once a week and a bigger release once a month."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I play tennis two times in a week.",
+          "model": "I play tennis twice a week."
+        }
+      ],
+      "own": {
+        "en": "Name two things you do regularly and say how often you do them.",
+        "ru": "Назови два дела, которые ты делаешь регулярно, и скажи, как часто."
+      },
+      "examples": [
+        {
+          "en": "I get a haircut once a month.",
+          "ru": "Стригусь раз в месяц."
+        },
+        {
+          "en": "Our team has a retro twice a month.",
+          "ru": "Ретро у нашей команды два раза в месяц."
+        },
+        {
+          "en": "— How often do you travel? — Maybe three times a year.",
+          "ru": "— Часто путешествуешь? — Раза три в год, наверное."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.do-you-ever",
+      "kind": "pattern",
+      "form": "Do you ever …?",
+      "variants": ["Does … ever …?", "Do … ever …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Do you ever …? asks about habits in your life now: Do you ever cook? Have you ever …? asks about experience at any time in your life: Have you ever been to Japan?",
+        "ru": "Do you ever …? спрашивает о привычках сейчас: Do you ever cook? А Have you ever …? — об опыте за всю жизнь: Have you ever been to Japan?"
+      },
+      "cues": [
+        {
+          "en": "You want to know if your teammate works on weekends, even rarely. Ask.",
+          "ru": "Ты хочешь узнать, работает ли коллега по выходным, пусть даже изредка. Спроси.",
+          "answer": "Do you ever work on weekends?"
+        },
+        {
+          "en": "A friend lives near the sea. Ask if they go swimming there at least sometimes.",
+          "ru": "Друг живёт у моря. Спроси, купается ли он там хотя бы иногда.",
+          "answer": "Do you ever go swimming there?"
+        },
+        {
+          "en": "Your app crashed once on a colleague's phone. Ask if this happens to them from time to time.",
+          "ru": "Приложение однажды упало на телефоне коллеги. Спроси, бывает ли у него такое время от времени.",
+          "answer": "Does it ever crash on your phone?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ get tired of working from home?",
+          "answer": "Do you ever get tired of working from home?",
+          "ru": "Тебе не надоедает работать из дома?"
+        },
+        {
+          "text": "Do you ___ go to meetups or conferences?",
+          "answer": "Do you ever go to meetups or conferences?",
+          "ru": "Ты ходишь иногда на митапы или конференции?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you can ask questions. Find out if developers sometimes have to work late during releases.",
+          "ru": "В конце собеседования можно задать вопросы. Узнай, приходится ли разработчикам иногда задерживаться во время релизов.",
+          "model": "Do you ever have to work late during releases?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask about a habit now, not about life experience.",
+            "ru": "Спроси о привычке сейчас, а не об опыте за всю жизнь."
+          },
+          "source": "Have you ever worked from a café?",
+          "model": "Do you ever work from a café?"
+        }
+      ],
+      "own": {
+        "en": "Ask someone about a habit you're curious about, then give your own answer.",
+        "ru": "Спроси кого-нибудь о привычке, которая тебе интересна, и сам ответь на этот вопрос."
+      },
+      "examples": [
+        {
+          "en": "— Do you ever miss the office? — Sometimes, yeah. I miss the people.",
+          "ru": "— Ты не скучаешь по офису? — Бывает, да. По людям скучаю."
+        },
+        {
+          "en": "Do you ever turn off your phone for a whole day?",
+          "ru": "Ты когда-нибудь выключаешь телефон на целый день?"
+        },
+        {
+          "en": "Does the app ever log you out for no reason?",
+          "ru": "Приложение тебя когда-нибудь выкидывает из аккаунта без причины?"
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.what-time-do-you-usually",
+      "kind": "pattern",
+      "form": "What time do you usually …?",
+      "variants": ["What time do you …?", "When do you usually …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You want to call a friend in the morning, but you don't want to wake them up. Ask about their mornings.",
+          "ru": "Ты хочешь позвонить другу утром, но боишься его разбудить. Расспроси про его утро.",
+          "answer": "What time do you usually get up?"
+        },
+        {
+          "en": "A new colleague lives in another time zone. Ask when their working day begins.",
+          "ru": "Новый коллега живёт в другом часовом поясе. Спроси, когда у него начинается рабочий день.",
+          "answer": "What time do you usually start work?"
+        },
+        {
+          "en": "Your neighbor walks his dog every day. You'd like to join him. Ask about his schedule.",
+          "ru": "Сосед каждый день гуляет с собакой, и ты хочешь к нему присоединиться. Спроси о его расписании.",
+          "answer": "What time do you usually take him out?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ have lunch? Let's go together today.",
+          "answer": "What time do you usually have lunch? Let's go together today.",
+          "ru": "Во сколько ты обычно обедаешь? Пойдём сегодня вместе."
+        },
+        {
+          "text": "What time do you ___ finish on Fridays?",
+          "answer": "What time do you usually finish on Fridays?",
+          "ru": "Во сколько ты обычно заканчиваешь по пятницам?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're joining a team in another country. Ask a future teammate about the hours when they're online.",
+          "ru": "Ты переходишь в команду из другой страны. Спроси будущего коллегу, в какие часы он на связи.",
+          "model": "What time do you usually log on? I want to know when our hours overlap."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend about their daily routine, then say what time you usually do the same thing.",
+        "ru": "Спроси друга о его распорядке дня, а потом скажи, во сколько это делаешь ты."
+      },
+      "examples": [
+        {
+          "en": "What time do you usually go to bed on weekdays?",
+          "ru": "Во сколько ты обычно ложишься по будням?"
+        },
+        {
+          "en": "— What time do you usually have the stand-up? — At ten, our time.",
+          "ru": "— Во сколько у вас обычно дейли? — В десять по нашему времени."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.on-weekdays-i",
+      "kind": "pattern",
+      "form": "On weekdays I …",
+      "variants": ["On weekends I …", "On the weekend I …", "During the week I …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In American English it's on weekdays and on weekends, or on the weekend. At the weekend is British. In weekdays is a mistake.",
+        "ru": "В американском английском говорят on weekdays и on weekends или on the weekend. At the weekend — британский вариант, а in weekdays — ошибка."
+      },
+      "cues": [
+        {
+          "en": "A friend asks about your normal week. Describe your mornings from Monday to Friday.",
+          "ru": "Друг спрашивает, как проходит твоя неделя. Опиши свои утра с понедельника по пятницу.",
+          "answer": "On weekdays I get up at seven and go for a short run."
+        },
+        {
+          "en": "Someone asks when you have time to meet. You're busy Monday to Friday, but Saturday and Sunday are free.",
+          "ru": "Тебя спрашивают, когда у тебя есть время встретиться. С понедельника по пятницу ты занят, а суббота и воскресенье свободны.",
+          "answer": "On weekdays I work a lot, but on weekends I'm free."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ work, and on weekends I try to get out of the city.",
+          "answer": "On weekdays I work, and on weekends I try to get out of the city.",
+          "ru": "По будням я работаю, а по выходным стараюсь выбраться за город."
+        },
+        {
+          "text": "On ___ I don't open my laptop at all.",
+          "answer": "On weekends I don't open my laptop at all.",
+          "ru": "По выходным я вообще не открываю ноутбук."
+        }
+      ],
+      "situations": [
+        {
+          "en": "HR asks about your schedule and how you balance work and life. Describe your weekdays and your weekends.",
+          "ru": "HR спрашивает о твоём графике и о том, как ты совмещаешь работу и личную жизнь. Опиши свои будни и выходные.",
+          "model": "On weekdays I focus on work, usually from nine to six. On weekends I switch off and spend time with my family."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare your weekdays and your weekends in two sentences.",
+        "ru": "Сравни свои будни и выходные в двух предложениях."
+      },
+      "examples": [
+        {
+          "en": "On weekdays I eat lunch at my desk. Not great, I know.",
+          "ru": "По будням я обедаю за рабочим столом. Знаю, так себе привычка."
+        },
+        {
+          "en": "On weekends I sleep in and have a long breakfast.",
+          "ru": "По выходным я отсыпаюсь и долго завтракаю."
+        },
+        {
+          "en": "During the week I try not to check social media.",
+          "ru": "В будни я стараюсь не заходить в соцсети."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.i-start-work-at",
+      "kind": "pattern",
+      "form": "I start work at …",
+      "variants": ["I start work around …", "I start working at …", "I usually start work at …", "I finish work at …", "I finish work around …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Say start work and finish work with no article: I start work at nine. Or just I start at nine. I begin my work at nine sounds like a textbook.",
+        "ru": "Говорят start work и finish work без артикля: I start work at nine. Или просто I start at nine. I begin my work at nine звучит как из учебника."
+      },
+      "cues": [
+        {
+          "en": "A new friend asks about your working hours. Tell them when your day begins.",
+          "ru": "Новый знакомый спрашивает о твоём рабочем графике. Скажи, когда начинается твой день.",
+          "answer": "I start work at nine, but I'm usually online a bit earlier."
+        },
+        {
+          "en": "Your friend wants to meet after work. Tell them when you're done for the day.",
+          "ru": "Друг хочет встретиться после работы. Скажи, когда ты освобождаешься.",
+          "answer": "I finish work at six, so let's meet at seven."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ eight, so I leave home at seven thirty.",
+          "answer": "I start work at eight, so I leave home at seven thirty.",
+          "ru": "Работаю я с восьми, так что выхожу из дома в полвосьмого."
+        },
+        {
+          "text": "On Fridays I ___ work at four and go straight to the gym.",
+          "answer": "On Fridays I finish work at four and go straight to the gym.",
+          "ru": "По пятницам я заканчиваю в четыре и сразу иду в спортзал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You have an interview with a company in another time zone. They ask about your working hours. Explain them.",
+          "ru": "У тебя собеседование в компанию из другого часового пояса. Тебя спрашивают о рабочих часах. Расскажи.",
+          "model": "I usually start work at eight and finish at five, but I can be flexible for meetings."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say when you start and finish work or study, and what you do right after.",
+        "ru": "Скажи, когда ты начинаешь и заканчиваешь работу или учёбу и что делаешь сразу после."
+      },
+      "examples": [
+        {
+          "en": "I start work at ten, so my mornings are pretty slow.",
+          "ru": "Работаю я с десяти, так что утро у меня неторопливое."
+        },
+        {
+          "en": "I finish work around six and then pick up my kid from school.",
+          "ru": "Заканчиваю около шести, а потом забираю ребёнка из школы."
+        },
+        {
+          "en": "On release days I start work at seven, just in case.",
+          "ru": "В дни релиза я начинаю в семь — на всякий случай."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.it-takes-me",
+      "kind": "pattern",
+      "form": "It takes me … to …",
+      "variants": ["It usually takes me … to …", "It took me … to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "This is the most natural way to say how long something lasts for you: It takes me twenty minutes to get to work. I spend twenty minutes for the road sounds strange. In the past, say It took me.",
+        "ru": "Так естественнее всего сказать, сколько времени у тебя что-то занимает: It takes me twenty minutes to get to work. I spend twenty minutes for the road звучит странно. В прошлом — It took me."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks how far you live from the office. Say how long the trip is.",
+          "ru": "Коллега спрашивает, далеко ли ты живёшь от офиса. Скажи, сколько у тебя занимает дорога.",
+          "answer": "It takes me about half an hour to get there by bus."
+        },
+        {
+          "en": "Your manager asks about a typical small task: how many days do you need for it?",
+          "ru": "Менеджер спрашивает о типичной небольшой задаче: сколько дней тебе на неё нужно?",
+          "answer": "It usually takes me two or three days to finish a small feature."
+        },
+        {
+          "en": "A friend asks about your mornings. Say how much time you need to get ready.",
+          "ru": "Друг спрашивает про твои утренние сборы. Скажи, сколько времени тебе нужно, чтобы собраться.",
+          "answer": "It takes me fifteen minutes to get ready. I'm fast."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ forty minutes to get to the office, so I listen to podcasts on the way.",
+          "answer": "It takes me forty minutes to get to the office, so I listen to podcasts on the way.",
+          "ru": "До офиса я добираюсь сорок минут, так что по дороге слушаю подкасты."
+        },
+        {
+          "text": "It took me a whole week ___ find that bug.",
+          "answer": "It took me a whole week to find that bug.",
+          "ru": "Я целую неделю искал этот баг."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How long does it take you to build a simple screen in Compose?” Give a realistic answer.",
+          "ru": "На собеседовании: «Сколько у вас уходит на простой экран в Compose?» Ответь реалистично.",
+          "model": "It usually takes me a few hours to build a simple screen, with the preview and tests."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past.",
+            "ru": "Скажи это в прошедшем времени."
+          },
+          "source": "It takes me an hour to set up the project.",
+          "model": "It took me an hour to set up the project."
+        }
+      ],
+      "own": {
+        "en": "Say how long it takes you to get to work or to cook your favorite dish.",
+        "ru": "Скажи, сколько у тебя уходит на дорогу до работы или на любимое блюдо."
+      },
+      "examples": [
+        {
+          "en": "It takes me ten minutes to walk to the office. I love it.",
+          "ru": "До офиса мне десять минут пешком. Обожаю."
+        },
+        {
+          "en": "It took me two years to feel comfortable speaking English at work.",
+          "ru": "Мне понадобилось два года, чтобы спокойно говорить по-английски на работе."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.i-work-as",
+      "kind": "pattern",
+      "form": "I work as …",
+      "variants": ["I'm working as …", "I worked as …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Use as and an article: I work as an Android developer. Not I work like a developer, and not as Android developer. You can also simply say I'm an Android developer.",
+        "ru": "Нужны as и артикль: I work as an Android developer. Не like и не без артикля: не I work like a developer, не as Android developer. Можно сказать и проще: I'm an Android developer."
+      },
+      "cues": [
+        {
+          "en": "A recruiter asks about your current job. Name your position and the type of company.",
+          "ru": "Рекрутер спрашивает о твоей текущей работе. Назови должность и тип компании.",
+          "answer": "I work as an Android developer at a fintech startup."
+        },
+        {
+          "en": "At a party, someone asks about your job. Tell them what you do and for what kind of company.",
+          "ru": "На вечеринке тебя спрашивают о работе. Скажи, кем ты работаешь и в какой компании.",
+          "answer": "I work as a mobile developer for a small travel company."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ a senior developer, and I also mentor two juniors.",
+          "answer": "I work as a senior developer, and I also mentor two juniors.",
+          "ru": "Я работаю старшим разработчиком и ещё наставляю двух джунов."
+        },
+        {
+          "text": "Before IT, I worked ___ a sales manager for three years.",
+          "answer": "Before IT, I worked as a sales manager for three years.",
+          "ru": "До IT я три года работал менеджером по продажам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your interview starts with: “Tell me a little about yourself.” Begin with your job and your main tech stack.",
+          "ru": "Собеседование начинается с «Расскажите немного о себе». Начни с должности и основного стека.",
+          "model": "Sure. I work as an Android developer, mostly with Kotlin and Jetpack Compose."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I work like Android developer.",
+          "model": "I work as an Android developer."
+        }
+      ],
+      "own": {
+        "en": "Say what you do for a living, or what you'd like to work as in a year.",
+        "ru": "Скажи, кем ты работаешь или кем хотел бы работать через год."
+      },
+      "examples": [
+        {
+          "en": "I work as a developer on a banking app.",
+          "ru": "Я разработчик в команде банковского приложения."
+        },
+        {
+          "en": "My sister works as a nurse in a children's hospital.",
+          "ru": "Моя сестра работает медсестрой в детской больнице."
+        },
+        {
+          "en": "I worked as a tester before I moved into development.",
+          "ru": "До того как уйти в разработку, я был тестировщиком."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.i-work-from-home",
+      "kind": "collocation",
+      "form": "I work from home",
+      "variants": ["I work remotely"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For remote work, people say work from home or work remotely. For the office, say I work in the office or I go into the office.",
+        "ru": "Об удалённой работе говорят work from home или work remotely. Об офисе — I work in the office или I go into the office."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you go to the office every day. You don't — you work in your apartment.",
+          "ru": "Друг спрашивает, ездишь ли ты в офис каждый день. Нет — ты работаешь у себя в квартире.",
+          "answer": "No, I work from home most of the time."
+        },
+        {
+          "en": "A recruiter asks about your current setup. Your team is spread across three countries.",
+          "ru": "Рекрутер спрашивает о твоём формате работы. Твоя команда разбросана по трём странам.",
+          "answer": "I work remotely. My team is in three different countries."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ on Mondays and Fridays and go into the office the rest of the week.",
+          "answer": "I work from home on Mondays and Fridays and go into the office the rest of the week.",
+          "ru": "По понедельникам и пятницам я работаю из дома, а в остальные дни езжу в офис."
+        },
+        {
+          "text": "I work ___ home, so my commute is ten steps to the kitchen.",
+          "answer": "I work from home, so my commute is ten steps to the kitchen.",
+          "ru": "Я работаю из дома, так что дорога на работу — десять шагов до кухни."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you're comfortable with remote work. Say you already work this way and how you stay in touch with the team.",
+          "ru": "На собеседовании спрашивают, комфортно ли тебе на удалёнке. Скажи, что уже так работаешь и как держишь связь с командой.",
+          "model": "Yes, I work from home now, and we stay in touch through chat and daily calls."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where you work most days and what you like or don't like about it.",
+        "ru": "Скажи, где ты работаешь чаще всего и что тебе в этом нравится или не нравится."
+      },
+      "examples": [
+        {
+          "en": "I work from home, but I go into the office for big planning sessions.",
+          "ru": "Я работаю из дома, но на большие планирования приезжаю в офис."
+        },
+        {
+          "en": "I work remotely, so I can live anywhere with good Wi-Fi.",
+          "ru": "Я на удалёнке, так что могу жить где угодно, лишь бы был хороший Wi-Fi."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.i-spend-most-of-my-time",
+      "kind": "pattern",
+      "form": "I spend most of my time …",
+      "variants": ["I spend most of my day …", "I spend most of my free time …", "I spend a lot of time …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After spend time, use -ing or on + noun: I spend most of my time writing code; I spend a lot of time on code reviews. Not spend time to write.",
+        "ru": "После spend time идёт -ing или on + существительное: I spend most of my time writing code; I spend a lot of time on code reviews. Не spend time to write."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what your job looks like day to day. Name the main thing you do.",
+          "ru": "Интервьюер спрашивает, из чего состоит твоя работа изо дня в день. Назови главное занятие.",
+          "answer": "I spend most of my time building new features in Kotlin."
+        },
+        {
+          "en": "A friend asks about your free time. Name your main hobby.",
+          "ru": "Друг спрашивает о твоём свободном времени. Назови главное увлечение.",
+          "answer": "I spend most of my free time playing the guitar."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ in meetings these days, so I code in the evenings.",
+          "answer": "I spend most of my time in meetings these days, so I code in the evenings.",
+          "ru": "Сейчас я почти всё время сижу на созвонах, так что код пишу по вечерам."
+        },
+        {
+          "text": "I spend most of my ___ fixing bugs, not writing new code.",
+          "answer": "I spend most of my time fixing bugs, not writing new code.",
+          "ru": "Большую часть времени я чиню баги, а не пишу новый код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do in your current role?” Describe the biggest part of your work and one smaller part.",
+          "ru": "На собеседовании: «Чем вы занимаетесь на текущей позиции?» Опиши основную часть работы и одну второстепенную.",
+          "model": "I spend most of my time on the checkout flow in our app, and I also do a lot of code reviews."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I spend a lot of time to read documentation.",
+          "model": "I spend a lot of time reading documentation."
+        }
+      ],
+      "own": {
+        "en": "Say what takes most of your time at work or at home right now.",
+        "ru": "Скажи, на что у тебя сейчас уходит больше всего времени на работе или дома."
+      },
+      "examples": [
+        {
+          "en": "I spend most of my time on the UI layer — Compose, animations, that kind of thing.",
+          "ru": "Больше всего я занимаюсь интерфейсом: Compose, анимации и всё такое."
+        },
+        {
+          "en": "On weekends I spend a lot of time outside with the kids.",
+          "ru": "По выходным я много гуляю с детьми."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.what-does-your-typical-day-look-like",
+      "kind": "formula",
+      "form": "What does your typical day look like?",
+      "variants": ["What does a typical day look like?", "What does your typical workday look like?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Ask What does it look like? or How does it look? — but never How does it look like? The same goes for What is it like? — not How is it like?",
+        "ru": "Спрашивают What does it look like? или How does it look? — но не How does it look like? Так же What is it like?, а не How is it like?"
+      },
+      "cues": [
+        {
+          "en": "At the end of an interview, ask what developers on the team do during a normal day.",
+          "ru": "В конце собеседования спроси, чем разработчики в команде заняты в обычный день.",
+          "answer": "What does a typical day look like for a developer on your team?"
+        },
+        {
+          "en": "At a party you meet a pilot and you're curious about her job. Ask about her normal day.",
+          "ru": "На вечеринке ты знакомишься с пилотом, и тебе интересна её работа. Спроси, как проходит её обычный день.",
+          "answer": "That's so cool. What does your typical day look like?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ — lots of meetings or mostly coding?",
+          "answer": "What does your typical day look like — lots of meetings or mostly coding?",
+          "ru": "Как выглядит твой обычный день — куча созвонов или в основном код?"
+        },
+        {
+          "text": "So what does a typical day look ___ in this role?",
+          "answer": "So what does a typical day look like in this role?",
+          "ru": "А как выглядит обычный день на этой позиции?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend just started at a big tech company. You want to hear what his days are like now.",
+          "ru": "Друг только что устроился в большую IT-компанию. Тебе интересно, как теперь проходят его дни.",
+          "model": "Congrats on the new job! What does your typical day look like now?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "How does your typical day look like?",
+          "model": "What does your typical day look like?"
+        }
+      ],
+      "own": {
+        "en": "Answer this question about your own day in three or four sentences.",
+        "ru": "Ответь на этот вопрос о своём дне в трёх-четырёх предложениях."
+      },
+      "examples": [
+        {
+          "en": "— What does your typical day look like? — Stand-up at ten, then coding, then a review or two.",
+          "ru": "— Как проходит твой обычный день? — В десять дейли, потом код, потом одно-два ревью."
+        },
+        {
+          "en": "What does a typical day look like for a new team member?",
+          "ru": "Как выглядит обычный день у нового человека в команде?"
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.i-hardly-ever",
+      "kind": "pattern",
+      "form": "I hardly ever …",
+      "variants": ["I almost never …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Hardly ever already has a negative meaning, so the verb stays positive: I hardly ever watch TV. Don't add don't: not I don't hardly ever watch TV.",
+        "ru": "В hardly ever уже есть отрицание, поэтому глагол остаётся утвердительным: I hardly ever watch TV. Don't добавлять не нужно: не I don't hardly ever watch TV."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you watch TV. You turn it on maybe once or twice a year.",
+          "ru": "Друг спрашивает, смотришь ли ты телевизор. Ты включаешь его раз-два в год.",
+          "answer": "I hardly ever watch TV. I prefer podcasts."
+        },
+        {
+          "en": "A colleague asks if you stay late at work. It happens only a few times a year, before big releases.",
+          "ru": "Коллега спрашивает, задерживаешься ли ты на работе. Такое бывает всего пару раз в год, перед большими релизами.",
+          "answer": "I hardly ever work late. Only before big releases."
+        },
+        {
+          "en": "Someone offers you coffee in the evening. You avoid it because you can't sleep after it.",
+          "ru": "Тебе предлагают кофе вечером. Ты этого избегаешь, потому что потом не уснёшь.",
+          "answer": "No, thanks. I hardly ever drink coffee after four."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ eat fast food. Maybe once a month.",
+          "answer": "I hardly ever eat fast food. Maybe once a month.",
+          "ru": "Фастфуд я почти не ем. Ну, может, раз в месяц."
+        },
+        {
+          "text": "I hardly ___ use the desktop version. I do everything on my phone.",
+          "answer": "I hardly ever use the desktop version. I do everything on my phone.",
+          "ru": "Десктопной версией я почти не пользуюсь — всё делаю с телефона."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How often do you write UI tests?” Be honest: it's rare on your current project, but you write a lot of unit tests.",
+          "ru": "На собеседовании: «Как часто вы пишете UI-тесты?» Ответь честно: на текущем проекте редко, зато юнит-тестов пишешь много.",
+          "model": "To be honest, I hardly ever write UI tests on my current project, but I write a lot of unit tests."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I don't hardly ever go out on weekdays.",
+          "model": "I hardly ever go out on weekdays."
+        }
+      ],
+      "own": {
+        "en": "Name something many people do every day that you do very rarely.",
+        "ru": "Назови то, что многие делают каждый день, а ты — очень редко."
+      },
+      "examples": [
+        {
+          "en": "I hardly ever check email after work. It can wait till morning.",
+          "ru": "После работы я почти не проверяю почту — подождёт до утра."
+        },
+        {
+          "en": "She hardly ever misses a stand-up.",
+          "ru": "Она почти никогда не пропускает дейли."
+        },
+        {
+          "en": "— Do you cook? — Hardly ever. I'm too lazy.",
+          "ru": "— Ты готовишь? — Почти никогда. Лень."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.once-in-a-while",
+      "kind": "idiom",
+      "form": "once in a while",
+      "variants": ["from time to time"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you still play video games. You do, but not often — a couple of times a month.",
+          "ru": "Друг спрашивает, играешь ли ты ещё в видеоигры. Играешь, но нечасто — пару раз в месяц.",
+          "answer": "Yeah, once in a while. Mostly on weekends."
+        },
+        {
+          "en": "A colleague asks if you ever work from a café. You do it sometimes, but not regularly.",
+          "ru": "Коллега спрашивает, работаешь ли ты из кафе. Бывает, но нерегулярно.",
+          "answer": "Once in a while, yeah. It's nice to change the view."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't cook much, but ___ I make a big pasta dinner for friends.",
+          "answer": "I don't cook much, but once in a while I make a big pasta dinner for friends.",
+          "ru": "Готовлю я мало, но время от времени устраиваю для друзей большой ужин с пастой."
+        },
+        {
+          "text": "It's good to take a day off every once in a ___.",
+          "answer": "It's good to take a day off every once in a while.",
+          "ru": "Иногда полезно взять выходной."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Do you work with backend code?” You mostly do Android, but sometimes you fix small things in the API.",
+          "ru": "На собеседовании: «Вы работаете с кодом бэкенда?» Ты в основном пишешь под Android, но иногда правишь мелочи в API.",
+          "model": "Once in a while. I mostly work on Android, but sometimes I fix small things in the API."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you don't do often but really enjoy when you do it.",
+        "ru": "Назови то, что ты делаешь нечасто, но с большим удовольствием."
+      },
+      "examples": [
+        {
+          "en": "Once in a while, I turn off all notifications and just read.",
+          "ru": "Время от времени я выключаю все уведомления и просто читаю."
+        },
+        {
+          "en": "We get together as a team once in a while — usually for pizza.",
+          "ru": "Иногда мы собираемся всей командой — обычно на пиццу."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.i-tend-to",
+      "kind": "pattern",
+      "form": "I tend to …",
+      "variants": ["I don't tend to …", "We tend to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks about your work style. Say that you normally ask a lot of questions before you start a task.",
+          "ru": "Интервьюер спрашивает о твоём стиле работы. Скажи, что перед началом задачи ты обычно задаёшь много вопросов.",
+          "answer": "I tend to ask a lot of questions before I start a task."
+        },
+        {
+          "en": "A friend asks why you're always a bit late. Admit that you often think you have more time than you do.",
+          "ru": "Друг спрашивает, почему ты вечно немного опаздываешь. Признайся, что тебе часто кажется, будто времени больше, чем есть.",
+          "answer": "I tend to think I have more time than I really do."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ work better in the evening, when it's quiet.",
+          "answer": "I tend to work better in the evening, when it's quiet.",
+          "ru": "Вечером, когда тихо, мне обычно лучше работается."
+        },
+        {
+          "text": "When I'm stressed, I tend ___ eat too much chocolate.",
+          "answer": "When I'm stressed, I tend to eat too much chocolate.",
+          "ru": "Когда я нервничаю, я обычно ем слишком много шоколада."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's your weakness?” Honestly say that you spend too long polishing your code, and what you do about it.",
+          "ru": "На собеседовании: «Какая у вас слабая сторона?» Честно скажи, что слишком долго шлифуешь код, и что ты с этим делаешь.",
+          "model": "I tend to spend too much time polishing my code. Now I set a time limit and ask for feedback earlier."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe one habit of yours that you'd like to change.",
+        "ru": "Опиши одну свою привычку, которую хотел бы изменить."
+      },
+      "examples": [
+        {
+          "en": "I tend to write the tests first. It saves time later.",
+          "ru": "Я обычно сначала пишу тесты — потом это экономит время."
+        },
+        {
+          "en": "We tend to have fewer meetings in the summer.",
+          "ru": "Летом созвонов у нас обычно меньше."
+        },
+        {
+          "en": "I don't tend to eat breakfast. Just coffee.",
+          "ru": "Я обычно не завтракаю. Только кофе."
+        }
+      ]
+    },
+    {
+      "id": "present-simple-routines.i-try-to",
+      "kind": "pattern",
+      "form": "I try to …",
+      "variants": ["I always try to …", "I try not to …", "We try to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Put not after try: I try not to eat after eight. I don't try to eat after eight means you make no effort at all — a very different idea.",
+        "ru": "Not ставят после try: I try not to eat after eight. А I don't try to eat after eight значит «я даже не пытаюсь есть после восьми» — совсем другой смысл."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how you stay healthy with a desk job. Mention your daily walk — you don't always manage it, but it's your goal.",
+          "ru": "Друг спрашивает, как ты держишь форму при сидячей работе. Упомяни ежедневную прогулку: получается не всегда, но это твоя цель.",
+          "answer": "I try to go for a walk every day, even a short one."
+        },
+        {
+          "en": "An interviewer asks how you make code reviews easier for your team. Mention the size of your pull requests.",
+          "ru": "Интервьюер спрашивает, как ты облегчаешь команде код-ревью. Скажи про размер своих пул-реквестов.",
+          "answer": "I try to keep my pull requests small, so they're easy to review."
+        },
+        {
+          "en": "Someone asks if you read the work chat in the evening. You avoid it, but it doesn't always work.",
+          "ru": "Тебя спрашивают, читаешь ли ты рабочий чат по вечерам. Ты этого избегаешь, хотя получается не всегда.",
+          "answer": "I try not to check it after seven, but it doesn't always work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ read a little every evening, even just ten pages.",
+          "answer": "I try to read a little every evening, even just ten pages.",
+          "ru": "Стараюсь каждый вечер немного читать — хотя бы десять страниц."
+        },
+        {
+          "text": "We try ___ avoid meetings on Fridays.",
+          "answer": "We try to avoid meetings on Fridays.",
+          "ru": "По пятницам мы стараемся обходиться без созвонов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you stay up to date with Android?” Describe what you do regularly.",
+          "ru": "На собеседовании: «Как вы следите за новостями в Android?» Расскажи, что ты делаешь регулярно.",
+          "model": "I try to read the Android Developers blog every week, and I build small side projects to test new libraries."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Put not in the right place.",
+            "ru": "Поставь not на правильное место."
+          },
+          "source": "I don't try to eat sweets after dinner.",
+          "model": "I try not to eat sweets after dinner."
+        }
+      ],
+      "own": {
+        "en": "Name one good habit you're working on, even if it doesn't always work out.",
+        "ru": "Назови одну полезную привычку, которую ты вырабатываешь, даже если получается не всегда."
+      },
+      "examples": [
+        {
+          "en": "I try to close my laptop by seven.",
+          "ru": "Стараюсь закрывать ноутбук к семи."
+        },
+        {
+          "en": "I try not to drink coffee after lunch.",
+          "ru": "После обеда стараюсь не пить кофе."
+        },
+        {
+          "en": "We try to release on Tuesdays and never on Fridays.",
+          "ru": "Релизы мы стараемся выпускать по вторникам и никогда — по пятницам."
+        }
+      ]
+    }
+  ]
+}

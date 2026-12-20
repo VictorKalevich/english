@@ -1,0 +1,948 @@
+{
+  "id": "invitations-accepting-declining",
+  "stage": 1,
+  "order": 140,
+  "title": {
+    "en": "Invitations: accepting and declining",
+    "ru": "Приглашения: принять и отказаться"
+  },
+  "benefit": {
+    "en": "Invite someone, accept with pleasure, or say no politely without hurting anyone.",
+    "ru": "Пригласить человека, с радостью согласиться или вежливо отказаться, никого не обидев."
+  },
+  "items": [
+    {
+      "id": "invitations-accepting-declining.would-you-like-to",
+      "kind": "pattern",
+      "form": "Would you like to …?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're having a small barbecue on Sunday. Politely invite your new neighbor.",
+          "ru": "В воскресенье у тебя небольшое барбекю. Вежливо пригласи нового соседа.",
+          "answer": "We're having a barbecue on Sunday. Would you like to come?"
+        },
+        {
+          "en": "A new colleague is eating lunch alone. Politely invite them to your table.",
+          "ru": "Новый коллега обедает один. Вежливо пригласи его за свой стол.",
+          "answer": "Would you like to join us for lunch?"
+        },
+        {
+          "en": "After a meetup, you want to keep talking with a developer you just met. Invite them for coffee.",
+          "ru": "После митапа ты хочешь продолжить разговор с разработчиком, с которым только что познакомился. Пригласи его на кофе.",
+          "answer": "Would you like to grab a coffee and keep talking?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ come to my birthday party on Saturday?",
+          "answer": "Would you like to come to my birthday party on Saturday?",
+          "ru": "Придёшь ко мне на день рождения в субботу?"
+        },
+        {
+          "text": "Would you like ___ see the office before the interview?",
+          "answer": "Would you like to see the office before the interview?",
+          "ru": "Хотите посмотреть офис перед собеседованием?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team is giving a talk at a local Android meetup. A friend from another company might find it useful. Invite them.",
+          "ru": "Твоя команда выступает на местном Android-митапе. Другу из другой компании это может быть полезно. Пригласи его.",
+          "model": "We're giving a talk at the Android meetup next week. Would you like to come?"
+        },
+        {
+          "en": "A friend from abroad is visiting your city. Offer to show them around on Saturday.",
+          "ru": "Друг из-за границы приезжает в твой город. Предложи показать ему город в субботу.",
+          "model": "Would you like to see the old town on Saturday? I can show you around."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the invitation more polite.",
+            "ru": "Пригласи вежливее."
+          },
+          "source": "Do you want to come to dinner?",
+          "model": "Would you like to come to dinner?"
+        }
+      ],
+      "own": {
+        "en": "Invite someone you know to something you're planning this month.",
+        "ru": "Пригласи знакомого на то, что ты планируешь в этом месяце."
+      },
+      "examples": [
+        {
+          "en": "Would you like to join our book club? We meet once a month.",
+          "ru": "Не хочешь вступить в наш книжный клуб? Мы собираемся раз в месяц."
+        },
+        {
+          "en": "Would you like to come over for dinner on Friday?",
+          "ru": "Приходи к нам на ужин в пятницу?"
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.why-dont-you-join-us",
+      "kind": "formula",
+      "form": "Why don't you join us?",
+      "variants": ["Why don't you come with us?", "Why don't you come along?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You and some coworkers are going for pizza after work. One colleague is still at their desk. Invite them along.",
+          "ru": "Вы с коллегами после работы идёте за пиццей. Один коллега ещё сидит за столом. Позови его с вами.",
+          "answer": "We're going for pizza. Why don't you join us?"
+        },
+        {
+          "en": "Your friends are playing volleyball in the park. Someone you know is watching from the side. Invite them to play.",
+          "ru": "Друзья играют в волейбол в парке. Знакомый смотрит со стороны. Позови его в игру.",
+          "answer": "Hey, why don't you join us? We need one more player."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're watching the game at Mike's. ___",
+          "answer": "We're watching the game at Mike's. Why don't you join us?",
+          "ru": "Мы смотрим матч у Майка. Присоединяйся!"
+        },
+        {
+          "text": "Why don't you ___ us? There's plenty of food.",
+          "answer": "Why don't you join us? There's plenty of food.",
+          "ru": "Давай с нами! Еды полно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team is going through the new app architecture at three. A developer from another team looks curious. Invite them.",
+          "ru": "В три твоя команда разбирает новую архитектуру приложения. Разработчику из другой команды явно интересно. Позови его.",
+          "model": "We're going through the new architecture at three. Why don't you join us?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you do regularly with friends. Invite someone new to it with this phrase.",
+        "ru": "Вспомни, чем ты регулярно занимаешься с друзьями. Позови кого-то нового этой фразой."
+      },
+      "examples": [
+        {
+          "en": "We're going hiking on Sunday. Why don't you come with us?",
+          "ru": "В воскресенье идём в поход. Пошли с нами!"
+        },
+        {
+          "en": "— What are you guys doing? — Board games. Why don't you join us?",
+          "ru": "— Что делаете? — Играем в настолки. Присоединяйся!"
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.feel-free-to",
+      "kind": "pattern",
+      "form": "Feel free to …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You invited a friend to your party. Tell them it's fine to come with someone.",
+          "ru": "Ты пригласил друга на вечеринку. Скажи, что можно спокойно прийти не одному.",
+          "answer": "Feel free to bring a friend."
+        },
+        {
+          "en": "You're giving a short demo. Tell the audience they can stop you with questions at any time.",
+          "ru": "Ты проводишь короткое демо. Скажи слушателям, что они могут перебивать тебя вопросами в любой момент.",
+          "answer": "Feel free to stop me if you have any questions."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ message me if you get stuck.",
+          "answer": "Feel free to message me if you get stuck.",
+          "ru": "Пиши мне без стеснения, если застрянешь."
+        },
+        {
+          "text": "Feel free ___ take any book from the shelf.",
+          "answer": "Feel free to take any book from the shelf.",
+          "ru": "Бери с полки любую книгу, не стесняйся."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want the interviewer to know they can contact you with more questions. Say so.",
+          "ru": "В конце собеседования ты хочешь, чтобы интервьюер знал: с вопросами к тебе можно обращаться. Скажи это.",
+          "model": "Thank you for your time. Feel free to contact me if you have any other questions."
+        },
+        {
+          "en": "A guest comes to your home for the first time. Tell them to relax and take anything from the fridge.",
+          "ru": "Гость впервые пришёл к тебе домой. Скажи, чтобы располагался и брал что угодно из холодильника.",
+          "model": "Come in! Feel free to grab anything from the fridge."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a warmer, more welcoming way.",
+            "ru": "Скажи теплее и радушнее."
+          },
+          "source": "You can ask me questions.",
+          "model": "Feel free to ask me any questions."
+        }
+      ],
+      "own": {
+        "en": "Imagine a new colleague joins your team. Tell them one thing they can always do without asking.",
+        "ru": "Представь, что в команду пришёл новый коллега. Скажи ему, что он всегда может делать без спроса."
+      },
+      "examples": [
+        {
+          "en": "Feel free to join the call if you're interested.",
+          "ru": "Подключайся к звонку, если интересно."
+        },
+        {
+          "en": "Feel free to use my bike while I'm away.",
+          "ru": "Пока меня нет, можешь спокойно брать мой велосипед."
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.my-treat",
+      "kind": "formula",
+      "form": "My treat",
+      "variants": ["It's on me", "This one's on me"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You invite a friend for coffee to thank them for their help. Tell them you're paying.",
+          "ru": "Ты зовёшь друга на кофе, чтобы поблагодарить за помощь. Скажи, что платишь ты.",
+          "answer": "Let's get coffee. My treat."
+        },
+        {
+          "en": "The bill comes at dinner, and your friend reaches for their wallet. Stop them: today you're paying.",
+          "ru": "За ужином приносят счёт, и друг тянется за кошельком. Останови его: сегодня платишь ты.",
+          "answer": "No, no, put that away. It's my treat."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's celebrate your new job. Dinner tonight, ___!",
+          "answer": "Let's celebrate your new job. Dinner tonight, my treat!",
+          "ru": "Давай отметим твою новую работу. Ужин сегодня за мой счёт!"
+        },
+        {
+          "text": "— How much do I owe you? — Nothing, it's my ___.",
+          "answer": "— How much do I owe you? — Nothing, it's my treat.",
+          "ru": "— Сколько я тебе должен? — Нисколько, я угощаю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your teammate stayed late to help you fix a bug before the release. Invite them to lunch tomorrow and say you'll pay.",
+          "ru": "Коллега задержался, чтобы помочь тебе починить баг перед релизом. Пригласи его завтра на обед и скажи, что платишь ты.",
+          "model": "Thanks for staying late yesterday. Lunch tomorrow? My treat."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone you'd like to thank. Invite them for coffee or lunch and say you're paying.",
+        "ru": "Вспомни, кого бы ты хотел отблагодарить. Пригласи его на кофе или обед и скажи, что угощаешь."
+      },
+      "examples": [
+        {
+          "en": "Ice cream, anyone? My treat!",
+          "ru": "Кто хочет мороженого? Я угощаю!"
+        },
+        {
+          "en": "— Let's split the bill. — No way, this one's on me.",
+          "ru": "— Давай пополам. — Ещё чего, сегодня я плачу."
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.id-love-to",
+      "kind": "formula",
+      "form": "I'd love to",
+      "variants": ["I would love to", "I'd love that"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you want to come to her concert. You really want to go. Accept with enthusiasm.",
+          "ru": "Подруга спрашивает, придёшь ли ты на её концерт. Ты очень хочешь пойти. С радостью согласись.",
+          "answer": "I'd love to! When is it?"
+        },
+        {
+          "en": "The interviewer asks if you'd like to meet the team in the next round. Accept warmly.",
+          "ru": "Интервьюер спрашивает, хочешь ли ты на следующем этапе познакомиться с командой. Тепло согласись.",
+          "answer": "Yes, I'd love to meet the team."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Would you like to come to dinner on Friday? — ___! Thanks for asking.",
+          "answer": "— Would you like to come to dinner on Friday? — I'd love to! Thanks for asking.",
+          "ru": "— Придёшь к нам на ужин в пятницу? — С удовольствием! Спасибо, что позвал."
+        },
+        {
+          "text": "I'd ___ to join the mobile team one day.",
+          "answer": "I'd love to join the mobile team one day.",
+          "ru": "Я бы очень хотел когда-нибудь попасть в мобильную команду."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A senior developer offers to show you how they check the app's performance. You're very interested. Accept.",
+          "ru": "Опытный разработчик предлагает показать, как он проверяет производительность приложения. Тебе очень интересно. Согласись.",
+          "model": "I'd love to! Can we do it tomorrow?"
+        },
+        {
+          "en": "Your neighbors invite you to their daughter's wedding. Accept and thank them.",
+          "ru": "Соседи приглашают тебя на свадьбу дочери. Согласись и поблагодари.",
+          "model": "Oh, I'd love to come. Thank you so much for inviting me!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Accept the invitation in a warmer way.",
+            "ru": "Прими приглашение теплее."
+          },
+          "source": "Okay, I will come.",
+          "model": "I'd love to!"
+        }
+      ],
+      "own": {
+        "en": "Imagine someone invites you to your favorite kind of event. Accept with this phrase and ask one question.",
+        "ru": "Представь, что тебя зовут на твоё любимое мероприятие. Согласись этой фразой и задай один вопрос."
+      },
+      "examples": [
+        {
+          "en": "— Want to join us for a hike? — I'd love to!",
+          "ru": "— Пойдёшь с нами в поход? — С радостью!"
+        },
+        {
+          "en": "I'd love to see your new place sometime.",
+          "ru": "С удовольствием как-нибудь посмотрю твою новую квартиру."
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.count-me-in",
+      "kind": "formula",
+      "form": "Count me in",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your colleagues are planning a team dinner on Friday. Someone asks who's coming. Say you're going too.",
+          "ru": "Коллеги планируют командный ужин в пятницу. Кто-то спрашивает, кто идёт. Скажи, что ты тоже идёшь.",
+          "answer": "Count me in!"
+        },
+        {
+          "en": "Friends are collecting money for a gift for a coworker. Say you want to take part.",
+          "ru": "Друзья скидываются на подарок коллеге. Скажи, что ты тоже участвуешь.",
+          "answer": "Sure, count me in."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Who wants to play soccer on Sunday? — ___!",
+          "answer": "— Who wants to play soccer on Sunday? — Count me in!",
+          "ru": "— Кто в воскресенье на футбол? — Я!"
+        },
+        {
+          "text": "A road trip in May? Count ___ in!",
+          "answer": "A road trip in May? Count me in!",
+          "ru": "Поездка на машине в мае? Я с вами!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your lead asks who wants to join the hackathon next month. You'd like to. Answer.",
+          "ru": "Тимлид спрашивает, кто хочет участвовать в хакатоне в следующем месяце. Тебе хочется. Ответь.",
+          "model": "Count me in. I already have a few ideas."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say yes in a short, excited way.",
+            "ru": "Согласись коротко и с энтузиазмом."
+          },
+          "source": "Yes, I would like to take part.",
+          "model": "Count me in!"
+        }
+      ],
+      "own": {
+        "en": "Think of an event your friends or coworkers are planning. Say you're joining, using this phrase.",
+        "ru": "Вспомни мероприятие, которое планируют твои друзья или коллеги. Скажи этой фразой, что участвуешь."
+      },
+      "examples": [
+        {
+          "en": "— Karaoke after work? — Count me in!",
+          "ru": "— Караоке после работы? — Я за!"
+        },
+        {
+          "en": "If you need someone to test the beta, count me in.",
+          "ru": "Если нужен кто-то для тестирования беты — я с удовольствием."
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.ill-be-there",
+      "kind": "formula",
+      "form": "I'll be there",
+      "variants": ["We'll be there", "I will be there"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend reminds you about their birthday party on Saturday at eight. Confirm you're coming.",
+          "ru": "Друг напоминает о своём дне рождения в субботу в восемь. Подтверди, что придёшь.",
+          "answer": "Of course! I'll be there at eight."
+        },
+        {
+          "en": "Your manager asks if you can join the client meeting at ten tomorrow. Confirm.",
+          "ru": "Менеджер спрашивает, сможешь ли ты завтра в десять прийти на встречу с клиентом. Подтверди.",
+          "answer": "Sure, I'll be there."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— The meetup starts at seven. — Great, ___!",
+          "answer": "— The meetup starts at seven. — Great, I'll be there!",
+          "ru": "— Митап начинается в семь. — Отлично, приду!"
+        },
+        {
+          "text": "Don't worry, I'll ___ there on time.",
+          "answer": "Don't worry, I'll be there on time.",
+          "ru": "Не переживай, буду вовремя."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The recruiter confirms your on-site interview for Monday at eleven. Confirm and thank them.",
+          "ru": "Рекрутер подтверждает очное собеседование в понедельник в одиннадцать. Подтверди и поблагодари.",
+          "model": "Great, thank you. I'll be there at eleven."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an event you're going to soon. Confirm you'll come and say when.",
+        "ru": "Вспомни мероприятие, на которое скоро пойдёшь. Подтверди, что придёшь, и скажи когда."
+      },
+      "examples": [
+        {
+          "en": "— Are you coming to the game? — Wouldn't miss it. I'll be there.",
+          "ru": "— Придёшь на матч? — Ни за что не пропущу. Буду."
+        },
+        {
+          "en": "We'll be there around six. Should we bring anything?",
+          "ru": "Мы будем около шести. Что-нибудь принести?"
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.what-should-i-bring",
+      "kind": "formula",
+      "form": "What should I bring?",
+      "variants": ["Should I bring anything?", "Can I bring anything?", "What can I bring?"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend invites you to a dinner party at her place. Accept and ask how you can help with food or drinks.",
+          "ru": "Подруга зовёт тебя на ужин к себе. Согласись и спроси, чем помочь с едой или напитками.",
+          "answer": "Thanks, I'd love to come! What should I bring?"
+        },
+        {
+          "en": "Your team is having a picnic on Saturday. Ask the organizer what you can contribute.",
+          "ru": "В субботу у команды пикник. Спроси у организатора, что тебе взять с собой.",
+          "answer": "Sounds fun! What should I bring?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for the invite! ___? Drinks or dessert?",
+          "answer": "Thanks for the invite! What should I bring? Drinks or dessert?",
+          "ru": "Спасибо за приглашение! Что принести? Напитки или десерт?"
+        },
+        {
+          "text": "Should I bring ___? I can make a salad.",
+          "answer": "Should I bring anything? I can make a salad.",
+          "ru": "Принести что-нибудь? Могу сделать салат."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your new neighbors invite you to a housewarming party. You don't want to come empty-handed. Ask.",
+          "ru": "Новые соседи зовут тебя на новоселье. Не хочется приходить с пустыми руками. Спроси.",
+          "model": "That's so nice of you! What should I bring?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a friend invites you to a party. Ask this question and offer something you can really make or buy.",
+        "ru": "Представь, что друг зовёт тебя на вечеринку. Задай этот вопрос и предложи то, что ты правда можешь приготовить или купить."
+      },
+      "examples": [
+        {
+          "en": "— Can I bring anything? — Just yourself!",
+          "ru": "— Мне что-нибудь принести? — Только себя!"
+        },
+        {
+          "en": "What should I bring, drinks or snacks?",
+          "ru": "Что взять — напитки или закуски?"
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.thanks-for-the-invite",
+      "kind": "formula",
+      "form": "Thanks for the invite",
+      "variants": ["Thanks for inviting me", "Thanks for inviting us", "Thank you for the invitation", "Thank you for inviting me"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker invites you to celebrate his birthday. Before you answer, show you're happy to be asked.",
+          "ru": "Коллега зовёт тебя отметить его день рождения. Прежде чем ответить, покажи, что тебе приятно приглашение.",
+          "answer": "Oh, thanks for the invite! I'll try to come."
+        },
+        {
+          "en": "You're leaving a friend's party. Thank them for asking you to come.",
+          "ru": "Ты уходишь с вечеринки у друга. Поблагодари его за то, что позвал.",
+          "answer": "Thanks for inviting me. I had a great time!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___! I'd love to come.",
+          "answer": "Thanks for the invite! I'd love to come.",
+          "ru": "Спасибо за приглашение! С удовольствием приду."
+        },
+        {
+          "text": "Thanks for ___ me. It was a great evening.",
+          "answer": "Thanks for inviting me. It was a great evening.",
+          "ru": "Спасибо, что позвал. Вечер был отличный."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A company invites you to speak at their Android meetup. Reply politely before you agree.",
+          "ru": "Компания приглашает тебя выступить на их Android-митапе. Вежливо ответь, прежде чем согласиться.",
+          "model": "Thank you for the invitation! I'd be happy to give a short talk."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more casual way.",
+            "ru": "Скажи проще и непринуждённее."
+          },
+          "source": "Thank you for your invitation.",
+          "model": "Thanks for the invite!"
+        }
+      ],
+      "own": {
+        "en": "Think of the last invitation you got. Thank the person with this phrase and say whether you went.",
+        "ru": "Вспомни последнее приглашение, которое ты получил. Поблагодари человека этой фразой и скажи, пошёл ли ты."
+      },
+      "examples": [
+        {
+          "en": "Thanks for the invite, but I'm out of town that weekend.",
+          "ru": "Спасибо за приглашение, но в те выходные меня не будет в городе."
+        },
+        {
+          "en": "Thanks for inviting us. The food was amazing!",
+          "ru": "Спасибо, что позвали. Еда была потрясающая!"
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.thanks-for-having-me",
+      "kind": "formula",
+      "form": "Thanks for having me",
+      "variants": ["Thanks for having us", "Thank you for having me"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A guest says it to the host when leaving. People also say it at the start of an interview, a podcast or an office visit.",
+        "ru": "Так говорит гость хозяевам, когда уходит. А ещё — в начале собеседования, подкаста или визита в офис."
+      },
+      "cues": [
+        {
+          "en": "You're leaving after a nice dinner at your friend's parents' house. Thank the hosts as their guest.",
+          "ru": "Ты уходишь после приятного ужина у родителей друга. Поблагодари хозяев как гость.",
+          "answer": "Thanks for having me. Dinner was delicious."
+        },
+        {
+          "en": "You arrive at the company's office for an on-site interview. The hiring manager welcomes you. Thank them for the visit.",
+          "ru": "Ты пришёл в офис компании на очное собеседование. Нанимающий менеджер тебя встречает. Поблагодари за приём.",
+          "answer": "Hi, thanks for having me today."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. I had a great time.",
+          "answer": "Thanks for having me. I had a great time.",
+          "ru": "Спасибо за гостеприимство. Мне очень понравилось."
+        },
+        {
+          "text": "Thanks for having ___! We'll host next time.",
+          "answer": "Thanks for having us! We'll host next time.",
+          "ru": "Спасибо, что приняли нас! В следующий раз — к нам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You were a guest on a small podcast about mobile development. At the end, the host thanks you. Answer.",
+          "ru": "Ты был гостем небольшого подкаста о мобильной разработке. В конце ведущий благодарит тебя. Ответь.",
+          "model": "Thanks for having me. It was really fun to talk about Android."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember the last time you were a guest at someone's home. Say what you'd tell the hosts as you leave.",
+        "ru": "Вспомни, когда ты последний раз был у кого-то в гостях. Скажи, что сказал бы хозяевам на прощание."
+      },
+      "examples": [
+        {
+          "en": "Thanks for having me. Let me know when you're in my city.",
+          "ru": "Спасибо за приём. Дай знать, когда будешь в моём городе."
+        },
+        {
+          "en": "— Welcome, come on in! — Thanks for having us.",
+          "ru": "— Добро пожаловать, проходите! — Спасибо, что пригласили."
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.id-love-to-but",
+      "kind": "pattern",
+      "form": "I'd love to, but …",
+      "variants": ["I would love to, but …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend invites you to a movie tonight, but you have an early flight tomorrow. Say no in a kind way.",
+          "ru": "Друг зовёт тебя сегодня в кино, но у тебя завтра ранний рейс. Откажи по-доброму.",
+          "answer": "I'd love to, but I have an early flight tomorrow."
+        },
+        {
+          "en": "Coworkers invite you out after work, but you promised to help your sister move. Decline nicely.",
+          "ru": "Коллеги зовут посидеть после работы, но ты обещал помочь сестре с переездом. Вежливо откажись.",
+          "answer": "I'd love to, but I'm helping my sister move tonight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I'm working this weekend. Maybe next time?",
+          "answer": "I'd love to, but I'm working this weekend. Maybe next time?",
+          "ru": "Я бы с радостью, но в эти выходные работаю. Может, в следующий раз?"
+        },
+        {
+          "text": "I'd love to, ___ I already have plans.",
+          "answer": "I'd love to, but I already have plans.",
+          "ru": "С удовольствием бы, но у меня уже есть планы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter invites you to an open day at their office on Thursday, but you have a release that day. Decline politely.",
+          "ru": "Рекрутер приглашает тебя на день открытых дверей в офисе в четверг, но у тебя в этот день релиз. Вежливо откажись.",
+          "model": "I'd love to, but we have a release on Thursday. Is there another date?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say no in a softer, friendlier way.",
+            "ru": "Откажи мягче и дружелюбнее."
+          },
+          "source": "No, I can't. I'm busy.",
+          "model": "I'd love to, but I'm busy that day."
+        }
+      ],
+      "own": {
+        "en": "Imagine a friend invites you somewhere tonight. Say no with this phrase and give your real reason.",
+        "ru": "Представь, что друг зовёт тебя куда-то сегодня вечером. Откажи этой фразой и назови настоящую причину."
+      },
+      "examples": [
+        {
+          "en": "I'd love to, but I'm on call this weekend.",
+          "ru": "Я бы с радостью, но на этих выходных я дежурю."
+        },
+        {
+          "en": "— Coming to the party? — I'd love to, but I'm sick.",
+          "ru": "— Придёшь на вечеринку? — Очень хотел бы, но я заболел."
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.im-afraid-i-cant",
+      "kind": "pattern",
+      "form": "I'm afraid I can't …",
+      "variants": ["I'm afraid I won't be able to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Here I'm afraid has nothing to do with fear. It's a polite way to give bad news: I'm afraid I can't come means 'Unfortunately, I can't come.'",
+        "ru": "Здесь I'm afraid — не про страх. Это вежливый способ сообщить неприятное: I'm afraid I can't come значит «к сожалению, не смогу прийти»."
+      },
+      "cues": [
+        {
+          "en": "A client invites you to dinner on Friday, but you'll be on vacation. Decline politely and formally.",
+          "ru": "Клиент приглашает тебя на ужин в пятницу, но ты будешь в отпуске. Вежливо и официально откажись.",
+          "answer": "Thank you, but I'm afraid I can't. I'll be on vacation."
+        },
+        {
+          "en": "Your manager asks you to join an extra meeting at six, but you need to pick up your son. Say no politely.",
+          "ru": "Руководитель просит тебя прийти на дополнительную встречу в шесть, но тебе нужно забрать сына. Вежливо откажи.",
+          "answer": "I'm afraid I can't stay until six. I have to pick up my son."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ come to the wedding. I'll be abroad that week.",
+          "answer": "I'm afraid I can't come to the wedding. I'll be abroad that week.",
+          "ru": "К сожалению, не смогу прийти на свадьбу. Всю ту неделю я буду за границей."
+        },
+        {
+          "text": "I'm afraid I ___ help you today, but I'm free tomorrow.",
+          "answer": "I'm afraid I can't help you today, but I'm free tomorrow.",
+          "ru": "Боюсь, сегодня помочь не смогу, но завтра я свободен."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter suggests a technical interview tomorrow morning, but you have an important release. Decline and offer another time.",
+          "ru": "Рекрутер предлагает техническое собеседование завтра утром, но у тебя важный релиз. Откажись и предложи другое время.",
+          "model": "I'm afraid I can't do tomorrow morning. Would Thursday work for you?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say no more politely.",
+            "ru": "Откажи вежливее."
+          },
+          "source": "I can't come on Monday.",
+          "model": "I'm afraid I can't come on Monday."
+        }
+      ],
+      "own": {
+        "en": "Think of an invitation or request you had to turn down. Say no to it with this phrase and explain why.",
+        "ru": "Вспомни приглашение или просьбу, которые тебе пришлось отклонить. Откажи этой фразой и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "I'm afraid I can't stay long. I have another meeting at four.",
+          "ru": "Боюсь, надолго остаться не смогу: в четыре у меня другая встреча."
+        },
+        {
+          "en": "I'm afraid I won't be able to join the trip this year.",
+          "ru": "К сожалению, в этом году я не смогу поехать."
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.i-cant-make-it",
+      "kind": "formula",
+      "form": "I can't make it",
+      "variants": ["I won't be able to make it", "I couldn't make it", "I can make it", "Can you make it"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Make it here means 'manage to come' or 'get there in time': I can't make it on Friday. Can you make it by six?",
+        "ru": "Make it здесь значит «смочь прийти» или «успеть»: I can't make it on Friday. Can you make it by six?"
+      },
+      "cues": [
+        {
+          "en": "Your friend's birthday dinner is on Friday, but you got sick. Call and say you won't come.",
+          "ru": "Ужин в честь дня рождения друга в пятницу, а ты заболел. Позвони и скажи, что не придёшь.",
+          "answer": "I'm so sorry, I can't make it on Friday. I'm sick."
+        },
+        {
+          "en": "You're stuck in a long meeting and won't get to your six o'clock gym class. Tell your friend on the phone.",
+          "ru": "Ты застрял на длинной встрече и не успеешь на занятие в зале в шесть. Скажи другу по телефону.",
+          "answer": "Sorry, I can't make it to the gym tonight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ to the meetup tonight. Something came up.",
+          "answer": "Sorry, I can't make it to the meetup tonight. Something came up.",
+          "ru": "Извини, не смогу сегодня на митап. Кое-что случилось."
+        },
+        {
+          "text": "I can't ___ it at nine. How about ten?",
+          "answer": "I can't make it at nine. How about ten?",
+          "ru": "К девяти не успеваю. Может, в десять?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The team retro moved to Friday at five, but you have a doctor's appointment then. Tell your lead.",
+          "ru": "Ретро перенесли на пятницу в пять, а у тебя в это время приём у врача. Скажи тимлиду.",
+          "model": "I can't make it on Friday at five. I have a doctor's appointment. Can I send my notes instead?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more natural, spoken way.",
+            "ru": "Скажи естественнее, как в живой речи."
+          },
+          "source": "I will not be able to come to the meeting.",
+          "model": "I can't make it to the meeting."
+        }
+      ],
+      "own": {
+        "en": "Think of an event you had to miss recently. Say you can't come, using this phrase, and give the reason.",
+        "ru": "Вспомни мероприятие, которое тебе недавно пришлось пропустить. Скажи этой фразой, что не придёшь, и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "— Can you make it by seven? — Yeah, no problem.",
+          "ru": "— Успеешь к семи? — Да, без проблем."
+        },
+        {
+          "en": "Sorry I couldn't make it yesterday. How did it go?",
+          "ru": "Жаль, что не смог вчера прийти. Как всё прошло?"
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.maybe-another-time",
+      "kind": "formula",
+      "form": "Maybe another time",
+      "variants": ["Maybe some other time", "Maybe next time"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend invites you out late tonight, but you're too tired. Say no, but leave the door open for later.",
+          "ru": "Друг зовёт тебя куда-нибудь поздно вечером, но ты слишком устал. Откажись, но оставь возможность на потом.",
+          "answer": "I'm really tired tonight. Maybe another time?"
+        },
+        {
+          "en": "A coworker asks you to join a running club this Sunday, but you have plans. Say no softly.",
+          "ru": "Коллега зовёт тебя в воскресенье в беговой клуб, но у тебя планы. Мягко откажись.",
+          "answer": "Not this Sunday, sorry. Maybe another time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks, but I'm busy tonight. ___?",
+          "answer": "Thanks, but I'm busy tonight. Maybe another time?",
+          "ru": "Спасибо, но сегодня я занят. Может, в другой раз?"
+        },
+        {
+          "text": "— Want to join us for karaoke? — Not today. Maybe ___ time!",
+          "answer": "— Want to join us for karaoke? — Not today. Maybe another time!",
+          "ru": "— Пойдёшь с нами в караоке? — Не сегодня. Может, в другой раз!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "After an interview, the hiring manager invites you to stay for lunch with the team, but you have to go back to work. Decline politely.",
+          "ru": "После собеседования нанимающий менеджер предлагает остаться на обед с командой, но тебе нужно вернуться на работу. Вежливо откажись.",
+          "model": "That's very kind, but I have to get back to work. Maybe another time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an invitation you didn't accept, though you'd like to go later. Say no with this phrase.",
+        "ru": "Вспомни приглашение, которое ты не принял, хотя хотел бы сходить потом. Откажись этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Coffee after the meeting? — I can't today. Maybe another time.",
+          "ru": "— Кофе после встречи? — Сегодня не могу. Может, в другой раз."
+        },
+        {
+          "en": "Maybe some other time. This week is crazy.",
+          "ru": "Давай как-нибудь потом. Эта неделя просто сумасшедшая."
+        }
+      ]
+    },
+    {
+      "id": "invitations-accepting-declining.can-i-take-a-rain-check",
+      "kind": "formula",
+      "form": "Can I take a rain check?",
+      "variants": ["Can I get a rain check?", "I'll take a rain check", "rain check"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A rain check means 'not now, but I really want to do it later.' People use it to say no to an invitation they'd like to accept another time.",
+        "ru": "Rain check значит «не сейчас, но очень хочу потом». Так отвечают на приглашение, которое хотелось бы принять в другой раз."
+      },
+      "cues": [
+        {
+          "en": "A friend invites you to dinner tonight, but you're stuck at work. You really want to go another day. Say so casually.",
+          "ru": "Друг зовёт сегодня на ужин, но ты застрял на работе. Ты правда хочешь сходить в другой день. Скажи это по-простому.",
+          "answer": "I'm stuck at work. Can I take a rain check?"
+        },
+        {
+          "en": "A coworker offers to teach you chess at lunch, but you have a deadline today. Postpone it, but show you're still interested.",
+          "ru": "Коллега предлагает научить тебя шахматам в обед, но сегодня у тебя дедлайн. Отложи, но покажи, что тебе всё ещё интересно.",
+          "answer": "I'd love to, but can I take a rain check? I have a deadline today."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, I'm really tired. ___ on the movie?",
+          "answer": "Sorry, I'm really tired. Can I take a rain check on the movie?",
+          "ru": "Извини, я очень устал. Давай кино в другой раз?"
+        },
+        {
+          "text": "Can I take a rain ___? Next week works better for me.",
+          "answer": "Can I take a rain check? Next week works better for me.",
+          "ru": "Можно перенесём? На следующей неделе мне удобнее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Teammates invite you to play board games after work, but your release is tonight. You'd love to play next week. Answer.",
+          "ru": "Коллеги зовут поиграть в настолки после работы, но вечером у тебя релиз. Ты бы с удовольствием сыграл на следующей неделе. Ответь.",
+          "model": "Tonight's the release, so can I take a rain check? Next week for sure."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a plan you'd like to postpone, not cancel. Say so with this phrase and suggest a new time.",
+        "ru": "Вспомни план, который ты хотел бы отложить, а не отменить. Скажи об этом этой фразой и предложи новое время."
+      },
+      "examples": [
+        {
+          "en": "— Drinks tonight? — Rain check? I'm on call.",
+          "ru": "— Посидим сегодня? — Давай в другой раз? Я на дежурстве."
+        },
+        {
+          "en": "I'll take a rain check on lunch, but let's do Thursday.",
+          "ru": "Обед сегодня пропущу, но давай в четверг."
+        }
+      ]
+    }
+  ]
+}

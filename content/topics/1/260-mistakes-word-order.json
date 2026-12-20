@@ -1,0 +1,941 @@
+{
+  "id": "mistakes-word-order",
+  "stage": 1,
+  "order": 260,
+  "title": {
+    "en": "Common mistakes: word order",
+    "ru": "Типичные ошибки: порядок слов"
+  },
+  "benefit": {
+    "en": "Build questions and sentences in English order, not Russian: do in questions, statement order inside them, adverbs in the right place.",
+    "ru": "Строить вопросы и фразы в английском порядке, а не в русском: do в вопросах, прямой порядок внутри них, наречия на своём месте."
+  },
+  "items": [
+    {
+      "id": "mistakes-word-order.where-do-you-work",
+      "kind": "mistake",
+      "form": "Where do you work?",
+      "variants": ["Where does … work?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "At a meetup, you're chatting with a friendly stranger. Ask which company they're employed at.",
+          "ru": "На митапе ты болтаешь с дружелюбным незнакомцем. Спроси, в какой компании он трудится.",
+          "answer": "So, where do you work?"
+        },
+        {
+          "en": "Your friend says his wife just changed jobs. Ask about her new company.",
+          "ru": "Друг говорит, что его жена недавно сменила работу. Спроси о её новой компании.",
+          "answer": "Oh, nice! Where does she work now?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Where ___ you work? — At a small startup downtown.",
+          "answer": "— Where do you work? — At a small startup downtown.",
+          "ru": "— Где ты работаешь? — В небольшом стартапе в центре."
+        },
+        {
+          "text": "Nice to meet you, Kate. ___",
+          "answer": "Nice to meet you, Kate. Where do you work?",
+          "ru": "Приятно познакомиться, Кейт. Где ты работаешь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a conference, you sit next to an Android developer. You want to know their company and the app they build. Ask two questions.",
+          "ru": "На конференции рядом с тобой сидит Android-разработчик. Хочешь узнать, из какой он компании и какое приложение делает. Задай два вопроса.",
+          "model": "Where do you work? And which app do you work on?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you meet someone new at a party. Ask about their job and their company.",
+        "ru": "Представь, что знакомишься с человеком на вечеринке. Спроси о его работе и компании."
+      },
+      "examples": [
+        {
+          "en": "Where do you work, if you don't mind me asking?",
+          "ru": "Если не секрет, где ты работаешь?"
+        },
+        {
+          "en": "Where does your brother work these days?",
+          "ru": "Где сейчас работает твой брат?"
+        }
+      ],
+      "mistake": {
+        "wrong": "Where you work?",
+        "right": "Where do you work?",
+        "note": {
+          "en": "Present simple questions need do or does before the subject: Where do you work? What does she do? In Russian, intonation is enough, but Where you work? sounds broken in English.",
+          "ru": "В вопросах в настоящем простом перед подлежащим нужен do или does: Where do you work? What does she do? По-русски хватает интонации, а Where you work? по-английски звучит неправильно."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.why-didnt-you",
+      "kind": "mistake",
+      "form": "Why didn't you …?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend didn't come to your birthday party and didn't explain. Ask why, kindly.",
+          "ru": "Друг не пришёл на твой день рождения и ничего не объяснил. Мягко спроси почему.",
+          "answer": "Hey, why didn't you come on Saturday? We missed you."
+        },
+        {
+          "en": "A teammate fought with a bug alone for two days. Ask why he didn't ask anyone for help.",
+          "ru": "Коллега два дня в одиночку бился с багом. Спроси, почему он ни у кого не попросил помощи.",
+          "answer": "Why didn't you ask for help? We could fix it together."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Why ___ you tell me earlier?",
+          "answer": "Why didn't you tell me earlier?",
+          "ru": "Почему ты не сказал мне раньше?"
+        },
+        {
+          "text": "___ answer my call? I was worried.",
+          "answer": "Why didn't you answer my call? I was worried.",
+          "ru": "Почему ты не ответил на звонок? Я волновался."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague says the release failed because of a missing config, and he knew about it in the morning. Calmly ask why he said nothing.",
+          "ru": "Коллега говорит, что релиз упал из-за забытой настройки, а он знал о ней с утра. Спокойно спроси, почему он промолчал.",
+          "model": "OK, it happens. But why didn't you tell us in the morning?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time someone forgot to tell you something important. Ask them about it, kindly.",
+        "ru": "Вспомни, как кто-то забыл сказать тебе что-то важное. Мягко спроси его об этом."
+      },
+      "examples": [
+        {
+          "en": "Why didn't you call me? I was at home.",
+          "ru": "Почему ты мне не позвонил? Я был дома."
+        },
+        {
+          "en": "Why didn't you take the job?",
+          "ru": "Почему ты не согласился на ту работу?"
+        }
+      ],
+      "mistake": {
+        "wrong": "Why you didn't call me?",
+        "right": "Why didn't you call me?",
+        "note": {
+          "en": "In a question, didn't goes before the subject: Why didn't you call? Why don't you like it? Keeping statement order (Why you didn't call?) is a typical Russian mistake.",
+          "ru": "В вопросе didn't стоит перед подлежащим: Why didn't you call? Why don't you like it? Порядок, как в утверждении (Why you didn't call?), — типичная ошибка русскоговорящих."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.what-does-do",
+      "kind": "mistake",
+      "form": "What does … do?",
+      "variants": ["What do … do?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend says she now works for a company called Brightloop. You've never heard of it. Ask about its business.",
+          "ru": "Подруга говорит, что теперь работает в компании Brightloop. Ты о ней не слышал. Спроси, чем компания занимается.",
+          "answer": "Brightloop? What does that company do?"
+        },
+        {
+          "en": "In someone else's code, you see a function with a strange name. Ask the author what it's for.",
+          "ru": "В чужом коде ты видишь функцию со странным названием. Спроси автора, для чего она.",
+          "answer": "What does this function do? The name isn't clear to me."
+        },
+        {
+          "en": "Your new neighbor mentions his wife. Ask about her job.",
+          "ru": "Новый сосед упоминает жену. Спроси, кем она работает.",
+          "answer": "And what does your wife do?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "What ___ this button do?",
+          "answer": "What does this button do?",
+          "ru": "Что делает эта кнопка?"
+        },
+        {
+          "text": "— ___ your brother do? — He's a pilot.",
+          "answer": "— What does your brother do? — He's a pilot.",
+          "ru": "— Кем работает твой брат? — Он пилот."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they mention Shield, a library the team built. Ask what it's for.",
+          "ru": "На собеседовании упоминают Shield — библиотеку, которую написала команда. Спроси, для чего она.",
+          "model": "Interesting. What does Shield do exactly?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a company or an app you've heard of but don't really know. Ask about it.",
+        "ru": "Вспомни компанию или приложение, о которых слышал, но толком не знаешь. Спроси о них."
+      },
+      "examples": [
+        {
+          "en": "What does your company do, exactly?",
+          "ru": "А чем конкретно занимается ваша компания?"
+        },
+        {
+          "en": "What does this flag do in the config?",
+          "ru": "За что отвечает этот флаг в конфиге?"
+        }
+      ],
+      "mistake": {
+        "wrong": "What this function does?",
+        "right": "What does this function do?",
+        "note": {
+          "en": "Present simple questions need does before the subject, and the main verb loses its -s: What does it do? — not What it does? and not What does it does?",
+          "ru": "В вопросе в настоящем простом перед подлежащим нужен does, а основной глагол теряет -s: What does it do? — не What it does? и не What does it does?"
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.do-you-know-where-is",
+      "kind": "mistake",
+      "form": "Do you know where … is?",
+      "variants": ["Do you know where … are?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're in a new office and need the restroom. Ask a coworker politely.",
+          "ru": "Ты в новом офисе, тебе нужен туалет. Вежливо спроси коллегу.",
+          "answer": "Excuse me, do you know where the restroom is?"
+        },
+        {
+          "en": "Your phone charger is gone from your desk. Ask your roommate if they've seen it.",
+          "ru": "С твоего стола пропала зарядка. Спроси соседа по квартире, не видел ли он её.",
+          "answer": "Do you know where my charger is? It was on the desk."
+        },
+        {
+          "en": "You need the new design files, but they're not in the usual folder. Ask a teammate.",
+          "ru": "Тебе нужны новые файлы дизайна, но в обычной папке их нет. Спроси коллегу.",
+          "answer": "Do you know where the new designs are? They're not in the folder."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Do you know where the nearest pharmacy ___?",
+          "answer": "Do you know where the nearest pharmacy is?",
+          "ru": "Не подскажете, где ближайшая аптека?"
+        },
+        {
+          "text": "___ the keys are? I can't find them anywhere.",
+          "answer": "Do you know where the keys are? I can't find them anywhere.",
+          "ru": "Не знаешь, где ключи? Нигде не могу найти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On your first day at a new job, you need the meeting room called Oslo for the onboarding. Ask someone in the hallway.",
+          "ru": "В первый день на новой работе тебе нужна переговорка «Осло» для онбординга. Спроси кого-нибудь в коридоре.",
+          "model": "Hi, sorry to bother you. Do you know where the Oslo room is?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you often lose at home. Ask your family about it.",
+        "ru": "Вспомни вещь, которую ты часто теряешь дома. Спроси о ней домашних."
+      },
+      "examples": [
+        {
+          "en": "Do you know where Tom is? He's not answering.",
+          "ru": "Не знаешь, где Том? Он не отвечает."
+        },
+        {
+          "en": "Do you know where the old logs are?",
+          "ru": "Не знаешь, где старые логи?"
+        }
+      ],
+      "mistake": {
+        "wrong": "Do you know where is the restroom?",
+        "right": "Do you know where the restroom is?",
+        "note": {
+          "en": "When a question sits inside another question, the second part keeps statement order: Do you know where the restroom is? Only the first part is a question.",
+          "ru": "Если вопрос спрятан внутри другого, во второй части обычный порядок слов, как в утверждении: Do you know where the restroom is? Вопросительный порядок — только в первой части."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.can-you-tell-me-what-time-it-is",
+      "kind": "mistake",
+      "form": "Can you tell me what time it is?",
+      "variants": ["Could you tell me what time it is?", "Do you know what time it is?"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your phone is dead, and you're waiting for a bus. Politely ask a stranger for the time.",
+          "ru": "У тебя сел телефон, ты ждёшь автобус. Вежливо спроси у прохожего время.",
+          "answer": "Excuse me, can you tell me what time it is?"
+        },
+        {
+          "en": "You wake up on a train and don't know how long you slept. Ask the person next to you.",
+          "ru": "Ты проснулся в поезде и не знаешь, сколько проспал. Спроси соседа.",
+          "answer": "Sorry, do you know what time it is?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Excuse me, can you tell me what time ___?",
+          "answer": "Excuse me, can you tell me what time it is?",
+          "ru": "Простите, не подскажете, который час?"
+        },
+        {
+          "text": "Sorry, ___? My phone just died.",
+          "answer": "Sorry, can you tell me what time it is? My phone just died.",
+          "ru": "Простите, не скажете, который час? У меня сел телефон."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're at the airport, your phone is dead, and you're worried about missing boarding. Ask a staff member for the time.",
+          "ru": "Ты в аэропорту, телефон сел, и ты боишься пропустить посадку. Спроси у сотрудника, который час.",
+          "model": "Excuse me, could you tell me what time it is? I don't want to miss my flight."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine your phone died in a new city. Ask a stranger for the time, politely.",
+        "ru": "Представь, что в незнакомом городе у тебя сел телефон. Вежливо спроси у прохожего, который час."
+      },
+      "examples": [
+        {
+          "en": "Can you tell me what time it is? I think my watch is slow.",
+          "ru": "Не подскажете, который час? Кажется, мои часы отстают."
+        },
+        {
+          "en": "Do you know what time it is in New York now?",
+          "ru": "Не знаешь, сколько сейчас времени в Нью-Йорке?"
+        }
+      ],
+      "mistake": {
+        "wrong": "Can you tell me what time is it?",
+        "right": "Can you tell me what time it is?",
+        "note": {
+          "en": "What time is it? is a direct question. After Can you tell me … or Do you know …, the order goes back to normal: what time it is. The same with where it is and how much it costs.",
+          "ru": "What time is it? — прямой вопрос. После Can you tell me … или Do you know … порядок возвращается обычный: what time it is. Так же where it is, how much it costs."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.i-dont-know-what-it-means",
+      "kind": "mistake",
+      "form": "I don't know what … means",
+      "variants": ["I'm not sure what … means"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend shows you a sign in English with a word you've never seen. Say you can't help.",
+          "ru": "Друг показывает табличку на английском со словом, которого ты никогда не видел. Скажи, что не можешь помочь.",
+          "answer": "Sorry, I don't know what this word means."
+        },
+        {
+          "en": "At a meeting, the client uses an abbreviation you don't recognize. Admit it honestly and ask.",
+          "ru": "На встрече клиент использует сокращение, которое тебе незнакомо. Честно признайся и спроси.",
+          "answer": "Sorry, I don't know what KYC means. Could you explain?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't know what this error ___.",
+          "answer": "I don't know what this error means.",
+          "ru": "Я не знаю, что значит эта ошибка."
+        },
+        {
+          "text": "___ this icon means. Can you check?",
+          "answer": "I don't know what this icon means. Can you check?",
+          "ru": "Не понимаю, что означает этот значок. Можешь глянуть?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A user sends a screenshot with an error code from your app that you don't recognize. Tell your teammate on a call.",
+          "ru": "Пользователь присылает скриншот с кодом ошибки из вашего приложения, который тебе незнаком. Скажи об этом коллеге на созвоне.",
+          "model": "I don't know what error 512 means. Have you seen it before?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a word or an abbreviation you saw recently and didn't understand. Tell someone about it.",
+        "ru": "Назови слово или сокращение, которое недавно увидел и не понял. Расскажи об этом."
+      },
+      "examples": [
+        {
+          "en": "I don't know what it means, but it sounds rude.",
+          "ru": "Не знаю, что это значит, но звучит грубо."
+        },
+        {
+          "en": "I'm not sure what this setting means. Let's not touch it.",
+          "ru": "Не уверен, что значит эта настройка. Давай лучше не трогать."
+        }
+      ],
+      "mistake": {
+        "wrong": "I don't know what does it mean.",
+        "right": "I don't know what it means.",
+        "note": {
+          "en": "Inside a sentence, a question word is followed by normal order and no does: I don't know what it means, I'm not sure where he lives. What does it mean? works only as a separate question.",
+          "ru": "Внутри предложения после вопросительного слова — обычный порядок и без does: I don't know what it means, I'm not sure where he lives. What does it mean? — только как отдельный вопрос."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.they-asked-me-why-i",
+      "kind": "mistake",
+      "form": "They asked me why I …",
+      "variants": ["asked me why I …", "asked me what I …", "asked me where I …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks about your interview yesterday. The hardest question was about the reason you're leaving your company.",
+          "ru": "Друг спрашивает про вчерашнее собеседование. Самый трудный вопрос был о том, почему ты уходишь из компании.",
+          "answer": "They asked me why I wanted to leave my company."
+        },
+        {
+          "en": "A colleague wants to know what HR asked you. The recruiter wanted to know your salary expectations.",
+          "ru": "Коллега хочет знать, о чём тебя спрашивали в HR. Рекрутер интересовалась твоими ожиданиями по зарплате.",
+          "answer": "She asked me what I expected in terms of salary."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "They asked me why ___ Android development.",
+          "answer": "They asked me why I chose Android development.",
+          "ru": "Меня спросили, почему я выбрал Android-разработку."
+        },
+        {
+          "text": "The recruiter ___ wanted to change jobs.",
+          "answer": "The recruiter asked me why I wanted to change jobs.",
+          "ru": "Рекрутер спросил меня, почему я хочу сменить работу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're telling your partner about a tough technical interview. Mention one question about your last project.",
+          "ru": "Ты рассказываешь партнёру о трудном техническом собеседовании. Упомяни один вопрос про твой прошлый проект.",
+          "model": "They asked me why I used Room and not just a simple file. I think my answer was okay."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a job interview or an exam. Retell one question they asked you.",
+        "ru": "Вспомни собеседование или экзамен. Перескажи один вопрос, который тебе задали."
+      },
+      "examples": [
+        {
+          "en": "They asked me where I saw myself in five years.",
+          "ru": "Меня спросили, кем я вижу себя через пять лет."
+        },
+        {
+          "en": "My son asked me why the sky was blue.",
+          "ru": "Сын спросил меня, почему небо голубое."
+        }
+      ],
+      "mistake": {
+        "wrong": "They asked me why did I leave.",
+        "right": "They asked me why I left.",
+        "note": {
+          "en": "When you retell a question, it stops being a question: no do or did, and normal order. They asked me why I left, she asked me where I lived. The verb usually moves to the past too.",
+          "ru": "Когда пересказываешь вопрос, он перестаёт быть вопросом: без do/did и с обычным порядком слов. They asked me why I left, she asked me where I lived. Глагол обычно тоже уходит в прошедшее."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.i-like-it-very-much",
+      "kind": "mistake",
+      "form": "I like it very much",
+      "variants": ["I like … very much", "I liked it very much", "liked … very much"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend gave you a book for your birthday, and you love it. Tell them.",
+          "ru": "Друг подарил тебе на день рождения книгу, и она тебе очень нравится. Скажи ему.",
+          "answer": "Thank you for the book! I like it very much."
+        },
+        {
+          "en": "A coworker asks how you find your new city. You enjoy living there a lot.",
+          "ru": "Коллега спрашивает, как тебе новый город. Тебе там очень нравится.",
+          "answer": "I like it very much. People are friendly, and it's green."
+        },
+        {
+          "en": "Your host asks if you enjoyed the dinner. You did, a lot.",
+          "ru": "Хозяйка спрашивает, понравился ли тебе ужин. Очень понравился.",
+          "answer": "Yes, I liked it very much. Thank you!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I like ___ very much, but it's too expensive for me.",
+          "answer": "I like it very much, but it's too expensive for me.",
+          "ru": "Мне это очень нравится, но для меня дороговато."
+        },
+        {
+          "text": "We liked the hotel ___.",
+          "answer": "We liked the hotel very much.",
+          "ru": "Отель нам очень понравился."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what you think of Kotlin. You love it. Say so and explain briefly.",
+          "ru": "На собеседовании спрашивают, как вы относитесь к Kotlin. Он тебе очень нравится — скажи об этом и коротко объясни почему.",
+          "model": "I like Kotlin very much. It's short, safe and fun to write."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a place, a dish or an app you really enjoy, and say so.",
+        "ru": "Назови место, блюдо или приложение, которое тебе очень нравится, и скажи об этом."
+      },
+      "examples": [
+        {
+          "en": "I like my new job very much.",
+          "ru": "Мне очень нравится моя новая работа."
+        },
+        {
+          "en": "She liked the idea very much.",
+          "ru": "Ей очень понравилась идея."
+        }
+      ],
+      "mistake": {
+        "wrong": "I very like it.",
+        "right": "I like it very much.",
+        "note": {
+          "en": "Very can't go before a verb. Put very much at the end, after the object: I like it very much, I like this city very much. In everyday speech, I really like it is even more common.",
+          "ru": "Very не ставят перед глаголом. Very much идёт в конец, после дополнения: I like it very much, I like this city very much. В живой речи ещё чаще говорят I really like it."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.i-know-well",
+      "kind": "mistake",
+      "form": "I know … well",
+      "variants": ["I don't know … well", "I speak … well"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks about your experience with coroutines. You use them every day and feel confident.",
+          "ru": "Интервьюер спрашивает про опыт с корутинами. Ты пользуешься ими каждый день и чувствуешь себя уверенно.",
+          "answer": "I know coroutines well. I use them every day."
+        },
+        {
+          "en": "A tourist asks if you can show them around your city. You grew up there.",
+          "ru": "Турист спрашивает, можешь ли ты показать ему город. Ты здесь вырос.",
+          "answer": "Sure, I know the city well. I grew up here."
+        },
+        {
+          "en": "A coworker asks if you can help with an iOS task. You've only touched Swift a little.",
+          "ru": "Коллега спрашивает, поможешь ли ты с задачей на iOS. Со Swift ты почти не работал.",
+          "answer": "I can try, but I don't know Swift well."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I know Gradle ___, so I can help you with the build.",
+          "answer": "I know Gradle well, so I can help you with the build.",
+          "ru": "Я хорошо знаю Gradle, так что помогу со сборкой."
+        },
+        {
+          "text": "I ___ this area well. Follow me.",
+          "answer": "I know this area well. Follow me.",
+          "ru": "Я хорошо знаю этот район. Иди за мной."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask which parts of Android you're strongest in. Name two areas.",
+          "ru": "На собеседовании спрашивают, в каких областях Android вы сильнее всего. Назови две.",
+          "model": "I know Jetpack Compose and Room well. I've used them in three projects."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a technology, a city or a subject you know well, and one you don't know well yet.",
+        "ru": "Назови технологию, город или предмет, которые хорошо знаешь, и то, что пока знаешь плохо."
+      },
+      "examples": [
+        {
+          "en": "I know him well. He's very reliable.",
+          "ru": "Я его хорошо знаю. На него можно положиться."
+        },
+        {
+          "en": "I speak English pretty well now, but I still make mistakes.",
+          "ru": "Я уже неплохо говорю по-английски, но всё ещё ошибаюсь."
+        }
+      ],
+      "mistake": {
+        "wrong": "I know well Kotlin.",
+        "right": "I know Kotlin well.",
+        "note": {
+          "en": "In English, the object comes right after the verb, and words like well go after the object: I know Kotlin well, I speak English well. Nothing goes between the verb and its object.",
+          "ru": "В английском дополнение идёт сразу после глагола, а слова вроде well — после дополнения: I know Kotlin well, I speak English well. Между глаголом и дополнением ничего не ставят."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.i-often-go",
+      "kind": "mistake",
+      "form": "I often go …",
+      "variants": ["We often go …", "I often …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks what you do on Sunday mornings. Many Sundays, you head to the park for a run.",
+          "ru": "Друг спрашивает, что ты делаешь по воскресеньям утром. Часто ты бегаешь в парке.",
+          "answer": "I often go to the park for a run."
+        },
+        {
+          "en": "A coworker asks if you ever see the sea. You live two hours away and make the trip a lot in summer.",
+          "ru": "Коллега спрашивает, бываешь ли ты на море. Ты живёшь в двух часах езды и летом ездишь туда часто.",
+          "answer": "Yeah, I often go to the sea in summer."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ go to the gym after work.",
+          "answer": "I often go to the gym after work.",
+          "ru": "Я часто хожу в спортзал после работы."
+        },
+        {
+          "text": "We ___ to that café near the office.",
+          "answer": "We often go to that café near the office.",
+          "ru": "Мы часто ходим в то кафе у офиса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you keep up with Android news. Mention meetups.",
+          "ru": "На собеседовании спрашивают, как вы следите за новостями Android. Упомяни митапы.",
+          "model": "I often go to local Android meetups, and I read the release notes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where you go a lot in your free time.",
+        "ru": "Скажи, куда ты часто ходишь в свободное время."
+      },
+      "examples": [
+        {
+          "en": "I often go for a walk after lunch to clear my head.",
+          "ru": "Я часто гуляю после обеда, чтобы проветрить голову."
+        },
+        {
+          "en": "We often go camping in the summer.",
+          "ru": "Летом мы часто ездим в походы с палатками."
+        }
+      ],
+      "mistake": {
+        "wrong": "I go often to the gym.",
+        "right": "I often go to the gym.",
+        "note": {
+          "en": "Often, usually, always and never go before the main verb: I often go, I usually work. After am, is and are, they go after it: I'm often late.",
+          "ru": "Often, usually, always и never ставят перед основным глаголом: I often go, I usually work. С am, is, are — после них: I'm often late."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.i-also-think",
+      "kind": "mistake",
+      "form": "I also think …",
+      "variants": ["We also think …", "I also believe …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "In a team discussion, someone says the release is too risky. You agree and add one more worry: the tests are weak.",
+          "ru": "На обсуждении кто-то говорит, что релиз слишком рискованный. Ты согласен и добавляешь ещё одно опасение: тесты слабые.",
+          "answer": "I agree, and I also think our tests are too weak."
+        },
+        {
+          "en": "A friend says the new phone is too expensive. You agree, and you have a second point: it's too big.",
+          "ru": "Друг говорит, что новый телефон слишком дорогой. Ты согласен, и у тебя есть второй довод: он слишком большой.",
+          "answer": "True. I also think it's too big."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's a great plan. I ___ we should start next week.",
+          "answer": "It's a great plan. I also think we should start next week.",
+          "ru": "Отличный план. И ещё я думаю, что начинать надо на следующей неделе."
+        },
+        {
+          "text": "I like the design, and I also ___ the colors are perfect.",
+          "answer": "I like the design, and I also think the colors are perfect.",
+          "ru": "Мне нравится дизайн, и, по-моему, цвета тоже идеальные."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you've explained why you like remote work. Add a second point: it helps you focus.",
+          "ru": "На собеседовании ты объяснил, почему тебе нравится удалёнка. Добавь второй довод: так тебе легче сосредоточиться.",
+          "model": "And I also think it helps me focus. There are fewer meetings and less noise."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share your opinion about your city, then add a second thought.",
+        "ru": "Выскажи мнение о своём городе, а потом добавь ещё одно соображение."
+      },
+      "examples": [
+        {
+          "en": "I also think we need more time.",
+          "ru": "Ещё я думаю, что нам нужно больше времени."
+        },
+        {
+          "en": "She also works with Flutter.",
+          "ru": "Она тоже работает с Flutter."
+        }
+      ],
+      "mistake": {
+        "wrong": "I think also that it's too expensive.",
+        "right": "I also think it's too expensive.",
+        "note": {
+          "en": "Also usually goes before the main verb: I also think, she also works. After am, is and are, it goes after them: I'm also tired. Don't put it after think.",
+          "ru": "Also обычно ставят перед основным глаголом: I also think, she also works. С am, is, are — после них: I'm also tired. После think его не ставят."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.good-enough",
+      "kind": "mistake",
+      "form": "good enough",
+      "variants": ["fast enough", "big enough", "old enough", "long enough", "well enough"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your teammate wants to polish the prototype for another week. You think its current quality is fine for the demo.",
+          "ru": "Коллега хочет ещё неделю полировать прототип. Ты считаешь, что для демо текущего качества хватает.",
+          "answer": "I think it's good enough for the demo."
+        },
+        {
+          "en": "A friend asks if their English is OK for a trip to London. You think it is.",
+          "ru": "Друг спрашивает, хватит ли его английского для поездки в Лондон. Ты считаешь, что хватит.",
+          "answer": "Yes, your English is good enough for a trip."
+        },
+        {
+          "en": "A teenager asks to drive your car. He's fifteen.",
+          "ru": "Подросток просит дать ему порулить твоей машиной. Ему пятнадцать.",
+          "answer": "Sorry, you're not old enough to drive."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This laptop isn't fast ___ for Android Studio.",
+          "answer": "This laptop isn't fast enough for Android Studio.",
+          "ru": "Этот ноутбук слабоват для Android Studio."
+        },
+        {
+          "text": "The answer isn't perfect, but it's ___.",
+          "answer": "The answer isn't perfect, but it's good enough.",
+          "ru": "Ответ не идеальный, но сойдёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you decide that code is ready for review. Say you aim for clean code, not perfect code.",
+          "ru": "На собеседовании спрашивают, как вы понимаете, что код готов к ревью. Скажи, что стремишься к чистому, а не к идеальному коду.",
+          "model": "When it's clean, tested and good enough for the task, I send it. Perfect code takes forever."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something in your life that isn't perfect but is fine for now.",
+        "ru": "Назови что-то в своей жизни, что неидеально, но пока устраивает."
+      },
+      "examples": [
+        {
+          "en": "The apartment is small, but it's big enough for two.",
+          "ru": "Квартира маленькая, но для двоих места хватает."
+        },
+        {
+          "en": "Is the Wi-Fi fast enough for a video call?",
+          "ru": "Вайфай потянет видеозвонок?"
+        }
+      ],
+      "mistake": {
+        "wrong": "It's enough good for the demo.",
+        "right": "It's good enough for the demo.",
+        "note": {
+          "en": "Enough goes after an adjective: good enough, fast enough, old enough. With a noun, it goes before: enough time, enough money.",
+          "ru": "Enough ставят после прилагательного: good enough, fast enough, old enough. С существительным — перед ним: enough time, enough money."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.i-went-to-yesterday",
+      "kind": "mistake",
+      "form": "I went to … yesterday",
+      "variants": ["went to … yesterday", "went to … last …"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker asks why you weren't online yesterday afternoon. You had a doctor's appointment.",
+          "ru": "Коллега спрашивает, почему тебя вчера днём не было онлайн. Ты был у врача.",
+          "answer": "I went to the doctor yesterday. Sorry, I forgot to tell you."
+        },
+        {
+          "en": "A friend suggests going to the new museum. You were there the day before.",
+          "ru": "Друг предлагает сходить в новый музей. Ты был там вчера.",
+          "answer": "I went to the museum yesterday. It's great, but let's do something else."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I went ___ yesterday, but it was closed.",
+          "answer": "I went to the bank yesterday, but it was closed.",
+          "ru": "Я вчера ходил в банк, но он был закрыт."
+        },
+        {
+          "text": "We ___ last week.",
+          "answer": "We went to a concert last week.",
+          "ru": "На прошлой неделе мы ходили на концерт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At Monday's stand-up, tell the team you missed Friday's meeting because you were at an Android conference.",
+          "ru": "На стендапе в понедельник скажи команде, что пропустил пятничную встречу, потому что был на Android-конференции.",
+          "model": "I went to an Android conference last Friday, so I missed the meeting. I can share some notes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where you went yesterday or last weekend.",
+        "ru": "Скажи, куда ты ходил вчера или в прошлые выходные."
+      },
+      "examples": [
+        {
+          "en": "I went to the gym yesterday, and now everything hurts.",
+          "ru": "Вчера сходил в спортзал, и теперь всё болит."
+        },
+        {
+          "en": "She went to Paris last spring.",
+          "ru": "Прошлой весной она ездила в Париж."
+        }
+      ],
+      "mistake": {
+        "wrong": "I went yesterday to the doctor.",
+        "right": "I went to the doctor yesterday.",
+        "note": {
+          "en": "The usual English order is verb, then place, then time: I went to the doctor yesterday. Words like yesterday and last week go at the end, or at the very beginning: Yesterday I went to the doctor.",
+          "ru": "Обычный порядок в английском: глагол, место, время: I went to the doctor yesterday. Yesterday и last week ставят в конец или в самое начало: Yesterday I went to the doctor."
+        }
+      },
+      "errorKind": "word_order"
+    },
+    {
+      "id": "mistakes-word-order.is-there",
+      "kind": "mistake",
+      "form": "Is there …?",
+      "variants": ["Are there …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're in a new neighborhood and need some medicine. Ask a local if a pharmacy is nearby.",
+          "ru": "Ты в новом районе, тебе нужны лекарства. Спроси у местного, есть ли поблизости аптека.",
+          "answer": "Excuse me, is there a pharmacy near here?"
+        },
+        {
+          "en": "You check in at a hotel and want to work in the evening. Ask the receptionist about internet in the room.",
+          "ru": "Ты заселяешься в отель и вечером хочешь поработать. Спроси на ресепшене про интернет в номере.",
+          "answer": "Is there Wi-Fi in the room?"
+        },
+        {
+          "en": "You're new on the team. Ask if the project has any docs for beginners.",
+          "ru": "Ты новичок в команде. Спроси, есть ли по проекту документация для новичков.",
+          "answer": "Is there any documentation for new people?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a parking lot near the office?",
+          "answer": "Is there a parking lot near the office?",
+          "ru": "Рядом с офисом есть парковка?"
+        },
+        {
+          "text": "Are ___ any questions before we start?",
+          "answer": "Are there any questions before we start?",
+          "ru": "Есть вопросы, прежде чем начнём?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want to know if new developers get a mentor. Ask.",
+          "ru": "В конце собеседования хочешь узнать, дают ли новым разработчикам наставника. Спроси.",
+          "model": "Is there a mentor or a buddy for new developers?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something your neighborhood is missing. Ask a neighbor if there's one somewhere nearby.",
+        "ru": "Вспомни, чего не хватает в твоём районе. Спроси соседа, есть ли это где-то поблизости."
+      },
+      "examples": [
+        {
+          "en": "Is there anything I can do to help?",
+          "ru": "Я могу чем-нибудь помочь?"
+        },
+        {
+          "en": "Are there any open tickets for me?",
+          "ru": "Есть для меня открытые задачи?"
+        }
+      ],
+      "mistake": {
+        "wrong": "There is a pharmacy near here?",
+        "right": "Is there a pharmacy near here?",
+        "note": {
+          "en": "To ask if something exists, put is or are first: Is there a pharmacy? Are there any questions? A statement with a rising voice sounds like surprise, not a real question.",
+          "ru": "Чтобы спросить, есть ли что-то, is или are ставят вперёд: Is there a pharmacy? Are there any questions? Утверждение с вопросительной интонацией звучит как удивление, а не как вопрос."
+        }
+      },
+      "errorKind": "word_order"
+    }
+  ]
+}

@@ -1,0 +1,1097 @@
+{
+  "id": "mistakes-prepositions",
+  "stage": 1,
+  "order": 240,
+  "title": {
+    "en": "Common mistakes: prepositions",
+    "ru": "Типичные ошибки: предлоги"
+  },
+  "benefit": {
+    "en": "Use the right little word after everyday verbs and adjectives instead of translating it from Russian.",
+    "ru": "Ставить нужный предлог после привычных глаголов и прилагательных, а не переводить его с русского."
+  },
+  "items": [
+    {
+      "id": "mistakes-prepositions.listen-to",
+      "kind": "mistake",
+      "form": "listen to …",
+      "variants": ["listening to …", "listened to …", "listens to …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks what you do on your way to work. You enjoy podcasts in the car.",
+          "ru": "Друг спрашивает, что ты делаешь по дороге на работу. Ты слушаешь подкасты в машине.",
+          "answer": "I listen to podcasts in the car."
+        },
+        {
+          "en": "Your friend keeps interrupting while you're explaining something important. Ask them to pay attention for a second.",
+          "ru": "Друг всё время перебивает, а ты объясняешь что-то важное. Попроси его секунду послушать.",
+          "answer": "Wait, just listen to me for a second."
+        },
+        {
+          "en": "A coworker asks what music helps you focus when you code. Answer.",
+          "ru": "Коллега спрашивает, какая музыка помогает тебе сосредоточиться за кодом. Ответь.",
+          "answer": "I usually listen to lo-fi when I code. No words, just beats."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I listen ___ music when I run.",
+          "answer": "I listen to music when I run.",
+          "ru": "Когда бегаю, слушаю музыку."
+        },
+        {
+          "text": "Are you even ___ me?",
+          "answer": "Are you even listening to me?",
+          "ru": "Ты вообще меня слушаешь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you learn new things. Mention podcasts about Android and tech talks.",
+          "ru": "На собеседовании спрашивают, как ты узнаёшь новое. Упомяни подкасты про Android и доклады.",
+          "model": "I listen to a couple of Android podcasts, and I watch tech talks on weekends."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what's usually playing in your headphones and when.",
+        "ru": "Скажи, что обычно играет у тебя в наушниках и когда."
+      },
+      "examples": [
+        {
+          "en": "I listen to audiobooks on long trips.",
+          "ru": "В долгих поездках я слушаю аудиокниги."
+        },
+        {
+          "en": "Listen to this — the build passed on the first try!",
+          "ru": "Слушай — сборка прошла с первого раза!"
+        },
+        {
+          "en": "She never listens to advice.",
+          "ru": "Она никогда не слушает советов."
+        }
+      ],
+      "mistake": {
+        "wrong": "I listen music every day.",
+        "right": "I listen to music every day.",
+        "note": {
+          "en": "Listen needs to before what you hear: listen to music, listen to me. With no object, there's no to: Listen! I'm listening.",
+          "ru": "После listen перед тем, что слушают, нужен to: listen to music, listen to me. Без дополнения to не нужен: Listen! I'm listening."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.explain-to-me",
+      "kind": "mistake",
+      "form": "explain … to me",
+      "variants": ["explained … to me", "explain … to you"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You don't understand a part of a teammate's code. Ask them to go through it with you.",
+          "ru": "Ты не понимаешь кусок кода коллеги. Попроси его разобрать этот кусок вместе с тобой.",
+          "answer": "Could you explain this part to me? I'm a bit lost."
+        },
+        {
+          "en": "A friend uses a rule in a card game that you've never heard of. Ask about it.",
+          "ru": "Друг применяет в карточной игре правило, о котором ты не слышал. Спроси о нём.",
+          "answer": "Wait, can you explain that rule to me again?"
+        },
+        {
+          "en": "Your grandfather asks how video calls work. Offer to show him slowly, step by step.",
+          "ru": "Дедушка спрашивает, как работают видеозвонки. Предложи спокойно всё показать по шагам.",
+          "answer": "Sure, I'll explain it to you step by step."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can you explain it ___? I didn't get it.",
+          "answer": "Can you explain it to me? I didn't get it.",
+          "ru": "Можешь мне объяснить? Я не понял."
+        },
+        {
+          "text": "Could you ___ how the payment flow works?",
+          "answer": "Could you explain to me how the payment flow works?",
+          "ru": "Можешь объяснить мне, как устроена оплата?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On your first day at a new job, your lead shows you the project structure very fast. Ask them to go over the modules again, slowly.",
+          "ru": "В первый день на новой работе тимлид очень быстро показывает структуру проекта. Попроси ещё раз медленно пройтись по модулям.",
+          "model": "Sorry, that was a lot. Could you explain the modules to me again, a bit slower?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you never fully understood: taxes, crypto or a sport. Ask someone to help you with it.",
+        "ru": "Вспомни то, в чём ты так и не разобрался: налоги, крипта или какой-то спорт. Попроси кого-нибудь помочь разобраться."
+      },
+      "examples": [
+        {
+          "en": "Can you explain this error to me?",
+          "ru": "Можешь объяснить мне эту ошибку?"
+        },
+        {
+          "en": "Nobody explained the rules to me.",
+          "ru": "Мне никто не объяснил правила."
+        }
+      ],
+      "mistake": {
+        "wrong": "Can you explain me this error?",
+        "right": "Can you explain this error to me?",
+        "note": {
+          "en": "Explain can't take a person right after it. Say explain something to me, or explain to me how … . Explain me is one of the most common mistakes.",
+          "ru": "После explain нельзя сразу ставить человека. Говорят explain something to me или explain to me how … . Explain me — одна из самых частых ошибок."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.arrive-at",
+      "kind": "mistake",
+      "form": "arrive at …",
+      "variants": ["arrive in …", "arrived at …", "arrived in …", "arrives at …", "arrives in …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend is meeting you. Tell them what time your train gets to the station.",
+          "ru": "Друг тебя встречает. Скажи, во сколько твой поезд приходит на вокзал.",
+          "answer": "My train arrives at the station at six fifteen."
+        },
+        {
+          "en": "A coworker asks when you got to Berlin for the conference. You came on Tuesday night.",
+          "ru": "Коллега спрашивает, когда ты приехал в Берлин на конференцию. Ты прилетел во вторник вечером.",
+          "answer": "I arrived in Berlin on Tuesday night."
+        },
+        {
+          "en": "The recruiter asks if you found the office okay. You came ten minutes early.",
+          "ru": "Рекрутер спрашивает, легко ли ты нашёл офис. Ты пришёл на десять минут раньше.",
+          "answer": "Yes, thanks. I arrived at the office ten minutes early."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We arrived ___ Rome late at night.",
+          "answer": "We arrived in Rome late at night.",
+          "ru": "Мы приехали в Рим поздно ночью."
+        },
+        {
+          "text": "Please ___ the airport two hours before the flight.",
+          "answer": "Please arrive at the airport two hours before the flight.",
+          "ru": "Пожалуйста, приезжайте в аэропорт за два часа до вылета."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks about your trip to the seaside. Tell when you got to the hotel and what you did first.",
+          "ru": "Друг спрашивает про твою поездку на море. Расскажи, когда вы добрались до отеля и что сделали первым делом.",
+          "model": "We arrived at the hotel at noon and went straight to the beach."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about your last trip: where you went and when you got there.",
+        "ru": "Расскажи о последней поездке: куда ты ездил и когда добрался."
+      },
+      "examples": [
+        {
+          "en": "We arrived at the office just before the meeting.",
+          "ru": "Мы добрались до офиса прямо перед встречей."
+        },
+        {
+          "en": "She arrived in New York with one small bag.",
+          "ru": "Она приехала в Нью-Йорк с одной маленькой сумкой."
+        }
+      ],
+      "mistake": {
+        "wrong": "We arrived to Rome at night.",
+        "right": "We arrived in Rome at night.",
+        "note": {
+          "en": "There's no arrive to. Say arrive in for cities and countries (arrive in Rome) and arrive at for buildings and places (arrive at the airport, at the office). Home takes nothing: arrive home.",
+          "ru": "Arrive to не бывает. Arrive in — про города и страны (arrive in Rome), arrive at — про здания и места (arrive at the airport, at the office). С home предлога нет: arrive home."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.on-the-weekend",
+      "kind": "mistake",
+      "form": "on the weekend",
+      "variants": ["on weekends"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker asks when you go hiking. You only have time for it on Saturdays and Sundays.",
+          "ru": "Коллега спрашивает, когда ты ходишь в походы. Время на это есть только в субботу и воскресенье.",
+          "answer": "Only on weekends. During the week I'm too busy."
+        },
+        {
+          "en": "A friend asks if you'll work on your side project this week. You plan to do it on Saturday or Sunday.",
+          "ru": "Друг спрашивает, займёшься ли ты на этой неделе своим пет-проектом. Ты собираешься сделать это в субботу или воскресенье.",
+          "answer": "Not during the week. Maybe on the weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "What are you doing on ___ weekend?",
+          "answer": "What are you doing on the weekend?",
+          "ru": "Что делаешь на выходных?"
+        },
+        {
+          "text": "I don't check work email ___.",
+          "answer": "I don't check work email on weekends.",
+          "ru": "По выходным я не проверяю рабочую почту."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you're OK with on-call duty now and then. Say Saturdays or Sundays are fine sometimes, but not every week.",
+          "ru": "На собеседовании спрашивают, готов ли ты иногда дежурить. Скажи, что иногда в выходные можно, но не каждую неделю.",
+          "model": "Sometimes on the weekend is fine, but not every week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you did last Saturday or Sunday.",
+        "ru": "Скажи, что ты делал в прошлые выходные."
+      },
+      "examples": [
+        {
+          "en": "We're going to the lake on the weekend.",
+          "ru": "На выходных мы едем на озеро."
+        },
+        {
+          "en": "The office is closed on weekends.",
+          "ru": "По выходным офис закрыт."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'll do it in the weekend.",
+        "right": "I'll do it on the weekend.",
+        "note": {
+          "en": "Americans say on the weekend or on weekends, the same way as on Monday. In the weekend is wrong; at the weekend is British.",
+          "ru": "Американцы говорят on the weekend или on weekends — так же, как on Monday. In the weekend — ошибка, at the weekend — британский вариант."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.good-at",
+      "kind": "mistake",
+      "form": "good at …",
+      "variants": ["better at …", "great at …", "bad at …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks why everyone brings their broken laptops to you. Say computers are your strength.",
+          "ru": "Друг спрашивает, почему все несут тебе сломанные ноутбуки. Скажи, что компьютеры — твоя сильная сторона.",
+          "answer": "I guess I'm good at fixing computers."
+        },
+        {
+          "en": "An interviewer asks about your strengths. Say you find bugs quickly.",
+          "ru": "Интервьюер спрашивает о твоих сильных сторонах. Скажи, что ты быстро находишь баги.",
+          "answer": "I'm good at finding bugs. I'm very patient with debugging."
+        },
+        {
+          "en": "Someone invites you to play chess. Warn them you're not a strong player.",
+          "ru": "Тебя зовут сыграть в шахматы. Предупреди, что играешь слабо.",
+          "answer": "Sure, but I'm not very good at chess."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She's really good ___ explaining complex things.",
+          "answer": "She's really good at explaining complex things.",
+          "ru": "Она очень хорошо объясняет сложные вещи."
+        },
+        {
+          "text": "I'm not ___ drawing, but I can make a simple mockup.",
+          "answer": "I'm not good at drawing, but I can make a simple mockup.",
+          "ru": "Рисую я неважно, но простой макет сделать могу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask: “What's your biggest weakness?” Say design isn't your strength, but you're improving.",
+          "ru": "На собеседовании спрашивают: «Какая ваша главная слабость?» Скажи, что дизайн — не твоя сильная сторона, но ты над этим работаешь.",
+          "model": "I'm not very good at UI design, but I'm getting better at it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one thing you do well and one thing you don't.",
+        "ru": "Назови одно, что у тебя получается хорошо, и одно — плохо."
+      },
+      "examples": [
+        {
+          "en": "He's good at languages.",
+          "ru": "У него способности к языкам."
+        },
+        {
+          "en": "I'm getting better at public speaking.",
+          "ru": "Выступать на публике у меня получается всё лучше."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm good in math.",
+        "right": "I'm good at math.",
+        "note": {
+          "en": "Good at, bad at, better at: always at before the skill. For actions, use -ing: good at fixing things.",
+          "ru": "Good at, bad at, better at — перед умением всегда at. Действие — с -ing: good at fixing things."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.interested-in",
+      "kind": "mistake",
+      "form": "interested in …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter describes a job at a fintech startup. Say you'd like to hear more because the field attracts you.",
+          "ru": "Рекрутер описывает вакансию в финтех-стартапе. Скажи, что хочешь узнать больше: тебя привлекает эта сфера.",
+          "answer": "That sounds great. I'm really interested in fintech."
+        },
+        {
+          "en": "A friend asks why you watch so many documentaries about space.",
+          "ru": "Друг спрашивает, почему ты смотришь столько документалок про космос.",
+          "answer": "I've always been interested in space."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm interested ___ the senior position.",
+          "answer": "I'm interested in the senior position.",
+          "ru": "Меня интересует позиция сеньора."
+        },
+        {
+          "text": "Are you ___ joining our book club?",
+          "answer": "Are you interested in joining our book club?",
+          "ru": "Хочешь вступить в наш книжный клуб?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask why you applied to a company that makes apps for doctors. Explain.",
+          "ru": "На собеседовании спрашивают, почему ты откликнулся в компанию, которая делает приложения для врачей. Объясни.",
+          "model": "I'm interested in health tech. I like the idea that my code can help people."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a topic you could read about for hours.",
+        "ru": "Назови тему, про которую мог бы читать часами."
+      },
+      "examples": [
+        {
+          "en": "I'm not interested in politics.",
+          "ru": "Политика меня не интересует."
+        },
+        {
+          "en": "We're interested in your experience with Compose.",
+          "ru": "Нам интересен ваш опыт с Compose."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm very interested about this position.",
+        "right": "I'm very interested in this position.",
+        "note": {
+          "en": "Interested always takes in: interested in fintech, interested in joining. Keep the -ed too: I'm interested means you want to know more; I'm interesting means people find you interesting.",
+          "ru": "После interested всегда in: interested in fintech, interested in joining. И не путай окончание: I'm interested — «мне интересно», I'm interesting — «я интересный»."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.married-to",
+      "kind": "mistake",
+      "form": "married to …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "At a party, someone asks how you know Dan. He's the husband of your best friend.",
+          "ru": "На вечеринке тебя спрашивают, откуда ты знаешь Дэна. Он муж твоей лучшей подруги.",
+          "answer": "He's married to my best friend."
+        },
+        {
+          "en": "A friend asks who the actor from the movie is with in real life. You know: his wife is a famous singer.",
+          "ru": "Друг спрашивает, с кем в жизни актёр из фильма. Ты знаешь: его жена — известная певица.",
+          "answer": "He's married to a famous singer."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My brother is married ___ a doctor.",
+          "answer": "My brother is married to a doctor.",
+          "ru": "Мой брат женат на враче."
+        },
+        {
+          "text": "She's been ___ Tom for ten years.",
+          "answer": "She's been married to Tom for ten years.",
+          "ru": "Она замужем за Томом уже десять лет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a dinner, a guest asks how you know the hosts. The wife, Lisa, is your old classmate, and her husband is Mark.",
+          "ru": "На ужине гость спрашивает, откуда ты знаешь хозяев. Хозяйка, Лиза, — твоя одноклассница, а её муж — Марк.",
+          "model": "Lisa and I went to school together, and now she's married to Mark."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a couple you know well: how long they've been together and how they met.",
+        "ru": "Расскажи о знакомой паре: сколько они вместе и как познакомились."
+      },
+      "examples": [
+        {
+          "en": "She's married to a pilot, so he's away a lot.",
+          "ru": "Она замужем за пилотом, так что муж часто в отъезде."
+        },
+        {
+          "en": "Who is he married to?",
+          "ru": "На ком он женат?"
+        }
+      ],
+      "mistake": {
+        "wrong": "He's married with my sister.",
+        "right": "He's married to my sister.",
+        "note": {
+          "en": "Russian says женат на or замужем за, English says married to: he's married to my sister. Married with means you also have something: married with two kids.",
+          "ru": "По-русски «женат на», «замужем за», по-английски — married to: he's married to my sister. Married with значит «женат, и ещё есть …»: married with two kids — женат, двое детей."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.discuss",
+      "kind": "mistake",
+      "form": "discuss …",
+      "variants": ["discussed …", "discussing …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You want to talk with your manager about the plan for the next release. Ask for a short call.",
+          "ru": "Ты хочешь поговорить с менеджером о плане следующего релиза. Попроси короткий созвон.",
+          "answer": "Do you have ten minutes? I'd like to discuss the release plan."
+        },
+        {
+          "en": "A friend asks what the long meeting at your job was about today. The topic was the new design.",
+          "ru": "Друг спрашивает, о чём было сегодня долгое совещание у тебя на работе. Темой был новый дизайн.",
+          "answer": "We discussed the new design for two hours."
+        },
+        {
+          "en": "A recruiter asks when you can go over the offer details. Suggest tomorrow morning.",
+          "ru": "Рекрутер спрашивает, когда можно пройтись по деталям оффера. Предложи завтра утром.",
+          "answer": "Can we discuss the details tomorrow morning?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's ___ this after lunch.",
+          "answer": "Let's discuss this after lunch.",
+          "ru": "Давай обсудим это после обеда."
+        },
+        {
+          "text": "I'd like to ___ the timeline with the team.",
+          "answer": "I'd like to discuss the timeline with the team.",
+          "ru": "Хочу обсудить сроки с командой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, they ask if you have questions. You want to talk about working remotely.",
+          "ru": "В конце собеседования спрашивают, есть ли у тебя вопросы. Ты хочешь поговорить об удалённой работе.",
+          "model": "Yes. Could we discuss the remote work options?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you need to talk over with someone soon, and say with whom.",
+        "ru": "Назови, что тебе скоро нужно с кем-то обговорить, и скажи с кем."
+      },
+      "examples": [
+        {
+          "en": "We discussed it yesterday, but nobody made a decision.",
+          "ru": "Мы вчера это обсуждали, но никто ничего не решил."
+        },
+        {
+          "en": "They're discussing the new architecture right now.",
+          "ru": "Они как раз обсуждают новую архитектуру."
+        }
+      ],
+      "mistake": {
+        "wrong": "Let's discuss about the plan.",
+        "right": "Let's discuss the plan.",
+        "note": {
+          "en": "Discuss takes the topic right after it, with no about: discuss the plan, discuss your salary. Talk about is correct, though: let's talk about the plan.",
+          "ru": "После discuss тема идёт сразу, без about: discuss the plan, discuss your salary. А talk about — правильно: let's talk about the plan."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.call-me",
+      "kind": "mistake",
+      "form": "call me",
+      "variants": ["called me", "call you", "called you"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're leaving a voice message for a plumber. Ask him to phone you back today.",
+          "ru": "Ты оставляешь голосовое сообщение сантехнику. Попроси перезвонить сегодня.",
+          "answer": "Please call me back today. Thanks."
+        },
+        {
+          "en": "A friend asks how to reach you while you're traveling. Say they can phone you any time.",
+          "ru": "Друг спрашивает, как с тобой связаться в поездке. Скажи, что можно звонить в любое время.",
+          "answer": "Just call me any time. I'll have my phone."
+        },
+        {
+          "en": "Your mom asks if your boss contacted you on Sunday. He did, by phone.",
+          "ru": "Мама спрашивает, связывался ли с тобой начальник в воскресенье. Да, звонил.",
+          "answer": "Yeah, he called me on Sunday morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Call ___ when you land.",
+          "answer": "Call me when you land.",
+          "ru": "Позвони мне, когда приземлишься."
+        },
+        {
+          "text": "The recruiter ___ yesterday about the job.",
+          "answer": "The recruiter called me yesterday about the job.",
+          "ru": "Вчера мне звонил рекрутер насчёт вакансии."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks how they can reach you to talk about the offer. Say they can phone you after five.",
+          "ru": "Рекрутер спрашивает, как с тобой связаться, чтобы поговорить об оффере. Скажи, что можно позвонить после пяти.",
+          "model": "You can call me after five. Any day this week works."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say who phoned you last and what it was about.",
+        "ru": "Скажи, кто тебе звонил последним и по какому поводу."
+      },
+      "examples": [
+        {
+          "en": "I'll call you tonight.",
+          "ru": "Я тебе вечером позвоню."
+        },
+        {
+          "en": "Call me if the build fails again.",
+          "ru": "Позвони мне, если сборка опять упадёт."
+        }
+      ],
+      "mistake": {
+        "wrong": "Call to me later.",
+        "right": "Call me later.",
+        "note": {
+          "en": "Call takes the person directly, without to: call me, call your mom, call the bank. The Russian звонить кому makes people add to.",
+          "ru": "После call человек идёт сразу, без to: call me, call your mom, call the bank. Русское «звонить кому» подталкивает добавить to."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.wait-for",
+      "kind": "mistake",
+      "form": "wait for …",
+      "variants": ["waiting for …", "waited for …", "waits for …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend is still getting ready, and you're at the door. Say you'll stay downstairs until they come.",
+          "ru": "Друг ещё собирается, а ты уже у двери. Скажи, что подождёшь его внизу.",
+          "answer": "No rush. I'll wait for you downstairs."
+        },
+        {
+          "en": "Your manager asks why the feature isn't merged yet. You need the designer's answer first.",
+          "ru": "Менеджер спрашивает, почему фича ещё не смержена. Тебе сначала нужен ответ дизайнера.",
+          "answer": "I'm waiting for the designer's answer."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're waiting ___ the bus.",
+          "answer": "We're waiting for the bus.",
+          "ru": "Мы ждём автобус."
+        },
+        {
+          "text": "Don't ___ me. Start without me.",
+          "answer": "Don't wait for me. Start without me.",
+          "ru": "Не ждите меня, начинайте без меня."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, the team wants to start the demo, but Alex hasn't joined yet. Suggest giving him two more minutes.",
+          "ru": "На созвоне команда хочет начинать демо, но Алекс ещё не подключился. Предложи дать ему ещё пару минут.",
+          "model": "Let's wait for Alex for two more minutes, and then we'll start."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something you're expecting right now: a package, an answer or a vacation.",
+        "ru": "Расскажи, чего ты сейчас ждёшь: посылку, ответ или отпуск."
+      },
+      "examples": [
+        {
+          "en": "I've been waiting for this update for months.",
+          "ru": "Я ждал это обновление несколько месяцев."
+        },
+        {
+          "en": "Wait for me at the entrance.",
+          "ru": "Подожди меня у входа."
+        },
+        {
+          "en": "What are you waiting for? Just ask her.",
+          "ru": "Чего ты ждёшь? Просто спроси её."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm waiting the bus.",
+        "right": "I'm waiting for the bus.",
+        "note": {
+          "en": "Wait needs for before the person or thing: wait for me, wait for the bus, wait for an answer. With no object, there's no for: Please wait.",
+          "ru": "Перед тем, кого или что ждут, нужен for: wait for me, wait for the bus, wait for an answer. Без дополнения for не нужен: Please wait."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.pay-for",
+      "kind": "mistake",
+      "form": "pay for …",
+      "variants": ["paid for …", "paying for …", "pays for …", "paid … for …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You and a friend have just finished dinner. Offer to cover the meal this time.",
+          "ru": "Вы с другом доели ужин. Предложи в этот раз заплатить.",
+          "answer": "Let me pay for dinner this time."
+        },
+        {
+          "en": "A coworker asks if the company covers your English classes. It does.",
+          "ru": "Коллега спрашивает, оплачивает ли компания твои уроки английского. Оплачивает.",
+          "answer": "Yes, the company pays for my English classes."
+        },
+        {
+          "en": "A friend asks how much your new headphones cost. You spent a hundred dollars.",
+          "ru": "Друг спрашивает, сколько стоили твои новые наушники. Ты отдал сто долларов.",
+          "answer": "I paid a hundred dollars for them."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Who's going to pay ___ lunch?",
+          "answer": "Who's going to pay for lunch?",
+          "ru": "Кто платит за обед?"
+        },
+        {
+          "text": "I already ___ the tickets.",
+          "answer": "I already paid for the tickets.",
+          "ru": "Я уже заплатил за билеты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you ask about benefits. You want to know if the company covers conferences and courses.",
+          "ru": "На собеседовании ты спрашиваешь про бонусы. Хочешь узнать, оплачивает ли компания конференции и курсы.",
+          "model": "Does the company pay for conferences or courses?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what takes most of your money every month.",
+        "ru": "Скажи, на что у тебя уходит больше всего денег каждый месяц."
+      },
+      "examples": [
+        {
+          "en": "I'll pay for the coffee, and you get the snacks.",
+          "ru": "Я плачу за кофе, а ты — за перекус."
+        },
+        {
+          "en": "We pay for the cloud servers every month.",
+          "ru": "Мы каждый месяц платим за облачные серверы."
+        }
+      ],
+      "mistake": {
+        "wrong": "Let me pay the dinner.",
+        "right": "Let me pay for dinner.",
+        "note": {
+          "en": "You pay for the thing you buy: pay for dinner, pay for the tickets. Without for, you pay the person or the bill: pay the waiter, pay the rent.",
+          "ru": "За то, что покупаешь, платят с for: pay for dinner, pay for the tickets. Без for — кому платишь или какой счёт: pay the waiter, pay the rent."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.in-the-morning",
+      "kind": "mistake",
+      "form": "in the morning",
+      "variants": ["in the evening", "in the afternoon"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks when you usually go for a run. You do it before work, around seven.",
+          "ru": "Друг спрашивает, когда ты обычно бегаешь. Ты бегаешь до работы, около семи.",
+          "answer": "I run in the morning, before work."
+        },
+        {
+          "en": "A coworker asks when you'll send the report. You'll do it first thing tomorrow.",
+          "ru": "Коллега спрашивает, когда ты пришлёшь отчёт. Ты сделаешь это завтра первым делом.",
+          "answer": "I'll send it in the morning."
+        },
+        {
+          "en": "Someone asks when you feel most productive. It's after lunch.",
+          "ru": "Тебя спрашивают, когда ты работаешь продуктивнее всего. После обеда.",
+          "answer": "I work best in the afternoon."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I usually code better in ___ morning.",
+          "answer": "I usually code better in the morning.",
+          "ru": "По утрам код у меня обычно пишется лучше."
+        },
+        {
+          "text": "Let's meet at eight ___.",
+          "answer": "Let's meet at eight in the evening.",
+          "ru": "Давай встретимся в восемь вечера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview with a team in another time zone, they ask when you're usually online. Say you start at eight and finish at four.",
+          "ru": "На собеседовании с командой из другого часового пояса спрашивают, когда ты обычно онлайн. Скажи, что начинаешь в восемь и заканчиваешь в четыре.",
+          "model": "I'm usually online from eight in the morning to four in the afternoon."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your usual day: what you do early, after lunch and late.",
+        "ru": "Опиши свой обычный день: что делаешь рано, после обеда и поздно вечером."
+      },
+      "examples": [
+        {
+          "en": "I check my messages in the morning and at night.",
+          "ru": "Сообщения я проверяю утром и перед сном."
+        },
+        {
+          "en": "The servers restart at three in the morning.",
+          "ru": "Серверы перезапускаются в три часа ночи."
+        }
+      ],
+      "mistake": {
+        "wrong": "I usually run at the morning.",
+        "right": "I usually run in the morning.",
+        "note": {
+          "en": "Parts of the day take in the: in the morning, in the afternoon, in the evening. Night is different: at night. With a day of the week, use on: on Monday morning.",
+          "ru": "Части суток — с in the: in the morning, in the afternoon, in the evening. Но ночь — at night. С днём недели — on: on Monday morning."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.play-the-guitar",
+      "kind": "mistake",
+      "form": "play the guitar",
+      "variants": ["play guitar", "plays the guitar", "played the guitar", "play the piano"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "At a party, someone sees a guitar in your room and asks if it's yours. Say yes, you've played for years.",
+          "ru": "В гостях кто-то замечает в твоей комнате гитару и спрашивает, твоя ли она. Скажи, что да, ты играешь много лет.",
+          "answer": "Yeah, it's mine. I've played the guitar for years."
+        },
+        {
+          "en": "A coworker asks about your hobbies. Say you play an instrument with strings in a small band with friends.",
+          "ru": "Коллега спрашивает о твоих хобби. Скажи, что играешь на струнном инструменте в маленькой группе с друзьями.",
+          "answer": "I play the guitar in a small band with some friends."
+        },
+        {
+          "en": "Your friend's daughter is learning the piano. Ask your friend how long she's been doing it.",
+          "ru": "Дочь друга учится играть на пианино. Спроси друга, давно ли она занимается.",
+          "answer": "How long has she been learning to play the piano?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My son wants to learn to play ___ guitar.",
+          "answer": "My son wants to learn to play the guitar.",
+          "ru": "Сын хочет научиться играть на гитаре."
+        },
+        {
+          "text": "She ___ in a jazz band.",
+          "answer": "She plays the guitar in a jazz band.",
+          "ru": "Она играет на гитаре в джазовой группе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what you do to relax after work. Mention music.",
+          "ru": "На собеседовании спрашивают, как ты отдыхаешь после работы. Упомяни музыку.",
+          "model": "I play the guitar. It's a great way to switch off after a day of coding."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say if you play any instrument or would like to learn one.",
+        "ru": "Скажи, играешь ли ты на каком-нибудь инструменте или хотел бы научиться."
+      },
+      "examples": [
+        {
+          "en": "I played the guitar a lot in college.",
+          "ru": "В универе я много играл на гитаре."
+        },
+        {
+          "en": "Can you play the piano?",
+          "ru": "Ты умеешь играть на пианино?"
+        }
+      ],
+      "mistake": {
+        "wrong": "I play on the guitar.",
+        "right": "I play the guitar.",
+        "note": {
+          "en": "Russian says играть на гитаре, but English has no on: play the guitar, play the piano. Americans often drop the too: I play guitar. Games and sports have no preposition either: play soccer.",
+          "ru": "По-русски «играть на гитаре», а в английском on нет: play the guitar, play the piano. Американцы часто опускают и the: I play guitar. С играми и спортом тоже без предлога: play soccer."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.go-home",
+      "kind": "mistake",
+      "form": "go home",
+      "variants": ["went home", "going home", "goes home"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "It's late at a party, and you're tired. Tell your friends you're leaving.",
+          "ru": "На вечеринке уже поздно, ты устал. Скажи друзьям, что уходишь.",
+          "answer": "I'm so tired. I think I'll go home."
+        },
+        {
+          "en": "Your coworker looks sick at the office. Tell them to leave and rest.",
+          "ru": "Коллега в офисе выглядит больным. Скажи ему уйти и отдохнуть.",
+          "answer": "You look terrible. Go home and get some rest."
+        },
+        {
+          "en": "A friend asks what you did after the concert last night. Nothing special — you just left.",
+          "ru": "Друг спрашивает, что вы делали вчера после концерта. Ничего особенного — просто разошлись.",
+          "answer": "Nothing special. We just went home."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's late. Let's go ___.",
+          "answer": "It's late. Let's go home.",
+          "ru": "Уже поздно. Пошли домой."
+        },
+        {
+          "text": "What time did you ___ yesterday?",
+          "answer": "What time did you go home yesterday?",
+          "ru": "Во сколько ты вчера ушёл домой?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks if you can stay late to finish the release. You can't today: you promised to pick up your kid.",
+          "ru": "Менеджер просит задержаться и доделать релиз. Сегодня не можешь — обещал забрать ребёнка.",
+          "model": "Sorry, I have to go home at six today. I can finish it first thing tomorrow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what time you usually leave work and how you get back.",
+        "ru": "Скажи, во сколько ты обычно уходишь с работы и как добираешься обратно."
+      },
+      "examples": [
+        {
+          "en": "I'm going home. See you tomorrow!",
+          "ru": "Я домой. До завтра!"
+        },
+        {
+          "en": "She went home early because of a headache.",
+          "ru": "Она ушла домой пораньше из-за головной боли."
+        }
+      ],
+      "mistake": {
+        "wrong": "Let's go to home.",
+        "right": "Let's go home.",
+        "note": {
+          "en": "After verbs of movement, home needs no to: go home, come home, get home. For where you are, say at home: I'm at home.",
+          "ru": "После глаголов движения home идёт без to: go home, come home, get home. А «где» — at home: I'm at home."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.at-work",
+      "kind": "mistake",
+      "form": "at work",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend calls on a Tuesday afternoon and asks if you can meet. You're at your job until six.",
+          "ru": "Друг звонит во вторник днём и предлагает встретиться. Ты на работе до шести.",
+          "answer": "I can't right now. I'm at work until six."
+        },
+        {
+          "en": "Your partner asks why you didn't answer their messages all day. You had two releases.",
+          "ru": "Партнёр спрашивает, почему ты весь день не отвечал на сообщения. У тебя было два релиза.",
+          "answer": "Sorry, it was a crazy day at work. Two releases."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm still ___. I'll call you later.",
+          "answer": "I'm still at work. I'll call you later.",
+          "ru": "Я ещё на работе. Перезвоню позже."
+        },
+        {
+          "text": "How was your day at ___?",
+          "answer": "How was your day at work?",
+          "ru": "Как прошёл день на работе?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you deal with stress. Say you try not to think about your job after you leave the office.",
+          "ru": "На собеседовании спрашивают, как ты справляешься со стрессом. Скажи, что стараешься не думать о работе, когда уходишь из офиса.",
+          "model": "I try to leave work problems at work. In the evening, I go to the gym or for a walk."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something funny or annoying that happened during your workday this week.",
+        "ru": "Расскажи, что смешное или раздражающее случилось у тебя на работе на этой неделе."
+      },
+      "examples": [
+        {
+          "en": "I'm at work. Can I call you back?",
+          "ru": "Я на работе. Могу перезвонить?"
+        },
+        {
+          "en": "We don't talk about politics at work.",
+          "ru": "На работе мы не говорим о политике."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm on work right now.",
+        "right": "I'm at work right now.",
+        "note": {
+          "en": "The Russian на работе is at work in English, not on work: I'm at work. The same with at home, at school and at the office.",
+          "ru": "«На работе» по-английски — at work, а не on work: I'm at work. Так же at home, at school, at the office."
+        }
+      },
+      "errorKind": "preposition"
+    },
+    {
+      "id": "mistakes-prepositions.on-monday",
+      "kind": "mistake",
+      "form": "on Monday",
+      "variants": ["on Tuesday", "on Wednesday", "on Thursday", "on Friday", "on Saturday", "on Sunday", "on Mondays", "on Fridays"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker asks when the demo is. It's on the first working day of next week, at ten.",
+          "ru": "Коллега спрашивает, когда демо. В первый рабочий день следующей недели, в десять.",
+          "answer": "It's on Monday at ten."
+        },
+        {
+          "en": "A friend invites you to a movie on Thursday. You're busy that day, but free the day after.",
+          "ru": "Друг зовёт в кино в четверг. Ты в этот день занят, но на следующий свободен.",
+          "answer": "I can't on Thursday, but I'm free on Friday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The office is closed ___ Sunday.",
+          "answer": "The office is closed on Sunday.",
+          "ru": "В воскресенье офис закрыт."
+        },
+        {
+          "text": "We have a team lunch ___.",
+          "answer": "We have a team lunch on Fridays.",
+          "ru": "По пятницам у нас командный обед."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks when you're available for the technical interview. Offer the beginning of the week.",
+          "ru": "Рекрутер спрашивает, когда тебе удобно техническое собеседование. Предложи начало недели.",
+          "model": "How about on Monday or Tuesday afternoon?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you usually do on your favorite day of the week.",
+        "ru": "Скажи, что ты обычно делаешь в свой любимый день недели."
+      },
+      "examples": [
+        {
+          "en": "See you on Monday!",
+          "ru": "Увидимся в понедельник!"
+        },
+        {
+          "en": "On Wednesdays, I work from the office.",
+          "ru": "По средам я работаю из офиса."
+        }
+      ],
+      "mistake": {
+        "wrong": "The demo is in Monday.",
+        "right": "The demo is on Monday.",
+        "note": {
+          "en": "Days and dates take on: on Monday, on Fridays, on May 5th. In is for months and years: in May, in 2025. At is for clock time: at ten.",
+          "ru": "Дни недели и даты — с on: on Monday, on Fridays, on May 5th. In — с месяцами и годами: in May, in 2025. At — с часами: at ten."
+        }
+      },
+      "errorKind": "preposition"
+    }
+  ]
+}

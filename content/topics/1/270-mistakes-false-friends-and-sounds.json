@@ -1,0 +1,1053 @@
+{
+  "id": "mistakes-false-friends-and-sounds",
+  "stage": 1,
+  "order": 270,
+  "title": {
+    "en": "Common mistakes: false friends and sounds",
+    "ru": "Типичные ошибки: ложные друзья и звуки"
+  },
+  "benefit": {
+    "en": "Avoid words that look Russian but mean something else, and fix the sounds and stresses that give away a Russian accent.",
+    "ru": "Не попадаться на слова, похожие на русские, и поправить звуки и ударения, которые выдают русский акцент."
+  },
+  "items": [
+    {
+      "id": "mistakes-false-friends-and-sounds.careful",
+      "kind": "mistake",
+      "form": "careful",
+      "variants": ["neat"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks what your new teammate is like. She double-checks everything and rarely makes mistakes.",
+          "ru": "Друг спрашивает, какая твоя новая коллега. Она всё перепроверяет и почти не ошибается.",
+          "answer": "She's very careful. She checks everything twice."
+        },
+        {
+          "en": "Your roommate is carrying your laptop to the car. Ask him to handle it gently.",
+          "ru": "Сосед несёт твой ноутбук к машине. Попроси обращаться с ним бережно.",
+          "answer": "Be careful with it, please. It's my work laptop."
+        },
+        {
+          "en": "Someone asks about your desk at the office. Everything on it is always in perfect order.",
+          "ru": "Тебя спрашивают о твоём рабочем столе в офисе. На нём всегда идеальный порядок.",
+          "answer": "My desk is always neat. I can't work in a mess."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He's a ___ driver. He never goes over the speed limit.",
+          "answer": "He's a careful driver. He never goes over the speed limit.",
+          "ru": "Он аккуратный водитель, никогда не превышает скорость."
+        },
+        {
+          "text": "Please be ___ with the database. It's production.",
+          "answer": "Please be careful with the database. It's production.",
+          "ru": "Пожалуйста, аккуратнее с базой — это прод."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you handle risky changes, like database migrations. Describe your approach in one or two sentences.",
+          "ru": "На собеседовании спрашивают, как вы работаете с рискованными изменениями, например миграциями базы. Опиши подход в одной-двух фразах.",
+          "model": "I'm very careful with migrations. I test them on a copy of the data first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe someone you know who pays a lot of attention to details.",
+        "ru": "Опиши знакомого, у которого всё по полочкам и который внимателен к мелочам."
+      },
+      "examples": [
+        {
+          "en": "She's careful with money.",
+          "ru": "Она аккуратно обращается с деньгами."
+        },
+        {
+          "en": "The numbers in the report are accurate.",
+          "ru": "Цифры в отчёте точные."
+        },
+        {
+          "en": "Keep your code neat and simple.",
+          "ru": "Пиши код аккуратно и просто."
+        }
+      ],
+      "mistake": {
+        "wrong": "He's an accurate driver.",
+        "right": "He's a careful driver.",
+        "note": {
+          "en": "Accurate means correct, exact: accurate data, an accurate answer. For a person who pays attention and avoids mistakes, say careful. For someone tidy, say neat.",
+          "ru": "Accurate — «точный»: accurate data, an accurate answer. «Аккуратный» в смысле «внимательный, осторожный» — careful, а «опрятный, любящий порядок» — neat."
+        }
+      },
+      "errorKind": "other"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.the-store",
+      "kind": "mistake",
+      "form": "the store",
+      "variants": ["a store", "the grocery store"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your partner asks where you're going. You need to buy milk and bread.",
+          "ru": "Партнёр спрашивает, куда ты идёшь. Тебе нужно купить молоко и хлеб.",
+          "answer": "Just to the store. We need milk and bread."
+        },
+        {
+          "en": "A friend asks where you bought your jacket. It was a small clothing place downtown.",
+          "ru": "Друг спрашивает, где ты купил куртку. В маленьком магазине одежды в центре.",
+          "answer": "I got it at a store downtown. It wasn't expensive."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can you stop by ___ on your way home?",
+          "answer": "Can you stop by the store on your way home?",
+          "ru": "Можешь заскочить в магазин по дороге домой?"
+        },
+        {
+          "text": "The ___ closes at ten.",
+          "answer": "The store closes at ten.",
+          "ru": "Магазин закрывается в десять."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your neighbor says she's going shopping and asks if you need anything. Ask her to get you some eggs.",
+          "ru": "Соседка говорит, что идёт за покупками, и спрашивает, не нужно ли тебе чего. Попроси купить тебе яиц.",
+          "model": "Oh, if you're going to the store, could you get me some eggs?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where you usually buy food and how often you go there.",
+        "ru": "Скажи, где ты обычно покупаешь продукты и как часто туда ходишь."
+      },
+      "examples": [
+        {
+          "en": "I'm going to the store. Do we need anything?",
+          "ru": "Я в магазин. Нам что-нибудь нужно?"
+        },
+        {
+          "en": "I read about it in a tech magazine.",
+          "ru": "Я читал об этом в техническом журнале."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm going to the magazine to buy milk.",
+        "right": "I'm going to the store to buy milk.",
+        "note": {
+          "en": "A magazine is a журнал. A магазин is a store in American English, or a shop for a small one: a grocery store, a coffee shop.",
+          "ru": "Magazine — это журнал. Магазин в американском английском — store, а маленький — shop: a grocery store, a coffee shop."
+        }
+      },
+      "errorKind": "other"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.factory",
+      "kind": "mistake",
+      "form": "factory",
+      "variants": ["factories"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks what your grandfather did. He spent his whole life at a place where they made cars.",
+          "ru": "Друг спрашивает, чем занимался твой дедушка. Он всю жизнь проработал там, где делали машины.",
+          "answer": "He worked at a car factory his whole life."
+        },
+        {
+          "en": "A tourist asks about the old brick building by the river. Long ago, they made shoes there.",
+          "ru": "Турист спрашивает про старое кирпичное здание у реки. Когда-то там шили обувь.",
+          "answer": "That's an old shoe factory. Now it's an art center."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My uncle works at a ___ that makes furniture.",
+          "answer": "My uncle works at a factory that makes furniture.",
+          "ru": "Мой дядя работает на мебельной фабрике."
+        },
+        {
+          "text": "Many ___ moved out of the city.",
+          "answer": "Many factories moved out of the city.",
+          "ru": "Многие фабрики переехали за город."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about a project you're proud of. You built an app that tracks the machines at a plant.",
+          "ru": "На собеседовании спрашивают о проекте, которым вы гордитесь. Ты делал приложение для учёта станков на заводе.",
+          "model": "I built an app for a factory. Workers used it to report problems with the machines."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a place in your city where things are made, or one that used to be there.",
+        "ru": "Расскажи о месте в твоём городе, где что-то производят или раньше производили."
+      },
+      "examples": [
+        {
+          "en": "The factory makes parts for trains.",
+          "ru": "Фабрика выпускает детали для поездов."
+        },
+        {
+          "en": "This fabric is soft and easy to wash.",
+          "ru": "Эта ткань мягкая и легко стирается."
+        }
+      ],
+      "mistake": {
+        "wrong": "My father worked at a fabric.",
+        "right": "My father worked at a factory.",
+        "note": {
+          "en": "Fabric is ткань: cotton fabric, soft fabric. A фабрика or завод is a factory, or a plant for big industry.",
+          "ru": "Fabric — это ткань: cotton fabric, soft fabric. Фабрика или завод — factory, крупный завод — plant."
+        }
+      },
+      "errorKind": "other"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.really-nice",
+      "kind": "mistake",
+      "form": "really nice",
+      "variants": ["good-looking"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks about your new manager after the first week. He's friendly and pleasant to talk to.",
+          "ru": "Друг спрашивает про нового менеджера после первой недели. Он дружелюбный, с ним приятно общаться.",
+          "answer": "He's really nice. Very easy to talk to."
+        },
+        {
+          "en": "Your sister asks what you think of her new boyfriend. You liked him a lot.",
+          "ru": "Сестра спрашивает, как тебе её новый парень. Он тебе очень понравился.",
+          "answer": "He seems really nice. And he's funny too."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our new neighbors are really ___. They brought us a cake.",
+          "answer": "Our new neighbors are really nice. They brought us a cake.",
+          "ru": "Новые соседи очень милые: принесли нам торт."
+        },
+        {
+          "text": "The interviewer was ___, so I wasn't nervous at all.",
+          "answer": "The interviewer was really nice, so I wasn't nervous at all.",
+          "ru": "Интервьюер был очень приятным, так что я совсем не нервничал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After your first day at a new job, your partner asks about the team. Say the people are pleasant and add one detail.",
+          "ru": "После первого дня на новой работе партнёр спрашивает про команду. Скажи, что люди приятные, и добавь одну деталь.",
+          "model": "The team is really nice. They even took me out to lunch."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe a person you met recently who left a good impression.",
+        "ru": "Опиши человека, с которым недавно познакомился и который произвёл хорошее впечатление."
+      },
+      "examples": [
+        {
+          "en": "She's really nice, but a bit shy.",
+          "ru": "Она очень милая, но немного застенчивая."
+        },
+        {
+          "en": "He was very sympathetic when I told him about my dad.",
+          "ru": "Он очень мне посочувствовал, когда я рассказал ему про отца."
+        }
+      ],
+      "mistake": {
+        "wrong": "Your sister is very sympathetic.",
+        "right": "Your sister is really nice.",
+        "note": {
+          "en": "Sympathetic means caring when someone has a problem: he was very sympathetic. For a pleasant, friendly person, say nice. For good looks, say good-looking or cute.",
+          "ru": "Sympathetic — «сочувствующий»: he was very sympathetic. «Симпатичный» в смысле «приятный» — nice, а «привлекательный внешне» — good-looking или cute."
+        }
+      },
+      "errorKind": "other"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.sensitive-data",
+      "kind": "mistake",
+      "form": "sensitive data",
+      "variants": ["sensitive information", "sensitive"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks what you never write to the app's logs. Mention passwords and card numbers.",
+          "ru": "Интервьюер спрашивает, чего вы никогда не пишете в логи приложения. Упомяни пароли и номера карт.",
+          "answer": "We never log sensitive data, like passwords or card numbers."
+        },
+        {
+          "en": "A friend asks why you don't use public Wi-Fi for banking. Explain the risk.",
+          "ru": "Друг спрашивает, почему ты не заходишь в банк через публичный вайфай. Объясни риск.",
+          "answer": "Someone can steal sensitive information there."
+        },
+        {
+          "en": "A friend makes a joke about a coworker's weight. Say the coworker gets upset about it easily.",
+          "ru": "Друг шутит про вес вашего коллеги. Скажи, что коллега болезненно на это реагирует.",
+          "answer": "Don't joke about that. He's very sensitive about his weight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Never store ___ data in plain text.",
+          "answer": "Never store sensitive data in plain text.",
+          "ru": "Никогда не храни чувствительные данные открытым текстом."
+        },
+        {
+          "text": "This report has some ___, so don't share it outside the team.",
+          "answer": "This report has some sensitive information, so don't share it outside the team.",
+          "ru": "В отчёте есть конфиденциальные сведения, так что не показывай его за пределами команды."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, you see that a teammate prints the user's token to the console. Point out the problem politely.",
+          "ru": "На код-ревью ты видишь, что коллега выводит токен пользователя в консоль. Вежливо укажи на проблему.",
+          "model": "I think we shouldn't print the token. It's sensitive data, so let's remove this log."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what personal information you'd never share online.",
+        "ru": "Скажи, какой личной информацией ты никогда не стал бы делиться в интернете."
+      },
+      "examples": [
+        {
+          "en": "The app encrypts all sensitive data.",
+          "ru": "Приложение шифрует все чувствительные данные."
+        },
+        {
+          "en": "It's a sensible plan. Let's do it.",
+          "ru": "Разумный план. Давай так и сделаем."
+        }
+      ],
+      "mistake": {
+        "wrong": "We don't log sensible data.",
+        "right": "We don't log sensitive data.",
+        "note": {
+          "en": "Sensible means reasonable, with good sense: a sensible plan, a sensible choice. Sensitive means easily hurt or needing protection: sensitive skin, sensitive data.",
+          "ru": "Sensible — «разумный, здравый»: a sensible plan, a sensible choice. Sensitive — «чувствительный, требующий защиты»: sensitive skin, sensitive data."
+        }
+      },
+      "errorKind": "other"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.can-you-check",
+      "kind": "mistake",
+      "form": "Can you check …?",
+      "variants": ["Could you check …?", "Can you double-check …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You finished a feature and want a teammate to look over your code before you merge it.",
+          "ru": "Ты закончил фичу и хочешь, чтобы коллега посмотрел код до мержа.",
+          "answer": "Can you check my pull request before I merge it?"
+        },
+        {
+          "en": "Before a trip, you want a friend to look at your hotel booking for mistakes.",
+          "ru": "Перед поездкой ты хочешь, чтобы друг посмотрел, нет ли ошибок в брони отеля.",
+          "answer": "Can you check the dates on my booking? I'm not sure they're right."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can you ___ if the door is locked?",
+          "answer": "Can you check if the door is locked?",
+          "ru": "Можешь проверить, закрыта ли дверь?"
+        },
+        {
+          "text": "___ my English in this email?",
+          "answer": "Could you check my English in this email?",
+          "ru": "Можешь проверить мой английский в этом письме?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The app crashes for only one client. Ask a tester to look at the logs on that device.",
+          "ru": "Приложение падает только у одного клиента. Попроси тестировщика посмотреть логи на этом устройстве.",
+          "model": "Can you check the logs on that device? I want to see the stack trace."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a document or a message you'd like someone to look over. Ask them.",
+        "ru": "Вспомни документ или сообщение, которое хотел бы кому-то показать на проверку. Попроси об этом."
+      },
+      "examples": [
+        {
+          "en": "Can you check the oven? I think something's burning.",
+          "ru": "Глянь духовку? Кажется, что-то горит."
+        },
+        {
+          "en": "Our manager doesn't try to control every step.",
+          "ru": "Наш менеджер не пытается контролировать каждый шаг."
+        }
+      ],
+      "mistake": {
+        "wrong": "Can you control my code before the release?",
+        "right": "Can you check my code before the release?",
+        "note": {
+          "en": "Control means to have power over something or to manage it: control the budget, control your emotions. To look for mistakes, say check or review: check my code.",
+          "ru": "Control — «управлять, держать под контролем»: control the budget, control your emotions. «Проверить» на ошибки — check или review: check my code."
+        }
+      },
+      "errorKind": "other"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.implement",
+      "kind": "mistake",
+      "form": "implement …",
+      "variants": ["implemented …", "implementing …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks about your role in the last project. You built the offline mode yourself.",
+          "ru": "Интервьюер спрашивает о твоей роли в последнем проекте. Офлайн-режим ты сделал сам.",
+          "answer": "I implemented the offline mode on my own."
+        },
+        {
+          "en": "At the stand-up, say you'll start building the new search feature today.",
+          "ru": "На стендапе скажи, что сегодня начнёшь делать новый поиск.",
+          "answer": "Today I'll start implementing the new search."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ dark mode in the last release.",
+          "answer": "We implemented dark mode in the last release.",
+          "ru": "В прошлом релизе мы реализовали тёмную тему."
+        },
+        {
+          "text": "How long will it take to ___ this feature?",
+          "answer": "How long will it take to implement this feature?",
+          "ru": "Сколько времени займёт реализация этой фичи?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they say: “Tell me about a hard technical task.” Mention that you built payments with Google Pay.",
+          "ru": "На собеседовании просят: «Расскажите о сложной технической задаче». Упомяни, что делал оплату через Google Pay.",
+          "model": "I implemented payments with Google Pay. The hardest part was testing all the error cases."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a feature you built or would like to build, and say what was hard about it.",
+        "ru": "Назови фичу, которую ты сделал или хотел бы сделать, и скажи, что в ней было сложным."
+      },
+      "examples": [
+        {
+          "en": "It's easy to implement, but hard to test.",
+          "ru": "Сделать это легко, а протестировать сложно."
+        },
+        {
+          "en": "I suddenly realized I'd left my keys at home.",
+          "ru": "Я вдруг понял, что забыл ключи дома."
+        }
+      ],
+      "mistake": {
+        "wrong": "I realized the offline mode in our app.",
+        "right": "I implemented the offline mode in our app.",
+        "note": {
+          "en": "Realize means to understand something suddenly: I realized I was wrong. For building a feature, say implement, build or develop. For a dream or a goal, say achieve or make it happen.",
+          "ru": "Realize — «понять, осознать»: I realized I was wrong. «Реализовать фичу» — implement, build или develop, а «реализовать мечту» — achieve или make it happen."
+        }
+      },
+      "errorKind": "other"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.three",
+      "kind": "mistake",
+      "form": "three",
+      "variants": ["thirty", "third"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks how much Android experience you have. You have 3 years.",
+          "ru": "Интервьюер спрашивает, сколько у тебя опыта в Android. 3 года.",
+          "answer": "I have three years of experience with Android."
+        },
+        {
+          "en": "A host at a restaurant asks how many people are in your group. There are 3 of you.",
+          "ru": "Администратор в ресторане спрашивает, сколько вас. Вас 3 человека.",
+          "answer": "Three, please. A table for three."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The meeting is on the ___ floor, in room 301.",
+          "answer": "The meeting is on the third floor, in room 301.",
+          "ru": "Встреча на третьем этаже, в 301-й переговорке."
+        },
+        {
+          "text": "We need ___ more days to finish.",
+          "answer": "We need three more days to finish.",
+          "ru": "Нам нужно ещё три дня, чтобы закончить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks for an update. You fixed 3 bugs yesterday and think the rest will take one more day.",
+          "ru": "Менеджер просит отчитаться. Вчера ты исправил 3 бага и думаешь, что на остальные уйдёт ещё день.",
+          "model": "I fixed three bugs yesterday. I think the rest will take one more day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name three things you're thankful for this week.",
+        "ru": "Назови три вещи, за которые ты благодарен на этой неделе."
+      },
+      "examples": [
+        {
+          "en": "Thanks! I think three is enough.",
+          "ru": "Спасибо! Думаю, трёх хватит."
+        },
+        {
+          "en": "Thirty-three people joined the call.",
+          "ru": "К звонку подключились тридцать три человека."
+        }
+      ],
+      "mistake": {
+        "wrong": "I have tree years of experience.",
+        "right": "I have three years of experience.",
+        "note": {
+          "en": "For the th in three, think and thanks, put the tip of your tongue between your teeth and blow air out gently. Don't turn it into t (tree means дерево) or s (sree).",
+          "ru": "Для th в three, think, thanks кончик языка кладут между зубами и мягко выдыхают. Не заменяй его на t (tree — это «дерево») или на s (sree)."
+        }
+      },
+      "errorKind": "pronunciation"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.ship",
+      "kind": "mistake",
+      "form": "ship",
+      "variants": ["shipped", "shipping", "ships"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At an interview, they ask how often your team releases updates. Every two weeks. Use the short verb developers like for releasing.",
+          "ru": "На собеседовании спрашивают, как часто ваша команда выпускает обновления. Раз в две недели. Используй короткий глагол, которым разработчики называют выпуск.",
+          "answer": "We ship a new version every two weeks."
+        },
+        {
+          "en": "Your manager asks when the new feature will reach users. You plan to release it on Monday.",
+          "ru": "Менеджер спрашивает, когда новая фича дойдёт до пользователей. Ты планируешь выпустить её в понедельник.",
+          "answer": "We'll ship it on Monday if the tests pass."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ the update last night.",
+          "answer": "We shipped the update last night.",
+          "ru": "Мы выкатили обновление вчера вечером."
+        },
+        {
+          "text": "The ___ leaves the port at six.",
+          "answer": "The ship leaves the port at six.",
+          "ru": "Корабль отходит от причала в шесть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend who isn't in IT asks what you did at work this week. Say your team released a big update to users.",
+          "ru": "Друг не из IT спрашивает, чем ты занимался на этой неделе. Скажи, что ваша команда выпустила большое обновление.",
+          "model": "We shipped a big update this week. Now everyone can use the new design."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about the last thing your team released and how it went.",
+        "ru": "Расскажи, что ваша команда выпустила последним и как всё прошло."
+      },
+      "examples": [
+        {
+          "en": "Let's ship it and fix the small things later.",
+          "ru": "Давай выкатим, а мелочи поправим потом."
+        },
+        {
+          "en": "The ship was huge, like a small city.",
+          "ru": "Корабль был огромный, как маленький город."
+        }
+      ],
+      "mistake": {
+        "wrong": "We sheep a new version every Friday.",
+        "right": "We ship a new version every Friday.",
+        "note": {
+          "en": "Ship has a short, relaxed i, like in it and sit. Sheep has a long ee, like in see. Russian speakers often make them the same, so ship can sound like sheep (овца).",
+          "ru": "В ship — короткий расслабленный звук i, как в it и sit. В sheep — долгий ee, как в see. Русскоговорящие часто произносят их одинаково, и ship звучит как sheep («овца»)."
+        }
+      },
+      "errorKind": "pronunciation"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.where-do-you-live",
+      "kind": "mistake",
+      "form": "Where do you live?",
+      "variants": ["live in …", "lives in …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're chatting with a new coworker on a call. Ask about the city they're in.",
+          "ru": "Ты болтаешь с новым коллегой на созвоне. Спроси, в каком он городе.",
+          "answer": "So, where do you live?"
+        },
+        {
+          "en": "A friend asks about your brother. He's in Canada now, in Toronto.",
+          "ru": "Друг спрашивает про твоего брата. Сейчас он в Канаде, в Торонто.",
+          "answer": "He lives in Canada now, in Toronto."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Where do you ___? — Near the park.",
+          "answer": "— Where do you live? — Near the park.",
+          "ru": "— Где ты живёшь? — Рядом с парком."
+        },
+        {
+          "text": "We ___ a small town by the lake.",
+          "answer": "We live in a small town by the lake.",
+          "ru": "Мы живём в маленьком городке у озера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a party, you meet a friend of a friend. Ask about their home and whether it's far from here.",
+          "ru": "На вечеринке ты знакомишься с другом друга. Спроси, где он живёт и далеко ли это отсюда.",
+          "model": "Where do you live? Is it far from here?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where you live and what you like about the area.",
+        "ru": "Скажи, где ты живёшь и что тебе нравится в твоём районе."
+      },
+      "examples": [
+        {
+          "en": "I live ten minutes from the office.",
+          "ru": "Я живу в десяти минутах от офиса."
+        },
+        {
+          "en": "What time do you leave for work?",
+          "ru": "Во сколько ты выходишь на работу?"
+        }
+      ],
+      "mistake": {
+        "wrong": "Where do you leave?",
+        "right": "Where do you live?",
+        "note": {
+          "en": "Live has a short i, like in it: liv. Leave has a long ee: leev. If you stretch the vowel, Where do you live? turns into Where do you leave? — откуда ты уезжаешь.",
+          "ru": "В live — короткий i, как в it: «лив». В leave — долгий ee: «лиив». Если тянуть гласный, Where do you live? превращается в Where do you leave? — «Откуда ты уезжаешь?»"
+        }
+      },
+      "errorKind": "pronunciation"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.data",
+      "kind": "mistake",
+      "form": "data",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At an interview, they ask where your app keeps user settings. Say everything is stored locally in a database.",
+          "ru": "На собеседовании спрашивают, где ваше приложение хранит настройки пользователя. Скажи, что всё хранится локально в базе.",
+          "answer": "We keep all the data in a local database."
+        },
+        {
+          "en": "Your manager asks why you can't decide about the new feature yet. You need more numbers from users.",
+          "ru": "Менеджер спрашивает, почему ты пока не можешь решить насчёт новой фичи. Тебе нужно больше цифр от пользователей.",
+          "answer": "We don't have enough data yet. Let's wait a week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The app syncs ___ every hour.",
+          "answer": "The app syncs data every hour.",
+          "ru": "Приложение синхронизирует данные каждый час."
+        },
+        {
+          "text": "We lost some ___ during the migration.",
+          "answer": "We lost some data during the migration.",
+          "ru": "При миграции мы потеряли часть данных."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks why so many apps want to know your location. Explain in simple words.",
+          "ru": "Друг спрашивает, почему столько приложений хотят знать твоё местоположение. Объясни простыми словами.",
+          "model": "Because location data is very valuable. They use it for ads."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what kind of information your phone or your apps collect about you.",
+        "ru": "Скажи, какие сведения о тебе собирают твой телефон или приложения."
+      },
+      "examples": [
+        {
+          "en": "The data shows that most users never open the settings.",
+          "ru": "Данные показывают, что большинство пользователей никогда не открывают настройки."
+        },
+        {
+          "en": "Is my data safe?",
+          "ru": "Мои данные в безопасности?"
+        }
+      ],
+      "mistake": {
+        "wrong": "We need more DAH-ta.",
+        "right": "We need more data.",
+        "note": {
+          "en": "Americans usually say DAY-tuh, with the vowel of day, and the t often sounds like a soft d: DAY-duh. Some say DAT-uh, with the a of cat. Avoid the Russian дата with a flat a and a hard t.",
+          "ru": "Американцы обычно говорят «ДЭЙ-тə», с гласным как в day, а t часто звучит как мягкое d: «ДЭЙ-дə». Иногда — «ДЭ-тə», с a как в cat. Не произноси как русское «дата» с плоским «а» и твёрдым «т»."
+        }
+      },
+      "errorKind": "pronunciation"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.develop",
+      "kind": "mistake",
+      "form": "develop",
+      "variants": ["develops", "developer", "development", "developed", "developing"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks what your current company does. It makes apps for clinics.",
+          "ru": "Интервьюер спрашивает, чем занимается твоя компания. Она делает приложения для клиник.",
+          "answer": "We develop mobile apps for clinics."
+        },
+        {
+          "en": "A friend asks what kind of work you'd like in the future. Say you'd like to create games.",
+          "ru": "Друг спрашивает, чем бы ты хотел заниматься в будущем. Скажи, что хочешь создавать игры.",
+          "answer": "I'd like to develop games one day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our team ___ the Android version, and another team does iOS.",
+          "answer": "Our team develops the Android version, and another team does iOS.",
+          "ru": "Наша команда делает Android-версию, а другая — iOS."
+        },
+        {
+          "text": "How long have you worked in mobile ___?",
+          "answer": "How long have you worked in mobile development?",
+          "ru": "Сколько вы уже работаете в мобильной разработке?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, introduce yourself in two sentences: your job and what you build.",
+          "ru": "На собеседовании представься в двух фразах: кем работаешь и что делаешь.",
+          "model": "I'm an Android developer. I develop apps for online banking."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you build at work or would like to build.",
+        "ru": "Скажи, что ты разрабатываешь на работе или хотел бы разрабатывать."
+      },
+      "examples": [
+        {
+          "en": "We're developing a new app for drivers.",
+          "ru": "Мы разрабатываем новое приложение для водителей."
+        },
+        {
+          "en": "Development takes longer than testing.",
+          "ru": "Разработка занимает больше времени, чем тестирование."
+        }
+      ],
+      "mistake": {
+        "wrong": "We DE-ve-lop apps for clinics.",
+        "right": "We develop apps for clinics.",
+        "note": {
+          "en": "Stress the second syllable: de-VEL-up, de-VEL-up-er, de-VEL-up-ment. Not DE-ve-lop, and not de-ve-LO-per like the Russian девелопер. The first syllable is short and weak: di.",
+          "ru": "Ударение на второй слог: de-VEL-up, de-VEL-up-er, de-VEL-up-ment. Не DE-ve-lop и не de-ve-LO-per, как в русском «девелопер». Первый слог короткий и слабый: «ди»."
+        }
+      },
+      "errorKind": "pronunciation"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.comfortable",
+      "kind": "mistake",
+      "form": "comfortable",
+      "variants": ["uncomfortable"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks about your new office chair. You can sit in it all day without any pain.",
+          "ru": "Друг спрашивает про новое офисное кресло. В нём можно сидеть весь день, и ничего не болит.",
+          "answer": "It's really comfortable. I can sit in it all day."
+        },
+        {
+          "en": "An interviewer asks how you feel about working with backend code too. You're fine with it: you've done it before.",
+          "ru": "Интервьюер спрашивает, как вы относитесь к работе ещё и с бэкенд-кодом. Тебе это привычно: ты так уже делал.",
+          "answer": "I'm comfortable with that. I've worked on the backend before."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "These shoes are very ___. I can walk all day.",
+          "answer": "These shoes are very comfortable. I can walk all day.",
+          "ru": "Эти ботинки очень удобные: в них можно ходить весь день."
+        },
+        {
+          "text": "Make yourself ___. Do you want some tea?",
+          "answer": "Make yourself comfortable. Do you want some tea?",
+          "ru": "Располагайся. Хочешь чаю?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, they ask if the salary range they named works for you. Say yes.",
+          "ru": "В конце собеседования спрашивают, устраивает ли вас названная вилка зарплаты. Скажи, что да.",
+          "model": "Yes, I'm comfortable with that range."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe the place in your home where you like to relax most.",
+        "ru": "Опиши место у себя дома, где тебе лучше всего отдыхать."
+      },
+      "examples": [
+        {
+          "en": "I don't feel comfortable speaking in front of a big group.",
+          "ru": "Мне некомфортно выступать перед большой аудиторией."
+        },
+        {
+          "en": "The hotel bed wasn't very comfortable.",
+          "ru": "Кровать в отеле была не очень удобной."
+        }
+      ],
+      "mistake": {
+        "wrong": "This chair is very com-FOR-ta-ble.",
+        "right": "This chair is very comfortable.",
+        "note": {
+          "en": "Americans say it in three syllables, with the stress at the start: KUMF-ter-bul. The middle part almost disappears. Don't stress for, as in the Russian комфортабельный.",
+          "ru": "Американцы произносят его в три слога с ударением в начале: «КАМФ-тер-бл». Середина почти пропадает. Не ставь ударение на for, как в русском «комфортабельный»."
+        }
+      },
+      "errorKind": "pronunciation"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.architecture",
+      "kind": "mistake",
+      "form": "architecture",
+      "variants": ["architect"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks how your app is organized. Say you use MVVM with clean layers.",
+          "ru": "Интервьюер спрашивает, как устроено ваше приложение. Скажи, что вы используете MVVM с чистыми слоями.",
+          "answer": "Our architecture is MVVM with clean layers."
+        },
+        {
+          "en": "A friend asks what you liked most in Rome. The old buildings impressed you.",
+          "ru": "Друг спрашивает, что тебе больше всего понравилось в Риме. Тебя впечатлили старые здания.",
+          "answer": "The architecture. Every street looks like a museum."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We spent the whole meeting discussing the app's ___.",
+          "answer": "We spent the whole meeting discussing the app's architecture.",
+          "ru": "Мы всё совещание обсуждали архитектуру приложения."
+        },
+        {
+          "text": "He's an ___, so he notices every building.",
+          "answer": "He's an architect, so he notices every building.",
+          "ru": "Он архитектор, поэтому замечает каждое здание."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what you'd improve in your current project. Say the app's overall design is old and you'd like to move to modules.",
+          "ru": "На собеседовании спрашивают, что бы вы улучшили в текущем проекте. Скажи, что общее устройство приложения устарело и хочется перейти на модули.",
+          "model": "The architecture is quite old. I'd like to split the app into modules."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe a building in your city that you like, or how an app you know is built.",
+        "ru": "Опиши здание в своём городе, которое тебе нравится, или как устроено знакомое тебе приложение."
+      },
+      "examples": [
+        {
+          "en": "Good architecture makes testing easier.",
+          "ru": "Хорошая архитектура упрощает тестирование."
+        },
+        {
+          "en": "The city is famous for its old architecture.",
+          "ru": "Город славится старинной архитектурой."
+        }
+      ],
+      "mistake": {
+        "wrong": "Let's talk about the ar-hi-tek-TU-re.",
+        "right": "Let's talk about the architecture.",
+        "note": {
+          "en": "Say AR-ki-tek-cher: the stress is on the first syllable, ch sounds like k, and the end is a short cher. The Russian архитектура pulls the stress to the end.",
+          "ru": "Произносится «АР-ки-тек-чер»: ударение на первый слог, ch читается как k, а в конце короткое «чер». Русское «архитектура» тянет ударение в конец."
+        }
+      },
+      "errorKind": "pronunciation"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.android",
+      "kind": "mistake",
+      "form": "Android",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks which platform you build apps for. Answer.",
+          "ru": "Интервьюер спрашивает, под какую платформу ты делаешь приложения. Ответь.",
+          "answer": "I work with Android. Mostly in Kotlin."
+        },
+        {
+          "en": "A friend asks which phone you'd recommend. You prefer phones with Google's system.",
+          "ru": "Друг спрашивает, какой телефон посоветуешь. Ты предпочитаешь телефоны на системе от Google.",
+          "answer": "I'd get an Android phone. More choice for less money."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've been an ___ developer for five years.",
+          "answer": "I've been an Android developer for five years.",
+          "ru": "Я Android-разработчик уже пять лет."
+        },
+        {
+          "text": "Does the app work on ___ 10?",
+          "answer": "Does the app work on Android 10?",
+          "ru": "Приложение работает на Android 10?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, introduce yourself and say which platform you specialize in and for how long.",
+          "ru": "На собеседовании представься и скажи, на какой платформе специализируешься и сколько лет.",
+          "model": "Hi, I'm Alex. I'm a mobile developer, and I've worked with Android for six years."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say which phone you use and why you chose it.",
+        "ru": "Скажи, каким телефоном пользуешься и почему его выбрал."
+      },
+      "examples": [
+        {
+          "en": "Android has a lot of different screen sizes.",
+          "ru": "У Android очень много разных размеров экранов."
+        },
+        {
+          "en": "The Android version is ready, and iOS is almost done.",
+          "ru": "Android-версия готова, iOS почти закончена."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm an an-DROID developer.",
+        "right": "I'm an Android developer.",
+        "note": {
+          "en": "Stress the first syllable: AN-droid. The second part sounds like droyd, with the oi of boy. Russian speakers often stress the end, as in андроид.",
+          "ru": "Ударение на первый слог: «ÁН-дройд». Вторая часть звучит как «дройд», с oi как в boy. Русскоговорящие часто ставят ударение в конец, как в «андроид»."
+        }
+      },
+      "errorKind": "pronunciation"
+    },
+    {
+      "id": "mistakes-false-friends-and-sounds.algorithm",
+      "kind": "mistake",
+      "form": "algorithm",
+      "variants": ["algorithms"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks how the app sorts search results. Say you wrote a simple ranking method yourselves, by distance.",
+          "ru": "Интервьюер спрашивает, как приложение сортирует результаты поиска. Скажи, что вы сами написали простой способ ранжировать их по расстоянию.",
+          "answer": "We wrote a simple algorithm that ranks results by distance."
+        },
+        {
+          "en": "A friend complains that social media shows them only sad news. Explain why in simple words.",
+          "ru": "Друг жалуется, что соцсети показывают ему только грустные новости. Объясни простыми словами почему.",
+          "answer": "It's the algorithm. It shows you what you click on."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The ___ is fast, but it uses a lot of memory.",
+          "answer": "The algorithm is fast, but it uses a lot of memory.",
+          "ru": "Алгоритм быстрый, но потребляет много памяти."
+        },
+        {
+          "text": "At the interview, they asked me to explain two sorting ___.",
+          "answer": "At the interview, they asked me to explain two sorting algorithms.",
+          "ru": "На собеседовании меня попросили объяснить два алгоритма сортировки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a coding interview, you solved the task with a simple loop, but it's slow. Say you'd like to improve it.",
+          "ru": "На лайвкодинге ты решил задачу простым циклом, но это медленно. Скажи, что хотел бы улучшить решение.",
+          "model": "This works, but the algorithm is slow for big lists. Let me try a faster one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about an app whose recommendations you like or hate, and say why.",
+        "ru": "Расскажи о приложении, чьи рекомендации тебе нравятся или раздражают, и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "The new algorithm cut the loading time in half.",
+          "ru": "Новый алгоритм вдвое сократил время загрузки."
+        },
+        {
+          "en": "I don't trust the algorithm with my music.",
+          "ru": "Подбор музыки я алгоритму не доверяю."
+        }
+      ],
+      "mistake": {
+        "wrong": "This al-go-RITHM is too slow.",
+        "right": "This algorithm is too slow.",
+        "note": {
+          "en": "Stress the first syllable: AL-guh-rith-um. The th is soft and voiced, as in this. The Russian алгоритм pulls the stress to the end.",
+          "ru": "Ударение на первый слог: AL-guh-rith-um. Th звонкий, как в this. Русское «алгоритм» тянет ударение в конец."
+        }
+      },
+      "errorKind": "pronunciation"
+    }
+  ]
+}

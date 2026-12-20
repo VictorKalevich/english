@@ -1,0 +1,930 @@
+{
+  "id": "about-me",
+  "stage": 1,
+  "order": 280,
+  "title": {
+    "en": "About me",
+    "ru": "О себе"
+  },
+  "benefit": {
+    "en": "Say where you're from, where you live, what you do and what you love — at an interview or with new people.",
+    "ru": "Рассказать, откуда ты, где живёшь, чем занимаешься и что любишь, — на собеседовании или в новой компании."
+  },
+  "items": [
+    {
+      "id": "about-me.im-originally-from",
+      "kind": "pattern",
+      "form": "I'm originally from …",
+      "variants": ["I am originally from …", "I'm from … originally", "Originally, I'm from …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A new teammate asks where you're from. You live in a big city now, but you were born somewhere else. Tell them.",
+          "ru": "Новый коллега спрашивает, откуда ты. Сейчас ты живёшь в большом городе, но родился в другом месте. Расскажи.",
+          "answer": "I'm originally from Pine Hill. It's a small town in the north."
+        },
+        {
+          "en": "At the start of an interview, the recruiter notices your accent and asks about it in a friendly way. Name the part of the world you were born in.",
+          "ru": "В начале собеседования рекрутер замечает твой акцент и по-дружески спрашивает о нём. Назови часть света, где ты родился.",
+          "answer": "I'm originally from Eastern Europe, but I've worked with international teams for years."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I live in Lisbon now, but I'm ___ from a small village.",
+          "answer": "I live in Lisbon now, but I'm originally from a small village.",
+          "ru": "Сейчас я живу в Лиссабоне, но вообще я из маленькой деревни."
+        },
+        {
+          "text": "— Where are you from? — ___ Westport, but I moved away at eighteen.",
+          "answer": "— Where are you from? — I'm originally from Westport, but I moved away at eighteen.",
+          "ru": "— Ты откуда? — Вообще я из Вестпорта, но уехал оттуда в восемнадцать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a team dinner, a colleague from Canada asks, \"So where's home for you?\" You live in this city, but your family is in a small town. What do you say?",
+          "ru": "На командном ужине коллега из Канады спрашивает: «А где твой дом?» Ты живёшь в этом городе, но семья — в маленьком городке. Что скажешь?",
+          "model": "I'm originally from a small town called Oakdale, but home is here now. My parents still live there, though."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where you're originally from and one thing that place is known for.",
+        "ru": "Скажи, откуда ты родом, и назови одну вещь, которой славится это место."
+      },
+      "examples": [
+        {
+          "en": "I'm originally from the south, so winters here are hard for me.",
+          "ru": "Я вообще с юга, так что здешние зимы мне даются тяжело."
+        },
+        {
+          "en": "— Are you from here? — No, I'm originally from a small town near the sea.",
+          "ru": "— Ты местный? — Нет, я родом из маленького городка у моря."
+        },
+        {
+          "en": "I'm from Riverside originally, but I've lived here since college.",
+          "ru": "Вообще я из Риверсайда, но живу здесь с института."
+        }
+      ]
+    },
+    {
+      "id": "about-me.i-grew-up-in",
+      "kind": "pattern",
+      "form": "I grew up in …",
+      "variants": ["I was born and raised in …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks what your childhood was like. Tell them about the place where you spent it.",
+          "ru": "Друг спрашивает, каким было твоё детство. Расскажи о месте, где оно прошло.",
+          "answer": "I grew up in a small town by a river. We spent every summer outside."
+        },
+        {
+          "en": "The interviewer asks why you're interested in their app for farmers. Connect it to your childhood in the countryside.",
+          "ru": "Интервьюер спрашивает, почему тебя заинтересовало их приложение для фермеров. Свяжи это со своим детством в деревне.",
+          "answer": "I grew up in the countryside, so I know how hard farm work is."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ a big city, so the quiet here feels strange to me.",
+          "answer": "I grew up in a big city, so the quiet here feels strange to me.",
+          "ru": "Я вырос в большом городе, поэтому здешняя тишина мне непривычна."
+        },
+        {
+          "text": "I was born and ___ Stonebridge, and I still go back every summer.",
+          "answer": "I was born and raised in Stonebridge, and I still go back every summer.",
+          "ru": "Я родился и вырос в Стоунбридже и до сих пор каждое лето туда возвращаюсь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Before a meeting starts, a coworker tells you about her childhood by the sea. Share where yours was and add one detail.",
+          "ru": "Перед началом встречи коллега рассказывает о своём детстве у моря. Расскажи, где прошло твоё, и добавь одну деталь.",
+          "model": "Oh, nice! I grew up in the mountains, so I learned to ski before I could ride a bike."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where you grew up and one thing you miss about that place.",
+        "ru": "Скажи, где ты вырос и чего тебе не хватает из той жизни."
+      },
+      "examples": [
+        {
+          "en": "I grew up in a family of engineers, so there were always computers around.",
+          "ru": "Я вырос в семье инженеров, так что компьютеры были рядом всегда."
+        },
+        {
+          "en": "I was born and raised in Maple Bay, but I left for college.",
+          "ru": "Я родился и вырос в Мейпл-Бэй, но уехал учиться в университет."
+        },
+        {
+          "en": "— Did you grow up here? — No, I grew up in the north.",
+          "ru": "— Ты здесь вырос? — Нет, на севере."
+        }
+      ]
+    },
+    {
+      "id": "about-me.i-live-in",
+      "kind": "pattern",
+      "form": "I live in …",
+      "variants": ["I currently live in …", "I'm living in …", "We live in …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A recruiter asks about your time zone to plan meetings. Name your city and say how far ahead of London you are.",
+          "ru": "Рекрутер спрашивает про твой часовой пояс, чтобы планировать встречи. Назови свой город и скажи, на сколько часов ты опережаешь Лондон.",
+          "answer": "I live in Northbrook, so I'm two hours ahead of London."
+        },
+        {
+          "en": "A new friend at the gym asks if your place is close by. Say what part of the city you're in.",
+          "ru": "Новый знакомый в спортзале спрашивает, далеко ли твой дом. Скажи, в каком ты районе.",
+          "answer": "I live in the old part of town, about ten minutes from here."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a small apartment near the office, so I walk to work.",
+          "answer": "I live in a small apartment near the office, so I walk to work.",
+          "ru": "Я живу в маленькой квартире рядом с офисом, так что хожу на работу пешком."
+        },
+        {
+          "text": "Right now I ___ the suburbs with my wife and our dog.",
+          "answer": "Right now I live in the suburbs with my wife and our dog.",
+          "ru": "Сейчас я живу в пригороде с женой и нашей собакой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Are our hours okay for you? We're based in New York.\" Explain where you are and how the time difference works for you.",
+          "ru": "Интервьюер спрашивает: «Вам подходит наш график? Мы в Нью-Йорке». Объясни, где ты находишься и как тебе разница во времени.",
+          "model": "Sure. I live in Europe, so I'm seven hours ahead, but I can work late in the evening."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where you live now and what you like about the area.",
+        "ru": "Скажи, где ты сейчас живёшь и что тебе нравится в твоём районе."
+      },
+      "examples": [
+        {
+          "en": "I live in a quiet area, but the city center is only twenty minutes away.",
+          "ru": "Я живу в тихом районе, но до центра всего двадцать минут."
+        },
+        {
+          "en": "We live in a house outside the city, so I work from home most days.",
+          "ru": "Мы живём в доме за городом, поэтому я почти всегда работаю из дома."
+        }
+      ]
+    },
+    {
+      "id": "about-me.i-moved-to",
+      "kind": "pattern",
+      "form": "I moved to …",
+      "variants": ["We moved to …", "I moved here …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague asks how long you've been in your city. You came here for a job four years ago. Tell them.",
+          "ru": "Коллега спрашивает, давно ли ты в этом городе. Ты приехал сюда ради работы четыре года назад. Расскажи.",
+          "answer": "I moved to the city four years ago for a job."
+        },
+        {
+          "en": "The interviewer sees a different country on your CV and asks about it. Explain that you changed countries in 2023.",
+          "ru": "Интервьюер видит в резюме другую страну и спрашивает о ней. Объясни, что ты сменил страну в 2023 году.",
+          "answer": "Yes, I moved to Portugal in 2023, and I've worked remotely since then."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ Westport after college, and I've been here ever since.",
+          "answer": "I moved to Westport after college, and I've been here ever since.",
+          "ru": "Я переехал в Вестпорт после университета и с тех пор живу здесь."
+        },
+        {
+          "text": "Last year we ___ a bigger apartment because of the baby.",
+          "answer": "Last year we moved to a bigger apartment because of the baby.",
+          "ru": "В прошлом году мы переехали в квартиру побольше из-за ребёнка."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a meetup, someone hears your accent and asks if you're local. Explain when and why you came to this city.",
+          "ru": "На митапе кто-то слышит твой акцент и спрашивает, местный ли ты. Объясни, когда и почему ты приехал в этот город.",
+          "model": "No, I moved to the city about three years ago. My company opened an office here."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say when you last moved, where to, and why.",
+        "ru": "Скажи, когда ты в последний раз переезжал, куда и почему."
+      },
+      "examples": [
+        {
+          "en": "I moved to a new apartment last month, and I still can't find my charger.",
+          "ru": "В прошлом месяце я переехал в новую квартиру и до сих пор не могу найти зарядку."
+        },
+        {
+          "en": "We moved to the coast for the weather, and we don't regret it.",
+          "ru": "Мы переехали на побережье ради климата и ни о чём не жалеем."
+        }
+      ]
+    },
+    {
+      "id": "about-me.ive-been-working-as-for",
+      "kind": "pattern",
+      "form": "I've been working as … for …",
+      "variants": ["I have been working as … for …", "I've worked as … for …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Use it for a job that started in the past and is still going on. Don't say \"I work as a developer for five years\" — you need \"I've been working\".",
+        "ru": "Так говорят о работе, которая началась в прошлом и продолжается сейчас. Нельзя сказать «I work as a developer for five years» — нужно «I've been working»."
+      },
+      "cues": [
+        {
+          "en": "The interviewer asks, \"How much experience do you have?\" You're an Android developer, and you started six years ago.",
+          "ru": "Интервьюер спрашивает: «Какой у вас опыт?» Ты Android-разработчик и начал шесть лет назад.",
+          "answer": "I've been working as an Android developer for six years."
+        },
+        {
+          "en": "At a party, someone asks what you do. You're a QA engineer, and you started about three years ago. Tell them.",
+          "ru": "На вечеринке тебя спрашивают, чем ты занимаешься. Ты QA-инженер и начал примерно три года назад. Расскажи.",
+          "answer": "I've been working as a QA engineer for about three years."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've ___ a mobile developer for five years, mostly with Kotlin.",
+          "answer": "I've been working as a mobile developer for five years, mostly with Kotlin.",
+          "ru": "Я пять лет работаю мобильным разработчиком, в основном на Kotlin."
+        },
+        {
+          "text": "I've been working as a team lead ___ almost two years now.",
+          "answer": "I've been working as a team lead for almost two years now.",
+          "ru": "Я уже почти два года работаю тимлидом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter calls you and asks you to describe yourself in one sentence: your job and your experience. What do you say?",
+          "ru": "Тебе звонит рекрутер и просит описать себя одним предложением: профессия и опыт. Что скажешь?",
+          "model": "I've been working as an Android developer for five years, mostly on fintech apps."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake: you still have this job.",
+            "ru": "Исправь ошибку: ты до сих пор на этой работе."
+          },
+          "source": "I work as a developer for four years.",
+          "model": "I've been working as a developer for four years."
+        }
+      ],
+      "own": {
+        "en": "Say what you do and how long you've been doing it.",
+        "ru": "Скажи, кем ты работаешь и сколько лет."
+      },
+      "examples": [
+        {
+          "en": "I've been working as a developer for seven years, and I still learn something new every week.",
+          "ru": "Я семь лет работаю разработчиком и до сих пор каждую неделю узнаю что-то новое."
+        },
+        {
+          "en": "I've worked as a freelancer for two years, and I love the freedom.",
+          "ru": "Я два года работаю фрилансером, и мне очень нравится свобода."
+        }
+      ]
+    },
+    {
+      "id": "about-me.i-have-a-degree-in",
+      "kind": "pattern",
+      "form": "I have a degree in …",
+      "variants": [
+        "I've got a degree in …",
+        "I got my degree in …",
+        "I got a degree in …",
+        "I have a master's degree in …",
+        "I have a bachelor's degree in …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about your education. You studied computer science at university. Answer.",
+          "ru": "Интервьюер спрашивает о твоём образовании. Ты изучал информатику в университете. Ответь.",
+          "answer": "I have a degree in computer science."
+        },
+        {
+          "en": "A friend is surprised that you're a developer, because you studied economics. Explain your background.",
+          "ru": "Друг удивляется, что ты разработчик, ведь ты учился на экономиста. Объясни, как так вышло.",
+          "answer": "Yeah, I have a degree in economics, but I taught myself to code."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ applied math, but I've worked in mobile for years.",
+          "answer": "I have a degree in applied math, but I've worked in mobile for years.",
+          "ru": "По образованию я прикладной математик, но уже много лет работаю в мобильной разработке."
+        },
+        {
+          "text": "I have a ___ in physics, so I'm good with numbers.",
+          "answer": "I have a degree in physics, so I'm good with numbers.",
+          "ru": "У меня диплом физика, так что с цифрами я дружу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The job post asks for a technical education. You studied electrical engineering. The interviewer asks about your education. What do you say?",
+          "ru": "В вакансии требуется техническое образование. Ты учился на инженера-электрика. Интервьюер спрашивает о твоём образовании. Что скажешь?",
+          "model": "I have a degree in electrical engineering. It's very technical, and we did a lot of programming too."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what your degree is in and how it helps you at work. If you don't have one, say what you'd like to study.",
+        "ru": "Скажи, какая у тебя специальность по диплому и как она помогает в работе. Если диплома нет — что хотел бы изучать."
+      },
+      "examples": [
+        {
+          "en": "I have a degree in computer science, but I learned Android on my own.",
+          "ru": "У меня диплом по информатике, но Android я изучил сам."
+        },
+        {
+          "en": "I got my degree in design, and then I switched to development.",
+          "ru": "По диплому я дизайнер, а потом ушёл в разработку."
+        }
+      ]
+    },
+    {
+      "id": "about-me.i-got-into-when",
+      "kind": "pattern",
+      "form": "I got into … when …",
+      "variants": ["I first got into … when …", "I got interested in … when …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Here \"get into\" means \"start to love something and do it a lot\": I got into music, I got into coding.",
+        "ru": "Здесь get into значит «увлечься чем-то, втянуться»: I got into music, I got into coding."
+      },
+      "cues": [
+        {
+          "en": "The interviewer asks how you became a developer. It started at fourteen, with a game you wanted to change.",
+          "ru": "Интервьюер спрашивает, как ты стал разработчиком. Всё началось в четырнадцать лет с игры, которую тебе хотелось переделать.",
+          "answer": "I got into programming when I was fourteen. I wanted to change a game I played."
+        },
+        {
+          "en": "A friend asks how your love for running started. It was during the lockdown.",
+          "ru": "Друг спрашивает, с чего началась твоя любовь к бегу. Это было во время локдауна.",
+          "answer": "I got into running when everything was closed during the lockdown."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ Android when I bought my first smartphone.",
+          "answer": "I got into Android when I bought my first smartphone.",
+          "ru": "Android меня затянул, когда я купил свой первый смартфон."
+        },
+        {
+          "text": "My brother taught me chess. I got ___ it when I was ten.",
+          "answer": "My brother taught me chess. I got into it when I was ten.",
+          "ru": "Брат научил меня шахматам. Я увлёкся ими в десять лет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a meetup, someone asks, \"So how did you end up in mobile development?\" Tell the short story of how it started.",
+          "ru": "На митапе тебя спрашивают: «А как ты оказался в мобильной разработке?» Коротко расскажи, с чего всё началось.",
+          "model": "I got into mobile development when I was at university. I built a small app for our student club, and I loved it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one hobby or skill you have and say how it started.",
+        "ru": "Назови своё хобби или навык и расскажи, с чего это началось."
+      },
+      "examples": [
+        {
+          "en": "I got into photography when I was traveling a lot for work.",
+          "ru": "Фотографией я увлёкся, когда много ездил в командировки."
+        },
+        {
+          "en": "I got into Kotlin when my team decided to stop using Java.",
+          "ru": "В Kotlin я втянулся, когда наша команда решила отказаться от Java."
+        }
+      ]
+    },
+    {
+      "id": "about-me.in-my-free-time",
+      "kind": "pattern",
+      "form": "In my free time, I …",
+      "variants": ["In my spare time, I …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The interviewer smiles and asks, \"And what do you do when you're not coding?\" Tell them about your hobbies.",
+          "ru": "Интервьюер улыбается и спрашивает: «А чем вы занимаетесь, когда не пишете код?» Расскажи о своих увлечениях.",
+          "answer": "In my free time, I play basketball and cook for my friends."
+        },
+        {
+          "en": "On a date, the other person asks what you like to do after work. Answer.",
+          "ru": "На свидании тебя спрашивают, чем ты любишь заниматься после работы. Ответь.",
+          "answer": "In my free time, I mostly read and go hiking."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ like to fix old bikes.",
+          "answer": "In my free time, I like to fix old bikes.",
+          "ru": "В свободное время я люблю чинить старые велосипеды."
+        },
+        {
+          "text": "In my ___ time, I go to the pool or watch old movies.",
+          "answer": "In my free time, I go to the pool or watch old movies.",
+          "ru": "В свободное время я хожу в бассейн или смотрю старые фильмы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new teammate asks what you do on weekday evenings. You have two hobbies. Tell them about both.",
+          "ru": "Новый коллега спрашивает, чем ты занимаешься по вечерам в будни. У тебя два хобби. Расскажи про оба.",
+          "model": "In my free time, I go climbing, and I'm also learning to play the piano."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name two things you really do in your free time.",
+        "ru": "Назови две вещи, которыми ты на самом деле занимаешься в свободное время."
+      },
+      "examples": [
+        {
+          "en": "In my free time, I work on a small app for tracking plants.",
+          "ru": "В свободное время я делаю небольшое приложение, чтобы следить за растениями."
+        },
+        {
+          "en": "In my spare time, I just relax with my family.",
+          "ru": "В свободное время я просто отдыхаю с семьёй."
+        }
+      ]
+    },
+    {
+      "id": "about-me.im-really-into",
+      "kind": "pattern",
+      "form": "I'm really into …",
+      "variants": ["I'm into …", "I am really into …", "I've been really into …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "On a video call, a coworker notices a guitar behind you and asks about it. Say how much you love playing.",
+          "ru": "На видеозвонке коллега замечает у тебя за спиной гитару и спрашивает о ней. Скажи, как сильно ты любишь играть.",
+          "answer": "Oh, yeah, I'm really into music. I play almost every evening."
+        },
+        {
+          "en": "A friend suggests a board game night. You love board games. React.",
+          "ru": "Друг предлагает вечер настольных игр. Ты обожаешь настолки. Отреагируй.",
+          "answer": "Count me in! I'm really into board games."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm really ___ coffee. I even roast my own beans.",
+          "answer": "I'm really into coffee. I even roast my own beans.",
+          "ru": "Я фанат кофе. Даже сам обжариваю зёрна."
+        },
+        {
+          "text": "These days ___ sci-fi books, especially old ones.",
+          "answer": "These days I'm really into sci-fi books, especially old ones.",
+          "ru": "Сейчас я увлекаюсь фантастикой, особенно старой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Do you follow new things in Android?\" You love Jetpack Compose and use it in your side projects. What do you say?",
+          "ru": "Интервьюер спрашивает: «Следите за новинками в Android?» Ты обожаешь Jetpack Compose и используешь его в своих проектах. Что скажешь?",
+          "model": "Yes, I'm really into Jetpack Compose right now. I use it in all my side projects."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you're really into these days and how much time you spend on it.",
+        "ru": "Скажи, чем ты сейчас увлекаешься и сколько времени этому уделяешь."
+      },
+      "examples": [
+        {
+          "en": "I'm really into hiking, so I spend most weekends in the mountains.",
+          "ru": "Я очень люблю походы, так что почти все выходные провожу в горах."
+        },
+        {
+          "en": "My son is into dinosaurs, and honestly, I'm into them too now.",
+          "ru": "Сын помешан на динозаврах, и, честно говоря, я теперь тоже."
+        }
+      ]
+    },
+    {
+      "id": "about-me.i-live-with",
+      "kind": "pattern",
+      "form": "I live with …",
+      "variants": ["I'm living with …", "I currently live with …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague asks if you live on your own. You share an apartment with your partner and a very lazy cat.",
+          "ru": "Коллега спрашивает, живёшь ли ты один. Ты делишь квартиру с партнёром и очень ленивым котом.",
+          "answer": "No, I live with my partner and a very lazy cat."
+        },
+        {
+          "en": "A friend wonders why you never invite people over. Your place is full: you share it with two roommates.",
+          "ru": "Друг удивляется, почему ты никогда не зовёшь гостей. У тебя тесно: в квартире с тобой ещё двое соседей.",
+          "answer": "I live with two roommates, so there's not much space."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ my parents for now, but I'm looking for my own place.",
+          "answer": "I live with my parents for now, but I'm looking for my own place.",
+          "ru": "Пока я живу с родителями, но ищу своё жильё."
+        },
+        {
+          "text": "I live ___ my wife, our two kids and a dog.",
+          "answer": "I live with my wife, our two kids and a dog.",
+          "ru": "Я живу с женой, двумя детьми и собакой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During an interview call, a child runs into your room and waves at the camera. The interviewer laughs. Explain who it was and who else is at home.",
+          "ru": "Во время собеседования в комнату вбегает ребёнок и машет в камеру. Интервьюер смеётся. Объясни, кто это был и кто ещё живёт с тобой.",
+          "model": "Sorry! That was my son. I live with my wife and our two kids, so it's never really quiet."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say who you live with — family, roommates, pets — or that you live on your own.",
+        "ru": "Скажи, с кем ты живёшь: семья, соседи, питомцы — или что живёшь один."
+      },
+      "examples": [
+        {
+          "en": "I live with my sister. She's a doctor, so she's hardly ever home.",
+          "ru": "Я живу с сестрой. Она врач, так что почти не бывает дома."
+        },
+        {
+          "en": "I live with a dog who thinks my keyboard is his bed.",
+          "ru": "Я живу с собакой, которая считает мою клавиатуру своей лежанкой."
+        }
+      ]
+    },
+    {
+      "id": "about-me.my-native-language-is",
+      "kind": "pattern",
+      "form": "My native language is …",
+      "variants": ["My first language is …", "… is my native language"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks which languages you speak. Start with the one you've spoken since you were a baby.",
+          "ru": "Интервьюер спрашивает, на каких языках ты говоришь. Начни с того, на котором говоришь с младенчества.",
+          "answer": "My native language is Russian, and I speak English at work every day."
+        },
+        {
+          "en": "A coworker hears you on the phone with your mom and asks what language that was.",
+          "ru": "Коллега слышит, как ты говоришь по телефону с мамой, и спрашивает, что это был за язык.",
+          "answer": "Oh, that was Russian. Russian is my native language."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My native ___ is Russian, but I read all the docs in English.",
+          "answer": "My native language is Russian, but I read all the docs in English.",
+          "ru": "Мой родной язык — русский, но всю документацию я читаю на английском."
+        },
+        {
+          "text": "___ Polish, and I also speak English and some German.",
+          "answer": "My native language is Polish, and I also speak English and some German.",
+          "ru": "Мой родной язык — польский, ещё я говорю по-английски и немного по-немецки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of the interview, the recruiter asks if you spoke English as a child. Answer honestly and say how you use English at work.",
+          "ru": "В конце собеседования рекрутер спрашивает, говорил ли ты по-английски в детстве. Ответь честно и скажи, как ты используешь английский на работе.",
+          "model": "No, my native language is Russian. But I've used English at work for years: docs, code reviews and calls."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what your native language is, which other languages you speak and how well.",
+        "ru": "Скажи, какой у тебя родной язык, на каких ещё языках ты говоришь и насколько хорошо."
+      },
+      "examples": [
+        {
+          "en": "My native language is Spanish, so English spelling still surprises me.",
+          "ru": "Мой родной язык — испанский, так что английская орфография меня до сих пор удивляет."
+        },
+        {
+          "en": "My first language is Russian, but I've been speaking English at work for years.",
+          "ru": "Мой первый язык — русский, но по-английски я на работе говорю уже много лет."
+        }
+      ]
+    },
+    {
+      "id": "about-me.a-fun-fact-about-me-is",
+      "kind": "pattern",
+      "form": "A fun fact about me is …",
+      "variants": ["Fun fact about me: …", "One fun fact about me is …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "On your first day, the team asks everyone to share something unusual about themselves. You once lived on a boat for a month.",
+          "ru": "В твой первый день команда просит каждого рассказать о себе что-то необычное. Ты однажды месяц прожил на лодке.",
+          "answer": "A fun fact about me is that I once lived on a boat for a month."
+        },
+        {
+          "en": "You're finishing your self-introduction and want to add a surprising, friendly detail. You can juggle.",
+          "ru": "Ты заканчиваешь рассказ о себе и хочешь добавить неожиданную и располагающую деталь. Ты умеешь жонглировать.",
+          "answer": "And a fun fact about me is that I can juggle. I learned it during a long winter."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A fun ___ about me is that I've visited twenty countries.",
+          "answer": "A fun fact about me is that I've visited twenty countries.",
+          "ru": "Интересный факт обо мне: я побывал в двадцати странах."
+        },
+        {
+          "text": "Okay, ___ that I was a chess champion at school.",
+          "answer": "Okay, a fun fact about me is that I was a chess champion at school.",
+          "ru": "Ладно, вот забавный факт обо мне: в школе я был чемпионом по шахматам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An icebreaker on a team call: \"Tell us something about you that's not on your LinkedIn.\" You built your first app for your grandmother. What do you say?",
+          "ru": "Знакомство на командном созвоне: «Расскажите о себе то, чего нет в вашем LinkedIn». Своё первое приложение ты сделал для бабушки. Что скажешь?",
+          "model": "A fun fact about me is that I built my first app for my grandmother. It was one big button that called me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share a real fun fact about yourself that most of your coworkers don't know.",
+        "ru": "Расскажи о себе настоящий забавный факт, которого не знает большинство коллег."
+      },
+      "examples": [
+        {
+          "en": "A fun fact about me is that I don't drink coffee at all, just tea.",
+          "ru": "Забавный факт обо мне: я вообще не пью кофе, только чай."
+        },
+        {
+          "en": "Fun fact about me: I wrote my first line of code on a calculator.",
+          "ru": "Забавный факт: свою первую строчку кода я написал на калькуляторе."
+        }
+      ]
+    },
+    {
+      "id": "about-me.im-the-kind-of-person-who",
+      "kind": "pattern",
+      "form": "I'm the kind of person who …",
+      "variants": ["I'm the type of person who …", "I am the kind of person who …", "I'm not the kind of person who …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks how you deal with bugs that nobody else can fix. You never give up until you find the cause.",
+          "ru": "Интервьюер спрашивает, как ты справляешься с багами, которые никто не может починить. Ты не сдаёшься, пока не найдёшь причину.",
+          "answer": "I'm the kind of person who doesn't give up until I find the cause."
+        },
+        {
+          "en": "A friend wonders why you're always early. Explain what you're like.",
+          "ru": "Друг удивляется, почему ты всегда приходишь заранее. Объясни, какой у тебя характер.",
+          "answer": "I'm the kind of person who hates being late."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm the ___ of person who plans everything in advance.",
+          "answer": "I'm the kind of person who plans everything in advance.",
+          "ru": "Я из тех, кто всё планирует заранее."
+        },
+        {
+          "text": "Honestly, ___ asks a lot of questions at the start of a project.",
+          "answer": "Honestly, I'm the kind of person who asks a lot of questions at the start of a project.",
+          "ru": "Честно говоря, я из тех, кто в начале проекта задаёт много вопросов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"How do you learn new technologies?\" You like to build a small project right away instead of reading for weeks. What do you say?",
+          "ru": "Интервьюер спрашивает: «Как вы осваиваете новые технологии?» Ты любишь сразу сделать маленький проект, а не читать неделями. Что скажешь?",
+          "model": "I'm the kind of person who learns by doing, so I usually build a small project right away."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe one real habit or quality of yours with this phrase.",
+        "ru": "Опиши с этой фразой одну свою настоящую привычку или черту характера."
+      },
+      "examples": [
+        {
+          "en": "I'm the kind of person who needs a quiet place to focus.",
+          "ru": "Мне, чтобы сосредоточиться, нужно тихое место — такой уж я человек."
+        },
+        {
+          "en": "I'm not the kind of person who complains. I'd rather fix the problem.",
+          "ru": "Я не из тех, кто жалуется. Я лучше исправлю проблему."
+        }
+      ]
+    },
+    {
+      "id": "about-me.im-a-person",
+      "kind": "pattern",
+      "form": "I'm a … person",
+      "variants": ["I'm not a … person", "I'm not really a … person", "I'm more of a … person", "I am a … person"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "The word before \"person\" says what you like or what you're like: a morning person wakes up easily, a people person loves talking to people, a dog person prefers dogs.",
+        "ru": "Слово перед person говорит, что ты любишь или какой ты: a morning person — жаворонок, a people person — любит общаться, a dog person — собачник."
+      },
+      "cues": [
+        {
+          "en": "Your team wants to move the daily call to 8 a.m. Early mornings are your best time, so you're happy about it.",
+          "ru": "Команда хочет перенести ежедневный созвон на 8 утра. Раннее утро — твоё лучшее время, так что ты рад.",
+          "answer": "Works for me. I'm a morning person."
+        },
+        {
+          "en": "A friend asks if you prefer cats or dogs. You love dogs much more.",
+          "ru": "Друг спрашивает, кто тебе больше нравится — кошки или собаки. Собак ты любишь гораздо больше.",
+          "answer": "Definitely dogs. I'm a dog person."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please don't call me before ten. I'm not a morning ___.",
+          "answer": "Please don't call me before ten. I'm not a morning person.",
+          "ru": "Пожалуйста, не звони мне до десяти. Я не жаворонок."
+        },
+        {
+          "text": "I love meeting new people. ___ people person.",
+          "answer": "I love meeting new people. I'm a people person.",
+          "ru": "Я люблю знакомиться с новыми людьми. Я очень общительный."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A coworker invites you to a big, loud party with a hundred people. You prefer quiet evenings with two or three friends. Say no politely.",
+          "ru": "Коллега зовёт тебя на шумную вечеринку на сто человек. Ты больше любишь тихие вечера с парой друзей. Вежливо откажись.",
+          "model": "Thanks, but I'm not really a party person. Maybe we can grab dinner instead?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what kind of person you are: a morning or night person, a cat or dog person, a city or nature person.",
+        "ru": "Скажи, какой ты: жаворонок или сова, кошатник или собачник, любишь город или природу."
+      },
+      "examples": [
+        {
+          "en": "I'm a night person, so I do my best work after nine p.m.",
+          "ru": "Я сова, так что лучше всего работаю после девяти вечера."
+        },
+        {
+          "en": "— Coffee? — Thanks, but I'm more of a tea person.",
+          "ru": "— Кофе? — Спасибо, но я скорее по чаю."
+        }
+      ]
+    },
+    {
+      "id": "about-me.id-describe-myself-as",
+      "kind": "pattern",
+      "form": "I'd describe myself as …",
+      "variants": ["I would describe myself as …", "My friends would describe me as …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks what kind of colleague you are. Answer with three words: calm, curious and reliable.",
+          "ru": "Интервьюер спрашивает, какой ты коллега. Ответь тремя словами: спокойный, любознательный и надёжный.",
+          "answer": "I'd describe myself as calm, curious and reliable."
+        },
+        {
+          "en": "A new friend asks what your friends think of you. They say you're funny and a bit chaotic.",
+          "ru": "Новый знакомый спрашивает, что о тебе думают друзья. Они говорят, что ты весёлый и немного хаотичный.",
+          "answer": "My friends would describe me as funny and a little chaotic."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a team player who can also work alone.",
+          "answer": "I'd describe myself as a team player who can also work alone.",
+          "ru": "Я бы назвал себя командным игроком, который умеет работать и самостоятельно."
+        },
+        {
+          "text": "I'd ___ myself as a quiet person, but I talk a lot about code.",
+          "answer": "I'd describe myself as a quiet person, but I talk a lot about code.",
+          "ru": "Вообще я человек тихий, но про код могу говорить много."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of the interview, the hiring manager asks for three words about you. You want to sound honest, not perfect. What do you say?",
+          "ru": "В конце собеседования нанимающий менеджер просит назвать три слова о себе. Ты хочешь прозвучать честно, а не идеально. Что скажешь?",
+          "model": "I'd describe myself as curious, patient and sometimes a bit too detail-oriented."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Choose three true words about yourself and say them with this phrase.",
+        "ru": "Выбери три правдивых слова о себе и скажи их с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "I'd describe myself as a calm person, even before a big release.",
+          "ru": "Я бы назвал себя спокойным человеком — даже перед большим релизом."
+        },
+        {
+          "en": "My friends would describe me as loyal, but a bit stubborn.",
+          "ru": "Друзья сказали бы, что я верный, но немного упрямый."
+        }
+      ]
+    },
+    {
+      "id": "about-me.thats-a-bit-about-me",
+      "kind": "formula",
+      "form": "That's a bit about me",
+      "variants": ["That's a little bit about me", "That's a little about me", "That is a bit about me"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You've told the interviewer about your work, studies and hobbies. Wrap it up so they know it's their turn.",
+          "ru": "Ты рассказал интервьюеру о работе, учёбе и увлечениях. Подведи черту, чтобы было понятно: теперь их очередь.",
+          "answer": "So yeah, that's a bit about me."
+        },
+        {
+          "en": "You introduced yourself at your first meeting with a new team. Finish your short intro.",
+          "ru": "Ты представился на первой встрече с новой командой. Закончи своё короткое знакомство.",
+          "answer": "And that's a bit about me. I'm really happy to join the team!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I also love hiking and old movies. So ___ about me.",
+          "answer": "I also love hiking and old movies. So that's a bit about me.",
+          "ru": "А ещё я люблю походы и старое кино. Вот, в общем-то, и всё обо мне."
+        },
+        {
+          "text": "___ Do you have any questions for me?",
+          "answer": "That's a bit about me. Do you have any questions for me?",
+          "ru": "Вот немного обо мне. Есть ли у вас вопросы ко мне?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The recruiter asked, \"Tell me about yourself.\" You talked for about a minute about your Android experience. Finish your answer and give the floor back.",
+          "ru": "Рекрутер попросил: «Расскажите о себе». Ты около минуты говорил о своём опыте в Android. Закончи ответ и передай слово обратно.",
+          "model": "Lately I've been focusing on Jetpack Compose. So, that's a bit about me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Introduce yourself in three sentences — where you're from, what you do, a hobby — and finish with this phrase.",
+        "ru": "Представься в трёх фразах — откуда ты, чем занимаешься, какое у тебя хобби — и закончи этим выражением."
+      },
+      "examples": [
+        {
+          "en": "That's a little bit about me. What would you like to know more about?",
+          "ru": "Вот вкратце обо мне. О чём бы вы хотели узнать подробнее?"
+        },
+        {
+          "en": "And I have two cats. Okay, that's a bit about me!",
+          "ru": "И у меня два кота. Ну вот, это немного обо мне!"
+        }
+      ]
+    }
+  ]
+}

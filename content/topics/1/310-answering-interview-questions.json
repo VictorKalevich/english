@@ -1,0 +1,857 @@
+{
+  "id": "answering-interview-questions",
+  "stage": 1,
+  "order": 310,
+  "title": {
+    "en": "Answering interview questions",
+    "ru": "Ответы на вопросы на собеседовании"
+  },
+  "benefit": {
+    "en": "Give short, clear answers: the main point first, then a reason, an example, the result and the lesson.",
+    "ru": "Отвечать коротко и понятно: сначала главное, потом причина, пример, результат и вывод."
+  },
+  "items": [
+    {
+      "id": "answering-interview-questions.the-short-answer-is",
+      "kind": "pattern",
+      "form": "The short answer is …",
+      "variants": ["Short answer: …", "The quick answer is …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks, \"Have you worked with Kotlin coroutines?\" Yes, a lot. Give the main answer first, then add details.",
+          "ru": "Интервьюер спрашивает: «Вы работали с корутинами в Kotlin?» Да, много. Сначала дай главный ответ, потом детали.",
+          "answer": "The short answer is yes. I've used them in every project for the last three years."
+        },
+        {
+          "en": "A friend asks if moving to another city was worth it. It's complicated, but mostly yes. Start with the main point.",
+          "ru": "Друг спрашивает, стоил ли того переезд в другой город. Всё сложно, но в основном да. Начни с главного.",
+          "answer": "The short answer is yes, but it wasn't easy."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The short ___ is no, but let me explain why.",
+          "answer": "The short answer is no, but let me explain why.",
+          "ru": "Если коротко, то нет, но давайте объясню почему."
+        },
+        {
+          "text": "___ yes, we write tests for all new code.",
+          "answer": "The short answer is yes, we write tests for all new code.",
+          "ru": "Если коротко — да, мы пишем тесты на весь новый код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Could you also work on our backend?\" You know some Ktor, but you're mostly a mobile developer. Answer honestly, main point first.",
+          "ru": "Интервьюер спрашивает: «А с нашим бэкендом сможете работать?» Ты немного знаешь Ktor, но в основном ты мобильный разработчик. Ответь честно, начав с главного.",
+          "model": "The short answer is yes, a little. I know some Ktor, but I'm mostly a mobile developer."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Answer the question \"Do you like your job?\" Start with the short answer, then explain.",
+        "ru": "Ответь на вопрос «Тебе нравится твоя работа?»: начни с короткого ответа, потом объясни."
+      },
+      "examples": [
+        {
+          "en": "The short answer is no, we don't use Flutter. The long answer is more interesting.",
+          "ru": "Если коротко, то нет, Flutter мы не используем. А если подробно — там всё интереснее."
+        },
+        {
+          "en": "Short answer: it works. Long answer: it needs a refactor.",
+          "ru": "Коротко: работает. А если подробно — нужен рефакторинг."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.there-are-two-reasons",
+      "kind": "pattern",
+      "form": "There are two reasons …",
+      "variants": ["There are two main reasons …", "There are a couple of reasons …", "There are three reasons …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks why you want to join their company. Two things attract you: their product and their team. Say them in order.",
+          "ru": "Интервьюер спрашивает, почему ты хочешь к ним в компанию. Тебя привлекают две вещи: их продукт и их команда. Назови их по порядку.",
+          "answer": "There are two reasons. First, I love your product. Second, I've heard great things about the team."
+        },
+        {
+          "en": "A friend asks why you stopped going to the gym. It got expensive, and it's far from home.",
+          "ru": "Друг спрашивает, почему ты перестал ходить в спортзал. Он подорожал, и до него далеко от дома.",
+          "answer": "There are two reasons: it got too expensive, and it's really far from my place."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There are two ___ why I'm leaving: growth and remote work.",
+          "answer": "There are two reasons why I'm leaving: growth and remote work.",
+          "ru": "Я ухожу по двум причинам: хочу расти и работать удалённо."
+        },
+        {
+          "text": "___ we chose Compose. It's faster to build UI, and it's easier to test.",
+          "answer": "There are two reasons we chose Compose. It's faster to build UI, and it's easier to test.",
+          "ru": "Мы выбрали Compose по двум причинам: интерфейс делается быстрее, и тестировать проще."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Why do you prefer a remote job?\" Give two clear arguments and number them.",
+          "ru": "Интервьюер спрашивает: «Почему вы предпочитаете удалённую работу?» Приведи два чётких довода и пронумеруй их.",
+          "model": "There are two main reasons. First, I focus better at home. Second, I save two hours a day on the commute."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say why you're learning English. Give two real reasons.",
+        "ru": "Скажи, зачем ты учишь английский. Назови две настоящие причины."
+      },
+      "examples": [
+        {
+          "en": "There are two reasons I like this job: the people and the product.",
+          "ru": "Мне нравится эта работа по двум причинам: люди и продукт."
+        },
+        {
+          "en": "There are a couple of reasons the app is slow. The biggest one is the images.",
+          "ru": "Приложение тормозит по нескольким причинам. Главная — картинки."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.to-give-you-some-context",
+      "kind": "pattern",
+      "form": "To give you some context, …",
+      "variants": ["To give you a bit of context, …", "To give you a little context, …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about a hard decision at work. Before the story, describe the situation: a small team and a very tight deadline.",
+          "ru": "Интервьюер спрашивает о трудном решении на работе. Перед историей опиши обстановку: маленькая команда и очень сжатые сроки.",
+          "answer": "To give you some context, we were a team of three, and the deadline was in two weeks."
+        },
+        {
+          "en": "A friend asks why you got so angry at a waiter. First, explain what happened before that.",
+          "ru": "Друг спрашивает, почему ты так разозлился на официанта. Сначала объясни, что было до этого.",
+          "answer": "To give you some context, we waited an hour for our food, and then he brought the wrong order."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "To give you some ___, the app had over a million users at the time.",
+          "answer": "To give you some context, the app had over a million users at the time.",
+          "ru": "Для понимания: у приложения тогда было больше миллиона пользователей."
+        },
+        {
+          "text": "___ our old app was written in Java and had no tests at all.",
+          "answer": "To give you some context, our old app was written in Java and had no tests at all.",
+          "ru": "Немного предыстории: наше старое приложение было написано на Java и вообще без тестов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Tell me about a time you missed a deadline.\" Describe the project and the situation before you explain what went wrong.",
+          "ru": "Интервьюер просит: «Расскажите о случае, когда вы сорвали дедлайн». Опиши проект и обстановку, прежде чем объяснять, что пошло не так.",
+          "model": "Sure. To give you some context, we were building a banking app, and the bank changed the requirements twice."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a short story from your week. Set the scene first with this phrase.",
+        "ru": "Расскажи короткую историю из своей недели. Сначала обрисуй обстановку этой фразой."
+      },
+      "examples": [
+        {
+          "en": "To give you some context, I was the only Android developer on the project.",
+          "ru": "Для понимания: я был единственным Android-разработчиком на проекте."
+        },
+        {
+          "en": "To give you a bit of context, this happened during my first month there.",
+          "ru": "Немного предыстории: это было в мой первый месяц там."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.in-my-last-job",
+      "kind": "pattern",
+      "form": "In my last job, …",
+      "variants": ["In my previous job, …", "In my last role, …", "In my previous role, …", "At my last job, …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks if you've ever worked with payments. You did, at the company before your current one. Start with where it was.",
+          "ru": "Интервьюер спрашивает, работал ли ты когда-нибудь с платежами. Да — в компании, где ты работал до нынешней. Начни с того, где это было.",
+          "answer": "Yes. In my last job, I built the whole payment flow."
+        },
+        {
+          "en": "A friend asks if you've ever had a bad boss. You had one at the company before this one.",
+          "ru": "Друг спрашивает, был ли у тебя когда-нибудь плохой начальник. Был — в компании до нынешней.",
+          "answer": "Oh yeah. In my last job, my boss changed priorities every day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "In my ___ job, I was the only mobile developer.",
+          "answer": "In my last job, I was the only mobile developer.",
+          "ru": "На прошлой работе я был единственным мобильным разработчиком."
+        },
+        {
+          "text": "___ we released every two weeks, so I know how to work fast.",
+          "answer": "In my previous role, we released every two weeks, so I know how to work fast.",
+          "ru": "На предыдущем месте мы выпускали релиз раз в две недели, так что работать быстро я умею."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Have you ever mentored junior developers?\" You helped two juniors at the company you left last year. What do you say?",
+          "ru": "Интервьюер спрашивает: «Вы когда-нибудь были наставником для джунов?» В компании, откуда ты ушёл в прошлом году, ты помогал двум джунам. Что скажешь?",
+          "model": "Yes. In my last job, I mentored two junior developers. We had a call every week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say one thing you learned or did in your last job — or at your last school.",
+        "ru": "Скажи, чему ты научился или что делал на прошлой работе — или там, где учился раньше."
+      },
+      "examples": [
+        {
+          "en": "In my last job, we had no QA team, so developers tested everything.",
+          "ru": "На прошлой работе у нас не было тестировщиков, так что всё проверяли сами разработчики."
+        },
+        {
+          "en": "At my last job, I learned how to say no to extra tasks.",
+          "ru": "На прошлой работе я научился отказываться от лишних задач."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.the-problem-was-that",
+      "kind": "pattern",
+      "form": "The problem was that …",
+      "variants": ["The problem was …", "The issue was that …", "The problem is that …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about a project that went wrong. Explain the main difficulty: the API changed every week.",
+          "ru": "Интервьюер спрашивает о проекте, который пошёл не так. Объясни главную трудность: API менялся каждую неделю.",
+          "answer": "The problem was that the API changed every week."
+        },
+        {
+          "en": "A friend asks why your trip was so bad. Your flight got canceled, and you lost a whole day.",
+          "ru": "Друг спрашивает, почему поездка была такой неудачной. Рейс отменили, и ты потерял целый день.",
+          "answer": "The problem was that our flight got canceled, so we lost a whole day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The ___ was that nobody owned the old code.",
+          "answer": "The problem was that nobody owned the old code.",
+          "ru": "Проблема была в том, что за старый код никто не отвечал."
+        },
+        {
+          "text": "Everything worked on my phone. ___ it crashed on older devices.",
+          "answer": "Everything worked on my phone. The problem was that it crashed on older devices.",
+          "ru": "На моём телефоне всё работало. Проблема была в том, что на старых устройствах приложение падало."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Tell me about a conflict on your team.\" Two developers wanted different architectures, and the work stopped. Describe what went wrong.",
+          "ru": "Интервьюер просит: «Расскажите о конфликте в команде». Два разработчика хотели разную архитектуру, и работа встала. Опиши, в чём была загвоздка.",
+          "model": "The problem was that two of us wanted different architectures, and for a week nobody could move forward."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that went wrong for you recently. Say what the problem was.",
+        "ru": "Вспомни что-то, что недавно пошло не так. Скажи, в чём была проблема."
+      },
+      "examples": [
+        {
+          "en": "The problem was that we didn't have any logs, so we couldn't find the bug.",
+          "ru": "Проблема была в том, что у нас не было логов, и мы не могли найти баг."
+        },
+        {
+          "en": "The issue was that the design changed after we finished the screen.",
+          "ru": "Загвоздка была в том, что дизайн поменялся, когда экран был уже готов."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.what-i-did-was",
+      "kind": "pattern",
+      "form": "What I did was …",
+      "variants": ["What we did was …", "What I decided to do was …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "This structure puts the spotlight on your action. After \"was\", the verb usually comes without \"to\": What I did was call the client.",
+        "ru": "Такая конструкция выделяет твоё действие. После was глагол обычно идёт без to: What I did was call the client."
+      },
+      "cues": [
+        {
+          "en": "You're telling the interviewer about a slow app. Now explain your action: you added caching for images.",
+          "ru": "Ты рассказываешь интервьюеру о медленном приложении. Теперь объясни, что ты предпринял: добавил кеширование картинок.",
+          "answer": "What I did was add caching for all the images."
+        },
+        {
+          "en": "A friend asks how you finally stopped checking your phone at night. You started leaving it in the kitchen.",
+          "ru": "Друг спрашивает, как ты наконец перестал проверять телефон по ночам. Ты стал оставлять его на кухне.",
+          "answer": "What I did was leave my phone in the kitchen every night."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "So what I ___ was write a small script to test all the screens.",
+          "answer": "So what I did was write a small script to test all the screens.",
+          "ru": "В общем, я написал небольшой скрипт, чтобы протестировать все экраны."
+        },
+        {
+          "text": "The crash only happened on Samsung phones. ___ borrow one from a friend.",
+          "answer": "The crash only happened on Samsung phones. What I did was borrow one from a friend.",
+          "ru": "Падение было только на телефонах Samsung. Тогда я одолжил такой у друга."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks how you dealt with a conflict. You set up a call where both developers showed their ideas, and the team voted. Describe your action.",
+          "ru": "Интервьюер спрашивает, как ты разрешил конфликт. Ты устроил созвон, где оба разработчика показали свои идеи, а команда проголосовала. Опиши, что ты сделал.",
+          "model": "What I did was set up a call where they both showed their ideas, and then the team voted."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small problem you solved recently. Say what you did with this phrase.",
+        "ru": "Вспомни небольшую проблему, которую ты недавно решил. Скажи этой фразой, что ты сделал."
+      },
+      "examples": [
+        {
+          "en": "What I did was split the big task into five small ones.",
+          "ru": "Я разбил большую задачу на пять маленьких."
+        },
+        {
+          "en": "What we did was move all the heavy work to a background thread.",
+          "ru": "Мы перенесли всю тяжёлую работу в фоновый поток."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.let-me-give-you-an-example",
+      "kind": "formula",
+      "form": "Let me give you an example",
+      "variants": ["Let me give you a quick example", "I can give you an example", "Here's an example"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks, \"Are you good under pressure?\" Saying yes isn't enough. Offer a real story from last year.",
+          "ru": "Интервьюер спрашивает: «Вы хорошо работаете под давлением?» Просто сказать «да» мало. Предложи реальную историю из прошлого года.",
+          "answer": "I think so. Let me give you an example from last year."
+        },
+        {
+          "en": "Your friend doesn't believe that your cat is smart. Prove it with a story.",
+          "ru": "Друг не верит, что твой кот умный. Докажи это историей.",
+          "answer": "Oh, he is. Let me give you an example. He opens the fridge by himself."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I enjoy working with designers. ___ from my current job.",
+          "answer": "I enjoy working with designers. Let me give you an example from my current job.",
+          "ru": "Мне нравится работать с дизайнерами. Приведу пример с нынешней работы."
+        },
+        {
+          "text": "Let me give you a ___ example. Last month our app crashed during a big sale.",
+          "answer": "Let me give you a quick example. Last month our app crashed during a big sale.",
+          "ru": "Приведу быстрый пример. В прошлом месяце наше приложение упало во время большой распродажи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"How do you work with people who disagree with you?\" You don't want to answer in general words. What do you say?",
+          "ru": "Интервьюер спрашивает: «Как вы работаете с теми, кто с вами не согласен?» Ты не хочешь отвечать общими словами. Что скажешь?",
+          "model": "I try to listen first. Let me give you an example. Last spring, our designer and I disagreed about a screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one good quality you have, then prove it: start a short story with this phrase.",
+        "ru": "Назови одно своё хорошее качество, а потом докажи его: начни короткую историю с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "Let me give you an example, so it's not just words.",
+          "ru": "Приведу пример, чтобы это были не просто слова."
+        },
+        {
+          "en": "I can give you an example from a real project, if that helps.",
+          "ru": "Могу привести пример из реального проекта, если это поможет."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.as-a-result",
+      "kind": "formula",
+      "form": "As a result, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You told the interviewer that you made the app start faster. Now say what happened next: the rating went up from 3.9 to 4.5.",
+          "ru": "Ты рассказал интервьюеру, что ускорил запуск приложения. Теперь скажи, к чему это привело: рейтинг вырос с 3,9 до 4,5.",
+          "answer": "As a result, our rating went up from 3.9 to 4.5."
+        },
+        {
+          "en": "You tell a friend that you started walking to work. Say what changed because of it: you sleep better and feel less tired.",
+          "ru": "Ты рассказываешь другу, что начал ходить на работу пешком. Скажи, что изменилось: ты лучше спишь и меньше устаёшь.",
+          "answer": "As a result, I sleep better and feel much less tired."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We added tests to every pull request. As a ___, we had half as many bugs in production.",
+          "answer": "We added tests to every pull request. As a result, we had half as many bugs in production.",
+          "ru": "Мы добавили тесты в каждый пул-реквест. В итоге багов в продакшене стало вдвое меньше."
+        },
+        {
+          "text": "I missed the bus. ___ I was late for my first meeting.",
+          "answer": "I missed the bus. As a result, I was late for my first meeting.",
+          "ru": "Я опоздал на автобус. В результате опоздал и на первую встречу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks about your best project. You moved the app to Compose, and a new screen now takes two days instead of five. Finish with the result.",
+          "ru": "Интервьюер спрашивает о твоём лучшем проекте. Ты перевёл приложение на Compose, и новый экран теперь делается за два дня вместо пяти. Закончи результатом.",
+          "model": "We moved the app to Compose. As a result, a new screen now takes two days instead of five."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one habit you changed and say what happened as a result.",
+        "ru": "Назови одну привычку, которую ты изменил, и скажи, к чему это привело."
+      },
+      "examples": [
+        {
+          "en": "As a result, the team spent less time on bugs and more on new features.",
+          "ru": "В итоге команда тратила меньше времени на баги и больше на новые функции."
+        },
+        {
+          "en": "It rained all week. As a result, we stayed home and played board games.",
+          "ru": "Всю неделю шёл дождь. В итоге мы сидели дома и играли в настолки."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.what-i-learned-is",
+      "kind": "pattern",
+      "form": "What I learned is …",
+      "variants": ["What I learned was …", "What I learned from … is …", "What I learned from … was …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You finished a story about a failed release. The interviewer wants the lesson. Yours: always test on real devices.",
+          "ru": "Ты рассказал историю о неудачном релизе. Интервьюер ждёт вывода. Твой вывод: всегда тестировать на реальных устройствах.",
+          "answer": "What I learned is that you always need to test on real devices."
+        },
+        {
+          "en": "A friend asks about your first year as a parent. Share the main lesson: sleep is everything.",
+          "ru": "Друг спрашивает про твой первый год в роли родителя. Поделись главным выводом: сон — это всё.",
+          "answer": "What I learned is that sleep is everything."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "What I ___ is to ask questions early, not at the end.",
+          "answer": "What I learned is to ask questions early, not at the end.",
+          "ru": "Я понял, что вопросы надо задавать сразу, а не в конце."
+        },
+        {
+          "text": "It was a hard project. ___ that small releases are safer.",
+          "answer": "It was a hard project. What I learned from it is that small releases are safer.",
+          "ru": "Это был тяжёлый проект. Из него я вынес, что небольшие релизы безопаснее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Tell me about a mistake you made.\" You told the story: you deleted a test database by accident. Now finish with the lesson.",
+          "ru": "Интервьюер просит: «Расскажите о своей ошибке». Ты рассказал историю: случайно удалил тестовую базу данных. Теперь закончи выводом.",
+          "model": "What I learned is to always double-check which database I'm connected to."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a mistake you made in the past. Say what you learned from it.",
+        "ru": "Вспомни ошибку, которую ты когда-то совершил. Скажи, чему она тебя научила."
+      },
+      "examples": [
+        {
+          "en": "What I learned from that project is how important good communication is.",
+          "ru": "Тот проект научил меня, как важна хорошая коммуникация."
+        },
+        {
+          "en": "What I learned was simple: don't release on Friday.",
+          "ru": "Вывод был простой: не выпускай релизы в пятницу."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.looking-back-i-would",
+      "kind": "pattern",
+      "form": "Looking back, I would …",
+      "variants": ["Looking back, I'd …", "Looking back, I should have …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "To talk about the past, say \"I would have done\" or \"I'd have done\": Looking back, I would have asked for help sooner.",
+        "ru": "О прошлом говорят I would have done или I'd have done: Looking back, I would have asked for help sooner."
+      },
+      "cues": [
+        {
+          "en": "The interviewer asks what you'd change in a past project. You'd write tests from day one.",
+          "ru": "Интервьюер спрашивает, что бы ты изменил в одном из прошлых проектов. Ты бы писал тесты с первого дня.",
+          "answer": "Looking back, I would write tests from day one."
+        },
+        {
+          "en": "A friend asks about your university years. You think you should have spent more time on English.",
+          "ru": "Друг спрашивает о твоих студенческих годах. Ты думаешь, что надо было уделять больше времени английскому.",
+          "answer": "Looking back, I'd have spent more time on English."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Looking ___, I would have started with a simpler design.",
+          "answer": "Looking back, I would have started with a simpler design.",
+          "ru": "Сейчас я понимаю, что начал бы с дизайна попроще."
+        },
+        {
+          "text": "It worked out in the end, but ___ ask the team for help sooner.",
+          "answer": "It worked out in the end, but looking back, I would ask the team for help sooner.",
+          "ru": "В итоге всё получилось, но сейчас я бы раньше попросил команду о помощи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Is there anything you'd do differently in that project?\" You chose a library that was too complex for a small app. What do you say?",
+          "ru": "Интервьюер спрашивает: «Вы бы что-то сделали иначе в том проекте?» Ты выбрал слишком сложную библиотеку для маленького приложения. Что скажешь?",
+          "model": "Yes. Looking back, I would choose a simpler library. That one was too complex for a small app."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a decision you made a few years ago. Say what you'd do differently now.",
+        "ru": "Вспомни решение, которое ты принял несколько лет назад. Скажи, что бы ты сейчас сделал иначе."
+      },
+      "examples": [
+        {
+          "en": "Looking back, I'd have changed jobs a year earlier.",
+          "ru": "Сейчас понимаю, что надо было сменить работу на год раньше."
+        },
+        {
+          "en": "Looking back, I should have asked more questions at the start.",
+          "ru": "Оглядываясь назад, надо было задавать больше вопросов в начале."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.my-biggest-strength-is",
+      "kind": "pattern",
+      "form": "My biggest strength is …",
+      "variants": ["My main strength is …", "One of my biggest strengths is …", "One of my strengths is …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks what you're best at. You can explain complex things in simple words. Answer.",
+          "ru": "Интервьюер спрашивает, что у тебя получается лучше всего. Ты умеешь объяснять сложное простыми словами. Ответь.",
+          "answer": "My biggest strength is explaining complex things in simple words."
+        },
+        {
+          "en": "A friend is helping with your CV and asks what you're best at as a developer. You're very good at finding bugs.",
+          "ru": "Друг помогает тебе с резюме и спрашивает, в чём ты сильнее всего как разработчик. Ты очень хорошо находишь баги.",
+          "answer": "My biggest strength is finding bugs. I see them really fast."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My biggest ___ is that I learn new things quickly.",
+          "answer": "My biggest strength is that I learn new things quickly.",
+          "ru": "Моя самая сильная сторона — я быстро осваиваю новое."
+        },
+        {
+          "text": "I'd say ___ attention to detail.",
+          "answer": "I'd say my biggest strength is attention to detail.",
+          "ru": "Я бы сказал, что моя главная сильная сторона — внимание к деталям."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"What would your teammates say you're best at?\" They often come to you with performance problems. What do you say?",
+          "ru": "Интервьюер спрашивает: «Что, по словам коллег, у вас получается лучше всего?» Коллеги часто приходят к тебе с проблемами производительности. Что скажешь?",
+          "model": "I think my biggest strength is performance. My teammates often come to me when the app is slow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what your real biggest strength is, at work or in life, and give short proof.",
+        "ru": "Скажи, какая у тебя на самом деле главная сильная сторона — в работе или в жизни, — и коротко докажи это."
+      },
+      "examples": [
+        {
+          "en": "My biggest strength is that I stay calm when things go wrong.",
+          "ru": "Моя главная сильная сторона — я сохраняю спокойствие, когда что-то идёт не так."
+        },
+        {
+          "en": "One of my strengths is writing clean, readable code.",
+          "ru": "Одна из моих сильных сторон — я пишу чистый, понятный код."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.one-area-id-like-to-improve-is",
+      "kind": "pattern",
+      "form": "One area I'd like to improve is …",
+      "variants": ["One area I want to improve is …", "One area I would like to improve is …", "Something I'd like to improve is …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A soft, honest way to talk about a weakness: name it and say what you're doing about it.",
+        "ru": "Мягкий и честный способ рассказать о слабой стороне: назови её и скажи, что ты с ней делаешь."
+      },
+      "cues": [
+        {
+          "en": "The interviewer asks about your weaknesses. You sometimes spend too long making your code perfect. Say it in a positive way.",
+          "ru": "Интервьюер спрашивает о твоих слабых сторонах. Ты иногда слишком долго доводишь код до идеала. Скажи об этом в позитивном ключе.",
+          "answer": "One area I'd like to improve is time management. Sometimes I spend too long making the code perfect."
+        },
+        {
+          "en": "A friend asks if you're happy with your English. You understand well, but you still speak slowly.",
+          "ru": "Друг спрашивает, доволен ли ты своим английским. Понимаешь ты хорошо, но говоришь пока медленно.",
+          "answer": "Mostly, yes. One area I'd like to improve is speaking. I'm still too slow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "One area I'd like to ___ is public speaking.",
+          "answer": "One area I'd like to improve is public speaking.",
+          "ru": "Одна из вещей, которые я хочу подтянуть, — выступления на публике."
+        },
+        {
+          "text": "___ testing. I'm reading a book about it right now.",
+          "answer": "One area I'd like to improve is testing. I'm reading a book about it right now.",
+          "ru": "Хочу прокачать тестирование. Как раз сейчас читаю об этом книгу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks what your lead would tell you to work on. As a senior, you don't delegate enough. Answer honestly and say what you're doing about it.",
+          "ru": "Интервьюер спрашивает, над чем, по мнению тимлида, тебе стоит поработать. Как сеньор ты мало делегируешь. Ответь честно и скажи, что ты с этим делаешь.",
+          "model": "One area I'd like to improve is delegation. I used to do everything myself, but now I give more tasks to the juniors."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one real area you'd like to improve and one small step you're already taking.",
+        "ru": "Назови одну вещь, которую ты по-настоящему хочешь в себе улучшить, и один маленький шаг, который ты уже делаешь."
+      },
+      "examples": [
+        {
+          "en": "One area I'd like to improve is saying no to extra tasks.",
+          "ru": "Мне стоит научиться отказываться от лишних задач."
+        },
+        {
+          "en": "Something I'd like to improve is my design skills, so I'm taking a Figma course.",
+          "ru": "Хочу подтянуть навыки дизайна, поэтому прохожу курс по Figma."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.my-biggest-achievement-was",
+      "kind": "pattern",
+      "form": "My biggest achievement was …",
+      "variants": ["My biggest achievement is …", "My biggest achievement so far is …", "One of my biggest achievements was …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about your best result at work. You built an offline mode that users loved.",
+          "ru": "Интервьюер спрашивает о твоём лучшем результате на работе. Ты сделал офлайн-режим, который очень понравился пользователям.",
+          "answer": "My biggest achievement was the offline mode. Users loved it, and our rating went up."
+        },
+        {
+          "en": "A friend asks what made you happiest last year. You ran your first marathon.",
+          "ru": "Друг спрашивает, что тебя больше всего порадовало в прошлом году. Ты пробежал свой первый марафон.",
+          "answer": "My biggest achievement was my first marathon. I finished in four and a half hours."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My biggest ___ was cutting the app's start time in half.",
+          "answer": "My biggest achievement was cutting the app's start time in half.",
+          "ru": "Моё главное достижение — я вдвое сократил время запуска приложения."
+        },
+        {
+          "text": "___ moving the whole app to Kotlin without a single big crash.",
+          "answer": "My biggest achievement was moving the whole app to Kotlin without a single big crash.",
+          "ru": "Моё главное достижение — перевод всего приложения на Kotlin без единого серьёзного падения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks which project from your CV to look at first. You built a small open-source library that two thousand developers use. What do you say?",
+          "ru": "Интервьюер спрашивает, какой проект из твоего резюме посмотреть первым. Ты сделал небольшую open-source-библиотеку, которой пользуются две тысячи разработчиков. Что скажешь?",
+          "model": "I'd start with my open-source library. My biggest achievement so far is that about two thousand developers use it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what your biggest achievement is, at work or outside it, and why it matters to you.",
+        "ru": "Скажи, какое у тебя самое большое достижение — на работе или вне её — и почему оно для тебя важно."
+      },
+      "examples": [
+        {
+          "en": "My biggest achievement was leading the release while our lead was on vacation.",
+          "ru": "Моё главное достижение — я провёл релиз, пока тимлид был в отпуске."
+        },
+        {
+          "en": "One of my biggest achievements was teaching my dad to use a smartphone.",
+          "ru": "Одно из моих главных достижений — научил папу пользоваться смартфоном."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.the-first-thing-id-do-is",
+      "kind": "pattern",
+      "form": "The first thing I'd do is …",
+      "variants": ["The first thing I would do is …", "The first thing I did was …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks how you'd fix a slow app. You'd start by measuring where the time goes. Say where you'd begin.",
+          "ru": "Интервьюер спрашивает, как бы ты исправил медленное приложение. Ты бы начал с замеров: куда уходит время. Скажи, с чего начнёшь.",
+          "answer": "The first thing I'd do is measure where the time goes."
+        },
+        {
+          "en": "A friend asks what you'd do if you won a lot of money. You'd buy a ticket around the world. Say what comes before anything else.",
+          "ru": "Друг спрашивает, что бы ты сделал, если бы выиграл много денег. Ты бы купил билет в кругосветное путешествие. Скажи, с чего бы ты начал.",
+          "answer": "The first thing I'd do is buy a ticket around the world."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The first ___ I'd do is look at the crash reports.",
+          "answer": "The first thing I'd do is look at the crash reports.",
+          "ru": "Первым делом я бы посмотрел отчёты о падениях."
+        },
+        {
+          "text": "If I joined your team, ___ read the code and talk to everyone.",
+          "answer": "If I joined your team, the first thing I'd do is read the code and talk to everyone.",
+          "ru": "Если бы я пришёл к вам в команду, первым делом почитал бы код и поговорил со всеми."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Users say our app drains the battery. What would you do?\" Explain your first step: checking background work and location updates.",
+          "ru": "Интервьюер говорит: «Пользователи жалуются, что приложение сажает батарею. Что будете делать?» Объясни свой первый шаг: проверить фоновую работу и обновления геолокации.",
+          "model": "The first thing I'd do is check the background work, especially location updates."
+        },
+        {
+          "en": "Yesterday you fixed a crash on the login screen. Your lead asks how you found it. Describe your first step.",
+          "ru": "Вчера ты исправил падение на экране входа. Тимлид спрашивает, как ты его нашёл. Опиши свой первый шаг.",
+          "model": "The first thing I did was look at the logs in Crashlytics."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you start a new job tomorrow. Say what you'd do first and why.",
+        "ru": "Представь, что завтра выходишь на новую работу. Скажи, что сделаешь первым делом и почему."
+      },
+      "examples": [
+        {
+          "en": "The first thing I'd do is ask the users what they actually need.",
+          "ru": "Первым делом я бы спросил пользователей, что им на самом деле нужно."
+        },
+        {
+          "en": "The first thing I did was turn it off and on again. It worked.",
+          "ru": "Первым делом я его выключил и включил. Сработало."
+        }
+      ]
+    },
+    {
+      "id": "answering-interview-questions.to-sum-up",
+      "kind": "formula",
+      "form": "To sum up, …",
+      "variants": ["To sum it up, …", "To summarize, …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You gave a long answer about why you're a good fit for the role. Finish with one sentence that repeats the main idea.",
+          "ru": "Ты дал длинный ответ о том, почему подходишь на эту позицию. Закончи одной фразой, которая повторяет главную мысль.",
+          "answer": "To sum up, I have the right experience, and I really like your product."
+        },
+        {
+          "en": "You've told a friend all the pros and cons of two phones. Give the final short version.",
+          "ru": "Ты рассказал другу все плюсы и минусы двух телефонов. Дай краткий итог.",
+          "answer": "To sum up, the first one has a better camera, but the second one is cheaper."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "To ___ up, the project was hard, but we delivered on time.",
+          "answer": "To sum up, the project was hard, but we delivered on time.",
+          "ru": "Подводя итог: проект был сложный, но мы сдали его вовремя."
+        },
+        {
+          "text": "___ I'd choose Room because it's simple and well tested.",
+          "answer": "To sum up, I'd choose Room because it's simple and well tested.",
+          "ru": "В итоге я бы выбрал Room — он простой и хорошо проверенный."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've spent two minutes explaining how you'd design a news app. The interviewer looks at the clock. Close your answer with a short summary.",
+          "ru": "Ты две минуты объяснял, как спроектировал бы новостное приложение. Интервьюер смотрит на часы. Закончи ответ коротким итогом.",
+          "model": "So, to sum up: a simple MVVM structure, a local cache and Compose for the UI."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your last week in three or four sentences and finish with a short summary.",
+        "ru": "Опиши свою прошлую неделю в трёх-четырёх предложениях и закончи коротким итогом."
+      },
+      "examples": [
+        {
+          "en": "To sum up, it was a tough year, but I learned a lot.",
+          "ru": "Подводя итог: год был трудный, но я многому научился."
+        },
+        {
+          "en": "To sum it up, we need more time or fewer features.",
+          "ru": "Короче говоря, нам нужно либо больше времени, либо меньше функций."
+        }
+      ]
+    }
+  ]
+}

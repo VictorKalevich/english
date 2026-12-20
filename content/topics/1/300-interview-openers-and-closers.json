@@ -1,0 +1,907 @@
+{
+  "id": "interview-openers-and-closers",
+  "stage": 1,
+  "order": 300,
+  "title": {
+    "en": "Interview openers and closers",
+    "ru": "Начало и конец собеседования"
+  },
+  "benefit": {
+    "en": "Start an interview with confidence, guide the conversation and finish it with good questions.",
+    "ru": "Уверенно начать собеседование, направлять разговор и закончить его хорошими вопросами."
+  },
+  "items": [
+    {
+      "id": "interview-openers-and-closers.how-much-time-do-we-have",
+      "kind": "survival",
+      "form": "How much time do we have?",
+      "variants": ["How much time have we got?", "How much time do I have?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interview is starting. You want to know how long your answers can be. Ask about the length of the call.",
+          "ru": "Собеседование начинается. Ты хочешь понять, насколько подробно можно отвечать. Спроси, сколько продлится звонок.",
+          "answer": "Before we start, how much time do we have?"
+        },
+        {
+          "en": "The interviewer gives you a coding task. Before you start, check how long you've got for it.",
+          "ru": "Интервьюер даёт тебе задачу на программирование. Прежде чем начать, уточни, сколько на неё отведено.",
+          "answer": "Okay, sounds good. How much time do I have for this?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ I want to plan my answers.",
+          "answer": "Sorry, how much time do we have? I want to plan my answers.",
+          "ru": "Простите, сколько у нас времени? Хочу правильно распределить ответы."
+        },
+        {
+          "text": "How much ___ do we have for the demo? Ten minutes?",
+          "answer": "How much time do we have for the demo? Ten minutes?",
+          "ru": "Сколько у нас времени на демо? Десять минут?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Let's begin with your background, then a small task, then your questions.\" It sounds like a lot. What do you ask?",
+          "ru": "Интервьюер говорит: «Начнём с вашего опыта, потом небольшая задача, потом ваши вопросы». Звучит как много всего. Что спросишь?",
+          "model": "Sounds good. How much time do we have in total?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of your next meeting or call. Ask how long it is with this phrase, and say what you want to cover.",
+        "ru": "Вспомни свою ближайшую встречу или созвон. Спроси этой фразой, сколько она продлится, и скажи, что хочешь успеть обсудить."
+      },
+      "examples": [
+        {
+          "en": "How much time do we have? I can keep it short.",
+          "ru": "Сколько у нас времени? Могу рассказать коротко."
+        },
+        {
+          "en": "— How much time do we have? — About forty-five minutes.",
+          "ru": "— Сколько у нас времени? — Около сорока пяти минут."
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.let-me-tell-you-a-bit-about-myself",
+      "kind": "formula",
+      "form": "Let me tell you a bit about myself",
+      "variants": ["Let me tell you a little about myself", "Let me tell you a little bit about myself", "Let me tell you a bit about me"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer says, \"So, let's start with you.\" Begin your introduction.",
+          "ru": "Интервьюер говорит: «Что ж, давайте начнём с вас». Начни представляться.",
+          "answer": "Sure. Let me tell you a bit about myself."
+        },
+        {
+          "en": "You're new on the team, and your lead gives you the floor at the weekly meeting. Begin your intro.",
+          "ru": "Ты новенький в команде, и на еженедельной встрече тимлид даёт тебе слово. Начни знакомство.",
+          "answer": "Hi everyone! Let me tell you a bit about myself. I'm the new Android developer."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sure! ___ I'm a mobile developer from a small town in the north.",
+          "answer": "Sure! Let me tell you a bit about myself. I'm a mobile developer from a small town in the north.",
+          "ru": "Конечно! Расскажу немного о себе. Я мобильный разработчик из небольшого города на севере."
+        },
+        {
+          "text": "Let me tell you a ___ about myself, and then we can talk about the role.",
+          "answer": "Let me tell you a bit about myself, and then we can talk about the role.",
+          "ru": "Расскажу немного о себе, а потом можем поговорить о вакансии."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"I've read your CV, but I'd love to hear it from you.\" Start your answer.",
+          "ru": "Интервьюер говорит: «Я прочитал ваше резюме, но хотел бы услышать всё от вас». Начни ответ.",
+          "model": "Of course. Let me tell you a bit about myself. I've been building Android apps for about five years."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Start a short introduction with this phrase and say two true things about yourself.",
+        "ru": "Начни короткое знакомство с этой фразы и скажи о себе две правдивые вещи."
+      },
+      "examples": [
+        {
+          "en": "Let me tell you a little about myself. I started as a tester and moved into development.",
+          "ru": "Немного расскажу о себе. Я начинал тестировщиком, а потом перешёл в разработку."
+        },
+        {
+          "en": "Before we get into the details, let me tell you a bit about myself.",
+          "ru": "Прежде чем перейдём к деталям, расскажу немного о себе."
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.where-would-you-like-me-to-start",
+      "kind": "survival",
+      "form": "Where would you like me to start?",
+      "variants": ["Where should I start?", "Where do you want me to start?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer says, \"Tell me about your experience.\" You have a lot to say and don't know which part they want first. Ask.",
+          "ru": "Интервьюер просит: «Расскажите о своём опыте». Рассказать есть что, и ты не знаешь, какая часть им интереснее. Спроси.",
+          "answer": "Sure. Where would you like me to start?"
+        },
+        {
+          "en": "Your lead asks you to explain the new feature to a teammate. There's the design, the code and the tests. Ask the teammate.",
+          "ru": "Тимлид просит тебя рассказать коллеге о новой фиче. Есть макеты, код и тесты. Спроси коллегу.",
+          "answer": "Where would you like me to start? The design, the code or the tests?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Okay, ___ My current job or my first one?",
+          "answer": "Okay, where would you like me to start? My current job or my first one?",
+          "ru": "Хорошо, с чего мне начать? С нынешней работы или с первой?"
+        },
+        {
+          "text": "There's a lot to cover. ___ The architecture or the UI?",
+          "answer": "There's a lot to cover. Where would you like me to start? The architecture or the UI?",
+          "ru": "Тут много всего. С чего начать — с архитектуры или с интерфейса?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Walk me through your last project.\" It was big: three apps and a backend. You want to talk about what matters to them. What do you say?",
+          "ru": "Интервьюер просит: «Расскажите про ваш последний проект». Проект был большой: три приложения и бэкенд. Ты хочешь говорить о том, что важно им. Что скажешь?",
+          "model": "Sure. It was a big project, so where would you like me to start? The Android app or the overall architecture?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine someone asks you for your life story. Ask where to start and give two options.",
+        "ru": "Представь, что тебя просят рассказать историю твоей жизни. Спроси, с чего начать, и предложи два варианта."
+      },
+      "examples": [
+        {
+          "en": "Where would you like me to start, the technical part or the team part?",
+          "ru": "С чего начать — с технической части или с командной?"
+        },
+        {
+          "en": "— Tell me about yourself. — Sure, where should I start?",
+          "ru": "— Расскажите о себе. — Конечно, с чего начать?"
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.let-me-start-with",
+      "kind": "pattern",
+      "form": "Let me start with …",
+      "variants": ["I'll start with …", "Let me begin with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You have to talk about your experience. You decide to talk about your current job first. Say so.",
+          "ru": "Тебе нужно рассказать о своём опыте. Ты решаешь сначала рассказать о нынешней работе. Скажи об этом.",
+          "answer": "Let me start with my current job."
+        },
+        {
+          "en": "The interviewer asks about your strengths and weaknesses. Talk about the strengths first.",
+          "ru": "Интервьюер спрашивает о твоих сильных и слабых сторонах. Сначала расскажи о сильных.",
+          "answer": "Let me start with my strengths."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let me ___ with the problem, and then I'll explain the solution.",
+          "answer": "Let me start with the problem, and then I'll explain the solution.",
+          "ru": "Начну с проблемы, а потом объясню решение."
+        },
+        {
+          "text": "Good question. ___ a quick overview of the app.",
+          "answer": "Good question. Let me start with a quick overview of the app.",
+          "ru": "Хороший вопрос. Начну с краткого обзора приложения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks how you'd build a chat app. You want to describe the big picture before the details. What do you say?",
+          "ru": "Интервьюер спрашивает, как бы ты сделал приложение-чат. Ты хочешь описать общую картину до деталей. Что скажешь?",
+          "model": "Let me start with the big picture, and then we can go into the details."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about your week. Choose the most important day and say you'll begin with it.",
+        "ru": "Расскажи о своей неделе. Выбери самый важный день и скажи, что начнёшь с него."
+      },
+      "examples": [
+        {
+          "en": "Let me start with a bit of background on the project.",
+          "ru": "Начну с небольшой предыстории проекта."
+        },
+        {
+          "en": "I'll start with the good news: the bug is fixed.",
+          "ru": "Начну с хорошей новости: баг исправлен."
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.could-you-give-me-an-example",
+      "kind": "survival",
+      "form": "Could you give me an example?",
+      "variants": ["Can you give me an example?", "Could you give an example?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about \"difficult situations with stakeholders.\" It's too general for you. Ask for something concrete.",
+          "ru": "Интервьюер спрашивает о «сложных ситуациях со стейкхолдерами». Для тебя это слишком общо. Попроси чего-то конкретного.",
+          "answer": "Could you give me an example? I want to make sure I answer the right question."
+        },
+        {
+          "en": "A friend says your new app idea has \"some problems.\" Ask them to name one.",
+          "ru": "Друг говорит, что у твоей идеи приложения «есть проблемы». Попроси назвать хотя бы одну.",
+          "answer": "Okay, could you give me an example?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm not sure I follow. ___",
+          "answer": "I'm not sure I follow. Could you give me an example?",
+          "ru": "Не уверен, что понял. Можете привести пример?"
+        },
+        {
+          "text": "Could you ___ me an example of a task the team is working on now?",
+          "answer": "Could you give me an example of a task the team is working on now?",
+          "ru": "Можете привести пример задачи, над которой команда работает сейчас?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"We need someone who can handle ambiguity.\" You're not sure what that looks like on their team. What do you say?",
+          "ru": "Интервьюер говорит: «Нам нужен человек, который справляется с неопределённостью». Ты не понимаешь, как это выглядит в их команде. Что скажешь?",
+          "model": "Could you give me an example? What kind of situations do you mean?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a vague phrase you heard at work or school. Ask for an example.",
+        "ru": "Вспомни расплывчатую фразу, которую ты слышал на работе или учёбе. Попроси привести пример."
+      },
+      "examples": [
+        {
+          "en": "Could you give me an example of a typical bug you see in production?",
+          "ru": "Можете привести пример типичного бага, который у вас бывает в продакшене?"
+        },
+        {
+          "en": "— The project is pretty complex. — Can you give me an example?",
+          "ru": "— Проект довольно сложный. — А можете привести пример?"
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.im-happy-to-go-into-more-detail",
+      "kind": "survival",
+      "form": "I'm happy to go into more detail",
+      "variants": ["Happy to go into more detail", "I'd be happy to go into more detail", "I can go into more detail"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You've given a short answer about your app's architecture. You could say much more, but you don't want to talk too long. Offer.",
+          "ru": "Ты коротко ответил про архитектуру своего приложения. Мог бы рассказать гораздо больше, но не хочешь затягивать. Предложи.",
+          "answer": "That's the short version, but I'm happy to go into more detail."
+        },
+        {
+          "en": "You explained a bug to your manager in one sentence. Let them know the technical part is there if they need it.",
+          "ru": "Ты объяснил менеджеру баг одной фразой. Дай понять, что можешь рассказать техническую часть, если нужно.",
+          "answer": "That's the main idea. I'm happy to go into more detail if you need it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "In short, we moved to Compose. ___ if you're interested.",
+          "answer": "In short, we moved to Compose. I'm happy to go into more detail if you're interested.",
+          "ru": "Если коротко, мы перешли на Compose. Если интересно, могу рассказать подробнее."
+        },
+        {
+          "text": "I'm happy to go ___ more detail about the testing.",
+          "answer": "I'm happy to go into more detail about the testing.",
+          "ru": "Могу подробнее рассказать про тестирование."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks about the hardest bug you've fixed. You give a one-minute answer, and the interviewer is taking notes. How do you finish?",
+          "ru": "Интервьюер спрашивает про самый сложный баг, который ты исправлял. Ты отвечаешь за минуту, а интервьюер что-то записывает. Как закончишь?",
+          "model": "So that's how we found it. I'm happy to go into more detail about the fix."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe something you did this week in one sentence, then offer to say more with this phrase.",
+        "ru": "Опиши одним предложением, что ты сделал на этой неделе, и предложи этой фразой рассказать подробнее."
+      },
+      "examples": [
+        {
+          "en": "I can stop here, but I'm happy to go into more detail.",
+          "ru": "Могу на этом остановиться, но готов рассказать подробнее."
+        },
+        {
+          "en": "Happy to go into more detail on any of these points.",
+          "ru": "Могу подробнее раскрыть любой из этих пунктов."
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.does-that-answer-your-question",
+      "kind": "survival",
+      "form": "Does that answer your question?",
+      "variants": ["Did that answer your question?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You've finished a long answer about memory leaks. Check that the interviewer got what they wanted.",
+          "ru": "Ты закончил длинный ответ про утечки памяти. Убедись, что интервьюер получил то, что хотел.",
+          "answer": "So that's my approach. Does that answer your question?"
+        },
+        {
+          "en": "A coworker asked why the build failed, and you explained. Check if your explanation helped.",
+          "ru": "Коллега спросил, почему упала сборка, и ты объяснил. Уточни, помогло ли объяснение.",
+          "answer": "Does that answer your question, or should I show you the logs?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That's why we chose Kotlin Multiplatform. ___",
+          "answer": "That's why we chose Kotlin Multiplatform. Does that answer your question?",
+          "ru": "Вот почему мы выбрали Kotlin Multiplatform. Я ответил на ваш вопрос?"
+        },
+        {
+          "text": "Does that ___ your question, or did you mean something else?",
+          "answer": "Does that answer your question, or did you mean something else?",
+          "ru": "Это ответ на ваш вопрос, или вы имели в виду что-то другое?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asked about your experience with CI. You talked about it, but she looks a bit confused. What do you say?",
+          "ru": "Интервьюер спросила про твой опыт с CI. Ты рассказал, но она выглядит немного растерянной. Что скажешь?",
+          "model": "Does that answer your question? I can talk more about our pipeline if you like."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Explain something simple you know well in one or two sentences, then check with this phrase.",
+        "ru": "Объясни одним-двумя предложениями что-то простое, что ты хорошо знаешь, и уточни этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Does that answer your question? I can give another example.",
+          "ru": "Я ответил на ваш вопрос? Могу привести ещё пример."
+        },
+        {
+          "en": "— Does that answer your question? — Yes, perfectly, thanks.",
+          "ru": "— Это отвечает на ваш вопрос? — Да, полностью, спасибо."
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.let-me-walk-you-through",
+      "kind": "pattern",
+      "form": "Let me walk you through …",
+      "variants": ["I can walk you through …", "I'll walk you through …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "\"Walk someone through something\" means to explain it step by step, often while showing it.",
+        "ru": "Walk someone through something — объяснить что-то шаг за шагом, часто показывая по ходу."
+      },
+      "cues": [
+        {
+          "en": "You're sharing your screen at a technical interview. Offer to explain your code one part at a time.",
+          "ru": "На техническом собеседовании ты показываешь свой экран. Предложи разобрать код по частям.",
+          "answer": "Let me walk you through the code."
+        },
+        {
+          "en": "A new teammate can't set up the project on their laptop. Offer to show them each step.",
+          "ru": "Новый коллега не может настроить проект на своём ноутбуке. Предложи показать ему каждый шаг.",
+          "answer": "No problem, I can walk you through it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let me ___ you through how the data gets from the API to the screen.",
+          "answer": "Let me walk you through how the data gets from the API to the screen.",
+          "ru": "Давайте я покажу, как данные идут от API до экрана."
+        },
+        {
+          "text": "___ the main screens of the app, and then we can talk about the code.",
+          "answer": "Let me walk you through the main screens of the app, and then we can talk about the code.",
+          "ru": "Давайте я пройдусь с вами по основным экранам приложения, а потом поговорим о коде."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks how your team releases a new version. There are four steps from merge to Google Play. What do you say?",
+          "ru": "Интервьюер спрашивает, как ваша команда выпускает новую версию. От мержа до Google Play четыре шага. Что скажешь?",
+          "model": "Sure, let me walk you through our release process. It has four steps."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Pick a process you know well, like making your morning coffee. Start explaining it with this phrase.",
+        "ru": "Выбери процесс, который хорошо знаешь, например как ты варишь утренний кофе. Начни объяснять его с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "Let me walk you through my take-home task, and then you can ask questions.",
+          "ru": "Давайте я по шагам расскажу о тестовом задании, а потом вы зададите вопросы."
+        },
+        {
+          "en": "I can walk you through the setup. It only takes five minutes.",
+          "ru": "Могу провести тебя по настройке. Это всего пять минут."
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.is-there-anything-else-youd-like-to-know",
+      "kind": "survival",
+      "form": "Is there anything else you'd like to know?",
+      "variants": ["Is there anything else you want to know?", "Anything else you'd like to know?", "Is there anything else you would like to know?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You've finished telling the interviewer about your experience. Check if they want to hear about something else.",
+          "ru": "Ты закончил рассказывать интервьюеру о своём опыте. Уточни, хотят ли они услышать о чём-то ещё.",
+          "answer": "So that's my experience. Is there anything else you'd like to know?"
+        },
+        {
+          "en": "A buyer is looking at the old laptop you're selling. You've told him all the main facts. Offer to answer more.",
+          "ru": "Покупатель смотрит старый ноутбук, который ты продаёшь. Ты рассказал всё главное. Предложи ответить на другие вопросы.",
+          "answer": "It's three years old and works perfectly. Is there anything else you'd like to know?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I think I've covered my last two jobs. ___",
+          "answer": "I think I've covered my last two jobs. Is there anything else you'd like to know?",
+          "ru": "Кажется, о двух последних работах я рассказал. Хотите узнать что-нибудь ещё?"
+        },
+        {
+          "text": "Is there anything ___ you'd like to know about my projects?",
+          "answer": "Is there anything else you'd like to know about my projects?",
+          "ru": "Хотите узнать что-то ещё о моих проектах?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Okay, I think I have a good picture of your background.\" Before moving on, make sure they have no open questions about you. What do you say?",
+          "ru": "Интервьюер говорит: «Хорошо, представление о вашем опыте у меня сложилось». Прежде чем двигаться дальше, убедись, что о тебе не осталось вопросов. Что скажешь?",
+          "model": "Great. Is there anything else you'd like to know before we move on?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a new acquaintance two facts about yourself and finish with this question.",
+        "ru": "Расскажи новому знакомому два факта о себе и закончи этим вопросом."
+      },
+      "examples": [
+        {
+          "en": "That's my portfolio. Is there anything else you'd like to know?",
+          "ru": "Это моё портфолио. Хотите узнать что-нибудь ещё?"
+        },
+        {
+          "en": "Anything else you'd like to know about the project?",
+          "ru": "Что-нибудь ещё хотите узнать о проекте?"
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.thats-all-from-my-side",
+      "kind": "formula",
+      "form": "That's all from my side",
+      "variants": ["That's all from me", "That's it from my side", "That's it from me", "That is all from my side"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You've asked the interviewer all your questions. Let them know you're done.",
+          "ru": "Ты задал интервьюеру все свои вопросы. Дай понять, что у тебя всё.",
+          "answer": "Thank you, that's all from my side."
+        },
+        {
+          "en": "It's your turn at the daily stand-up. You've given your update. Finish so the next person can speak.",
+          "ru": "Твоя очередь на ежедневном стендапе. Ты рассказал о своих задачах. Закончи, чтобы мог говорить следующий.",
+          "answer": "And that's all from my side. Over to you, Kate."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "No more questions. ___ Thanks again!",
+          "answer": "No more questions. That's all from my side. Thanks again!",
+          "ru": "Вопросов больше нет. У меня всё. Ещё раз спасибо!"
+        },
+        {
+          "text": "That's all ___ my side. Who wants to go next?",
+          "answer": "That's all from my side. Who wants to go next?",
+          "ru": "У меня всё. Кто следующий?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of the interview, the recruiter asks, \"Anything else you'd like to ask?\" You already got all your answers. What do you say?",
+          "ru": "В конце собеседования рекрутер спрашивает: «Хотите спросить что-то ещё?» Ответы на всё ты уже получил. Что скажешь?",
+          "model": "No, I think that's all from my side. Thank you for your time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you just gave a short update about your work week. Finish it with this phrase.",
+        "ru": "Представь, что ты только что коротко рассказал о своей рабочей неделе. Закончи этой фразой."
+      },
+      "examples": [
+        {
+          "en": "That's all from my side. Thanks, everyone.",
+          "ru": "У меня всё. Всем спасибо."
+        },
+        {
+          "en": "I think that's it from me. Any questions?",
+          "ru": "Кажется, у меня всё. Есть вопросы?"
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.how-big-is-the-team",
+      "kind": "formula",
+      "form": "How big is the team?",
+      "variants": ["How big is your team?", "How big is the … team?", "How many people are on the team?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You want to know how many developers you'd work with. Ask the hiring manager.",
+          "ru": "Ты хочешь знать, со сколькими разработчиками будешь работать. Спроси нанимающего менеджера.",
+          "answer": "How big is the team? How many Android developers are there?"
+        },
+        {
+          "en": "A friend got a job at a startup. Ask about the number of people there.",
+          "ru": "Друг устроился в стартап. Спроси, сколько там людей.",
+          "answer": "Nice! How big is the team?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ And who would I report to?",
+          "answer": "How big is the team? And who would I report to?",
+          "ru": "Сколько человек в команде? И кому я буду подчиняться?"
+        },
+        {
+          "text": "How ___ is the Android team right now?",
+          "answer": "How big is the Android team right now?",
+          "ru": "Сколько сейчас человек в команде Android?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The recruiter says the company has 500 employees. You care more about the people you'd work with every day. What do you ask?",
+          "ru": "Рекрутер говорит, что в компании 500 сотрудников. Тебе важнее люди, с которыми ты будешь работать каждый день. Что спросишь?",
+          "model": "That's great. And how big is the team I'd be working with?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask this question about a company you'd like to join, then say how big your current team is.",
+        "ru": "Задай этот вопрос о компании, куда хотел бы попасть, а потом скажи, сколько человек в твоей нынешней команде."
+      },
+      "examples": [
+        {
+          "en": "How big is the team, and how is it split between Android and iOS?",
+          "ru": "Сколько человек в команде и как они делятся между Android и iOS?"
+        },
+        {
+          "en": "— How big is your team? — Just five of us, but we're hiring.",
+          "ru": "— Сколько вас в команде? — Всего пятеро, но мы нанимаем."
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.what-do-you-like-most-about-working-here",
+      "kind": "formula",
+      "form": "What do you like most about working here?",
+      "variants": [
+        "What do you like best about working here?",
+        "What do you like most about working at …?",
+        "What do you like most about working there?"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At the end of the interview, you want to hear the interviewer's personal opinion of the company. Ask.",
+          "ru": "В конце собеседования ты хочешь услышать личное мнение интервьюера о компании. Спроси.",
+          "answer": "Can I ask you something personal? What do you like most about working here?"
+        },
+        {
+          "en": "At a party, you meet a friend's colleague. He has worked at a famous game studio for years. Ask about his favorite part of the job.",
+          "ru": "На вечеринке ты знакомишься с коллегой друга. Он много лет работает в известной игровой студии. Спроси, что ему больше всего нравится в работе.",
+          "answer": "That's so cool. What do you like most about working there?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "One more question: ___",
+          "answer": "One more question: what do you like most about working here?",
+          "ru": "Ещё один вопрос: что вам больше всего нравится в работе здесь?"
+        },
+        {
+          "text": "What do you like ___ about working at Larkspur?",
+          "answer": "What do you like most about working at Larkspur?",
+          "ru": "Что вам больше всего нравится в работе в Larkspur?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Any questions for me?\" You want to understand the team culture from a real person, not from the website. What do you ask?",
+          "ru": "Интервьюер спрашивает: «Есть вопросы ко мне?» Ты хочешь понять культуру команды со слов живого человека, а не с сайта. Что спросишь?",
+          "model": "Yes. What do you like most about working here? I'd love to hear it from you, not from the website."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask this question about a company you'd like to join, then answer it about your own job.",
+        "ru": "Задай этот вопрос о компании, куда хотел бы попасть, а потом ответь на него о своей работе."
+      },
+      "examples": [
+        {
+          "en": "What do you like most about working here? And what would you change?",
+          "ru": "Что вам больше всего нравится в работе здесь? А что бы вы поменяли?"
+        },
+        {
+          "en": "— What do you like best about working here? — The people, honestly.",
+          "ru": "— Что вам больше всего нравится в работе здесь? — Люди, честно говоря."
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.whats-the-biggest-challenge",
+      "kind": "pattern",
+      "form": "What's the biggest challenge …?",
+      "variants": ["What is the biggest challenge …?", "What are the biggest challenges …?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You want to know what problems the team is facing now, so you can show how you'd help. Ask the hiring manager.",
+          "ru": "Ты хочешь узнать, с какими проблемами сейчас сталкивается команда, чтобы показать, чем можешь помочь. Спроси нанимающего менеджера.",
+          "answer": "What's the biggest challenge for the team right now?"
+        },
+        {
+          "en": "A friend just opened a small coffee shop. Ask what's hardest for her these days.",
+          "ru": "Подруга недавно открыла маленькую кофейню. Спроси, что сейчас для неё сложнее всего.",
+          "answer": "So what's the biggest challenge for you right now?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ in this role in the first six months?",
+          "answer": "What's the biggest challenge in this role in the first six months?",
+          "ru": "Что на этой позиции будет самым сложным в первые полгода?"
+        },
+        {
+          "text": "What's the biggest ___ for the Android team this year?",
+          "answer": "What's the biggest challenge for the Android team this year?",
+          "ru": "Что в этом году самое сложное для команды Android?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says their app has grown fast this year. You want to find out where they need help most. What do you ask?",
+          "ru": "Интервьюер рассказывает, что их приложение в этом году быстро выросло. Ты хочешь понять, где им больше всего нужна помощь. Что спросишь?",
+          "model": "That's great growth. What's the biggest challenge for the mobile team because of it?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend this question about their job or studies, then say what your own biggest challenge is now.",
+        "ru": "Задай этот вопрос другу о его работе или учёбе, а потом скажи, что сейчас самое сложное для тебя."
+      },
+      "examples": [
+        {
+          "en": "What's the biggest challenge for a new developer here?",
+          "ru": "Что здесь сложнее всего новому разработчику?"
+        },
+        {
+          "en": "What are the biggest challenges for the team after the redesign?",
+          "ru": "С какими главными трудностями команда столкнулась после редизайна?"
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.what-are-the-next-steps",
+      "kind": "formula",
+      "form": "What are the next steps?",
+      "variants": ["What's the next step?", "What would the next steps be?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interview is almost over. You want to know what happens after this call. Ask.",
+          "ru": "Собеседование почти закончилось. Ты хочешь знать, что будет после этого звонка. Спроси.",
+          "answer": "Thanks, this was great. What are the next steps?"
+        },
+        {
+          "en": "Your team agreed to fix a big bug, but nobody said who does what. Ask at the end of the meeting.",
+          "ru": "Команда решила исправить серьёзный баг, но никто не сказал, кто что делает. Спроси в конце встречи.",
+          "answer": "Okay, so what are the next steps? Who takes what?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I really enjoyed our talk. ___",
+          "answer": "I really enjoyed our talk. What are the next steps?",
+          "ru": "Мне очень понравился наш разговор. Что дальше?"
+        },
+        {
+          "text": "What are the next ___ in the process, and how long do they usually take?",
+          "answer": "What are the next steps in the process, and how long do they usually take?",
+          "ru": "Какие дальше этапы и сколько они обычно занимают?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a technical interview, the engineer says, \"That's it from me. Any questions?\" You want to know if there will be another interview. What do you ask?",
+          "ru": "После технического собеседования инженер говорит: «У меня всё. Есть вопросы?» Ты хочешь знать, будет ли ещё одно собеседование. Что спросишь?",
+          "model": "Just one: what are the next steps? Is there another interview after this one?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a plan you have now: a trip, a move, a project. Ask yourself this question and answer it.",
+        "ru": "Вспомни свои текущие планы: поездку, переезд, проект. Задай себе этот вопрос и ответь на него."
+      },
+      "examples": [
+        {
+          "en": "What are the next steps? Should I expect a call or an email?",
+          "ru": "Что дальше? Мне ждать звонка или письма?"
+        },
+        {
+          "en": "— We'll discuss it with the team. — Great. What's the next step for me?",
+          "ru": "— Мы обсудим это с командой. — Отлично. А какой следующий шаг для меня?"
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.when-can-i-expect-to-hear-back",
+      "kind": "formula",
+      "form": "When can I expect to hear back?",
+      "variants": ["When should I expect to hear back?", "When can I expect to hear from you?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "\"Hear back\" means to get an answer to something you asked or sent.",
+        "ru": "Hear back — получить ответ на свой вопрос, заявку или письмо."
+      },
+      "cues": [
+        {
+          "en": "The recruiter says the team will make a decision soon. You want to know roughly when you'll get an answer. Ask.",
+          "ru": "Рекрутер говорит, что команда скоро примет решение. Ты хочешь примерно знать, когда получишь ответ. Спроси.",
+          "answer": "Thank you. When can I expect to hear back?"
+        },
+        {
+          "en": "You sent a take-home task to a company. On a call, you want to know when they'll reply.",
+          "ru": "Ты отправил компании тестовое задание. На созвоне ты хочешь узнать, когда они ответят.",
+          "answer": "I sent the task yesterday. When can I expect to hear back from you?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for your time today. ___",
+          "answer": "Thanks for your time today. When can I expect to hear back?",
+          "ru": "Спасибо, что уделили время. Когда мне ждать ответа?"
+        },
+        {
+          "text": "When can I expect to ___ back? I have another offer this week.",
+          "answer": "When can I expect to hear back? I have another offer this week.",
+          "ru": "Когда примерно ждать ответа? На этой неделе у меня есть ещё одно предложение."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're at the end of the final interview. You're also talking to another company, so timing matters. Ask politely.",
+          "ru": "Ты на последнем этапе собеседования. Ты также общаешься с другой компанией, так что сроки важны. Вежливо спроси.",
+          "model": "One last question: when can I expect to hear back? I'm also in the final stage with another company."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you're waiting for an answer on. Ask about it with this phrase.",
+        "ru": "Вспомни, от кого ты сейчас ждёшь ответа. Спроси об этом этой фразой."
+      },
+      "examples": [
+        {
+          "en": "When can I expect to hear back, roughly? This week or next?",
+          "ru": "Когда примерно ждать ответа? На этой неделе или на следующей?"
+        },
+        {
+          "en": "— We'll be in touch. — Great, when should I expect to hear back?",
+          "ru": "— Мы с вами свяжемся. — Отлично, а когда примерно ждать ответа?"
+        }
+      ]
+    },
+    {
+      "id": "interview-openers-and-closers.it-was-great-to-learn-more-about",
+      "kind": "pattern",
+      "form": "It was great to learn more about …",
+      "variants": ["It was great learning more about …", "It was really great to learn more about …", "It was nice to learn more about …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interview is over. Say goodbye and mention that you enjoyed hearing about the team and the product.",
+          "ru": "Собеседование закончилось. Попрощайся и отметь, что рассказ о команде и продукте тебе понравился.",
+          "answer": "Thank you so much. It was great to learn more about the team and the product."
+        },
+        {
+          "en": "A friend showed you around her new office. Thank her as you leave.",
+          "ru": "Подруга провела для тебя экскурсию по своему новому офису. Поблагодари её на прощание.",
+          "answer": "Thanks for the tour! It was great to learn more about your company."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for your time. It was great to ___ more about the role.",
+          "answer": "Thanks for your time. It was great to learn more about the role.",
+          "ru": "Спасибо, что уделили время. Было очень интересно узнать больше о позиции."
+        },
+        {
+          "text": "___ your mobile team. I hope we talk again soon.",
+          "answer": "It was great to learn more about your mobile team. I hope we talk again soon.",
+          "ru": "Было здорово узнать больше о вашей мобильной команде. Надеюсь, скоро снова поговорим."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The hiring manager spent ten minutes telling you about their new banking app. The call is ending. Say goodbye in a way that shows real interest.",
+          "ru": "Нанимающий менеджер десять минут рассказывал тебе о своём новом банковском приложении. Звонок заканчивается. Попрощайся так, чтобы был виден настоящий интерес.",
+          "model": "Thank you, it was great to learn more about the new banking app. It sounds like a really interesting project."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a meetup, call or class you liked recently. Thank the organizer with this phrase and name the topic.",
+        "ru": "Вспомни митап, созвон или занятие, которые тебе недавно понравились. Поблагодари организатора этой фразой и назови тему."
+      },
+      "examples": [
+        {
+          "en": "It was great to learn more about how your team works. Thanks again.",
+          "ru": "Было очень интересно узнать, как работает ваша команда. Ещё раз спасибо."
+        },
+        {
+          "en": "It was great learning more about the project. Talk soon!",
+          "ru": "Было здорово узнать больше о проекте. До связи!"
+        }
+      ]
+    }
+  ]
+}

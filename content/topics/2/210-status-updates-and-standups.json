@@ -1,0 +1,1243 @@
+{
+  "id": "status-updates-and-standups",
+  "stage": 2,
+  "order": 210,
+  "title": {
+    "en": "Status updates and stand-ups",
+    "ru": "Статус задач и стендапы"
+  },
+  "benefit": {
+    "en": "Give a clear, short update at stand-up: what's done, what's next, what's blocking you — and keep people informed without long explanations.",
+    "ru": "Давать на стендапе понятный и короткий апдейт: что сделано, что дальше, что мешает, — и держать людей в курсе без долгих объяснений."
+  },
+  "items": [
+    {
+      "id": "status-updates-and-standups.quick-update",
+      "kind": "formula",
+      "form": "Quick update",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You join a team call to share news about the release: it's moving to Thursday. Start briefly.",
+          "ru": "Ты подключаешься к созвону команды, чтобы сообщить новость о релизе: его переносят на четверг. Начни коротко.",
+          "answer": "Quick update: the release is moving to Thursday."
+        },
+        {
+          "en": "Your partner asks how the apartment search is going. You saw two places today. Start your short report.",
+          "ru": "Партнёр спрашивает, как продвигаются поиски квартиры. Сегодня ты посмотрел два варианта. Начни короткий рассказ.",
+          "answer": "Quick update: I saw two places today, and one of them is really nice."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ on the crash: we found the cause, and the fix is in review.",
+          "answer": "Quick update on the crash: we found the cause, and the fix is in review.",
+          "ru": "Коротко о падении: причину нашли, исправление на ревью."
+        },
+        {
+          "text": "Just a quick ___ before we start: Lena is out today.",
+          "answer": "Just a quick update before we start: Lena is out today.",
+          "ru": "Небольшая новость перед началом: Лены сегодня нет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager is busy and asks for a one-sentence status of the payment feature. It's done, and QA is testing it. Answer.",
+          "ru": "Менеджер занят и просит в одном предложении рассказать о статусе функции оплаты. Она готова, её тестируют. Ответь.",
+          "model": "Quick update: payments are done, and QA is testing them now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give a short status of something in your life — a project, a renovation, a course. Keep it brief.",
+        "ru": "Коротко расскажи о положении дел в чём-то из своей жизни — проект, ремонт, курс. Без лишних слов."
+      },
+      "examples": [
+        {
+          "en": "Quick update: the server is back up.",
+          "ru": "Коротко: сервер снова работает."
+        },
+        {
+          "en": "Here's a quick update on the hiring process.",
+          "ru": "Вот коротко, как идёт найм."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.yesterday-i-worked-on",
+      "kind": "pattern",
+      "form": "Yesterday I worked on …",
+      "variants": ["Yesterday I mostly worked on …", "Yesterday I was working on …", "Yesterday I finished …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A classic stand-up update has three parts: what you did yesterday, what you're doing today and what's blocking you. For yesterday, use the past simple: I worked, I fixed, I finished.",
+        "ru": "Классический апдейт на стендапе состоит из трёх частей: что сделал вчера, что делаешь сегодня и что мешает. Про вчера — past simple: I worked, I fixed, I finished."
+      },
+      "cues": [
+        {
+          "en": "It's the daily stand-up. Say what you did the day before: you fixed two bugs in the checkout.",
+          "ru": "Ежедневный стендап. Скажи, что ты делал накануне: исправил два бага в оформлении заказа.",
+          "answer": "Yesterday I worked on the checkout and fixed two bugs there."
+        },
+        {
+          "en": "Stand-up again. The day before, most of your time went into the new onboarding screens. Say so.",
+          "ru": "Снова стендап. Накануне почти всё твоё время ушло на новые экраны онбординга. Скажи об этом.",
+          "answer": "Yesterday I mostly worked on the new onboarding screens."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the push notifications. They're almost ready.",
+          "answer": "Yesterday I worked on the push notifications. They're almost ready.",
+          "ru": "Вчера я занимался push-уведомлениями. Они почти готовы."
+        },
+        {
+          "text": "Yesterday I worked ___ the search filters and reviewed two PRs.",
+          "answer": "Yesterday I worked on the search filters and reviewed two PRs.",
+          "ru": "Вчера я делал фильтры поиска и посмотрел два пулреквеста."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Give me an example of your usual stand-up update.” Show what you'd say about the previous day.",
+          "ru": "На собеседовании: «Приведите пример вашего обычного апдейта на стендапе». Покажи, что бы ты сказал про предыдущий день.",
+          "model": "Sure. Yesterday I worked on the login screen, finished the validation and opened a pull request."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you do the day before today — at work, school or home? Say it like a stand-up update.",
+        "ru": "Что ты делал накануне — на работе, в учёбе или дома? Расскажи в формате апдейта на стендапе."
+      },
+      "examples": [
+        {
+          "en": "Yesterday I worked on the crash in the camera module.",
+          "ru": "Вчера я разбирался с падением в модуле камеры."
+        },
+        {
+          "en": "Yesterday I finished the migration, so today I'm on tests.",
+          "ru": "Вчера закончил миграцию, так что сегодня занимаюсь тестами."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.today-ill-be-focusing-on",
+      "kind": "pattern",
+      "form": "Today I'll be focusing on …",
+      "variants": ["Today I'll focus on …", "Today I'm focusing on …", "Today I'm going to focus on …", "Today I want to focus on …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "At stand-ups, people often use the future continuous for plans: Today I'll be focusing on tests. It sounds natural and a bit softer than I will do.",
+        "ru": "На стендапах о планах часто говорят во future continuous: Today I'll be focusing on tests. Звучит естественно и чуть мягче, чем I will do."
+      },
+      "cues": [
+        {
+          "en": "Stand-up: say that your main task for the day is the offline mode.",
+          "ru": "Стендап: скажи, что твоя главная задача на сегодня — офлайн-режим.",
+          "answer": "Today I'll be focusing on the offline mode."
+        },
+        {
+          "en": "Your manager asks about your plan after yesterday's release. You'll spend the day on user feedback and small fixes.",
+          "ru": "Менеджер спрашивает о твоих планах после вчерашнего релиза. Ты посвятишь день отзывам пользователей и мелким исправлениям.",
+          "answer": "Today I'm focusing on user feedback and small fixes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the tests for the payment flow.",
+          "answer": "Today I'll be focusing on the tests for the payment flow.",
+          "ru": "Сегодня займусь тестами для оплаты."
+        },
+        {
+          "text": "Today I'll be focusing ___ code reviews, since we have five open.",
+          "answer": "Today I'll be focusing on code reviews, since we have five open.",
+          "ru": "Сегодня сосредоточусь на ревью — у нас их пять открытых."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At stand-up, you have three small tasks, but one is urgent: a crash that affects many users. Say what you'll do and what can wait.",
+          "ru": "На стендапе: у тебя три небольшие задачи, но одна срочная — падение, которое затрагивает многих пользователей. Скажи, чем займёшься и что подождёт.",
+          "model": "Today I'll be focusing on the crash, since it affects a lot of users. The other two tasks can wait until tomorrow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's your main plan for the rest of the day or for tomorrow? Say it like a stand-up update.",
+        "ru": "Какой у тебя главный план на остаток дня или на завтра? Расскажи в формате апдейта на стендапе."
+      },
+      "examples": [
+        {
+          "en": "Today I'll be focusing on the release notes.",
+          "ru": "Сегодня займусь заметками к релизу."
+        },
+        {
+          "en": "Today I'm going to focus on performance. The list screen is too slow.",
+          "ru": "Сегодня сосредоточусь на производительности: экран списка слишком медленный."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.im-almost-done-with",
+      "kind": "formula",
+      "form": "I'm almost done with …",
+      "variants": ["I'm almost done", "I'm nearly done", "I'm almost finished with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your lead asks about the settings screen. You need maybe one more hour. Answer.",
+          "ru": "Лид спрашивает об экране настроек. Тебе нужен, может, ещё час. Ответь.",
+          "answer": "I'm almost done with it. Maybe one more hour."
+        },
+        {
+          "en": "A friend asks if you've finished the book she lent you. You have just twenty pages left.",
+          "ru": "Подруга спрашивает, дочитал ли ты книгу, которую она тебе дала. Осталось всего двадцать страниц.",
+          "answer": "I'm almost done with it. Just twenty pages left!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the tests. I'll open a PR after lunch.",
+          "answer": "I'm almost done with the tests. I'll open a PR after lunch.",
+          "ru": "Тесты почти готовы. После обеда открою пулреквест."
+        },
+        {
+          "text": "I'm almost ___ with the migration, just one table left.",
+          "answer": "I'm almost done with the migration, just one table left.",
+          "ru": "Миграция почти готова, осталась одна таблица."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At stand-up: your task is 90% finished, but you still need a review from the security team. Give your update.",
+          "ru": "На стендапе: твоя задача готова на 90 %, но нужно ещё ревью от службы безопасности. Дай апдейт.",
+          "model": "I'm almost done with the token refresh. I just need a review from the security team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you've nearly finished — a task, a series, a course.",
+        "ru": "Назови что-то, что ты почти закончил, — задачу, сериал, курс."
+      },
+      "examples": [
+        {
+          "en": "I'm almost done with the first draft.",
+          "ru": "Первый вариант почти готов."
+        },
+        {
+          "en": "I'm nearly done. Give me five minutes.",
+          "ru": "Почти закончил. Дай мне пять минут."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.in-progress",
+      "kind": "collocation",
+      "form": "in progress",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In progress = started but not finished. Task trackers often use the statuses To do, In progress, In review and Done. A work in progress is something that isn't finished yet.",
+        "ru": "In progress — начато, но не закончено. В трекерах задач статусы часто такие: To do, In progress, In review, Done. A work in progress — то, что ещё не готово."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks if the new search is ready. You've started it, but it's far from finished. Answer.",
+          "ru": "Менеджер спрашивает, готов ли новый поиск. Ты его начал, но до конца далеко. Ответь.",
+          "answer": "It's still in progress. I'd say it's about half done."
+        },
+        {
+          "en": "Guests ask about your messy living room. You're painting the walls and haven't finished. Explain with a smile.",
+          "ru": "Гости спрашивают про беспорядок в гостиной. Ты красишь стены и ещё не закончил. Объясни с улыбкой.",
+          "answer": "Sorry about the mess. It's a work in progress!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The design is still ___, so don't start coding yet.",
+          "answer": "The design is still in progress, so don't start coding yet.",
+          "ru": "Дизайн ещё не готов, так что код пока не начинай."
+        },
+        {
+          "text": "Please move the ticket to “In ___” when you start.",
+          "answer": "Please move the ticket to “In progress” when you start.",
+          "ru": "Когда начнёшь, переведи задачу в статус «В работе»."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At stand-up, someone asks about three tasks: one is done, one you've started, and one you haven't touched. Give the status.",
+          "ru": "На стендапе спрашивают о трёх задачах: одна готова, вторую ты начал, третью ещё не трогал. Дай статус.",
+          "model": "The login fix is done, the profile screen is in progress, and I haven't started the settings yet."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name two things in your life that are started but not finished yet.",
+        "ru": "Назови две вещи в твоей жизни, которые начаты, но ещё не закончены."
+      },
+      "examples": [
+        {
+          "en": "Three tasks are in progress, and two are waiting for review.",
+          "ru": "Три задачи в работе, две ждут ревью."
+        },
+        {
+          "en": "My Spanish is still a work in progress.",
+          "ru": "Мой испанский всё ещё в процессе."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.ready-for-review",
+      "kind": "collocation",
+      "form": "ready for review",
+      "variants": ["ready for QA", "ready for testing", "up for review"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You've finished your pull request and want a teammate to check it. Tell the team.",
+          "ru": "Ты закончил свой пулреквест и хочешь, чтобы коллега его проверил. Скажи команде.",
+          "answer": "My PR for the search screen is ready for review."
+        },
+        {
+          "en": "Stand-up: say that the new feature is finished and the testers can start.",
+          "ru": "Стендап: скажи, что новая функция готова и тестировщики могут начинать.",
+          "answer": "The dark mode is done and ready for QA."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The fix is ___. Could someone take a look today?",
+          "answer": "The fix is ready for review. Could someone take a look today?",
+          "ru": "Исправление готово к ревью. Кто-нибудь может посмотреть сегодня?"
+        },
+        {
+          "text": "Once the tests pass, the PR will be ready for ___.",
+          "answer": "Once the tests pass, the PR will be ready for review.",
+          "ru": "Как только тесты пройдут, пулреквест можно будет ревьюить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your PR has been waiting for two days, and nobody has looked at it. Remind the team politely at stand-up.",
+          "ru": "Твой пулреквест ждёт уже два дня, и никто его не посмотрел. Вежливо напомни команде на стендапе.",
+          "model": "Just a reminder: my PR for the payment fix has been ready for review since Tuesday. Could someone look at it today?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you've just finished a piece of work and need someone to check it. Tell your team.",
+        "ru": "Представь, что ты только что закончил работу и нужно, чтобы кто-то её проверил. Скажи команде."
+      },
+      "examples": [
+        {
+          "en": "Two PRs are ready for review, if anyone has time.",
+          "ru": "Два пулреквеста готовы к ревью, если у кого-то есть время."
+        },
+        {
+          "en": "My essay is ready for review. Can you read it tonight?",
+          "ru": "Моё эссе готово. Посмотришь его вечером?"
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.go-live",
+      "kind": "collocation",
+      "form": "go live",
+      "variants": ["goes live", "went live", "going live", "gone live", "is live", "It's live", "be live"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Go live = become available to real users: The update goes live on Monday. It's live = users can see it now.",
+        "ru": "Go live — стать доступным реальным пользователям: The update goes live on Monday. It's live — уже доступно пользователям."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks when users will see the new checkout. It's planned for Monday morning.",
+          "ru": "Коллега спрашивает, когда пользователи увидят новое оформление заказа. Запуск запланирован на утро понедельника.",
+          "answer": "It goes live on Monday morning."
+        },
+        {
+          "en": "You've just released the update in the store, and everyone can download it. Tell the team chat.",
+          "ru": "Ты только что выпустил обновление в магазине приложений, и все могут его скачать. Напиши в чат команды.",
+          "answer": "The update is live! Thanks, everyone."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new website will ___ next week.",
+          "answer": "The new website will go live next week.",
+          "ru": "Новый сайт запустится на следующей неделе."
+        },
+        {
+          "text": "The feature went ___ yesterday, and we already have feedback.",
+          "answer": "The feature went live yesterday, and we already have feedback.",
+          "ru": "Функция вышла вчера, и отзывы уже есть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a stressful release.” Start your story with the moment the new version became available to users.",
+          "ru": "На собеседовании: «Расскажите о напряжённом релизе». Начни историю с момента, когда новая версия стала доступна пользователям.",
+          "model": "The new version went live on a Friday evening, and an hour later we saw the first crash reports."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something new that launched recently — a website, a feature, a shop near you. When did it open to people?",
+        "ru": "Вспомни что-то новое, что недавно запустилось, — сайт, функция, магазин рядом. Когда это стало доступно людям?"
+      },
+      "examples": [
+        {
+          "en": "We go live at 9 a.m., so be online at 8:30.",
+          "ru": "Запуск в девять утра, так что будьте онлайн в 8:30."
+        },
+        {
+          "en": "Is the fix live yet?",
+          "ru": "Исправление уже вышло?"
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.on-track",
+      "kind": "collocation",
+      "form": "on track",
+      "variants": ["off track"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "On track = moving toward the goal as planned. On schedule is about dates; on track is broader: on track to hit our goals. Back on track = going well again after a problem.",
+        "ru": "On track — идёт по плану к цели. On schedule — про сроки; on track — шире: on track to hit our goals. Back on track — снова всё по плану после проблем."
+      },
+      "cues": [
+        {
+          "en": "At a sprint meeting, your manager asks if the team will finish everything you planned. You think you will. Answer.",
+          "ru": "На встрече по спринту менеджер спрашивает, сделает ли команда всё запланированное. Ты думаешь, что да. Ответь.",
+          "answer": "Yes, we're on track. No surprises so far."
+        },
+        {
+          "en": "A friend asks about your fitness plan. You missed a month, but now you're training regularly again.",
+          "ru": "Друг спрашивает о твоих планах по спорту. Ты пропустил месяц, но теперь снова тренируешься регулярно.",
+          "answer": "I missed a month, but I'm back on track now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We had some problems last week, but the project is ___ now.",
+          "answer": "We had some problems last week, but the project is on track now.",
+          "ru": "На прошлой неделе были проблемы, но сейчас проект идёт по плану."
+        },
+        {
+          "text": "Are we still on ___ for the March release?",
+          "answer": "Are we still on track for the March release?",
+          "ru": "Мы всё ещё успеваем к мартовскому релизу?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you keep a project from going off course?” Answer with one habit.",
+          "ru": "На собеседовании: «Как вы не даёте проекту сбиться с пути?» Ответь, назвав одну привычку.",
+          "model": "Every Friday, I compare what we planned with what's done. That way, I see early if we're not on track."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a personal goal — savings, sport, learning English. Is it going as planned? Say so.",
+        "ru": "Вспомни личную цель — накопления, спорт, английский. Всё идёт по плану? Скажи об этом."
+      },
+      "examples": [
+        {
+          "en": "We're on track to finish by Friday.",
+          "ru": "Мы успеваем закончить к пятнице."
+        },
+        {
+          "en": "After a slow start, the team is back on track.",
+          "ru": "После медленного старта команда снова идёт по плану."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.its-taking-longer-than-expected",
+      "kind": "formula",
+      "form": "It's taking longer than expected",
+      "variants": ["taking longer than expected", "took longer than expected", "taking longer than we expected", "took longer than we expected", "taking longer than I expected", "took longer than I expected"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "At work, people often drop the subject: longer than expected instead of longer than I expected. It sounds neutral and doesn't blame anyone.",
+        "ru": "На работе часто опускают подлежащее: longer than expected вместо longer than I expected. Звучит нейтрально и никого не обвиняет."
+      },
+      "cues": [
+        {
+          "en": "At stand-up: you planned to finish the migration yesterday, but it's not done. Explain without making excuses.",
+          "ru": "На стендапе: ты планировал закончить миграцию вчера, но она не готова. Объясни, не оправдываясь.",
+          "answer": "The migration is taking longer than expected. I'll finish it today."
+        },
+        {
+          "en": "A friend asks why your kitchen renovation isn't done yet. It was supposed to take a month; it's been two.",
+          "ru": "Друг спрашивает, почему ремонт кухни ещё не закончен. Он должен был занять месяц, а идёт уже второй.",
+          "answer": "It's taking longer than we expected. The builders found problems with the pipes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, the review is ___. There's a lot of code.",
+          "answer": "Sorry, the review is taking longer than expected. There's a lot of code.",
+          "ru": "Извини, ревью затягивается: там много кода."
+        },
+        {
+          "text": "The upgrade took longer than ___, but everything works now.",
+          "answer": "The upgrade took longer than expected, but everything works now.",
+          "ru": "Обновление заняло больше времени, чем рассчитывали, но теперь всё работает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks why a two-day task has taken a week. The old code was much messier than anyone thought. Explain and give a new estimate.",
+          "ru": "Менеджер спрашивает, почему двухдневная задача заняла неделю. Старый код оказался куда запутаннее, чем все думали. Объясни и дай новую оценку.",
+          "model": "It's taking longer than expected because the old code is really messy. I think I need two more days."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that took you much more time than you planned. What happened?",
+        "ru": "Вспомни, что заняло у тебя гораздо больше времени, чем ты планировал. Что случилось?"
+      },
+      "examples": [
+        {
+          "en": "It's taking longer than expected, but we're close.",
+          "ru": "Выходит дольше, чем рассчитывали, но мы близко."
+        },
+        {
+          "en": "The flight took longer than expected because of the wind.",
+          "ru": "Из-за ветра полёт занял больше времени, чем ожидалось."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.fall-behind",
+      "kind": "phrasal",
+      "form": "fall behind",
+      "variants": ["falling behind", "fell behind", "fallen behind", "falls behind", "behind on …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Fall behind = fail to keep up with the plan or with others: We fell behind last week. Be behind on something = have unfinished work: I'm behind on my emails.",
+        "ru": "Fall behind — отстать от плана или от других: We fell behind last week. Be behind on something — не успевать с чем-то: I'm behind on my emails."
+      },
+      "cues": [
+        {
+          "en": "At stand-up, say that you lost two days because you were sick, so you're late with your tasks.",
+          "ru": "На стендапе скажи, что ты потерял два дня из-за болезни и поэтому отстаёшь с задачами.",
+          "answer": "I was sick for two days, so I fell behind. I'll catch up by Thursday."
+        },
+        {
+          "en": "A friend asks why you're reading work emails on a Sunday. You have a hundred unread ones.",
+          "ru": "Друг спрашивает, почему ты в воскресенье читаешь рабочую почту. У тебя сотня непрочитанных писем.",
+          "answer": "I'm so behind on my emails. There are a hundred unread ones."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If we add more features now, we'll ___ again.",
+          "answer": "If we add more features now, we'll fall behind again.",
+          "ru": "Если сейчас добавим ещё функций, снова отстанем."
+        },
+        {
+          "text": "He missed a few classes and started falling ___.",
+          "answer": "He missed a few classes and started falling behind.",
+          "ru": "Он пропустил несколько занятий и начал отставать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks you to help another team for a week. You're already late with your own sprint tasks. Explain.",
+          "ru": "Менеджер просит тебя неделю помогать другой команде. Ты уже отстаёшь со своими задачами по спринту. Объясни.",
+          "model": "I'd like to help, but I'm already behind on my sprint tasks. If I join them, I'll fall behind even more."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is there anything you're late with right now — work, studies, chores? Say what and why.",
+        "ru": "Есть ли что-то, с чем ты сейчас не успеваешь, — работа, учёба, домашние дела? Скажи что и почему."
+      },
+      "examples": [
+        {
+          "en": "We fell behind in the first sprint but caught up in the second.",
+          "ru": "В первом спринте мы отстали, но во втором догнали."
+        },
+        {
+          "en": "I'm a bit behind on my reading this month.",
+          "ru": "В этом месяце я немного отстаю с чтением."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.im-blocked-by",
+      "kind": "formula",
+      "form": "I'm blocked by …",
+      "variants": ["I'm blocked on …", "I'm blocked", "We're blocked by …", "We're blocked", "blocked by …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Blocked = you can't continue until someone or something else moves. Blocked by a person or a thing, blocked on a task: I'm blocked by the backend team. A blocker is what stops you.",
+        "ru": "Blocked — не можешь продолжать, пока кто-то другой не сделает свою часть. Blocked by — человеком или чем-то, blocked on — на задаче: I'm blocked by the backend team. Blocker — то, что тебя останавливает."
+      },
+      "cues": [
+        {
+          "en": "At stand-up, say that you can't continue with the profile screen because the API isn't ready yet.",
+          "ru": "На стендапе скажи, что не можешь продолжать экран профиля, потому что API ещё не готов.",
+          "answer": "I'm blocked by the API. The profile endpoint isn't ready yet."
+        },
+        {
+          "en": "Your manager asks why the release notes aren't done. You can't finish them until the PM confirms the feature list.",
+          "ru": "Менеджер спрашивает, почему заметки к релизу не готовы. Ты не можешь их закончить, пока продакт не подтвердит список функций.",
+          "answer": "I'm blocked on the feature list. As soon as the PM confirms it, I'll finish."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the design team. I still don't have the final icons.",
+          "answer": "I'm blocked by the design team. I still don't have the final icons.",
+          "ru": "Я жду дизайнеров: финальных иконок до сих пор нет."
+        },
+        {
+          "text": "We're blocked ___ legal. They need to approve the new terms.",
+          "answer": "We're blocked by legal. They need to approve the new terms.",
+          "ru": "Мы стоим из-за юристов: им нужно согласовать новые условия."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when you can't move forward because of another team?” Answer.",
+          "ru": "На собеседовании: «Что вы делаете, если не можете двигаться дальше из-за другой команды?» Ответь.",
+          "model": "First, I say at stand-up that I'm blocked by that team. Then I talk to them directly, and meanwhile I pick up another task."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you couldn't continue something because you were waiting for someone else. Describe it.",
+        "ru": "Вспомни, когда ты не мог продолжать дело, потому что ждал кого-то другого. Опиши это."
+      },
+      "examples": [
+        {
+          "en": "I'm blocked until the server is back up.",
+          "ru": "Пока сервер не поднимут, я стою."
+        },
+        {
+          "en": "Is anyone blocked? Let's fix that first.",
+          "ru": "Кто-нибудь стоит из-за других? Давайте сначала решим это."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.im-stuck-on",
+      "kind": "formula",
+      "form": "I'm stuck on …",
+      "variants": ["I'm stuck", "stuck on …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Stuck = you can't solve something yourself. Blocked = you're waiting for someone else. Saying I'm stuck early is a strength, not a weakness.",
+        "ru": "Stuck — не можешь решить что-то сам. Blocked — ждёшь кого-то другого. Вовремя сказать I'm stuck — сильная сторона, а не слабость."
+      },
+      "cues": [
+        {
+          "en": "At stand-up, say that you've spent all day on a strange crash and can't find the cause.",
+          "ru": "На стендапе скажи, что весь день провозился со странным падением и не можешь найти причину.",
+          "answer": "I'm stuck on that crash in the camera module. I've tried everything I know."
+        },
+        {
+          "en": "Your friend is doing a crossword and asks for help. You can't get past the same word in the corner either.",
+          "ru": "Друг разгадывает кроссворд и просит помощи. Ты и сам не можешь разгадать то же слово в углу.",
+          "answer": "Sorry, I'm stuck on the same word."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ this Gradle error. Has anyone seen it before?",
+          "answer": "I'm stuck on this Gradle error. Has anyone seen it before?",
+          "ru": "Я застрял на этой ошибке Gradle. Кто-нибудь такое видел?"
+        },
+        {
+          "text": "I got stuck ___ the last question of the test.",
+          "answer": "I got stuck on the last question of the test.",
+          "ru": "Я застрял на последнем вопросе теста."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when you can't solve a problem for a long time?” Answer with your personal rule.",
+          "ru": "На собеседовании: «Что вы делаете, если долго не можете решить проблему?» Ответь, назвав своё личное правило.",
+          "model": "My rule is simple: if I'm stuck on something for more than two hours, I ask a teammate."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is there a problem — at work, in a hobby, in a game — that you can't solve right now? Describe it.",
+        "ru": "Есть ли проблема — на работе, в хобби, в игре, — которую ты сейчас не можешь решить? Опиши её."
+      },
+      "examples": [
+        {
+          "en": "I'm stuck. Can you look at this with me?",
+          "ru": "Я застрял. Посмотришь со мной?"
+        },
+        {
+          "en": "We were stuck on that bug for three days.",
+          "ru": "Мы три дня бились над этим багом."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.no-blockers-on-my-side",
+      "kind": "formula",
+      "form": "No blockers on my side",
+      "variants": ["No blockers"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're finishing your stand-up update. Everything is going fine, and you don't need help from anyone. Say so.",
+          "ru": "Ты заканчиваешь свой апдейт на стендапе. Всё идёт нормально, ничья помощь не нужна. Скажи об этом.",
+          "answer": "And no blockers on my side."
+        },
+        {
+          "en": "The scrum master asks if anything is stopping your work. Nothing is.",
+          "ru": "Скрам-мастер спрашивает, мешает ли что-нибудь твоей работе. Ничего не мешает.",
+          "answer": "No blockers. Everything's going smoothly."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Today I'm finishing the tests. ___.",
+          "answer": "Today I'm finishing the tests. No blockers on my side.",
+          "ru": "Сегодня заканчиваю тесты. С моей стороны препятствий нет."
+        },
+        {
+          "text": "— Any blockers? — No ___ from me.",
+          "answer": "— Any blockers? — No blockers from me.",
+          "ru": "— Что-нибудь мешает? — У меня ничего."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Give a full, short stand-up update: yesterday you finished the login screen, today you start the profile, and nothing is stopping you.",
+          "ru": "Дай полный короткий апдейт на стендапе: вчера ты закончил экран входа, сегодня начинаешь профиль, и ничего не мешает.",
+          "model": "Yesterday I finished the login screen. Today I'm starting the profile. No blockers on my side."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give a short status of your current week and end by saying whether anything is stopping you.",
+        "ru": "Коротко расскажи, как идёт твоя неделя, и закончи тем, мешает ли тебе что-нибудь."
+      },
+      "examples": [
+        {
+          "en": "No blockers on my side, but I might need help on Friday.",
+          "ru": "Сейчас ничего не мешает, но в пятницу может понадобиться помощь."
+        },
+        {
+          "en": "No blockers. I'll keep going with the migration.",
+          "ru": "Препятствий нет. Продолжаю миграцию."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.im-waiting-on",
+      "kind": "formula",
+      "form": "I'm waiting on …",
+      "variants": ["waiting on …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Waiting on = waiting for. It's very common at American workplaces when your work depends on someone: I'm waiting on design. Wait for is always correct too.",
+        "ru": "Waiting on = waiting for. Очень часто звучит в американских компаниях, когда твоя работа зависит от других: I'm waiting on design. Wait for тоже всегда правильно."
+      },
+      "cues": [
+        {
+          "en": "Your lead asks why you haven't started the new screen. You still don't have the final designs. Answer.",
+          "ru": "Лид спрашивает, почему ты не начал новый экран. У тебя до сих пор нет финальных макетов. Ответь.",
+          "answer": "I'm waiting on the final designs. They should come today."
+        },
+        {
+          "en": "A friend asks if you've booked the trip. You can't until your boss confirms your vacation days.",
+          "ru": "Друг спрашивает, забронировал ли ты поездку. Ты не можешь, пока начальник не подтвердит отпуск.",
+          "answer": "Not yet. I'm waiting on my boss to confirm my days off."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the client's feedback before I change anything.",
+          "answer": "I'm waiting on the client's feedback before I change anything.",
+          "ru": "Жду отзыва клиента, прежде чем что-то менять."
+        },
+        {
+          "text": "We're still waiting ___ approval from the store.",
+          "answer": "We're still waiting on approval from the store.",
+          "ru": "Мы всё ещё ждём одобрения от магазина приложений."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At stand-up: your PR has had no review for two days, so you can't merge it. Say so and ask for help.",
+          "ru": "На стендапе: твой пулреквест два дня без ревью, поэтому ты не можешь его смёржить. Скажи об этом и попроси помощи.",
+          "model": "I'm waiting on a review for my PR. It's been two days. Could someone look at it today?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What are you expecting right now — a reply, a delivery, a decision? Say what it is.",
+        "ru": "Чего ты ждёшь прямо сейчас — ответа, доставки, решения? Скажи об этом."
+      },
+      "examples": [
+        {
+          "en": "I'm waiting on QA, so I'll fix small bugs in the meantime.",
+          "ru": "Жду тестировщиков, а пока буду чинить мелкие баги."
+        },
+        {
+          "en": "We're waiting on the landlord to fix the heating.",
+          "ru": "Ждём, когда хозяин квартиры починит отопление."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.i-could-use-a-hand-with",
+      "kind": "formula",
+      "form": "I could use a hand with …",
+      "variants": ["I could use some help with …", "I could use a hand", "I could use some help", "I could use another pair of eyes on …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "I could use… = I'd like or need…, said softly: I could use a hand, I could use a coffee. Asking for help early is normal in American teams.",
+        "ru": "I could use… — «мне бы не помешало», мягкая просьба: I could use a hand, I could use a coffee. Вовремя просить помощи в американских командах нормально."
+      },
+      "cues": [
+        {
+          "en": "At stand-up, say that the animation on the new screen is harder than you thought and you'd welcome some help.",
+          "ru": "На стендапе скажи, что анимация на новом экране оказалась сложнее, чем ты думал, и помощь не помешала бы.",
+          "answer": "The animation is harder than I thought. I could use a hand with it."
+        },
+        {
+          "en": "You're moving to a new apartment on Saturday. Ask your friend for help in a soft way.",
+          "ru": "В субботу ты переезжаешь. Мягко попроси друга помочь.",
+          "answer": "I'm moving on Saturday, and I could use some help with the boxes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the release notes, if anyone's free.",
+          "answer": "I could use a hand with the release notes, if anyone's free.",
+          "ru": "Если кто-то свободен, мне бы помощь с заметками к релизу."
+        },
+        {
+          "text": "I could use another pair of eyes ___ this code. Something's wrong, but I can't see it.",
+          "answer": "I could use another pair of eyes on this code. Something's wrong, but I can't see it.",
+          "ru": "Нужен свежий взгляд на этот код: что-то не так, но я не вижу что."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A senior teammate is great with Gradle. Your build has been broken for hours. Ask him for help politely.",
+          "ru": "Коллега-сеньор отлично разбирается в Gradle. А у тебя уже несколько часов не собирается проект. Вежливо попроси его о помощи.",
+          "model": "Hey, do you have ten minutes? I could use a hand with the build. It's been failing all morning."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you need help with this week — at work or at home? Ask someone for it softly.",
+        "ru": "С чем тебе нужна помощь на этой неделе — на работе или дома? Мягко попроси кого-нибудь."
+      },
+      "examples": [
+        {
+          "en": "I could use a hand with the tests. There are so many.",
+          "ru": "Мне бы помощь с тестами — их очень много."
+        },
+        {
+          "en": "I could use a coffee before this meeting.",
+          "ru": "Мне бы кофе перед этой встречей."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.im-on-it",
+      "kind": "formula",
+      "form": "I'm on it",
+      "variants": ["We're on it", "I'm already on it"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your lead writes that the app is crashing for some users and asks you to look into it. Reply that you've started.",
+          "ru": "Лид пишет, что у части пользователей падает приложение, и просит разобраться. Ответь, что ты уже занимаешься.",
+          "answer": "I'm on it. I'll let you know what I find."
+        },
+        {
+          "en": "Your partner reminds you that the trash has to go out tonight. Say you'll do it right away.",
+          "ru": "Партнёр напоминает, что сегодня вечером нужно вынести мусор. Скажи, что сделаешь прямо сейчас.",
+          "answer": "I'm on it!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Can someone check the failing build? — ___.",
+          "answer": "— Can someone check the failing build? — I'm on it.",
+          "ru": "— Кто-нибудь может посмотреть упавшую сборку? — Уже занимаюсь."
+        },
+        {
+          "text": "Don't worry about the client's email. I'm ___ it.",
+          "answer": "Don't worry about the client's email. I'm on it.",
+          "ru": "Насчёт письма клиента не переживай, я им занимаюсь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a Friday evening, the payment service goes down, and the manager asks in the team chat who can help. You're available. Reply briefly and say what you'll do first.",
+          "ru": "В пятницу вечером падает платёжный сервис, и менеджер спрашивает в чате команды, кто может помочь. Ты свободен. Коротко ответь и скажи, с чего начнёшь.",
+          "model": "I'm on it. I'll check the logs first and post an update in fifteen minutes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine someone asks you to deal with something urgent. Reply briefly that you've got it and say what you'll do first.",
+        "ru": "Представь, что тебя просят срочно чем-то заняться. Коротко ответь, что берёшься, и скажи, с чего начнёшь."
+      },
+      "examples": [
+        {
+          "en": "— The client is waiting for the build. — I'm on it.",
+          "ru": "— Клиент ждёт сборку. — Уже делаю."
+        },
+        {
+          "en": "We're on it. Expect a fix within an hour.",
+          "ru": "Мы уже работаем над этим. Исправление будет в течение часа."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.ill-keep-you-posted",
+      "kind": "formula",
+      "form": "I'll keep you posted",
+      "variants": ["keep … posted", "keep … updated"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Keep someone posted = keep telling them the news as things change. Keep me posted! = tell me how it goes. It's warmer and more natural than I'll inform you.",
+        "ru": "Keep someone posted — держать в курсе по мере новостей. Keep me posted! — расскажи потом, как всё пройдёт. Звучит живее и естественнее, чем I'll inform you."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks about the bug. You don't know the cause yet, but you'll share news during the day. Answer.",
+          "ru": "Менеджер спрашивает про баг. Причину ты пока не знаешь, но будешь сообщать новости в течение дня. Ответь.",
+          "answer": "I don't know the cause yet, but I'll keep you posted."
+        },
+        {
+          "en": "Your friend has a job interview tomorrow. Ask her to tell you how it goes.",
+          "ru": "У подруги завтра собеседование. Попроси её рассказать, как всё пройдёт.",
+          "answer": "Good luck tomorrow! Keep me posted."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The client hasn't answered yet. ___.",
+          "answer": "The client hasn't answered yet. I'll keep you posted.",
+          "ru": "Клиент пока не ответил. Буду держать в курсе."
+        },
+        {
+          "text": "Thanks for the help! I'll keep you ___ on how it goes.",
+          "answer": "Thanks for the help! I'll keep you posted on how it goes.",
+          "ru": "Спасибо за помощь! Расскажу, как всё пройдёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the recruiter says you're one of three final candidates. Thank her and ask her to update you about the decision.",
+          "ru": "На собеседовании рекрутер говорит, что ты один из трёх финалистов. Поблагодари её и попроси сообщать о решении.",
+          "model": "Thank you, that's great to hear. Please keep me posted about the decision."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound more natural and less formal.",
+            "ru": "Скажи естественнее и менее официально."
+          },
+          "source": "I will inform you about the progress.",
+          "model": "I'll keep you posted."
+        }
+      ],
+      "own": {
+        "en": "Think of something in your life that isn't decided yet. Promise a friend to share the news as it comes.",
+        "ru": "Вспомни что-то в своей жизни, что ещё не решено. Пообещай другу сообщать новости."
+      },
+      "examples": [
+        {
+          "en": "We're still testing. I'll keep you posted.",
+          "ru": "Мы ещё тестируем. Буду держать в курсе."
+        },
+        {
+          "en": "Keep me posted about your trip!",
+          "ru": "Держи меня в курсе насчёт поездки!"
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.keep-in-the-loop",
+      "kind": "idiom",
+      "form": "keep … in the loop",
+      "variants": ["in the loop", "loop … in", "out of the loop"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Keep someone in the loop = make sure they get the information. Loop someone in = add them to the conversation. Out of the loop = not informed.",
+        "ru": "Keep someone in the loop — следить, чтобы человек был в курсе. Loop someone in — подключить к обсуждению. Out of the loop — не в курсе."
+      },
+      "cues": [
+        {
+          "en": "Your manager isn't working on the API change, but she wants to know about every decision. Promise to inform her.",
+          "ru": "Менеджер не занимается изменением API, но хочет знать о каждом решении. Пообещай сообщать ей.",
+          "answer": "Sure, I'll keep you in the loop."
+        },
+        {
+          "en": "You're discussing a design question with a developer, and you realize the designer should hear it too. Suggest adding her to the conversation.",
+          "ru": "Ты обсуждаешь с разработчиком вопрос дизайна и понимаешь, что дизайнеру тоже надо это слышать. Предложи подключить её к разговору.",
+          "answer": "Let's loop Mia in. It's her design."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please keep the QA team ___.",
+          "answer": "Please keep the QA team in the loop.",
+          "ru": "Пожалуйста, держите тестировщиков в курсе."
+        },
+        {
+          "text": "I was on vacation, so I'm a bit out of the ___. What did I miss?",
+          "answer": "I was on vacation, so I'm a bit out of the loop. What did I miss?",
+          "ru": "Я был в отпуске, так что немного не в курсе. Что я пропустил?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you work with product managers?” Say that you share technical decisions with them early so they're never surprised.",
+          "ru": "На собеседовании: «Как вы работаете с продакт-менеджерами?» Скажи, что заранее делишься с ними техническими решениями, чтобы для них не было сюрпризов.",
+          "model": "I keep them in the loop on technical decisions, especially the ones that affect deadlines. No surprises."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who do you always share news with — at work or in your family? Why is that important?",
+        "ru": "С кем ты всегда делишься новостями — на работе или в семье? Почему это важно?"
+      },
+      "examples": [
+        {
+          "en": "Thanks for keeping me in the loop.",
+          "ru": "Спасибо, что держишь в курсе."
+        },
+        {
+          "en": "Can you loop me in on the next call?",
+          "ru": "Можешь подключить меня к следующему созвону?"
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.a-heads-up",
+      "kind": "collocation",
+      "form": "a heads-up",
+      "variants": ["heads-up"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A heads-up is an early warning, so people can prepare: Just a heads-up, the server will be down tonight. Thanks for the heads-up!",
+        "ru": "Heads-up — заблаговременное предупреждение, чтобы люди успели подготовиться: Just a heads-up, the server will be down tonight. Thanks for the heads-up!"
+      },
+      "cues": [
+        {
+          "en": "Warn the team that tomorrow you'll start an hour later because of a doctor's appointment.",
+          "ru": "Предупреди команду, что завтра начнёшь на час позже из-за приёма у врача.",
+          "answer": "Just a heads-up: I'll start an hour later tomorrow. I have a doctor's appointment."
+        },
+        {
+          "en": "A colleague warned you that the client is in a bad mood today. Thank him.",
+          "ru": "Коллега предупредил тебя, что клиент сегодня не в духе. Поблагодари его.",
+          "answer": "Thanks for the heads-up. I'll be careful."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Just ___: the office is closed on Monday.",
+          "answer": "Just a heads-up: the office is closed on Monday.",
+          "ru": "Имейте в виду: в понедельник офис закрыт."
+        },
+        {
+          "text": "Thanks for the heads-___! I almost missed the meeting.",
+          "answer": "Thanks for the heads-up! I almost missed the meeting.",
+          "ru": "Спасибо, что предупредил! Я чуть не пропустил встречу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You know the library update next week will break a few screens. Warn the team early at stand-up.",
+          "ru": "Ты знаешь, что обновление библиотеки на следующей неделе сломает несколько экранов. Заранее предупреди команду на стендапе.",
+          "model": "A heads-up for next week: the library update will break a few screens, so plan some time for fixes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something people around you should know in advance — a trip, a day off, a change. Warn them.",
+        "ru": "Вспомни, о чём окружающим стоит знать заранее, — поездка, выходной, перемены. Предупреди их."
+      },
+      "examples": [
+        {
+          "en": "Thanks for the heads-up about the traffic.",
+          "ru": "Спасибо, что предупредил о пробках."
+        },
+        {
+          "en": "I'll give you a heads-up before I merge.",
+          "ru": "Предупрежу тебя, прежде чем мёржить."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.on-my-radar",
+      "kind": "idiom",
+      "form": "on my radar",
+      "variants": ["on … radar", "off … radar"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "On my radar = I know about it and I'm watching it, even if I'm not working on it yet. It's not on my radar = I haven't thought about it.",
+        "ru": "On my radar — я знаю об этом и слежу, даже если ещё не занимаюсь. It's not on my radar — я об этом пока не думал."
+      },
+      "cues": [
+        {
+          "en": "Your lead reminds you about an old bug with notifications. You know about it and plan to fix it soon. Answer.",
+          "ru": "Лид напоминает о старом баге с уведомлениями. Ты знаешь о нём и скоро собираешься исправить. Ответь.",
+          "answer": "Yes, it's on my radar. I'll get to it this week."
+        },
+        {
+          "en": "A friend asks if you've thought about learning to drive. Honestly, you haven't, not yet.",
+          "ru": "Друг спрашивает, думал ли ты научиться водить. Честно говоря, пока нет.",
+          "answer": "Honestly, it's not on my radar right now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The memory leak is ___, but the crash comes first.",
+          "answer": "The memory leak is on my radar, but the crash comes first.",
+          "ru": "Про утечку памяти я помню, но сначала падение."
+        },
+        {
+          "text": "That new framework isn't really on our ___ yet.",
+          "answer": "That new framework isn't really on our radar yet.",
+          "ru": "Этот новый фреймворк пока не в поле нашего зрения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At stand-up, the PM asks if anyone is looking at the slow app startup. You're not working on it yet, but you're watching it and plan to start next sprint.",
+          "ru": "На стендапе продакт спрашивает, занимается ли кто-то медленным запуском приложения. Ты пока не занимаешься, но следишь и планируешь начать в следующем спринте.",
+          "model": "It's on my radar. I'm collecting data now and plan to start on it next sprint."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you're keeping an eye on but haven't started yet — a course, a trip, a purchase.",
+        "ru": "Назови то, что ты держишь в голове, но ещё не начал, — курс, поездку, покупку."
+      },
+      "examples": [
+        {
+          "en": "Thanks for the reminder. It's on my radar.",
+          "ru": "Спасибо, что напомнил, я помню об этом."
+        },
+        {
+          "en": "Kotlin Multiplatform is definitely on our radar.",
+          "ru": "Kotlin Multiplatform мы определённо держим в поле зрения."
+        }
+      ]
+    },
+    {
+      "id": "status-updates-and-standups.whats-the-eta-on",
+      "kind": "formula",
+      "form": "What's the ETA on …?",
+      "variants": ["What's the ETA for …?", "What's the ETA?", "ETA"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "ETA = estimated time of arrival, but at work it means “When will it be ready?”: What's the ETA on the fix? Say each letter: E-T-A.",
+        "ru": "ETA — estimated time of arrival, но на работе это «когда будет готово?»: What's the ETA on the fix? Читается по буквам: E-T-A."
+      },
+      "cues": [
+        {
+          "en": "The client is asking about the crash fix. Ask your teammate when it will be ready.",
+          "ru": "Клиент спрашивает про исправление падения. Спроси коллегу, когда оно будет готово.",
+          "answer": "The client is asking. What's the ETA on the crash fix?"
+        },
+        {
+          "en": "A friend texts that she's on her way to the restaurant. Ask when she'll get there.",
+          "ru": "Подруга пишет, что едет в ресторан. Спроси, когда она будет.",
+          "answer": "Great! What's your ETA?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new build? QA is waiting.",
+          "answer": "What's the ETA on the new build? QA is waiting.",
+          "ru": "Когда будет новая сборка? Тестировщики ждут."
+        },
+        {
+          "text": "I don't have an ___ yet, but I'll know more after lunch.",
+          "answer": "I don't have an ETA yet, but I'll know more after lunch.",
+          "ru": "Сроков пока назвать не могу, но после обеда буду знать больше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks when the payment fix will be ready. You need about two more days. Answer and say what could change that.",
+          "ru": "Менеджер спрашивает, когда будет готово исправление оплаты. Тебе нужно ещё примерно два дня. Ответь и скажи, что может на это повлиять.",
+          "model": "The ETA is Thursday. If the bank's test server goes down again, it could slip a day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you're waiting for — a delivery, a repair, a friend. Ask when it will arrive.",
+        "ru": "Вспомни, чего ты ждёшь, — доставку, ремонт, друга. Спроси, когда это будет."
+      },
+      "examples": [
+        {
+          "en": "What's the ETA on the new designs?",
+          "ru": "Когда будут новые макеты?"
+        },
+        {
+          "en": "The ETA for the fix is end of day.",
+          "ru": "Исправление будет к концу дня."
+        }
+      ]
+    }
+  ]
+}

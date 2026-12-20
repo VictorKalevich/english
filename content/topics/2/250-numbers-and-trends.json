@@ -1,0 +1,1382 @@
+{
+  "id": "numbers-and-trends",
+  "stage": 2,
+  "order": 250,
+  "title": {
+    "en": "Numbers and trends",
+    "ru": "Числа и тенденции"
+  },
+  "benefit": {
+    "en": "Say big numbers, decimals and percentages correctly and describe how metrics change: project results at interviews, app stats at work, prices in everyday life.",
+    "ru": "Правильно произносить большие числа, десятичные дроби и проценты и описывать, как меняются показатели: результаты проекта на собеседовании, метрики приложения на работе, цены в жизни."
+  },
+  "items": [
+    {
+      "id": "numbers-and-trends.thousand",
+      "kind": "pattern",
+      "form": "… thousand",
+      "variants": ["… million", "… hundred", "… billion", "thousands of …", "millions of …", "hundreds of …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After a number, hundred, thousand, million and billion have no -s: two million users, thirty-two thousand downloads. Use -s only without a number: thousands of users, millions of people. 1,500 is one thousand five hundred or fifteen hundred.",
+        "ru": "После числа hundred, thousand, million и billion — без -s: two million users, thirty-two thousand downloads. С -s — только без числа: thousands of users, millions of people. 1,500 — one thousand five hundred или fifteen hundred."
+      },
+      "cues": [
+        {
+          "en": "Your app has 32,000 downloads. Say the number out loud.",
+          "ru": "У твоего приложения 32 000 загрузок. Произнеси это число вслух.",
+          "answer": "We have thirty-two thousand downloads."
+        },
+        {
+          "en": "The new car costs $45,500. Tell a friend the price.",
+          "ru": "Новая машина стоит 45 500 долларов. Скажи другу цену.",
+          "answer": "It costs forty-five thousand five hundred dollars."
+        },
+        {
+          "en": "Your city has 2,300,000 people. Say how big it is.",
+          "ru": "В твоём городе 2 300 000 жителей. Скажи, какой он большой.",
+          "answer": "It has about two point three million people."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The video got two ___ views in one week.",
+          "answer": "The video got two million views in one week.",
+          "ru": "Видео за неделю набрало два миллиона просмотров."
+        },
+        {
+          "text": "___ of users complained about the update, not just a few.",
+          "answer": "Thousands of users complained about the update, not just a few.",
+          "ru": "На обновление пожаловались тысячи пользователей, а не единицы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about the scale of your last app. It had 1,200,000 installs and 350,000 monthly users. Answer and say the numbers correctly.",
+          "ru": "На собеседовании спрашивают о масштабе твоего прошлого приложения. У него было 1 200 000 установок и 350 000 пользователей в месяц. Ответь, правильно произнеся числа.",
+          "model": "It had about one point two million installs and three hundred fifty thousand monthly users."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We have three millions users.",
+          "model": "We have three million users."
+        }
+      ],
+      "own": {
+        "en": "Say a few big numbers from your life: the population of your city, your rent for a year, the price of your dream car.",
+        "ru": "Назови несколько больших чисел из своей жизни: население города, аренда за год, цена машины мечты."
+      },
+      "examples": [
+        {
+          "en": "Over three hundred thousand people use the app every day.",
+          "ru": "Приложением каждый день пользуются более трёхсот тысяч человек."
+        },
+        {
+          "en": "Millions of people watched the final.",
+          "ru": "Финал смотрели миллионы людей."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.point",
+      "kind": "pattern",
+      "form": "… point …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Decimals use a dot, read as point: 2.5 = two point five, 0.3 = zero point three. A comma separates thousands: 2,500. Versions: 1.10 = one point ten. Prices are different: $4.99 = four ninety-nine, not four point ninety-nine.",
+        "ru": "Десятичные дроби пишут через точку и читают point: 2.5 — two point five, 0.3 — zero point three. Запятая отделяет тысячи: 2,500. Версии: 1.10 — one point ten. Цены читают иначе: $4.99 — four ninety-nine, а не four point ninety-nine."
+      },
+      "cues": [
+        {
+          "en": "Your app's rating is 4.7. Say it out loud.",
+          "ru": "Рейтинг твоего приложения — 4,7. Произнеси это вслух.",
+          "answer": "Our rating is four point seven."
+        },
+        {
+          "en": "Tell a teammate that the bug is fixed in version 3.2.1 of the app.",
+          "ru": "Скажи коллеге, что баг исправлен в версии приложения 3.2.1.",
+          "answer": "It's fixed in version three point two point one."
+        },
+        {
+          "en": "Your friend's baby was born yesterday and weighs 3.4 kilos. Share the news with your colleagues.",
+          "ru": "Вчера у друга родился малыш весом 3,4 кило. Поделись новостью с коллегами.",
+          "answer": "My friend's baby was born yesterday. He weighs three point four kilos!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The crash rate is zero ___ three percent.",
+          "answer": "The crash rate is zero point three percent.",
+          "ru": "Доля падений — ноль целых три десятых процента."
+        },
+        {
+          "text": "We're updating Kotlin to version two ___ zero.",
+          "answer": "We're updating Kotlin to version two point zero.",
+          "ru": "Мы обновляем Kotlin до версии 2.0."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you describe your app's quality: an average rating of 4.8 and 99.9% crash-free sessions. Say both numbers correctly.",
+          "ru": "На собеседовании ты описываешь качество приложения: средний рейтинг 4,8 и 99,9% сессий без падений. Правильно произнеси оба числа.",
+          "model": "Our average rating was four point eight, and crash-free sessions were at ninety-nine point nine percent."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say three decimal numbers from your life: your height in meters, your phone's OS version and a distance you walk or run.",
+        "ru": "Назови три десятичных числа из своей жизни: свой рост в метрах, версию системы на телефоне и расстояние, которое ты проходишь или пробегаешь."
+      },
+      "examples": [
+        {
+          "en": "Version two point one fixes the login bug.",
+          "ru": "В версии 2.1 исправлен баг со входом."
+        },
+        {
+          "en": "I ran five point two kilometers this morning.",
+          "ru": "Сегодня утром я пробежал 5,2 километра."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.percent",
+      "kind": "pattern",
+      "form": "… percent",
+      "variants": ["… per cent", "percentage"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Percent has no -s: twenty percent, not twenty percents. The noun is percentage: a high percentage of users. For the difference between two percentages, say percentage points: from 2% to 3% is one percentage point.",
+        "ru": "Percent без -s: twenty percent, а не twenty percents. Существительное — percentage: a high percentage of users. Разницу между процентами называют percentage points: с 2% до 3% — это один процентный пункт."
+      },
+      "cues": [
+        {
+          "en": "In your app, 99.5% of sessions have no crashes. Say this out loud.",
+          "ru": "В твоём приложении 99,5% сессий проходят без падений. Произнеси это вслух.",
+          "answer": "Ninety-nine point five percent of our sessions are crash-free."
+        },
+        {
+          "en": "A shop has a 30% sale on winter jackets. Tell your friend.",
+          "ru": "В магазине скидка 30% на зимние куртки. Скажи другу.",
+          "answer": "They have thirty percent off winter jackets!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "About twenty ___ of our users are on tablets.",
+          "answer": "About twenty percent of our users are on tablets.",
+          "ru": "Около двадцати процентов наших пользователей заходят с планшетов."
+        },
+        {
+          "text": "A high ___ of the bugs come from one old module.",
+          "answer": "A high percentage of the bugs come from one old module.",
+          "ru": "Большая доля багов приходится на один старый модуль."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you explain an A/B test: the new button raised the click rate from 4% to 6%. Describe the result correctly.",
+          "ru": "На собеседовании ты объясняешь A/B-тест: новая кнопка подняла кликабельность с 4% до 6%. Правильно опиши результат.",
+          "model": "The click rate went from four to six percent. That's two percentage points, or a fifty percent increase."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Ten percents of users never log in.",
+          "model": "Ten percent of users never log in."
+        }
+      ],
+      "own": {
+        "en": "Think about your week. Roughly what share of your time goes to work, sleep and free time? Answer with numbers.",
+        "ru": "Подумай о своей неделе. Какая примерно доля времени уходит на работу, сон и отдых? Ответь числами."
+      },
+      "examples": [
+        {
+          "en": "With GPS on, the battery drops ten percent an hour.",
+          "ru": "С включённым GPS батарея садится на десять процентов в час."
+        },
+        {
+          "en": "Only a small percentage of people read the terms.",
+          "ru": "Лишь небольшой процент людей читает условия."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.out-of",
+      "kind": "pattern",
+      "form": "… out of …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Use out of for scores and shares: four out of five users, eight out of ten. Ratings too: 4.5 out of 5.",
+        "ru": "Out of — для оценок и долей: four out of five users, eight out of ten. И для рейтингов: 4.5 out of 5."
+      },
+      "cues": [
+        {
+          "en": "In a user test, 4 of the 5 people finished the task easily. Report the result.",
+          "ru": "На юзабилити-тесте 4 человека из 5 легко справились с задачей. Сообщи результат.",
+          "answer": "Four out of five people finished the task easily."
+        },
+        {
+          "en": "Your friend asks how you liked the new restaurant. On a ten-point scale, you'd give it a seven. Answer.",
+          "ru": "Друг спрашивает, как тебе новый ресторан. По десятибалльной шкале ты поставил бы семь. Ответь.",
+          "answer": "I'd give it a seven out of ten."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our app has a rating of 4.6 ___ 5.",
+          "answer": "Our app has a rating of 4.6 out of 5.",
+          "ru": "Рейтинг нашего приложения — 4,6 из 5."
+        },
+        {
+          "text": "Three out ___ four tests failed on the old device.",
+          "answer": "Three out of four tests failed on the old device.",
+          "ru": "На старом устройстве упали три теста из четырёх."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you know users liked your feature. In a survey, 9 of 10 users called it useful. Answer.",
+          "ru": "На собеседовании спрашивают, откуда ты знаешь, что фича понравилась пользователям. В опросе 9 из 10 назвали её полезной. Ответь.",
+          "model": "We ran a survey, and nine out of ten users said the feature was useful."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Rate the last movie you watched and the last place you ate at on a ten-point scale. Explain your scores.",
+        "ru": "Оцени последний фильм, который ты смотрел, и последнее место, где ты ел, по десятибалльной шкале. Объясни оценки."
+      },
+      "examples": [
+        {
+          "en": "Four out of five people on my team have kids.",
+          "ru": "У четырёх из пяти человек в моей команде есть дети."
+        },
+        {
+          "en": "Out of a hundred bug reports, only three were real bugs.",
+          "ru": "Из ста сообщений об ошибках настоящими багами оказались только три."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.a-third-of",
+      "kind": "pattern",
+      "form": "a third of …",
+      "variants": ["a quarter of …", "two thirds of …", "three quarters of …", "a fifth of …", "half of …", "half the …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Fractions: a half, a third, a quarter (or a fourth); then two thirds, three quarters, with -s when the top number is more than one. Say half the users or half of the users, not the half of users.",
+        "ru": "Дроби: a half, a third, a quarter (или a fourth); дальше two thirds, three quarters — с -s, если числитель больше единицы. Говорят half the users или half of the users, а не the half of users."
+      },
+      "cues": [
+        {
+          "en": "About 33% of your app's users turn on dark mode. Say it as a fraction.",
+          "ru": "Около 33% пользователей приложения включают тёмную тему. Скажи это дробью.",
+          "answer": "About a third of our users use dark mode."
+        },
+        {
+          "en": "You've read 75% of a long novel. Tell a friend how far you've got.",
+          "ru": "Ты прочитал 75% длинного романа. Скажи другу, сколько ты уже прочитал.",
+          "answer": "I've read three quarters of it. Almost done!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Only a ___ of the team was in the office today.",
+          "answer": "Only a third of the team was in the office today.",
+          "ru": "Сегодня в офисе была только треть команды."
+        },
+        {
+          "text": "Two ___ of the crashes come from devices with Android 9.",
+          "answer": "Two thirds of the crashes come from devices with Android 9.",
+          "ru": "Две трети падений приходятся на устройства с Android 9."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a sprint review, you share survey results: 25% of users want an offline mode, and 50% want widgets. Present this with fractions.",
+          "ru": "На обзоре спринта ты делишься результатами опроса: 25% пользователей хотят офлайн-режим, а 50% — виджеты. Представь это дробями.",
+          "model": "A quarter of our users want an offline mode, and half of them want widgets."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think about how you spend your day or your money. Describe the parts with fractions.",
+        "ru": "Подумай, как ты распределяешь свой день или деньги. Опиши части дробями."
+      },
+      "examples": [
+        {
+          "en": "A quarter of the tickets are already sold.",
+          "ru": "Четверть билетов уже продана."
+        },
+        {
+          "en": "Two thirds of the team work remotely.",
+          "ru": "Две трети команды работают удалённо."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.roughly",
+      "kind": "pattern",
+      "form": "roughly",
+      "variants": ["approximately", "give or take"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Put about, around or roughly before a number: roughly 3,000 users. Give or take goes after it: 3,000 users, give or take. Approximately sounds formal; in speech, people say about or roughly.",
+        "ru": "About, around и roughly ставят перед числом: roughly 3,000 users. Give or take — после: 3,000 users, give or take. Approximately звучит официально, в речи чаще about или roughly."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks how many people use the app every day. The real number is 48,712, but you don't need to be exact. Answer.",
+          "ru": "Руководитель спрашивает, сколько людей пользуются приложением каждый день. Точное число — 48 712, но точность не нужна. Ответь.",
+          "answer": "Roughly fifty thousand a day."
+        },
+        {
+          "en": "A friend asks how long the drive to the lake is. It usually takes between 55 and 65 minutes. Answer.",
+          "ru": "Друг спрашивает, сколько ехать до озера. Обычно от 55 до 65 минут. Ответь.",
+          "answer": "An hour, give or take."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The migration will take ___ two weeks, maybe a bit more.",
+          "answer": "The migration will take roughly two weeks, maybe a bit more.",
+          "ru": "Миграция займёт примерно две недели, может, чуть больше."
+        },
+        {
+          "text": "There were three hundred people at the wedding, give or ___.",
+          "answer": "There were three hundred people at the wedding, give or take.",
+          "ru": "На свадьбе было человек триста, плюс-минус."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How big was the codebase?” You don't know the exact number, but it was about 200,000 lines. Answer.",
+          "ru": "На собеседовании: «Насколько большой был код?» Точного числа ты не знаешь, но это около 200 000 строк. Ответь.",
+          "model": "Roughly two hundred thousand lines of Kotlin, split into about thirty modules."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say how many people live in your city, how long your commute is and how much a dinner out costs. Exact numbers aren't needed.",
+        "ru": "Скажи, сколько людей живёт в твоём городе, сколько ты едешь до работы и сколько стоит ужин в кафе. Точные цифры не нужны."
+      },
+      "examples": [
+        {
+          "en": "The fix took roughly a day.",
+          "ru": "Исправление заняло примерно день."
+        },
+        {
+          "en": "It costs about forty dollars, give or take.",
+          "ru": "Стоит долларов сорок, плюс-минус."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.just-over",
+      "kind": "pattern",
+      "form": "just over …",
+      "variants": ["just under …", "a little over …", "a little under …", "slightly over …", "slightly under …", "a bit over …", "a bit under …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Just over = a little more than; just under = a little less than: just under two seconds (1.9). They're shorter and more natural than a little more than.",
+        "ru": "Just over — чуть больше, just under — чуть меньше: just under two seconds (1,9). Звучит короче и естественнее, чем a little more than."
+      },
+      "cues": [
+        {
+          "en": "The app's cold start takes 1.9 seconds. Describe it with a round number.",
+          "ru": "Холодный запуск приложения занимает 1,9 секунды. Опиши это через круглое число.",
+          "answer": "Cold start takes just under two seconds."
+        },
+        {
+          "en": "Your new phone cost 1,020 dollars. Tell a friend the price, using a round number.",
+          "ru": "Твой новый телефон стоил 1 020 долларов. Скажи другу цену через круглое число.",
+          "answer": "It was just over a thousand dollars."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have ___ a million users now, about 1,050,000.",
+          "answer": "We have just over a million users now, about 1,050,000.",
+          "ru": "У нас сейчас чуть больше миллиона пользователей — около 1 050 000."
+        },
+        {
+          "text": "The flight takes just ___ three hours, so we'll land before noon.",
+          "answer": "The flight takes just under three hours, so we'll land before noon.",
+          "ru": "Лететь чуть меньше трёх часов, так что приземлимся до полудня."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you describe your app's quality. The crash-free rate is 99.2%, and the rating is 4.9. Describe both with round numbers.",
+          "ru": "На собеседовании ты рассказываешь о качестве своего приложения. Доля сессий без падений — 99,2%, рейтинг — 4,9. Опиши оба показателя через круглые числа.",
+          "model": "Our crash-free rate is just over ninety-nine percent, and the rating is just under five stars."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your height, the population of your city or the price of your phone with a round number.",
+        "ru": "Опиши свой рост, население своего города или цену своего телефона через круглое число."
+      },
+      "examples": [
+        {
+          "en": "Just over half of our users are on the latest Android version.",
+          "ru": "Чуть больше половины наших пользователей на последней версии Android."
+        },
+        {
+          "en": "It's just under an hour by train.",
+          "ru": "Поездом — чуть меньше часа."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.on-average",
+      "kind": "linker",
+      "form": "on average",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say on average, not in average or in the average: On average, a build takes six minutes. The average + noun also works: The average build takes six minutes.",
+        "ru": "Говорят on average, а не in average или in the average: On average, a build takes six minutes. Можно и the average + существительное: The average build takes six minutes."
+      },
+      "cues": [
+        {
+          "en": "Some days you get 5 emails, some days 50, but the usual number is about 20. Describe it.",
+          "ru": "В какие-то дни ты получаешь 5 писем, в какие-то — 50, но обычно около 20. Опиши это.",
+          "answer": "On average, I get about twenty emails a day."
+        },
+        {
+          "en": "Some code reviews on your team take an hour, some take two days. The mean time is four hours. Report it.",
+          "ru": "Одни код-ревью в команде занимают час, другие — два дня. Среднее время — четыре часа. Сообщи об этом.",
+          "answer": "On average, a code review takes about four hours."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, users open the app three times a day.",
+          "answer": "On average, users open the app three times a day.",
+          "ru": "В среднем пользователи открывают приложение три раза в день."
+        },
+        {
+          "text": "We sleep seven hours a night on ___.",
+          "answer": "We sleep seven hours a night on average.",
+          "ru": "В среднем мы спим по семь часов за ночь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How long does your team take to fix a critical bug?” Answer with a typical number, not the best or the worst case.",
+          "ru": "На собеседовании: «Сколько времени ваша команда тратит на исправление критического бага?» Ответь типичной цифрой, а не лучшим или худшим случаем.",
+          "model": "On average, it takes us about four hours from the first report to the fix in production."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "In average, I drink three cups of coffee a day.",
+          "model": "On average, I drink three cups of coffee a day."
+        }
+      ],
+      "own": {
+        "en": "Describe your typical week in numbers: hours of work, hours of sleep, cups of coffee.",
+        "ru": "Опиши свою типичную неделю в цифрах: часы работы, часы сна, чашки кофе."
+      },
+      "examples": [
+        {
+          "en": "On average, our users spend eight minutes in the app.",
+          "ru": "В среднем пользователи проводят в приложении восемь минут."
+        },
+        {
+          "en": "It rains twelve days a month here on average.",
+          "ru": "Здесь в среднем двенадцать дождливых дней в месяц."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.go-up",
+      "kind": "phrasal",
+      "form": "go up",
+      "variants": ["went up", "goes up", "going up", "gone up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Go up and rise have no object: Prices went up. Raise and increase can take one: They raised prices. Don't mix rise and raise: not The rent raised.",
+        "ru": "Go up и rise — без дополнения: Prices went up. Raise и increase могут иметь дополнение: They raised prices. Не путай rise и raise: не The rent raised."
+      },
+      "cues": [
+        {
+          "en": "Last year a coffee cost three dollars; now it's four. Complain to a friend.",
+          "ru": "В прошлом году кофе стоил три доллара, а теперь — четыре. Пожалуйся другу.",
+          "answer": "Coffee prices went up again. It's four dollars now!"
+        },
+        {
+          "en": "After the last update, the app's daily users grew from 10,000 to 12,000. Report it at the stand-up.",
+          "ru": "После последнего обновления число пользователей в день выросло с 10 000 до 12 000. Сообщи об этом на стендапе.",
+          "answer": "Daily users went up after the last update, from ten thousand to twelve thousand."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our rent ___ up by two hundred dollars this year.",
+          "answer": "Our rent went up by two hundred dollars this year.",
+          "ru": "Аренда у нас в этом году выросла на двести долларов."
+        },
+        {
+          "text": "The crash rate always goes ___ after a big release.",
+          "answer": "The crash rate always goes up after a big release.",
+          "ru": "После крупного релиза доля падений всегда растёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you describe a better search that you built. Since its release, users spend about 20% more time in the app. Say so.",
+          "ru": "На собеседовании ты рассказываешь о сделанном тобой улучшенном поиске. С его выхода пользователи проводят в приложении примерно на 20% больше времени. Скажи об этом.",
+          "model": "After we released the new search, the time users spent in the app went up by about twenty percent."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "The prices raised last month.",
+          "model": "The prices went up last month."
+        }
+      ],
+      "own": {
+        "en": "Think of something that costs more now than a few years ago. Say how the price changed.",
+        "ru": "Вспомни что-то, что сейчас стоит дороже, чем несколько лет назад. Скажи, как изменилась цена."
+      },
+      "examples": [
+        {
+          "en": "Downloads went up after the store featured our app.",
+          "ru": "Число загрузок выросло после того, как магазин выставил наше приложение в подборку."
+        },
+        {
+          "en": "Gas prices are going up again.",
+          "ru": "Цены на бензин снова растут."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.go-down",
+      "kind": "phrasal",
+      "form": "go down",
+      "variants": ["went down", "goes down", "going down", "gone down"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For numbers, go down means “become smaller”. For websites and servers, it means “stop working”: The server went down at night.",
+        "ru": "Про числа go down значит «уменьшаться». Про сайты и серверы — «упасть, перестать работать»: The server went down at night."
+      },
+      "cues": [
+        {
+          "en": "After you optimized the images, the app became smaller: from 80 MB to 50 MB. Tell your team.",
+          "ru": "После того как ты оптимизировал картинки, приложение стало меньше: с 80 до 50 МБ. Скажи команде.",
+          "answer": "The app size went down from eighty to fifty megabytes."
+        },
+        {
+          "en": "Your electricity bill was lower this winter because you changed the windows. Tell your neighbor.",
+          "ru": "Зимой счёт за электричество был меньше, потому что ты поменял окна. Расскажи соседу.",
+          "answer": "Our electricity bill went down a lot after we changed the windows."
+        },
+        {
+          "en": "Your company's website stopped working last night for two hours. Explain it to a client.",
+          "ru": "Вчера вечером сайт вашей компании не работал два часа. Объясни это клиенту.",
+          "answer": "Sorry, our website went down last night for about two hours."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Support tickets ___ down after we fixed the login bug.",
+          "answer": "Support tickets went down after we fixed the login bug.",
+          "ru": "После исправления бага со входом обращений в поддержку стало меньше."
+        },
+        {
+          "text": "Prices usually go ___ after the holidays.",
+          "answer": "Prices usually go down after the holidays.",
+          "ru": "После праздников цены обычно снижаются."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, you report that a build now takes 6 minutes instead of 10. Share the good news.",
+          "ru": "На ретро ты сообщаешь, что сборка теперь занимает 6 минут вместо 10. Поделись хорошей новостью.",
+          "model": "Good news: our build time went down from ten minutes to six."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something in your life that became smaller or cheaper recently: a bill, your weight, your screen time. Describe the change.",
+        "ru": "Вспомни, что в твоей жизни недавно уменьшилось или подешевело: счёт, вес, экранное время. Опиши перемену."
+      },
+      "examples": [
+        {
+          "en": "My screen time went down when I deleted social media.",
+          "ru": "Экранное время сократилось, когда я удалил соцсети."
+        },
+        {
+          "en": "The payment service went down for an hour.",
+          "ru": "Платёжный сервис лежал час."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.increase-by",
+      "kind": "pattern",
+      "form": "increase by …",
+      "variants": ["increased by …", "increases by …", "go up by …", "went up by …", "grew by …", "grow by …", "decreased by …", "decrease by …", "an increase of …", "a decrease of …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "By shows the size of the change, to shows the new level: Sales increased by 20%, to 6,000. With nouns: an increase of 20% (the size), an increase in sales (what grew). Not increase on.",
+        "ru": "By — на сколько изменилось, to — до какого уровня: Sales increased by 20%, to 6,000. С существительным: an increase of 20% (на сколько), an increase in sales (что выросло). Не increase on."
+      },
+      "cues": [
+        {
+          "en": "Your app had 4,000 reviews last month and has 5,000 now. Say how big the change was.",
+          "ru": "В прошлом месяце у приложения было 4 000 отзывов, а сейчас — 5 000. Скажи, насколько большим было изменение.",
+          "answer": "Our reviews increased by a thousand in one month."
+        },
+        {
+          "en": "Your gym membership was 40 dollars, and now it's 50. Tell a friend how much more you pay.",
+          "ru": "Абонемент в спортзал стоил 40 долларов, а теперь 50. Скажи другу, на сколько больше ты платишь.",
+          "answer": "My gym membership went up by ten dollars."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After the redesign, sign-ups ___ by 15%.",
+          "answer": "After the redesign, sign-ups increased by 15%.",
+          "ru": "После редизайна регистраций стало на 15% больше."
+        },
+        {
+          "text": "Our team grew ___ three people this year.",
+          "answer": "Our team grew by three people this year.",
+          "ru": "Наша команда в этом году выросла на три человека."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you describe a performance project. Conversion went from 2% to 3% after you made checkout faster. Describe the change precisely.",
+          "ru": "На собеседовании ты рассказываешь о проекте по производительности. Конверсия выросла с 2% до 3% после того, как ты ускорил оформление заказа. Точно опиши изменение.",
+          "model": "After we made checkout faster, conversion increased by one percentage point, from two to three percent."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Revenue increased on 10%.",
+          "model": "Revenue increased by ten percent."
+        }
+      ],
+      "own": {
+        "en": "Think of a number in your life that grew this year: your salary, your savings, your running distance. Say how much it changed.",
+        "ru": "Вспомни число в твоей жизни, которое выросло в этом году: зарплата, сбережения, дистанция пробежки. Скажи, на сколько оно изменилось."
+      },
+      "examples": [
+        {
+          "en": "The app's rating increased by half a star.",
+          "ru": "Рейтинг приложения вырос на ползвезды."
+        },
+        {
+          "en": "Train tickets went up by about ten percent.",
+          "ru": "Билеты на поезд подорожали примерно на десять процентов."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.drop-to",
+      "kind": "pattern",
+      "form": "drop to …",
+      "variants": ["dropped to …", "drops to …", "fell to …", "fall to …", "went down to …", "go down to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "To shows the new level after a change: The crash rate dropped to 0.5%. Compare: It dropped by 2% (the difference). Drop and fall are common for numbers that go down quickly.",
+        "ru": "To — новый уровень после изменения: The crash rate dropped to 0.5%. Сравни: It dropped by 2% — на сколько. Drop и fall — частые глаголы для быстрого снижения."
+      },
+      "cues": [
+        {
+          "en": "Before your fix, the crash rate was 3%. Now it's 0.5%. Say what the new level is.",
+          "ru": "До твоего исправления доля падений была 3%, сейчас — 0,5%. Назови новый уровень.",
+          "answer": "After the fix, the crash rate dropped to zero point five percent."
+        },
+        {
+          "en": "It was 25 degrees yesterday afternoon, and at night it was only 5. Tell your friend about the cold night.",
+          "ru": "Вчера днём было 25 градусов, а ночью — всего 5. Расскажи другу о холодной ночи.",
+          "answer": "The temperature dropped to five degrees last night!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The app's rating ___ to 3.8 after the buggy update.",
+          "answer": "The app's rating dropped to 3.8 after the buggy update.",
+          "ru": "После обновления с багами рейтинг приложения упал до 3,8."
+        },
+        {
+          "text": "Flight prices dropped ___ 99 dollars in the sale.",
+          "answer": "Flight prices dropped to 99 dollars in the sale.",
+          "ru": "На распродаже цены на билеты упали до 99 долларов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you describe how you made the app start faster. It took 4 seconds before; now it takes 1.5. Say the result.",
+          "ru": "На собеседовании ты рассказываешь, как ускорил запуск приложения. Раньше он занимал 4 секунды, теперь — 1,5. Назови результат.",
+          "model": "Startup time dropped to one and a half seconds. Before, it was about four."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a price, a temperature or a score that became lower recently. Say what level it's at now.",
+        "ru": "Вспомни цену, температуру или счёт, которые недавно снизились. Скажи, на каком уровне они сейчас."
+      },
+      "examples": [
+        {
+          "en": "Unemployment fell to four percent.",
+          "ru": "Безработица снизилась до четырёх процентов."
+        },
+        {
+          "en": "Our response time dropped to under a second.",
+          "ru": "Время ответа у нас упало меньше чем до секунды."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.double",
+      "kind": "pattern",
+      "form": "double",
+      "variants": ["doubled", "doubles", "doubling", "triple", "tripled", "triples"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Double and triple work as verbs: Our users doubled = there are twice as many now. They can also take an object: We doubled the price.",
+        "ru": "Double и triple — глаголы: Our users doubled — пользователей стало вдвое больше. Бывают и с дополнением: We doubled the price — мы удвоили цену."
+      },
+      "cues": [
+        {
+          "en": "Your team had five developers last year and has ten now. Describe the change.",
+          "ru": "В прошлом году в команде было пять разработчиков, а сейчас десять. Опиши изменение.",
+          "answer": "Our team doubled in size this year."
+        },
+        {
+          "en": "Your friend's rent went from 600 to 1,800 dollars in five years. React.",
+          "ru": "Аренда у друга за пять лет выросла с 600 до 1 800 долларов. Отреагируй.",
+          "answer": "Wow, your rent tripled in five years!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Downloads ___ after a famous blogger mentioned our app.",
+          "answer": "Downloads doubled after a famous blogger mentioned our app.",
+          "ru": "После того как известный блогер упомянул наше приложение, загрузок стало вдвое больше."
+        },
+        {
+          "text": "If we don't fix the memory leak, the crashes could ___ next month.",
+          "answer": "If we don't fix the memory leak, the crashes could double next month.",
+          "ru": "Если не исправим утечку памяти, в следующем месяце падений может стать вдвое больше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What was the impact of your work?” After your onboarding redesign, paying users went from 1,000 to 2,000 in three months.",
+          "ru": "На собеседовании: «Каким был результат вашей работы?» После твоего редизайна онбординга платящих пользователей за три месяца стало 2 000 вместо 1 000.",
+          "model": "After the onboarding redesign, our paying users doubled in three months, from one thousand to two thousand."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something in your life that became two or three times bigger: your salary, your city, your family. Describe it.",
+        "ru": "Вспомни что-то, что в твоей жизни стало вдвое или втрое больше: зарплата, город, семья. Опиши это."
+      },
+      "examples": [
+        {
+          "en": "The city's population has doubled since I was a kid.",
+          "ru": "С моего детства население города выросло вдвое."
+        },
+        {
+          "en": "We tripled our test coverage this quarter.",
+          "ru": "В этом квартале мы утроили покрытие тестами."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.cut-in-half",
+      "kind": "collocation",
+      "form": "cut … in half",
+      "variants": ["cut in half", "halve", "halved"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Cut something in half = make it 50% smaller: We cut the build time in half. Halve means the same but sounds more formal; it sounds like have, with a silent l.",
+        "ru": "Cut something in half — уменьшить вдвое: We cut the build time in half. Halve значит то же, но звучит официальнее; произносится как have, l не читается."
+      },
+      "cues": [
+        {
+          "en": "Your build used to take 10 minutes. After your changes, it takes 5. Tell your lead.",
+          "ru": "Сборка раньше занимала 10 минут. После твоих изменений — 5. Скажи лиду.",
+          "answer": "I cut the build time in half. It's five minutes now."
+        },
+        {
+          "en": "You used to spend two hours a day on your phone. Now it's one hour. Tell a friend.",
+          "ru": "Раньше ты проводил в телефоне два часа в день, теперь — час. Расскажи другу.",
+          "answer": "I cut my screen time in half. Just one hour a day now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new cache ___ the number of server calls in half.",
+          "answer": "The new cache cut the number of server calls in half.",
+          "ru": "Новый кеш вдвое сократил количество обращений к серверу."
+        },
+        {
+          "text": "We cut our food budget in ___ by cooking at home.",
+          "answer": "We cut our food budget in half by cooking at home.",
+          "ru": "Мы вдвое урезали расходы на еду, начав готовить дома."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a performance improvement you made.” After you removed unused libraries, the app's size went from 60 MB to 30 MB.",
+          "ru": "На собеседовании: «Расскажите об улучшении производительности, которое вы сделали». После удаления неиспользуемых библиотек размер приложения уменьшился с 60 до 30 МБ.",
+          "model": "I removed unused libraries and cut the app size in half, from sixty to thirty megabytes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a cost or a habit you reduced a lot: spending, coffee, commute time. Describe the result.",
+        "ru": "Вспомни расход или привычку, которые ты сильно сократил: траты, кофе, время на дорогу. Опиши результат."
+      },
+      "examples": [
+        {
+          "en": "Moving closer to the office cut my commute in half.",
+          "ru": "После переезда ближе к офису дорога на работу стала вдвое короче."
+        },
+        {
+          "en": "The crash rate was halved in one month.",
+          "ru": "За месяц доля падений снизилась вдвое."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.the-number-of",
+      "kind": "pattern",
+      "form": "the number of …",
+      "variants": ["a number of …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The number of users is growing: singular verb, because it's one number. A number of users are unhappy = several users: plural verb. Use number for things you count and amount for things you don't: the amount of time.",
+        "ru": "The number of users is growing — глагол в единственном числе, ведь число одно. A number of users are unhappy — «ряд пользователей», глагол во множественном. Number — для исчисляемого, amount — для неисчисляемого: the amount of time."
+      },
+      "cues": [
+        {
+          "en": "Every month, more people sign up for your app. Describe the trend.",
+          "ru": "Каждый месяц в приложении регистрируется всё больше людей. Опиши тенденцию.",
+          "answer": "The number of new users is growing every month."
+        },
+        {
+          "en": "In winter, there are far fewer tourists in your town. Describe it.",
+          "ru": "Зимой туристов в твоём городе гораздо меньше. Опиши это.",
+          "answer": "In winter, the number of tourists drops a lot."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ crashes has gone down since the last release.",
+          "answer": "The number of crashes has gone down since the last release.",
+          "ru": "С прошлого релиза падений стало меньше."
+        },
+        {
+          "text": "The ___ of people working from home has grown a lot.",
+          "answer": "The number of people working from home has grown a lot.",
+          "ru": "Число людей, работающих из дома, сильно выросло."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about the impact of your support chatbot. Support tickets went from 500 to 300 a week. Describe it.",
+          "ru": "На собеседовании спрашивают о результате твоего чат-бота поддержки. Обращений стало 300 в неделю вместо 500. Опиши это.",
+          "model": "After we launched the chatbot, the number of support tickets went down from five hundred to three hundred a week."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "The number of users are growing.",
+          "model": "The number of users is growing."
+        }
+      ],
+      "own": {
+        "en": "Think of something in your city that changed a lot: cars, cafés, people on bikes. Describe how the count changed.",
+        "ru": "Вспомни, что в твоём городе сильно изменилось: машины, кафе, велосипедисты. Опиши, как изменилось их количество."
+      },
+      "examples": [
+        {
+          "en": "The number of downloads doubled in a month.",
+          "ru": "Число загрузок за месяц удвоилось."
+        },
+        {
+          "en": "A number of users have asked for a dark theme.",
+          "ru": "Ряд пользователей просили тёмную тему."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.a-steady-increase",
+      "kind": "collocation",
+      "form": "a steady increase",
+      "variants": ["steady increase", "a steady rise", "steady growth", "steadily", "a steady decline", "a steady drop"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Steady = slow, regular and without jumps: a steady increase, steady growth (no a, because growth is uncountable). As an adverb: Sales grew steadily.",
+        "ru": "Steady — медленный, равномерный, без скачков: a steady increase, steady growth (без a — growth неисчисляемое). Наречие: Sales grew steadily."
+      },
+      "cues": [
+        {
+          "en": "Your app's rating went from 4.1 to 4.6 over a year, a little every month. Describe this trend.",
+          "ru": "Рейтинг приложения за год вырос с 4,1 до 4,6, понемногу каждый месяц. Опиши эту тенденцию.",
+          "answer": "We've seen a steady increase in our rating, from 4.1 to 4.6 in a year."
+        },
+        {
+          "en": "Your city's population grows by about 1% every year. Describe it.",
+          "ru": "Население твоего города каждый год растёт примерно на 1%. Опиши это.",
+          "answer": "The city has seen steady growth, about one percent a year."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There's been a ___ increase in mobile payments over the last five years.",
+          "answer": "There's been a steady increase in mobile payments over the last five years.",
+          "ru": "За последние пять лет мобильные платежи стабильно растут."
+        },
+        {
+          "text": "Our test coverage has grown ___, from 40% to 70%.",
+          "answer": "Our test coverage has grown steadily, from 40% to 70%.",
+          "ru": "Покрытие тестами у нас стабильно росло — с 40% до 70%."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did your app grow?” Describe slow but regular growth over two years, from 10,000 to 100,000 users, without big jumps.",
+          "ru": "На собеседовании: «Как росло ваше приложение?» Опиши медленный, но равномерный рост за два года — с 10 000 до 100 000 пользователей, без резких скачков.",
+          "model": "It was a steady increase, not a sudden jump. We went from ten thousand to a hundred thousand users in two years."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you've improved slowly but regularly: savings, running, English. Describe the trend.",
+        "ru": "Вспомни то, что ты улучшал медленно, но регулярно: сбережения, бег, английский. Опиши тенденцию."
+      },
+      "examples": [
+        {
+          "en": "We've seen a steady drop in support tickets.",
+          "ru": "Число обращений в поддержку стабильно снижается."
+        },
+        {
+          "en": "Prices have risen steadily since spring.",
+          "ru": "С весны цены стабильно растут."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.a-sharp-drop",
+      "kind": "collocation",
+      "form": "a sharp drop",
+      "variants": ["a sharp rise", "a sharp increase", "a sharp decline", "sharply", "a sudden drop"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Sharp = sudden and big: a sharp drop, a sharp rise, prices fell sharply. Say a drop in sales (in = what changed), not a drop of sales.",
+        "ru": "Sharp — резкий и большой: a sharp drop, a sharp rise, prices fell sharply. Говорят a drop in sales (in — что изменилось), а не a drop of sales."
+      },
+      "cues": [
+        {
+          "en": "Yesterday your app had 30,000 active users; today it has only 15,000. Tell your team something is wrong.",
+          "ru": "Вчера в приложении было 30 000 активных пользователей, а сегодня только 15 000. Скажи команде, что что-то не так.",
+          "answer": "We've seen a sharp drop in active users since yesterday. Something's wrong."
+        },
+        {
+          "en": "Your friend sold his shares just before their price suddenly fell by 40%. Tell another friend.",
+          "ru": "Друг продал акции прямо перед тем, как их цена внезапно упала на 40%. Расскажи другому другу.",
+          "answer": "He sold right before a sharp drop. Lucky guy!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After the update, there was a ___ drop in ratings.",
+          "answer": "After the update, there was a sharp drop in ratings.",
+          "ru": "После обновления рейтинг резко упал."
+        },
+        {
+          "text": "We saw a sharp ___ in traffic during the final match.",
+          "answer": "We saw a sharp rise in traffic during the final match.",
+          "ru": "Во время финального матча трафик резко вырос."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an incident review, explain what you saw: on Monday morning, logins suddenly fell from 5,000 to 500 an hour because of an expired certificate.",
+          "ru": "На разборе инцидента объясни, что вы увидели: в понедельник утром число входов внезапно упало с 5 000 до 500 в час из-за просроченного сертификата.",
+          "model": "On Monday morning, we saw a sharp drop in logins, from five thousand to five hundred an hour. The cause was an expired certificate."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a sudden change you noticed: a price, the weather, your mood. Describe it.",
+        "ru": "Вспомни внезапное изменение, которое ты заметил: цена, погода, настроение. Опиши его."
+      },
+      "examples": [
+        {
+          "en": "There was a sharp rise in prices after the holidays.",
+          "ru": "После праздников цены резко выросли."
+        },
+        {
+          "en": "Temperatures dropped sharply overnight.",
+          "ru": "За ночь резко похолодало."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.a-spike-in",
+      "kind": "collocation",
+      "form": "a spike in …",
+      "variants": ["a spike", "spiked", "spike in …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A spike is a short, sudden jump that quickly goes back down: a spike in traffic, a spike in crashes. As a verb: Errors spiked at noon.",
+        "ru": "Spike — короткий резкий всплеск, который быстро спадает: a spike in traffic, a spike in crashes. Глагол: Errors spiked at noon."
+      },
+      "cues": [
+        {
+          "en": "For about an hour at lunchtime, your server got five times more requests than usual. Report it.",
+          "ru": "Примерно на час в обед сервер получил в пять раз больше запросов, чем обычно. Сообщи об этом.",
+          "answer": "We had a spike in traffic at lunchtime. It lasted about an hour."
+        },
+        {
+          "en": "After a TV show mentioned a recipe, everyone in town wanted avocados for a few days. Describe it.",
+          "ru": "После того как в телешоу упомянули рецепт, несколько дней все в городе хотели купить авокадо. Опиши это.",
+          "answer": "There was a spike in avocado sales after the show."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We noticed a ___ in crashes right after the release.",
+          "answer": "We noticed a spike in crashes right after the release.",
+          "ru": "Сразу после релиза мы заметили всплеск падений."
+        },
+        {
+          "text": "Electricity use ___ during the heat wave.",
+          "answer": "Electricity use spiked during the heat wave.",
+          "ru": "Во время жары потребление электричества резко подскочило."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the morning stand-up, explain that last night the error rate suddenly jumped for 20 minutes and then went back to normal. Suggest checking the logs.",
+          "ru": "На утреннем стендапе объясни, что вчера вечером уровень ошибок внезапно подскочил на 20 минут, а потом вернулся в норму. Предложи проверить логи.",
+          "model": "Last night we had a spike in errors for about twenty minutes. It's back to normal, but let's check the logs."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time when a shop, a road or a website suddenly got very busy for a short time. Describe it.",
+        "ru": "Вспомни, как магазин, дорога или сайт вдруг ненадолго стали очень загруженными. Опиши это."
+      },
+      "examples": [
+        {
+          "en": "There's always a spike in sign-ups after we post on social media.",
+          "ru": "После каждого поста в соцсетях бывает всплеск регистраций."
+        },
+        {
+          "en": "Flight prices spike around the holidays.",
+          "ru": "Перед праздниками цены на билеты резко подскакивают."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.peak-at",
+      "kind": "pattern",
+      "form": "peak at …",
+      "variants": ["peaked at …", "peaks at …", "reached a peak of …", "at its peak", "at the peak"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Peak at + number = reach the highest point: Traffic peaked at 9,000 users. It's also a noun: at its peak, during peak hours.",
+        "ru": "Peak at + число — достичь максимума: Traffic peaked at 9,000 users. Есть и существительное: at its peak, during peak hours."
+      },
+      "cues": [
+        {
+          "en": "During the Black Friday sale, your app had a maximum of 20,000 users online at the same time. Report it.",
+          "ru": "Во время распродажи «чёрной пятницы» в приложении одновременно было максимум 20 000 пользователей. Сообщи об этом.",
+          "answer": "On Black Friday, traffic peaked at twenty thousand users at the same time."
+        },
+        {
+          "en": "During the heat wave, the temperature reached its highest point, 41 degrees, on Tuesday. Tell a friend.",
+          "ru": "Во время жары температура достигла максимума — 41 градуса — во вторник. Расскажи другу.",
+          "answer": "The heat peaked at forty-one degrees on Tuesday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sales ___ at 300 orders a day in December and then slowed down.",
+          "answer": "Sales peaked at 300 orders a day in December and then slowed down.",
+          "ru": "В декабре продажи достигли пика — 300 заказов в день, а потом пошли на спад."
+        },
+        {
+          "text": "At its ___, the band sold out stadiums every night.",
+          "answer": "At its peak, the band sold out stadiums every night.",
+          "ru": "На пике популярности группа каждый вечер собирала полные стадионы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an incident review, explain what happened: errors grew all morning, reached 12% at 11 a.m. and then went down after the rollback.",
+          "ru": "На разборе инцидента объясни, что произошло: ошибки росли всё утро, в 11 утра дошли до 12%, а после отката пошли вниз.",
+          "model": "Errors grew all morning and peaked at twelve percent around eleven. After the rollback, they went down quickly."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something in your life that had a high point: your salary, your fitness, a hobby. Describe when it was at its maximum.",
+        "ru": "Вспомни что-то в своей жизни, у чего был пик: зарплата, спортивная форма, хобби. Опиши, когда был максимум."
+      },
+      "examples": [
+        {
+          "en": "Our daily users peaked at 50,000 during the World Cup.",
+          "ru": "Во время чемпионата мира число пользователей в день достигло пика — 50 000."
+        },
+        {
+          "en": "Traffic in the city peaks at around six p.m.",
+          "ru": "Пробки в городе достигают пика около шести вечера."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.level-off",
+      "kind": "phrasal",
+      "form": "level off",
+      "variants": ["leveled off", "levels off", "leveling off", "flatten out", "flattened out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Level off means to stop rising or falling and stay about the same: Growth has leveled off. American spelling: leveled, with one l.",
+        "ru": "Level off — перестать расти или падать и выйти на плато: Growth has leveled off. В американском написании leveled — с одной l."
+      },
+      "cues": [
+        {
+          "en": "Your app's downloads grew fast for six months, and now they stay at about the same level every week. Describe this.",
+          "ru": "Загрузки приложения быстро росли полгода, а теперь каждую неделю держатся примерно на одном уровне. Опиши это.",
+          "answer": "Downloads grew fast for six months, but now they've leveled off."
+        },
+        {
+          "en": "House prices in your area went up for years, but this year they stopped changing. Tell a friend.",
+          "ru": "Цены на жильё в твоём районе годами росли, а в этом году перестали меняться. Скажи другу.",
+          "answer": "House prices have finally leveled off here."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After the first month, sign-ups ___ off at around 200 a day.",
+          "answer": "After the first month, sign-ups leveled off at around 200 a day.",
+          "ru": "После первого месяца регистрации вышли на плато — около 200 в день."
+        },
+        {
+          "text": "My weight dropped quickly at first, and then it leveled ___.",
+          "answer": "My weight dropped quickly at first, and then it leveled off.",
+          "ru": "Сначала вес быстро уходил, а потом остановился."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a product meeting, someone asks why revenue isn't growing anymore. Describe the trend and suggest a reason.",
+          "ru": "На продуктовой встрече спрашивают, почему выручка больше не растёт. Опиши тенденцию и предложи причину.",
+          "model": "Revenue grew until March and then leveled off. I think most of our target users already have the app."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a skill that you learned fast at first and then more slowly. Describe how your progress changed.",
+        "ru": "Вспомни навык, который ты сначала осваивал быстро, а потом медленнее. Опиши, как менялся твой прогресс."
+      },
+      "examples": [
+        {
+          "en": "Crash reports leveled off after the hotfix.",
+          "ru": "После срочного исправления число отчётов о падениях перестало расти."
+        },
+        {
+          "en": "Inflation seems to be leveling off.",
+          "ru": "Инфляция, похоже, стабилизируется."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.year-over-year",
+      "kind": "collocation",
+      "form": "year over year",
+      "variants": ["month over month", "week over week", "year on year"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Year over year (YoY) compares a number with the same period last year: Revenue grew 20% year over year. Month over month compares it with the month before. British English often says year on year.",
+        "ru": "Year over year (YoY) — сравнение с тем же периодом прошлого года: Revenue grew 20% year over year. Month over month — с предыдущим месяцем. В британском варианте часто year on year."
+      },
+      "cues": [
+        {
+          "en": "This December your app has 40% more users than last December. Report the growth.",
+          "ru": "В этом декабре у приложения на 40% больше пользователей, чем в прошлом декабре. Сообщи о росте.",
+          "answer": "Our user base grew forty percent year over year."
+        },
+        {
+          "en": "Each month, your savings are a little bigger than the month before. Describe your progress to a friend.",
+          "ru": "Каждый месяц твои сбережения чуть больше, чем в предыдущем. Опиши прогресс другу.",
+          "answer": "My savings are growing month over month. Slowly, but they're growing."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Downloads are up 15% year ___ year.",
+          "answer": "Downloads are up 15% year over year.",
+          "ru": "Загрузок на 15% больше, чем год назад."
+        },
+        {
+          "text": "Active users grew 5% month over ___ this quarter.",
+          "answer": "Active users grew 5% month over month this quarter.",
+          "ru": "В этом квартале активных пользователей каждый месяц становилось на 5% больше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What were your team's results last year?” Revenue was 30% higher than the year before, and the crash rate fell by half. Answer.",
+          "ru": "На собеседовании: «Каких результатов добилась ваша команда в прошлом году?» Выручка была на 30% выше, чем годом ранее, а доля падений уменьшилась вдвое. Ответь.",
+          "model": "Revenue grew thirty percent year over year, and we cut the crash rate in half."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare something in your life with the same time last year: your salary, your English, your free time.",
+        "ru": "Сравни что-то в своей жизни с тем же временем прошлого года: зарплату, английский, свободное время."
+      },
+      "examples": [
+        {
+          "en": "Sales are down 3% year over year.",
+          "ru": "Продажи упали на 3% по сравнению с прошлым годом."
+        },
+        {
+          "en": "Before the holidays, traffic grows week over week.",
+          "ru": "Перед праздниками трафик растёт каждую неделю."
+        }
+      ]
+    },
+    {
+      "id": "numbers-and-trends.hit",
+      "kind": "collocation",
+      "form": "hit …",
+      "variants": ["hits …", "hitting …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "In speech, hit a number means to reach it, often a goal or a record: We hit 100,000 downloads. Also hit a record high, hit a new low. The past tense is also hit.",
+        "ru": "В разговоре hit a number — достичь отметки, часто цели или рекорда: We hit 100,000 downloads. Ещё hit a record high, hit a new low. Прошедшее время — тоже hit."
+      },
+      "cues": [
+        {
+          "en": "Your app just reached 100,000 downloads. Share the news with your team.",
+          "ru": "Твоё приложение только что достигло 100 000 загрузок. Поделись новостью с командой.",
+          "answer": "Great news, everyone! We just hit a hundred thousand downloads."
+        },
+        {
+          "en": "Your friend is saving for a car, and today his savings reached 10,000 dollars. Congratulate him.",
+          "ru": "Друг копит на машину, и сегодня его сбережения достигли 10 000 долларов. Поздравь его.",
+          "answer": "You hit ten thousand dollars? Congrats, that's huge!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The temperature ___ forty degrees yesterday. A new record!",
+          "answer": "The temperature hit forty degrees yesterday. A new record!",
+          "ru": "Вчера температура достигла сорока градусов. Новый рекорд!"
+        },
+        {
+          "text": "We're close to ___ our goal of a million users.",
+          "answer": "We're close to hitting our goal of a million users.",
+          "ru": "Мы почти достигли цели — миллиона пользователей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What are you proud of in your last project?” Mention that the app reached a 4.8 rating and a million users in its first year.",
+          "ru": "На собеседовании: «Чем вы гордитесь в последнем проекте?» Упомяни, что за первый год приложение получило рейтинг 4,8 и миллион пользователей.",
+          "model": "I'm proud that we hit a four point eight rating and a million users in the first year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a goal you reached: a weight, a savings target, a number of books read. Describe the moment.",
+        "ru": "Вспомни цель, которой ты достиг: вес, сумма сбережений, число прочитанных книг. Опиши этот момент."
+      },
+      "examples": [
+        {
+          "en": "Gas prices hit a record high last summer.",
+          "ru": "Прошлым летом цены на бензин достигли рекорда."
+        },
+        {
+          "en": "Our crash rate hit a new low this week.",
+          "ru": "На этой неделе доля падений опустилась до нового минимума."
+        }
+      ]
+    }
+  ]
+}

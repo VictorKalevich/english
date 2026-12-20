@@ -1,0 +1,1313 @@
+{
+  "id": "work-collocations-tasks-and-time",
+  "stage": 2,
+  "order": 170,
+  "title": {
+    "en": "Work collocations: tasks and time",
+    "ru": "Рабочие сочетания: задачи и сроки"
+  },
+  "benefit": {
+    "en": "Talk about deadlines, schedules and workload the way native speakers do — at stand-ups and when interviewers ask how you handle pressure.",
+    "ru": "Говорить о сроках, графике и нагрузке так, как говорят носители, — на стендапах и когда на собеседовании спрашивают, как ты справляешься с давлением."
+  },
+  "items": [
+    {
+      "id": "work-collocations-tasks-and-time.meet-a-deadline",
+      "kind": "collocation",
+      "form": "meet a deadline",
+      "variants": ["meet the deadline", "met the deadline", "met a deadline", "meet … deadline", "met … deadline", "meeting … deadline", "meet deadlines", "meeting deadlines"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "You meet a deadline when you finish in time. Don't translate «уложиться в срок» word for word: not keep a deadline or fit in a deadline. The opposite is miss a deadline.",
+        "ru": "Meet a deadline — уложиться в срок. Не переводи дословно: не keep a deadline и не fit in a deadline. Противоположное — miss a deadline."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks if the login screen will be ready by Friday, as planned. You're confident. Answer.",
+          "ru": "Менеджер спрашивает, будет ли экран входа готов к пятнице, как и планировали. Ты уверен в этом. Ответь.",
+          "answer": "Yes, don't worry. We'll meet the deadline."
+        },
+        {
+          "en": "At an interview: “How do you make sure your work is finished in time?” Start your answer.",
+          "ru": "На собеседовании: «Как вы добиваетесь того, чтобы работа была сделана вовремя?» Начни ответ.",
+          "answer": "To meet deadlines, I split big tasks into small ones and check how far I've got every day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We worked all weekend, but we ___.",
+          "answer": "We worked all weekend, but we met the deadline.",
+          "ru": "Мы работали все выходные, но в срок уложились."
+        },
+        {
+          "text": "If we add this feature now, we won't meet the ___.",
+          "answer": "If we add this feature now, we won't meet the deadline.",
+          "ru": "Если сейчас добавить эту функцию, мы не уложимся в срок."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time you had very little time for a task.” Say what you did and that you finished in time.",
+          "ru": "На собеседовании: «Расскажите о случае, когда на задачу было совсем мало времени». Скажи, что ты сделал и что успел в срок.",
+          "model": "We had one week for a payment feature. I cut everything that wasn't critical, and we met the deadline."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We kept the deadline, and the client was happy.",
+          "model": "We met the deadline, and the client was happy."
+        }
+      ],
+      "own": {
+        "en": "Talk about a time you had to finish something by a certain date — at work, school or home. Did you make it?",
+        "ru": "Расскажи о случае, когда нужно было закончить что-то к определённой дате — на работе, в учёбе или дома. Ты успел?"
+      },
+      "examples": [
+        {
+          "en": "We met the deadline, but only because we cut two features.",
+          "ru": "В срок мы уложились, но только потому, что выкинули две функции."
+        },
+        {
+          "en": "I'm good at meeting deadlines, even when the plan changes.",
+          "ru": "Я умею укладываться в сроки, даже когда план меняется."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.miss-a-deadline",
+      "kind": "collocation",
+      "form": "miss a deadline",
+      "variants": ["miss the deadline", "missed the deadline", "missed a deadline", "miss … deadline", "missed … deadline", "missing … deadline", "miss deadlines", "missed deadlines"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The designers promised the screens by Monday. It's Wednesday, and you still don't have them. Explain the problem to your lead.",
+          "ru": "Дизайнеры обещали макеты к понедельнику. Уже среда, а макетов всё нет. Объясни проблему лиду.",
+          "answer": "The designers missed their deadline, so I still can't start the new screen."
+        },
+        {
+          "en": "A friend asks why you look worried. You didn't send your tax documents in time.",
+          "ru": "Друг спрашивает, почему ты такой встревоженный. Ты не успел вовремя отправить налоговые документы.",
+          "answer": "I missed the deadline for my tax documents. Now I might have to pay a fine."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If we ___, the client will be really upset.",
+          "answer": "If we miss the deadline, the client will be really upset.",
+          "ru": "Если мы не уложимся в срок, клиент будет очень недоволен."
+        },
+        {
+          "text": "Sorry, I missed the ___ for the report. I'll send it this afternoon.",
+          "answer": "Sorry, I missed the deadline for the report. I'll send it this afternoon.",
+          "ru": "Извини, я не сдал отчёт вовремя. Пришлю сегодня после обеда."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Have you ever been late with a task? What happened?” Answer honestly and say what you learned.",
+          "ru": "На собеседовании: «Бывало, что вы не успевали сделать задачу в срок? Что произошло?» Ответь честно и скажи, какой вывод сделал.",
+          "model": "Yes, once. We missed a deadline because I didn't ask about the API early enough. Now I check all dependencies on day one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you were late with something important. What happened, and what did you do next?",
+        "ru": "Вспомни, когда ты опоздал с чем-то важным. Что произошло и что ты сделал потом?"
+      },
+      "examples": [
+        {
+          "en": "We've never missed a release deadline, and I'd like to keep it that way.",
+          "ru": "Мы ни разу не сорвали срок релиза, и хотелось бы, чтобы так и оставалось."
+        },
+        {
+          "en": "He missed the deadline to apply, so he'll try again next year.",
+          "ru": "Он пропустил срок подачи заявки, так что попробует в следующем году."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.a-tight-deadline",
+      "kind": "collocation",
+      "form": "a tight deadline",
+      "variants": ["tight deadline", "tight deadlines"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Tight means there's very little time: a tight deadline, a tight schedule. A hard deadline is different: it's a date that can't move at all.",
+        "ru": "Tight — времени впритык: a tight deadline, a tight schedule. A hard deadline — другое: это срок, который нельзя сдвинуть."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you're working late all week. You have only five days to finish a big feature. Explain.",
+          "ru": "Друг спрашивает, почему ты всю неделю работаешь допоздна. На большую фичу у тебя всего пять дней. Объясни.",
+          "answer": "We have a really tight deadline. The feature has to be ready by Friday."
+        },
+        {
+          "en": "At an interview: “Are you okay with a fast pace?” Say that you've often worked with very little time and stayed calm.",
+          "ru": "На собеседовании: «Вас устраивает быстрый темп?» Скажи, что часто работал, когда времени было в обрез, и сохранял спокойствие.",
+          "answer": "Yes. I've worked with tight deadlines a lot, and I stay calm."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's a ___, but I think we can make it.",
+          "answer": "It's a tight deadline, but I think we can make it.",
+          "ru": "Сроки сжатые, но, думаю, мы успеем."
+        },
+        {
+          "text": "We're on a tight ___, so let's skip the nice-to-haves.",
+          "answer": "We're on a tight deadline, so let's skip the nice-to-haves.",
+          "ru": "Сроки поджимают, так что всё необязательное пропустим."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your PM asks you to estimate a feature that the client wants in three days. Normally it would take a week. Say what's possible.",
+          "ru": "Продакт просит оценить фичу, которую клиент хочет через три дня. Обычно на такое уходит неделя. Скажи, что реально сделать.",
+          "model": "That's a very tight deadline. In three days, we can do the basic version, but not the animations."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a time you had very little time to finish something. How did you handle it?",
+        "ru": "Расскажи, как тебе пришлось закончить что-то в очень сжатые сроки. Как ты справился?"
+      },
+      "examples": [
+        {
+          "en": "Tight deadlines don't scare me, but unclear requirements do.",
+          "ru": "Сжатые сроки меня не пугают, а вот размытые требования — да."
+        },
+        {
+          "en": "We're planning a wedding on a tight deadline: just two months.",
+          "ru": "Мы готовим свадьбу в сжатые сроки: всего два месяца."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.extend-the-deadline",
+      "kind": "collocation",
+      "form": "extend the deadline",
+      "variants": ["extended the deadline", "extend … deadline", "extended … deadline", "extending … deadline"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "To give more time, you extend a deadline or move it. Don't say prolong the deadline: prolong means making something last longer, like a meeting or a visit.",
+        "ru": "Если дают больше времени, срок extend или move. Не говори prolong the deadline: prolong — продлить что-то длящееся, например встречу или визит."
+      },
+      "cues": [
+        {
+          "en": "The client added two new screens to the project. Ask them politely for one more week.",
+          "ru": "Клиент добавил в проект два новых экрана. Вежливо попроси у него ещё неделю.",
+          "answer": "Since we have two new screens, could we extend the deadline by a week?"
+        },
+        {
+          "en": "Your friend is happy: the university gave her ten more days to finish her paper. Tell another friend the news.",
+          "ru": "Подруга рада: университет дал ей ещё десять дней на курсовую. Расскажи эту новость другому другу.",
+          "answer": "Good news for Anna: they extended the deadline by ten days."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The bank ___ until the end of the month.",
+          "answer": "The bank extended the deadline until the end of the month.",
+          "ru": "Банк продлил срок до конца месяца."
+        },
+        {
+          "text": "Can we extend the ___ to Monday? The tests found a few bugs.",
+          "answer": "Can we extend the deadline to Monday? The tests found a few bugs.",
+          "ru": "Можно сдвинуть срок на понедельник? Тесты нашли несколько багов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Two days before the release, you find a serious bug in the payment flow. Explain it to your manager and ask for more time.",
+          "ru": "За два дня до релиза ты находишь серьёзный баг в оплате. Объясни это менеджеру и попроси больше времени.",
+          "model": "We found a serious bug in payments, and I'd rather not rush the fix. Can we extend the deadline by three days?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Could you prolong the deadline a little?",
+          "model": "Could you extend the deadline a little?"
+        }
+      ],
+      "own": {
+        "en": "Have you ever asked for more time on a task or an exam? Say what happened.",
+        "ru": "Ты когда-нибудь просил больше времени на задачу или экзамен? Расскажи, что было."
+      },
+      "examples": [
+        {
+          "en": "They extended the deadline, so we have time to fix the crashes.",
+          "ru": "Срок продлили, так что успеем починить падения."
+        },
+        {
+          "en": "The deadline can't be extended: the store review takes a week.",
+          "ru": "Срок продлить нельзя: проверка в магазине приложений занимает неделю."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.on-schedule",
+      "kind": "collocation",
+      "form": "on schedule",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "On schedule = going as planned, not late. On time is about a single moment: the train arrived on time. Say on schedule, not in schedule or by schedule.",
+        "ru": "On schedule — по графику, без отставания. On time — про конкретный момент: the train arrived on time. Говори on schedule, а не in schedule или by schedule."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks how the migration is going. Everything is going exactly as planned. Answer.",
+          "ru": "Менеджер спрашивает, как идёт миграция. Всё идёт точно по плану. Ответь.",
+          "answer": "It's going well. We're on schedule."
+        },
+        {
+          "en": "You're on a train, and your friend texts to ask if you'll arrive at six as planned. You will.",
+          "ru": "Ты в поезде, и друг пишет, приедешь ли ты в шесть, как планировалось. Приедешь.",
+          "answer": "Yes, the train's on schedule. See you at six!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Despite the holidays, the project is still ___.",
+          "answer": "Despite the holidays, the project is still on schedule.",
+          "ru": "Несмотря на праздники, проект идёт по графику."
+        },
+        {
+          "text": "If everything stays on ___, we'll release in May.",
+          "answer": "If everything stays on schedule, we'll release in May.",
+          "ru": "Если всё пойдёт по графику, выпустимся в мае."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you keep a six-month project from slipping?” Explain one thing you did and the result.",
+          "ru": "На собеседовании: «Как вам удалось не сорвать сроки полугодового проекта?» Объясни, что ты делал, и каков результат.",
+          "model": "We had a short check-in every Friday to catch delays early. Because of that, we stayed on schedule the whole time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a project or a plan in your life right now. Is it going as planned? Say so.",
+        "ru": "Вспомни проект или план, который у тебя сейчас в работе. Всё идёт как задумано? Скажи об этом."
+      },
+      "examples": [
+        {
+          "en": "So far, everything's on schedule.",
+          "ru": "Пока всё идёт по графику."
+        },
+        {
+          "en": "The new office is on schedule to open in March.",
+          "ru": "Новый офис, как и планировалось, откроется в марте."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.behind-schedule",
+      "kind": "collocation",
+      "form": "behind schedule",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your lead asks about the redesign. You're about a week late compared to the plan. Tell her honestly.",
+          "ru": "Лид спрашивает о редизайне. Вы отстаёте от плана примерно на неделю. Честно скажи ей об этом.",
+          "answer": "To be honest, we're about a week behind schedule."
+        },
+        {
+          "en": "Your neighbors are renovating their kitchen, and the builders are late again. Explain why your neighbor is annoyed.",
+          "ru": "Соседи делают ремонт на кухне, а строители опять затягивают. Объясни, почему сосед злится.",
+          "answer": "The builders are behind schedule again, and he's tired of eating takeout."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're two weeks ___ because the API isn't ready.",
+          "answer": "We're two weeks behind schedule because the API isn't ready.",
+          "ru": "Мы отстаём от графика на две недели, потому что API не готов."
+        },
+        {
+          "text": "The construction is behind ___ again.",
+          "answer": "The construction is behind schedule again.",
+          "ru": "Стройка опять отстаёт от графика."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At sprint planning, you see that the team can't finish all the tasks. Say it and suggest what to move.",
+          "ru": "На планировании ты видишь, что команда не успеет закрыть все задачи. Скажи об этом и предложи, что перенести.",
+          "model": "We're already behind schedule, so let's move the settings screen to the next sprint."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something in your life that is late compared to your plan — a course, a book, a repair. Talk about it.",
+        "ru": "Вспомни что-то, что у тебя идёт с отставанием от плана, — курс, книга, ремонт. Расскажи об этом."
+      },
+      "examples": [
+        {
+          "en": "We're behind schedule, but we know why, and we have a plan.",
+          "ru": "Мы отстаём от графика, но знаем почему, и у нас есть план."
+        },
+        {
+          "en": "My English course is a little behind schedule this month.",
+          "ru": "С курсом английского я в этом месяце немного отстаю."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.ahead-of-schedule",
+      "kind": "collocation",
+      "form": "ahead of schedule",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You finished the feature three days earlier than planned. Tell your manager the good news.",
+          "ru": "Ты закончил фичу на три дня раньше плана. Сообщи менеджеру хорошую новость.",
+          "answer": "Good news: the feature is done, three days ahead of schedule."
+        },
+        {
+          "en": "The new metro station opened a month earlier than the city promised. Tell a friend.",
+          "ru": "Новая станция метро открылась на месяц раньше, чем обещал город. Расскажи другу.",
+          "answer": "Did you hear? The new station opened a month ahead of schedule."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We finished testing ___, so we can release on Tuesday.",
+          "answer": "We finished testing ahead of schedule, so we can release on Tuesday.",
+          "ru": "Мы закончили тестирование раньше срока, так что можем выпуститься во вторник."
+        },
+        {
+          "text": "For once, the project is ahead of ___.",
+          "answer": "For once, the project is ahead of schedule.",
+          "ru": "В кои-то веки проект опережает график."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's a project you're proud of?” Mention that your team finished earlier than planned and explain how.",
+          "ru": "На собеседовании: «Каким проектом вы гордитесь?» Упомяни, что команда закончила раньше плана, и объясни, как это получилось.",
+          "model": "I'm proud of our app redesign. We reused a lot of components, so we finished two weeks ahead of schedule."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you finished something earlier than you expected. What helped?",
+        "ru": "Вспомни, когда ты закончил что-то раньше, чем ожидал. Что помогло?"
+      },
+      "examples": [
+        {
+          "en": "We're slightly ahead of schedule, so let's fix some old bugs.",
+          "ru": "Мы немного опережаем график, так что давайте починим старые баги."
+        },
+        {
+          "en": "The baby arrived two weeks ahead of schedule.",
+          "ru": "Малыш родился на две недели раньше срока."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.by-end-of-day",
+      "kind": "collocation",
+      "form": "by end of day",
+      "variants": ["by the end of the day", "by EOD"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "At work, by end of day means “before the working day ends”, usually by 5 or 6 p.m. In chats, people write EOD. By means “no later than”: by Friday, by noon.",
+        "ru": "На работе by end of day — «до конца рабочего дня», обычно до 17–18 часов. В чатах пишут EOD. By — «не позже»: by Friday, by noon."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks when you can review his pull request. You can do it today, before you finish work. Answer.",
+          "ru": "Коллега спрашивает, когда ты сможешь посмотреть его пулреквест. Ты успеешь сегодня до конца работы. Ответь.",
+          "answer": "I'll review it by end of day, I promise."
+        },
+        {
+          "en": "A client asks when they'll get the updated price list. You can send it today, before the office closes.",
+          "ru": "Клиент спрашивает, когда получит обновлённый прайс. Ты можешь прислать его сегодня, до закрытия офиса.",
+          "answer": "You'll have it by the end of the day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please send me the slides ___ so I can check them tonight.",
+          "answer": "Please send me the slides by end of day so I can check them tonight.",
+          "ru": "Пришли, пожалуйста, слайды до конца дня, чтобы я посмотрел их вечером."
+        },
+        {
+          "text": "I need your answer by the end of the ___ tomorrow.",
+          "answer": "I need your answer by the end of the day tomorrow.",
+          "ru": "Мне нужен твой ответ завтра до конца дня."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's 2 p.m. Your lead asks if the hotfix will be ready today. You need about three more hours. Answer.",
+          "ru": "Два часа дня. Лид спрашивает, будет ли хотфикс готов сегодня. Тебе нужно ещё часа три. Ответь.",
+          "model": "Yes, it'll be ready by end of day. I just need about three more hours."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one thing you must finish today before you stop working or studying.",
+        "ru": "Назови одно дело, которое тебе нужно закончить сегодня, прежде чем ты закончишь работу или учёбу."
+      },
+      "examples": [
+        {
+          "en": "Can you get back to me by end of day?",
+          "ru": "Сможешь ответить мне до конца дня?"
+        },
+        {
+          "en": "The fix should be live by the end of the day.",
+          "ru": "Исправление должно выйти до конца дня."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.on-short-notice",
+      "kind": "collocation",
+      "form": "on short notice",
+      "variants": ["on such short notice", "on very short notice", "at short notice"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "On short notice = with very little warning, so there's almost no time to prepare. Americans usually say on short notice; British English prefers at short notice.",
+        "ru": "On short notice — с минимальным предупреждением, когда на подготовку почти нет времени. Американцы обычно говорят on short notice, британцы — at short notice."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks you to give a demo to the client in one hour. Agree, but say you can't prepare much.",
+          "ru": "Менеджер просит тебя через час провести демо для клиента. Согласись, но скажи, что подготовиться толком не получится.",
+          "answer": "Sure, I can do it, but it'll be a simple demo on such short notice."
+        },
+        {
+          "en": "A friend invites you to a party tonight. You already have plans. Say no and ask for more warning next time.",
+          "ru": "Друг зовёт тебя сегодня на вечеринку. У тебя уже планы. Откажись и попроси в следующий раз предупреждать заранее.",
+          "answer": "Sorry, I can't come on such short notice. Tell me earlier next time!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for meeting me ___.",
+          "answer": "Thanks for meeting me on short notice.",
+          "ru": "Спасибо, что встретились со мной, хоть я и предупредил в последний момент."
+        },
+        {
+          "text": "It's hard to find a babysitter on such short ___.",
+          "answer": "It's hard to find a babysitter on such short notice.",
+          "ru": "Найти няню так срочно — непростая задача."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer apologizes for moving your interview from next week to today. You're fine with it. Answer politely.",
+          "ru": "Интервьюер извиняется, что перенёс собеседование со следующей недели на сегодня. Ты не против. Вежливо ответь.",
+          "model": "No problem at all. I'm happy to talk on short notice."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you had to do something with almost no warning. What was it?",
+        "ru": "Вспомни, когда тебе пришлось что-то сделать почти без предупреждения. Что это было?"
+      },
+      "examples": [
+        {
+          "en": "Sorry for asking on short notice, but can you cover for me tomorrow?",
+          "ru": "Прости, что прошу в последний момент, но можешь подменить меня завтра?"
+        },
+        {
+          "en": "She joined the project on short notice and did a great job.",
+          "ru": "Она подключилась к проекту в последний момент и отлично справилась."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.set-priorities",
+      "kind": "collocation",
+      "form": "set priorities",
+      "variants": ["set … priorities", "sets … priorities", "sets priorities", "setting priorities", "setting … priorities"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At an interview: “What do you do when you have too many tasks at once?” Start your answer.",
+          "ru": "На собеседовании: «Что вы делаете, когда задач слишком много одновременно?» Начни ответ.",
+          "answer": "First, I set priorities: what's urgent, what's important and what can wait."
+        },
+        {
+          "en": "A new teammate is lost in a long list of tickets. Advise him to decide what matters most first.",
+          "ru": "Новый коллега потерялся в длинном списке задач. Посоветуй ему сначала решить, что важнее всего.",
+          "answer": "Don't try to do everything at once. Set priorities first."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our PM ___ for the sprint, and we pick the tasks.",
+          "answer": "Our PM sets the priorities for the sprint, and we pick the tasks.",
+          "ru": "Продакт расставляет приоритеты на спринт, а мы выбираем задачи."
+        },
+        {
+          "text": "When everything is urgent, you need to set ___.",
+          "answer": "When everything is urgent, you need to set priorities.",
+          "ru": "Когда всё срочно, нужно расставить приоритеты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On Monday morning, your manager gives you three urgent tasks. You can't do them all today. Ask her to help decide what comes first.",
+          "ru": "В понедельник утром менеджер даёт тебе три срочные задачи. Все за день не сделать. Попроси её помочь решить, что первое.",
+          "model": "I can't finish all three today. Can we set priorities together? Which one matters most to the client?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you decide what to do first on a busy day? Explain your method.",
+        "ru": "Как ты решаешь, что делать в первую очередь в загруженный день? Объясни свой способ."
+      },
+      "examples": [
+        {
+          "en": "Setting priorities is half of a team lead's job.",
+          "ru": "Расставлять приоритеты — половина работы тимлида."
+        },
+        {
+          "en": "With a new baby, we had to set new priorities.",
+          "ru": "С рождением ребёнка нам пришлось расставить приоритеты по-новому."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.keep-track-of",
+      "kind": "collocation",
+      "form": "keep track of …",
+      "variants": ["keeping track of …", "kept track of …", "keeps track of …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A colleague asks how you remember all your tasks. You write everything in a simple to-do app. Explain.",
+          "ru": "Коллега спрашивает, как ты держишь в голове все задачи. Ты записываешь всё в простое приложение со списками. Объясни.",
+          "answer": "I keep track of everything in a simple to-do app."
+        },
+        {
+          "en": "Your friend always knows how much she spends each month. Ask her how she does it.",
+          "ru": "Подруга всегда знает, сколько тратит за месяц. Спроси, как ей это удаётся.",
+          "answer": "How do you keep track of your spending so well?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We use a shared board to ___ bugs and tasks.",
+          "answer": "We use a shared board to keep track of bugs and tasks.",
+          "ru": "Мы ведём учёт багов и задач на общей доске."
+        },
+        {
+          "text": "There are so many messages that it's hard to keep ___ of them.",
+          "answer": "There are so many messages that it's hard to keep track of them.",
+          "ru": "Сообщений так много, что за ними сложно уследить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “You work on several projects at once. How do you stay organized?” Answer.",
+          "ru": "На собеседовании: «Вы работаете над несколькими проектами сразу. Как вы не теряете нить?» Ответь.",
+          "model": "I keep track of my tasks on one board, and every morning I pick the three most important ones."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you follow closely in your life — money, workouts, books, time? Say how you do it.",
+        "ru": "За чем ты внимательно следишь в своей жизни — деньгами, тренировками, книгами, временем? Скажи, как ты это делаешь."
+      },
+      "examples": [
+        {
+          "en": "I can't keep track of all these meetings.",
+          "ru": "Я уже не успеваю следить за всеми этими встречами."
+        },
+        {
+          "en": "This app keeps track of how much water you drink.",
+          "ru": "Это приложение следит за тем, сколько воды ты выпиваешь."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.lose-track-of-time",
+      "kind": "collocation",
+      "form": "lose track of time",
+      "variants": ["lost track of time", "losing track of time", "lose track of …", "lost track of …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're twenty minutes late for a call because you were deep in debugging. Apologize and explain.",
+          "ru": "Ты опоздал на созвон на двадцать минут, потому что с головой ушёл в отладку. Извинись и объясни.",
+          "answer": "Sorry, I was debugging and completely lost track of time."
+        },
+        {
+          "en": "A friend asks how your Saturday went. You started reading a book, and suddenly it was evening.",
+          "ru": "Друг спрашивает, как прошла твоя суббота. Ты начал читать книгу — и внезапно наступил вечер.",
+          "answer": "I started a new book and totally lost track of time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When I'm coding something fun, I ___.",
+          "answer": "When I'm coding something fun, I lose track of time.",
+          "ru": "Когда я пишу что-то интересное, я теряю счёт времени."
+        },
+        {
+          "text": "Sorry, I lost ___ of time. Are you still waiting?",
+          "answer": "Sorry, I lost track of time. Are you still waiting?",
+          "ru": "Извини, я потерял счёт времени. Ты ещё ждёшь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You promised to get your kid from school at four. It's four thirty, and you're still at the office. Call your partner and explain.",
+          "ru": "Ты обещал забрать ребёнка из школы в четыре. Уже половина пятого, а ты всё ещё в офисе. Позвони партнёру и объясни.",
+          "model": "I'm so sorry, I lost track of time in a meeting. I'm leaving right now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What activity makes you forget about the clock? Talk about it.",
+        "ru": "Какое занятие заставляет тебя забыть о времени? Расскажи о нём."
+      },
+      "examples": [
+        {
+          "en": "We were talking so much that we lost track of time.",
+          "ru": "Мы так заговорились, что потеряли счёт времени."
+        },
+        {
+          "en": "I set an alarm so I don't lose track of time when I'm deep in work.",
+          "ru": "Я ставлю будильник, чтобы не потерять счёт времени, когда погружаюсь в работу."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.make-progress",
+      "kind": "collocation",
+      "form": "make progress",
+      "variants": ["made progress", "making progress", "makes progress", "make … progress", "made … progress", "making … progress"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Progress is uncountable: make progress, make a lot of progress, make some progress. Not a progress, progresses or do progress.",
+        "ru": "Progress — неисчисляемое: make progress, make a lot of progress, make some progress. Не говори a progress, progresses или do progress."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks about the bug you've been fighting for two days. You haven't fixed it, but you know much more now. Answer.",
+          "ru": "Менеджер спрашивает про баг, с которым ты воюешь уже два дня. Ты его не починил, но теперь знаешь гораздо больше. Ответь.",
+          "answer": "I haven't fixed it yet, but I'm making progress. I know where it happens now."
+        },
+        {
+          "en": "A friend asks how your guitar lessons are going. You're slowly getting better.",
+          "ru": "Друг спрашивает, как твои уроки гитары. Ты постепенно становишься лучше.",
+          "answer": "Slowly, but I'm making progress. I can play three songs now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ this week. The new design is almost done.",
+          "answer": "We made a lot of progress this week. The new design is almost done.",
+          "ru": "За эту неделю мы сильно продвинулись. Новый дизайн почти готов."
+        },
+        {
+          "text": "Are you making any ___ with the migration?",
+          "answer": "Are you making any progress with the migration?",
+          "ru": "Есть подвижки с миграцией?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you know you're growing as a developer?” Answer and give one example.",
+          "ru": "На собеседовании: «Как вы понимаете, что растёте как разработчик?» Ответь и приведи пример.",
+          "model": "I see that I'm making progress when I can explain a hard topic simply. A year ago, I couldn't do that with coroutines."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We did a big progress this month.",
+          "model": "We made a lot of progress this month."
+        }
+      ],
+      "own": {
+        "en": "Name a skill you're working on now. How fast are you getting better?",
+        "ru": "Назови навык, который ты сейчас развиваешь. Как быстро ты становишься лучше?"
+      },
+      "examples": [
+        {
+          "en": "We're making progress, but it's slower than we hoped.",
+          "ru": "Дело движется, но медленнее, чем мы надеялись."
+        },
+        {
+          "en": "You've made huge progress with your English this year!",
+          "ru": "За этот год ты сильно продвинулся в английском!"
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.get-done",
+      "kind": "pattern",
+      "form": "get … done",
+      "variants": ["got … done", "getting … done", "gets … done", "gotten … done"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get something done = finish it, often despite problems: get it done, get things done, get a lot done. In speech, it sounds more natural than complete.",
+        "ru": "Get something done — сделать, довести до конца, часто несмотря на трудности: get it done, get things done, get a lot done. В речи звучит естественнее, чем complete."
+      },
+      "cues": [
+        {
+          "en": "Your lead asks if you can finish the release notes today. You're busy, but you'll find a way.",
+          "ru": "Лид спрашивает, сможешь ли ты сегодня дописать заметки к релизу. Ты занят, но найдёшь способ.",
+          "answer": "It's a busy day, but I'll get it done."
+        },
+        {
+          "en": "A friend asks how your Sunday was. You finished lots of chores around the house.",
+          "ru": "Друг спрашивает, как прошло твоё воскресенье. Ты переделал кучу домашних дел.",
+          "answer": "Really productive! I got so much done around the house."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I work better in the morning. I ___ before lunch.",
+          "answer": "I work better in the morning. I get most things done before lunch.",
+          "ru": "Утром мне работается лучше: почти всё успеваю до обеда."
+        },
+        {
+          "text": "Let's stop talking and get it ___.",
+          "answer": "Let's stop talking and get it done.",
+          "ru": "Хватит разговоров, давайте сделаем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How would your colleagues describe you?” Say that you're reliable and always finish what you start.",
+          "ru": "На собеседовании: «Как бы вас описали коллеги?» Скажи, что ты надёжный и всегда доводишь начатое до конца.",
+          "model": "They'd probably say I'm reliable. If I take a task, I get it done."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What time of day are you most productive? Say what you usually manage to finish then.",
+        "ru": "В какое время дня ты работаешь продуктивнее всего? Скажи, что обычно успеваешь сделать в это время."
+      },
+      "examples": [
+        {
+          "en": "We got the release done, but nobody slept much.",
+          "ru": "Релиз мы выкатили, но спал почти никто."
+        },
+        {
+          "en": "I need a quiet day to get some real work done.",
+          "ru": "Мне нужен спокойный день, чтобы нормально поработать."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.take-responsibility-for",
+      "kind": "collocation",
+      "form": "take responsibility for …",
+      "variants": ["took responsibility for …", "taking responsibility for …", "takes responsibility for …", "take full responsibility for …", "took full responsibility for …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Take responsibility for something = accept that it's your job or your fault and deal with it. Compare: I'm responsible for the app (it's my role) and I took responsibility for the bug (I admitted my part).",
+        "ru": "Take responsibility for — взять на себя ответственность: признать, что это твоё дело или твоя ошибка, и разобраться. Сравни: I'm responsible for the app (это моя роль) и I took responsibility for the bug (я признал свою часть вины)."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “Tell me about a mistake you made at work.” Start by admitting it was your fault.",
+          "ru": "На собеседовании: «Расскажите об ошибке, которую вы допустили на работе». Начни с того, что признаёшь свою вину.",
+          "answer": "I once broke the login for some users. I took responsibility for it and fixed it the same night."
+        },
+        {
+          "en": "Your teenage son broke a neighbor's window with a ball. Tell him he has to admit it and apologize.",
+          "ru": "Твой сын-подросток разбил мячом окно соседу. Скажи ему, что нужно признаться и извиниться.",
+          "answer": "You need to take responsibility for it. Go and apologize."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A good lead ___ the team's mistakes.",
+          "answer": "A good lead takes responsibility for the team's mistakes.",
+          "ru": "Хороший лид берёт на себя ответственность за ошибки команды."
+        },
+        {
+          "text": "Nobody wanted to take ___ for the old build scripts, so I did.",
+          "answer": "Nobody wanted to take responsibility for the old build scripts, so I did.",
+          "ru": "Никто не хотел отвечать за старые скрипты сборки, так что взялся я."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, the team discusses why the release broke. Your code caused it. Admit it and say what you'll change.",
+          "ru": "На ретро команда разбирает, почему сломался релиз. Причиной был твой код. Признай это и скажи, что изменишь.",
+          "model": "That was my change, and I take full responsibility for it. From now on, I'll add tests before every merge."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you admitted a mistake instead of blaming others. What happened?",
+        "ru": "Вспомни, когда ты признал свою ошибку, а не стал обвинять других. Что произошло?"
+      },
+      "examples": [
+        {
+          "en": "She took responsibility for the whole release process.",
+          "ru": "Она взяла на себя весь процесс релизов."
+        },
+        {
+          "en": "Taking responsibility for your mistakes is part of growing up.",
+          "ru": "Отвечать за свои ошибки — часть взросления."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.spend-time-on",
+      "kind": "collocation",
+      "form": "spend time on …",
+      "variants": ["spend … on …", "spent … on …", "spending … on …", "spends … on …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Spend time on something or spend time doing something: I spent a week on tests, I spent a week writing tests. Not spend time for, and not spend time to do.",
+        "ru": "Spend time on something или spend time doing something: I spent a week on tests, I spent a week writing tests. Не spend time for и не spend time to do."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks why a small feature took so long. Most of the week went into fixing old code first. Explain.",
+          "ru": "Менеджер спрашивает, почему маленькая фича заняла столько времени. Большая часть недели ушла на исправление старого кода. Объясни.",
+          "answer": "I spent most of the week on the old code. The feature itself took one day."
+        },
+        {
+          "en": "A friend asks why you never watch series anymore. Your evenings now go to a new hobby: photography.",
+          "ru": "Друг спрашивает, почему ты больше не смотришь сериалы. Твои вечера теперь уходят на новое хобби — фотографию.",
+          "answer": "I spend all my free time on photography now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ too much time on meetings.",
+          "answer": "We spend too much time on meetings.",
+          "ru": "Мы тратим слишком много времени на встречи."
+        },
+        {
+          "text": "How much time did you spend ___ the design?",
+          "answer": "How much time did you spend on the design?",
+          "ru": "Сколько времени у тебя ушло на дизайн?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What does a normal week look like for you?” Say how much of your time goes to code, reviews and meetings.",
+          "ru": "На собеседовании: «Как выглядит ваша обычная неделя?» Скажи, сколько времени уходит на код, ревью и встречи.",
+          "model": "I spend about seventy percent of my time on code, and the rest on reviews and meetings."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I spent two hours for this bug.",
+          "model": "I spent two hours on this bug."
+        }
+      ],
+      "own": {
+        "en": "What eats up most of your free time, and what would you like to have more time for?",
+        "ru": "На что уходит больше всего твоего свободного времени и на что хотелось бы его больше?"
+      },
+      "examples": [
+        {
+          "en": "Don't spend time on small details yet.",
+          "ru": "Пока не трать время на мелкие детали."
+        },
+        {
+          "en": "I spent the whole weekend on my garden.",
+          "ru": "Все выходные я провозился в саду."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.under-pressure",
+      "kind": "collocation",
+      "form": "under pressure",
+      "variants": ["under … pressure"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Work under pressure, be under pressure — with under. Not in pressure or under the pressure. You can add a lot of: under a lot of pressure.",
+        "ru": "Work under pressure, be under pressure — с предлогом under. Не in pressure и не under the pressure. Можно усилить: under a lot of pressure."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “How do you handle stressful situations?” Say that you stay calm and give a short example.",
+          "ru": "На собеседовании: «Как вы справляетесь со стрессовыми ситуациями?» Скажи, что сохраняешь спокойствие, и приведи короткий пример.",
+          "answer": "I stay calm under pressure. During one bad release, I focused on the fix while the lead talked to the client."
+        },
+        {
+          "en": "Your friend snapped at you, and now she apologizes: her boss gave her an impossible task. Say you understand.",
+          "ru": "Подруга сорвалась на тебя, а теперь извиняется: начальник дал ей невыполнимую задачу. Скажи, что понимаешь.",
+          "answer": "It's okay. I know you're under a lot of pressure right now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Some people do their best work ___.",
+          "answer": "Some people do their best work under pressure.",
+          "ru": "Некоторые лучше всего работают, когда на них давят сроки."
+        },
+        {
+          "text": "The whole team was under a lot of ___ before the launch.",
+          "answer": "The whole team was under a lot of pressure before the launch.",
+          "ru": "Перед запуском вся команда была в сильном напряжении."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks if you can finish a big feature in two days instead of five. You'll try, but you want to warn that quality may suffer.",
+          "ru": "Менеджер спрашивает, сможешь ли ты закончить большую фичу за два дня вместо пяти. Ты попробуешь, но хочешь предупредить, что может пострадать качество.",
+          "model": "I'll try, but when we work under that kind of pressure, we usually miss bugs. Can we keep at least one day for testing?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you feel when you have to work fast and a lot depends on the result? Give an example.",
+        "ru": "Как ты себя чувствуешь, когда надо работать быстро, а от результата многое зависит? Приведи пример."
+      },
+      "examples": [
+        {
+          "en": "I make worse decisions under pressure, so I try to plan ahead.",
+          "ru": "Под давлением я принимаю решения хуже, поэтому стараюсь планировать заранее."
+        },
+        {
+          "en": "Don't put him under pressure. He's still new.",
+          "ru": "Не дави на него, он ещё новенький."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.have-a-lot-on-my-plate",
+      "kind": "idiom",
+      "form": "have a lot on my plate",
+      "variants": ["have a lot on … plate", "has a lot on … plate", "had a lot on … plate", "got a lot on … plate", "too much on … plate"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "An informal idiom: if you have a lot on your plate, you have many tasks or problems to deal with at the same time. Change my to your, his, her as needed.",
+        "ru": "Неформальная идиома: a lot on your plate — много дел или забот одновременно, «дел по горло». My меняется на your, his, her по смыслу."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks you to help with his presentation this week. You're already overloaded. Say no politely.",
+          "ru": "Коллега просит помочь с его презентацией на этой неделе. Ты и так перегружен. Вежливо откажи.",
+          "answer": "I'd love to help, but I have a lot on my plate this week. Maybe next week?"
+        },
+        {
+          "en": "Your sister is moving, changing jobs and has a sick dog. Explain to a friend why she hasn't called.",
+          "ru": "Сестра переезжает, меняет работу, а ещё у неё болеет собака. Объясни другу, почему она не звонит.",
+          "answer": "She's got a lot on her plate right now: a move, a new job and a sick dog."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry for the slow reply. I've ___ this month.",
+          "answer": "Sorry for the slow reply. I've had a lot on my plate this month.",
+          "ru": "Извини, что долго не отвечал: в этом месяце дел было по горло."
+        },
+        {
+          "text": "Don't give her more tasks. She already has too much on her ___.",
+          "answer": "Don't give her more tasks. She already has too much on her plate.",
+          "ru": "Не давай ей новых задач: у неё и так слишком много всего."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager offers you a new side project. You like the idea, but you're already working on two releases. Answer honestly.",
+          "ru": "Менеджер предлагает тебе новый побочный проект. Идея тебе нравится, но ты уже ведёшь два релиза. Ответь честно.",
+          "model": "It sounds interesting, but I have a lot on my plate with the two releases. Can we talk about it in a month?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about your current workload. Is it a busy period for you?",
+        "ru": "Расскажи о своей нынешней нагрузке. У тебя сейчас загруженный период?"
+      },
+      "examples": [
+        {
+          "en": "I've got a lot on my plate, but it's the good kind of busy.",
+          "ru": "Дел у меня по горло, но это приятная занятость."
+        },
+        {
+          "en": "With two kids and a new job, he has a lot on his plate.",
+          "ru": "С двумя детьми и новой работой у него забот хватает."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.work-overtime",
+      "kind": "collocation",
+      "form": "work overtime",
+      "variants": ["worked overtime", "working overtime", "works overtime", "put in overtime"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Overtime is one word. Americans say work overtime or put in overtime. Paid overtime means you get extra money for those hours.",
+        "ru": "Overtime — одно слово. Американцы говорят work overtime или put in overtime. Paid overtime — сверхурочные, за которые доплачивают."
+      },
+      "cues": [
+        {
+          "en": "Your friend asks why you came home at ten. The release is next week, so everyone stays late. Explain.",
+          "ru": "Друг спрашивает, почему ты пришёл домой в десять. Релиз на следующей неделе, поэтому все задерживаются. Объясни.",
+          "answer": "The release is next week, so we're all working overtime."
+        },
+        {
+          "en": "At an interview, ask politely how often the team has to stay late.",
+          "ru": "На собеседовании вежливо спроси, как часто команде приходится задерживаться.",
+          "answer": "How often does the team have to work overtime?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't mind ___ once in a while, but not every week.",
+          "answer": "I don't mind working overtime once in a while, but not every week.",
+          "ru": "Я не против иногда поработать сверхурочно, но не каждую неделю."
+        },
+        {
+          "text": "We worked ___ all of December.",
+          "answer": "We worked overtime all of December.",
+          "ru": "Весь декабрь мы работали сверхурочно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks the team to stay late every day this week. You can do two evenings, but not five. Answer.",
+          "ru": "Менеджер просит команду всю неделю задерживаться допоздна. Ты можешь два вечера, но не пять. Ответь.",
+          "model": "I can work overtime on Tuesday and Thursday, but not every day. I have family plans."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you feel about staying late at work? When is it okay for you?",
+        "ru": "Как ты относишься к тому, чтобы задерживаться на работе? Когда для тебя это нормально?"
+      },
+      "examples": [
+        {
+          "en": "Working overtime every week isn't sustainable.",
+          "ru": "Работать сверхурочно каждую неделю — так долго не протянешь."
+        },
+        {
+          "en": "Nurses often work overtime during flu season.",
+          "ru": "В сезон гриппа медсёстры часто работают сверхурочно."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.time-consuming",
+      "kind": "collocation",
+      "form": "time-consuming",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks why you stopped baking your own bread. It takes hours. Explain.",
+          "ru": "Друг спрашивает, почему ты перестал печь хлеб сам. Это занимает несколько часов. Объясни.",
+          "answer": "It was just too time-consuming. Four hours for one loaf!"
+        },
+        {
+          "en": "Your lead suggests checking every screen by hand before each release. You think it takes too long. Say so.",
+          "ru": "Лид предлагает перед каждым релизом проверять все экраны вручную. Ты считаешь, что это слишком долго. Скажи об этом.",
+          "answer": "That's very time-consuming. Let's automate the main flows instead."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Moving our tests to the new framework was more ___ than we expected.",
+          "answer": "Moving our tests to the new framework was more time-consuming than we expected.",
+          "ru": "Перенос тестов на новый фреймворк занял больше времени, чем мы думали."
+        },
+        {
+          "text": "Code review is time-___, but it saves us from many bugs.",
+          "answer": "Code review is time-consuming, but it saves us from many bugs.",
+          "ru": "Код-ревью отнимает много времени, но спасает нас от кучи багов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What part of your job would you like to automate?” Name a slow, boring task and explain.",
+          "ru": "На собеседовании: «Какую часть своей работы вы бы хотели автоматизировать?» Назови медленную, скучную задачу и объясни.",
+          "model": "Release notes. Writing them by hand is really time-consuming, and a script could do most of it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a task in your life that takes much more time than you'd like.",
+        "ru": "Назови дело в твоей жизни, которое отнимает гораздо больше времени, чем хотелось бы."
+      },
+      "examples": [
+        {
+          "en": "Renewing a passport here is so time-consuming.",
+          "ru": "Поменять паспорт здесь — это очень долго."
+        },
+        {
+          "en": "Manual testing is time-consuming and easy to get wrong.",
+          "ru": "Ручное тестирование отнимает много времени, и в нём легко ошибиться."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.make-time-for",
+      "kind": "collocation",
+      "form": "make time for …",
+      "variants": ["made time for …", "making time for …", "makes time for …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend says she's too busy to exercise. You're busy too, but you always find an hour for the gym. Say so.",
+          "ru": "Подруга говорит, что слишком занята для спорта. Ты тоже занят, но всегда находишь час на спортзал. Скажи об этом.",
+          "answer": "I'm busy too, but I always make time for the gym."
+        },
+        {
+          "en": "At an interview: “How do you keep learning new things?” Say that you plan time for it every week.",
+          "ru": "На собеседовании: «Как вы продолжаете учиться новому?» Скажи, что выделяешь на это время каждую неделю.",
+          "answer": "I make time for learning every Friday afternoon. I read docs or try a new library."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "However busy I am, I ___ my family on Sundays.",
+          "answer": "However busy I am, I make time for my family on Sundays.",
+          "ru": "Как бы я ни был занят, по воскресеньям я нахожу время для семьи."
+        },
+        {
+          "text": "Thanks for making ___ for me. I know you're busy.",
+          "answer": "Thanks for making time for me. I know you're busy.",
+          "ru": "Спасибо, что нашёл для меня время. Знаю, ты занят."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior asks for help with a test task for an interview, but your week is packed. Offer him half an hour on Thursday.",
+          "ru": "Джун просит помочь с тестовым заданием для собеседования, но у тебя вся неделя расписана. Предложи ему полчаса в четверг.",
+          "model": "This week is crazy, but I can make time for you on Thursday. Is half an hour enough?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's important enough that you always find time for it, even in a busy week?",
+        "ru": "Что для тебя настолько важно, что ты всегда находишь на это время, даже в загруженную неделю?"
+      },
+      "examples": [
+        {
+          "en": "You have to make time for rest, or you'll burn out.",
+          "ru": "Нужно выделять время на отдых, иначе выгоришь."
+        },
+        {
+          "en": "She always makes time for a quick chat with new people.",
+          "ru": "Она всегда находит минутку поболтать с новичками."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-tasks-and-time.call-it-a-day",
+      "kind": "idiom",
+      "form": "call it a day",
+      "variants": ["called it a day", "calling it a day", "call it a night"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "It's 7 p.m. You and your teammate are tired, and the bug can wait until tomorrow. Suggest stopping.",
+          "ru": "Семь вечера. Вы с коллегой устали, а баг подождёт до завтра. Предложи закончить.",
+          "answer": "Let's call it a day. We'll look at it with fresh eyes tomorrow."
+        },
+        {
+          "en": "You've been painting the fence with your neighbor since morning. Your arms hurt. Suggest you both stop.",
+          "ru": "Вы с соседом красите забор с самого утра. Руки уже болят. Предложи закончить.",
+          "answer": "I think it's time to call it a day. We can finish on Sunday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We've done enough for today. Let's ___.",
+          "answer": "We've done enough for today. Let's call it a day.",
+          "ru": "На сегодня достаточно. Давайте закругляться."
+        },
+        {
+          "text": "I'm going to call it a ___. See you all tomorrow!",
+          "answer": "I'm going to call it a day. See you all tomorrow!",
+          "ru": "Я на сегодня всё. Всем до завтра!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Late in the evening, your team is still trying to fix a minor bug, but the release isn't until next week. Suggest stopping and say why.",
+          "ru": "Поздно вечером команда всё ещё пытается починить мелкий баг, а релиз только на следующей неделе. Предложи закончить и объясни почему.",
+          "model": "Guys, it's late, and the release isn't until next week. Let's call it a day and fix it in the morning."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you know when it's time to stop working for the day? Talk about it.",
+        "ru": "Как ты понимаешь, что пора заканчивать рабочий день? Расскажи."
+      },
+      "examples": [
+        {
+          "en": "After ten hours of meetings, I called it a day.",
+          "ru": "После десяти часов встреч я решил, что на сегодня хватит."
+        },
+        {
+          "en": "It's past midnight. Let's call it a night.",
+          "ru": "Уже за полночь. Пора расходиться."
+        }
+      ]
+    }
+  ]
+}

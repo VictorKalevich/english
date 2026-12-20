@@ -1,0 +1,1185 @@
+{
+  "id": "receiving-feedback-and-criticism",
+  "stage": 2,
+  "order": 230,
+  "title": {
+    "en": "Receiving feedback and criticism",
+    "ru": "Как принимать обратную связь и критику"
+  },
+  "benefit": {
+    "en": "React to comments and criticism calmly: thank people, ask for details, explain your reasoning and show that you're learning.",
+    "ru": "Спокойно реагировать на замечания и критику: благодарить, уточнять детали, объяснять свою логику и показывать, что делаешь выводы."
+  },
+  "items": [
+    {
+      "id": "receiving-feedback-and-criticism.thanks-for-flagging-that",
+      "kind": "formula",
+      "form": "Thanks for flagging that",
+      "variants": ["Thanks for flagging …", "Thank you for flagging …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "To flag something means to point out a problem so others notice it: She flagged a bug in the payment flow. It's very common at American workplaces. Thanks for flagging that sounds calm and grateful, not defensive.",
+        "ru": "Flag something — обратить внимание на проблему, чтобы её заметили другие: She flagged a bug in the payment flow. Очень частое слово в американских компаниях. Thanks for flagging that звучит спокойно и благодарно, без оправданий."
+      },
+      "cues": [
+        {
+          "en": "A QA engineer tells you that the app crashes when the user has no internet. You didn't know. Thank her calmly.",
+          "ru": "Тестировщица сообщает, что приложение падает, когда у пользователя нет интернета. Ты не знал. Спокойно поблагодари её.",
+          "answer": "Oh, thanks for flagging that. I'll fix it today."
+        },
+        {
+          "en": "Your neighbor tells you that one of your car's back lights isn't working. Thank him.",
+          "ru": "Сосед говорит, что у твоей машины не работает один из задних фонарей. Поблагодари его.",
+          "answer": "Thanks for flagging that! I had no idea."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. I'll update the docs before the release.",
+          "answer": "Thanks for flagging that. I'll update the docs before the release.",
+          "ru": "Спасибо, что обратил внимание. Обновлю документацию до релиза."
+        },
+        {
+          "text": "Thanks for ___ this. I didn't see that the date was wrong.",
+          "answer": "Thanks for flagging this. I didn't see that the date was wrong.",
+          "ru": "Спасибо, что заметил. Я не увидел, что дата неправильная."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate comments that your new screen breaks with large font sizes. You never tested that. Respond in a calm, professional way.",
+          "ru": "Коллега пишет, что твой новый экран ломается при крупном шрифте. Ты это не проверял. Ответь спокойно и профессионально.",
+          "model": "Thanks for flagging that. I didn't test with large fonts. I'll check it and fix the layout."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time someone pointed out a problem you hadn't noticed. Thank them for it.",
+        "ru": "Вспомни, как кто-то указал тебе на проблему, которую ты не заметил. Поблагодари его за это."
+      },
+      "examples": [
+        {
+          "en": "Thanks for flagging this. I'll check it after lunch.",
+          "ru": "Спасибо, что сообщил. Посмотрю после обеда."
+        },
+        {
+          "en": "She flagged a security issue in the login flow.",
+          "ru": "Она обратила внимание на проблему с безопасностью при входе."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.good-catch",
+      "kind": "formula",
+      "form": "Good catch",
+      "variants": ["Nice catch", "Great catch"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Good catch means “well noticed”: you thank someone for finding a mistake, often your own. It's very common in code reviews and meetings.",
+        "ru": "Good catch — «хорошо подметил»: так благодарят за найденную ошибку, часто свою собственную. Очень часто звучит на код-ревью и встречах."
+      },
+      "cues": [
+        {
+          "en": "In a code review, a teammate notices that you forgot to close a file. You're glad they found it. React.",
+          "ru": "На код-ревью коллега замечает, что ты забыл закрыть файл. Ты рад, что он это нашёл. Отреагируй.",
+          "answer": "Good catch! I'll fix that right now."
+        },
+        {
+          "en": "Your friend notices that the restaurant already added the tip to the bill, and you almost paid it twice. React.",
+          "ru": "Друг замечает, что ресторан уже включил чаевые в счёт, а ты чуть не заплатил их дважды. Отреагируй.",
+          "answer": "Oh, good catch! I almost tipped twice."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— This test always passes, even when it shouldn't. — ___! Let me check it.",
+          "answer": "— This test always passes, even when it shouldn't. — Good catch! Let me check it.",
+          "ru": "— Этот тест всегда проходит, даже когда не должен. — Хорошо подметил! Сейчас проверю."
+        },
+        {
+          "text": "Nice ___. The flight is at 7 a.m., not 7 p.m.",
+          "answer": "Nice catch. The flight is at 7 a.m., not 7 p.m.",
+          "ru": "Хорошо, что заметил: вылет в 7 утра, а не вечера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a demo rehearsal, a teammate notices that your slides show last month's numbers. Thank him and say what you'll do.",
+          "ru": "На репетиции демо коллега замечает, что в твоих слайдах цифры за прошлый месяц. Поблагодари его и скажи, что сделаешь.",
+          "model": "Good catch, thanks. I'll update the numbers before the demo."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time someone noticed a mistake of yours just in time. React the way you would now.",
+        "ru": "Вспомни, как кто-то вовремя заметил твою ошибку. Отреагируй так, как отреагировал бы сейчас."
+      },
+      "examples": [
+        {
+          "en": "Good catch! That would've broken the build.",
+          "ru": "Хорошо, что заметил! Это сломало бы сборку."
+        },
+        {
+          "en": "Nice catch on the bill. They charged us for two rooms.",
+          "ru": "Молодец, что проверил счёт: с нас взяли за два номера."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.point-taken",
+      "kind": "formula",
+      "form": "Point taken",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Point taken means “I understand and accept what you said”. It's short and fine with colleagues, but in some tones it can sound a bit annoyed, so add something friendly after it.",
+        "ru": "Point taken — «понял, принимаю». Коротко и уместно с коллегами, но с некоторой интонацией может прозвучать раздражённо, поэтому добавь после неё что-нибудь дружелюбное."
+      },
+      "cues": [
+        {
+          "en": "Your lead says your status updates are too long and nobody reads them. You accept the comment. Answer briefly.",
+          "ru": "Лид говорит, что твои отчёты о статусе слишком длинные и их никто не читает. Ты принимаешь замечание. Ответь коротко.",
+          "answer": "Point taken. I'll keep them shorter from now on."
+        },
+        {
+          "en": "Your wife says you spend too much time on your phone at dinner. You agree. Accept the comment.",
+          "ru": "Жена говорит, что ты слишком много сидишь в телефоне за ужином. Ты согласен. Прими замечание.",
+          "answer": "Okay, point taken. No phones at dinner."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. I'll double-check the numbers next time.",
+          "answer": "Point taken. I'll double-check the numbers next time.",
+          "ru": "Справедливо. В следующий раз перепроверю цифры."
+        },
+        {
+          "text": "Okay, point ___. Let's leave earlier next time.",
+          "answer": "Okay, point taken. Let's leave earlier next time.",
+          "ru": "Ладно, понял. В следующий раз выйдем пораньше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, a teammate says you merged a big change on Friday evening, and nobody could review it properly. Accept the criticism and suggest a rule.",
+          "ru": "На ретро коллега говорит, что ты влил большое изменение в пятницу вечером и никто не смог нормально его посмотреть. Прими критику и предложи правило.",
+          "model": "Point taken. Let's agree that no big changes go in on Fridays."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of advice or criticism that you finally accepted after a while. Accept it briefly and say what you changed.",
+        "ru": "Вспомни совет или критику, которые ты со временем всё-таки принял. Коротко прими их и скажи, что ты изменил."
+      },
+      "examples": [
+        {
+          "en": "Point taken. I'll add more tests.",
+          "ru": "Принято. Добавлю больше тестов."
+        },
+        {
+          "en": "— You always book the cheapest hotel. — Point taken.",
+          "ru": "— Ты всегда бронируешь самый дешёвый отель. — Да, справедливо."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.i-hadnt-thought-of-that",
+      "kind": "formula",
+      "form": "I hadn't thought of that",
+      "variants": ["I hadn't thought about that", "I never thought of that", "I didn't think of that", "I hadn't thought of …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The past perfect fits here: I hadn't thought of that = it never came to my mind before you said it. In casual speech, I didn't think of that also works.",
+        "ru": "Здесь уместно прошедшее совершенное: I hadn't thought of that — до твоих слов мне это в голову не приходило. В непринуждённой речи можно и I didn't think of that."
+      },
+      "cues": [
+        {
+          "en": "A colleague points out that your new feature won't work for users with two SIM cards. That's news to you. React.",
+          "ru": "Коллега указывает, что твоя новая фича не будет работать у пользователей с двумя SIM-картами. Для тебя это новость. Отреагируй.",
+          "answer": "Oh, I hadn't thought of that. Good point."
+        },
+        {
+          "en": "You're planning a picnic. Your friend reminds you that the park is closed on Mondays. React.",
+          "ru": "Вы планируете пикник. Друг напоминает, что по понедельникам парк закрыт. Отреагируй.",
+          "answer": "Hmm, I hadn't thought of that. Let's go on Sunday then."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That's a good point. ___. Let's add it to the plan.",
+          "answer": "That's a good point. I hadn't thought of that. Let's add it to the plan.",
+          "ru": "Хорошее замечание. Я об этом не подумал. Давай добавим в план."
+        },
+        {
+          "text": "Time zones? I hadn't ___ of that.",
+          "answer": "Time zones? I hadn't thought of that.",
+          "ru": "Часовые пояса? Об этом я не подумал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how your offline mode handles two devices editing the same note. You never considered it. Be honest and think out loud.",
+          "ru": "На собеседовании спрашивают, как твой офлайн-режим справляется, если одну заметку правят с двух устройств. Ты об этом не задумывался. Ответь честно и порассуждай вслух.",
+          "model": "Honestly, I hadn't thought of that. I'd probably keep both versions and let the user choose."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time someone gave you a new idea that changed your plan. Say how you reacted.",
+        "ru": "Вспомни, как кто-то подал тебе мысль, которая изменила твой план. Скажи, как ты отреагировал."
+      },
+      "examples": [
+        {
+          "en": "I hadn't thought of that. What about older phones?",
+          "ru": "Об этом я не подумал. А как быть со старыми телефонами?"
+        },
+        {
+          "en": "— Does the hotel have parking? — Good question. I hadn't thought about that.",
+          "ru": "— А у отеля есть парковка? — Хороший вопрос. Об этом я не подумал."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.ill-keep-that-in-mind",
+      "kind": "formula",
+      "form": "I'll keep that in mind",
+      "variants": ["I'll keep it in mind", "I'll bear that in mind", "keep … in mind"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say keep in mind, not keep in head. Keep in mind that… is also a polite warning: Keep in mind that the office closes at six.",
+        "ru": "Говорят keep in mind, а не keep in head. Keep in mind that… — ещё и вежливое предупреждение: Keep in mind that the office closes at six."
+      },
+      "cues": [
+        {
+          "en": "Your lead tells you that the client prefers short emails with bullet points. Show that you'll remember this.",
+          "ru": "Лид говорит, что клиент предпочитает короткие письма со списками. Покажи, что запомнишь это.",
+          "answer": "Good to know. I'll keep that in mind."
+        },
+        {
+          "en": "A local tells you that taxis at the airport cost much more than the bus. Thank him and show you'll remember.",
+          "ru": "Местный житель говорит, что такси в аэропорту стоит намного дороже автобуса. Поблагодари и покажи, что запомнишь.",
+          "answer": "Thanks, I'll keep that in mind."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for the tip. ___ next time.",
+          "answer": "Thanks for the tip. I'll keep that in mind next time.",
+          "ru": "Спасибо за совет. В следующий раз учту."
+        },
+        {
+          "text": "I'll keep that in ___ when I write the next proposal.",
+          "answer": "I'll keep that in mind when I write the next proposal.",
+          "ru": "Учту это, когда буду писать следующее предложение."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, they tell you that you could give more concrete numbers in your answers. Accept the advice gracefully.",
+          "ru": "В конце собеседования тебе говорят, что в ответах стоило бы приводить больше конкретных цифр. Достойно прими совет.",
+          "model": "Thank you, that's really helpful. I'll keep that in mind."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a useful tip someone gave you recently. Repeat it and say you'll remember it.",
+        "ru": "Вспомни полезный совет, который тебе недавно дали. Повтори его и скажи, что учтёшь."
+      },
+      "examples": [
+        {
+          "en": "Keep in mind that the API changes next month.",
+          "ru": "Учти, что в следующем месяце API меняется."
+        },
+        {
+          "en": "I'll keep that in mind for the next trip.",
+          "ru": "Учту это в следующей поездке."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.could-you-be-more-specific",
+      "kind": "formula",
+      "form": "Could you be more specific?",
+      "variants": ["Can you be more specific?", "Could you be a bit more specific?", "Could you be a little more specific?"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your manager says your work “needs to be better”, but gives no details. Ask for details politely.",
+          "ru": "Руководитель говорит, что твоя работа «должна быть лучше», но не уточняет. Вежливо попроси подробностей.",
+          "answer": "I'd like to improve. Could you be more specific?"
+        },
+        {
+          "en": "A friend says your new haircut is “a bit strange”. You want to know what exactly she means. Ask.",
+          "ru": "Подруга говорит, что твоя новая стрижка «какая-то странная». Ты хочешь понять, что именно она имеет в виду. Спроси.",
+          "answer": "Strange how? Could you be more specific?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You said the screen feels slow. ___ Which part?",
+          "answer": "You said the screen feels slow. Could you be more specific? Which part?",
+          "ru": "Ты говоришь, что экран тормозит. Можешь уточнить? Какая именно часть?"
+        },
+        {
+          "text": "Could you be more ___? What exactly didn't you like?",
+          "answer": "Could you be more specific? What exactly didn't you like?",
+          "ru": "Можешь конкретнее? Что именно тебе не понравилось?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A product manager says users find the app “confusing”. You need details to fix anything. Ask in a constructive way.",
+          "ru": "Продакт говорит, что пользователи считают приложение «запутанным». Чтобы что-то исправить, тебе нужны детали. Спроси конструктивно.",
+          "model": "Could you be more specific? Is it the navigation, the onboarding, or something else?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of vague feedback you once got, like “do better”. Ask the person for details.",
+        "ru": "Вспомни расплывчатый отзыв, который ты однажды получил, вроде «старайся лучше». Попроси у человека подробностей."
+      },
+      "examples": [
+        {
+          "en": "Could you be more specific about the deadline?",
+          "ru": "Можешь точнее сказать про срок?"
+        },
+        {
+          "en": "Can you be more specific? Which test is failing?",
+          "ru": "А конкретнее? Какой тест падает?"
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.what-would-you-do-differently",
+      "kind": "formula",
+      "form": "What would you do differently?",
+      "variants": ["What would you have done differently?", "What should I do differently?", "What could I have done better?", "What could I do better?"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A senior colleague says your database design is okay, but not ideal. Ask for her ideas.",
+          "ru": "Старшая коллега говорит, что твоя схема базы данных нормальная, но не идеальная. Спроси, как бы сделала она.",
+          "answer": "Okay. What would you do differently?"
+        },
+        {
+          "en": "Your friend, a great cook, tastes your soup and says it's “fine”. You want his honest tips. Ask.",
+          "ru": "Друг, который отлично готовит, пробует твой суп и говорит, что он «нормальный». Ты хочешь честных советов. Спроси.",
+          "answer": "Just fine? What would you do differently?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If you were leading this project, ___?",
+          "answer": "If you were leading this project, what would you do differently?",
+          "ru": "Если бы ты вёл этот проект, что бы ты сделал по-другому?"
+        },
+        {
+          "text": "The launch was late. Looking back, what would you have done ___?",
+          "answer": "The launch was late. Looking back, what would you have done differently?",
+          "ru": "Запуск задержался. Если оглянуться назад, что бы ты сделал иначе?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "After an interview, the recruiter tells you that you didn't get the job. Ask for useful feedback for next time.",
+          "ru": "После собеседования рекрутер сообщает, что тебя не взяли. Попроси полезную обратную связь на будущее.",
+          "model": "Thanks for letting me know. If you don't mind me asking, what could I have done better?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a project or an event that didn't go perfectly. Ask a friend how they would change it.",
+        "ru": "Вспомни проект или событие, которое прошло не идеально. Спроси друга, что бы он изменил."
+      },
+      "examples": [
+        {
+          "en": "— The code works, but it's messy. — What would you do differently?",
+          "ru": "— Код работает, но он запутанный. — А как бы ты сделал?"
+        },
+        {
+          "en": "What would you have done differently in my place?",
+          "ru": "Что бы ты сделал по-другому на моём месте?"
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.what-would-you-suggest",
+      "kind": "formula",
+      "form": "What would you suggest?",
+      "variants": ["What would you suggest instead?", "What do you suggest?", "What would you recommend?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Suggest isn't followed by a person: What would you suggest? or What do you suggest I do? Not What do you suggest me?",
+        "ru": "После suggest не ставят человека: What would you suggest? или What do you suggest I do? Не What do you suggest me?"
+      },
+      "cues": [
+        {
+          "en": "A teammate says your approach to caching won't scale. You're open to another idea. Ask for one.",
+          "ru": "Коллега говорит, что твой подход к кешированию не масштабируется. Ты готов к другой идее. Попроси её.",
+          "answer": "Okay, what would you suggest instead?"
+        },
+        {
+          "en": "A waiter says the dish you chose is very spicy. You still want something tasty. Ask for his advice.",
+          "ru": "Официант говорит, что выбранное тобой блюдо очень острое. Ты всё равно хочешь чего-нибудь вкусного. Спроси его совета.",
+          "answer": "Oh, I see. What would you suggest?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If a new library isn't a good idea, ___ instead?",
+          "answer": "If a new library isn't a good idea, what would you suggest instead?",
+          "ru": "Если новая библиотека — плохая идея, что ты предложишь взамен?"
+        },
+        {
+          "text": "What would you ___? We only have two days.",
+          "answer": "What would you suggest? We only have two days.",
+          "ru": "Что посоветуешь? У нас всего два дня."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, a senior developer writes that your naming is “not great”, but doesn't give any alternatives. Politely ask for a concrete alternative.",
+          "ru": "На код-ревью сеньор пишет, что названия у тебя «так себе», но не предлагает вариантов. Вежливо попроси конкретную альтернативу.",
+          "model": "Thanks for the comment. What would you suggest instead? I'm happy to rename them."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "What do you suggest me to do?",
+          "model": "What do you suggest I do?"
+        }
+      ],
+      "own": {
+        "en": "Think of a problem in your life right now, small or big. Describe it to a friend and ask for their advice.",
+        "ru": "Подумай о проблеме, которая есть у тебя сейчас, большой или маленькой. Опиши её другу и попроси совета."
+      },
+      "examples": [
+        {
+          "en": "— This screen needs a different layout. — What would you suggest?",
+          "ru": "— Этому экрану нужна другая вёрстка. — А что ты предлагаешь?"
+        },
+        {
+          "en": "We need a gift for Dad. What do you suggest?",
+          "ru": "Нам нужен подарок папе. Что посоветуешь?"
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.let-me-explain-my-reasoning",
+      "kind": "formula",
+      "form": "Let me explain my reasoning",
+      "variants": ["Let me explain my thinking", "Let me explain why I …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Reasoning and thinking here mean “why I decided this”. Explaining calmly is fine; just don't start with But… or No, actually… — that sounds defensive.",
+        "ru": "Reasoning и thinking здесь — «почему я так решил». Спокойно объяснить — нормально, только не начинай с But… или No, actually…: это звучит как оправдание."
+      },
+      "cues": [
+        {
+          "en": "A reviewer asks why you used a simple list instead of a database. You had a good reason. Start explaining calmly.",
+          "ru": "Ревьюер спрашивает, почему ты использовал простой список, а не базу данных. У тебя была веская причина. Спокойно начни объяснять.",
+          "answer": "Sure, let me explain my reasoning. We only store ten items, so a database felt like overkill."
+        },
+        {
+          "en": "Your parents think you're crazy to sell your car. You have your reasons. Start explaining them.",
+          "ru": "Родители считают, что продавать машину — безумие. У тебя есть причины. Начни их объяснять.",
+          "answer": "Let me explain my reasoning. I drive once a month, and the car costs me a fortune."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I know it looks strange. ___. We needed a quick fix before the release.",
+          "answer": "I know it looks strange. Let me explain my reasoning. We needed a quick fix before the release.",
+          "ru": "Знаю, выглядит странно. Давай объясню, почему так. Нам нужно было быстрое решение до релиза."
+        },
+        {
+          "text": "Let me explain my ___, and then you can tell me if I'm wrong.",
+          "answer": "Let me explain my thinking, and then you can tell me if I'm wrong.",
+          "ru": "Давай объясню, как я рассуждал, а потом скажешь, ошибаюсь ли я."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they question why you chose a single-activity architecture in your last app. Answer calmly and give your reasons.",
+          "ru": "На собеседовании сомневаются, почему в прошлом приложении ты выбрал архитектуру с одной activity. Спокойно ответь и приведи доводы.",
+          "model": "Good question. Let me explain my reasoning. With one activity, navigation and shared state were much simpler."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a decision that people around you didn't understand. Explain why you made it.",
+        "ru": "Вспомни решение, которое окружающие не поняли. Объясни, почему ты его принял."
+      },
+      "examples": [
+        {
+          "en": "Let me explain my reasoning, and then we can decide together.",
+          "ru": "Давай объясню свою логику, а потом решим вместе."
+        },
+        {
+          "en": "Let me explain why I picked this hotel. It's close to everything.",
+          "ru": "Объясню, почему я выбрал этот отель: он рядом со всем."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.i-can-see-why",
+      "kind": "pattern",
+      "form": "I can see why …",
+      "variants": ["I can understand why …", "I can totally see why …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A teammate says your error messages confuse users. Now you see the problem. Show that you understand his view.",
+          "ru": "Коллега говорит, что твои сообщения об ошибках сбивают пользователей с толку. Теперь ты видишь проблему. Покажи, что понимаешь его точку зрения.",
+          "answer": "I can see why that's confusing. I'll make the messages simpler."
+        },
+        {
+          "en": "Your friend was upset that you didn't call on her birthday. You understand her feelings. Say so.",
+          "ru": "Подруга обиделась, что ты не позвонил ей в день рождения. Ты понимаешь её чувства. Скажи об этом.",
+          "answer": "I can see why you're upset. I'm really sorry I didn't call."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ you thought the deadline was Friday. The email wasn't clear.",
+          "answer": "I can see why you thought the deadline was Friday. The email wasn't clear.",
+          "ru": "Понимаю, почему ты решил, что срок в пятницу: письмо было непонятным."
+        },
+        {
+          "text": "I can see ___ people love this place. The view is amazing.",
+          "answer": "I can see why people love this place. The view is amazing.",
+          "ru": "Теперь понимаю, почему людям так нравится это место: вид потрясающий."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your lead says your pull request was too big to review. You had reasons, but you understand the problem. Show that, then suggest a better approach.",
+          "ru": "Лид говорит, что твой пул-реквест был слишком большим для ревью. У тебя были причины, но ты понимаешь проблему. Покажи это и предложи подход получше.",
+          "model": "I can see why that was hard to review. Next time I'll split it into smaller pull requests."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone who criticized you, and now you understand them better. Say what makes sense to you about their reaction.",
+        "ru": "Вспомни человека, который тебя критиковал, а теперь ты лучше его понимаешь. Скажи, что тебе понятно в его реакции."
+      },
+      "examples": [
+        {
+          "en": "I can see why users skip this screen. It's too long.",
+          "ru": "Понятно, почему пользователи пропускают этот экран: он слишком длинный."
+        },
+        {
+          "en": "I can understand why you're worried, but it's safe.",
+          "ru": "Понимаю, почему ты волнуешься, но это безопасно."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.thats-on-me",
+      "kind": "formula",
+      "form": "That's on me",
+      "variants": ["That one's on me", "That was on me", "That is on me"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "That's on me means “it's my responsibility, I made the mistake”. It's short, mature and very common at work. Don't confuse it with It's on me = “I'll pay”.",
+        "ru": "That's on me — «это моя ответственность, ошибка моя». Коротко, по-взрослому и очень часто на работе. Не путай с It's on me = «я угощаю»."
+      },
+      "cues": [
+        {
+          "en": "The release was delayed because you forgot to update the version number. Your lead asks what happened. Admit it was your fault.",
+          "ru": "Релиз задержался, потому что ты забыл обновить номер версии. Лид спрашивает, что случилось. Признай свою вину.",
+          "answer": "That's on me. I forgot to update the version number. It won't happen again."
+        },
+        {
+          "en": "You told your friends the wrong time for the movie, and everyone missed the start. Admit it.",
+          "ru": "Ты сказал друзьям неправильное время сеанса, и все пропустили начало. Признай это.",
+          "answer": "Sorry, guys, that's on me. I read the wrong line."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The meeting invite had the wrong link. ___. I'll send a new one.",
+          "answer": "The meeting invite had the wrong link. That's on me. I'll send a new one.",
+          "ru": "В приглашении была не та ссылка. Это моя ошибка. Сейчас пришлю новую."
+        },
+        {
+          "text": "That one's ___ me. I should have checked the logs first.",
+          "answer": "That one's on me. I should have checked the logs first.",
+          "ru": "Тут виноват я: надо было сначала проверить логи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a mistake you made at work.” Admit a bug that reached users after a release, and say what you changed afterward.",
+          "ru": "На собеседовании: «Расскажите об ошибке, которую вы допустили на работе». Признай баг, который после релиза дошёл до пользователей, и скажи, что ты изменил после этого.",
+          "model": "I once skipped a test before a release, and a bug reached users. That was on me. Since then, I always run the full test suite."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a small mistake of yours that affected other people. Admit it in a short, honest way.",
+        "ru": "Вспомни свою небольшую ошибку, которая затронула других. Признай её коротко и честно."
+      },
+      "examples": [
+        {
+          "en": "The build broke because of my change. That's on me.",
+          "ru": "Сборка упала из-за моего изменения. Виноват я."
+        },
+        {
+          "en": "We got lost because I didn't charge my phone. That one's on me.",
+          "ru": "Мы заблудились, потому что я не зарядил телефон. Тут моя вина."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.ill-take-another-look",
+      "kind": "formula",
+      "form": "I'll take another look",
+      "variants": ["Let me take another look", "I'll have another look", "take another look"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A teammate says your fix didn't solve the bug on his phone. Promise to check it again.",
+          "ru": "Коллега говорит, что твоё исправление не решило проблему на его телефоне. Пообещай ещё раз проверить.",
+          "answer": "Hmm, okay. I'll take another look this afternoon."
+        },
+        {
+          "en": "Your friend says your travel budget looks too small. You're not sure. Promise to check again.",
+          "ru": "Друг говорит, что твой бюджет на поездку слишком маленький. Ты не уверен. Пообещай перепроверить.",
+          "answer": "Maybe you're right. I'll take another look at the numbers."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You're right, something's off. ___ at it tonight.",
+          "answer": "You're right, something's off. I'll take another look at it tonight.",
+          "ru": "Ты прав, что-то не так. Вечером ещё раз посмотрю."
+        },
+        {
+          "text": "Let me take ___ look before I send it.",
+          "answer": "Let me take another look before I send it.",
+          "ru": "Дай я ещё раз взгляну, прежде чем отправлять."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A reviewer says your new animation is slow on older phones. You tested it only on a new phone. Respond and promise to check again.",
+          "ru": "Ревьюер говорит, что новая анимация тормозит на старых телефонах. Ты проверял только на новом. Ответь и пообещай перепроверить.",
+          "model": "Good point, I only tested it on a new phone. I'll take another look on an older device."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you finished but aren't fully happy with: a text, a plan, a repair. Say you'll check it again and why.",
+        "ru": "Вспомни то, что ты закончил, но чем не вполне доволен: текст, план, ремонт. Скажи, что ещё раз проверишь, и почему."
+      },
+      "examples": [
+        {
+          "en": "I'll take another look at the layout tomorrow.",
+          "ru": "Завтра ещё раз посмотрю на вёрстку."
+        },
+        {
+          "en": "Let me take another look at the map. I think we missed a turn.",
+          "ru": "Дай ещё раз гляну на карту: кажется, мы пропустили поворот."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.address",
+      "kind": "collocation",
+      "form": "address …",
+      "variants": ["addressed …", "addressing …", "addresses …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Address a comment, a problem or feedback means “deal with it”: I've addressed all your comments. As a verb, it's often stressed on the second syllable: ad-DRESS.",
+        "ru": "Address a comment, a problem или feedback — «отработать, учесть, решить»: I've addressed all your comments. Как глагол часто произносится с ударением на второй слог: ad-DRESS."
+      },
+      "cues": [
+        {
+          "en": "Your teammate left five comments on your pull request. You've fixed everything. Tell him it's ready for another review.",
+          "ru": "Коллега оставил пять комментариев к твоему пул-реквесту. Ты всё исправил. Скажи, что можно смотреть снова.",
+          "answer": "I've addressed all your comments. Could you take another look?"
+        },
+        {
+          "en": "A client says the app's checkout is confusing. Your manager asks about your plan. Say you'll deal with it in the next update.",
+          "ru": "Клиент говорит, что оформление заказа в приложении запутанное. Руководитель спрашивает о твоих планах. Скажи, что решишь это в следующем обновлении.",
+          "answer": "We'll address the checkout issue in the next update."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I think we've ___ most of the feedback from the last demo.",
+          "answer": "I think we've addressed most of the feedback from the last demo.",
+          "ru": "Кажется, мы учли большую часть замечаний с прошлого демо."
+        },
+        {
+          "text": "Before we merge, we need to ___ the security comments.",
+          "answer": "Before we merge, we need to address the security comments.",
+          "ru": "Перед мёржем нужно отработать замечания по безопасности."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when you get a lot of review comments?” Describe your process.",
+          "ru": "На собеседовании: «Что вы делаете, когда получаете много комментариев на ревью?» Опиши свой подход.",
+          "model": "I go through them one by one. I address the easy ones first and ask questions about the ones I don't understand."
+        },
+        {
+          "en": "Your landlord promised to fix the heating two weeks ago, but nothing has happened. Remind him politely.",
+          "ru": "Арендодатель две недели назад обещал починить отопление, но ничего не произошло. Вежливо напомни ему.",
+          "model": "Hi, just a reminder about the heating. When do you think you can address the problem?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a complaint you've heard about your work, your home or your habits. Say how you dealt with it, or how you will.",
+        "ru": "Вспомни жалобу на твою работу, дом или привычки. Скажи, как ты с ней разобрался или как разберёшься."
+      },
+      "examples": [
+        {
+          "en": "I addressed your comments, except the one about naming.",
+          "ru": "Я учёл твои комментарии, кроме того, что про названия."
+        },
+        {
+          "en": "The new manager wants to address the noise problem in the office.",
+          "ru": "Новый руководитель хочет решить проблему с шумом в офисе."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.constructive-feedback",
+      "kind": "collocation",
+      "form": "constructive feedback",
+      "variants": ["constructive criticism"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Constructive feedback or criticism points out problems in a helpful way, so you can improve. In interviews, I welcome constructive criticism is a common answer to How do you handle criticism?",
+        "ru": "Constructive feedback или criticism — замечания по делу, которые помогают стать лучше. На собеседовании фраза I welcome constructive criticism — частый ответ на вопрос How do you handle criticism?"
+      },
+      "cues": [
+        {
+          "en": "At an interview, they ask how you feel when people criticize your code. Say you value criticism that helps you grow.",
+          "ru": "На собеседовании спрашивают, как ты относишься к критике своего кода. Скажи, что ценишь критику, которая помогает расти.",
+          "answer": "I really value constructive feedback. It's how I've grown the most."
+        },
+        {
+          "en": "Your friend is upset because her boss criticized her report. The comments were tough, but helpful. Help her see them in a positive way.",
+          "ru": "Подруга расстроена: начальник раскритиковал её отчёт. Замечания жёсткие, но полезные. Помоги ей взглянуть на них с хорошей стороны.",
+          "answer": "I know it hurts, but that's constructive criticism. Your next report will be much stronger."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm always happy to get ___ feedback.",
+          "answer": "I'm always happy to get constructive feedback.",
+          "ru": "Я всегда рад конструктивной обратной связи."
+        },
+        {
+          "text": "That wasn't constructive ___. He just said my idea was stupid.",
+          "answer": "That wasn't constructive criticism. He just said my idea was stupid.",
+          "ru": "Это была не конструктивная критика: он просто сказал, что идея глупая."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you handle criticism?” Answer with a short example from a code review.",
+          "ru": "На собеседовании: «Как вы относитесь к критике?» Ответь с коротким примером из код-ревью.",
+          "model": "I see constructive feedback as a gift. Once, a reviewer showed me a simpler way to handle errors, and I still use it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of the most useful criticism you've ever received. Describe it and say why it helped.",
+        "ru": "Вспомни самую полезную критику, которую ты когда-либо получал. Опиши её и скажи, чем она помогла."
+      },
+      "examples": [
+        {
+          "en": "Good reviewers give constructive feedback, not just “this is wrong”.",
+          "ru": "Хорошие ревьюеры дают конструктивную обратную связь, а не просто «это неправильно»."
+        },
+        {
+          "en": "My coach's constructive criticism made me a better player.",
+          "ru": "Конструктивная критика тренера сделала меня сильнее как игрока."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.take-personally",
+      "kind": "collocation",
+      "form": "take … personally",
+      "variants": ["took … personally", "taking … personally", "takes … personally"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Take it personally means to feel hurt, as if the criticism were about you as a person and not about your work. Don't take it personally = it's not an attack on you.",
+        "ru": "Take it personally — принимать на свой счёт, обижаться, будто критикуют тебя, а не работу. Don't take it personally — это не нападение на тебя."
+      },
+      "cues": [
+        {
+          "en": "A reviewer left thirty comments on your code. Your friend asks if you're upset. Say you see them as comments on the code, not on you.",
+          "ru": "Ревьюер оставил тридцать комментариев к твоему коду. Друг спрашивает, не расстроен ли ты. Скажи, что воспринимаешь их как отзыв о коде, а не о тебе.",
+          "answer": "Not really. I try not to take it personally. It's about the code, not me."
+        },
+        {
+          "en": "Your friend canceled your plans at the last minute because she's exhausted. You're not offended. Tell her.",
+          "ru": "Подруга в последний момент отменила ваши планы, потому что очень устала. Ты не обижаешься. Скажи ей.",
+          "answer": "It's fine, really. I'm not taking it personally. Get some rest."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He's like that with everyone. Don't ___ it personally.",
+          "answer": "He's like that with everyone. Don't take it personally.",
+          "ru": "Он со всеми такой. Не принимай на свой счёт."
+        },
+        {
+          "text": "I used to take every comment ___, but now I just learn from them.",
+          "answer": "I used to take every comment personally, but now I just learn from them.",
+          "ru": "Раньше я принимал каждое замечание на свой счёт, а теперь просто делаю выводы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when a reviewer rejects your solution?” Say how you deal with it, emotionally and in practice.",
+          "ru": "На собеседовании: «Что вы делаете, когда ревьюер отклоняет ваше решение?» Расскажи, как ты справляешься с этим эмоционально и на практике.",
+          "model": "I don't take it personally. I ask why, and usually I learn something new about the codebase."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of criticism that hurt you at first. Say whether it still hurts and why.",
+        "ru": "Вспомни критику, которая сначала тебя задела. Скажи, обидно ли тебе до сих пор и почему."
+      },
+      "examples": [
+        {
+          "en": "Please don't take this personally, but the design needs work.",
+          "ru": "Не принимай на свой счёт, но дизайн нужно доработать."
+        },
+        {
+          "en": "She takes everything personally, so I'm careful with her.",
+          "ru": "Она всё принимает на свой счёт, поэтому я с ней осторожен."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.get-defensive",
+      "kind": "collocation",
+      "form": "get defensive",
+      "variants": ["got defensive", "getting defensive", "gets defensive", "sound defensive"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Get defensive means to react to criticism by protecting yourself and arguing instead of listening. A great interview line: I try not to get defensive.",
+        "ru": "Get defensive — реагировать на критику обороной и спором, а не слушать. Отличная фраза для собеседования: I try not to get defensive."
+      },
+      "cues": [
+        {
+          "en": "At an interview, they ask what you've learned about receiving feedback. Say you used to start arguing too quickly, but now you listen first.",
+          "ru": "На собеседовании спрашивают, чему ты научился в том, как воспринимать обратную связь. Скажи, что раньше слишком быстро начинал спорить, а теперь сначала слушаешь.",
+          "answer": "Early in my career, I used to get defensive. Now I listen first and ask questions."
+        },
+        {
+          "en": "Your brother asks what you think of his new beard, but when you joke about it, he starts arguing. Tell him to relax.",
+          "ru": "Брат спрашивает, как тебе его новая борода, но когда ты шутишь, начинает спорить. Скажи ему расслабиться.",
+          "answer": "Hey, don't get defensive. You asked me!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I just asked about the deadline. There's no need to get ___.",
+          "answer": "I just asked about the deadline. There's no need to get defensive.",
+          "ru": "Я просто спросил про срок. Не надо обороняться."
+        },
+        {
+          "text": "When the client criticized the design, he ___ defensive and started arguing.",
+          "answer": "When the client criticized the design, he got defensive and started arguing.",
+          "ru": "Когда клиент раскритиковал дизайн, он ушёл в оборону и начал спорить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate asks why your feature has no tests. You feel annoyed, but you want to stay professional. Answer calmly, without arguing.",
+          "ru": "Коллега спрашивает, почему в твоей фиче нет тестов. Тебе неприятно, но ты хочешь остаться профессионалом. Ответь спокойно, без спора.",
+          "model": "I'll try not to get defensive here. You're right, I skipped them because of the deadline. I'll add them this week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you reacted badly to criticism. Describe what you did and how you'd react now.",
+        "ru": "Вспомни, как ты плохо отреагировал на критику. Опиши, что ты сделал и как отреагировал бы сейчас."
+      },
+      "examples": [
+        {
+          "en": "He gets defensive every time someone comments on his code.",
+          "ru": "Он уходит в оборону каждый раз, когда кто-то комментирует его код."
+        },
+        {
+          "en": "Sorry, I didn't mean to sound defensive.",
+          "ru": "Извини, я не хотел, чтобы это прозвучало как оправдание."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.im-open-to",
+      "kind": "pattern",
+      "form": "I'm open to …",
+      "variants": ["I am open to …", "I'm always open to …", "I'm totally open to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Open to + noun or -ing: I'm open to suggestions, I'm open to relocating. Not open for suggestions or open to relocate.",
+        "ru": "Open to + существительное или -ing: I'm open to suggestions, I'm open to relocating. Не open for suggestions и не open to relocate."
+      },
+      "cues": [
+        {
+          "en": "Your team is choosing a new testing tool. You have a favorite, but you'd happily try others. Say so.",
+          "ru": "Команда выбирает новый инструмент для тестирования. У тебя есть любимый, но ты охотно попробуешь и другие. Скажи об этом.",
+          "answer": "I like Espresso, but I'm open to other options."
+        },
+        {
+          "en": "Your friends are deciding where to eat. You don't mind trying something new. Tell them.",
+          "ru": "Друзья решают, где поесть. Ты не против попробовать что-то новое. Скажи им.",
+          "answer": "I'm open to anything. Let's try something new."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This is just my first draft, so ___ suggestions.",
+          "answer": "This is just my first draft, so I'm open to suggestions.",
+          "ru": "Это только первый черновик, так что я открыт к предложениям."
+        },
+        {
+          "text": "I'm open ___ relocating if the role is right.",
+          "answer": "I'm open to relocating if the role is right.",
+          "ru": "Я готов к переезду, если позиция подходящая."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you feel about feedback from people who are more junior than you?” Answer.",
+          "ru": "На собеседовании: «Как вы относитесь к обратной связи от тех, кто младше вас по уровню?» Ответь.",
+          "model": "I'm open to feedback from anyone. Juniors often see things with fresh eyes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something new you'd like to try this year: a food, a sport, a kind of job. Say you're ready for it.",
+        "ru": "Вспомни что-то новое, что ты хотел бы попробовать в этом году: еду, спорт, вид работы. Скажи, что готов к этому."
+      },
+      "examples": [
+        {
+          "en": "I'm open to feedback, so please be honest.",
+          "ru": "Я открыт к критике, так что говори честно."
+        },
+        {
+          "en": "I'm always open to new ideas for the team trip.",
+          "ru": "Я всегда открыт к идеям насчёт командной поездки."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.noted",
+      "kind": "formula",
+      "form": "Noted",
+      "variants": ["Duly noted"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Noted is a short way to say “I've heard you, and I'll remember it”. Noted, thanks sounds friendly; Noted alone can sound cold, and Duly noted is often ironic.",
+        "ru": "Noted — краткое «услышал, учту». Noted, thanks звучит дружелюбно, просто Noted может показаться холодным, а Duly noted часто звучит иронично."
+      },
+      "cues": [
+        {
+          "en": "During a call, your manager mentions that the client prefers calls before noon. Show briefly that you've got it.",
+          "ru": "На созвоне руководитель упоминает, что клиент предпочитает созваниваться до полудня. Коротко покажи, что ты понял.",
+          "answer": "Noted, thanks."
+        },
+        {
+          "en": "While you're planning a barbecue menu, your friend reminds you that she's vegetarian. Answer briefly and kindly.",
+          "ru": "Пока ты продумываешь меню для барбекю, подруга напоминает, что она вегетарианка. Ответь коротко и дружелюбно.",
+          "answer": "Noted! I'll get some veggie burgers."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— The release freeze starts on Thursday. — ___, thanks.",
+          "answer": "— The release freeze starts on Thursday. — Noted, thanks.",
+          "ru": "— Заморозка релизов начинается в четверг. — Понял, спасибо."
+        },
+        {
+          "text": "— Please don't park in front of the garage. — ___. Sorry about that.",
+          "answer": "— Please don't park in front of the garage. — Noted. Sorry about that.",
+          "ru": "— Пожалуйста, не паркуйся перед гаражом. — Понял. Извини."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague writes in the chat that the test server will be down tonight. Reply in a short, professional way.",
+          "ru": "Коллега пишет в чате, что тестовый сервер сегодня вечером будет недоступен. Ответь коротко и по-деловому.",
+          "model": "Noted, thanks for the heads-up."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a rule or a request you got recently at work or at home. Repeat it and accept it briefly.",
+        "ru": "Вспомни правило или просьбу, которые ты недавно получил на работе или дома. Повтори их и коротко прими."
+      },
+      "examples": [
+        {
+          "en": "— The meeting moved to three. — Noted.",
+          "ru": "— Встречу перенесли на три. — Принято."
+        },
+        {
+          "en": "Noted. I'll use the new template from now on.",
+          "ru": "Понял. Дальше буду пользоваться новым шаблоном."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.id-love-your-feedback-on",
+      "kind": "pattern",
+      "form": "I'd love your feedback on …",
+      "variants": ["I'd love to get your feedback on …", "I'd love some feedback on …", "I'd appreciate your feedback on …", "I'd love your feedback"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You've finished a draft of the new onboarding screen. Ask a senior colleague to review it.",
+          "ru": "Ты закончил черновик нового экрана онбординга. Попроси старшего коллегу его посмотреть.",
+          "answer": "I've finished the onboarding draft. I'd love your feedback on it."
+        },
+        {
+          "en": "You're learning to bake bread, and you brought a loaf to your neighbor, who is a baker. Ask for her opinion.",
+          "ru": "Ты учишься печь хлеб и принёс буханку соседке, которая работает пекарем. Попроси её оценить.",
+          "answer": "I baked this myself. I'd love your feedback on it. Be honest!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new API design before I start coding.",
+          "answer": "I'd love your feedback on the new API design before I start coding.",
+          "ru": "Хотел бы узнать твоё мнение о новом дизайне API, прежде чем начну писать код."
+        },
+        {
+          "text": "I'd love to get your ___ on my CV. Do you have ten minutes?",
+          "answer": "I'd love to get your feedback on my CV. Do you have ten minutes?",
+          "ru": "Хотел бы, чтобы ты посмотрел моё резюме. У тебя есть десять минут?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want to know how you did. Politely ask them to comment on your answers.",
+          "ru": "В конце собеседования ты хочешь узнать, как ты справился. Вежливо попроси оценить твои ответы.",
+          "model": "Before we finish, I'd love your feedback on my answers. Is there anything I could explain better?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you've made or are working on now. Ask a specific person for their opinion on it.",
+        "ru": "Вспомни то, что ты сделал или делаешь сейчас. Попроси конкретного человека высказать мнение."
+      },
+      "examples": [
+        {
+          "en": "I'd love some feedback on the slides before Friday.",
+          "ru": "Буду рад отзывам на слайды до пятницы."
+        },
+        {
+          "en": "I'd appreciate your feedback on the new menu.",
+          "ru": "Буду благодарен за отзыв о новом меню."
+        }
+      ]
+    },
+    {
+      "id": "receiving-feedback-and-criticism.i-appreciate-your-honesty",
+      "kind": "formula",
+      "form": "I appreciate your honesty",
+      "variants": ["I appreciate the honesty", "I appreciate you being honest", "Thanks for being honest", "Thank you for being honest"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A colleague nervously tells you that your last presentation was boring. It's hard to hear, but you're grateful. Respond.",
+          "ru": "Коллега немного нервно говорит, что твоя последняя презентация была скучной. Слышать это неприятно, но ты благодарен. Ответь.",
+          "answer": "Ouch. But I appreciate your honesty. What would make it more interesting?"
+        },
+        {
+          "en": "Your friend says your new business idea probably won't work and explains why. Thank her for being direct.",
+          "ru": "Подруга говорит, что твоя бизнес-идея, скорее всего, не сработает, и объясняет почему. Поблагодари её за прямоту.",
+          "answer": "That's tough to hear, but thanks for being honest."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That's hard to hear, but ___.",
+          "answer": "That's hard to hear, but I appreciate your honesty.",
+          "ru": "Слышать это нелегко, но я ценю твою честность."
+        },
+        {
+          "text": "I appreciate you being ___. Most people just say it's fine.",
+          "answer": "I appreciate you being honest. Most people just say it's fine.",
+          "ru": "Спасибо за честность. Большинство просто говорит, что всё нормально."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a failed interview, the hiring manager says your system design answer was weak. Thank him and ask for advice.",
+          "ru": "После неудачного собеседования нанимающий менеджер говорит, что твой ответ по проектированию системы был слабым. Поблагодари его и спроси совета.",
+          "model": "I appreciate your honesty. What would you recommend I study to get better at system design?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a person who always tells you the truth, even when it's unpleasant. Thank them for it.",
+        "ru": "Вспомни человека, который всегда говорит тебе правду, даже неприятную. Поблагодари его за это."
+      },
+      "examples": [
+        {
+          "en": "Thanks for being honest. I'd rather hear it now than after the release.",
+          "ru": "Спасибо за честность. Лучше услышать это сейчас, чем после релиза."
+        },
+        {
+          "en": "I appreciate the honesty, but next time maybe say it in private.",
+          "ru": "Ценю честность, но в следующий раз, может, лучше наедине."
+        }
+      ]
+    }
+  ]
+}

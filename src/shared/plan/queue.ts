@@ -3,6 +3,7 @@ import type { ItemIndexEntry, Manifest, StageId } from '../content/types.ts';
 import { effectiveMode, type MemoryState } from '../srs/apply-event.ts';
 import { retrievability, retentionFor, type Schedulers } from '../srs/scheduler.ts';
 import { addDays, dayKey, dayStart } from './day.ts';
+import { entryCheckItems } from './entry-check.ts';
 
 export interface PlannedTask {
   subjectId: string;
@@ -31,7 +32,7 @@ export interface DayPlan {
 }
 
 /** Секунды на задание для нарезки порций (research.md R9), пока нет своей статистики ученика. */
-export const TASK_SECONDS: Record<TaskKind, number> = { warmup: 15, review: 25, known_check: 25, new: 90 };
+export const TASK_SECONDS: Record<TaskKind, number> = { warmup: 15, review: 25, known_check: 25, entry_check: 20, new: 90 };
 export const PORTION_SECONDS = 6 * 60;
 
 export function endOfToday(now: Date, tzOffset: number): Date {
@@ -89,7 +90,20 @@ export function planDay(input: PlanInput): DayPlan {
     .slice(0, Math.max(0, input.newAllowance))
     .map((item): PlannedTask => ({ subjectId: item.id, topicId: item.topic, kind: 'new' }));
 
-  return { tasks: [...(warmup.length >= 3 ? warmup : []), ...reviews, ...news], dueCount: reviews.length, newCount: news.length };
+  // Перед первой новой порцией ещё не начатой темы — проверка из 5 заданий (FR-019).
+  const withChecks: PlannedTask[] = [];
+  const checked = new Set<string>();
+  for (const task of news) {
+    if (!checked.has(task.topicId)) {
+      checked.add(task.topicId);
+      const topic = input.manifest.topics.find((t) => t.id === task.topicId);
+      const ids = topic ? entryCheckItems(topic, index, input.states) : null;
+      for (const id of ids ?? []) withChecks.push({ subjectId: id, topicId: task.topicId, kind: 'entry_check' });
+    }
+    withChecks.push(task);
+  }
+
+  return { tasks: [...(warmup.length >= 3 ? warmup : []), ...reviews, ...withChecks], dueCount: reviews.length, newCount: news.length };
 }
 
 /** Индекс в очереди, куда вернуть выражение после «Не вспомнил» или шага обучения (FR-016). */

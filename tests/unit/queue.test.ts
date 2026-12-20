@@ -9,7 +9,7 @@ import type { AnswerEvent } from '../../src/shared/events.ts';
 import { applyEvent, type MemoryState } from '../../src/shared/srs/apply-event.ts';
 import { getSchedulers, type Schedulers } from '../../src/shared/srs/scheduler.ts';
 import { nextSession } from '../../src/shared/plan/home.ts';
-import { dueToday, planDay } from '../../src/shared/plan/queue.ts';
+import { dueToday, planDay, type DayPlan } from '../../src/shared/plan/queue.ts';
 import { answer, createSession, currentTask, hardItems, isFinished, portionFinished } from '../../src/shared/plan/session.ts';
 
 const TZ = -180;
@@ -44,9 +44,14 @@ function stateAfter(subjectId: string, steps: Array<[AnswerEvent['kind'], number
 }
 
 describe('план дня', () => {
-  it('новый ученик: только новые выражения первой темы, по порядку', () => {
+  it('новый ученик: проверка темы из 5 заданий (сначала ядро), затем новые выражения по порядку', () => {
     const plan = planDay({ now: NOW, tzOffset: TZ, manifest, states: new Map(), schedulers, currentStage: 1, newAllowance: 3 });
     expect(plan.tasks.map((t) => [t.kind, t.subjectId])).toEqual([
+      ['entry_check', 'greetings.hi-there'],
+      ['entry_check', 'greetings.how-is-it-going'],
+      ['entry_check', 'greetings.nice-to-meet-you'],
+      ['entry_check', 'greetings.i-agree'],
+      ['entry_check', 'greetings.see-you-later'],
       ['new', 'greetings.hi-there'],
       ['new', 'greetings.how-is-it-going'],
       ['new', 'greetings.nice-to-meet-you'],
@@ -86,10 +91,14 @@ describe('план дня', () => {
   });
 });
 
+const newOnly = (n: number): DayPlan => {
+  const tasks = manifest.items.slice(0, n).map((i) => ({ subjectId: i.id, topicId: i.topic, kind: 'new' as const }));
+  return { tasks, dueCount: 0, newCount: tasks.length };
+};
+
 describe('занятие', () => {
   it('«Не вспомнил» возвращает выражение в этом же занятии', () => {
-    const plan = planDay({ now: NOW, tzOffset: TZ, manifest, states: new Map(), schedulers, currentStage: 1, newAllowance: 5 });
-    let session = createSession('s', '2026-12-21', plan);
+    let session = createSession('s', '2026-12-21', newOnly(5));
     const failed = stateAfter('greetings.hi-there', [['review', 0, 1]]);
     session = answer(session, 1, failed, NOW);
     const repeats = session.queue.slice(session.index).filter((t) => t.subjectId === 'greetings.hi-there');
@@ -97,8 +106,7 @@ describe('занятие', () => {
   });
 
   it('после 6 минут порция заканчивается, ответы запоминаются, трудные выражения видны в итоге', () => {
-    const plan = planDay({ now: NOW, tzOffset: TZ, manifest, states: new Map(), schedulers, currentStage: 1, newAllowance: 5 });
-    let session = createSession('s', '2026-12-21', plan);
+    let session = createSession('s', '2026-12-21', newOnly(5));
     const ratings = [3, 2, 3, 3] as const;
     for (const rating of ratings) session = answer(session, rating, null, NOW);
     expect(portionFinished(session)).toBe(true);

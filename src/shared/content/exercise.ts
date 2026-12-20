@@ -2,7 +2,7 @@ import type { Exercise } from '../events.ts';
 import type { MemoryState } from '../srs/apply-event.ts';
 import type { Bilingual, Item } from './types.ts';
 
-export type TaskKind = 'warmup' | 'new' | 'review' | 'known_check';
+export type TaskKind = 'warmup' | 'new' | 'review' | 'known_check' | 'entry_check';
 
 export interface ExerciseView {
   subjectId: string;
@@ -72,6 +72,7 @@ export function forms(item: Item): string[] {
  */
 export function chooseExercise(item: Item, state: MemoryState | null, kind: TaskKind): ExerciseView {
   const cursor = state?.variantCursor ?? 0;
+  if (kind === 'entry_check') return cue(item, cursor) ?? situation(item, cursor) ?? shadow(item, cursor);
   if (kind === 'warmup' || kind === 'new' || !state || (state.reps === 0 && state.mode !== 'known_pending')) return shadow(item, cursor);
   if (kind === 'known_check') return cue(item, cursor) ?? situation(item, cursor) ?? shadow(item, cursor);
 

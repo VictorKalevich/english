@@ -145,12 +145,12 @@ quickstart.md
 **Independent Test**: проверка на «Легко» убирает тему; «Я это знаю» убирает выражение на 4 недели; «Другая ошибка»
 не меняет срок текущего выражения
 
-- [ ] T053 [P] [US3] Написать `tests/unit/entry-check.test.ts` и `tests/unit/other-error.test.ts`: 5 заданий перед темой; все «Легко» → `topic_known`; иначе выражения с «Легко» → `known`; выбор упражнения на answer_event.error_kind (research.md R8); `other` не добавляет упражнений
-- [ ] T054 [P] [US3] Дописать `tests/worker/events.test.ts` сценариями `topic_known`, `known`, `known_check`, `other_error` (memory_state текущего выражения не меняется — SC-007), `relearn`, `postpone`
-- [ ] T055 [US3] Реализовать проверку темы `src/shared/plan/entry-check.ts` и встроить её в `src/shared/plan/queue.ts` перед первой новой порцией темы (FR-019)
-- [ ] T056 [US3] Реализовать `src/shared/plan/other-error.ts` (выбор невведённого или самого давнего выражения `Item.kind = mistake` с нужным `Item.errorKind`) и постановку его в очередь текущего занятия
-- [ ] T057 [US3] Добавить в `src/shared/plan/queue.ts` контрольные проверки `known_pending` по сроку (`known_check`) и предложение после 6 оценок 1 по memory_state.lapses (FR-021)
-- [ ] T058 [US3] Добавить в `src/client/screens/Session.tsx` кнопки «Я это знаю» и «Другая ошибка» (лист `ds-sheet` + `ds-list` с видами ошибок), экран проверки темы со строкой `Topic.benefit` и диалог «выучить заново / отложить» для трудных выражений
+- [X] T053 [P] [US3] Написать `tests/unit/entry-check.test.ts` и `tests/unit/other-error.test.ts`: 5 заданий перед темой; все «Легко» → `topic_known`; иначе выражения с «Легко» → `known`; выбор упражнения на answer_event.error_kind (research.md R8); `other` не добавляет упражнений
+- [X] T054 [P] [US3] Дописать `tests/worker/events.test.ts` сценариями `topic_known`, `known`, `known_check`, `other_error` (memory_state текущего выражения не меняется — SC-007), `relearn`, `postpone`
+- [X] T055 [US3] Реализовать проверку темы `src/shared/plan/entry-check.ts` и встроить её в `src/shared/plan/queue.ts` перед первой новой порцией темы (FR-019)
+- [X] T056 [US3] Реализовать `src/shared/plan/other-error.ts` (выбор невведённого или самого давнего выражения `Item.kind = mistake` с нужным `Item.errorKind`) и постановку его в очередь текущего занятия
+- [X] T057 [US3] Добавить в `src/shared/plan/queue.ts` контрольные проверки `known_pending` по сроку (`known_check`) и предложение после 6 оценок 1 по memory_state.lapses (FR-021)
+- [X] T058 [US3] Добавить в `src/client/screens/Session.tsx` кнопки «Я это знаю» и «Другая ошибка» (лист `ds-sheet` + `ds-list` с видами ошибок), экран проверки темы со строкой `Topic.benefit` и диалог «выучить заново / отложить» для трудных выражений
 
 **Checkpoint**: история 3 проверяется отдельно
 

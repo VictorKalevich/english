@@ -106,4 +106,42 @@ describe('POST /api/events', () => {
     ]);
     expect(body.days[0]).toMatchObject({ portions: 2, news: 1, reviews: 1, minimal: true });
   });
+
+  it('«Я это знаю» и проверка темы — known_pending на 4 недели; контрольная проверка возвращает в повторения', async () => {
+    const { cookie } = await login('events7@example.test');
+    const known = await send(cookie, [event({ kind: 'known', rating: null, exercise: null })]);
+    expect(known.body.states[0]).toMatchObject({ subjectId: ITEM, mode: 'known_pending', card: null, scheduledDays: 28 });
+    const topic = await send(cookie, [event({ subjectId: OTHER, kind: 'topic_known', rating: null, exercise: null })]);
+    expect(topic.body.states[0]).toMatchObject({ subjectId: OTHER, mode: 'known_pending' });
+    const check = await send(cookie, [event({ kind: 'known_check', rating: 3, answeredAt: new Date().toISOString() })]);
+    expect(check.body.states[0]).toMatchObject({ subjectId: ITEM, mode: 'review' });
+  });
+
+  it('«Другая ошибка» не меняет состояние текущего выражения (SC-007)', async () => {
+    const { cookie, userId } = await login('events8@example.test');
+    await send(cookie, [event()]);
+    const before = await env.DB.prepare('SELECT * FROM memory_state WHERE user_id = ?').bind(userId).first();
+    const res = await send(cookie, [event({ kind: 'other_error', rating: null, errorKind: 'article', answeredAt: new Date().toISOString() })]);
+    expect(res.body.accepted).toHaveLength(1);
+    expect(res.body.states).toEqual([]);
+    const after = await env.DB.prepare('SELECT * FROM memory_state WHERE user_id = ?').bind(userId).first();
+    expect(after).toEqual(before);
+  });
+
+  it('«Другая ошибка» без вида ошибки отклоняется', async () => {
+    const { cookie } = await login('events9@example.test');
+    const e = event({ kind: 'other_error', rating: null, errorKind: null });
+    expect((await send(cookie, [e])).body.rejected).toEqual([{ id: e.id, reason: 'invalid' }]);
+  });
+
+  it('«Выучить заново» сбрасывает карточку, «Отложить» — на 30 дней', async () => {
+    const { cookie } = await login('events10@example.test');
+    const base = Date.now() - 86_400_000;
+    await send(cookie, [event({ answeredAt: new Date(base).toISOString() }), event({ answeredAt: new Date(base + 60_000).toISOString(), rating: 1 })]);
+    const relearn = await send(cookie, [event({ kind: 'relearn', rating: null, exercise: null, answeredAt: new Date(base + 120_000).toISOString() })]);
+    expect(relearn.body.states[0]).toMatchObject({ mode: 'learning', rung: 1, card: null, lapses: 0 });
+    const postpone = await send(cookie, [event({ kind: 'postpone', rating: null, exercise: null, answeredAt: new Date(base + 180_000).toISOString() })]);
+    expect(postpone.body.states[0].mode).toBe('suspended');
+    expect(Date.parse(postpone.body.states[0].due) - (base + 180_000)).toBe(30 * 86_400_000);
+  });
 });

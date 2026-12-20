@@ -18,7 +18,7 @@ export function AudioButton({ text, label = 'Послушать' }: { text: stri
   );
 }
 
-function RuToggle({ id, text }: { id: string; text: string }) {
+export function RuToggle({ id, text }: { id: string; text: string }) {
   const [open, setOpen] = useState(false);
   return (
     <>
@@ -39,6 +39,8 @@ export interface ExerciseCardProps {
   view: ExerciseView;
   revealed: boolean;
   warmup?: boolean;
+  /** Подпись вместо названия упражнения, например для проверки темы. */
+  label?: string;
   onReveal: () => void;
   onRate: (rating: Rating) => void;
   onSkip?: () => void;
@@ -46,13 +48,13 @@ export interface ExerciseCardProps {
 }
 
 /** Карточка упражнения по витрине дизайн-системы: подсказка → «Показать ответ» → эталон и оценка. */
-export function ExerciseCard({ item, view, revealed, warmup, onReveal, onRate, onSkip, extra }: ExerciseCardProps) {
+export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, onRate, onSkip, extra }: ExerciseCardProps) {
   const why = WHY_LABEL[item.why];
   const isShadow = view.exercise === 'shadow';
   return (
     <article class="ds-card ds-exercise">
       <div class="ds-exercise__meta">
-        <span class="ds-eyebrow">{warmup ? 'Разминка' : EXERCISE_LABEL[view.exercise]}</span>
+        <span class="ds-eyebrow">{label ?? (warmup ? 'Разминка' : EXERCISE_LABEL[view.exercise])}</span>
         <span class={why.className}>{why.text}</span>
         <span class="ds-level">{item.cefr}</span>
       </div>

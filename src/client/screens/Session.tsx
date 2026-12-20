@@ -2,9 +2,10 @@ import { useEffect } from 'preact/hooks';
 import { useLocation } from 'preact-iso';
 import { PORTION_SECONDS } from '../../shared/plan/queue.ts';
 import { pendingCount } from '../offline/outbox.ts';
-import { continuePortion, current, finish, phase, rate, reveal, session, skip, start } from '../session/engine.ts';
+import { continuePortion, current, finish, leech, phase, rate, reveal, session, skip, start } from '../session/engine.ts';
 import { useSessionKeys } from '../session/keyboard.ts';
 import { ExerciseCard } from '../ui/Exercise.tsx';
+import { AnswerExtras, LeechSheet, TopicLine } from '../ui/SessionExtras.tsx';
 import { Summary } from './Summary.tsx';
 
 function PortionHeader() {
@@ -39,7 +40,7 @@ export function SessionScreen() {
 
   const c = current.value;
   useSessionKeys({
-    onRate: c?.revealed && c.task.kind !== 'warmup' ? (r) => void rate(r) : undefined,
+    onRate: c?.revealed && c.task.kind !== 'warmup' && !leech.value ? (r) => void rate(r) : undefined,
     onReveal: c && !c.revealed ? (c.task.kind === 'warmup' ? () => void skip() : reveal) : undefined,
   });
 
@@ -87,19 +88,24 @@ export function SessionScreen() {
   }
 
   if (!c) return null;
+  const isCheck = c.task.kind === 'entry_check';
   return (
     <main class="ds-page ds-stack">
       <PortionHeader />
+      {(isCheck || c.task.kind === 'new') && <TopicLine topicId={c.task.topicId} />}
       <ExerciseCard
         key={`${c.task.subjectId}-${c.shownAt}`}
         item={c.item}
         view={c.view}
         revealed={c.revealed}
         warmup={c.task.kind === 'warmup'}
+        label={isCheck ? 'Проверка перед темой' : undefined}
         onReveal={reveal}
         onRate={(r) => void rate(r)}
         onSkip={() => void skip()}
+        extra={isCheck ? undefined : <AnswerExtras />}
       />
+      <LeechSheet />
       <button class="ds-link-btn" type="button" onClick={() => void finish()}>
         Закончить на сегодня
       </button>

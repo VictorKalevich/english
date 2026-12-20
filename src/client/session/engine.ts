@@ -5,13 +5,30 @@ import type { Item } from '../../shared/content/types.ts';
 import type { AnswerEvent, Rating } from '../../shared/events.ts';
 import { dayKey } from '../../shared/plan/day.ts';
 import { planDay } from '../../shared/plan/queue.ts';
-import { answer, createSession, currentTask, isFinished, nextPortion, portionFinished, type Session, type SessionTask } from '../../shared/plan/session.ts';
+import type { ErrorKind } from '../../shared/content/types.ts';
+import { entryOutcome } from '../../shared/plan/entry-check.ts';
+import { pickMistakeItem } from '../../shared/plan/other-error.ts';
+import {
+  answer,
+  createSession,
+  currentTask,
+  finishedEntryCheck,
+  insertTask,
+  isFinished,
+  nextPortion,
+  portionFinished,
+  removePending,
+  type Session,
+  type SessionTask,
+} from '../../shared/plan/session.ts';
+import type { MemoryState } from '../../shared/srs/apply-event.ts';
 import { getSchedulers } from '../../shared/srs/scheduler.ts';
 import { loadItems } from '../content/loader.ts';
 import { deviceKind, tzOffset } from '../device.ts';
 import { enqueue } from '../offline/outbox.ts';
 import { flush } from '../offline/sync.ts';
 import { speak, stopSpeaking } from '../speech/speak.ts';
+import { showToast } from '../ui/Toast.tsx';
 import { applyLocal, days, ensureData, learner, manifest, memory } from '../store/data.ts';
 
 /** Новых выражений в день, пока идёт калибровка (research.md R9). */
@@ -32,6 +49,10 @@ export interface CurrentTask {
 export const phase = signal<Phase>('idle');
 export const session = signal<Session | null>(null);
 export const current = signal<CurrentTask | null>(null);
+/** Выражение, которое 6 раз не вспомнилось: предложить «выучить заново» или «отложить» (FR-021). */
+export const leech = signal<string | null>(null);
+/** Провалов подряд, после которых выражение считается трудным. */
+export const LEECH_LAPSES = 6;
 
 const store = createStore('english-coach-session', 'session');
 const KEY = 'current';
@@ -116,30 +137,105 @@ async function advance(next: Session): Promise<void> {
   show();
 }
 
+function event(subjectId: string, s: Session, fields: Pick<AnswerEvent, 'kind'> & Partial<AnswerEvent>): AnswerEvent {
+  return {
+    id: crypto.randomUUID(),
+    subjectId,
+    exercise: null,
+    rating: null,
+    errorKind: null,
+    answeredAt: new Date().toISOString(),
+    dayKey: s.dayKey,
+    activeMs: 0,
+    sessionId: s.id,
+    portionNo: s.portionNo,
+    device: deviceKind(),
+    ...fields,
+  };
+}
+
+async function record(e: AnswerEvent): Promise<MemoryState | null> {
+  await enqueue(e);
+  const state = await applyLocal(e);
+  void flush();
+  return state;
+}
+
+/** Итог проверки темы: всё «Легко» — тема засчитана, иначе засчитываются отдельные выражения (FR-019). */
+async function applyEntryCheck(s: Session, topicId: string): Promise<Session> {
+  const answers = finishedEntryCheck(s, topicId);
+  if (!answers) return s;
+  const outcome = entryOutcome(answers);
+  const m = manifest.value!;
+  const groups = new Map(m.items.map((item) => [item.id, item.group]));
+  const topic = m.topics.find((t) => t.id === topicId);
+  const ids = outcome.topicKnown
+    ? (topic?.items ?? []).filter((id) => !memory.value.has(id) && groups.get(id) !== 'recognition')
+    : outcome.known.filter((id) => !memory.value.has(id));
+  for (const id of ids) await record(event(id, s, { kind: outcome.topicKnown ? 'topic_known' : 'known' }));
+  if (outcome.topicKnown) showToast('Тема засчитана: её выражения вернутся для проверки через 4 недели');
+  else if (ids.length) showToast(`Засчитано без изучения: ${ids.length}`);
+  const known = new Set(ids);
+  return removePending(s, (task) => task.kind === 'new' && known.has(task.subjectId));
+}
+
 /** Оценка ответа: событие в журнал, память — сразу на устройстве, отправка — в фоне. */
 export async function rate(rating: Rating): Promise<void> {
   const c = current.value;
   const s = session.value;
   if (!c || !s || !c.revealed) return;
   const now = new Date();
-  const event: AnswerEvent = {
-    id: crypto.randomUUID(),
-    subjectId: c.task.subjectId,
-    kind: c.task.kind === 'known_check' ? 'known_check' : 'review',
-    exercise: c.view.exercise,
-    rating,
-    errorKind: null,
-    answeredAt: now.toISOString(),
-    dayKey: s.dayKey,
-    activeMs: Math.min(MAX_ACTIVE_MS, Date.now() - c.shownAt),
-    sessionId: s.id,
-    portionNo: s.portionNo,
-    device: deviceKind(),
-  };
-  await enqueue(event);
-  const state = await applyLocal(event);
-  void flush();
-  await advance(answer(s, rating, state, now));
+  const kind = c.task.kind === 'known_check' ? 'known_check' : c.task.kind === 'entry_check' ? 'entry_check' : 'review';
+  const state = await record(event(c.task.subjectId, s, { kind, exercise: c.view.exercise, rating, answeredAt: now.toISOString(), activeMs: Math.min(MAX_ACTIVE_MS, Date.now() - c.shownAt) }));
+  let next = answer(s, rating, state, now);
+  if (c.task.kind === 'entry_check') next = await applyEntryCheck(next, c.task.topicId);
+  if (rating === 1 && c.task.kind !== 'entry_check' && state && state.lapses >= LEECH_LAPSES) leech.value = c.task.subjectId;
+  await advance(next);
+}
+
+/** «Я это знаю»: выражение уходит на 4 недели с одной контрольной проверкой (FR-020). */
+export async function markKnown(): Promise<void> {
+  const c = current.value;
+  const s = session.value;
+  if (!c || !s) return;
+  await record(event(c.task.subjectId, s, { kind: 'known' }));
+  showToast('Выражение вернётся для проверки через 4 недели');
+  await advance(removePending(answer(s, null, null, new Date()), (task) => task.subjectId === c.task.subjectId));
+}
+
+/** «Другая ошибка»: текущее выражение не трогаем, на вид ошибки — отдельное упражнение (FR-011). */
+export async function reportOtherError(errorKind: ErrorKind): Promise<void> {
+  const c = current.value;
+  const s = session.value;
+  if (!c || !s) return;
+  await record(event(c.task.subjectId, s, { kind: 'other_error', errorKind, exercise: c.view.exercise }));
+  const m = manifest.value!;
+  const queued = new Set(s.queue.slice(s.index).map((task) => task.subjectId));
+  const pick = pickMistakeItem(m.items, memory.value, errorKind, queued);
+  if (!pick) {
+    showToast('Ошибка отмечена');
+    return;
+  }
+  for (const [id, item] of await loadItems(m, [pick.topic])) items.set(id, item);
+  session.value = insertTask(s, { subjectId: pick.id, topicId: pick.topic, kind: memory.value.has(pick.id) ? 'review' : 'new' });
+  await persist();
+  showToast('Добавлено упражнение на эту ошибку');
+}
+
+/** Трудное выражение: выучить заново с другим примером или отложить на 30 дней (FR-021). */
+export async function resolveLeech(choice: 'relearn' | 'postpone' | 'keep'): Promise<void> {
+  const subjectId = leech.value;
+  const s = session.value;
+  leech.value = null;
+  if (!subjectId || !s || choice === 'keep') return;
+  await record(event(subjectId, s, { kind: choice }));
+  const next = removePending(s, (task) => task.subjectId === subjectId);
+  if (choice === 'relearn') {
+    const topicId = s.queue.find((task) => task.subjectId === subjectId)?.topicId ?? '';
+    session.value = insertTask(next, { subjectId, topicId, kind: 'new' }, 1);
+  } else session.value = next;
+  await persist();
+  showToast(choice === 'relearn' ? 'Начнём заново, с другим примером' : 'Выражение отложено на 30 дней');
 }
 
 /** Разминка без оценки: повторил за диктором — дальше. */

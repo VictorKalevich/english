@@ -15,6 +15,7 @@ export interface SessionTask extends PlannedTask {
 
 export interface AnsweredTask {
   subjectId: string;
+  topicId: string;
   kind: PlannedTask['kind'];
   rating: Rating | null;
   portionNo: number;
@@ -65,19 +66,43 @@ export function answer(session: Session, rating: Rating | null, state: MemorySta
     const at = Math.min(queue.length, session.index + 1 + gap);
     queue.splice(at, 0, { subjectId: task.subjectId, topicId: task.topicId, kind: 'review', attempt: task.attempt + 1 });
   };
-  if (rating === 1) repeat(AGAIN_GAP);
-  else if (rating !== null && state && state.mode === 'learning' && Date.parse(state.due) - now.getTime() <= LEARNING_WINDOW_MS) repeat(LEARNING_GAP);
+  // Проверка темы не планирует повторов: её ответы решают, учить ли тему.
+  if (task.kind !== 'entry_check') {
+    if (rating === 1) repeat(AGAIN_GAP);
+    else if (rating !== null && state && state.mode === 'learning' && Date.parse(state.due) - now.getTime() <= LEARNING_WINDOW_MS) repeat(LEARNING_GAP);
+  }
 
   return {
     ...session,
     queue,
     index: session.index + 1,
     portionSeconds: session.portionSeconds + TASK_SECONDS[task.kind],
-    answered: [...session.answered, { subjectId: task.subjectId, kind: task.kind, rating, portionNo: session.portionNo }],
+    answered: [...session.answered, { subjectId: task.subjectId, topicId: task.topicId, kind: task.kind, rating, portionNo: session.portionNo }],
   };
 }
 
 /** Выражения, которые в этом занятии давались трудно: хотя бы одна оценка 1 или 2. */
 export function hardItems(session: Session): string[] {
   return [...new Set(session.answered.filter((a) => a.rating !== null && a.rating <= 2).map((a) => a.subjectId))];
+}
+
+/** Убирает из оставшейся очереди задания, подходящие под условие: тема засчитана, «Я это знаю», «Отложить». */
+export function removePending(session: Session, predicate: (task: SessionTask) => boolean): Session {
+  const done = session.queue.slice(0, session.index);
+  const rest = session.queue.slice(session.index).filter((task) => !predicate(task));
+  return { ...session, queue: [...done, ...rest] };
+}
+
+/** Ставит задание в очередь через `gap` заданий от текущего (упражнение на «Другую ошибку»). */
+export function insertTask(session: Session, task: PlannedTask, gap = 2): Session {
+  const queue = [...session.queue];
+  queue.splice(Math.min(queue.length, session.index + gap), 0, { ...task, attempt: 0 });
+  return { ...session, queue };
+}
+
+/** Ответы проверки темы, если проверка этой темы закончилась на текущем задании. */
+export function finishedEntryCheck(session: Session, topicId: string): Array<{ subjectId: string; rating: Rating | null }> | null {
+  const pending = session.queue.slice(session.index).some((task) => task.kind === 'entry_check' && task.topicId === topicId);
+  if (pending) return null;
+  return session.answered.filter((a) => a.kind === 'entry_check' && a.topicId === topicId).map(({ subjectId, rating }) => ({ subjectId, rating }));
 }

@@ -5,6 +5,7 @@ import { Home } from './screens/Home.tsx';
 import { Login } from './screens/Login.tsx';
 import { SessionScreen } from './screens/Session.tsx';
 import { loadMe, me } from './store/session.ts';
+import { Toast } from './ui/Toast.tsx';
 
 function Splash() {
   return (
@@ -44,6 +45,7 @@ export function App() {
         <Route path="/" component={Home} />
         <Route default component={Home} />
       </Router>
+      <Toast />
     </LocationProvider>
   );
 }

@@ -268,12 +268,12 @@ quickstart.md
 **Purpose**: безопасность, производительность, документация, выкат и ручная проверка
 
 - [X] T101 [P] Добавить заголовки безопасности в `src/worker/index.ts` (CSP только `self` + Google для входа, `X-Content-Type-Options`, `Referrer-Policy`) и тест `tests/worker/headers.test.ts`
-- [ ] T102 [P] Проверить размер клиента (`npm run build`): начальная загрузка без контента тем ≤ 150 КБ gzip; записать в `CHANGELOG.md`
-- [ ] T103 [P] Проверить контраст и зоны нажатия всех новых элементов дизайн-системы в обеих темах (SC-014) скриншотами витрины `design-system/preview.html` на ширине 390 и 1280
-- [ ] T104 Обновить `README.md` (что это, локальный запуск, тесты, выкат, как пользоваться) и `CLAUDE.md` (команды проекта, структура `src/`)
+- [X] T102 [P] Проверить размер клиента (`npm run build`): начальная загрузка без контента тем ≤ 150 КБ gzip; записать в `CHANGELOG.md`
+- [X] T103 [P] Проверить контраст и зоны нажатия всех новых элементов дизайн-системы в обеих темах (SC-014) скриншотами витрины `design-system/preview.html` на ширине 390 и 1280
+- [X] T104 Обновить `README.md` (что это, локальный запуск, тесты, выкат, как пользоваться) и `CLAUDE.md` (команды проекта, структура `src/`)
 - [ ] T105 Прогнать `npm test` и `npm run test:e2e`, всё зелёное; закрыть `CHANGELOG.md` версией `0.1.0`
-- [ ] T106 Подготовить владельцу инструкцию по OAuth-клиенту Google и секретам (по quickstart.md); секреты вводит владелец командой `npx wrangler secret put`
-- [ ] T107 Создать базу `npx wrangler d1 create english-coach` в аккаунте владельца (выбрать нужный `account_id` по `npx wrangler whoami`), вписать id в `wrangler.jsonc`, применить миграции `--remote`, выкатить `npm run deploy`, проверить `GET /api/health` на workers.dev
+- [X] T106 Подготовить владельцу инструкцию по OAuth-клиенту Google и секретам (по quickstart.md); секреты вводит владелец командой `npx wrangler secret put`
+- [X] T107 Создать базу `npx wrangler d1 create english-coach` в аккаунте владельца (выбрать нужный `account_id` по `npx wrangler whoami`), вписать id в `wrangler.jsonc`, применить миграции `--remote`, выкатить `npm run deploy`, проверить `GET /api/health` на workers.dev
 - [ ] T108 Проверить CPU колбэка Google и `POST /api/events` через `npx wrangler tail` (< 10 мс; research.md R2, R4)
 - [ ] T109 Ручная проверка владельцем по quickstart.md, сценарии 9–11 и 16: iPhone (Safari и экран «Домой» — вход Google, озвучка, безопасные зоны, без сети), Android Chrome, Windows Edge; найденные проблемы — новыми задачами в этот файл
 - [ ] T110 Подключить Workers Builds к репозиторию GitHub (панель Cloudflare: сборка `npm run build`, выкат `npx wrangler deploy`) — по инструкции из T106, выполняет владелец

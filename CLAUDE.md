@@ -11,6 +11,17 @@ Google. Цель владельца — собеседования на англ
 - Процесс — Spec Kit: `/speckit-specify` → (`/speckit-clarify`) → `/speckit-plan` → `/speckit-tasks` →
   `/speckit-implement`. Фича — ветка `NNN-короткое-имя` и папка `specs/NNN-короткое-имя/`.
 - Интерфейс — только из `design-system/`; витрина — `design-system/preview.html`.
+- Выкат и секреты — `docs/setup.md`; адрес — <https://english-coach.cycle-push.workers.dev>.
+
+## Код
+
+- `src/shared/` — чистая логика без DOM и Workers API (повторы, очередь, объём, главный экран); работает в браузере
+  и в Worker'е, покрыта `tests/unit`. Импорты — с расширением `.ts` (Node запускает скрипты контента напрямую).
+- `src/worker/` — Hono + Better Auth + D1; `src/client/` — Preact + signals; `content/` — учебный контент.
+- Проверки: `npm test` (типы, контент, модульные и Worker-тесты), `npm run test:e2e` (Playwright, Chromium и WebKit).
+- Контент пишется по `content/README.md`; проверка — `npm run content:check`.
+- Выкат вручную: `$env:CLOUDFLARE_ACCOUNT_ID` (id аккаунта из `npx wrangler whoami`, в репозиторий не пишется) →
+  `npm run deploy`; новые миграции — `npx wrangler d1 migrations apply english-coach --remote`.
 
 ## Решения владельца
 

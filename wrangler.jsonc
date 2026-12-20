@@ -13,14 +13,13 @@
     {
       "binding": "DB",
       "database_name": "english-coach",
-      // Настоящий id появится при первом выкате (tasks.md, T107): npx wrangler d1 create english-coach
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "5d262065-5226-49c5-b1ef-aa5a094d7f17",
       "migrations_dir": "migrations"
     }
   ],
   "vars": {
     // Адрес выкатки на workers.dev; локально его заменяет .dev.vars
-    "BETTER_AUTH_URL": "https://english-coach.workers.dev"
+    "BETTER_AUTH_URL": "https://english-coach.cycle-push.workers.dev"
   },
   "observability": {
     "enabled": true

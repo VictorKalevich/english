@@ -1,0 +1,1238 @@
+{
+  "id": "real-conditions",
+  "stage": 2,
+  "order": 90,
+  "title": {
+    "en": "Real conditions",
+    "ru": "Реальные условия"
+  },
+  "benefit": {
+    "en": "Set conditions, plan for what can go wrong and agree on terms — at work and in everyday plans.",
+    "ru": "Ставить условия, предусматривать запасной вариант и договариваться — на работе и в обычных планах."
+  },
+  "items": [
+    {
+      "id": "real-conditions.as-long-as",
+      "kind": "pattern",
+      "form": "As long as …",
+      "variants": ["So long as …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "As long as means “only if this is true”: You can borrow my car as long as you're careful. Like after if, use the present for the future: as long as you're back by ten — not as long as you will be back.",
+        "ru": "As long as — «при условии, что; лишь бы»: You can borrow my car as long as you're careful. Как и после if, о будущем говорят в настоящем времени: as long as you're back by ten, а не as long as you will be back."
+      },
+      "cues": [
+        {
+          "en": "Your neighbor asks to borrow your bike for the weekend. You agree, but they must bring it back by Sunday night.",
+          "ru": "Сосед просит велосипед на выходные. Ты не против, но вернуть его нужно к вечеру воскресенья.",
+          "answer": "Sure, you can take it, as long as you bring it back by Sunday night."
+        },
+        {
+          "en": "A teammate wants to merge a quick fix without a full review. You're okay with it, but all the tests must pass.",
+          "ru": "Коллега хочет смержить быстрый фикс без полноценного ревью. Ты не против, но все тесты должны пройти.",
+          "answer": "Fine by me, as long as all the tests pass."
+        },
+        {
+          "en": "A friend asks where to eat tonight. You don't care where, but you don't want to wait in a long line.",
+          "ru": "Друг спрашивает, где поужинать. Тебе всё равно где, только не хочется стоять в длинной очереди.",
+          "answer": "I don't mind where we go, as long as we don't have to wait in line."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You can work from home on Fridays, ___ you're online for the stand-up.",
+          "answer": "You can work from home on Fridays, as long as you're online for the stand-up.",
+          "ru": "По пятницам можно работать из дома, если ты на связи во время дейли."
+        },
+        {
+          "text": "I'll eat anything, ___ it's not too spicy.",
+          "answer": "I'll eat anything, as long as it's not too spicy.",
+          "ru": "Я ем что угодно, лишь бы не слишком острое."
+        },
+        {
+          "text": "___ the API stays the same, the old app version will keep working.",
+          "answer": "As long as the API stays the same, the old app version will keep working.",
+          "ru": "Пока API не меняется, старая версия приложения будет работать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you're okay with being on call one week a month. You are, if the extra hours are paid. Answer.",
+          "ru": "На собеседовании спрашивают, готовы ли вы дежурить неделю в месяц. Ты готов, если переработки оплачиваются. Ответь.",
+          "model": "Yes, that's fine with me, as long as the extra hours are paid."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "You can stay, as long as you will be quiet.",
+          "model": "You can stay, as long as you're quiet."
+        }
+      ],
+      "own": {
+        "en": "Name one thing you're happy to do for a friend — and your condition.",
+        "ru": "Назови, что ты готов сделать для друга, — и своё условие."
+      },
+      "examples": [
+        {
+          "en": "I don't care how old the car is, as long as it starts in winter.",
+          "ru": "Мне неважно, насколько машина старая, лишь бы зимой заводилась."
+        },
+        {
+          "en": "As long as we ship by March, the client is happy.",
+          "ru": "Заказчику главное, чтобы мы выпустились до марта."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.unless",
+      "kind": "linker",
+      "form": "Unless …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Unless means “if not”: Unless it rains, we'll go = If it doesn't rain, we'll go. Don't add another not: Unless you hurry — not Unless you don't hurry. And no will after unless: unless he calls.",
+        "ru": "Unless значит «если не»: Unless it rains, we'll go = If it doesn't rain, we'll go. Второе отрицание не нужно: Unless you hurry, а не Unless you don't hurry. И никакого will после unless: unless he calls."
+      },
+      "cues": [
+        {
+          "en": "A friend invites you hiking on Saturday. You'll come — only really bad weather can stop you.",
+          "ru": "Друг зовёт в поход в субботу. Ты пойдёшь — помешать может только совсем плохая погода.",
+          "answer": "I'll come, unless the weather is really bad."
+        },
+        {
+          "en": "Your manager asks if the release is still on Thursday. It is — the only risk is a serious bug from QA.",
+          "ru": "Менеджер спрашивает, в силе ли релиз в четверг. В силе — риск только один: тестировщики найдут что-то серьёзное.",
+          "answer": "Yes, Thursday — unless QA finds something serious."
+        },
+        {
+          "en": "Tell a new colleague that nobody calls them on weekends — only for a real emergency.",
+          "ru": "Скажи новому коллеге, что по выходным ему никто не звонит, — разве что случится что-то действительно срочное.",
+          "answer": "Don't worry, nobody will call you on weekends unless it's a real emergency."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I usually walk to work, ___ it's pouring rain.",
+          "answer": "I usually walk to work, unless it's pouring rain.",
+          "ru": "Обычно я хожу на работу пешком, если только не льёт как из ведра."
+        },
+        {
+          "text": "___ you have a better idea, let's just order pizza.",
+          "answer": "Unless you have a better idea, let's just order pizza.",
+          "ru": "Если у тебя нет идеи получше, давай просто закажем пиццу."
+        },
+        {
+          "text": "We can't release it ___ the crash rate goes down.",
+          "answer": "We can't release it unless the crash rate goes down.",
+          "ru": "Мы не можем это выпустить, пока не снизится число падений."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks when you could start. In two weeks — only a longer notice period at your current job could change that.",
+          "ru": "Рекрутер спрашивает, когда вы сможете выйти. Через две недели — помешать может только более долгая отработка на текущем месте.",
+          "model": "I can start in two weeks, unless my current company asks me to stay longer."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say the same with unless.",
+            "ru": "Скажи то же самое через unless."
+          },
+          "source": "If you don't hurry, we'll miss the train.",
+          "model": "Unless you hurry, we'll miss the train."
+        },
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Unless you don't call me, I'll wait at the station.",
+          "model": "Unless you call me, I'll wait at the station."
+        }
+      ],
+      "own": {
+        "en": "Say what you usually do on Sunday mornings — and what can change it.",
+        "ru": "Скажи, что ты обычно делаешь в воскресенье утром, — и что может это изменить."
+      },
+      "examples": [
+        {
+          "en": "Unless I'm missing something, this method is never called.",
+          "ru": "Если я ничего не упускаю, этот метод вообще не вызывается."
+        },
+        {
+          "en": "Let's meet at seven, unless you want to eat first.",
+          "ru": "Давай встретимся в семь — если только ты не хочешь сначала поесть."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.in-case",
+      "kind": "linker",
+      "form": "In case …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In case is about being ready for something that may happen: Take an umbrella in case it rains — you take it now, before the rain. With if, the meaning changes: Take an umbrella if it rains — take it when it starts. After in case, use the present, not will.",
+        "ru": "In case — про подготовку к тому, что может случиться: Take an umbrella in case it rains — зонт берут сейчас, заранее. С if смысл другой: Take an umbrella if it rains — бери, когда пойдёт дождь. После in case — настоящее время, без will."
+      },
+      "cues": [
+        {
+          "en": "You're giving a friend your spare key. Explain why: one day you might lose yours.",
+          "ru": "Ты отдаёшь другу запасной ключ. Объясни зачем: когда-нибудь можешь потерять свой.",
+          "answer": "Here's my spare key, in case I lose mine."
+        },
+        {
+          "en": "Before a big release, you back up the database. A colleague asks why. Explain.",
+          "ru": "Перед большим релизом ты делаешь бэкап базы. Коллега спрашивает зачем. Объясни.",
+          "answer": "In case something goes wrong with the migration."
+        },
+        {
+          "en": "You're writing the hotel address on paper. Your friend laughs. Explain: your phone might die.",
+          "ru": "Ты записываешь адрес отеля на бумажку. Друг смеётся. Объясни: телефон может сесть.",
+          "answer": "I'm writing it down in case my phone dies."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll leave you my number ___ you need anything.",
+          "answer": "I'll leave you my number in case you need anything.",
+          "ru": "Оставлю тебе свой номер — вдруг что-то понадобится."
+        },
+        {
+          "text": "Let's keep the old screen behind a flag, ___ users hate the new one.",
+          "answer": "Let's keep the old screen behind a flag, in case users hate the new one.",
+          "ru": "Давай оставим старый экран под флагом — на случай, если новый пользователям не понравится."
+        },
+        {
+          "text": "Bring a jacket ___ it gets cold in the evening.",
+          "answer": "Bring a jacket in case it gets cold in the evening.",
+          "ru": "Возьми куртку — вдруг вечером похолодает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you prepare a risky release. Name one thing you do beforehand and say why.",
+          "ru": "На собеседовании спрашивают, как вы готовите рискованный релиз. Назови одну вещь, которую делаешь заранее, и объясни зачем.",
+          "model": "I always roll it out to a small group of users first, in case there's a problem we missed in testing."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Take some cash in case the card won't work.",
+          "model": "Take some cash in case the card doesn't work."
+        }
+      ],
+      "own": {
+        "en": "Name something you always carry with you and say why.",
+        "ru": "Назови вещь, которую всегда носишь с собой, и объясни зачем."
+      },
+      "examples": [
+        {
+          "en": "I always save a copy offline, in case the cloud is down.",
+          "ru": "Я всегда сохраняю копию офлайн — на случай, если облако ляжет."
+        },
+        {
+          "en": "I bought extra food in case your parents stay for dinner.",
+          "ru": "Купил побольше еды — вдруг твои родители останутся на ужин."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.just-in-case",
+      "kind": "formula",
+      "form": "just in case",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're setting a second alarm before an early flight. Your partner asks why. Explain briefly.",
+          "ru": "Ты ставишь второй будильник перед ранним рейсом. Партнёр спрашивает зачем. Коротко объясни.",
+          "answer": "Just in case. I really can't miss this flight."
+        },
+        {
+          "en": "You're sending the meeting link to a colleague who already has it. Explain why you're sending it again.",
+          "ru": "Ты отправляешь ссылку на встречу коллеге, у которого она уже есть. Объясни, зачем шлёшь ещё раз.",
+          "answer": "I'm sending the link again, just in case."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll take an extra charger, ___.",
+          "answer": "I'll take an extra charger, just in case.",
+          "ru": "Возьму запасную зарядку — так, на всякий случай."
+        },
+        {
+          "text": "I double-checked the config, just ___.",
+          "answer": "I double-checked the config, just in case.",
+          "ru": "Я ещё раз проверил конфиг, на всякий случай."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend is going hiking alone. Give them two pieces of advice and say why they matter.",
+          "ru": "Друг идёт в поход один. Дай ему два совета и скажи, почему это важно.",
+          "model": "Take a power bank and tell someone your route, just in case."
+        },
+        {
+          "en": "Before a demo for the client, you record a short video of the app working. A teammate asks why.",
+          "ru": "Перед демо для заказчика ты записываешь короткое видео работы приложения. Коллега спрашивает зачем.",
+          "model": "Just in case the demo breaks. Then I can show the video."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you do before a long trip to be on the safe side.",
+        "ru": "Скажи, что ты делаешь перед долгой поездкой, чтобы подстраховаться."
+      },
+      "examples": [
+        {
+          "en": "I always keep a printed copy of my ticket, just in case.",
+          "ru": "Я всегда беру распечатку билета — на всякий случай."
+        },
+        {
+          "en": "Just in case, I added a log line here.",
+          "ru": "На всякий случай я добавил здесь лог."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.if-it-works-out",
+      "kind": "pattern",
+      "form": "If it works out, …",
+      "variants": ["If things work out, …", "If it doesn't work out, …", "If all goes well, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You've applied for an apartment near the park. Tell a friend you may move there next month.",
+          "ru": "Ты подал заявку на квартиру у парка. Скажи другу, что, возможно, переедешь туда в следующем месяце.",
+          "answer": "If it works out, I'll move there next month."
+        },
+        {
+          "en": "You're trying a new caching approach. Tell the team you'll use it everywhere if the experiment goes well.",
+          "ru": "Ты пробуешь новый подход к кешированию. Скажи команде, что, если эксперимент удастся, вы примените его везде.",
+          "answer": "If it works out, we'll use it in the whole app."
+        },
+        {
+          "en": "A friend asks about your job interview tomorrow. Say what you'll do if they don't hire you: keep looking.",
+          "ru": "Друг спрашивает про твоё завтрашнее собеседование. Скажи, что будет, если не возьмут: продолжишь искать.",
+          "answer": "If it doesn't work out, I'll just keep looking."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, we'll spend the whole summer by the lake.",
+          "answer": "If it works out, we'll spend the whole summer by the lake.",
+          "ru": "Если всё получится, проведём всё лето на озере."
+        },
+        {
+          "text": "If it doesn't ___, we can always go back to the old version.",
+          "answer": "If it doesn't work out, we can always go back to the old version.",
+          "ru": "Если не выйдет, всегда можно вернуться к старой версии."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask why you're learning Kotlin Multiplatform. Say you're trying it in a side project and what you'll do if it goes well.",
+          "ru": "На собеседовании спрашивают, зачем вы изучаете Kotlin Multiplatform. Скажи, что пробуешь его в своём проекте, и что сделаешь, если всё пойдёт хорошо.",
+          "model": "I'm trying it in a side project. If it works out, I'd like to use it at work too."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a plan that isn't certain yet. Say what you'll do if it goes well and if it doesn't.",
+        "ru": "Расскажи о плане, который пока не точен. Скажи, что сделаешь, если всё получится, и если нет."
+      },
+      "examples": [
+        {
+          "en": "If it works out, we'll open a second office next year.",
+          "ru": "Если всё сложится, в следующем году откроем второй офис."
+        },
+        {
+          "en": "We're trying a four-day week. If it doesn't work out, we'll go back.",
+          "ru": "Пробуем четырёхдневку. Если не приживётся, вернёмся к старому графику."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.if-anything-comes-up",
+      "kind": "pattern",
+      "form": "If anything comes up, …",
+      "variants": ["If something comes up, …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're leaving on vacation. Tell your teammate to text you if there's an urgent problem.",
+          "ru": "Ты уходишь в отпуск. Скажи коллеге, чтобы написал тебе, если возникнет что-то срочное.",
+          "answer": "If anything comes up, just text me."
+        },
+        {
+          "en": "You're going to dinner with a friend, but your evening isn't fully free. Warn them you might need to cancel.",
+          "ru": "Ты идёшь на ужин с другом, но вечер у тебя не совсем свободен. Предупреди, что, возможно, придётся отменить.",
+          "answer": "I'll be there, but if something comes up, I'll let you know."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm working from home today. ___, call me.",
+          "answer": "I'm working from home today. If anything comes up, call me.",
+          "ru": "Сегодня работаю из дома. Если что — звони."
+        },
+        {
+          "text": "If anything ___ during the night, the on-call engineer will handle it.",
+          "answer": "If anything comes up during the night, the on-call engineer will handle it.",
+          "ru": "Если ночью что-то случится, разберётся дежурный инженер."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're babysitting your neighbor's kid. The neighbor is leaving. Tell them you'll call if there's a problem.",
+          "ru": "Ты сидишь с ребёнком соседки. Она уходит. Скажи, что позвонишь, если что-то случится.",
+          "model": "Don't worry, we'll be fine. If anything comes up, I'll call you."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell someone how to reach you this week if they need you.",
+        "ru": "Скажи человеку, как с тобой связаться на этой неделе, если ты понадобишься."
+      },
+      "examples": [
+        {
+          "en": "If anything comes up, I'm on Slack all day.",
+          "ru": "Если что — я весь день в Slack."
+        },
+        {
+          "en": "If something comes up, we can move the call to Friday.",
+          "ru": "Если что-то помешает, перенесём созвон на пятницу."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.provided-that",
+      "kind": "pattern",
+      "form": "Provided that …",
+      "variants": ["Provided …", "Providing that …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Provided (that) is a more formal way to say as long as. You'll hear it in contracts, job offers and careful answers at interviews. Like after if, use the present for the future: provided that the designs are ready.",
+        "ru": "Provided (that) — более официальный вариант as long as. Встречается в договорах, офферах и взвешенных ответах на собеседовании. Как и после if, о будущем — в настоящем времени: provided that the designs are ready."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks if you'd relocate. You would, but the company has to help with the visa.",
+          "ru": "Интервьюер спрашивает, готовы ли вы переехать. Готов, но компания должна помочь с визой.",
+          "answer": "I'd be open to relocating, provided that the company helps with the visa."
+        },
+        {
+          "en": "The landlord says you can have a cat. The condition: you pay for any damage. Repeat the deal to make sure.",
+          "ru": "Хозяин квартиры разрешает завести кошку. Условие: ты оплачиваешь любой ущерб. Повтори договорённость, чтобы убедиться.",
+          "answer": "So I can have a cat, provided that I pay for any damage. Right?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We can deliver by June, ___ the designs are ready in April.",
+          "answer": "We can deliver by June, provided that the designs are ready in April.",
+          "ru": "Мы можем сдать к июню при условии, что макеты будут готовы в апреле."
+        },
+        {
+          "text": "You can return the item within 30 days, ___ it's not damaged.",
+          "answer": "You can return the item within 30 days, provided it's not damaged.",
+          "ru": "Товар можно вернуть в течение 30 дней, если он не повреждён."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A client asks if you can add offline mode in two weeks. It's possible, but only if they move one other feature to later. Answer carefully.",
+          "ru": "Заказчик спрашивает, сможете ли вы добавить офлайн-режим за две недели. Это возможно, но только если другую фичу перенести на потом. Ответь аккуратно.",
+          "model": "It's possible, provided that we move the chat feature to the next release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a deal you'd accept only under one condition. State it in a formal way.",
+        "ru": "Придумай сделку, на которую ты согласишься только при одном условии. Сформулируй его официально."
+      },
+      "examples": [
+        {
+          "en": "Provided that nothing changes, we'll sign the contract on Monday.",
+          "ru": "Если ничего не изменится, подпишем договор в понедельник."
+        },
+        {
+          "en": "I'm happy to mentor juniors, provided I still have time for my own tasks.",
+          "ru": "Я с радостью буду наставлять джунов, если останется время на мои задачи."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.if-you-happen-to",
+      "kind": "pattern",
+      "form": "If you happen to …",
+      "variants": ["If I happen to …", "If … happens to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Happen to adds the idea of chance: If you happen to see Tom = if, by chance, you see Tom. It makes a request sound lighter and more polite.",
+        "ru": "Happen to добавляет оттенок случайности: If you happen to see Tom — «если вдруг увидишь Тома». Так просьба звучит легче и вежливее."
+      },
+      "cues": [
+        {
+          "en": "A colleague is flying to Berlin. Recommend your favorite café by the river — only if they end up nearby.",
+          "ru": "Коллега летит в Берлин. Порекомендуй своё любимое кафе у реки — если он вдруг окажется рядом.",
+          "answer": "If you happen to be near the river, check out the little café on the corner."
+        },
+        {
+          "en": "You lost your blue umbrella somewhere in the office. Ask your teammates to tell you if they see it.",
+          "ru": "Ты где-то в офисе потерял синий зонт. Попроси коллег сказать, если они на него наткнутся.",
+          "answer": "If you happen to see a blue umbrella, it's mine."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ talk to Anna, tell her I said hi.",
+          "answer": "If you happen to talk to Anna, tell her I said hi.",
+          "ru": "Если вдруг будешь говорить с Анной, передай ей привет."
+        },
+        {
+          "text": "If you ___ know a good dentist, let me know.",
+          "answer": "If you happen to know a good dentist, let me know.",
+          "ru": "Если вдруг знаешь хорошего стоматолога, скажи мне."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're leaving the office early. Ask a teammate to text you if the client calls while you're out.",
+          "ru": "Ты уходишь из офиса пораньше. Попроси коллегу написать тебе, если вдруг позвонит заказчик.",
+          "model": "If the client happens to call, could you text me?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend for a small favor they'll only do if the chance comes up.",
+        "ru": "Попроси друга о небольшой услуге, которую он сделает, только если представится случай."
+      },
+      "examples": [
+        {
+          "en": "If you happen to pass a pharmacy, could you get me some aspirin?",
+          "ru": "Если вдруг будешь проходить мимо аптеки, купи мне аспирин, пожалуйста."
+        },
+        {
+          "en": "If I happen to finish early, I'll join you.",
+          "ru": "Если вдруг освобожусь пораньше, присоединюсь."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.if-so",
+      "kind": "linker",
+      "form": "If so, …",
+      "variants": ["If not, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Ask a colleague if they're going to the conference. If they are, you'd like to share a taxi.",
+          "ru": "Спроси коллегу, едет ли он на конференцию. Если да, ты хотел бы поехать вместе на такси.",
+          "answer": "Are you going to the conference? If so, we could share a taxi."
+        },
+        {
+          "en": "You suspect the crash comes from the new library version. Ask a teammate to check the version and roll back when needed.",
+          "ru": "Ты подозреваешь, что падение из-за новой версии библиотеки. Попроси коллегу проверить версию и при необходимости откатить.",
+          "answer": "Can you check if we're on version 3.0? If so, let's roll it back."
+        },
+        {
+          "en": "A friend asks you to help them move on Saturday. You're only free in the morning. Ask about the time.",
+          "ru": "Друг просит помочь с переездом в субботу. Ты свободен только утром. Уточни время.",
+          "answer": "Is it in the morning? If not, I'm afraid I can't help."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Do you need a ride? ___, I'm leaving at five.",
+          "answer": "Do you need a ride? If so, I'm leaving at five.",
+          "ru": "Тебя подвезти? Если да, я выезжаю в пять."
+        },
+        {
+          "text": "Is the build green? ___, don't merge yet.",
+          "answer": "Is the build green? If not, don't merge yet.",
+          "ru": "Сборка зелёная? Если нет, пока не мержи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want to know if there's a take-home task — and if there is, how long it takes. Ask.",
+          "ru": "В конце собеседования ты хочешь узнать, будет ли тестовое задание, — и если будет, сколько оно занимает. Спроси.",
+          "model": "Is there a take-home task? If so, how long does it usually take?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask someone a yes/no question about their weekend and add what you'll do if the answer is yes.",
+        "ru": "Задай кому-нибудь вопрос с ответом «да или нет» про выходные и добавь, что сделаешь, если ответ «да»."
+      },
+      "examples": [
+        {
+          "en": "Are you free tonight? If so, let's grab dinner.",
+          "ru": "Ты вечером свободен? Если да, давай поужинаем."
+        },
+        {
+          "en": "Does it crash on all devices? If not, it's probably a vendor issue.",
+          "ru": "Падает на всех устройствах? Если нет, то, скорее всего, дело в производителе."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.even-if",
+      "kind": "linker",
+      "form": "Even if …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Even if is about a condition that may or may not happen: Even if it rains, we'll go. Even though is about a fact: Even though it's raining, we're going. After even if, use the present, not will.",
+        "ru": "Even if — «даже если»: условие, которое может и не случиться: Even if it rains, we'll go. Even though — «хотя»: о том, что уже факт: Even though it's raining, we're going. После even if — настоящее время, без will."
+      },
+      "cues": [
+        {
+          "en": "Your friend says it might rain on Saturday. You still want to go to the beach — rain or not.",
+          "ru": "Друг говорит, что в субботу может пойти дождь. А ты всё равно хочешь на пляж — с дождём или без.",
+          "answer": "I'm going to the beach even if it rains."
+        },
+        {
+          "en": "A teammate says the old code works fine, so there's no need to touch it. Disagree: it's very hard to maintain.",
+          "ru": "Коллега говорит, что старый код работает и трогать его не надо. Возрази: поддерживать его очень тяжело.",
+          "answer": "Even if it works, it's really hard to maintain."
+        },
+        {
+          "en": "Your boss offers you a bonus to work on Sunday. You say no: it's your kid's birthday.",
+          "ru": "Начальник предлагает премию за работу в воскресенье. Ты отказываешься: у ребёнка день рождения.",
+          "answer": "Sorry, I can't, even if there's a bonus. It's my kid's birthday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we start now, we won't finish today.",
+          "answer": "Even if we start now, we won't finish today.",
+          "ru": "Даже если начнём прямо сейчас, сегодня не закончим."
+        },
+        {
+          "text": "I'll still call you tonight, ___ it's late.",
+          "answer": "I'll still call you tonight, even if it's late.",
+          "ru": "Я всё равно позвоню тебе вечером, даже если будет поздно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Do you write tests when the deadline is tight?” Answer.",
+          "ru": "На собеседовании: «Вы пишете тесты, когда сроки горят?» Ответь.",
+          "model": "Yes, at least for the critical parts, even if the deadline is tight. Fixing bugs later takes much longer."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Even if it will rain, we'll have the picnic.",
+          "model": "Even if it rains, we'll have the picnic."
+        }
+      ],
+      "own": {
+        "en": "Name something you'll do this week even if you're tired.",
+        "ru": "Назови то, что сделаешь на этой неделе, даже если будешь уставшим."
+      },
+      "examples": [
+        {
+          "en": "Even if you don't like the movie, the music is worth it.",
+          "ru": "Даже если фильм не понравится, музыка того стоит."
+        },
+        {
+          "en": "Even if the server is down, the app should still show cached data.",
+          "ru": "Даже если сервер лежит, приложение должно показывать данные из кеша."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.only-if",
+      "kind": "pattern",
+      "form": "only if …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your roommate asks if they can use your car. Allow it, but just for emergencies.",
+          "ru": "Сосед по квартире спрашивает, можно ли брать твою машину. Разреши, но только в экстренных случаях.",
+          "answer": "You can take it, but only if it's an emergency."
+        },
+        {
+          "en": "Explain to a new teammate when to wake up the on-call engineer: just for production outages.",
+          "ru": "Объясни новому коллеге, когда можно будить дежурного инженера: исключительно при падении продакшена.",
+          "answer": "Call the on-call engineer only if production is down."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll come to the party, but ___ you come with me.",
+          "answer": "I'll come to the party, but only if you come with me.",
+          "ru": "Пойду на вечеринку, но только если ты пойдёшь со мной."
+        },
+        {
+          "text": "We'll add the feature ___ users actually ask for it.",
+          "answer": "We'll add the feature only if users actually ask for it.",
+          "ru": "Мы добавим фичу, только если пользователи действительно её попросят."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you'd add a third-party library for date formatting. Say you'd add one only when the built-in tools aren't enough.",
+          "ru": "На собеседовании спрашивают, стали бы вы подключать стороннюю библиотеку для форматирования дат. Скажи, что подключил бы, только если встроенных средств не хватает.",
+          "model": "Only if the built-in tools aren't enough. Every new library adds size and risk."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you do only under one condition.",
+        "ru": "Назови то, что ты делаешь только при одном условии."
+      },
+      "examples": [
+        {
+          "en": "I drink coffee in the afternoon only if I slept badly.",
+          "ru": "Днём я пью кофе, только если плохо спал."
+        },
+        {
+          "en": "We roll back only if the crash rate doubles.",
+          "ru": "Откатываемся, только если число падений вырастет вдвое."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.in-that-case",
+      "kind": "linker",
+      "form": "In that case, …",
+      "variants": ["In which case, …", "If that's the case, …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend says the restaurant is fully booked. Suggest cooking at home instead.",
+          "ru": "Друг говорит, что в ресторане нет мест. Предложи вместо этого приготовить ужин дома.",
+          "answer": "Oh well. In that case, let's cook at home."
+        },
+        {
+          "en": "Your manager says the designer is sick this week. Suggest starting with the backend work.",
+          "ru": "Менеджер говорит, что дизайнер на этой неделе болеет. Предложи начать с бэкенда.",
+          "answer": "In that case, let's start with the backend part."
+        },
+        {
+          "en": "The hotel says check-in is only after three. Ask if you can leave your bags and go for a walk.",
+          "ru": "В отеле говорят, что заселение только после трёх. Спроси, можно ли оставить вещи, чтобы пойти погулять.",
+          "answer": "Okay, in that case, can we leave our bags here and go for a walk?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— It's going to rain all weekend. — ___, let's go to a museum.",
+          "answer": "— It's going to rain all weekend. — In that case, let's go to a museum.",
+          "ru": "— Все выходные будет дождь. — Тогда пойдём в музей."
+        },
+        {
+          "text": "— The client wants it by Friday. — In that ___, we need to cut some features.",
+          "answer": "— The client wants it by Friday. — In that case, we need to cut some features.",
+          "ru": "— Заказчик хочет к пятнице. — Тогда придётся урезать функциональность."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you hear that the team doesn't use Compose yet. React and ask a follow-up question about their plans.",
+          "ru": "На собеседовании ты слышишь, что команда пока не использует Compose. Отреагируй и задай уточняющий вопрос об их планах.",
+          "model": "I see. In that case, are you planning to migrate at some point?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine your weekend plans just got canceled. Say what you'll do instead.",
+        "ru": "Представь, что твои планы на выходные отменились. Скажи, чем займёшься вместо этого."
+      },
+      "examples": [
+        {
+          "en": "— I'm not hungry. — In that case, I'll just order for myself.",
+          "ru": "— Я не голоден. — Тогда закажу только себе."
+        },
+        {
+          "en": "If that's the case, we should tell the client today.",
+          "ru": "Если так, надо сообщить заказчику сегодня."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.assuming",
+      "kind": "pattern",
+      "form": "Assuming …",
+      "variants": ["Let's assume …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your manager asks when the feature can go live. Say: next Tuesday, if the review goes smoothly.",
+          "ru": "Менеджер спрашивает, когда фичу можно выпустить. Скажи: в следующий вторник, если ревью пройдёт гладко.",
+          "answer": "Next Tuesday, assuming the review goes smoothly."
+        },
+        {
+          "en": "A friend asks when you'll arrive. Your train gets in at six — if it's on time.",
+          "ru": "Друг спрашивает, когда ты приедешь. Поезд прибывает в шесть — если не опоздает.",
+          "answer": "Around six, assuming the train is on time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the weather's okay, we'll leave at eight.",
+          "answer": "Assuming the weather's okay, we'll leave at eight.",
+          "ru": "Если с погодой всё будет нормально, выезжаем в восемь."
+        },
+        {
+          "text": "___ the backend is ready on time, we can start testing on Monday.",
+          "answer": "Assuming the backend is ready on time, we can start testing on Monday.",
+          "ru": "Если бэкенд будет готов вовремя, можем начать тестирование в понедельник."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a system design interview, you need to estimate storage. You don't know the number of users, so you take one million. Start your answer.",
+          "ru": "На собеседовании по системному дизайну нужно оценить объём хранилища. Числа пользователей ты не знаешь, поэтому берёшь миллион. Начни ответ.",
+          "model": "Assuming we have about a million users, each with ten photos, that's about ten million photos to store."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say when you'll finish something you're working on, and add one condition.",
+        "ru": "Скажи, когда закончишь то, над чем сейчас работаешь, и добавь одно условие."
+      },
+      "examples": [
+        {
+          "en": "Assuming nothing breaks, the update goes out tonight.",
+          "ru": "Если ничего не сломается, обновление выйдет сегодня вечером."
+        },
+        {
+          "en": "Assuming you're right, what should we do next?",
+          "ru": "Допустим, ты прав. Что нам делать дальше?"
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.whether-or-not",
+      "kind": "pattern",
+      "form": "whether or not …",
+      "variants": ["whether … or not"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend isn't sure about coming to the gym tonight. Say you're going anyway.",
+          "ru": "Друг не уверен, пойдёт ли сегодня в спортзал. Скажи, что ты пойдёшь в любом случае.",
+          "answer": "I'm going whether or not you come."
+        },
+        {
+          "en": "The team is arguing about whether the client will like the new design. Say you're shipping it on Friday anyway.",
+          "ru": "Команда спорит, понравится ли заказчику новый дизайн. Скажи, что вы выпускаете его в пятницу при любом раскладе.",
+          "answer": "We're shipping it on Friday, whether the client likes it or not."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm going to finish this course, ___ I get the certificate.",
+          "answer": "I'm going to finish this course, whether or not I get the certificate.",
+          "ru": "Я закончу этот курс, дадут мне сертификат или нет."
+        },
+        {
+          "text": "Whether you agree ___, we need to decide today.",
+          "answer": "Whether you agree or not, we need to decide today.",
+          "ru": "Согласен ты или нет, решать надо сегодня."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if small changes also go through code review. Say yes: every change, even a tiny one.",
+          "ru": "На собеседовании спрашивают, проходят ли ревью мелкие изменения. Скажи, что да: любое изменение, даже крошечное.",
+          "model": "Yes. Every change gets a review, whether or not it's a one-line fix."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a habit you keep whether or not you feel like it.",
+        "ru": "Назови привычку, которой ты придерживаешься, хочется тебе или нет."
+      },
+      "examples": [
+        {
+          "en": "Whether or not it works, we'll learn something.",
+          "ru": "Сработает или нет — мы в любом случае чему-то научимся."
+        },
+        {
+          "en": "I walk the dog every morning, whether it's raining or not.",
+          "ru": "Я гуляю с собакой каждое утро — дождь или нет."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.if-needed",
+      "kind": "formula",
+      "form": "if needed",
+      "variants": ["if necessary", "if need be"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Tell your manager you can stay late on Thursday, but only when the release really requires it.",
+          "ru": "Скажи менеджеру, что можешь задержаться в четверг, но только если этого действительно потребует релиз.",
+          "answer": "I can stay late on Thursday if needed."
+        },
+        {
+          "en": "A colleague is preparing a demo for the client. Offer to join the call in case they want your help.",
+          "ru": "Коллега готовит демо для заказчика. Предложи подключиться к звонку, если ему понадобится твоя помощь.",
+          "answer": "I can join the call if needed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We can add more servers later, ___.",
+          "answer": "We can add more servers later, if needed.",
+          "ru": "Если понадобится, позже добавим серверы."
+        },
+        {
+          "text": "I'll call the doctor again, if ___.",
+          "answer": "I'll call the doctor again, if necessary.",
+          "ru": "Если будет нужно, позвоню врачу ещё раз."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you can work with the backend too. You mostly do Android, but you can help with simple backend tasks when the team needs it.",
+          "ru": "На собеседовании спрашивают, можете ли вы работать и с бэкендом. В основном ты пишешь под Android, но с простыми задачами на бэкенде помочь можешь.",
+          "model": "I mostly work on Android, but I can help with simple backend tasks if needed."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Offer someone help at work or at home, and say you can do more if they need it.",
+        "ru": "Предложи кому-нибудь помощь на работе или дома и скажи, что можешь сделать больше, если понадобится."
+      },
+      "examples": [
+        {
+          "en": "We'll update the plan if needed.",
+          "ru": "Если понадобится, обновим план."
+        },
+        {
+          "en": "If necessary, we can roll back in five minutes.",
+          "ru": "Если что, откатиться можно за пять минут."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.if-i-get-the-chance",
+      "kind": "pattern",
+      "form": "If I get the chance, …",
+      "variants": ["If I get a chance, …", "If you get a chance, …", "If you get the chance, …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend recommends a new TV series. Say you'll watch it when you have some free time.",
+          "ru": "Друг советует новый сериал. Скажи, что посмотришь, когда будет свободное время.",
+          "answer": "Sounds good. If I get the chance, I'll watch it this weekend."
+        },
+        {
+          "en": "You'd like a colleague to look at your pull request today, but it's not urgent. Ask politely.",
+          "ru": "Ты хотел бы, чтобы коллега сегодня посмотрел твой пулреквест, но это не срочно. Попроси вежливо.",
+          "answer": "If you get a chance, could you look at my PR today?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I'd like to visit Japan next year.",
+          "answer": "If I get the chance, I'd like to visit Japan next year.",
+          "ru": "Если получится, в следующем году хотел бы съездить в Японию."
+        },
+        {
+          "text": "If you get ___, read the doc before the meeting.",
+          "answer": "If you get a chance, read the doc before the meeting.",
+          "ru": "Если будет минутка, прочитай документ до встречи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the interviewer mentions their tech blog. Say you'll read it.",
+          "ru": "В конце собеседования интервьюер упоминает их технический блог. Скажи, что почитаешь.",
+          "model": "Oh, nice. If I get the chance, I'll read it this week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you'll do this month if you get some free time.",
+        "ru": "Назови то, что сделаешь в этом месяце, если появится свободное время."
+      },
+      "examples": [
+        {
+          "en": "If I get the chance, I'll call you tonight.",
+          "ru": "Если получится, позвоню тебе вечером."
+        },
+        {
+          "en": "If you get a chance, try the new build.",
+          "ru": "Будет минутка — попробуй новую сборку."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.worst-case",
+      "kind": "formula",
+      "form": "Worst case, …",
+      "variants": ["Worst-case scenario, …", "In the worst case, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend is worried you'll miss the last bus. Calm them: if you miss it, you'll take a taxi.",
+          "ru": "Друг переживает, что вы опоздаете на последний автобус. Успокой: если не успеете, возьмёте такси.",
+          "answer": "Relax. Worst case, we'll take a taxi."
+        },
+        {
+          "en": "The team is nervous about a big release. Remind them you can always roll back.",
+          "ru": "Команда нервничает перед большим релизом. Напомни, что откатиться можно всегда.",
+          "answer": "Worst case, we roll back. It takes five minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, we'll just reschedule the trip.",
+          "answer": "Worst case, we'll just reschedule the trip.",
+          "ru": "На крайний случай просто перенесём поездку."
+        },
+        {
+          "text": "___, the payment fails and the user tries again.",
+          "answer": "Worst-case scenario, the payment fails and the user tries again.",
+          "ru": "В худшем случае платёж не пройдёт, и пользователь попробует ещё раз."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what happens if your app's server goes down. Explain the worst thing the user will see.",
+          "ru": "На собеседовании спрашивают, что будет, если сервер вашего приложения упадёт. Объясни, с чем максимум столкнётся пользователь.",
+          "model": "Worst case, the user sees cached data from the last sync and a message that they're offline."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you're nervous about. Say what the worst outcome is — and why it's not so bad.",
+        "ru": "Вспомни, из-за чего ты сейчас переживаешь. Скажи, что самое плохое может случиться, — и почему это не так страшно."
+      },
+      "examples": [
+        {
+          "en": "Worst case, I'll fail the test and take it again in May.",
+          "ru": "В худшем случае провалю экзамен и пересдам в мае."
+        },
+        {
+          "en": "Worst-case scenario, we lose a day of work. Not the end of the world.",
+          "ru": "В самом худшем случае потеряем день работы. Не конец света."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.when-in-doubt",
+      "kind": "formula",
+      "form": "When in doubt, …",
+      "variants": ["If in doubt, …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A new colleague asks what to do when they're not sure if a change needs a review. Give a simple rule: ask.",
+          "ru": "Новый коллега спрашивает, что делать, если он не уверен, нужно ли ревью. Дай простое правило: спрашивать.",
+          "answer": "When in doubt, ask. Nobody will be angry."
+        },
+        {
+          "en": "A friend asks how to dress for a job interview at a startup. Give a simple rule: a little smarter than usual.",
+          "ru": "Друг спрашивает, как одеться на собеседование в стартап. Дай простое правило: чуть наряднее обычного.",
+          "answer": "When in doubt, dress a bit smarter than usual."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, read the error message again.",
+          "answer": "When in doubt, read the error message again.",
+          "ru": "Если не уверен — перечитай сообщение об ошибке."
+        },
+        {
+          "text": "If ___, leave it out.",
+          "answer": "If in doubt, leave it out.",
+          "ru": "Сомневаешься — не добавляй."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your teenage cousin asks you for one piece of advice about money. Give a short rule.",
+          "ru": "Двоюродный брат-подросток просит один совет про деньги. Дай короткое правило.",
+          "model": "When in doubt, don't buy it. Wait a week and see if you still want it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share your own simple rule for moments when you don't know what to do.",
+        "ru": "Поделись своим простым правилом на случай, когда не знаешь, как поступить."
+      },
+      "examples": [
+        {
+          "en": "When in doubt, keep it simple.",
+          "ru": "Если сомневаешься — делай проще."
+        },
+        {
+          "en": "When in doubt, check the logs first.",
+          "ru": "Не знаешь, в чём дело, — сначала смотри логи."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.if-all-else-fails",
+      "kind": "idiom",
+      "form": "If all else fails, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your laptop won't connect to Wi-Fi. A friend gives you ideas. Add your last-resort idea: restart the router.",
+          "ru": "Ноутбук не подключается к Wi-Fi. Друг предлагает варианты. Добавь последний, крайний: перезагрузить роутер.",
+          "answer": "If all else fails, we can restart the router."
+        },
+        {
+          "en": "The team can't find the cause of a strange bug. Suggest the final option: ask the library author on GitHub.",
+          "ru": "Команда не может найти причину странного бага. Предложи последний вариант: спросить автора библиотеки на GitHub.",
+          "answer": "If all else fails, let's open an issue and ask the library author."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, read the instructions.",
+          "answer": "If all else fails, read the instructions.",
+          "ru": "Если ничего не помогло — прочитай инструкцию."
+        },
+        {
+          "text": "If all else ___, we'll sleep at the airport.",
+          "answer": "If all else fails, we'll sleep at the airport.",
+          "ru": "На самый крайний случай переночуем в аэропорту."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend's cat won't come out from under the bed. Give two ideas, the second one as a last resort.",
+          "ru": "Кошка друга не вылезает из-под кровати. Предложи две идеи, вторую — как крайнюю меру.",
+          "model": "Try her favorite treats first. If all else fails, just leave her alone for an hour."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe what you do when your code doesn't work, ending with your last-resort step.",
+        "ru": "Расскажи, что ты делаешь, когда код не работает, и закончи крайней мерой."
+      },
+      "examples": [
+        {
+          "en": "If all else fails, we'll just order pizza.",
+          "ru": "Если ничего не выйдет, просто закажем пиццу."
+        },
+        {
+          "en": "If all else fails, delete the app and install it again.",
+          "ru": "Если ничего не помогает, удали приложение и поставь заново."
+        }
+      ]
+    },
+    {
+      "id": "real-conditions.if-it-helps",
+      "kind": "formula",
+      "form": "If it helps, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your colleague is struggling to understand your code. Offer to show it on a call.",
+          "ru": "Коллега никак не разберётся в твоём коде. Предложи показать его на созвоне.",
+          "answer": "If it helps, I can walk you through it on a call."
+        },
+        {
+          "en": "A friend is nervous about their first day at a new job. Share your own story to make them feel better.",
+          "ru": "Друг нервничает перед первым днём на новой работе. Поделись своей историей, чтобы его подбодрить.",
+          "answer": "If it helps, my first day was a total mess, and I stayed there for five years."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I can send you my notes from the course.",
+          "answer": "If it helps, I can send you my notes from the course.",
+          "ru": "Если тебе это поможет, могу скинуть свои конспекты с курса."
+        },
+        {
+          "text": "If it ___, here's a quick diagram of the flow.",
+          "answer": "If it helps, here's a quick diagram of the flow.",
+          "ru": "Вот, если поможет, небольшая схема процесса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you're explaining an app's architecture, and the interviewer looks confused. Offer to draw it.",
+          "ru": "На собеседовании ты объясняешь архитектуру приложения, а интервьюер выглядит озадаченным. Предложи нарисовать схему.",
+          "model": "If it helps, I can draw a quick diagram of the layers."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Offer someone something useful you have — a link, a tip or a contact.",
+        "ru": "Предложи кому-нибудь что-то полезное: ссылку, совет или контакт."
+      },
+      "examples": [
+        {
+          "en": "If it helps, I'm free after four.",
+          "ru": "Если что, я свободен после четырёх."
+        },
+        {
+          "en": "If it helps, the bug only happens on Android 12.",
+          "ru": "Если это поможет: баг воспроизводится только на Android 12."
+        }
+      ]
+    }
+  ]
+}

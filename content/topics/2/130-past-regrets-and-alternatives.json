@@ -1,0 +1,1237 @@
+{
+  "id": "past-regrets-and-alternatives",
+  "stage": 2,
+  "order": 130,
+  "title": {
+    "en": "Regrets and missed chances",
+    "ru": "Сожаления и упущенные шансы"
+  },
+  "benefit": {
+    "en": "Talk about mistakes, missed chances and what you'd do differently — a must for “Tell me about a failure” at interviews.",
+    "ru": "Говорить об ошибках, упущенных шансах и о том, что сделал бы иначе, — без этого не ответить на «Расскажите о неудаче» на собеседовании."
+  },
+  "items": [
+    {
+      "id": "past-regrets-and-alternatives.i-should-have",
+      "kind": "pattern",
+      "form": "I should have …",
+      "variants": ["I should've …", "We should have …", "We should've …", "You should have …", "You should've …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For past regrets, use should have + V3 (past participle): I should have called you. In fast speech it sounds like “should've”. Not I should called, I should had or I should to call. Both «надо было» and «зря не…» work this way.",
+        "ru": "Чтобы пожалеть о прошлом, говорят should have + третья форма: I should have called you. В быстрой речи звучит как «should've». Не I should called, не I should had и не I should to call. Так передаются и «надо было», и «зря не…»."
+      },
+      "cues": [
+        {
+          "en": "You got soaked on the way home because you left your umbrella. Say it was a mistake not to take it.",
+          "ru": "Ты промок по дороге домой, потому что оставил зонт. Скажи, что зря его не взял.",
+          "answer": "I should have taken my umbrella."
+        },
+        {
+          "en": "The release broke because nobody ran the tests. Admit your team skipped an important step.",
+          "ru": "Релиз сломался, потому что никто не прогнал тесты. Признай, что команда пропустила важный шаг.",
+          "answer": "We should have run the tests before the release."
+        },
+        {
+          "en": "You bought a cheap laptop, and it died after a year. Say what would have been a smarter choice.",
+          "ru": "Ты купил дешёвый ноутбук, и через год он сломался. Скажи, какой выбор был бы разумнее.",
+          "answer": "I should have paid a bit more for a better one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ left earlier. Now we're stuck in traffic.",
+          "answer": "I should have left earlier. Now we're stuck in traffic.",
+          "ru": "Надо было выехать раньше. Теперь стоим в пробке."
+        },
+        {
+          "text": "We ___ asked the client before changing the design.",
+          "answer": "We should have asked the client before changing the design.",
+          "ru": "Надо было спросить заказчика, прежде чем менять дизайн."
+        },
+        {
+          "text": "I ___ noticed that bug sooner. It was right there in the logs.",
+          "answer": "I should have noticed that bug sooner. It was right there in the logs.",
+          "ru": "Надо было раньше заметить этот баг — он был прямо в логах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a mistake you made.” Briefly describe one and say what the right move was.",
+          "ru": "На собеседовании: «Расскажите о своей ошибке». Коротко опиши её и скажи, как надо было поступить.",
+          "model": "Once I pushed a big change without a review, and it broke the login screen. I should have asked a teammate to check it first."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I should went to bed earlier.",
+          "model": "I should have gone to bed earlier."
+        },
+        {
+          "instruction": {
+            "en": "Say it as a regret about the past.",
+            "ru": "Скажи это как сожаление о прошлом."
+          },
+          "source": "I need to book the tickets in advance.",
+          "model": "I should have booked the tickets in advance."
+        }
+      ],
+      "own": {
+        "en": "Name one thing you should have done differently last week.",
+        "ru": "Назови одно дело, которое на прошлой неделе стоило сделать иначе."
+      },
+      "examples": [
+        {
+          "en": "I should have listened to you. You were right.",
+          "ru": "Надо было тебя послушать. Ты был прав."
+        },
+        {
+          "en": "We should have added logging from day one.",
+          "ru": "Логирование надо было добавить с самого начала."
+        },
+        {
+          "en": "I should've brought a jacket. It's freezing!",
+          "ru": "Зря я не взял куртку. Холодно же!"
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.i-shouldnt-have",
+      "kind": "pattern",
+      "form": "I shouldn't have …",
+      "variants": ["I should not have …", "We shouldn't have …", "You shouldn't have …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You ate a whole pizza late at night, and now you feel terrible. Say it was a bad idea.",
+          "ru": "Ты съел целую пиццу поздно вечером, и теперь тебе плохо. Скажи, что это была плохая идея.",
+          "answer": "Ugh, I shouldn't have eaten the whole pizza."
+        },
+        {
+          "en": "You said something rude to a colleague during a stressful meeting. Apologize the next day.",
+          "ru": "На нервном созвоне ты сказал коллеге резкость. Извинись на следующий день.",
+          "answer": "Sorry about yesterday. I shouldn't have said that."
+        },
+        {
+          "en": "A friend brings you an expensive gift. Thank them and say they really didn't need to.",
+          "ru": "Друг принёс тебе дорогой подарок. Поблагодари и скажи, что совсем не стоило.",
+          "answer": "Oh, you shouldn't have! Thank you so much."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ trusted that old library. It hasn't been updated in years.",
+          "answer": "I shouldn't have trusted that old library. It hasn't been updated in years.",
+          "ru": "Зря я доверился этой старой библиотеке — её не обновляли много лет."
+        },
+        {
+          "text": "We ___ booked the cheapest hotel. The walls were paper-thin.",
+          "answer": "We shouldn't have booked the cheapest hotel. The walls were paper-thin.",
+          "ru": "Не стоило бронировать самый дешёвый отель: стены были как картон."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On Friday evening, you merged a change that broke the build for the whole weekend. Explain to your team on Monday.",
+          "ru": "В пятницу вечером ты смержил изменение, которое сломало сборку на все выходные. Объясни команде в понедельник.",
+          "model": "That was my fault. I shouldn't have merged it on a Friday evening without waiting for the checks."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "You didn't follow this advice. Say you regret it.",
+            "ru": "Ты не последовал этому совету. Скажи, что жалеешь."
+          },
+          "source": "Don't stay up so late.",
+          "model": "I shouldn't have stayed up so late."
+        }
+      ],
+      "own": {
+        "en": "Name something you shouldn't have bought or said recently.",
+        "ru": "Назови то, что тебе не стоило покупать или говорить в последнее время."
+      },
+      "examples": [
+        {
+          "en": "I shouldn't have skipped breakfast. I'm starving.",
+          "ru": "Зря я не позавтракал — умираю с голоду."
+        },
+        {
+          "en": "We shouldn't have promised the client a date before the estimate.",
+          "ru": "Не надо было обещать заказчику сроки до оценки."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.i-could-have",
+      "kind": "pattern",
+      "form": "I could have …",
+      "variants": ["I could've …", "We could have …", "We could've …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Could have + V3 talks about a chance that existed but wasn't used: I could have taken the job (but I didn't). Couldn't have means it was impossible: I couldn't have done it without you. Compare: should have = it was the right thing; could have = it was possible.",
+        "ru": "Could have + третья форма — возможность, которой не воспользовались: I could have taken the job (но не взял). Couldn't have — было невозможно: I couldn't have done it without you. Сравни: should have — так было правильно, could have — так было можно."
+      },
+      "cues": [
+        {
+          "en": "You took the bus, but a friend was driving the same way. Say there was an easier option.",
+          "ru": "Ты поехал на автобусе, хотя друг ехал в ту же сторону на машине. Скажи, что был вариант проще.",
+          "answer": "I could have gone with you by car. Oh well."
+        },
+        {
+          "en": "At an interview, they ask why you stayed at your last company so long. Say you had other offers but liked the project.",
+          "ru": "На собеседовании спрашивают, почему вы так долго проработали в прошлой компании. Скажи, что были другие предложения, но нравился проект.",
+          "answer": "I could have left earlier, but I really liked the project."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ caught the earlier train, but we stopped for coffee.",
+          "answer": "We could have caught the earlier train, but we stopped for coffee.",
+          "ru": "Мы могли успеть на ранний поезд, но зашли за кофе."
+        },
+        {
+          "text": "I ___ fixed it myself in ten minutes. Why didn't you ask me?",
+          "answer": "I could have fixed it myself in ten minutes. Why didn't you ask me?",
+          "ru": "Я мог бы сам починить это за десять минут. Почему ты меня не спросил?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague spent two days writing a date parser. You know a library that does it. Say so kindly, without blaming them.",
+          "ru": "Коллега два дня писал парсер дат, а ты знаешь библиотеку, которая это умеет. Скажи об этом мягко, без упрёка.",
+          "model": "Nice work! Just so you know for next time, we could have used a library for that."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Add that there was another option.",
+            "ru": "Добавь, что был и другой вариант."
+          },
+          "source": "I took a taxi. The metro was also possible.",
+          "model": "I took a taxi, but I could have taken the metro."
+        }
+      ],
+      "own": {
+        "en": "Think of a chance you didn't take. Say what you could have done.",
+        "ru": "Вспомни возможность, которой ты не воспользовался. Скажи, что мог бы тогда сделать."
+      },
+      "examples": [
+        {
+          "en": "I could have slept another hour. The meeting was canceled.",
+          "ru": "Мог бы поспать ещё час: встречу отменили."
+        },
+        {
+          "en": "We could have shipped it a week earlier with fewer features.",
+          "ru": "Мы могли бы выпустить это на неделю раньше, но с меньшим набором функций."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.you-could-have",
+      "kind": "pattern",
+      "form": "You could have …",
+      "variants": ["You could've …", "You could at least have …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "You could have + V3 is a mild complaint: you had a chance to do it, but you didn't. You could have told me! Stress could, and add at least to sound more annoyed: You could at least have called.",
+        "ru": "You could have + третья форма — мягкий упрёк: была возможность, но ты ею не воспользовался. You could have told me! Ударение на could; at least добавляет досады: You could at least have called."
+      },
+      "cues": [
+        {
+          "en": "Your roommate knew the party was canceled but didn't tell you. You went there for nothing. Complain.",
+          "ru": "Сосед знал, что вечеринку отменили, но тебе не сказал. Ты съездил зря. Выскажи ему.",
+          "answer": "You could have told me it was canceled!"
+        },
+        {
+          "en": "A teammate changed the API without telling the mobile team, and the app broke. Complain politely.",
+          "ru": "Коллега поменял API, не предупредив мобильную команду, и приложение сломалось. Вырази недовольство вежливо.",
+          "answer": "You could have given us a heads-up before changing the API."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ called! I waited for an hour.",
+          "answer": "You could have called! I waited for an hour.",
+          "ru": "Мог бы и позвонить! Я ждал целый час."
+        },
+        {
+          "text": "You ___ asked before taking my charger.",
+          "answer": "You could have asked before taking my charger.",
+          "ru": "Мог бы и спросить, прежде чем брать мою зарядку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague admits they spent the whole weekend on a problem you could solve in minutes. React kindly, but say they should have asked.",
+          "ru": "Коллега признаётся, что все выходные просидел над проблемой, которую ты решаешь за минуты. Отреагируй по-доброму, но скажи, что надо было спросить.",
+          "model": "Oh no! You could have just messaged me. I'd have helped."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time someone didn't warn you about something. Say what they could have done.",
+        "ru": "Вспомни случай, когда тебя о чём-то не предупредили. Скажи, что человек мог бы сделать."
+      },
+      "examples": [
+        {
+          "en": "You could have mentioned that before I bought the tickets.",
+          "ru": "Мог бы сказать об этом до того, как я купил билеты."
+        },
+        {
+          "en": "You could've left a comment in the code.",
+          "ru": "Мог бы оставить комментарий в коде."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.it-would-have-been",
+      "kind": "pattern",
+      "form": "It would have been …",
+      "variants": ["It would've been …", "That would have been …", "That would've been …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You went to the beach alone. Tell a friend it was fun, but having them there would have made it better.",
+          "ru": "Ты съездил на пляж один. Скажи другу, что было здорово, но с ним было бы ещё лучше.",
+          "answer": "It was fun, but it would have been better with you."
+        },
+        {
+          "en": "Your team spent a week building a feature by hand. Say that a ready-made library would have been faster.",
+          "ru": "Команда неделю писала функцию вручную. Скажи, что с готовой библиотекой было бы быстрее.",
+          "answer": "It would have been much faster to use a library."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ nice to know that earlier.",
+          "answer": "It would have been nice to know that earlier.",
+          "ru": "Неплохо было бы узнать об этом пораньше."
+        },
+        {
+          "text": "It would ___ a disaster without the backup.",
+          "answer": "It would have been a disaster without the backup.",
+          "ru": "Без бэкапа была бы катастрофа."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What would you change about your last project?” Say how automated tests from the start would have helped.",
+          "ru": "На собеседовании: «Что бы вы изменили в последнем проекте?» Скажи, как помогли бы автотесты с самого начала.",
+          "model": "We added tests quite late. It would have been much easier to have them from the start."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a recent trip or event. Say what would have made it better.",
+        "ru": "Вспомни недавнюю поездку или событие. Скажи, что сделало бы их лучше."
+      },
+      "examples": [
+        {
+          "en": "It would have been a shame to miss that concert.",
+          "ru": "Было бы обидно пропустить этот концерт."
+        },
+        {
+          "en": "That would've been a nightmare to debug.",
+          "ru": "Такое было бы кошмарно отлаживать."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.i-would-have-but",
+      "kind": "pattern",
+      "form": "I would have …, but …",
+      "variants": ["I'd have …, but …", "I would've …, but …", "We would have …, but …", "We'd have …, but …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "I would have + V3, but … explains why something didn't happen: I would have called, but my phone died. Not I would call, but … — that sounds like the present or the future.",
+        "ru": "I would have + третья форма, but … объясняет, почему что-то не случилось: I would have called, but my phone died. Не I would call, but … — так звучит про настоящее или будущее."
+      },
+      "cues": [
+        {
+          "en": "Your friend is upset you didn't call yesterday. Your phone battery died. Explain.",
+          "ru": "Друг обижен, что ты вчера не позвонил. У тебя сел телефон. Объясни.",
+          "answer": "I would have called, but my phone died."
+        },
+        {
+          "en": "Your manager asks why the bug fix isn't in today's release. It still needed one more review. Explain.",
+          "ru": "Менеджер спрашивает, почему исправления нет в сегодняшнем релизе. Не хватило ещё одного ревью. Объясни.",
+          "answer": "I would have included it, but it still needed one more review."
+        },
+        {
+          "en": "Someone asks why you didn't buy the jacket you loved. It was too expensive.",
+          "ru": "Тебя спрашивают, почему ты не купил куртку, которая так понравилась. Она была слишком дорогой.",
+          "answer": "I would have bought it, but it was way too expensive."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ come to the party, but I was sick.",
+          "answer": "I would have come to the party, but I was sick.",
+          "ru": "Я бы пришёл на вечеринку, но заболел."
+        },
+        {
+          "text": "We'd have finished on time, ___ the API changed twice.",
+          "answer": "We'd have finished on time, but the API changed twice.",
+          "ru": "Мы бы успели в срок, но API дважды поменялся."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter wonders why you didn't answer their email last week. You were on vacation without internet. Apologize and explain.",
+          "ru": "Рекрутер удивляется, почему ты не ответил на письмо на прошлой неделе. Ты был в отпуске без интернета. Извинись и объясни.",
+          "model": "Sorry about that! I would have replied sooner, but I was on vacation without internet."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you would have done last weekend, but couldn't. Say why.",
+        "ru": "Назови то, что ты сделал бы в прошлые выходные, но не смог. Скажи почему."
+      },
+      "examples": [
+        {
+          "en": "I would have helped, but nobody told me.",
+          "ru": "Я бы помог, но мне никто не сказал."
+        },
+        {
+          "en": "I'd have fixed it myself, but I didn't have access to the server.",
+          "ru": "Я бы сам починил, но у меня не было доступа к серверу."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.if-i-had-known",
+      "kind": "pattern",
+      "form": "If I had known …, I would have …",
+      "variants": ["If I'd known …, I would have …", "If I'd known …, I'd have …", "If I had known …, I'd have …", "If I had known …, I wouldn't have …", "If I'd known …, I wouldn't have …", "If we had known …, we would have …", "If we had known …, we wouldn't have …", "If we'd known …, we would have …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Unreal past: if + had + V3, then would have + V3. If I had known, I would have come. Never put would in the if part: not If I would know or If I would have known. In speech, both parts shrink to I'd: If I'd known, I'd have come.",
+        "ru": "Нереальное прошлое: if + had + третья форма, затем would have + третья форма. If I had known, I would have come. В части с if would не бывает: не If I would know и не If I would have known. В речи обе части сокращаются до I'd: If I'd known, I'd have come."
+      },
+      "cues": [
+        {
+          "en": "A friend says it was their birthday yesterday. You had no idea. Say you'd have bought a gift.",
+          "ru": "Друг говорит, что вчера у него был день рождения. Ты не знал. Скажи, что купил бы подарок.",
+          "answer": "Why didn't you tell me? If I had known, I would have bought you a gift."
+        },
+        {
+          "en": "You found out the meeting was canceled only after you drove to the office. Complain.",
+          "ru": "Ты узнал, что встречу отменили, только когда уже приехал в офис. Посетуй.",
+          "answer": "If I'd known it was canceled, I would have stayed home."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ about the traffic, I would have left earlier.",
+          "answer": "If I had known about the traffic, I would have left earlier.",
+          "ru": "Если бы я знал о пробках, выехал бы раньше."
+        },
+        {
+          "text": "If I'd known the API was so slow, ___ added caching from the start.",
+          "answer": "If I'd known the API was so slow, I would have added caching from the start.",
+          "ru": "Если бы я знал, что API такой медленный, добавил бы кеширование с самого начала."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what you learned from a project that went over budget. Say what you'd have done with better information at the start.",
+          "ru": "На собеседовании спрашивают, что вы вынесли из проекта, который вышел за бюджет. Скажи, что сделал бы, если бы с самого начала знал больше.",
+          "model": "If I had known how complex the payments part was, I would have asked for more time from the start."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "If I would know, I would come.",
+          "model": "If I had known, I would have come."
+        }
+      ],
+      "own": {
+        "en": "Think of something you found out too late. Say what you would have done differently.",
+        "ru": "Вспомни, о чём ты узнал слишком поздно. Скажи, что сделал бы иначе."
+      },
+      "examples": [
+        {
+          "en": "If I'd known you were coming, I'd have cooked more.",
+          "ru": "Знал бы я, что ты придёшь, приготовил бы побольше."
+        },
+        {
+          "en": "If we had known about the limit, we wouldn't have chosen that API.",
+          "ru": "Знай мы об ограничении, не выбрали бы это API."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.if-i-hadnt-i-wouldnt-have",
+      "kind": "pattern",
+      "form": "If I hadn't …, I wouldn't have …",
+      "variants": ["If … hadn't …, … wouldn't have …", "If … hadn't …, … would have …", "If it hadn't been for …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "To imagine a different past, use had + V3 in the if part and would have + V3 in the other: If I hadn't missed the train, I wouldn't have met her. Russian uses «бы» in both parts, but English never puts would after if.",
+        "ru": "Чтобы представить другое прошлое, в части с if ставят had + третья форма, а в другой — would have + третья форма: If I hadn't missed the train, I wouldn't have met her. В русском «бы» в обеих частях, а в английском после if would не бывает."
+      },
+      "cues": [
+        {
+          "en": "You met your best friend because you once missed a train. Say why that was lucky in one sentence.",
+          "ru": "Ты познакомился с лучшим другом, потому что когда-то опоздал на поезд. Скажи одной фразой, в чём тут удача.",
+          "answer": "If I hadn't missed that train, I wouldn't have met him."
+        },
+        {
+          "en": "A colleague caught a serious bug in code review just before the release. Thank them and say what would have happened.",
+          "ru": "Коллега заметил серьёзный баг на код-ревью прямо перед релизом. Поблагодари и скажи, что было бы иначе.",
+          "answer": "Thanks! If you hadn't caught it, we would have shipped a broken app."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ taken that course, I wouldn't have become a developer.",
+          "answer": "If I hadn't taken that course, I wouldn't have become a developer.",
+          "ru": "Если бы я не пошёл на тот курс, не стал бы разработчиком."
+        },
+        {
+          "text": "If we hadn't set an alarm, we ___ missed the flight.",
+          "answer": "If we hadn't set an alarm, we would have missed the flight.",
+          "ru": "Если бы мы не поставили будильник, опоздали бы на самолёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you become an Android developer?” Name one lucky event and say what wouldn't have happened without it.",
+          "ru": "На собеседовании: «Почему вы стали Android-разработчиком?» Назови один счастливый случай и скажи, чего бы без него не было.",
+          "model": "Honestly, it was luck. If a friend hadn't shown me his first app, I wouldn't have tried coding at all."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a lucky moment in your life. Say what wouldn't have happened without it.",
+        "ru": "Вспомни удачный момент в своей жизни. Скажи, чего бы без него не случилось."
+      },
+      "examples": [
+        {
+          "en": "If it hadn't rained, we wouldn't have found that little café.",
+          "ru": "Если бы не дождь, мы бы не нашли то маленькое кафе."
+        },
+        {
+          "en": "If the tester hadn't checked old phones, we would have missed that crash.",
+          "ru": "Если бы тестировщик не проверил старые телефоны, мы бы пропустили это падение."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.i-wish-i-had",
+      "kind": "pattern",
+      "form": "I wish I had …",
+      "variants": ["I wish I'd …", "I wish I hadn't …", "I wish we had …", "I wish we hadn't …", "I wish you had …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "To regret the past, use I wish + had + V3: I wish I had studied harder. I wish I hadn't said that. Compare: I wish I had more time (now) and I wish I had had more time (then). Not I wish I would go for a past event.",
+        "ru": "Сожаление о прошлом — I wish + had + третья форма: I wish I had studied harder. I wish I hadn't said that. Сравни: I wish I had more time (сейчас) и I wish I had had more time (тогда). Не I wish I would go, если речь о прошлом."
+      },
+      "cues": [
+        {
+          "en": "You never learned to swim as a kid, and now you're on a beach vacation. Share your regret.",
+          "ru": "Ты в детстве так и не научился плавать, а теперь отдыхаешь на море. Поделись сожалением.",
+          "answer": "I wish I had learned to swim as a kid."
+        },
+        {
+          "en": "You told your boss you'd finish in two days, but it's taking a week. Say you regret that promise.",
+          "ru": "Ты сказал начальнику, что закончишь за два дня, а уходит неделя. Скажи, что жалеешь о таком обещании.",
+          "answer": "I wish I hadn't promised two days."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ taken more photos on that trip.",
+          "answer": "I wish I had taken more photos on that trip.",
+          "ru": "Жаль, что я мало фотографировал в той поездке."
+        },
+        {
+          "text": "I wish we ___ started with Kotlin from day one.",
+          "answer": "I wish we had started with Kotlin from day one.",
+          "ru": "Жаль, что мы с самого начала не писали на Kotlin."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A younger friend asks what you'd tell your 20-year-old self. Share one regret.",
+          "ru": "Младший друг спрашивает, что бы ты сказал себе двадцатилетнему. Поделись одним сожалением.",
+          "model": "I wish I had started speaking English much earlier. Reading wasn't enough."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I wish I would go to that concert last year.",
+          "model": "I wish I had gone to that concert last year."
+        }
+      ],
+      "own": {
+        "en": "Say one thing you wish you had done last year, and one you wish you hadn't.",
+        "ru": "Скажи, о чём ты жалеешь, что не сделал в прошлом году, и о чём — что сделал."
+      },
+      "examples": [
+        {
+          "en": "I wish I'd saved some money instead of buying a new phone.",
+          "ru": "Жаль, что я не отложил денег, а купил новый телефон."
+        },
+        {
+          "en": "I wish we had written down why we made that decision.",
+          "ru": "Жаль, что мы не записали, почему приняли то решение."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.we-were-supposed-to-but",
+      "kind": "pattern",
+      "form": "We were supposed to …, but …",
+      "variants": ["… was supposed to …, but …", "… were supposed to …, but …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Was/were supposed to + verb is about a plan or expectation that didn't happen: We were supposed to launch in May, but … Russian «должны были» here is not had to (that means you really did it) and not should have (that's a regret).",
+        "ru": "Was/were supposed to + глагол — про план или ожидание, которое не сбылось: We were supposed to launch in May, but … Русское «должны были» тут — не had to (это значит, что сделали) и не should have (это сожаление)."
+      },
+      "cues": [
+        {
+          "en": "Your friend asks how the hiking trip was. You planned to go, but it rained all weekend.",
+          "ru": "Друг спрашивает, как прошёл поход. Вы собирались пойти, но все выходные лил дождь.",
+          "answer": "We were supposed to go hiking, but it rained all weekend."
+        },
+        {
+          "en": "At stand-up, explain that the feature planned for this week isn't ready because the designs came late.",
+          "ru": "На стендапе объясни, что фича, запланированная на эту неделю, не готова: макеты пришли поздно.",
+          "answer": "We were supposed to finish it this week, but the designs came in late."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ meet at six, but she never showed up.",
+          "answer": "We were supposed to meet at six, but she never showed up.",
+          "ru": "Мы договорились встретиться в шесть, но она так и не пришла."
+        },
+        {
+          "text": "The update was supposed to fix the battery issue, ___ it made it worse.",
+          "answer": "The update was supposed to fix the battery issue, but it made it worse.",
+          "ru": "Обновление должно было решить проблему с батареей, а сделало только хуже."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a project that didn't go as planned.” Start with the original plan and what went wrong.",
+          "ru": "На собеседовании: «Расскажите о проекте, который пошёл не по плану». Начни с исходного плана и того, что пошло не так.",
+          "model": "We were supposed to launch in three months, but halfway through, the client changed the whole payment flow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a plan from last month that didn't happen and say why.",
+        "ru": "Назови план прошлого месяца, который не состоялся, и скажи почему."
+      },
+      "examples": [
+        {
+          "en": "I was supposed to fly out today, but my flight got canceled.",
+          "ru": "Я должен был сегодня улететь, но рейс отменили."
+        },
+        {
+          "en": "It was supposed to take an hour, but it took two days.",
+          "ru": "Это должно было занять час, а заняло два дня."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.in-hindsight",
+      "kind": "linker",
+      "form": "In hindsight, …",
+      "variants": ["With hindsight, …", "In retrospect, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You moved to a new city in winter, and the first months were hard. Say what you now think about the timing.",
+          "ru": "Ты переехал в новый город зимой, и первые месяцы были тяжёлыми. Скажи, что ты теперь думаешь о выборе времени.",
+          "answer": "In hindsight, moving in winter wasn't the best idea."
+        },
+        {
+          "en": "At a retro, the team discusses a rushed release. Share what you see clearly now.",
+          "ru": "На ретро команда обсуждает релиз, выпущенный впопыхах. Скажи, что теперь очевидно.",
+          "answer": "In hindsight, we should have delayed the release by a week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, it was the right decision to leave that job.",
+          "answer": "In hindsight, it was the right decision to leave that job.",
+          "ru": "Теперь понятно, что уйти с той работы было правильно."
+        },
+        {
+          "text": "In ___, the old database would have been fine.",
+          "answer": "In hindsight, the old database would have been fine.",
+          "ru": "Задним числом понятно, что и старая база данных бы справилась."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Would you make the same architecture choice again?” Admit what you'd change, now that you know more.",
+          "ru": "На собеседовании: «Вы бы снова выбрали такую архитектуру?» Признай, что изменил бы, теперь зная больше.",
+          "model": "In hindsight, I'd keep it simpler. We split the app into too many modules too early."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a decision you made a few years ago. Say what you think about it now.",
+        "ru": "Вспомни решение, которое ты принял несколько лет назад. Скажи, что думаешь о нём сейчас."
+      },
+      "examples": [
+        {
+          "en": "In hindsight, it was a great experience.",
+          "ru": "Теперь я понимаю, что это был отличный опыт."
+        },
+        {
+          "en": "In retrospect, the bug was obvious.",
+          "ru": "Задним числом баг был очевиден."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.i-regret",
+      "kind": "pattern",
+      "form": "I regret …",
+      "variants": ["I don't regret …", "I really regret …", "We don't regret …", "I never regretted …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Regret + -ing is about the past: I regret not learning to drive earlier. Regret to + verb is a formal announcement: We regret to inform you… In everyday talk, I don't regret it is very common.",
+        "ru": "Regret + -ing — о прошлом: I regret not learning to drive earlier. Regret to + глагол — официальное сообщение: We regret to inform you… В разговоре очень часто звучит I don't regret it."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you're sorry you quit your stable job for freelancing. You're not at all.",
+          "ru": "Друг спрашивает, не жалеешь ли ты, что ушёл со стабильной работы во фриланс. Ничуть.",
+          "answer": "No, I don't regret it at all."
+        },
+        {
+          "en": "You didn't visit your grandparents often enough when you were younger. Share this feeling.",
+          "ru": "В молодости ты редко навещал бабушку с дедушкой. Поделись этим чувством.",
+          "answer": "I regret not visiting my grandparents more often."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ not taking that job abroad.",
+          "answer": "I regret not taking that job abroad.",
+          "ru": "Жалею, что не согласился на ту работу за границей."
+        },
+        {
+          "text": "I don't ___ switching to Compose. It saved us so much time.",
+          "answer": "I don't regret switching to Compose. It saved us so much time.",
+          "ru": "Не жалею, что мы перешли на Compose: это сэкономило нам кучу времени."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you leave your last company?” Say you don't regret the choice and explain briefly.",
+          "ru": "На собеседовании: «Почему вы ушли из прошлой компании?» Скажи, что не жалеешь о выборе, и коротко объясни.",
+          "model": "I don't regret leaving. I learned a lot there, but I wanted to work on a bigger product."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I regret to not study harder at school.",
+          "model": "I regret not studying harder at school."
+        }
+      ],
+      "own": {
+        "en": "Name one thing you regret and one thing you don't regret at all.",
+        "ru": "Назови то, о чём ты жалеешь, и то, о чём не жалеешь ни капли."
+      },
+      "examples": [
+        {
+          "en": "I regret selling my old guitar.",
+          "ru": "Жалею, что продал свою старую гитару."
+        },
+        {
+          "en": "I don't regret spending a month on refactoring.",
+          "ru": "Не жалею, что потратил месяц на рефакторинг."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.if-i-could-go-back",
+      "kind": "pattern",
+      "form": "If I could go back, I'd …",
+      "variants": ["If I could go back, I would …", "If I could go back …, I'd …", "If I could do it again, I'd …", "If I could do it again, I would …", "If I could start over, I'd …", "If I could start over, I would …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks what you'd change about your university years. Say you'd pick a different major.",
+          "ru": "Друг спрашивает, что бы ты изменил в студенческих годах. Скажи, что выбрал бы другую специальность.",
+          "answer": "If I could go back, I'd choose a different major."
+        },
+        {
+          "en": "At a retro, someone asks what you'd do differently on this project. Say you'd involve the designers earlier.",
+          "ru": "На ретро спрашивают, что бы ты сделал в проекте иначе. Скажи, что раньше подключил бы дизайнеров.",
+          "answer": "If I could do it again, I'd involve the designers much earlier."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I'd tell myself to worry less.",
+          "answer": "If I could go back, I'd tell myself to worry less.",
+          "ru": "Если бы можно было вернуться назад, я бы сказал себе меньше переживать."
+        },
+        {
+          "text": "If I could start over, ___ write the tests first.",
+          "answer": "If I could start over, I'd write the tests first.",
+          "ru": "Если бы начать заново, я бы сначала написал тесты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What would you do differently in your last project?” Answer with one concrete change.",
+          "ru": "На собеседовании: «Что бы вы сделали иначе в последнем проекте?» Ответь одним конкретным изменением.",
+          "model": "If I could do it again, I'd spend more time on the data layer. We had to rewrite it twice."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you would change if you could go back five years.",
+        "ru": "Скажи, что бы ты изменил, если бы мог вернуться на пять лет назад."
+      },
+      "examples": [
+        {
+          "en": "If I could go back, I'd travel more before having kids.",
+          "ru": "Если бы можно было вернуться, я бы больше путешествовал до рождения детей."
+        },
+        {
+          "en": "If I could start over, I'd choose a simpler navigation setup.",
+          "ru": "Если бы начать заново, я бы выбрал схему навигации попроще."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.its-a-shame",
+      "kind": "pattern",
+      "form": "It's a shame …",
+      "variants": ["It is a shame …", "It's such a shame …", "It was a shame …", "It's a pity …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your favorite café closed last month. Tell a friend how you feel about it.",
+          "ru": "Твоё любимое кафе закрылось в прошлом месяце. Скажи другу, что ты об этом думаешь.",
+          "answer": "It's a shame they closed. I loved that place."
+        },
+        {
+          "en": "A great developer left your team because of a small salary argument. Share your regret.",
+          "ru": "Отличный разработчик ушёл из команды из-за небольшого спора о зарплате. Вырази сожаление.",
+          "answer": "It's a shame we lost him over such a small thing."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ you couldn't come. Everyone asked about you.",
+          "answer": "It's a shame you couldn't come. Everyone asked about you.",
+          "ru": "Жаль, что ты не смог прийти. Все о тебе спрашивали."
+        },
+        {
+          "text": "It's such a ___ the conference was online this year.",
+          "answer": "It's such a shame the conference was online this year.",
+          "ru": "Очень жаль, что в этом году конференция прошла онлайн."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team built a great feature, but the company decided not to release it. Talk to a colleague about it.",
+          "ru": "Команда сделала отличную фичу, но компания решила её не выпускать. Поговори об этом с коллегой.",
+          "model": "It's a shame. We spent two months on it, and nobody will ever see it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something that ended or changed recently and say you're sorry about it.",
+        "ru": "Назови то, что недавно закончилось или изменилось, и вырази сожаление."
+      },
+      "examples": [
+        {
+          "en": "It's a shame the weather was so bad. The views are amazing on a sunny day.",
+          "ru": "Жаль, что погода была такая плохая: в солнечный день виды потрясающие."
+        },
+        {
+          "en": "It's a pity the old API is gone. It was so simple.",
+          "ru": "Жаль, что старого API больше нет: оно было таким простым."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.i-should-have-known-better",
+      "kind": "formula",
+      "form": "I should have known better",
+      "variants": ["I should've known better", "should have known better"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You trusted a “too good to be true” online deal and lost money. Blame yourself.",
+          "ru": "Ты поверил слишком выгодному предложению в интернете и потерял деньги. Упрекни себя.",
+          "answer": "I should have known better. It was too good to be true."
+        },
+        {
+          "en": "You deployed on a Friday again, and again something broke. Admit it was your own fault.",
+          "ru": "Ты снова выкатил релиз в пятницу, и снова что-то сломалось. Признай, что сам виноват.",
+          "answer": "Friday deploy again. I should have known better."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ than to argue with him about politics.",
+          "answer": "I should have known better than to argue with him about politics.",
+          "ru": "Мог бы и сам догадаться, что спорить с ним о политике бесполезно."
+        },
+        {
+          "text": "I should've ___ better. That shop never has anything in my size.",
+          "answer": "I should've known better. That shop never has anything in my size.",
+          "ru": "Мог бы и сам догадаться: в том магазине никогда нет моего размера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You trusted a teammate's estimate of “just one day” for a tricky migration. It took two weeks. Comment with a sigh.",
+          "ru": "Ты поверил оценке коллеги «всего один день» для сложной миграции. Ушло две недели. Прокомментируй со вздохом.",
+          "model": "One day, he said. I should have known better. Migrations always take longer."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you made the same mistake twice. Comment on it.",
+        "ru": "Вспомни, как ты дважды наступил на одни и те же грабли. Прокомментируй."
+      },
+      "examples": [
+        {
+          "en": "I should have known better than to eat street food the day before a flight.",
+          "ru": "Стоило догадаться, что не надо есть уличную еду накануне перелёта."
+        },
+        {
+          "en": "We should have known better than to skip the load test.",
+          "ru": "Нам стоило понимать, что без нагрузочного теста нельзя."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.lesson-learned",
+      "kind": "formula",
+      "form": "Lesson learned",
+      "variants": ["lessons learned", "I learned my lesson", "I've learned my lesson"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You forgot to save your work, and the laptop restarted. You won't make that mistake again. Say so briefly.",
+          "ru": "Ты забыл сохранить работу, и ноутбук перезагрузился. Больше такого не повторишь. Скажи это коротко.",
+          "answer": "Lost two hours of work. Lesson learned."
+        },
+        {
+          "en": "At a retro, the team lists what they now know after a messy release. Start the discussion.",
+          "ru": "На ретро команда перечисляет, что поняла после неудачного релиза. Начни обсуждение.",
+          "answer": "Okay, let's go through the lessons learned from this release."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll never lend him money again. ___.",
+          "answer": "I'll never lend him money again. Lesson learned.",
+          "ru": "Больше никогда не дам ему в долг. Урок усвоен."
+        },
+        {
+          "text": "I paid for two gym memberships I never used. I've ___ my lesson.",
+          "answer": "I paid for two gym memberships I never used. I've learned my lesson.",
+          "ru": "Я заплатил за два абонемента в зал и ни разу не сходил. Урок я усвоил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a failure.” Finish your story by saying what you took from it.",
+          "ru": "На собеседовании: «Расскажите о неудаче». Закончи рассказ тем, что ты из неё вынес.",
+          "model": "So the app crashed for thousands of users. Lesson learned: now I always test on old devices before a release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share one lesson you took from a recent mistake.",
+        "ru": "Поделись одним уроком, который вынес из недавней ошибки."
+      },
+      "examples": [
+        {
+          "en": "Always check the date on your return ticket. Lesson learned.",
+          "ru": "Всегда проверяй дату обратного билета. Урок усвоен."
+        },
+        {
+          "en": "We wrote up the lessons learned after the outage.",
+          "ru": "После сбоя мы записали выводы."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.learn-the-hard-way",
+      "kind": "idiom",
+      "form": "learn … the hard way",
+      "variants": ["learned … the hard way", "learning … the hard way", "learns … the hard way", "found out … the hard way", "find out … the hard way"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks why you always carry a power bank. Your phone once died when you were lost.",
+          "ru": "Друг спрашивает, почему ты всегда носишь пауэрбанк. Однажды у тебя сел телефон, когда ты заблудился.",
+          "answer": "I learned that the hard way. My phone died once when I was lost."
+        },
+        {
+          "en": "A junior asks why you never trust the emulator for performance tests. Once your app was smooth there but lagged on real phones.",
+          "ru": "Джун спрашивает, почему ты не доверяешь эмулятору в тестах производительности. Однажды там всё летало, а на реальных телефонах тормозило.",
+          "answer": "I learned the hard way. Once the app was smooth on the emulator and lagged on real phones."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Some people only ___ the hard way.",
+          "answer": "Some people only learn the hard way.",
+          "ru": "Некоторые учатся только на своих ошибках."
+        },
+        {
+          "text": "We found out ___ that the free plan has a limit.",
+          "answer": "We found out the hard way that the free plan has a limit.",
+          "ru": "Мы на собственном горьком опыте узнали, что у бесплатного тарифа есть лимит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend is about to do a long hike in brand-new boots. Share your painful experience as a warning.",
+          "ru": "Друг собирается в длинный поход в совсем новых ботинках. Предупреди его, поделившись своим болезненным опытом.",
+          "model": "Wear them in first. I learned that the hard way. My feet were destroyed after day one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share something your own bad experience taught you.",
+        "ru": "Расскажи о том, чему тебя научил собственный горький опыт."
+      },
+      "examples": [
+        {
+          "en": "I learned the hard way to always back up my photos.",
+          "ru": "Горький опыт научил меня всегда делать резервные копии фото."
+        },
+        {
+          "en": "Every team learns the hard way that time zones are tricky.",
+          "ru": "Каждая команда рано или поздно на себе узнаёт, как коварны часовые пояса."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.it-was-a-mistake-to",
+      "kind": "pattern",
+      "form": "It was a mistake to …",
+      "variants": ["It was a big mistake to …", "It was a mistake not to …", "It's a mistake to …", "It would be a mistake to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You picked a hotel far from the center to save money, but spent it all on taxis. Say what you think now.",
+          "ru": "Ты выбрал отель далеко от центра, чтобы сэкономить, но всё потратил на такси. Скажи, что думаешь теперь.",
+          "answer": "It was a mistake to stay so far from the center."
+        },
+        {
+          "en": "Your team rewrote the whole app at once instead of step by step. Give your honest view.",
+          "ru": "Команда переписала всё приложение разом, а не по шагам. Дай честную оценку.",
+          "answer": "Honestly, it was a mistake to rewrite everything at once."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ ignore the warnings in the logs.",
+          "answer": "It was a mistake to ignore the warnings in the logs.",
+          "ru": "Зря мы игнорировали предупреждения в логах."
+        },
+        {
+          "text": "It was a big ___ to buy a white sofa with two dogs.",
+          "answer": "It was a big mistake to buy a white sofa with two dogs.",
+          "ru": "Покупать белый диван при двух собаках было большой ошибкой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What would you never do again on a project?” Name one decision and call it a mistake.",
+          "ru": "На собеседовании: «Чего вы никогда больше не сделаете на проекте?» Назови одно решение и признай его ошибкой.",
+          "model": "It was a mistake to start coding before we agreed on the API. We had to redo half the screens."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one decision from your past that you now see as a mistake.",
+        "ru": "Назови решение из прошлого, которое сейчас считаешь ошибкой."
+      },
+      "examples": [
+        {
+          "en": "It was a mistake not to book a table.",
+          "ru": "Зря мы не забронировали столик."
+        },
+        {
+          "en": "It would be a mistake to release this without a fallback.",
+          "ru": "Выпускать это без запасного варианта было бы ошибкой."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.miss-out-on",
+      "kind": "phrasal",
+      "form": "miss out on …",
+      "variants": ["missed out on …", "missing out on …", "misses out on …", "missed out", "miss out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You got sick and couldn't go to a friend's amazing wedding. Say how you feel.",
+          "ru": "Ты заболел и пропустил потрясающую свадьбу друга. Скажи, что чувствуешь.",
+          "answer": "I'm so sad I missed out on the wedding."
+        },
+        {
+          "en": "A friend isn't sure about joining the team trip to the mountains. Tell them they'll regret staying home.",
+          "ru": "Друг сомневается, ехать ли с командой в горы. Скажи, что он пожалеет, если останется дома.",
+          "answer": "Come on, you'll miss out on all the fun!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't want to ___ the chance to work with such a great team.",
+          "answer": "I don't want to miss out on the chance to work with such a great team.",
+          "ru": "Не хочу упустить шанс поработать с такой классной командой."
+        },
+        {
+          "text": "We ___ a lot of users because the app wasn't on tablets.",
+          "answer": "We missed out on a lot of users because the app wasn't on tablets.",
+          "ru": "Мы упустили кучу пользователей, потому что приложения не было на планшетах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend didn't buy concert tickets in time, and now they're sold out. Comment kindly.",
+          "ru": "Друг не успел купить билеты на концерт, и теперь они распроданы. Посочувствуй.",
+          "model": "Oh no, you missed out! Maybe they'll add another show."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you didn't get to enjoy because you were too busy.",
+        "ru": "Назови то, что прошло мимо тебя из-за занятости."
+      },
+      "examples": [
+        {
+          "en": "Book early so you don't miss out on the lower prices.",
+          "ru": "Бронируй заранее, чтобы успеть по низким ценам."
+        },
+        {
+          "en": "He missed out on the promotion because he never shared his results.",
+          "ru": "Он упустил повышение, потому что никогда не рассказывал о своих результатах."
+        }
+      ]
+    },
+    {
+      "id": "past-regrets-and-alternatives.whats-done-is-done",
+      "kind": "formula",
+      "form": "What's done is done",
+      "variants": ["What is done is done"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend keeps blaming himself for a bad exam. Tell him it's time to stop thinking about it.",
+          "ru": "Друг всё корит себя за проваленный экзамен. Скажи, что пора перестать об этом думать.",
+          "answer": "Hey, what's done is done. Focus on the next one."
+        },
+        {
+          "en": "The team keeps arguing about who caused yesterday's outage. Move the discussion forward.",
+          "ru": "Команда всё спорит, кто виноват во вчерашнем сбое. Сдвинь обсуждение вперёд.",
+          "answer": "Look, what's done is done. Let's talk about how to prevent it next time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. There's no point in worrying about it now.",
+          "answer": "What's done is done. There's no point in worrying about it now.",
+          "ru": "Что сделано, то сделано. Переживать сейчас бессмысленно."
+        },
+        {
+          "text": "I've already sent the email, so what's ___ is done.",
+          "answer": "I've already sent the email, so what's done is done.",
+          "ru": "Письмо уже отправлено, так что сделанного не воротишь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're upset you paid too much for a flight. Your partner says you can't change it anyway. Agree and let it go.",
+          "ru": "Ты расстроен, что переплатил за билет. Партнёр говорит, что всё равно ничего не изменишь. Согласись и отпусти ситуацию.",
+          "model": "You're right. What's done is done. At least we're going."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something from the past you still worry about. Tell yourself to let it go.",
+        "ru": "Вспомни то, из-за чего всё ещё переживаешь. Скажи себе, что пора отпустить."
+      },
+      "examples": [
+        {
+          "en": "What's done is done. Let's just learn from it.",
+          "ru": "Что сделано, то сделано. Давай просто сделаем выводы."
+        },
+        {
+          "en": "The release is out. What's done is done — now we watch the crash reports.",
+          "ru": "Релиз вышел, назад дороги нет — теперь следим за отчётами о падениях."
+        }
+      ]
+    }
+  ]
+}

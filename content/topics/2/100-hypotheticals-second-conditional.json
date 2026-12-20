@@ -1,0 +1,1230 @@
+{
+  "id": "hypotheticals-second-conditional",
+  "stage": 2,
+  "order": 100,
+  "title": {
+    "en": "Imagining: If I were…",
+    "ru": "Если бы: воображаемые ситуации"
+  },
+  "benefit": {
+    "en": "Give advice, imagine other options and answer “What would you do if…?” questions at interviews.",
+    "ru": "Давать советы, представлять другие варианты и отвечать на вопросы «Что бы вы сделали, если…?» на собеседовании."
+  },
+  "items": [
+    {
+      "id": "hypotheticals-second-conditional.if-i-were-you-id",
+      "kind": "pattern",
+      "form": "If I were you, I'd …",
+      "variants": ["If I were you, I would …", "If I were you, I wouldn't …", "I'd … if I were you", "I wouldn't … if I were you"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For imaginary situations, use the past after if and would ('d) in the other part: If I were you, I'd take the offer. With I, he, she and it, careful speakers say were, not was — always in If I were you. Never put would after if.",
+        "ru": "Для воображаемых ситуаций после if ставят прошедшее время, а в другой части — would ('d): If I were you, I'd take the offer. С I, he, she, it грамотнее говорить were, а не was, — в If I were you всегда. После if would не ставят."
+      },
+      "cues": [
+        {
+          "en": "A friend has two job offers: one pays more, the other has a great team. Advise them to choose the team.",
+          "ru": "У друга два оффера: в одном платят больше, в другом отличная команда. Посоветуй выбрать команду.",
+          "answer": "If I were you, I'd go with the team. Money isn't everything."
+        },
+        {
+          "en": "A colleague wants to push a big change on Friday evening. Advise them to wait until Monday.",
+          "ru": "Коллега хочет выкатить большое изменение в пятницу вечером. Посоветуй подождать до понедельника.",
+          "answer": "If I were you, I'd wait until Monday."
+        },
+        {
+          "en": "Your friend wants to buy a car they can't really afford. Advise them not to do it.",
+          "ru": "Друг хочет купить машину, которая ему не по карману. Посоветуй этого не делать.",
+          "answer": "I wouldn't buy it if I were you. It's way too expensive."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I'd ask for a higher salary.",
+          "answer": "If I were you, I'd ask for a higher salary.",
+          "ru": "На твоём месте я бы попросил зарплату повыше."
+        },
+        {
+          "text": "If I were you, ___ call the bank first.",
+          "answer": "If I were you, I'd call the bank first.",
+          "ru": "На твоём месте я бы сначала позвонил в банк."
+        },
+        {
+          "text": "I wouldn't worry about it ___.",
+          "answer": "I wouldn't worry about it if I were you.",
+          "ru": "Я бы на твоём месте не переживал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior developer asks you how to prepare for their first technical interview. Give one piece of advice.",
+          "ru": "Джун спрашивает, как подготовиться к первому техническому собеседованию. Дай один совет.",
+          "model": "If I were you, I'd practice explaining my code out loud. That's what most people struggle with."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "If I would be you, I would take a break.",
+          "model": "If I were you, I'd take a break."
+        },
+        {
+          "instruction": {
+            "en": "Give the same advice in a softer way.",
+            "ru": "Дай тот же совет мягче."
+          },
+          "source": "You should talk to your manager.",
+          "model": "If I were you, I'd talk to your manager."
+        }
+      ],
+      "own": {
+        "en": "A friend can't decide whether to learn to drive. Give them your advice.",
+        "ru": "Друг не может решить, учиться ли водить машину. Дай ему совет."
+      },
+      "examples": [
+        {
+          "en": "If I were you, I'd take the job. It's a great chance.",
+          "ru": "На твоём месте я бы согласился. Это отличный шанс."
+        },
+        {
+          "en": "I wouldn't merge that yet if I were you. The tests are still red.",
+          "ru": "Я бы на твоём месте пока не мержил: тесты ещё красные."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.what-would-you-do-if",
+      "kind": "pattern",
+      "form": "What would you do if …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In the if part, use the past: What would you do if you lost your job? — not if you will lose or if you would lose. The past here doesn't mean past time; it shows the situation is imaginary.",
+        "ru": "В части с if — прошедшее время: What would you do if you lost your job? — не if you will lose и не if you would lose. Прошедшее тут не про прошлое, а про то, что ситуация воображаемая."
+      },
+      "cues": [
+        {
+          "en": "You're chatting with a friend about money. Ask what they'd do with a million dollars.",
+          "ru": "Вы с другом болтаете о деньгах. Спроси, что бы он сделал с миллионом долларов.",
+          "answer": "What would you do if you had a million dollars?"
+        },
+        {
+          "en": "You're interviewing a candidate. Ask how they'd act if they disagreed with their manager's technical decision.",
+          "ru": "Ты проводишь собеседование. Спроси кандидата, как бы он поступил, если бы был не согласен с техническим решением руководителя.",
+          "answer": "What would you do if you disagreed with your manager's technical decision?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ if you could live anywhere?",
+          "answer": "What would you do if you could live anywhere?",
+          "ru": "Что бы ты делал, если бы мог жить где угодно?"
+        },
+        {
+          "text": "What would you do ___ the client changed the requirements a week before the release?",
+          "answer": "What would you do if the client changed the requirements a week before the release?",
+          "ru": "Что бы вы сделали, если бы заказчик поменял требования за неделю до релиза?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You want to understand how your new team handles incidents. Ask a senior colleague about a server crash in the middle of the night.",
+          "ru": "Ты хочешь понять, как новая команда справляется с инцидентами. Спроси старшего коллегу про падение сервера посреди ночи.",
+          "model": "What would you do if the server went down in the middle of the night?"
+        },
+        {
+          "en": "Your landlord wants to raise the rent by 30 percent. Ask a friend for advice.",
+          "ru": "Хозяин квартиры хочет поднять аренду на 30 процентов. Спроси совета у друга.",
+          "model": "My landlord wants to raise the rent by 30 percent. What would you do if you were me?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "What would you do if you will lose your phone abroad?",
+          "model": "What would you do if you lost your phone abroad?"
+        }
+      ],
+      "own": {
+        "en": "Ask a friend a fun “what if” question, then answer it yourself.",
+        "ru": "Задай другу забавный вопрос «а что, если бы…», а потом сам на него ответь."
+      },
+      "examples": [
+        {
+          "en": "What would you do if you didn't have to work?",
+          "ru": "Чем бы ты занимался, если бы не надо было работать?"
+        },
+        {
+          "en": "What would you do if the API suddenly got ten times slower?",
+          "ru": "Что бы вы сделали, если бы API вдруг стал работать в десять раз медленнее?"
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.if-i-had-i-would",
+      "kind": "pattern",
+      "form": "If I had …, I would …",
+      "variants": ["If I had …, I'd …", "If I didn't have …, I'd …", "If I didn't have …, I would …", "If we had …, we'd …", "If we had …, we could …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Unreal present: if + past, would + verb. If I had more time, I would learn Spanish (but I don't have time). Russian puts бы in both parts; English never puts would in the if part: not If I would have more time.",
+        "ru": "Нереальное настоящее: if + прошедшее, would + глагол. If I had more time, I would learn Spanish (но времени нет). В русском «бы» стоит в обеих частях, а в английском в части с if would не бывает: не If I would have more time."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you don't have a dog. Say you'd get one, but your apartment is too small.",
+          "ru": "Друг спрашивает, почему у тебя нет собаки. Скажи, что завёл бы, но квартира слишком маленькая.",
+          "answer": "If I had a bigger apartment, I'd get a dog."
+        },
+        {
+          "en": "Your manager asks why the app still has no dark mode. Explain: with one more developer, you'd add it this month.",
+          "ru": "Менеджер спрашивает, почему в приложении до сих пор нет тёмной темы. Объясни: был бы ещё один разработчик — сделали бы в этом месяце.",
+          "answer": "If we had one more developer, we'd add it this month."
+        },
+        {
+          "en": "Someone asks why you don't travel more. Say you would, but you don't have enough vacation days.",
+          "ru": "Тебя спрашивают, почему ты мало путешествуешь. Скажи, что путешествовал бы, но мало отпускных дней.",
+          "answer": "If I had more vacation days, I would travel a lot more."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ more free time, I'd learn to play the piano.",
+          "answer": "If I had more free time, I'd learn to play the piano.",
+          "ru": "Если бы у меня было больше свободного времени, я бы научился играть на пианино."
+        },
+        {
+          "text": "If I had a car, I ___ visit my parents every weekend.",
+          "answer": "If I had a car, I would visit my parents every weekend.",
+          "ru": "Если бы у меня была машина, я бы ездил к родителям каждые выходные."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what you'd improve in your current project. Say what you'd do with more time.",
+          "ru": "На собеседовании спрашивают, что бы вы улучшили в текущем проекте. Скажи, что сделал бы, будь у тебя больше времени.",
+          "model": "If I had more time, I'd rewrite our old networking layer. It causes most of our bugs."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "If I would have money, I would buy a house.",
+          "model": "If I had money, I would buy a house."
+        }
+      ],
+      "own": {
+        "en": "Say what you would do if you had one extra day off every week.",
+        "ru": "Скажи, что бы ты делал, если бы у тебя был один лишний выходной каждую неделю."
+      },
+      "examples": [
+        {
+          "en": "If I had a garden, I'd grow my own tomatoes.",
+          "ru": "Будь у меня сад, я бы выращивал свои помидоры."
+        },
+        {
+          "en": "If we had better tests, we'd release more often.",
+          "ru": "Будь у нас тесты получше, мы бы выпускались чаще."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.id-if-i-could",
+      "kind": "pattern",
+      "form": "I'd … if I could",
+      "variants": ["I would … if I could"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend invites you to a concert tonight, but you have to work. Say you'd go if it were possible.",
+          "ru": "Друг зовёт на концерт сегодня вечером, но тебе надо работать. Скажи, что пошёл бы, будь это возможно.",
+          "answer": "I'd come if I could, but I have to work tonight."
+        },
+        {
+          "en": "A colleague asks why you don't work from the beach like some people. Say you'd love that — it's just not possible.",
+          "ru": "Коллега спрашивает, почему ты не работаешь с пляжа, как некоторые. Скажи, что с удовольствием бы, да не выходит.",
+          "answer": "Believe me, I'd work from the beach if I could."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'd help you move ___. But I'm out of town that weekend.",
+          "answer": "I'd help you move if I could. But I'm out of town that weekend.",
+          "ru": "Я бы помог тебе с переездом, если бы мог. Но меня не будет в городе в те выходные."
+        },
+        {
+          "text": "___ stay longer if I could, but my flight is at six.",
+          "answer": "I'd stay longer if I could, but my flight is at six.",
+          "ru": "Я бы остался подольше, если бы мог, но у меня рейс в шесть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks if you could start next week. You can't: you have to give your current employer a month's notice. Answer politely.",
+          "ru": "Рекрутер спрашивает, сможете ли вы выйти на следующей неделе. Не можешь: нужно предупредить текущего работодателя за месяц. Ответь вежливо.",
+          "model": "I'd start next week if I could, but I need to give my current employer a month's notice."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you'd do every day if you could.",
+        "ru": "Назови то, что ты бы делал каждый день, если бы мог."
+      },
+      "examples": [
+        {
+          "en": "I'd sleep until noon every day if I could.",
+          "ru": "Если бы мог, спал бы каждый день до обеда."
+        },
+        {
+          "en": "I'd fix it today if I could, but I'm waiting for access to the server.",
+          "ru": "Я бы починил это сегодня, если бы мог, но жду доступа к серверу."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.imagine-if",
+      "kind": "pattern",
+      "form": "Imagine if …",
+      "variants": ["Just imagine if …", "Can you imagine if …?"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You and a friend are stuck in traffic. Dream out loud about cars that could fly.",
+          "ru": "Вы с другом стоите в пробке. Помечтай вслух о машинах, которые умеют летать.",
+          "answer": "Imagine if cars could fly. We'd be home in five minutes."
+        },
+        {
+          "en": "Your team spends hours on manual testing. Say how great it would be if all the tests ran automatically.",
+          "ru": "Команда тратит часы на ручное тестирование. Скажи, как было бы здорово, если бы все тесты запускались автоматически.",
+          "answer": "Imagine if all these tests ran automatically. We'd save hours every week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we didn't have to commute. Two extra hours every day!",
+          "answer": "Imagine if we didn't have to commute. Two extra hours every day!",
+          "ru": "Только представь: не надо ездить на работу. Два лишних часа каждый день!"
+        },
+        {
+          "text": "Imagine ___ the whole app loaded in under a second.",
+          "answer": "Imagine if the whole app loaded in under a second.",
+          "ru": "Представь, если бы всё приложение загружалось меньше чем за секунду."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend complains that learning English is slow. Motivate them: describe how life would change with fluent English.",
+          "ru": "Друг жалуется, что английский даётся медленно. Замотивируй его: опиши, как изменится жизнь, если он будет свободно говорить.",
+          "model": "Imagine if you spoke English fluently. You could work for any company in the world."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of one change in your city or at work and describe how life would be different.",
+        "ru": "Придумай одно изменение в своём городе или на работе и опиши, какой стала бы жизнь."
+      },
+      "examples": [
+        {
+          "en": "Imagine if we won the lottery!",
+          "ru": "Вот бы нам выиграть в лотерею!"
+        },
+        {
+          "en": "Imagine if the build took ten seconds instead of ten minutes.",
+          "ru": "Представь, если бы сборка шла десять секунд, а не десять минут."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.i-wish-i-could",
+      "kind": "pattern",
+      "form": "I wish I could …",
+      "variants": ["I wish we could …", "I wish you could …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For wishes about now, use could or the past after I wish: I wish I could come. I wish I had more time. Not I wish I can. To regret the past, use had + V3: I wish I had studied more.",
+        "ru": "Для желаний о настоящем после I wish ставят could или прошедшее время: I wish I could come. I wish I had more time. Не I wish I can. Сожаление о прошлом — had + третья форма: I wish I had studied more."
+      },
+      "cues": [
+        {
+          "en": "A friend invites you to their birthday in another city, but you can't travel that weekend. Say you're sorry you can't go.",
+          "ru": "Друг зовёт на день рождения в другой город, но в те выходные ты не можешь уехать. Скажи, что очень жаль, что не получится.",
+          "answer": "I wish I could come, but I can't travel that weekend."
+        },
+        {
+          "en": "You watch a colleague give a talk at a conference without notes. Say you'd love to speak like that.",
+          "ru": "Ты смотришь, как коллега выступает на конференции без шпаргалки. Скажи, что хотел бы уметь так же.",
+          "answer": "I wish I could speak like that without any notes."
+        },
+        {
+          "en": "Your kid asks why you can't play with them right now. You'd love to, but you're on a work call.",
+          "ru": "Ребёнок спрашивает, почему ты не можешь сейчас с ним поиграть. Ты бы с радостью, но у тебя рабочий созвон.",
+          "answer": "I wish I could, sweetie, but I'm on a call right now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ stay longer, but I have an early flight.",
+          "answer": "I wish I could stay longer, but I have an early flight.",
+          "ru": "Жаль, что не могу остаться подольше: у меня ранний рейс."
+        },
+        {
+          "text": "I wish ___ help, but I've never worked with that library.",
+          "answer": "I wish I could help, but I've never worked with that library.",
+          "ru": "Хотел бы помочь, но я ни разу не работал с этой библиотекой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The recruiter asks if you can do the final interview on Friday morning. You can't — you have a release. Answer and suggest another time.",
+          "ru": "Рекрутер спрашивает, сможете ли вы пройти финальное собеседование в пятницу утром. Не можешь — у тебя релиз. Ответь и предложи другое время.",
+          "model": "I wish I could, but we have a release on Friday morning. Would Monday work for you?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I wish I can speak Spanish.",
+          "model": "I wish I could speak Spanish."
+        }
+      ],
+      "own": {
+        "en": "Name two things you wish you could do better.",
+        "ru": "Назови две вещи, которые хотел бы уметь делать лучше."
+      },
+      "examples": [
+        {
+          "en": "I wish I could just stay in bed today.",
+          "ru": "Вот бы сегодня просто остаться в кровати."
+        },
+        {
+          "en": "I wish we could release more often, but the review takes a week.",
+          "ru": "Хотелось бы выпускаться чаще, но ревью занимает неделю."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.i-wish-i-knew",
+      "kind": "pattern",
+      "form": "I wish I knew …",
+      "variants": ["I wish we knew …", "I wish I understood …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The app crashes only on some phones, and nobody knows why. Say you'd really like to know the reason.",
+          "ru": "Приложение падает только на некоторых телефонах, и никто не знает почему. Скажи, как тебе хочется узнать причину.",
+          "answer": "I wish I knew why it only crashes on some phones."
+        },
+        {
+          "en": "A friend asks how to cook their grandma's famous soup. You have no idea. Answer.",
+          "ru": "Друг спрашивает, как приготовить знаменитый суп его бабушки. Ты понятия не имеешь. Ответь.",
+          "answer": "I wish I knew! Why don't you call her and ask?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ how to fix my bike myself.",
+          "answer": "I wish I knew how to fix my bike myself.",
+          "ru": "Жаль, что я не умею сам чинить велосипед."
+        },
+        {
+          "text": "I wish I ___ what the client really wants.",
+          "answer": "I wish I knew what the client really wants.",
+          "ru": "Знать бы, чего на самом деле хочет заказчик."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague asks when the new designs will be ready. You have no information. Answer honestly and say what you'll do.",
+          "ru": "Коллега спрашивает, когда будут готовы новые макеты. Информации у тебя нет. Ответь честно и скажи, что сделаешь.",
+          "model": "I wish I knew. Let me ask the designer and get back to you."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you wish you knew more about.",
+        "ru": "Назови то, о чём тебе хотелось бы знать больше."
+      },
+      "examples": [
+        {
+          "en": "I wish I knew more people in this city.",
+          "ru": "Жаль, что я мало кого знаю в этом городе."
+        },
+        {
+          "en": "I wish I understood Gradle better.",
+          "ru": "Хотел бы я лучше разбираться в Gradle."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.suppose",
+      "kind": "pattern",
+      "form": "Suppose …",
+      "variants": ["Supposing …", "Let's suppose …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Suppose at the start of a sentence sets up an imaginary situation: Suppose you had no internet for a week — what would you do? Use the past for unlikely situations and the present for real ones: Suppose it rains — where do we go?",
+        "ru": "Suppose в начале фразы задаёт воображаемую ситуацию: Suppose you had no internet for a week — what would you do? Для маловероятного — прошедшее время, для реального — настоящее: Suppose it rains — where do we go?"
+      },
+      "cues": [
+        {
+          "en": "You're planning a picnic with friends. Ask what you'll do if it rains.",
+          "ru": "Вы с друзьями планируете пикник. Спроси, что будете делать, если пойдёт дождь.",
+          "answer": "Suppose it rains on Saturday. What's our plan B?"
+        },
+        {
+          "en": "In a design discussion, ask the team what happens if the number of users grows ten times.",
+          "ru": "На обсуждении архитектуры спроси команду, что будет, если пользователей станет в десять раз больше.",
+          "answer": "Suppose we had ten times more users. Would this database still work?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ you lost your job tomorrow. What would you do first?",
+          "answer": "Suppose you lost your job tomorrow. What would you do first?",
+          "ru": "Допустим, завтра ты потерял работу. Что бы ты сделал первым делом?"
+        },
+        {
+          "text": "___ the payment fails twice — do we block the account?",
+          "answer": "Supposing the payment fails twice — do we block the account?",
+          "ru": "Предположим, платёж не прошёл дважды. Блокируем аккаунт?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a system design interview, you want to check one edge case: the user goes offline in the middle of a payment. Ask about it.",
+          "ru": "На собеседовании по системному дизайну ты хочешь проверить крайний случай: пользователь теряет сеть посреди оплаты. Спроси об этом.",
+          "model": "Suppose the user goes offline in the middle of a payment. Should we retry automatically?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Set up an imaginary situation about your life next year and ask a friend about it.",
+        "ru": "Придумай воображаемую ситуацию про свою жизнь в следующем году и задай о ней вопрос другу."
+      },
+      "examples": [
+        {
+          "en": "Suppose you could work from anywhere. Where would you go?",
+          "ru": "Допустим, ты мог бы работать откуда угодно. Куда бы поехал?"
+        },
+        {
+          "en": "Let's suppose the cache is empty. What does the screen show?",
+          "ru": "Допустим, кеш пуст. Что показывает экран?"
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.it-would-be-great-if",
+      "kind": "pattern",
+      "form": "It would be great if …",
+      "variants": ["It'd be great if …", "It would be nice if …", "It'd be nice if …", "It would be really helpful if …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "It would be great if … is a soft way to ask for something. Use the past after if: It would be great if you could send it today. Could after if makes the request even more polite.",
+        "ru": "It would be great if … — мягкий способ о чём-то попросить. После if — прошедшее время: It would be great if you could send it today. Could после if делает просьбу ещё вежливее."
+      },
+      "cues": [
+        {
+          "en": "You need a colleague's review today, but you don't want to sound pushy. Ask softly.",
+          "ru": "Тебе нужно ревью коллеги сегодня, но не хочется давить. Попроси мягко.",
+          "answer": "It would be great if you could look at my PR today."
+        },
+        {
+          "en": "Your neighbors play loud music every night. Ask them, very politely, to turn it down after ten.",
+          "ru": "Соседи каждый вечер громко слушают музыку. Очень вежливо попроси их делать тише после десяти.",
+          "answer": "Sorry to bother you, but it would be great if you could keep it down after ten."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we could meet a bit earlier.",
+          "answer": "It would be great if we could meet a bit earlier.",
+          "ru": "Было бы здорово встретиться немного пораньше."
+        },
+        {
+          "text": "It'd be ___ if the bus came on time for once.",
+          "answer": "It'd be nice if the bus came on time for once.",
+          "ru": "Было бы неплохо, если бы автобус хоть раз пришёл вовремя."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you'd like to get feedback even if they don't hire you. Ask politely.",
+          "ru": "В конце собеседования ты хотел бы получить обратную связь, даже если тебя не возьмут. Попроси вежливо.",
+          "model": "It would be great if you could share some feedback, whatever the decision is."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that would make your week easier and say it as a soft request.",
+        "ru": "Подумай, что облегчило бы тебе неделю, и сформулируй это как мягкую просьбу."
+      },
+      "examples": [
+        {
+          "en": "It would be great if you could send me the slides after the call.",
+          "ru": "Было бы здорово, если бы ты прислал мне слайды после созвона."
+        },
+        {
+          "en": "It'd be nice if it stopped raining for a day.",
+          "ru": "Было бы неплохо, если бы дождь хоть денёк не шёл."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.would-you-ever",
+      "kind": "pattern",
+      "form": "Would you ever …?",
+      "variants": ["I'd never …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're chatting about travel. Ask a friend if they'd ever think about living in another country.",
+          "ru": "Вы болтаете о путешествиях. Спроси друга, рассматривал бы он когда-нибудь переезд в другую страну.",
+          "answer": "Would you ever move to another country?"
+        },
+        {
+          "en": "A colleague tells you about their first skydive. Ask if they'd do it again.",
+          "ru": "Коллега рассказывает о своём первом прыжке с парашютом. Спроси, прыгнул бы он ещё раз.",
+          "answer": "Would you ever do it again?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ work for a startup again?",
+          "answer": "Would you ever work for a startup again?",
+          "ru": "Ты бы ещё когда-нибудь пошёл работать в стартап?"
+        },
+        {
+          "text": "Would you ___ go back to Java after Kotlin?",
+          "answer": "Would you ever go back to Java after Kotlin?",
+          "ru": "Ты бы когда-нибудь вернулся на Java после Kotlin?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend tells you they love camping. You'd never sleep in a tent yourself. Ask them a question and say what you think.",
+          "ru": "Друг рассказывает, как любит походы с палаткой. Ты бы сам никогда не стал спать в палатке. Задай ему вопрос и скажи о себе.",
+          "model": "Would you ever go for a whole week? I'd never sleep in a tent, to be honest."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend about something adventurous they might do one day, then answer it yourself.",
+        "ru": "Спроси друга о чём-нибудь рискованном, что он мог бы когда-нибудь сделать, а потом ответь сам."
+      },
+      "examples": [
+        {
+          "en": "— Would you ever get a tattoo? — Maybe a small one.",
+          "ru": "— Ты бы сделал татуировку? — Может, маленькую."
+        },
+        {
+          "en": "Would you ever use a beta library in production?",
+          "ru": "Ты бы стал использовать бета-версию библиотеки в продакшене?"
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.if-it-were-up-to-me",
+      "kind": "pattern",
+      "form": "If it were up to me, …",
+      "variants": ["If it was up to me, …", "If it were my decision, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The team decided to keep the old navigation library. You'd replace it. Say so politely.",
+          "ru": "Команда решила оставить старую библиотеку навигации. Ты бы её заменил. Скажи об этом корректно.",
+          "answer": "If it were up to me, I'd replace it, but I understand the decision."
+        },
+        {
+          "en": "Friends are choosing where to go on vacation. You'd pick the mountains, but the group wants the beach.",
+          "ru": "Друзья выбирают, куда поехать в отпуск. Ты бы выбрал горы, но компания хочет на пляж.",
+          "answer": "If it were up to me, we'd go to the mountains. But the beach is fine too."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, we'd have meetings only twice a week.",
+          "answer": "If it were up to me, we'd have meetings only twice a week.",
+          "ru": "Будь моя воля, созвоны были бы только два раза в неделю."
+        },
+        {
+          "text": "If it was ___, I'd ban phones at dinner.",
+          "answer": "If it was up to me, I'd ban phones at dinner.",
+          "ru": "Будь моя воля, я бы запретил телефоны за ужином."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you'd structure a new Android project. Say what you'd choose if the decision were yours.",
+          "ru": "На собеседовании спрашивают, как бы вы построили новый Android-проект. Скажи, что выбрал бы, если бы решение было за тобой.",
+          "model": "If it were up to me, I'd start with a simple single-module setup and split it into modules as the app grows."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one rule in your city or at work you'd change if it were your decision.",
+        "ru": "Назови одно правило в городе или на работе, которое ты бы поменял, если бы решал сам."
+      },
+      "examples": [
+        {
+          "en": "If it were up to me, Friday would be a day off.",
+          "ru": "Будь моя воля, пятница была бы выходным."
+        },
+        {
+          "en": "If it were up to me, we'd drop support for old Android versions.",
+          "ru": "Если бы решал я, мы бы отказались от поддержки старых версий Android."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.what-would-happen-if",
+      "kind": "pattern",
+      "form": "What would happen if …?",
+      "variants": ["What happens if …?"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You're reviewing a teammate's code. Ask about the case when the network request takes a full minute.",
+          "ru": "Ты смотришь код коллеги. Спроси, что будет, если сетевой запрос займёт целую минуту.",
+          "answer": "What would happen if the request took a full minute?"
+        },
+        {
+          "en": "You're reading the rules of a new board game with friends. Ask about the case when two players have the same score.",
+          "ru": "Вы с друзьями читаете правила новой настольной игры. Спроси, что будет, если у двух игроков одинаковые очки.",
+          "answer": "What happens if two players have the same score?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we just turned the cache off?",
+          "answer": "What would happen if we just turned the cache off?",
+          "ru": "А что будет, если мы просто отключим кеш?"
+        },
+        {
+          "text": "What would ___ if everyone worked four days a week?",
+          "answer": "What would happen if everyone worked four days a week?",
+          "ru": "Что было бы, если бы все работали четыре дня в неделю?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a system design interview, you want to check that your design survives a database failure. Ask the question out loud and start answering.",
+          "ru": "На собеседовании по системному дизайну ты хочешь проверить, переживёт ли твоя схема отказ базы данных. Задай вопрос вслух и начни отвечать.",
+          "model": "What would happen if the database went down? The app would still show the local cache, but users couldn't place new orders."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a “what would happen” question about your city, your job or the world, and answer it.",
+        "ru": "Задай вопрос «что было бы, если…» о своём городе, работе или мире и ответь на него."
+      },
+      "examples": [
+        {
+          "en": "What would happen if we skipped this step?",
+          "ru": "Что будет, если пропустить этот шаг?"
+        },
+        {
+          "en": "What happens if the user rotates the screen here?",
+          "ru": "А что произойдёт, если пользователь повернёт экран на этом месте?"
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.it-would-make-sense-to",
+      "kind": "pattern",
+      "form": "It would make sense to …",
+      "variants": ["It'd make sense to …", "It would make more sense to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The team keeps fixing the same bug in three places. Suggest moving the code into one shared module.",
+          "ru": "Команда чинит один и тот же баг в трёх местах. Предложи вынести код в один общий модуль.",
+          "answer": "It would make sense to move this code into one shared module."
+        },
+        {
+          "en": "A friend wants to buy a car but lives right next to the subway. Suggest car sharing instead.",
+          "ru": "Друг хочет купить машину, хотя живёт прямо у метро. Предложи вместо этого каршеринг.",
+          "answer": "Honestly, it would make more sense to use car sharing."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ book the tickets now, before prices go up.",
+          "answer": "It would make sense to book the tickets now, before prices go up.",
+          "ru": "Есть смысл купить билеты сейчас, пока цены не выросли."
+        },
+        {
+          "text": "It'd make ___ to talk to the designer before we start.",
+          "answer": "It'd make sense to talk to the designer before we start.",
+          "ru": "Было бы логично поговорить с дизайнером, прежде чем начинать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you'd speed up a slow app start. Suggest loading only the first screen's data at startup.",
+          "ru": "На собеседовании спрашивают, как бы вы ускорили медленный запуск приложения. Предложи загружать при старте только данные первого экрана.",
+          "model": "It would make sense to load only the data for the first screen and get the rest later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Suggest one change in your daily routine that would make sense.",
+        "ru": "Предложи одно разумное изменение в своём распорядке дня."
+      },
+      "examples": [
+        {
+          "en": "It would make sense to wait for the new version.",
+          "ru": "Имеет смысл дождаться новой версии."
+        },
+        {
+          "en": "It would make more sense to meet halfway.",
+          "ru": "Логичнее встретиться где-то посередине."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.i-wouldnt",
+      "kind": "pattern",
+      "form": "I wouldn't …",
+      "variants": ["I would not …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "I wouldn't + verb is a soft way to warn someone: I wouldn't eat that. It sounds much friendlier than Don't eat that, which can feel like an order.",
+        "ru": "I wouldn't + глагол — мягкое предупреждение: I wouldn't eat that. Звучит гораздо дружелюбнее, чем Don't eat that, — это может прозвучать как приказ."
+      },
+      "cues": [
+        {
+          "en": "A friend is about to eat sushi that's been in the fridge for a week. Warn them in a soft way.",
+          "ru": "Друг собирается съесть суши, которые неделю лежат в холодильнике. Мягко предупреди его.",
+          "answer": "I wouldn't eat that. It's been there for a week."
+        },
+        {
+          "en": "A new colleague wants to update all the libraries at once right before a release. Warn them gently.",
+          "ru": "Новый коллега хочет обновить все библиотеки разом прямо перед релизом. Мягко предупреди его.",
+          "answer": "I wouldn't update everything right before a release."
+        },
+        {
+          "en": "Your friend is nervous because the interviewer didn't smile once. Tell them not to worry.",
+          "ru": "Друг переживает, что интервьюер ни разу не улыбнулся. Скажи, чтобы не волновался.",
+          "answer": "I wouldn't worry about it. Some people just don't smile much."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ take the highway now. It's always jammed at five.",
+          "answer": "I wouldn't take the highway now. It's always jammed at five.",
+          "ru": "Я бы сейчас не ехал по трассе: в пять там всегда пробка."
+        },
+        {
+          "text": "I ___ call it a bug. It's more like a missing feature.",
+          "answer": "I wouldn't call it a bug. It's more like a missing feature.",
+          "ru": "Я бы не назвал это багом. Скорее, недостающая функция."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In code review, you see a teammate catching every exception and ignoring it. Give soft feedback.",
+          "ru": "На код-ревью ты видишь, что коллега ловит все исключения и игнорирует их. Дай мягкий комментарий.",
+          "model": "I wouldn't catch every exception here. We'll never know what went wrong."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the warning softer.",
+            "ru": "Сделай предупреждение мягче."
+          },
+          "source": "Don't sign the contract today.",
+          "model": "I wouldn't sign the contract today."
+        }
+      ],
+      "own": {
+        "en": "Give a soft warning about something you think is a bad idea.",
+        "ru": "Мягко предупреди о том, что ты считаешь плохой идеей."
+      },
+      "examples": [
+        {
+          "en": "I wouldn't go there on a Saturday. It's way too crowded.",
+          "ru": "Я бы не ходил туда в субботу: слишком много народу."
+        },
+        {
+          "en": "I wouldn't rely on that API. It changes every month.",
+          "ru": "Я бы не полагался на это API: оно меняется каждый месяц."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.in-an-ideal-world",
+      "kind": "pattern",
+      "form": "In an ideal world, …",
+      "variants": ["Ideally, …", "In a perfect world, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks how much you sleep. You'd like eight hours, but in reality it's six.",
+          "ru": "Друг спрашивает, сколько ты спишь. Хотелось бы восемь часов, но на деле — шесть.",
+          "answer": "In an ideal world, eight hours. In reality, it's more like six."
+        },
+        {
+          "en": "Your manager asks about test coverage. Every screen should have tests, but you focus on the critical ones.",
+          "ru": "Менеджер спрашивает о покрытии тестами. Хорошо бы тесты на каждый экран, но вы концентрируетесь на критичных.",
+          "answer": "In an ideal world, every screen would have tests. Right now we focus on the critical ones."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I'd work four days and travel on the fifth.",
+          "answer": "In an ideal world, I'd work four days and travel on the fifth.",
+          "ru": "В идеале я бы работал четыре дня, а на пятый путешествовал."
+        },
+        {
+          "text": "___, we'd release every two weeks.",
+          "answer": "Ideally, we'd release every two weeks.",
+          "ru": "В идеале мы бы выпускались каждые две недели."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you deal with technical debt?” Describe the ideal approach first, then the real one.",
+          "ru": "На собеседовании: «Как вы работаете с техническим долгом?» Опиши сначала идеальный подход, а потом реальный.",
+          "model": "In an ideal world, we'd have a separate sprint for it. In practice, I fix small things as I go and plan bigger ones with the team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your ideal workday, then say what it's really like.",
+        "ru": "Опиши свой идеальный рабочий день, а потом — какой он на самом деле."
+      },
+      "examples": [
+        {
+          "en": "In an ideal world, nobody would need passwords.",
+          "ru": "В идеальном мире пароли были бы никому не нужны."
+        },
+        {
+          "en": "Ideally, we'd get the designs a week before the sprint.",
+          "ru": "В идеале мы бы получали макеты за неделю до спринта."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.if-i-had-to-id",
+      "kind": "pattern",
+      "form": "If I had to …, I'd …",
+      "variants": ["If I had to …, I would …", "If you had to …, what would you …?"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks you to name your favorite city. It's hard, but if you must pick one, it's Lisbon.",
+          "ru": "Друг просит назвать любимый город. Это трудно, но если выбрать один — Лиссабон.",
+          "answer": "That's hard. If I had to choose, I'd say Lisbon."
+        },
+        {
+          "en": "Your manager asks which feature to cut to meet the deadline. You'd cut the chat feature.",
+          "ru": "Менеджер спрашивает, какую фичу убрать, чтобы успеть к сроку. Ты бы убрал чат.",
+          "answer": "If I had to cut something, I'd cut the chat feature."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ pick one book, I'd take the first Harry Potter.",
+          "answer": "If I had to pick one book, I'd take the first Harry Potter.",
+          "ru": "Если бы пришлось выбрать одну книгу, я бы взял первого «Гарри Поттера»."
+        },
+        {
+          "text": "If I had to guess, ___ say it's a memory leak.",
+          "answer": "If I had to guess, I'd say it's a memory leak.",
+          "ru": "Если гадать, я бы сказал, что это утечка памяти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's your favorite Android library?” You like many. Choose one and give a reason.",
+          "ru": "На собеседовании: «Ваша любимая библиотека для Android?» Тебе нравятся многие. Выбери одну и объясни почему.",
+          "model": "If I had to pick one, I'd say Coroutines. They made async code so much easier to read."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "If you had to eat only one dish for a month, what would it be? Answer.",
+        "ru": "Если бы пришлось месяц питаться только одним блюдом, что бы ты выбрал? Ответь."
+      },
+      "examples": [
+        {
+          "en": "If I had to choose, I'd stay in the city.",
+          "ru": "Если выбирать, я бы остался в городе."
+        },
+        {
+          "en": "If I had to describe it in one word, I'd say: fast.",
+          "ru": "Если описать одним словом, я бы сказал: быстро."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.if-only",
+      "kind": "pattern",
+      "form": "If only …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "If only is a stronger I wish. About now: If only I had more time (past form). About the past: If only I had listened to you (had + V3). In careful speech, use were for everyone: If only it were Friday.",
+        "ru": "If only — более эмоциональное I wish. О настоящем: If only I had more time (прошедшая форма). О прошлом: If only I had listened to you (had + третья форма). В аккуратной речи — were для всех лиц: If only it were Friday."
+      },
+      "cues": [
+        {
+          "en": "It's Monday morning, and you're already tired. Dream out loud about the weekend.",
+          "ru": "Утро понедельника, а ты уже устал. Помечтай вслух о выходных.",
+          "answer": "If only it were Saturday."
+        },
+        {
+          "en": "You've been stuck on a bug for hours. Complain that the error message says nothing useful.",
+          "ru": "Ты часами сидишь над багом. Посетуй, что сообщение об ошибке ничего толком не говорит.",
+          "answer": "If only the error message told us something useful."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I had more time to read.",
+          "answer": "If only I had more time to read.",
+          "ru": "Если бы только у меня было больше времени на чтение."
+        },
+        {
+          "text": "If ___ the train were a bit faster!",
+          "answer": "If only the train were a bit faster!",
+          "ru": "Вот бы поезд ехал хоть чуть-чуть быстрее!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend shows you photos from a sunny beach. You're at home in the rain. React.",
+          "ru": "Друг показывает фото с солнечного пляжа, а ты дома под дождём. Отреагируй.",
+          "model": "Wow. If only I could be there right now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say one “if only” wish about your life right now.",
+        "ru": "Скажи одно своё «вот бы» о том, что происходит в жизни сейчас."
+      },
+      "examples": [
+        {
+          "en": "If only I knew what she was thinking.",
+          "ru": "Знать бы, о чём она думает."
+        },
+        {
+          "en": "If only the tests ran faster.",
+          "ru": "Если бы только тесты шли быстрее."
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.how-would-you",
+      "kind": "pattern",
+      "form": "How would you …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You're interviewing a candidate. Ask them how they'd find the reason for a slow screen.",
+          "ru": "Ты проводишь собеседование. Спроси кандидата, как бы он искал причину медленной работы экрана.",
+          "answer": "How would you find out why this screen is slow?"
+        },
+        {
+          "en": "Your friend is thinking about a surprise party for his wife. Ask how he'd keep it a secret.",
+          "ru": "Друг подумывает устроить жене вечеринку-сюрприз. Спроси, как бы он сохранил всё в тайне.",
+          "answer": "How would you keep it a secret? She notices everything."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ explain this to someone who's never coded?",
+          "answer": "How would you explain this to someone who's never coded?",
+          "ru": "Как бы ты объяснил это человеку, который никогда не программировал?"
+        },
+        {
+          "text": "How ___ describe your ideal team?",
+          "answer": "How would you describe your ideal team?",
+          "ru": "Как бы вы описали свою идеальную команду?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're mentoring a junior. Instead of giving the answer, ask how they'd test their new login screen.",
+          "ru": "Ты наставник джуна. Вместо готового ответа спроси, как бы он протестировал свой новый экран входа.",
+          "model": "Good question. How would you test it yourself? Let's start with that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask someone a “how would you” question about a problem you have right now.",
+        "ru": "Задай кому-нибудь вопрос «как бы ты…» о проблеме, которая сейчас у тебя есть."
+      },
+      "examples": [
+        {
+          "en": "How would you spend a free week in Rome?",
+          "ru": "Как бы ты провёл свободную неделю в Риме?"
+        },
+        {
+          "en": "How would you handle a disagreement with a teammate?",
+          "ru": "Как бы вы поступили при разногласии с коллегой?"
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.would-it-help-if",
+      "kind": "pattern",
+      "form": "Would it help if …?",
+      "variants": ["Would it help to …?"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your teammate is overloaded before the release. Offer to take the bug fixes off their plate.",
+          "ru": "Коллега перегружен перед релизом. Предложи забрать у него исправление багов.",
+          "answer": "Would it help if I took the bug fixes?"
+        },
+        {
+          "en": "Your friend is stressed about cooking for ten guests. Offer to bring dessert.",
+          "ru": "Друг в стрессе: готовить на десять гостей. Предложи принести десерт.",
+          "answer": "Would it help if I brought dessert?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I came a bit earlier to set up?",
+          "answer": "Would it help if I came a bit earlier to set up?",
+          "ru": "Тебе поможет, если я приду пораньше и всё подготовлю?"
+        },
+        {
+          "text": "Would it ___ if we split the task into smaller parts?",
+          "answer": "Would it help if we split the task into smaller parts?",
+          "ru": "Может, будет проще, если разбить задачу на части поменьше?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer can't hear you well. Offer to switch to your phone.",
+          "ru": "На собеседовании интервьюер плохо тебя слышит. Предложи перейти на телефон.",
+          "model": "Sorry about that. Would it help if I switched to my phone?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone who's busy this week and offer them help with this question.",
+        "ru": "Вспомни человека, у которого загруженная неделя, и предложи ему помощь таким вопросом."
+      },
+      "examples": [
+        {
+          "en": "Would it help if I sent you an example?",
+          "ru": "Пригодится, если я пришлю пример?"
+        },
+        {
+          "en": "Would it help if we moved the meeting to tomorrow?",
+          "ru": "Будет удобнее, если перенесём встречу на завтра?"
+        }
+      ]
+    },
+    {
+      "id": "hypotheticals-second-conditional.would-you-rather",
+      "kind": "pattern",
+      "form": "Would you rather …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're deciding about dinner with your partner. Ask if they want to eat out or order in.",
+          "ru": "Вы с партнёром решаете насчёт ужина. Спроси, что ему больше хочется: пойти в ресторан или заказать домой.",
+          "answer": "Would you rather eat out or order in tonight?"
+        },
+        {
+          "en": "You're planning a team event. Ask a colleague which they'd prefer: bowling or an escape room.",
+          "ru": "Ты планируешь командное мероприятие. Спроси коллегу, что ему больше по душе: боулинг или квест.",
+          "answer": "Would you rather go bowling or do an escape room?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ live by the sea or in the mountains?",
+          "answer": "Would you rather live by the sea or in the mountains?",
+          "ru": "Где бы ты предпочёл жить — у моря или в горах?"
+        },
+        {
+          "text": "Would you ___ work on new features or fix old bugs?",
+          "answer": "Would you rather work on new features or fix old bugs?",
+          "ru": "Тебе больше нравится делать новые фичи или чинить старые баги?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're on a long drive with friends, and everyone's bored. Start a fun game of hard choices.",
+          "ru": "Вы с друзьями в долгой поездке, всем скучно. Начни весёлую игру «трудный выбор».",
+          "model": "Okay, game time. Would you rather never use your phone again or never eat pizza again?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend a fun “would you rather” question and give your own answer.",
+        "ru": "Задай другу забавный вопрос «что бы ты выбрал» и ответь на него сам."
+      },
+      "examples": [
+        {
+          "en": "Would you rather have a long weekend or a raise?",
+          "ru": "Что бы ты выбрал: длинные выходные или прибавку?"
+        },
+        {
+          "en": "— Would you rather meet today or tomorrow? — Tomorrow, if that's okay.",
+          "ru": "— Тебе удобнее встретиться сегодня или завтра? — Завтра, если можно."
+        }
+      ]
+    }
+  ]
+}

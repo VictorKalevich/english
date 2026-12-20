@@ -1,0 +1,1265 @@
+{
+  "id": "advice-and-obligation",
+  "stage": 2,
+  "order": 110,
+  "title": {
+    "en": "Advice and obligation",
+    "ru": "Советы и обязанности"
+  },
+  "benefit": {
+    "en": "Give advice softly or firmly, explain rules and say what is and isn't necessary — in code review, at work and with friends.",
+    "ru": "Советовать мягко или твёрдо, объяснять правила и говорить, что нужно, а что нет, — на код-ревью, на работе и с друзьями."
+  },
+  "items": [
+    {
+      "id": "advice-and-obligation.youd-better",
+      "kind": "pattern",
+      "form": "You'd better …",
+      "variants": ["You had better …", "We'd better …", "I'd better …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You'd better + verb (no to) is strong advice with a warning: something bad will happen if you don't. You'd better leave now, or you'll miss the train. The negative is You'd better not. It's too strong for polite suggestions to your boss.",
+        "ru": "You'd better + глагол без to — настойчивый совет с предупреждением: иначе будут неприятности. You'd better leave now, or you'll miss the train. Отрицание — You'd better not. Для вежливых предложений начальнику это слишком резко."
+      },
+      "cues": [
+        {
+          "en": "Your friend's train leaves in twenty minutes, and they're still drinking coffee. Warn them.",
+          "ru": "Поезд друга уходит через двадцать минут, а он всё ещё пьёт кофе. Предупреди его.",
+          "answer": "You'd better go now, or you'll miss your train."
+        },
+        {
+          "en": "It's late, and you have a release at 8 a.m. Tell your friends you need to go home.",
+          "ru": "Уже поздно, а у тебя релиз в восемь утра. Скажи друзьям, что тебе пора домой.",
+          "answer": "I'd better go home. I have a release at eight."
+        },
+        {
+          "en": "A teammate is about to tell the client the feature is ready, but QA hasn't tested it. Warn them.",
+          "ru": "Коллега собирается сказать заказчику, что фича готова, но тестировщики её ещё не проверили. Предупреди его.",
+          "answer": "You'd better not tell them yet. QA hasn't tested it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ take an umbrella. It's going to pour.",
+          "answer": "You'd better take an umbrella. It's going to pour.",
+          "ru": "Лучше возьми зонт: будет ливень."
+        },
+        {
+          "text": "We'd ___ book a table. It's Friday night.",
+          "answer": "We'd better book a table. It's Friday night.",
+          "ru": "Надо бы забронировать столик: вечер пятницы всё-таки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague wants to delete an old database table on Friday evening, with no backup. Warn them firmly.",
+          "ru": "Коллега хочет удалить старую таблицу в базе в пятницу вечером, без бэкапа. Твёрдо предупреди его.",
+          "model": "You'd better make a backup first. And honestly, I'd wait until Monday."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "You'd better to call her today.",
+          "model": "You'd better call her today."
+        }
+      ],
+      "own": {
+        "en": "Give a friend a strong warning about something they're about to do.",
+        "ru": "Твёрдо предупреди друга насчёт того, что он собирается сделать."
+      },
+      "examples": [
+        {
+          "en": "You'd better charge your phone before the trip.",
+          "ru": "Зарядил бы ты телефон перед поездкой."
+        },
+        {
+          "en": "We'd better fix this before the client sees it.",
+          "ru": "Лучше бы нам починить это, пока заказчик не увидел."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.youre-supposed-to",
+      "kind": "pattern",
+      "form": "You're supposed to …",
+      "variants": ["You are supposed to …", "We're supposed to …", "I'm supposed to …", "It's supposed to …", "… is supposed to …", "You're not supposed to …", "We're not supposed to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Be supposed to means the rules, a plan or other people expect something: You're supposed to wear a helmet. It's supposed to rain = the forecast says so. Don't drop be: not You supposed to.",
+        "ru": "Be supposed to — так положено по правилам, плану или ожиданиям: You're supposed to wear a helmet. It's supposed to rain — так обещает прогноз. Be не пропускают: не You supposed to."
+      },
+      "cues": [
+        {
+          "en": "A new colleague asks about the team's rules for pull requests. Explain: every PR needs two approvals.",
+          "ru": "Новый коллега спрашивает о правилах команды для пулреквестов. Объясни: каждому PR нужны два одобрения.",
+          "answer": "We're supposed to get two approvals for every PR."
+        },
+        {
+          "en": "Your friend is parking right in front of a fire station. Tell them it's against the rules.",
+          "ru": "Друг паркуется прямо перед пожарной частью. Скажи, что так нельзя по правилам.",
+          "answer": "You're not supposed to park here. It's a fire station."
+        },
+        {
+          "en": "Your friend asks about the weather for your trip. The forecast says it will be sunny.",
+          "ru": "Друг спрашивает про погоду в вашей поездке. Прогноз обещает солнце.",
+          "answer": "It's supposed to be sunny all weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ check in two hours before the flight.",
+          "answer": "You're supposed to check in two hours before the flight.",
+          "ru": "Регистрироваться положено за два часа до вылета."
+        },
+        {
+          "text": "This button is ___ open the settings, but nothing happens.",
+          "answer": "This button is supposed to open the settings, but nothing happens.",
+          "ru": "Эта кнопка вообще-то должна открывать настройки, но ничего не происходит."
+        },
+        {
+          "text": "___ be at the dentist at three, so I need to leave now.",
+          "answer": "I'm supposed to be at the dentist at three, so I need to leave now.",
+          "ru": "Мне к трём к стоматологу, так что пора выходить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how your team handles releases. Explain the rule: nobody deploys on Fridays.",
+          "ru": "На собеседовании спрашивают, как ваша команда работает с релизами. Объясни правило: по пятницам никто не деплоит.",
+          "model": "We're not supposed to deploy on Fridays. If something breaks, nobody wants to fix it on the weekend."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "You supposed to sign here.",
+          "model": "You're supposed to sign here."
+        }
+      ],
+      "own": {
+        "en": "Name one rule at your job or in your building that everyone is expected to follow.",
+        "ru": "Назови одно правило на работе или в доме, которое все должны соблюдать."
+      },
+      "examples": [
+        {
+          "en": "You're supposed to take this medicine after meals.",
+          "ru": "Это лекарство полагается принимать после еды."
+        },
+        {
+          "en": "Isn't the build supposed to be faster now?",
+          "ru": "А разве сборка теперь не должна идти быстрее?"
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.have-you-considered",
+      "kind": "pattern",
+      "form": "Have you considered …?",
+      "variants": ["Have you thought about …?", "Have you thought of …?", "Did you consider …?"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After consider, use -ing: Have you considered using WorkManager? Not consider to use. A question like this is a soft way to suggest something without telling people what to do.",
+        "ru": "После consider — -ing: Have you considered using WorkManager? Не consider to use. Такой вопрос — мягкий способ что-то предложить, не указывая человеку, что делать."
+      },
+      "cues": [
+        {
+          "en": "A friend complains about their long commute. Gently suggest moving closer to work.",
+          "ru": "Друг жалуется на долгую дорогу до работы. Мягко предложи переехать поближе.",
+          "answer": "Have you considered moving closer to work?"
+        },
+        {
+          "en": "In code review, a teammate runs a long upload in a thread that dies when the app closes. Suggest WorkManager as a question.",
+          "ru": "На код-ревью ты видишь, что коллега запускает долгую загрузку в потоке, который умирает при закрытии приложения. Предложи WorkManager в форме вопроса.",
+          "answer": "Have you considered using WorkManager for this?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ asking for a raise? You've been there for three years.",
+          "answer": "Have you considered asking for a raise? You've been there for three years.",
+          "ru": "Ты не думал попросить прибавку? Ты там уже три года."
+        },
+        {
+          "text": "Have you ___ taking a few days off?",
+          "answer": "Have you thought about taking a few days off?",
+          "ru": "Ты не думал взять пару выходных?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer describes a slow image list in their app. Suggest a solution as a polite question.",
+          "ru": "На собеседовании интервьюер описывает медленный список с картинками в их приложении. Предложи решение в форме вежливого вопроса.",
+          "model": "Have you considered loading small previews first and the full image only when the user opens it?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Have you considered to learn Python?",
+          "model": "Have you considered learning Python?"
+        }
+      ],
+      "own": {
+        "en": "A friend wants to save money. Suggest one idea as a question.",
+        "ru": "Друг хочет начать экономить. Предложи одну идею в форме вопроса."
+      },
+      "examples": [
+        {
+          "en": "Have you considered taking the train instead?",
+          "ru": "А ты не думал поехать поездом?"
+        },
+        {
+          "en": "Have you thought about splitting this class in two?",
+          "ru": "Ты не думал разбить этот класс на два?"
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.you-dont-have-to",
+      "kind": "pattern",
+      "form": "You don't have to …",
+      "variants": ["You do not have to …", "We don't have to …", "I don't have to …", "You don't need to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You don't have to = it isn't necessary: You don't have to come (you can if you want). You can't / mustn't = it's forbidden: You can't smoke here. Russian «не надо» can mean both, so choose carefully.",
+        "ru": "You don't have to — «не обязательно»: You don't have to come (можно и прийти). You can't / mustn't — «нельзя»: You can't smoke here. Русское «не надо» бывает и тем и другим, так что выбирай внимательно."
+      },
+      "cues": [
+        {
+          "en": "A friend offers to bring food to your party. Say it's not necessary — you've got everything.",
+          "ru": "Друг предлагает принести еды на вечеринку. Скажи, что не нужно — у тебя всё есть.",
+          "answer": "Thanks, but you don't have to bring anything. We've got everything."
+        },
+        {
+          "en": "A new teammate is worried about the daily written report. Explain that it's optional.",
+          "ru": "Новый коллега переживает из-за ежедневного письменного отчёта. Объясни, что он необязательный.",
+          "answer": "Don't worry, you don't have to write it every day. It's optional."
+        },
+        {
+          "en": "Tomorrow is a holiday. Tell your kid they can sleep as long as they want.",
+          "ru": "Завтра праздник. Скажи ребёнку, что можно спать сколько хочется.",
+          "answer": "You don't have to get up early tomorrow. It's a holiday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ answer right now. Think about it.",
+          "answer": "You don't have to answer right now. Think about it.",
+          "ru": "Не обязательно отвечать прямо сейчас. Подумай."
+        },
+        {
+          "text": "We don't ___ rewrite everything. Let's just fix the login.",
+          "answer": "We don't have to rewrite everything. Let's just fix the login.",
+          "ru": "Не обязательно всё переписывать. Давай просто починим вход."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior on your team stays online until 10 p.m. every day. Tell them it's not expected.",
+          "ru": "Джун из твоей команды каждый день сидит в сети до десяти вечера. Скажи ему, что этого никто не ждёт.",
+          "model": "Hey, you don't have to stay online that late. Nobody expects that."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say that it's optional, not forbidden.",
+            "ru": "Скажи, что это необязательно, а не запрещено."
+          },
+          "source": "You mustn't wear a suit to the interview.",
+          "model": "You don't have to wear a suit to the interview."
+        }
+      ],
+      "own": {
+        "en": "Name two things you don't have to do this weekend — and you're happy about it.",
+        "ru": "Назови две вещи, которые тебе не нужно делать в эти выходные, — и ты этому рад."
+      },
+      "examples": [
+        {
+          "en": "You don't have to finish it today. Monday is fine.",
+          "ru": "Не обязательно доделывать сегодня — понедельник тоже подойдёт."
+        },
+        {
+          "en": "We don't have to agree on everything.",
+          "ru": "Мы не обязаны во всём соглашаться."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.we-need-to",
+      "kind": "pattern",
+      "form": "We need to …",
+      "variants": ["We'll need to …", "We really need to …", "I need to …", "We don't need to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The app is crashing for many users after the update. Tell the team what to do first: roll back.",
+          "ru": "После обновления приложение падает у многих пользователей. Скажи команде, что сделать первым делом: откатиться.",
+          "answer": "We need to roll back right now."
+        },
+        {
+          "en": "Your fridge is almost empty, and guests are coming tomorrow. Tell your partner.",
+          "ru": "Холодильник почти пустой, а завтра придут гости. Скажи партнёру.",
+          "answer": "We need to go shopping tonight. The fridge is empty."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ talk about the budget before Friday.",
+          "answer": "We need to talk about the budget before Friday.",
+          "ru": "Нам надо обсудить бюджет до пятницы."
+        },
+        {
+          "text": "We'll ___ update the docs after this change.",
+          "answer": "We'll need to update the docs after this change.",
+          "ru": "После этого изменения придётся обновить документацию."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a planning meeting, the team wants to add five new features. You think the old crashes come first. Say so clearly.",
+          "ru": "На планировании команда хочет добавить пять новых фич. Ты считаешь, что сначала — старые падения. Скажи это прямо.",
+          "model": "Before we add anything new, we need to fix the crashes. Users are leaving because of them."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say three things you need to do before the end of the month.",
+        "ru": "Назови три дела, которые тебе нужно сделать до конца месяца."
+      },
+      "examples": [
+        {
+          "en": "We need to leave in ten minutes.",
+          "ru": "Нам выходить через десять минут."
+        },
+        {
+          "en": "We really need to write this down somewhere.",
+          "ru": "Это точно нужно где-то записать."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.id-recommend",
+      "kind": "pattern",
+      "form": "I'd recommend …",
+      "variants": ["I would recommend …", "I recommend …", "I'd definitely recommend …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After recommend, use -ing, a noun or that + verb: I'd recommend booking early. I'd recommend that you book early. Not recommend you to book — a very common mistake.",
+        "ru": "После recommend — -ing, существительное или that + глагол: I'd recommend booking early. I'd recommend that you book early. Не recommend you to book — очень частая ошибка."
+      },
+      "cues": [
+        {
+          "en": "A friend is going to Rome for the first time. Advise them to buy museum tickets online.",
+          "ru": "Друг впервые едет в Рим. Посоветуй купить билеты в музеи онлайн.",
+          "answer": "I'd recommend buying the museum tickets online. The lines are crazy."
+        },
+        {
+          "en": "A junior asks which course to take to learn coroutines. Advise starting with the official Kotlin docs.",
+          "ru": "Джун спрашивает, какой курс пройти по корутинам. Посоветуй начать с официальной документации Kotlin.",
+          "answer": "I'd recommend starting with the official Kotlin docs."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the fish. It's the best thing on the menu.",
+          "answer": "I'd recommend the fish. It's the best thing on the menu.",
+          "ru": "Рекомендую рыбу — лучшее, что есть в меню."
+        },
+        {
+          "text": "I'd ___ talking to the team lead before you change the API.",
+          "answer": "I'd recommend talking to the team lead before you change the API.",
+          "ru": "Советую поговорить с тимлидом, прежде чем менять API."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how a new developer should start in a big legacy codebase. Give your recommendation.",
+          "ru": "На собеседовании спрашивают, с чего новому разработчику начинать в большом легаси-проекте. Дай свою рекомендацию.",
+          "model": "I'd recommend starting with one small bug fix. You learn the build, the tests and the review process at once."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I recommend you to use the latest version.",
+          "model": "I'd recommend using the latest version."
+        }
+      ],
+      "own": {
+        "en": "Recommend a book, a film or a place to a friend, and say why.",
+        "ru": "Порекомендуй другу книгу, фильм или место и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "I'd recommend leaving early. Traffic gets bad after four.",
+          "ru": "Советую выехать пораньше: после четырёх начинаются пробки."
+        },
+        {
+          "en": "I'd definitely recommend this library. It saved us a lot of time.",
+          "ru": "Однозначно рекомендую эту библиотеку: она сэкономила нам кучу времени."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.id-suggest",
+      "kind": "pattern",
+      "form": "I'd suggest …",
+      "variants": ["I would suggest …", "I suggest …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After suggest, use -ing or (that) + person + verb: I'd suggest waiting. I'd suggest we wait. Not suggest you to wait and not suggest to wait — both are very common mistakes.",
+        "ru": "После suggest — -ing или (that) + лицо + глагол: I'd suggest waiting. I'd suggest we wait. Не suggest you to wait и не suggest to wait — обе ошибки очень частые."
+      },
+      "cues": [
+        {
+          "en": "The team is arguing about two designs. Propose testing both with real users.",
+          "ru": "Команда спорит о двух вариантах дизайна. Предложи проверить оба на реальных пользователях.",
+          "answer": "I'd suggest testing both with real users."
+        },
+        {
+          "en": "Your friends can't agree on a restaurant. Propose the Thai place near the station.",
+          "ru": "Друзья не могут выбрать ресторан. Предложи тайский рядом с вокзалом.",
+          "answer": "I'd suggest the Thai place near the station. It's quick and cheap."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we take a short break and come back to this.",
+          "answer": "I'd suggest we take a short break and come back to this.",
+          "ru": "Предлагаю сделать небольшой перерыв и потом вернуться к этому."
+        },
+        {
+          "text": "I'd ___ asking the client before we change anything.",
+          "answer": "I'd suggest asking the client before we change anything.",
+          "ru": "Я бы предложил спросить заказчика, прежде чем что-то менять."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a system design interview, they ask how to store the user's chat history on the phone. Propose a solution.",
+          "ru": "На собеседовании по системному дизайну спрашивают, как хранить историю чатов на телефоне. Предложи решение.",
+          "model": "I'd suggest using Room. It works well with Flow, so the UI updates automatically."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I suggest you to restart the phone.",
+          "model": "I'd suggest restarting the phone."
+        }
+      ],
+      "own": {
+        "en": "Suggest one change to how your team or family plans the week.",
+        "ru": "Предложи одно изменение в том, как твоя команда или семья планирует неделю."
+      },
+      "examples": [
+        {
+          "en": "I'd suggest we start with the login screen.",
+          "ru": "Предлагаю начать с экрана входа."
+        },
+        {
+          "en": "I'd suggest calling them instead of writing another email.",
+          "ru": "Я бы предложил позвонить им, а не писать ещё одно письмо."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.its-a-good-idea-to",
+      "kind": "pattern",
+      "form": "It's a good idea to …",
+      "variants": ["It is a good idea to …", "It's not a good idea to …", "It might be a good idea to …", "It's probably a good idea to …", "It's always a good idea to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend is going hiking in the mountains. Advise them to check the weather the night before.",
+          "ru": "Друг идёт в поход в горы. Посоветуй проверить погоду накануне вечером.",
+          "answer": "It's a good idea to check the weather the night before."
+        },
+        {
+          "en": "A colleague is about to run a big migration. Advise them to test it on a copy first.",
+          "ru": "Коллега собирается запустить большую миграцию. Посоветуй сначала проверить её на копии.",
+          "answer": "It might be a good idea to test it on a copy first."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ arrive a few minutes early.",
+          "answer": "It's a good idea to arrive a few minutes early.",
+          "ru": "Лучше приехать на несколько минут раньше."
+        },
+        {
+          "text": "It's not a good ___ to drink coffee after six.",
+          "answer": "It's not a good idea to drink coffee after six.",
+          "ru": "Пить кофе после шести — не лучшая идея."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what you do before starting a big feature. Answer with one piece of advice.",
+          "ru": "На собеседовании спрашивают, что вы делаете перед началом большой фичи. Ответь одним советом.",
+          "model": "I think it's a good idea to write a short plan and share it with the team first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give a tourist two tips about your city.",
+        "ru": "Дай туристу два совета про твой город."
+      },
+      "examples": [
+        {
+          "en": "It's always a good idea to keep some cash.",
+          "ru": "Немного наличных всегда не помешает."
+        },
+        {
+          "en": "It's probably a good idea to ask the designer first.",
+          "ru": "Наверное, стоит сначала спросить дизайнера."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.you-might-want-to",
+      "kind": "pattern",
+      "form": "You might want to …",
+      "variants": ["You may want to …", "You might wanna …", "You might not want to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You might want to … sounds like a guess, but in English it's often a polite warning or instruction: You might want to save your work — the laptop is about to die. It's very common in code reviews and emails.",
+        "ru": "You might want to … звучит как предположение, но в английском это часто вежливое предупреждение или указание: You might want to save your work — the laptop is about to die. Очень часто встречается в код-ревью и письмах."
+      },
+      "cues": [
+        {
+          "en": "In code review, you notice a teammate forgot to handle an empty list. Point it out politely.",
+          "ru": "На код-ревью ты замечаешь, что коллега забыл обработать пустой список. Вежливо укажи на это.",
+          "answer": "You might want to handle the empty list here."
+        },
+        {
+          "en": "Your friend's sweater is on inside out right before a date. Tell them gently.",
+          "ru": "Перед свиданием у друга свитер надет наизнанку. Мягко скажи ему.",
+          "answer": "You might want to check your sweater. It's inside out."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ bring a jacket. It gets cold at night.",
+          "answer": "You might want to bring a jacket. It gets cold at night.",
+          "ru": "Возьми куртку: ночью бывает холодно."
+        },
+        {
+          "text": "You might ___ to restart Android Studio. It's acting weird.",
+          "answer": "You might want to restart Android Studio. It's acting weird.",
+          "ru": "Перезапусти-ка Android Studio: она странно себя ведёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new colleague is about to push directly to the main branch. Warn them in a friendly way.",
+          "ru": "Новый коллега собирается запушить прямо в главную ветку. Предупреди по-дружески.",
+          "model": "You might want to open a PR instead. Pushing to main is blocked anyway."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give someone a polite warning or tip with this phrase.",
+        "ru": "Дай кому-нибудь вежливое предупреждение или совет с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "You might want to sit down for this news.",
+          "ru": "Тебе лучше сесть, прежде чем услышишь эту новость."
+        },
+        {
+          "en": "You might want to update the README too.",
+          "ru": "Неплохо бы ещё обновить README."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.it-wouldnt-hurt-to",
+      "kind": "pattern",
+      "form": "It wouldn't hurt to …",
+      "variants": ["It won't hurt to …", "It doesn't hurt to …", "It never hurts to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend has a job interview tomorrow. Suggest reading about the company first — it can only help.",
+          "ru": "У друга завтра собеседование. Предложи почитать о компании — хуже точно не будет.",
+          "answer": "It wouldn't hurt to read a bit about the company tonight."
+        },
+        {
+          "en": "Your team's code is fine, but there are very few tests. Gently suggest adding some.",
+          "ru": "Код у команды в порядке, но тестов совсем мало. Мягко предложи добавить.",
+          "answer": "It's fine, but it wouldn't hurt to add a few more tests."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ call your grandma more often.",
+          "answer": "It wouldn't hurt to call your grandma more often.",
+          "ru": "Не помешало бы звонить бабушке почаще."
+        },
+        {
+          "text": "It never ___ to ask.",
+          "answer": "It never hurts to ask.",
+          "ru": "Спросить никогда не повредит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you'd change anything in your last team's process. Suggest something small and useful.",
+          "ru": "На собеседовании спрашивают, поменяли бы вы что-то в процессах прошлой команды. Предложи что-то небольшое и полезное.",
+          "model": "It wouldn't hurt to have short demos at the end of every sprint. People would see the progress."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one small habit it wouldn't hurt you to start.",
+        "ru": "Назови одну небольшую привычку, которую тебе не помешало бы завести."
+      },
+      "examples": [
+        {
+          "en": "It wouldn't hurt to double-check the address.",
+          "ru": "Не помешает ещё раз проверить адрес."
+        },
+        {
+          "en": "It doesn't hurt to have a backup plan.",
+          "ru": "Запасной план никогда не помешает."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.make-sure",
+      "kind": "pattern",
+      "form": "Make sure …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Make sure + you + verb in the present: Make sure you lock the door. Not Make sure you will lock. Make sure to + verb is fine too: Make sure to lock the door.",
+        "ru": "Make sure + you + глагол в настоящем времени: Make sure you lock the door. Не make sure you will lock. Можно и make sure to + глагол: Make sure to lock the door."
+      },
+      "cues": [
+        {
+          "en": "Your friend is leaving your apartment last. Remind them to lock the door.",
+          "ru": "Друг уходит из твоей квартиры последним. Напомни закрыть дверь на ключ.",
+          "answer": "Make sure you lock the door when you leave."
+        },
+        {
+          "en": "A teammate is preparing the release build. Remind them to update the version number.",
+          "ru": "Коллега готовит релизную сборку. Напомни обновить номер версии.",
+          "answer": "Make sure you update the version number."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ you drink enough water on the flight.",
+          "answer": "Make sure you drink enough water on the flight.",
+          "ru": "Пей в полёте побольше воды."
+        },
+        {
+          "text": "Just ___ the tests pass before you merge.",
+          "answer": "Just make sure the tests pass before you merge.",
+          "ru": "Главное — чтобы тесты проходили, прежде чем мержить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you avoid breaking things when you change old code. Answer.",
+          "ru": "На собеседовании спрашивают, как вы не ломаете старый код, когда его меняете. Ответь.",
+          "model": "First, I make sure there are tests around that code. If there aren't, I write a few before I change anything."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Make sure you will take your passport.",
+          "model": "Make sure you take your passport."
+        }
+      ],
+      "own": {
+        "en": "Give a friend two reminders before a trip.",
+        "ru": "Дай другу два напоминания перед поездкой."
+      },
+      "examples": [
+        {
+          "en": "Make sure you get some sleep before the exam.",
+          "ru": "Обязательно выспись перед экзаменом."
+        },
+        {
+          "en": "I'll make sure everyone gets the link.",
+          "ru": "Я прослежу, чтобы ссылка была у всех."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.youve-got-to",
+      "kind": "pattern",
+      "form": "You've got to …",
+      "variants": ["You have got to …", "You gotta …", "I've got to …", "We've got to …", "I gotta …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Have got to means the same as have to, but it's more spoken and emotional: You've got to try this cake! In fast speech, it sounds like gotta: I gotta go. Write gotta only in chat messages.",
+        "ru": "Have got to значит то же, что have to, но звучит разговорнее и эмоциональнее: You've got to try this cake! В быстрой речи — gotta: I gotta go. Писать gotta можно только в переписке."
+      },
+      "cues": [
+        {
+          "en": "You just watched an amazing series. Tell a friend they absolutely must watch it.",
+          "ru": "Ты только что посмотрел потрясающий сериал. Скажи другу, что он обязан его посмотреть.",
+          "answer": "You've got to watch it. It's amazing."
+        },
+        {
+          "en": "You're on the phone with a friend, but your meeting is starting. End the call quickly.",
+          "ru": "Ты говоришь по телефону с другом, но начинается твоя встреча. Быстро закончи разговор.",
+          "answer": "Sorry, I've got to go. My meeting is starting."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ try the pizza here. It's the best in town.",
+          "answer": "You've got to try the pizza here. It's the best in town.",
+          "ru": "Ты обязан попробовать здесь пиццу. Лучшая в городе."
+        },
+        {
+          "text": "We've ___ finish this today. No excuses.",
+          "answer": "We've got to finish this today. No excuses.",
+          "ru": "Мы должны закончить это сегодня. Без отговорок."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend says they're too busy to take a vacation this year. Disagree with feeling.",
+          "ru": "Друг говорит, что слишком занят и в этом году отпуска не будет. Возрази эмоционально.",
+          "model": "Come on, you've got to take a break. You'll burn out."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Recommend something to a friend with real excitement.",
+        "ru": "С настоящим восторгом порекомендуй другу что-нибудь."
+      },
+      "examples": [
+        {
+          "en": "You've got to see the view from up there.",
+          "ru": "Ты обязательно должен увидеть вид оттуда."
+        },
+        {
+          "en": "I've got to say, the new design looks great.",
+          "ru": "Должен сказать, новый дизайн выглядит отлично."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.theres-no-need-to",
+      "kind": "pattern",
+      "form": "There's no need to …",
+      "variants": ["There is no need to …", "No need to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague apologizes again and again for a small mistake. Tell them it's okay.",
+          "ru": "Коллега снова и снова извиняется за мелкую ошибку. Скажи, что всё в порядке.",
+          "answer": "Hey, there's no need to apologize. It happens."
+        },
+        {
+          "en": "Your friend wants to take a taxi to the station. It's a five-minute walk. Tell them.",
+          "ru": "Друг хочет вызвать такси до вокзала, а туда пять минут пешком. Скажи ему.",
+          "answer": "There's no need to take a taxi. It's a five-minute walk."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ print the tickets. They're on your phone.",
+          "answer": "There's no need to print the tickets. They're on your phone.",
+          "ru": "Билеты печатать не нужно — они у тебя в телефоне."
+        },
+        {
+          "text": "No ___ to rush. We have plenty of time.",
+          "answer": "No need to rush. We have plenty of time.",
+          "ru": "Торопиться незачем, времени полно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In code review, a junior added complex caching for a screen that opens once a day. Kindly tell them it's not necessary.",
+          "ru": "На код-ревью джун добавил сложное кеширование для экрана, который открывают раз в день. По-доброму скажи, что это лишнее.",
+          "model": "Nice work, but there's no need to cache this. The screen loads once a day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a guest coming to your home what they don't need to bring or do.",
+        "ru": "Скажи гостю, который придёт к тебе домой, что ему не нужно приносить или делать."
+      },
+      "examples": [
+        {
+          "en": "There's no need to shout. I can hear you.",
+          "ru": "Не надо кричать, я тебя слышу."
+        },
+        {
+          "en": "No need to restart the app. The change works right away.",
+          "ru": "Перезапускать приложение не нужно: изменения применяются сразу."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.the-best-thing-to-do-is",
+      "kind": "pattern",
+      "form": "The best thing to do is …",
+      "variants": ["The best thing you can do is …", "The best thing would be to …", "The best thing to do would be …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend spilled water on their laptop. Tell them what to do first: turn it off and let it dry.",
+          "ru": "Друг залил ноутбук водой. Скажи, что сделать первым делом: выключить и дать просохнуть.",
+          "answer": "The best thing to do is turn it off and let it dry for a couple of days."
+        },
+        {
+          "en": "A teammate asks how to learn a huge new codebase. Advise: pick a small bug and fix it.",
+          "ru": "Коллега спрашивает, как разобраться в огромном новом проекте. Посоветуй: взять маленький баг и починить.",
+          "answer": "The best thing you can do is pick a small bug and fix it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ wait until the price goes down.",
+          "answer": "The best thing to do is wait until the price goes down.",
+          "ru": "Лучше всего — подождать, пока цена снизится."
+        },
+        {
+          "text": "When you're lost, the best ___ is stay where you are.",
+          "answer": "When you're lost, the best thing to do is stay where you are.",
+          "ru": "Если заблудился, лучше всего оставаться на месте."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what you do when you don't understand a task. Answer.",
+          "ru": "На собеседовании спрашивают, что вы делаете, если не понимаете задачу. Ответь.",
+          "model": "I think the best thing to do is ask questions early, before I write any code."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give advice for a bad day: what's the best thing to do?",
+        "ru": "Дай совет на случай плохого дня: что лучше всего сделать?"
+      },
+      "examples": [
+        {
+          "en": "The best thing to do is just be honest with her.",
+          "ru": "Лучше всего — просто честно ей сказать."
+        },
+        {
+          "en": "The best thing would be to split this into two tickets.",
+          "ru": "Лучше всего разбить это на две задачи."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.id-avoid",
+      "kind": "pattern",
+      "form": "I'd avoid …",
+      "variants": ["I would avoid …", "I'd try to avoid …", "Try to avoid …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "After avoid, use -ing: I'd avoid using global state. Not avoid to use.",
+        "ru": "После avoid — -ing: I'd avoid using global state. Не avoid to use."
+      },
+      "cues": [
+        {
+          "en": "A friend plans to drive to the airport on Friday at five. Advise against that time.",
+          "ru": "Друг собирается ехать в аэропорт в пятницу в пять. Посоветуй не ехать в это время.",
+          "answer": "I'd avoid driving at five on a Friday. Leave earlier."
+        },
+        {
+          "en": "In code review, a teammate uses a global variable to share data between screens. Advise against it.",
+          "ru": "На код-ревью ты видишь, что коллега передаёт данные между экранами через глобальную переменную. Посоветуй так не делать.",
+          "answer": "I'd avoid using a global variable here. It's hard to test."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ that restaurant. The service is terrible.",
+          "answer": "I'd avoid that restaurant. The service is terrible.",
+          "ru": "Я бы обходил этот ресторан стороной: обслуживание ужасное."
+        },
+        {
+          "text": "Try to ___ long meetings on Fridays.",
+          "answer": "Try to avoid long meetings on Fridays.",
+          "ru": "Старайся не ставить длинные встречи на пятницу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an architecture interview, they ask how you'd pass data from a ViewModel to the UI. Mention one thing you'd stay away from.",
+          "ru": "На собеседовании по архитектуре спрашивают, как бы вы передавали данные из ViewModel в UI. Назови одну вещь, которой бы избегал.",
+          "model": "I'd use a StateFlow. And I'd avoid keeping a reference to the Activity in the ViewModel — that's a classic memory leak."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I'd avoid to use this library.",
+          "model": "I'd avoid using this library."
+        }
+      ],
+      "own": {
+        "en": "Name one thing you'd avoid when you travel, and say why.",
+        "ru": "Назови то, чего ты бы избегал в поездках, и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "I'd avoid the city center on weekends.",
+          "ru": "По выходным я бы не совался в центр."
+        },
+        {
+          "en": "I'd try to avoid adding new libraries right before a release.",
+          "ru": "Я бы старался не подключать новые библиотеки прямо перед релизом."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.youre-not-allowed-to",
+      "kind": "pattern",
+      "form": "You're not allowed to …",
+      "variants": ["You aren't allowed to …", "We're not allowed to …", "I'm not allowed to …", "You're allowed to …", "Are we allowed to …?", "… isn't allowed", "… aren't allowed …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Russian «нельзя» is not It is not allowed to …. Say You're not allowed to smoke here, You can't smoke here or Smoking isn't allowed here. The same goes for «можно»: You're allowed to bring one bag.",
+        "ru": "«Здесь нельзя курить» — это не It is not allowed to smoke here. Говорят You're not allowed to smoke here, You can't smoke here или Smoking isn't allowed here. Так же с «можно»: You're allowed to bring one bag."
+      },
+      "cues": [
+        {
+          "en": "A tourist starts taking photos in a museum where it's forbidden. Tell them politely.",
+          "ru": "Турист начинает фотографировать в музее, где это запрещено. Вежливо скажи ему.",
+          "answer": "Excuse me, you're not allowed to take photos in here."
+        },
+        {
+          "en": "A new colleague asks if they can install any apps on the work laptop. Explain the rule: only approved ones.",
+          "ru": "Новый коллега спрашивает, можно ли ставить любые программы на рабочий ноутбук. Объясни правило: только одобренные.",
+          "answer": "We're not allowed to install anything that isn't on the approved list."
+        },
+        {
+          "en": "Your friend asks about the airline's rules. One small bag is free.",
+          "ru": "Друг спрашивает про правила авиакомпании. Одна небольшая сумка — бесплатно.",
+          "answer": "You're allowed to bring one small bag for free."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ park here after eight.",
+          "answer": "You're not allowed to park here after eight.",
+          "ru": "После восьми здесь парковаться нельзя."
+        },
+        {
+          "text": "Are we ___ bring our own food?",
+          "answer": "Are we allowed to bring our own food?",
+          "ru": "А со своей едой можно?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask you to show code from your last job. You can't — it's under an NDA. Explain.",
+          "ru": "На собеседовании просят показать код с прошлой работы. Нельзя — он под NDA. Объясни.",
+          "model": "I'm afraid I'm not allowed to share it. It's under an NDA. But I can show you my side project."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "It is not allowed to smoke here.",
+          "model": "You're not allowed to smoke here."
+        }
+      ],
+      "own": {
+        "en": "Name two things you're not allowed to do at work or in your building.",
+        "ru": "Назови две вещи, которые нельзя делать у тебя на работе или в доме."
+      },
+      "examples": [
+        {
+          "en": "Dogs aren't allowed on the beach in summer.",
+          "ru": "Летом на пляж с собаками нельзя."
+        },
+        {
+          "en": "We're not allowed to deploy without a second approval.",
+          "ru": "Деплоить без второго одобрения нельзя."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.the-key-is-to",
+      "kind": "pattern",
+      "form": "The key is to …",
+      "variants": ["The key is …", "The key thing is to …", "The trick is to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks how you stay calm at interviews. Share your main secret: prepare stories in advance.",
+          "ru": "Друг спрашивает, как ты сохраняешь спокойствие на собеседованиях. Поделись главным секретом: заранее готовить истории.",
+          "answer": "The key is to prepare a few stories in advance."
+        },
+        {
+          "en": "A colleague asks how to make the app start faster. Say the main thing: do less work at startup.",
+          "ru": "Коллега спрашивает, как ускорить запуск приложения. Скажи главное: делать при старте меньше работы.",
+          "answer": "The key is to do as little as possible at startup."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ start small and keep going.",
+          "answer": "The key is to start small and keep going.",
+          "ru": "Главное — начать с малого и не останавливаться."
+        },
+        {
+          "text": "The ___ is to add the pasta when the water is really boiling.",
+          "answer": "The trick is to add the pasta when the water is really boiling.",
+          "ru": "Секрет в том, чтобы класть макароны, когда вода по-настоящему кипит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you'd do a big refactoring without breaking the app. Give your main principle.",
+          "ru": "На собеседовании спрашивают, как провести большой рефакторинг и ничего не сломать. Назови свой главный принцип.",
+          "model": "The key is to do it in small steps. Every step goes to production, so we always have a working app."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share your key to learning something new.",
+        "ru": "Поделись своим главным секретом в изучении нового."
+      },
+      "examples": [
+        {
+          "en": "The key is to practice a little every day.",
+          "ru": "Главное — понемногу заниматься каждый день."
+        },
+        {
+          "en": "The key is to keep the ViewModel free of Android classes.",
+          "ru": "Главное — не тянуть в ViewModel классы Android."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.dont-bother",
+      "kind": "pattern",
+      "form": "Don't bother …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend wants to cook dinner after a long day. Tell them not to — you'll order pizza.",
+          "ru": "Друг хочет готовить ужин после долгого дня. Скажи, что не надо — вы закажете пиццу.",
+          "answer": "Don't bother cooking. Let's just order pizza."
+        },
+        {
+          "en": "A colleague wants to fix a small bug on an old screen. That screen is being deleted next week.",
+          "ru": "Коллега хочет починить мелкий баг на старом экране. Этот экран удаляют на следующей неделе.",
+          "answer": "Don't bother with that one. We're deleting the screen next week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ calling the store. They never answer.",
+          "answer": "Don't bother calling the store. They never answer.",
+          "ru": "Не трать время на звонок в магазин: они никогда не берут трубку."
+        },
+        {
+          "text": "Don't ___ to wait for me. I'll be late.",
+          "answer": "Don't bother to wait for me. I'll be late.",
+          "ru": "Не жди меня, я задержусь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend wants to see a new movie. You saw it, and it was terrible. Tell them.",
+          "ru": "Друг хочет пойти на новый фильм. Ты его видел, и он ужасен. Скажи ему.",
+          "model": "Don't bother. I saw it last week, and it's really boring."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Warn someone not to waste their time on something.",
+        "ru": "Предупреди кого-нибудь, чтобы не тратил время на что-то."
+      },
+      "examples": [
+        {
+          "en": "Don't bother ironing it. Nobody will notice.",
+          "ru": "Можешь не гладить — никто не заметит."
+        },
+        {
+          "en": "Don't bother writing tests for this prototype. We'll throw it away.",
+          "ru": "На этот прототип тесты можно не писать: мы его всё равно выкинем."
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.i-was-told-to",
+      "kind": "pattern",
+      "form": "I was told to …",
+      "variants": ["We were told to …", "I've been told …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "At the airport, a stranger asks why you're standing in this line. A staff member sent you here.",
+          "ru": "В аэропорту незнакомец спрашивает, почему ты стоишь в этой очереди. Сюда тебя направил сотрудник.",
+          "answer": "I was told to wait here for the next desk."
+        },
+        {
+          "en": "Your manager asks why you stopped working on the payment screen. The product owner asked you to switch to bugs.",
+          "ru": "Менеджер спрашивает, почему ты бросил экран оплаты. Владелец продукта попросил переключиться на баги.",
+          "answer": "I was told to focus on the bugs first. The product owner asked me yesterday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ bring my passport, so here it is.",
+          "answer": "I was told to bring my passport, so here it is.",
+          "ru": "Мне сказали взять паспорт, так что вот он."
+        },
+        {
+          "text": "We were ___ keep it secret until the launch.",
+          "answer": "We were told to keep it secret until the launch.",
+          "ru": "Нам велели держать это в секрете до запуска."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask why you didn't take part in architecture decisions at your last job. Explain: the tech lead made them, and you implemented them.",
+          "ru": "На собеседовании спрашивают, почему вы не участвовали в архитектурных решениях на прошлой работе. Объясни: решения принимал техлид, а ты их реализовывал.",
+          "model": "Our tech lead made those decisions, and I was told to implement them. That's why I'm looking for more ownership now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a time someone told you to do something you didn't agree with.",
+        "ru": "Расскажи о случае, когда тебе велели сделать что-то, с чем ты не был согласен."
+      },
+      "examples": [
+        {
+          "en": "I was told to come back tomorrow.",
+          "ru": "Мне сказали прийти завтра."
+        },
+        {
+          "en": "I've been told the meeting is canceled. Is that right?",
+          "ru": "Мне сказали, что встречу отменили. Это так?"
+        }
+      ]
+    },
+    {
+      "id": "advice-and-obligation.do-i-need-to",
+      "kind": "pattern",
+      "form": "Do I need to …?",
+      "variants": ["Do I have to …?", "Do we need to …?", "Do you need to …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're invited to a friend's dinner party. Ask if you should bring anything.",
+          "ru": "Друг пригласил тебя на ужин. Спроси, нужно ли что-нибудь принести.",
+          "answer": "Do I need to bring anything?"
+        },
+        {
+          "en": "You're starting at a new company. Ask HR if you have to come to the office on the first day.",
+          "ru": "Ты выходишь на новую работу. Спроси HR, нужно ли приходить в офис в первый день.",
+          "answer": "Do I need to come to the office on my first day?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ book in advance, or can I just come?",
+          "answer": "Do I need to book in advance, or can I just come?",
+          "ru": "Нужно бронировать заранее или можно просто прийти?"
+        },
+        {
+          "text": "Do I ___ sign anything?",
+          "answer": "Do I have to sign anything?",
+          "ru": "Мне нужно что-то подписывать?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the recruiter mentions a test task. Ask if there's a deadline for it.",
+          "ru": "В конце собеседования рекрутер упоминает тестовое задание. Спроси, есть ли у него срок.",
+          "model": "Do I need to send it by a certain date, or is it flexible?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You're traveling to a new country. Ask two questions about what's necessary.",
+        "ru": "Ты едешь в новую страну. Задай два вопроса о том, что необходимо сделать."
+      },
+      "examples": [
+        {
+          "en": "Do I need to get a visa for a short trip?",
+          "ru": "Нужна ли мне виза для короткой поездки?"
+        },
+        {
+          "en": "Do we need to update the tests too?",
+          "ru": "Тесты тоже нужно обновлять?"
+        }
+      ]
+    }
+  ]
+}

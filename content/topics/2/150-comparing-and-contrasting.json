@@ -1,0 +1,1234 @@
+{
+  "id": "comparing-and-contrasting",
+  "stage": 2,
+  "order": 150,
+  "title": {
+    "en": "Comparing and contrasting",
+    "ru": "Сравнения"
+  },
+  "benefit": {
+    "en": "Compare options, cities, jobs and technologies — and explain at an interview why one is better than the other.",
+    "ru": "Сравнивать варианты, города, работы и технологии — и объяснять на собеседовании, почему одно лучше другого."
+  },
+  "items": [
+    {
+      "id": "comparing-and-contrasting.compared-to",
+      "kind": "pattern",
+      "form": "Compared to …",
+      "variants": ["Compared with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Compared to (or with) … means «по сравнению с»: Compared to Java, Kotlin is shorter. Not Comparing with Java or In compare with Java. Put the main idea after the comma.",
+        "ru": "Compared to (или with) … — «по сравнению с»: Compared to Java, Kotlin is shorter. Не Comparing with Java и не In compare with Java. Главная мысль — после запятой."
+      },
+      "cues": [
+        {
+          "en": "A friend asks about your new apartment. It's much bigger than the old one. Answer.",
+          "ru": "Друг спрашивает про новую квартиру. Она гораздо больше старой. Ответь.",
+          "answer": "Compared to my old place, it's huge."
+        },
+        {
+          "en": "Your manager asks about the new build setup. Builds now take two minutes instead of ten.",
+          "ru": "Менеджер спрашивает о новой настройке сборки. Теперь сборка идёт две минуты вместо десяти.",
+          "answer": "Compared to the old setup, builds are five times faster."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ last year, prices have gone up a lot.",
+          "answer": "Compared to last year, prices have gone up a lot.",
+          "ru": "По сравнению с прошлым годом цены сильно выросли."
+        },
+        {
+          "text": "Compared ___ other apps, ours uses very little memory.",
+          "answer": "Compared with other apps, ours uses very little memory.",
+          "ru": "В сравнении с другими приложениями наше расходует очень мало памяти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do you prefer Jetpack Compose?” Compare it with the old XML layouts.",
+          "ru": "На собеседовании: «Почему вы предпочитаете Jetpack Compose?» Сравни его со старыми XML-разметками.",
+          "model": "Compared to XML layouts, Compose needs much less code, and the UI is easier to preview and test."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "In compare with my old job, this one is calmer.",
+          "model": "Compared to my old job, this one is calmer."
+        }
+      ],
+      "own": {
+        "en": "Compare your life now with your life five years ago.",
+        "ru": "Сравни свою жизнь сейчас с тем, какой она была пять лет назад."
+      },
+      "examples": [
+        {
+          "en": "Compared to the city, life here is so quiet.",
+          "ru": "По сравнению с городом здесь так тихо."
+        },
+        {
+          "en": "Compared with Retrofit, this client is pretty basic.",
+          "ru": "По сравнению с Retrofit этот клиент довольно простой."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.unlike",
+      "kind": "pattern",
+      "form": "Unlike …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Unlike + noun shows a difference: Unlike my brother, I hate coffee. Compare similar things: Unlike Java, Kotlin has null safety — not Unlike Java, I like Kotlin (Java and I aren't the same kind of thing).",
+        "ru": "Unlike + существительное — «в отличие от»: Unlike my brother, I hate coffee. Сравнивают однородное: Unlike Java, Kotlin has null safety — а не Unlike Java, I like Kotlin (Java и «я» — вещи несравнимые)."
+      },
+      "cues": [
+        {
+          "en": "Your sister loves big parties, but you prefer quiet evenings. Describe the difference, starting with her.",
+          "ru": "Твоя сестра обожает шумные вечеринки, а ты предпочитаешь тихие вечера. Опиши разницу, начав с неё.",
+          "answer": "Unlike my sister, I prefer quiet evenings at home."
+        },
+        {
+          "en": "Your new team writes tests for everything; your old team didn't. Describe the new team.",
+          "ru": "Новая команда пишет тесты на всё, а старая не писала. Опиши новую команду.",
+          "answer": "Unlike my old team, this team writes tests for everything."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ most big cities, this one is safe at night.",
+          "answer": "Unlike most big cities, this one is safe at night.",
+          "ru": "В отличие от большинства крупных городов, здесь ночью безопасно."
+        },
+        {
+          "text": "This phone, ___ the old one, charges really fast.",
+          "answer": "This phone, unlike the old one, charges really fast.",
+          "ru": "Этот телефон, в отличие от старого, заряжается очень быстро."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask why you chose a native app over a cross-platform one. Point out one key difference.",
+          "ru": "На собеседовании спрашивают, почему вы выбрали нативное приложение, а не кроссплатформенное. Укажи одно ключевое отличие.",
+          "model": "Unlike cross-platform apps, a native app gets new Android features on day one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare yourself with someone in your family. Say how you're different.",
+        "ru": "Сравни себя с кем-нибудь из семьи. Скажи, чем вы отличаетесь."
+      },
+      "examples": [
+        {
+          "en": "Unlike last summer, this one has been really hot.",
+          "ru": "В отличие от прошлого лета, это выдалось очень жарким."
+        },
+        {
+          "en": "Unlike Java, Kotlin makes you think about null.",
+          "ru": "В отличие от Java, Kotlin заставляет думать о null."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.whereas",
+      "kind": "linker",
+      "form": "…, whereas …",
+      "variants": ["…, while …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Whereas joins two opposite facts in one sentence: I like tea, whereas my brother drinks only coffee. In speech, while often does the same job. Put a comma before it.",
+        "ru": "Whereas соединяет два противоположных факта в одном предложении: I like tea, whereas my brother drinks only coffee. В речи то же часто делает while. Перед ним ставят запятую."
+      },
+      "cues": [
+        {
+          "en": "Explain the difference between you and your best friend: you get up at six, he sleeps until noon.",
+          "ru": "Объясни разницу между тобой и лучшим другом: ты встаёшь в шесть, а он спит до обеда.",
+          "answer": "I get up at six, whereas he sleeps until noon."
+        },
+        {
+          "en": "An interviewer asks about unit tests and UI tests. Explain: unit tests are fast; UI tests are slow but closer to the user.",
+          "ru": "Интервьюер спрашивает про юнит-тесты и UI-тесты. Объясни: юнит-тесты быстрые, а UI-тесты медленные, зато ближе к пользователю.",
+          "answer": "Unit tests are fast, whereas UI tests are slow but closer to what the user sees."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The north is cold and rainy, ___ the south is warm all year.",
+          "answer": "The north is cold and rainy, whereas the south is warm all year.",
+          "ru": "На севере холодно и дождливо, а на юге тепло круглый год."
+        },
+        {
+          "text": "Some people learn by reading, ___ others need to try things.",
+          "answer": "Some people learn by reading, while others need to try things.",
+          "ru": "Одни учатся по книгам, а другим нужно всё попробовать самим."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's the difference between a junior and a senior developer?” Answer in one or two sentences.",
+          "ru": "На собеседовании: «Чем джун отличается от сеньора?» Ответь одним-двумя предложениями.",
+          "model": "A junior needs clear tasks, whereas a senior can take an unclear problem and turn it into a plan."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare two people you know well in one sentence.",
+        "ru": "Сравни двух хорошо знакомых тебе людей одним предложением."
+      },
+      "examples": [
+        {
+          "en": "My old job was stable, whereas this one is more exciting.",
+          "ru": "Старая работа была стабильной, а эта интереснее."
+        },
+        {
+          "en": "SharedPreferences is fine for small settings, whereas a database handles lots of data.",
+          "ru": "SharedPreferences годятся для мелких настроек, а база данных справляется с большими объёмами."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.the-main-difference-is",
+      "kind": "pattern",
+      "form": "The main difference is …",
+      "variants": ["The main difference between … is …", "The biggest difference is …", "The key difference is …", "One big difference is …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say the difference between A and B, not the difference of A and B or the difference A and B: The main difference between them is the price.",
+        "ru": "Говорят the difference between A and B, а не difference of и не difference A and B: The main difference between them is the price."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why two phones with the same camera have such different prices. Explain: it's the battery.",
+          "ru": "Друг спрашивает, почему два телефона с одинаковой камерой так по-разному стоят. Объясни: дело в батарее.",
+          "answer": "The main difference is the battery. The expensive one lasts two days."
+        },
+        {
+          "en": "At an interview, you're asked to compare a list and a set in Kotlin. Start with the most important point.",
+          "ru": "На собеседовании просят сравнить list и set в Kotlin. Начни с главного.",
+          "answer": "The main difference is that a set can't have duplicates."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ between the two plans is the price.",
+          "answer": "The main difference between the two plans is the price.",
+          "ru": "Главная разница между двумя тарифами — в цене."
+        },
+        {
+          "text": "The biggest ___ is the team. Here, people actually help each other.",
+          "answer": "The biggest difference is the team. Here, people actually help each other.",
+          "ru": "Самая большая разница — в команде. Здесь люди действительно помогают друг другу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Someone asks how living in a small town is different from living in a big city. Name the most important thing.",
+          "ru": "Тебя спрашивают, чем жизнь в маленьком городе отличается от жизни в большом. Назови самое важное.",
+          "model": "The main difference is the pace. In a small town, nobody's in a hurry."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what makes your weekdays and your weekends most different.",
+        "ru": "Скажи, чем сильнее всего отличаются твои будни от выходных."
+      },
+      "examples": [
+        {
+          "en": "The main difference between them is the price.",
+          "ru": "Главное различие между ними — цена."
+        },
+        {
+          "en": "The key difference is that coroutines are much lighter than threads.",
+          "ru": "Ключевое отличие в том, что корутины гораздо легче потоков."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.different-from",
+      "kind": "collocation",
+      "form": "different from …",
+      "variants": ["different than …", "differs from …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Say different from (Americans also say different than): Life here is different from what I expected. Not different of or different with. Very different, a lot different and totally different are all common.",
+        "ru": "Говорят different from (американцы ещё different than): Life here is different from what I expected. Не different of и не different with. Часто: very different, a lot different, totally different."
+      },
+      "cues": [
+        {
+          "en": "You visited a country for the first time, and it wasn't what you expected. Tell a friend.",
+          "ru": "Ты впервые побывал в одной стране, и она оказалась не такой, как ты ожидал. Расскажи другу.",
+          "answer": "It was totally different from what I expected."
+        },
+        {
+          "en": "An interviewer asks how this job would change things for you. Name one way it's not like your current job.",
+          "ru": "Интервьюер спрашивает, что для вас изменится на этой работе. Назови одно отличие от текущей.",
+          "answer": "It's different from my current job because I'd work on a product, not on client projects."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Working remotely is very ___ working in an office.",
+          "answer": "Working remotely is very different from working in an office.",
+          "ru": "Работать удалённо — совсем не то же, что работать в офисе."
+        },
+        {
+          "text": "The new version looks ___ the old one, but it works the same.",
+          "answer": "The new version looks different from the old one, but it works the same.",
+          "ru": "Новая версия выглядит иначе, чем старая, но работает так же."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks if your new manager is like your old one. Say they're not alike at all and give one example.",
+          "ru": "Друг спрашивает, похож ли новый начальник на прежнего. Скажи, что совсем не похож, и приведи пример.",
+          "model": "Not at all. She's really different from my old manager. She gives us a lot more freedom."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "My opinion is different of yours.",
+          "model": "My opinion is different from yours."
+        }
+      ],
+      "own": {
+        "en": "Say how your city is not like another city you know.",
+        "ru": "Скажи, чем твой город не похож на другой знакомый тебе город."
+      },
+      "examples": [
+        {
+          "en": "Kids today are so different from us at their age.",
+          "ru": "Нынешние дети совсем не такие, какими были мы в их возрасте."
+        },
+        {
+          "en": "This bug is different from the one we saw last week.",
+          "ru": "Этот баг не тот, что мы видели на прошлой неделе."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.theyre-pretty-similar",
+      "kind": "pattern",
+      "form": "They're pretty similar",
+      "variants": ["They are pretty similar", "They're very similar", "They're really similar", "pretty similar", "similar to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Say similar to, not similar with or similar on: Your phone is similar to mine. Russian «похож на» is similar to or looks like: He looks like his dad.",
+        "ru": "Говорят similar to, а не similar with или similar on: Your phone is similar to mine. Русское «похож на» — similar to или looks like: He looks like his dad."
+      },
+      "cues": [
+        {
+          "en": "A friend asks which of two coffee machines to buy. You think there's very little difference.",
+          "ru": "Друг спрашивает, какую из двух кофемашин купить. Ты считаешь, что разницы почти нет.",
+          "answer": "Honestly, they're pretty similar. Just get the cheaper one."
+        },
+        {
+          "en": "A junior asks which of two popular image-loading libraries to learn. Say they work in almost the same way.",
+          "ru": "Джун спрашивает, какую из двух популярных библиотек для загрузки картинок учить. Скажи, что работают они почти одинаково.",
+          "answer": "They're pretty similar, so learn either one. The ideas are the same."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The two apartments are ___, but one has a balcony.",
+          "answer": "The two apartments are pretty similar, but one has a balcony.",
+          "ru": "Обе квартиры очень похожи, но в одной есть балкон."
+        },
+        {
+          "text": "Kotlin's syntax is ___ Swift's in many ways.",
+          "answer": "Kotlin's syntax is similar to Swift's in many ways.",
+          "ru": "Синтаксис Kotlin во многом похож на синтаксис Swift."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Someone asks about two neighborhoods you've lived in. Say they're alike and name one small difference.",
+          "ru": "Тебя спрашивают про два района, где ты жил. Скажи, что они похожи, и назови одно небольшое отличие.",
+          "model": "They're pretty similar. Both are quiet and green, but the second one has better cafés."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Your idea is similar with mine.",
+          "model": "Your idea is similar to mine."
+        }
+      ],
+      "own": {
+        "en": "Name two things, places or people that are alike, and say how.",
+        "ru": "Назови две похожие вещи, места или двух людей и скажи, чем они похожи."
+      },
+      "examples": [
+        {
+          "en": "Spanish and Italian are pretty similar.",
+          "ru": "Испанский и итальянский довольно похожи."
+        },
+        {
+          "en": "Our approach is similar to what most teams do.",
+          "ru": "Наш подход похож на то, как работает большинство команд."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.its-not-as-as",
+      "kind": "pattern",
+      "form": "It's not as … as …",
+      "variants": ["It isn't as … as …", "… isn't as … as …", "… aren't as … as …", "… wasn't as … as …", "… not as … as …", "… just as … as …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Not as + adjective + as is a soft way to say “less”: It's not as cold as yesterday. Use the plain adjective, not the comparative: not as cheap as, not not as cheaper as. For equal things, use just as … as: just as fast as.",
+        "ru": "Not as + прилагательное + as — мягкий способ сказать «менее»: It's not as cold as yesterday. Прилагательное в обычной форме: not as cheap as, а не not as cheaper as. Для равенства — just as … as: just as fast as."
+      },
+      "cues": [
+        {
+          "en": "Friends warned you the exam would be terrible. It was easier than that. Tell them.",
+          "ru": "Друзья пугали, что экзамен будет ужасным. Он оказался легче. Скажи им.",
+          "answer": "It's not as hard as everyone said."
+        },
+        {
+          "en": "Your manager wants to replace an old library with a new, popular one. Say the new one is less stable.",
+          "ru": "Менеджер хочет заменить старую библиотеку на новую популярную. Скажи, что новая менее стабильная.",
+          "answer": "The new one isn't as stable as the old one yet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The movie isn't ___ the book.",
+          "answer": "The movie isn't as good as the book.",
+          "ru": "Фильм хуже книги."
+        },
+        {
+          "text": "___ expensive as I thought.",
+          "answer": "It's not as expensive as I thought.",
+          "ru": "Это не так дорого, как я думал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Is Kotlin Multiplatform ready for production?” Give a careful answer comparing it with native code.",
+          "ru": "На собеседовании: «Готов ли Kotlin Multiplatform для продакшена?» Дай осторожный ответ, сравнив с нативным кодом.",
+          "model": "It's getting there, but the tooling isn't as mature as native Android yet."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say the same in a softer way, without “worse”.",
+            "ru": "Скажи то же мягче, без «worse»."
+          },
+          "source": "This hotel is worse than the last one.",
+          "model": "This hotel isn't as good as the last one."
+        }
+      ],
+      "own": {
+        "en": "Compare two seasons, cities or jobs, saying one has less of something.",
+        "ru": "Сравни два времени года, города или работы: скажи, в чём одно уступает другому."
+      },
+      "examples": [
+        {
+          "en": "It's not as cold as yesterday.",
+          "ru": "Сегодня не так холодно, как вчера."
+        },
+        {
+          "en": "The emulator isn't as fast as a real phone.",
+          "ru": "Эмулятор работает не так быстро, как настоящий телефон."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.nowhere-near-as-as",
+      "kind": "pattern",
+      "form": "nowhere near as … as …",
+      "variants": ["not nearly as … as …", "nowhere near as …", "not nearly as …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend says a movie sequel is as good as the first one. You think it's much worse.",
+          "ru": "Друг говорит, что продолжение фильма не хуже первой части. Ты считаешь, что намного хуже.",
+          "answer": "No way. It's nowhere near as good as the first one."
+        },
+        {
+          "en": "Someone asks if your small side project is as popular as the big apps. It's much smaller.",
+          "ru": "Тебя спрашивают, так же ли популярен твой небольшой пет-проект, как крупные приложения. Он намного скромнее.",
+          "answer": "Oh, it's nowhere near as popular as those. It has a few thousand users."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This winter is ___ cold as last winter.",
+          "answer": "This winter is nowhere near as cold as last winter.",
+          "ru": "Нынешняя зима и близко не такая холодная, как прошлая."
+        },
+        {
+          "text": "The new laptop is not ___ as heavy as my old one.",
+          "answer": "The new laptop is not nearly as heavy as my old one.",
+          "ru": "Новый ноутбук намного легче моего старого."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if your current project's code is perfect. Be honest: it's improving, but far from where you want it.",
+          "ru": "На собеседовании спрашивают, идеален ли код в вашем текущем проекте. Будь честен: он становится лучше, но до желаемого далеко.",
+          "model": "Honestly, it's nowhere near as clean as I'd like, but we improve it a bit with every release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something that is much worse than people say.",
+        "ru": "Назови то, что намного хуже, чем о нём говорят."
+      },
+      "examples": [
+        {
+          "en": "The traffic is nowhere near as bad as in the city.",
+          "ru": "Пробки тут и близко не такие, как в городе."
+        },
+        {
+          "en": "Our old CI was not nearly as fast as this one.",
+          "ru": "Наш старый CI был куда медленнее этого."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.way-better-than",
+      "kind": "pattern",
+      "form": "… is way better than …",
+      "variants": ["… way better than …", "… way … than …", "… much … than …", "… a lot … than …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "To make a comparison stronger, put much, a lot, way (casual) or far before the comparative: way better, much cheaper, a lot more expensive. Not very better or more better. And it's than, not then: better than ever.",
+        "ru": "Чтобы усилить сравнение, перед сравнительной степенью ставят much, a lot, way (разговорное) или far: way better, much cheaper, a lot more expensive. Не very better и не more better. И после неё — than, не then: better than ever."
+      },
+      "cues": [
+        {
+          "en": "A friend asks about the new pizza place compared to the old one. The new one is much better.",
+          "ru": "Друг спрашивает, как новая пиццерия по сравнению со старой. Новая намного лучше.",
+          "answer": "The new place is way better than the old one."
+        },
+        {
+          "en": "A teammate asks whether to use the new testing tool. It's much faster than the old one. Recommend it.",
+          "ru": "Коллега спрашивает, стоит ли переходить на новый инструмент для тестов. Он гораздо быстрее старого. Порекомендуй.",
+          "answer": "Definitely. It's way faster than the old one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Trains here are ___ buses. They're never late.",
+          "answer": "Trains here are way better than buses. They're never late.",
+          "ru": "Поезда тут намного лучше автобусов: они никогда не опаздывают."
+        },
+        {
+          "text": "Coroutines are much easier to read ___ callbacks.",
+          "answer": "Coroutines are much easier to read than callbacks.",
+          "ru": "Корутины читать гораздо проще, чем колбэки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you switch to the new navigation library?” Say it's much better and give one reason.",
+          "ru": "На собеседовании: «Почему вы перешли на новую библиотеку навигации?» Скажи, что она намного лучше, и назови одну причину.",
+          "model": "It's way better than what we had. Type-safe arguments alone saved us a lot of crashes."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistakes.",
+            "ru": "Исправь ошибки."
+          },
+          "source": "This phone is more better then my old one.",
+          "model": "This phone is way better than my old one."
+        }
+      ],
+      "own": {
+        "en": "Name something in your life now that's much better than it was before.",
+        "ru": "Назови то, что сейчас в твоей жизни намного лучше, чем было раньше."
+      },
+      "examples": [
+        {
+          "en": "Homemade food is way better than takeout.",
+          "ru": "Домашняя еда куда лучше еды навынос."
+        },
+        {
+          "en": "The new version is a lot more stable than the last one.",
+          "ru": "Новая версия гораздо стабильнее предыдущей."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.twice-as-as",
+      "kind": "pattern",
+      "form": "twice as … as …",
+      "variants": ["three times as … as …", "half as … as …", "… times as … as …", "… times … than …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "To say how many times, use twice as / three times as + adjective + as: It's twice as big as our old apartment. Three times faster than is also very common in speech. Not two times more big.",
+        "ru": "Чтобы сказать «во сколько раз», используют twice as / three times as + прилагательное + as: It's twice as big as our old apartment. В речи часто и three times faster than. Не two times more big."
+      },
+      "cues": [
+        {
+          "en": "Your rent went from 500 to 1,000 dollars a month. Complain to a friend.",
+          "ru": "Твоя аренда выросла с 500 до 1000 долларов в месяц. Пожалуйся другу.",
+          "answer": "I'm paying twice as much as last year."
+        },
+        {
+          "en": "After your optimization, the app starts in one second instead of three. Report it.",
+          "ru": "После твоей оптимизации приложение запускается за секунду вместо трёх. Доложи.",
+          "answer": "The app now starts three times faster than before."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new office is ___ big as the old one.",
+          "answer": "The new office is twice as big as the old one.",
+          "ru": "Новый офис в два раза больше старого."
+        },
+        {
+          "text": "This route takes ___ long as the highway, but it's prettier.",
+          "answer": "This route takes twice as long as the highway, but it's prettier.",
+          "ru": "Этой дорогой ехать вдвое дольше, чем по трассе, зато красивее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you describe your caching work. Requests dropped from 10,000 to 5,000 a day. Explain the effect.",
+          "ru": "На собеседовании ты рассказываешь о работе над кешированием. Запросов стало 5 000 в день вместо 10 000. Объясни эффект.",
+          "model": "After we added caching, the app made half as many requests as before."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare two things in your life and say how many times bigger, longer or more expensive one is.",
+        "ru": "Сравни две вещи в своей жизни и скажи, во сколько раз одна больше, дольше или дороже другой."
+      },
+      "examples": [
+        {
+          "en": "Flights in summer cost twice as much as in spring.",
+          "ru": "Летом билеты стоят вдвое дороже, чем весной."
+        },
+        {
+          "en": "The new phone charges three times as fast as the old one.",
+          "ru": "Новый телефон заряжается в три раза быстрее старого."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.the-more-the-more",
+      "kind": "pattern",
+      "form": "The more …, the more …",
+      "variants": ["The more …, the less …", "The more …, the …", "The less …, the more …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "The more …, the more … means «чем больше…, тем больше…». Start both parts with the: The more you practice, the easier it gets. Not More you practice, more easy it is. With short adjectives, use -er: the sooner, the better.",
+        "ru": "The more …, the more … — «чем больше…, тем больше…». Обе части начинаются с the: The more you practice, the easier it gets. Не More you practice, more easy it is. С короткими прилагательными — -er: the sooner, the better."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how to get better at speaking English. Say that practice makes it easier and easier.",
+          "ru": "Друг спрашивает, как лучше заговорить по-английски. Скажи, что с практикой становится всё легче.",
+          "answer": "The more you speak, the easier it gets."
+        },
+        {
+          "en": "In code review, say that each new library makes the app bigger.",
+          "ru": "На код-ревью скажи, что каждая новая библиотека увеличивает размер приложения.",
+          "answer": "The more libraries we add, the bigger the app gets."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I think about it, the more I like the idea.",
+          "answer": "The more I think about it, the more I like the idea.",
+          "ru": "Чем больше я об этом думаю, тем больше мне нравится идея."
+        },
+        {
+          "text": "The more meetings we have, ___ time we have for coding.",
+          "answer": "The more meetings we have, the less time we have for coding.",
+          "ru": "Чем больше у нас созвонов, тем меньше времени на код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do you keep your pull requests small?” Explain how size affects the review.",
+          "ru": "На собеседовании: «Почему вы делаете небольшие пул-реквесты?» Объясни, как размер влияет на ревью.",
+          "model": "The more code there is in one pull request, the less carefully people read it. Small ones get better reviews."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "More you sleep, more tired you feel.",
+          "model": "The more you sleep, the more tired you feel."
+        }
+      ],
+      "own": {
+        "en": "Say how two things in your life are connected: when one grows, the other grows too.",
+        "ru": "Скажи, как связаны две вещи в твоей жизни: когда растёт одна, растёт и другая."
+      },
+      "examples": [
+        {
+          "en": "The more, the merrier!",
+          "ru": "Чем больше народу, тем веселее!"
+        },
+        {
+          "en": "The more tests we have, the safer we feel about releases.",
+          "ru": "Чем больше у нас тестов, тем спокойнее мы выпускаем релизы."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.the-sooner-the-better",
+      "kind": "formula",
+      "form": "The sooner, the better",
+      "variants": ["The sooner …, the better", "The earlier, the better"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your manager asks when you need access to the server. You need it really soon. Answer in a short, friendly way.",
+          "ru": "Менеджер спрашивает, когда тебе нужен доступ к серверу. Он нужен очень скоро. Ответь коротко и дружелюбно.",
+          "answer": "Honestly, the sooner, the better."
+        },
+        {
+          "en": "A friend asks when to book tickets for the summer festival. Tell them not to wait.",
+          "ru": "Друг спрашивает, когда покупать билеты на летний фестиваль. Скажи, чтобы не тянул.",
+          "answer": "The sooner you book, the better. Prices go up every week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need to fix this leak. ___.",
+          "answer": "We need to fix this leak. The sooner, the better.",
+          "ru": "Эту утечку надо устранить, и чем скорее, тем лучше."
+        },
+        {
+          "text": "The sooner we tell the client, ___ better.",
+          "answer": "The sooner we tell the client, the better.",
+          "ru": "Чем раньше скажем заказчику, тем лучше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks when you could start. You're free and eager to begin. Answer.",
+          "ru": "Рекрутер спрашивает, когда вы могли бы выйти на работу. Ты свободен и очень хочешь начать. Ответь.",
+          "model": "I'm available right away, so the sooner, the better."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something in your life you want to happen without any delay.",
+        "ru": "Назови то, что ты хочешь, чтобы случилось без всяких задержек."
+      },
+      "examples": [
+        {
+          "en": "The sooner we leave, the better. Traffic gets bad after four.",
+          "ru": "Чем раньше выедем, тем лучше: после четырёх начинаются пробки."
+        },
+        {
+          "en": "Bugs are cheaper to fix early. The sooner, the better.",
+          "ru": "Баги дешевле чинить на ранних этапах, так что чем раньше, тем лучше."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.by-far-the",
+      "kind": "collocation",
+      "form": "by far the …",
+      "variants": ["by far"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "By far makes a superlative stronger: It's by far the best pizza in town. You can also put it at the end: It's the best one by far. Don't use it with a plain adjective: not by far good.",
+        "ru": "By far усиливает превосходную степень: It's by far the best pizza in town. Можно поставить и в конец: It's the best one by far. С обычным прилагательным не используется: не by far good."
+      },
+      "cues": [
+        {
+          "en": "A friend asks about your trip to Japan. Say it was clearly the best trip you've ever had.",
+          "ru": "Друг спрашивает про поездку в Японию. Скажи, что это без всяких сомнений лучшая поездка в твоей жизни.",
+          "answer": "It was by far the best trip I've ever had."
+        },
+        {
+          "en": "At a retro, someone asks what slowed the team down most. Say it was clearly the slow build.",
+          "ru": "На ретро спрашивают, что больше всего тормозило команду. Скажи, что однозначно медленная сборка.",
+          "answer": "The slow build was by far the biggest problem."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This is ___ the hardest bug I've ever seen.",
+          "answer": "This is by far the hardest bug I've ever seen.",
+          "ru": "Это самый сложный баг из всех, что я видел, и с большим отрывом."
+        },
+        {
+          "text": "Of all the cafés around here, this one is the best ___ far.",
+          "answer": "Of all the cafés around here, this one is the best by far.",
+          "ru": "Из всех кафе в округе это — однозначно лучшее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's the hardest part of Android development for you?” Name one thing that's clearly the hardest.",
+          "ru": "На собеседовании: «Что для вас самое сложное в Android-разработке?» Назови одно, что явно сложнее всего.",
+          "model": "By far the hardest part is supporting so many devices and screen sizes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name the best place you've ever visited and say why nothing else comes close.",
+        "ru": "Назови лучшее место, где ты побывал, и скажи, почему с ним ничто не сравнится."
+      },
+      "examples": [
+        {
+          "en": "Saturday is by far the busiest day here.",
+          "ru": "Суббота здесь — самый загруженный день, без вариантов."
+        },
+        {
+          "en": "This is by far the most popular screen in the app.",
+          "ru": "Это безусловно самый популярный экран в приложении."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.in-terms-of",
+      "kind": "linker",
+      "form": "In terms of …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In terms of … names the side of things you're talking about: In terms of price, it's great; in terms of quality, not so much. Not in term of or in terms with.",
+        "ru": "In terms of … называет аспект, о котором речь: In terms of price, it's great; in terms of quality, not so much. Не in term of и не in terms with."
+      },
+      "cues": [
+        {
+          "en": "A friend asks which of two cars to buy. One is cheaper, the other is safer. Compare them on price first.",
+          "ru": "Друг спрашивает, какую из двух машин купить. Одна дешевле, другая безопаснее. Сначала сравни их по цене.",
+          "answer": "In terms of price, the first one is better. But the second one is safer."
+        },
+        {
+          "en": "Your manager asks how the new release went. Performance improved a lot, but there were a few crashes. Report.",
+          "ru": "Менеджер спрашивает, как прошёл новый релиз. Производительность сильно выросла, но было несколько падений. Отчитайся.",
+          "answer": "In terms of performance, it's a big win. We still have a few crashes to fix."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ salary, the offer is great. But the commute is terrible.",
+          "answer": "In terms of salary, the offer is great. But the commute is terrible.",
+          "ru": "По зарплате предложение отличное, но добираться ужасно."
+        },
+        {
+          "text": "How do they compare in ___ battery life?",
+          "answer": "How do they compare in terms of battery life?",
+          "ru": "Как они соотносятся по времени работы батареи?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you pick this database for your app?” Compare it with another one on speed and ease of use.",
+          "ru": "На собеседовании: «Почему вы выбрали эту базу данных для приложения?» Сравни её с другой по скорости и удобству.",
+          "model": "In terms of speed, they were about the same. But in terms of ease of use, Room was much simpler for our team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare two places you've lived: first the weather, then the prices.",
+        "ru": "Сравни два места, где ты жил: сначала по погоде, потом по ценам."
+      },
+      "examples": [
+        {
+          "en": "In terms of food, Italy was the best trip ever.",
+          "ru": "Если говорить о еде, Италия была лучшей поездкой."
+        },
+        {
+          "en": "In terms of code size, the new solution is half as big.",
+          "ru": "По объёму кода новое решение вдвое меньше."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.when-it-comes-to",
+      "kind": "linker",
+      "form": "When it comes to …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "When it comes to + noun or -ing introduces the topic: When it comes to cooking, I'm hopeless. Not When it comes to cook — after to here, use a noun or -ing.",
+        "ru": "When it comes to + существительное или -ing вводит тему: When it comes to cooking, I'm hopeless. Не When it comes to cook — после to здесь существительное или -ing."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you can cook. You're terrible at it. Answer with humor.",
+          "ru": "Друг спрашивает, умеешь ли ты готовить. У тебя это ужасно получается. Ответь с юмором.",
+          "answer": "When it comes to cooking, I'm hopeless. I can make toast."
+        },
+        {
+          "en": "An interviewer asks about your strengths. Say you're strongest in performance work.",
+          "ru": "Интервьюер спрашивает о ваших сильных сторонах. Скажи, что сильнее всего ты в оптимизации производительности.",
+          "answer": "When it comes to performance, I'm really strong. I love finding slow spots."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ money, my brother is much more careful than me.",
+          "answer": "When it comes to money, my brother is much more careful than me.",
+          "ru": "Что касается денег, брат гораздо осторожнее меня."
+        },
+        {
+          "text": "When it ___ to testing, we still have a lot to learn.",
+          "answer": "When it comes to testing, we still have a lot to learn.",
+          "ru": "В плане тестирования нам ещё многому учиться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Friends ask you to choose between two phones. Compare them on the one thing you care about most: the camera.",
+          "ru": "Друзья просят выбрать между двумя телефонами. Сравни их по тому, что для тебя важнее всего, — по камере.",
+          "model": "When it comes to the camera, the second one is way better."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one area where you're really good and one where you're not.",
+        "ru": "Назови одну область, в которой ты силён, и одну, в которой нет."
+      },
+      "examples": [
+        {
+          "en": "When it comes to coffee, I'm really picky.",
+          "ru": "В том, что касается кофе, я очень привередлив."
+        },
+        {
+          "en": "When it comes to state management, there's no perfect solution.",
+          "ru": "Когда речь об управлении состоянием, идеального решения нет."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.how-does-compare-to",
+      "kind": "pattern",
+      "form": "How does … compare to …?",
+      "variants": ["How does … compare with …?", "How does … compare?", "How do … compare?", "How did … compare to …?"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend just moved from a big city to a small town. Ask what life is like there next to city life.",
+          "ru": "Друг переехал из большого города в маленький. Спроси, какая там жизнь по сравнению с городской.",
+          "answer": "So how does life there compare to the city?"
+        },
+        {
+          "en": "At an interview, you want to know about the company's new app. Ask how fast it is next to the old one.",
+          "ru": "На собеседовании ты хочешь узнать про новое приложение компании. Спроси, насколько оно быстрее старого.",
+          "answer": "How does the new app compare to the old one in terms of speed?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ this laptop compare to the one you had before?",
+          "answer": "How does this laptop compare to the one you had before?",
+          "ru": "Как этот ноутбук по сравнению с тем, что был у тебя раньше?"
+        },
+        {
+          "text": "How does Ktor ___ to Retrofit for mobile apps?",
+          "answer": "How does Ktor compare to Retrofit for mobile apps?",
+          "ru": "Как Ktor смотрится на фоне Retrofit для мобильных приложений?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your colleague tried a new code editor for a week. Ask about it next to the IDE everyone on the team uses.",
+          "ru": "Коллега неделю пробовал новый редактор кода. Спроси, как он по сравнению со средой, которой пользуется вся команда.",
+          "model": "How does it compare to Android Studio? Is it worth switching?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend to compare two places, jobs or products they know.",
+        "ru": "Попроси друга сравнить два знакомых ему места, работы или продукта."
+      },
+      "examples": [
+        {
+          "en": "How does the food there compare to home?",
+          "ru": "А как еда там по сравнению с домашней?"
+        },
+        {
+          "en": "How do the two approaches compare in real projects?",
+          "ru": "Как эти два подхода показывают себя в реальных проектах?"
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.its-nothing-like",
+      "kind": "pattern",
+      "form": "It's nothing like …",
+      "variants": ["It is nothing like …", "… nothing like …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You visited a famous city that looked amazing in photos. In reality, it was crowded and dirty. Tell a friend.",
+          "ru": "Ты побывал в знаменитом городе, который на фото выглядел потрясающе. На деле там было людно и грязно. Расскажи другу.",
+          "answer": "It was nothing like the photos. So crowded."
+        },
+        {
+          "en": "A friend asks if your new job is like the old one. It's completely different. Answer.",
+          "ru": "Друг спрашивает, похожа ли новая работа на старую. Она совсем другая. Ответь.",
+          "answer": "It's nothing like my old job. Everything moves so much faster here."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The remake is ___ the original.",
+          "answer": "The remake is nothing like the original.",
+          "ru": "Ремейк совсем не похож на оригинал."
+        },
+        {
+          "text": "Real projects are ___ like the tutorials.",
+          "answer": "Real projects are nothing like the tutorials.",
+          "ru": "Реальные проекты совсем не похожи на учебные примеры."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how your first app compares to what you build now. Answer with a smile.",
+          "ru": "На собеседовании спрашивают, как ваше первое приложение соотносится с тем, что вы делаете сейчас. Ответь с улыбкой.",
+          "model": "Oh, it's nothing like what I build now. It was one huge activity with everything inside."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a place or thing that turned out completely different from what you expected.",
+        "ru": "Назови место или вещь, которые оказались совсем не такими, как ты ожидал."
+      },
+      "examples": [
+        {
+          "en": "He's nothing like his brother.",
+          "ru": "Он совсем не похож на брата."
+        },
+        {
+          "en": "The final app was nothing like the first prototype.",
+          "ru": "Готовое приложение ничем не напоминало первый прототип."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.nothing-beats",
+      "kind": "formula",
+      "form": "Nothing beats …",
+      "variants": ["Nothing can beat …", "You can't beat …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "After a long trip, you're finally home. Say how much you love your own bed.",
+          "ru": "После долгой поездки ты наконец дома. Скажи, как ты любишь свою кровать.",
+          "answer": "Nothing beats sleeping in your own bed."
+        },
+        {
+          "en": "A teammate asks why you still debug with simple logs. Say they're the best tool for quick checks.",
+          "ru": "Коллега спрашивает, почему ты до сих пор отлаживаешь простыми логами. Скажи, что для быстрых проверок лучше ничего нет.",
+          "answer": "For a quick check, nothing beats a simple log."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a hot cup of tea on a rainy day.",
+          "answer": "Nothing beats a hot cup of tea on a rainy day.",
+          "ru": "Нет ничего лучше горячего чая в дождливый день."
+        },
+        {
+          "text": "You can't ___ the price. It's half what others charge.",
+          "answer": "You can't beat the price. It's half what others charge.",
+          "ru": "Цена — лучше не найти: вдвое меньше, чем у других."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks if online courses are enough to learn a language. Say you think real conversation is the best.",
+          "ru": "Друг спрашивает, хватит ли онлайн-курсов, чтобы выучить язык. Скажи, что лучше живого общения ничего нет.",
+          "model": "Courses help, but nothing beats real conversation with people."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a simple pleasure you think is the best in the world.",
+        "ru": "Назови простое удовольствие, которое, по-твоему, лучше всего на свете."
+      },
+      "examples": [
+        {
+          "en": "Nothing beats homemade pizza.",
+          "ru": "Нет ничего лучше домашней пиццы."
+        },
+        {
+          "en": "Nothing beats a real device for testing gestures.",
+          "ru": "Для проверки жестов ничто не заменит настоящее устройство."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.neither-of-them",
+      "kind": "pattern",
+      "form": "Neither of them …",
+      "variants": ["Neither of these …", "Neither of those …", "Neither one …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "When something is true for none of two things, say Neither of them is …, not Both of them are not … In careful speech, use a singular verb (is), but are is also common in conversation.",
+        "ru": "Если о двух вещах верно «ни та, ни другая», говорят Neither of them is …, а не Both of them are not … В аккуратной речи глагол в единственном числе (is), но в разговоре часто и are."
+      },
+      "cues": [
+        {
+          "en": "A friend shows you two jackets and asks which one fits better. Honestly, both look bad.",
+          "ru": "Друг показывает две куртки и спрашивает, какая лучше сидит. Честно говоря, обе плохо.",
+          "answer": "Honestly? Neither of them really fits you."
+        },
+        {
+          "en": "Your team compares two chart libraries. You don't think either one is a good fit.",
+          "ru": "Команда сравнивает две библиотеки для графиков. Тебе кажется, что ни одна не подходит.",
+          "answer": "Neither of them supports what we need. Maybe we should draw the charts ourselves."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I asked two doctors, and ___ knew what it was.",
+          "answer": "I asked two doctors, and neither of them knew what it was.",
+          "ru": "Я спросил двух врачей, и ни один не знал, что это."
+        },
+        {
+          "text": "Neither of ___ options is perfect, but the second one is cheaper.",
+          "answer": "Neither of these options is perfect, but the second one is cheaper.",
+          "ru": "Ни один из вариантов не идеален, но второй дешевле."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask whether MVVM or MVI is better. Say that both have weak spots and the choice depends on the screen.",
+          "ru": "На собеседовании спрашивают, что лучше: MVVM или MVI. Скажи, что у обоих есть слабые места и выбор зависит от экрана.",
+          "model": "Neither of them is perfect. For simple screens I'd use MVVM, and for complex state, MVI."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Both of them are not ready yet.",
+          "model": "Neither of them is ready yet."
+        }
+      ],
+      "own": {
+        "en": "Think of two options you didn't like recently. Say why both were wrong for you.",
+        "ru": "Вспомни два варианта, которые тебе недавно не понравились. Скажи, почему оба не подошли."
+      },
+      "examples": [
+        {
+          "en": "We have two cars, but neither of them is new.",
+          "ru": "У нас две машины, но ни одна не новая."
+        },
+        {
+          "en": "I tried both fixes. Neither of them worked.",
+          "ru": "Я попробовал оба исправления — ни одно не сработало."
+        }
+      ]
+    },
+    {
+      "id": "comparing-and-contrasting.apples-and-oranges",
+      "kind": "idiom",
+      "form": "apples and oranges",
+      "variants": ["apples to oranges"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if a city break is better than a beach vacation. You think they're too different to compare.",
+          "ru": "Друг спрашивает, что лучше — поездка в город или отдых на пляже. Ты считаешь, что их нельзя сравнивать: слишком разные.",
+          "answer": "That's like comparing apples and oranges. They're totally different trips."
+        },
+        {
+          "en": "Someone compares the speed of a native app with a website's. Say it's not a fair comparison.",
+          "ru": "Кто-то сравнивает скорость нативного приложения и сайта. Скажи, что это некорректное сравнение.",
+          "answer": "Come on, that's apples and oranges. One runs on the device, the other in a browser."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Comparing a startup to a big bank is like comparing ___.",
+          "answer": "Comparing a startup to a big bank is like comparing apples and oranges.",
+          "ru": "Сравнивать стартап с крупным банком — всё равно что сравнивать тёплое с мягким."
+        },
+        {
+          "text": "You can't compare these two phones. It's apples ___ oranges.",
+          "answer": "You can't compare these two phones. It's apples to oranges.",
+          "ru": "Эти два телефона нельзя сравнивать: это совсем разные вещи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Which is better, Kotlin or Python?” Say they're for different jobs, then give a short answer.",
+          "ru": "На собеседовании: «Что лучше — Kotlin или Python?» Скажи, что они для разных задач, а потом коротко ответь.",
+          "model": "Honestly, it's apples and oranges. For Android apps, Kotlin. For quick scripts, Python."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name two things people often compare that are really too different to compare.",
+        "ru": "Назови две вещи, которые часто сравнивают, хотя они слишком разные."
+      },
+      "examples": [
+        {
+          "en": "Comparing your first job to your fifth is apples and oranges.",
+          "ru": "Сравнивать первую работу с пятой — всё равно что сравнивать тёплое с мягким."
+        },
+        {
+          "en": "Unit tests and UI tests? That's apples to oranges.",
+          "ru": "Юнит-тесты и UI-тесты? Это совершенно разные вещи."
+        }
+      ]
+    }
+  ]
+}

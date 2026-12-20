@@ -1,0 +1,1167 @@
+{
+  "id": "problems-and-solutions",
+  "stage": 2,
+  "order": 140,
+  "title": {
+    "en": "Problems and solutions",
+    "ru": "Проблемы и решения"
+  },
+  "benefit": {
+    "en": "Describe what's wrong, suggest fixes and think out loud while debugging — at stand-ups, in code review and at technical interviews.",
+    "ru": "Описывать, что не так, предлагать решения и рассуждать вслух при отладке — на стендапах, код-ревью и технических собеседованиях."
+  },
+  "items": [
+    {
+      "id": "problems-and-solutions.the-issue-here-is",
+      "kind": "pattern",
+      "form": "The issue here is …",
+      "variants": ["The real issue here is …", "The issue is that …", "The main issue is …", "The real issue is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team argues about adding more servers, but you think the slow database query is what really matters. Point this out.",
+          "ru": "Команда спорит, не добавить ли серверов, а ты считаешь, что главное — медленный запрос к базе. Укажи на это.",
+          "answer": "The issue here is the slow query, not the number of servers."
+        },
+        {
+          "en": "Friends are arguing about which restaurant to choose, but everything nearby closes at nine. Point out the real problem.",
+          "ru": "Друзья спорят, какой ресторан выбрать, но всё поблизости закрывается в девять. Укажи на настоящую проблему.",
+          "answer": "Guys, the real issue here is that everything closes at nine."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ that nobody owns this part of the code.",
+          "answer": "The issue here is that nobody owns this part of the code.",
+          "ru": "Проблема в том, что за эту часть кода никто не отвечает."
+        },
+        {
+          "text": "The real issue ___ is the delivery time, not the price.",
+          "answer": "The real issue here is the delivery time, not the price.",
+          "ru": "Дело тут не в цене, а в сроках доставки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a system design interview, they ask why the app feels slow. Name the key problem: too many network calls on one screen.",
+          "ru": "На собеседовании по системному дизайну спрашивают, почему приложение кажется медленным. Назови ключевую проблему: слишком много сетевых запросов на одном экране.",
+          "model": "The issue here is that one screen makes twelve network calls. I'd combine them into one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that annoys you at home or at work. Name the real problem behind it.",
+        "ru": "Вспомни, что тебя раздражает дома или на работе. Назови настоящую проблему за этим."
+      },
+      "examples": [
+        {
+          "en": "The issue here is trust, not money.",
+          "ru": "Дело тут в доверии, а не в деньгах."
+        },
+        {
+          "en": "The main issue is that the tests depend on each other.",
+          "ru": "Главная проблема — тесты зависят друг от друга."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.the-root-cause-of",
+      "kind": "collocation",
+      "form": "the root cause of …",
+      "variants": ["the root cause", "root causes"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "After a long investigation, you found that a wrong time zone setting caused all the crashes. Report to the team.",
+          "ru": "После долгого расследования ты выяснил, что все падения вызвала неверная настройка часового пояса. Доложи команде.",
+          "answer": "Good news: I found the root cause. It's a wrong time zone setting."
+        },
+        {
+          "en": "Your friend keeps taking pills for headaches. Suggest finding out what's really causing them.",
+          "ru": "Друг постоянно пьёт таблетки от головной боли. Предложи выяснить, в чём настоящая причина.",
+          "answer": "Pills just hide it. You need to find the root cause of the headaches."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We fixed the symptoms, but not ___ the problem.",
+          "answer": "We fixed the symptoms, but not the root cause of the problem.",
+          "ru": "Мы убрали симптомы, но не саму причину проблемы."
+        },
+        {
+          "text": "What was the ___ of the outage?",
+          "answer": "What was the root cause of the outage?",
+          "ru": "Что стало первопричиной сбоя?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a hard bug you fixed.” Say how long it took to find what was really behind it, and what it was.",
+          "ru": "На собеседовании: «Расскажите о сложном баге, который вы исправили». Скажи, сколько ушло на поиск настоящей причины и в чём она была.",
+          "model": "It took us three days to find the root cause. Two threads were writing to the same file."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem you had recently. Say what was really behind it.",
+        "ru": "Вспомни недавнюю проблему. Скажи, что на самом деле за ней стояло."
+      },
+      "examples": [
+        {
+          "en": "Stress is often the root cause of bad sleep.",
+          "ru": "Стресс часто и есть главная причина плохого сна."
+        },
+        {
+          "en": "After every incident, we write down the root cause.",
+          "ru": "После каждого инцидента мы записываем первопричину."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.it-keeps",
+      "kind": "pattern",
+      "form": "It keeps …",
+      "variants": ["… keeps …", "… keep …", "… kept …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Keep + -ing describes something that happens again and again, often annoyingly: It keeps crashing. The app kept freezing. Not keep to crash. This is how «постоянно» and «всё время» often sound in English.",
+        "ru": "Keep + -ing — то, что повторяется снова и снова, часто раздражая: It keeps crashing. The app kept freezing. Не keep to crash. Так часто передают «постоянно» и «всё время»."
+      },
+      "cues": [
+        {
+          "en": "Your laptop turns itself off every hour. Explain at the repair shop.",
+          "ru": "Твой ноутбук каждый час сам выключается. Объясни в сервисе.",
+          "answer": "Hi, my laptop keeps turning off by itself."
+        },
+        {
+          "en": "At stand-up, say that the same test fails again and again on the build server.",
+          "ru": "На стендапе скажи, что один и тот же тест раз за разом падает на сервере сборки.",
+          "answer": "The login test keeps failing on the build server."
+        },
+        {
+          "en": "Your neighbor's dog barks all night, every night. Complain to a friend.",
+          "ru": "Соседская собака лает каждую ночь напролёт. Пожалуйся другу.",
+          "answer": "The neighbor's dog keeps barking all night."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ freezing when I open the camera.",
+          "answer": "It keeps freezing when I open the camera.",
+          "ru": "Всё время зависает, когда я открываю камеру."
+        },
+        {
+          "text": "I ___ forgetting my password.",
+          "answer": "I keep forgetting my password.",
+          "ru": "Я постоянно забываю пароль."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A user writes to support: the app logs them out every few minutes. Describe the problem to your teammate.",
+          "ru": "Пользователь пишет в поддержку: приложение каждые несколько минут разлогинивает его. Опиши проблему коллеге.",
+          "model": "One user says the app keeps logging him out every few minutes."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "My phone keeps to restart.",
+          "model": "My phone keeps restarting."
+        }
+      ],
+      "own": {
+        "en": "Name something that happens to you again and again, at home or at work.",
+        "ru": "Назови то, что с тобой постоянно происходит — дома или на работе."
+      },
+      "examples": [
+        {
+          "en": "It keeps raining. We've canceled the picnic twice.",
+          "ru": "Дождь всё не прекращается. Пикник уже дважды отменили."
+        },
+        {
+          "en": "The build kept breaking, so we added a check before merge.",
+          "ru": "Сборка постоянно ломалась, поэтому мы добавили проверку перед мержем."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.the-tricky-part-is",
+      "kind": "pattern",
+      "form": "The tricky part is …",
+      "variants": ["The tricky part was …", "The hard part is …", "The hard part was …", "The tricky thing is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks how hard it is to make bread at home. Say it's easy except waiting for the dough to rise.",
+          "ru": "Друг спрашивает, сложно ли печь хлеб дома. Скажи, что легко, кроме ожидания, пока поднимется тесто.",
+          "answer": "It's easy. The tricky part is waiting for the dough to rise."
+        },
+        {
+          "en": "Your manager asks about the offline mode. Building the screens is easy; syncing the data later is not.",
+          "ru": "Менеджер спрашивает про офлайн-режим. Сделать экраны легко, а вот синхронизировать данные потом — нет.",
+          "answer": "The screens are easy. The tricky part is syncing the data later."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ getting everyone to agree on a date.",
+          "answer": "The tricky part is getting everyone to agree on a date.",
+          "ru": "Самое сложное — договориться со всеми о дате."
+        },
+        {
+          "text": "The hard ___ was explaining it to the client.",
+          "answer": "The hard part was explaining it to the client.",
+          "ru": "Труднее всего было объяснить это заказчику."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How would you build an image gallery?” Say what's simple and what's the hardest part.",
+          "ru": "На собеседовании: «Как бы вы сделали галерею изображений?» Скажи, что тут просто, а что сложнее всего.",
+          "model": "Showing the images is simple. The tricky part is memory: we need to load small previews and cache them."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you learned recently. Say what was hardest about it.",
+        "ru": "Вспомни, чему ты недавно научился. Скажи, что было самым сложным."
+      },
+      "examples": [
+        {
+          "en": "Learning to ski is fun. The tricky part is stopping.",
+          "ru": "Учиться кататься на лыжах весело. Сложнее всего — останавливаться."
+        },
+        {
+          "en": "The tricky part is handling screen rotation.",
+          "ru": "Самое хитрое — правильно обработать поворот экрана."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.lets-take-a-step-back",
+      "kind": "formula",
+      "form": "Let's take a step back",
+      "variants": ["Let me take a step back", "take a step back"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team has argued about tiny details for an hour. Suggest looking at the bigger goal again.",
+          "ru": "Команда час спорит о мелочах. Предложи снова взглянуть на общую цель.",
+          "answer": "Let's take a step back. What are we actually trying to solve?"
+        },
+        {
+          "en": "You and your partner are fighting about the dishes, but really you're both just tired. Calm things down.",
+          "ru": "Вы с партнёром ругаетесь из-за посуды, хотя на самом деле вы оба просто устали. Успокой ситуацию.",
+          "answer": "Okay, let's take a step back. I think we're both just tired."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before we pick a library, ___ and list what we really need.",
+          "answer": "Before we pick a library, let's take a step back and list what we really need.",
+          "ru": "Прежде чем выбирать библиотеку, давайте отвлечёмся и перечислим, что нам на самом деле нужно."
+        },
+        {
+          "text": "Sometimes you need to take ___ back and look at the whole picture.",
+          "answer": "Sometimes you need to take a step back and look at the whole picture.",
+          "ru": "Иногда нужно остановиться и посмотреть на картину целиком."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you jumped into the details of a design task too fast. Pause and restart with the requirements.",
+          "ru": "На собеседовании ты слишком быстро ушёл в детали задачи по проектированию. Остановись и начни заново с требований.",
+          "model": "Actually, let me take a step back. Can we first agree on how many users we expect?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem you're stuck on. Look at it from a distance and say what the real goal is.",
+        "ru": "Вспомни задачу, на которой ты застрял. Взгляни на неё со стороны и скажи, в чём настоящая цель."
+      },
+      "examples": [
+        {
+          "en": "Let's take a step back and think about why users leave.",
+          "ru": "Давайте отвлечёмся и подумаем, почему уходят пользователи."
+        },
+        {
+          "en": "When I'm stuck, I take a step back and go for a walk.",
+          "ru": "Когда застреваю, я переключаюсь и иду прогуляться."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.narrow-down",
+      "kind": "phrasal",
+      "form": "narrow … down",
+      "variants": ["narrowed … down", "narrowing … down", "narrows … down"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You're looking for an apartment and have twenty options. Say you need far fewer to choose from.",
+          "ru": "Ты ищешь квартиру, и у тебя двадцать вариантов. Скажи, что их нужно сильно сократить.",
+          "answer": "Twenty is too many. I need to narrow it down to three or four."
+        },
+        {
+          "en": "The crash happens only on some phones. Say you've found it's just one Android version.",
+          "ru": "Падение происходит только на некоторых телефонах. Скажи, что ты сузил поиск до одной версии Android.",
+          "answer": "I've narrowed it down to Android 12."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's ___ the list down to the five best candidates.",
+          "answer": "Let's narrow the list down to the five best candidates.",
+          "ru": "Давайте сократим список до пяти лучших кандидатов."
+        },
+        {
+          "text": "We're ___ it down, but we still don't know which commit broke it.",
+          "answer": "We're narrowing it down, but we still don't know which commit broke it.",
+          "ru": "Круг сужается, но мы всё ещё не знаем, какой коммит всё сломал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you debug a problem you can't reproduce?” Explain your first steps.",
+          "ru": "На собеседовании: «Как вы отлаживаете проблему, которую не получается воспроизвести?» Объясни первые шаги.",
+          "model": "First, I collect logs from the users who have it. Then I narrow it down by device, OS version and app version."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a choice you're making now. Say how you'll get from many options to just a few.",
+        "ru": "Вспомни выбор, который ты сейчас делаешь. Скажи, как сократишь множество вариантов до нескольких."
+      },
+      "examples": [
+        {
+          "en": "We narrowed it down to two hotels.",
+          "ru": "Мы сузили выбор до двух отелей."
+        },
+        {
+          "en": "Can you narrow it down to one screen?",
+          "ru": "Можешь сузить до одного экрана?"
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.get-to-the-bottom-of",
+      "kind": "idiom",
+      "form": "get to the bottom of …",
+      "variants": ["got to the bottom of …", "getting to the bottom of …", "gets to the bottom of …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your manager is worried about random payment errors. Promise to find out exactly what's going on.",
+          "ru": "Менеджер переживает из-за случайных ошибок при оплате. Пообещай досконально разобраться.",
+          "answer": "Don't worry, I'll get to the bottom of it."
+        },
+        {
+          "en": "Your electricity bill doubled, and nobody knows why. Say you're going to investigate fully.",
+          "ru": "Счёт за электричество вырос вдвое, и никто не знает почему. Скажи, что разберёшься до конца.",
+          "answer": "I'm going to get to the bottom of this bill."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need to ___ this before the release.",
+          "answer": "We need to get to the bottom of this before the release.",
+          "ru": "Нужно разобраться в этом до конца до релиза."
+        },
+        {
+          "text": "It took a week, but we finally ___ the memory leak.",
+          "answer": "It took a week, but we finally got to the bottom of the memory leak.",
+          "ru": "Ушла неделя, но мы наконец докопались до причины утечки памяти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when a bug seems random?” Show that you don't give up until you understand it.",
+          "ru": "На собеседовании: «Что вы делаете, когда баг кажется случайным?» Покажи, что не сдаёшься, пока не поймёшь его.",
+          "model": "I don't believe in random bugs. I add logs, collect data and keep digging until I get to the bottom of it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small mystery in your life. Say how you'd find out what's really going on.",
+        "ru": "Вспомни небольшую загадку в своей жизни. Скажи, как бы ты выяснил, в чём дело."
+      },
+      "examples": [
+        {
+          "en": "The police promised to get to the bottom of it.",
+          "ru": "Полиция пообещала во всём разобраться."
+        },
+        {
+          "en": "Let's get to the bottom of why the app starts so slowly.",
+          "ru": "Давайте разберёмся, почему приложение так медленно запускается."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.have-you-tried",
+      "kind": "pattern",
+      "form": "Have you tried …?",
+      "variants": ["Did you try …?", "Has anyone tried …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "To suggest a solution, use try + -ing: Have you tried restarting it? (= do it and see if it helps). Try to + verb means making an effort: I tried to open it, but it was locked.",
+        "ru": "Чтобы предложить решение, говорят try + -ing: Have you tried restarting it? (= сделай и посмотри, поможет ли). Try to + глагол — приложить усилие: I tried to open it, but it was locked."
+      },
+      "cues": [
+        {
+          "en": "Your mom's phone is frozen. Suggest the simplest fix: turning it off and on.",
+          "ru": "У мамы завис телефон. Предложи самое простое решение — выключить и включить.",
+          "answer": "Have you tried turning it off and on again?"
+        },
+        {
+          "en": "A teammate's project won't build after a library update. Suggest clearing the cache.",
+          "ru": "У коллеги после обновления библиотеки не собирается проект. Предложи очистить кеш.",
+          "answer": "Have you tried clearing the build cache?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ talking to your landlord about it?",
+          "answer": "Have you tried talking to your landlord about it?",
+          "ru": "А ты пробовал поговорить об этом с арендодателем?"
+        },
+        {
+          "text": "Have you ___ running it on a real device?",
+          "answer": "Have you tried running it on a real device?",
+          "ru": "А на реальном устройстве запускать пробовал?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend can't sleep well. Ask about one or two things they could do differently.",
+          "ru": "Друг плохо спит. Спроси про пару вещей, которые он мог бы делать иначе.",
+          "model": "Have you tried putting your phone away an hour before bed? Or less coffee after lunch?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn the order into a friendly suggestion.",
+            "ru": "Преврати указание в дружеское предложение."
+          },
+          "source": "Restart the router.",
+          "model": "Have you tried restarting the router?"
+        }
+      ],
+      "own": {
+        "en": "Think of a problem a friend has. Suggest a fix as a question.",
+        "ru": "Вспомни проблему, которая есть у друга. Предложи решение в виде вопроса."
+      },
+      "examples": [
+        {
+          "en": "Have you tried asking her directly?",
+          "ru": "А ты пробовал спросить её напрямую?"
+        },
+        {
+          "en": "Did you try turning off the battery saver?",
+          "ru": "Пробовал отключить режим энергосбережения?"
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.what-if-we",
+      "kind": "pattern",
+      "form": "What if we …?",
+      "variants": ["What if I …?", "What if you …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "What if we …? is a light way to suggest an idea. Both present and past work: What if we try / tried another approach? The past sounds a bit softer. Not What if we will …",
+        "ru": "What if we …? — лёгкий способ предложить идею. Можно и настоящее, и прошедшее: What if we try / tried another approach? С прошедшим звучит мягче. Не What if we will …"
+      },
+      "cues": [
+        {
+          "en": "You and your friends can't agree on a movie. Suggest just going for a walk instead.",
+          "ru": "Вы с друзьями не можете выбрать фильм. Предложи вместо этого просто погулять.",
+          "answer": "What if we just skip the movie and go for a walk?"
+        },
+        {
+          "en": "The list screen is slow because it loads all the items at once. Suggest loading them page by page.",
+          "ru": "Экран со списком тормозит, потому что грузит всё сразу. Предложи загружать постранично.",
+          "answer": "What if we load the items page by page?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ moved the meeting to the afternoon?",
+          "answer": "What if we moved the meeting to the afternoon?",
+          "ru": "А что, если перенести встречу на после обеда?"
+        },
+        {
+          "text": "What if ___ split the bill?",
+          "answer": "What if we split the bill?",
+          "ru": "Может, разделим счёт?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you're solving a coding task. Your first idea is too slow. Suggest using a hash map instead.",
+          "ru": "На собеседовании ты решаешь задачу на код. Первая идея слишком медленная. Предложи использовать хеш-таблицу.",
+          "model": "Hmm, that's too slow for big lists. What if we used a hash map to remember what we've seen?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "What if we will order pizza?",
+          "model": "What if we order pizza?"
+        }
+      ],
+      "own": {
+        "en": "Suggest a new idea for your weekend as a question.",
+        "ru": "Предложи новую идею для выходных в виде вопроса."
+      },
+      "examples": [
+        {
+          "en": "What if we went to the mountains this year instead of the beach?",
+          "ru": "А может, в этом году поедем в горы, а не на море?"
+        },
+        {
+          "en": "What if we just cache the last response?",
+          "ru": "А что, если просто кешировать последний ответ?"
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.one-thing-we-could-try-is",
+      "kind": "pattern",
+      "form": "One thing we could try is …",
+      "variants": ["Another thing we could try is …", "One thing you could try is …", "Something we could try is …", "One thing I could try is …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team's daily meetings run too long. Offer one idea: a 15-minute timer.",
+          "ru": "Ежедневные созвоны команды затягиваются. Предложи одну идею: таймер на 15 минут.",
+          "answer": "One thing we could try is a 15-minute timer."
+        },
+        {
+          "en": "A friend wants to spend less on groceries. Suggest one option: planning meals for the week.",
+          "ru": "Друг хочет тратить меньше на продукты. Предложи один вариант — планировать меню на неделю.",
+          "answer": "One thing you could try is planning your meals for the week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ asking the users directly.",
+          "answer": "One thing we could try is asking the users directly.",
+          "ru": "Можно, например, спросить пользователей напрямую."
+        },
+        {
+          "text": "Another thing we ___ try is a smaller image size.",
+          "answer": "Another thing we could try is a smaller image size.",
+          "ru": "Ещё можно попробовать уменьшить размер изображений."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “The app uses too much battery. What would you do?” Offer two ideas.",
+          "ru": "На собеседовании: «Приложение сильно расходует батарею. Что бы вы сделали?» Предложи две идеи.",
+          "model": "One thing we could try is syncing less often. Another thing we could try is batching the network calls."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem in your daily routine. Suggest one idea to test.",
+        "ru": "Вспомни проблему в своём распорядке дня. Предложи одну идею, которую можно проверить."
+      },
+      "examples": [
+        {
+          "en": "One thing we could try is working from a café once a week.",
+          "ru": "Можно попробовать раз в неделю работать из кафе."
+        },
+        {
+          "en": "One thing you could try is turning on strict mode to catch it.",
+          "ru": "Можно попробовать включить strict mode, чтобы это отловить."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.one-way-to-fix-this-is",
+      "kind": "pattern",
+      "form": "One way to fix this is …",
+      "variants": ["One way to fix it is …", "One way to fix that is …", "One way to solve this is …", "Another way to fix this is …", "One way to deal with this is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your kitchen faucet drips all night and keeps you awake. Suggest a simple fix: a new washer.",
+          "ru": "Кран на кухне капает всю ночь и мешает спать. Предложи простое решение — поменять прокладку.",
+          "answer": "One way to fix this is to replace the washer."
+        },
+        {
+          "en": "The app shows old data after login. Suggest clearing the cache when the user logs out.",
+          "ru": "После входа приложение показывает старые данные. Предложи очищать кеш при выходе пользователя.",
+          "answer": "One way to fix this is to clear the cache on logout."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ to add a loading indicator.",
+          "answer": "One way to fix this is to add a loading indicator.",
+          "ru": "Как вариант, можно добавить индикатор загрузки."
+        },
+        {
+          "text": "One way to ___ is to set a reminder on your phone.",
+          "answer": "One way to solve this is to set a reminder on your phone.",
+          "ru": "Решить это можно, например, поставив напоминание на телефоне."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Two screens show different prices for the same item. How would you fix it?” Offer one fix.",
+          "ru": "На собеседовании: «Два экрана показывают разные цены на один товар. Как бы вы это исправили?» Предложи одно решение.",
+          "model": "One way to fix this is to keep the price in one place, like a shared repository, so both screens read the same data."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a small problem in your home and say how you could fix it.",
+        "ru": "Назови небольшую проблему у себя дома и скажи, как её можно решить."
+      },
+      "examples": [
+        {
+          "en": "One way to fix this is to talk to them directly.",
+          "ru": "Один из способов решить это — поговорить с ними напрямую."
+        },
+        {
+          "en": "One way to fix it is to move the heavy work off the main thread.",
+          "ru": "Исправить это можно, вынеся тяжёлую работу из главного потока."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.a-workaround-would-be",
+      "kind": "pattern",
+      "form": "A workaround would be …",
+      "variants": ["As a workaround, …", "One workaround is …", "The workaround is …", "The workaround was …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A workaround gets around a problem without really fixing it — what Russian developers call «костыль» or «обходной путь». A fix solves the problem itself. It's honest to say: It's just a workaround — we still need a real fix.",
+        "ru": "Workaround — способ обойти проблему, не решая её по-настоящему: «костыль» или «обходной путь». Fix — исправление самой проблемы. Честно звучит так: It's just a workaround — we still need a real fix."
+      },
+      "cues": [
+        {
+          "en": "The office printer doesn't work with your laptop. Suggest sending the file to a colleague and printing from their computer.",
+          "ru": "Офисный принтер не работает с твоим ноутбуком. Предложи отправить файл коллеге и распечатать с его компьютера.",
+          "answer": "A workaround would be to send it to Sam and print it from his computer."
+        },
+        {
+          "en": "A library bug crashes the app on one phone model. A real fix will take time. Suggest turning that feature off on this model for now.",
+          "ru": "Баг в библиотеке роняет приложение на одной модели телефона. Нормальное исправление займёт время. Предложи пока отключить эту функцию на этой модели.",
+          "answer": "A workaround would be to turn off the feature on that model for now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ to use the web version until they fix the app.",
+          "answer": "A workaround would be to use the web version until they fix the app.",
+          "ru": "Пока не починят приложение, можно пользоваться веб-версией."
+        },
+        {
+          "text": "As a ___, we restart the service every night. Not pretty, but it works.",
+          "answer": "As a workaround, we restart the service every night. Not pretty, but it works.",
+          "ru": "Как временное решение мы перезапускаем сервис каждую ночь. Некрасиво, но работает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Have you ever had to release with a known bug?” Explain the temporary solution and the real fix later.",
+          "ru": "На собеседовании: «Вам приходилось выпускаться с известным багом?» Расскажи про временное решение и про то, как потом исправили по-настоящему.",
+          "model": "Yes. The workaround was to retry the request once. Two weeks later, we fixed the real cause on the server."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that doesn't work well in your life right now. Describe how you get around it.",
+        "ru": "Вспомни, что у тебя сейчас плохо работает. Опиши, как ты это обходишь."
+      },
+      "examples": [
+        {
+          "en": "It's not a real fix, just a workaround.",
+          "ru": "Это не настоящее исправление, а просто костыль."
+        },
+        {
+          "en": "One workaround is to open the link in a browser.",
+          "ru": "Обойти это можно, открыв ссылку в браузере."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.a-quick-fix",
+      "kind": "collocation",
+      "form": "a quick fix",
+      "variants": ["quick fix", "quick fixes", "a temporary fix"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your manager asks if the typo on the login screen will take long. Say it's a five-minute job.",
+          "ru": "Менеджер спрашивает, долго ли исправлять опечатку на экране входа. Скажи, что это дело пяти минут.",
+          "answer": "No, it's a quick fix. Five minutes."
+        },
+        {
+          "en": "A friend wants to tape a broken chair leg. Warn them it won't last.",
+          "ru": "Друг хочет замотать скотчем сломанную ножку стула. Предупреди, что это ненадолго.",
+          "answer": "Tape is just a quick fix. It won't hold for long."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There's no ___ for this. We need to redesign the whole flow.",
+          "answer": "There's no quick fix for this. We need to redesign the whole flow.",
+          "ru": "Быстро это не исправить: нужно переделать весь сценарий."
+        },
+        {
+          "text": "It's ___, but it'll get us through the release.",
+          "answer": "It's a quick fix, but it'll get us through the release.",
+          "ru": "Это временная заплатка, но до релиза продержимся."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A crash is hurting users right now. Suggest something fast today and a proper solution next week.",
+          "ru": "Падение прямо сейчас мешает пользователям. Предложи что-то быстрое сегодня и нормальное решение на следующей неделе.",
+          "model": "Let's do a quick fix today and stop the crash. Next week, we can rewrite that part properly."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a fast trick you use at home that doesn't really solve the problem.",
+        "ru": "Назови быстрый приём, которым ты пользуешься дома, хотя проблему он по-настоящему не решает."
+      },
+      "examples": [
+        {
+          "en": "Coffee is a quick fix for being tired, not a solution.",
+          "ru": "Кофе — быстрый способ взбодриться, а не решение проблемы."
+        },
+        {
+          "en": "No more quick fixes. Let's do it right this time.",
+          "ru": "Хватит заплаток. Давайте на этот раз сделаем как следует."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.a-long-term-solution",
+      "kind": "collocation",
+      "form": "a long-term solution",
+      "variants": ["long-term solution", "a long-term fix", "a permanent solution"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team restarts a server by hand every night. Say you need something that will last.",
+          "ru": "Команда каждую ночь вручную перезапускает сервер. Скажи, что нужно что-то надёжное и надолго.",
+          "answer": "Restarting it every night isn't a long-term solution."
+        },
+        {
+          "en": "A friend keeps borrowing money to pay the rent. Gently say it can't go on like this.",
+          "ru": "Друг постоянно занимает деньги, чтобы заплатить за квартиру. Мягко скажи, что так дальше нельзя.",
+          "answer": "Borrowing isn't a long-term solution. Maybe it's time to find a cheaper place."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The workaround helps for now, but we still need ___.",
+          "answer": "The workaround helps for now, but we still need a long-term solution.",
+          "ru": "Пока временное решение помогает, но нам всё равно нужно решение на перспективу."
+        },
+        {
+          "text": "Is this a quick fix or a ___ fix?",
+          "answer": "Is this a quick fix or a long-term fix?",
+          "ru": "Это временная заплатка или решение надолго?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what to do with an old, slow server API the mobile app depends on. Suggest a plan that will last.",
+          "ru": "На собеседовании спрашивают, что делать со старым медленным серверным API, от которого зависит приложение. Предложи решение на перспективу.",
+          "model": "Short term, we can cache more on the device. But the long-term solution is a new API designed for mobile."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem you solve again and again. Suggest something that would fix it for good.",
+        "ru": "Вспомни проблему, которую ты решаешь снова и снова. Предложи, как избавиться от неё навсегда."
+      },
+      "examples": [
+        {
+          "en": "Painkillers aren't a long-term solution. See a doctor.",
+          "ru": "Обезболивающие — не решение надолго. Сходи к врачу."
+        },
+        {
+          "en": "We need a long-term solution for storing user files.",
+          "ru": "Нам нужно долгосрочное решение для хранения файлов пользователей."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.its-worth-a-shot",
+      "kind": "formula",
+      "form": "It's worth a shot",
+      "variants": ["It is worth a shot", "worth a shot", "worth a try", "It's worth trying"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend doubts that writing to the airline will get them a refund. Encourage them to do it anyway.",
+          "ru": "Друг сомневается, что письмо в авиакомпанию поможет вернуть деньги. Подбодри его всё-таки написать.",
+          "answer": "Just write to them. It's worth a shot."
+        },
+        {
+          "en": "Your colleague suggests updating a library to fix a strange bug. You're not sure it'll help, but you agree.",
+          "ru": "Коллега предлагает обновить библиотеку, чтобы исправить странный баг. Ты не уверен, что поможет, но соглашаешься.",
+          "answer": "Not sure it'll help, but it's worth a shot."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't think they'll say yes, but ___.",
+          "answer": "I don't think they'll say yes, but it's worth a shot.",
+          "ru": "Не думаю, что они согласятся, но попробовать стоит."
+        },
+        {
+          "text": "It's ___ a try. What do we have to lose?",
+          "answer": "It's worth a try. What do we have to lose?",
+          "ru": "Попробовать стоит. Что мы теряем?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You found a job you like, but you have only three of the five required skills. A friend asks if you'll apply.",
+          "ru": "Ты нашёл вакансию, которая нравится, но у тебя только три из пяти нужных навыков. Друг спрашивает, будешь ли откликаться.",
+          "model": "Yeah, I think it's worth a shot. The worst they can say is no."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you've never done but think you should at least try.",
+        "ru": "Назови то, чего ты никогда не делал, но думаешь, что стоит хотя бы попробовать."
+      },
+      "examples": [
+        {
+          "en": "It's a long shot, but it's worth a try.",
+          "ru": "Шансов мало, но попробовать стоит."
+        },
+        {
+          "en": "Switching to the new image library is worth a shot.",
+          "ru": "Перейти на новую библиотеку для картинок — стоит попробовать."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.that-should-do-the-trick",
+      "kind": "idiom",
+      "form": "That should do the trick",
+      "variants": ["should do the trick", "That did the trick", "That'll do the trick", "That should do it"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You tightened a loose screw on the kitchen cabinet door. Say you think the problem is solved now.",
+          "ru": "Ты подтянул разболтавшийся шуруп на дверце кухонного шкафа. Скажи, что проблема, похоже, решена.",
+          "answer": "There. That should do the trick."
+        },
+        {
+          "en": "You added one line to fix a teammate's build error. Tell them it'll probably work now.",
+          "ru": "Ты добавил одну строчку, чтобы починить ошибку сборки у коллеги. Скажи, что теперь, скорее всего, заработает.",
+          "answer": "Try it now. That should do the trick."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A bit more salt. ___.",
+          "answer": "A bit more salt. That should do the trick.",
+          "ru": "Ещё щепотку соли. Вот теперь должно быть то что надо."
+        },
+        {
+          "text": "I restarted the router, and that ___ the trick.",
+          "answer": "I restarted the router, and that did the trick.",
+          "ru": "Я перезагрузил роутер, и это помогло."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend's video calls keep freezing. You suggest sitting closer to the router. Say you expect it to help.",
+          "ru": "У друга постоянно зависают видеозвонки. Ты предлагаешь сесть поближе к роутеру. Скажи, что это, по идее, поможет.",
+          "model": "Try sitting closer to the router. That should do the trick."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a simple trick that solved a problem for you. Describe it and say that it worked.",
+        "ru": "Вспомни простой приём, который решил твою проблему. Опиши его и скажи, что он сработал."
+      },
+      "examples": [
+        {
+          "en": "A cup of tea and an early night should do the trick.",
+          "ru": "Чашка чая и ранний отбой — и всё пройдёт."
+        },
+        {
+          "en": "I raised the timeout to thirty seconds, and that did the trick.",
+          "ru": "Я увеличил таймаут до тридцати секунд, и это помогло."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.the-good-news-is",
+      "kind": "pattern",
+      "form": "The good news is …",
+      "variants": ["The good news is that …", "The bad news is …", "Good news is …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your car broke down, but the warranty covers the repair. Tell your partner, starting with the positive.",
+          "ru": "У тебя сломалась машина, но ремонт покрывает гарантия. Расскажи партнёру, начав с хорошего.",
+          "answer": "The good news is the warranty covers it."
+        },
+        {
+          "en": "You found a serious bug, but it only affects a few test accounts. Report it to your manager.",
+          "ru": "Ты нашёл серьёзный баг, но он затрагивает только несколько тестовых аккаунтов. Доложи менеджеру.",
+          "answer": "I found a bug, but the good news is it only affects test accounts."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ nobody got hurt.",
+          "answer": "The good news is nobody got hurt.",
+          "ru": "Хорошо хотя бы, что никто не пострадал."
+        },
+        {
+          "text": "The good news is we found the bug. The ___ is it's in every version since May.",
+          "answer": "The good news is we found the bug. The bad news is it's in every version since May.",
+          "ru": "Хорошая новость — баг мы нашли. Плохая — он во всех версиях с мая."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your flight is four hours late, but the airline gives you free lounge access. Call the friend who's picking you up.",
+          "ru": "Твой рейс задерживается на четыре часа, но авиакомпания даёт бесплатный доступ в бизнес-зал. Позвони другу, который тебя встречает.",
+          "model": "Bad news: my flight is four hours late. The good news is I'm in the lounge with free food."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share some news from your week: start with the bad part, then the good part.",
+        "ru": "Поделись новостью недели: сначала плохое, потом хорошее."
+      },
+      "examples": [
+        {
+          "en": "The good news is it's an easy fix.",
+          "ru": "Хорошая новость: исправить это легко."
+        },
+        {
+          "en": "The bad news is it'll rain all weekend.",
+          "ru": "Плохая новость: все выходные будет дождь."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.its-not-a-big-deal",
+      "kind": "formula",
+      "form": "It's not a big deal",
+      "variants": ["It is not a big deal", "It's no big deal", "No big deal", "It's not that big of a deal"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your teammate panics about a small typo in the release notes. Calm them down.",
+          "ru": "Коллега паникует из-за опечатки в описании релиза. Успокой его.",
+          "answer": "Relax, it's not a big deal. We'll fix it in the next update."
+        },
+        {
+          "en": "A friend spilled coffee on your old sofa and feels terrible. Tell them it's fine.",
+          "ru": "Друг пролил кофе на твой старый диван и очень переживает. Скажи, что всё в порядке.",
+          "answer": "Don't worry, it's no big deal. That sofa has seen worse."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If we miss the first train, ___. There's another one at ten.",
+          "answer": "If we miss the first train, it's not a big deal. There's another one at ten.",
+          "ru": "Если опоздаем на первый поезд — ничего страшного, следующий в десять."
+        },
+        {
+          "text": "It's not that ___ of a deal, but please be more careful next time.",
+          "answer": "It's not that big of a deal, but please be more careful next time.",
+          "ru": "Ничего особо страшного, но в следующий раз будь внимательнее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks if missing one sprint goal is a problem. Explain it's minor and why.",
+          "ru": "Менеджер спрашивает, страшно ли, что одну цель спринта не выполнили. Объясни, что это мелочь, и почему.",
+          "model": "It's not a big deal. It was a nice-to-have, and the main features are done."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something that stresses other people but doesn't bother you at all.",
+        "ru": "Назови то, что других напрягает, а тебя совсем не беспокоит."
+      },
+      "examples": [
+        {
+          "en": "It's not a big deal, but it's annoying.",
+          "ru": "Ничего страшного, но раздражает."
+        },
+        {
+          "en": "For a small app, a few extra megabytes is no big deal.",
+          "ru": "Для небольшого приложения пара лишних мегабайт — не проблема."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.back-to-square-one",
+      "kind": "idiom",
+      "form": "back to square one",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The apartment you wanted was rented to someone else. Now you have to start searching again. Say so.",
+          "ru": "Квартиру, которую ты хотел, сдали другому. Теперь искать заново. Скажи об этом.",
+          "answer": "They rented it to someone else, so I'm back to square one."
+        },
+        {
+          "en": "Your fix didn't work, and the bug is still there. You have no other ideas yet. Tell the team.",
+          "ru": "Твоё исправление не сработало, баг на месте. Других идей пока нет. Скажи команде.",
+          "answer": "The fix didn't help. We're back to square one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If the client rejects this design, we're ___.",
+          "answer": "If the client rejects this design, we're back to square one.",
+          "ru": "Если заказчик отклонит этот дизайн, придётся начинать с нуля."
+        },
+        {
+          "text": "The test passed, then failed again. Back to ___ one.",
+          "answer": "The test passed, then failed again. Back to square one.",
+          "ru": "Тест прошёл, а потом снова упал. Опять всё сначала."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You spent a month learning a framework, and then the company decided not to use it. Tell a friend how you feel.",
+          "ru": "Ты месяц изучал фреймворк, а потом компания решила от него отказаться. Расскажи другу, что чувствуешь.",
+          "model": "A whole month of learning, and now we're back to square one. So frustrating."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when you had to start over from the very beginning. Describe it.",
+        "ru": "Вспомни, когда тебе пришлось начинать всё с самого начала. Опиши этот случай."
+      },
+      "examples": [
+        {
+          "en": "The deal fell through, so we're back to square one.",
+          "ru": "Сделка сорвалась, так что мы снова в начале пути."
+        },
+        {
+          "en": "One bad merge, and we were back to square one.",
+          "ru": "Один неудачный мерж — и мы вернулись к исходной точке."
+        }
+      ]
+    },
+    {
+      "id": "problems-and-solutions.deal-with",
+      "kind": "phrasal",
+      "form": "deal with …",
+      "variants": ["dealt with …", "dealing with …", "deals with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Deal with means handle or take care of a problem or a person. The past is dealt (it sounds like “delt”). Say deal with it, not deal it or deal with about it.",
+        "ru": "Deal with — справляться, разбираться с проблемой или человеком. Прошедшее — dealt (звучит как «делт»). Говорят deal with it, а не deal it и не deal with about it."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks who's going to handle the angry client. Say you'll take care of it.",
+          "ru": "Менеджер спрашивает, кто займётся недовольным клиентом. Скажи, что ты.",
+          "answer": "I'll deal with it. I'll call him this afternoon."
+        },
+        {
+          "en": "A friend asks how you handle stress at work. Name one way.",
+          "ru": "Друг спрашивает, как ты справляешься со стрессом на работе. Назови один способ.",
+          "answer": "I deal with stress by going to the gym after work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have bigger problems to ___ right now.",
+          "answer": "We have bigger problems to deal with right now.",
+          "ru": "Сейчас у нас есть проблемы посерьёзнее."
+        },
+        {
+          "text": "I've already ___ that bug. The fix is in the latest build.",
+          "answer": "I've already dealt with that bug. The fix is in the latest build.",
+          "ru": "С тем багом я уже разобрался — исправление в последней сборке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you handle unclear requirements?” Give a short answer.",
+          "ru": "На собеседовании: «Как вы работаете с нечёткими требованиями?» Ответь коротко.",
+          "model": "I deal with them by asking questions early and writing down what we agreed on."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say how you usually handle a bad day.",
+        "ru": "Расскажи, как ты обычно справляешься с плохим днём."
+      },
+      "examples": [
+        {
+          "en": "I can't deal with this right now. Let's talk tomorrow.",
+          "ru": "Я сейчас не в состоянии этим заниматься. Давай поговорим завтра."
+        },
+        {
+          "en": "Who's dealing with the crash reports this week?",
+          "ru": "Кто на этой неделе разбирает отчёты о падениях?"
+        }
+      ]
+    }
+  ]
+}

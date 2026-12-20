@@ -1,0 +1,1246 @@
+{
+  "id": "polite-disagreement",
+  "stage": 2,
+  "order": 30,
+  "title": {
+    "en": "Polite disagreement",
+    "ru": "Вежливое несогласие"
+  },
+  "benefit": {
+    "en": "Disagree without sounding rude: admit what's right, push back on the rest and keep the discussion friendly.",
+    "ru": "Не соглашаться и не звучать грубо: признать, в чём собеседник прав, возразить в остальном и сохранить дружелюбный тон."
+  },
+  "items": [
+    {
+      "id": "polite-disagreement.i-see-your-point-but",
+      "kind": "formula",
+      "form": "I see your point, but …",
+      "variants": ["I can see your point, but …", "I see where you're coming from, but …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A teammate wants to use a new, trendy library in the project. You understand why it's attractive, but almost nobody uses it yet. Disagree politely.",
+          "ru": "Коллега хочет взять в проект новую модную библиотеку. Ты понимаешь, чем она привлекает, но ею пока почти никто не пользуется. Вежливо возрази.",
+          "answer": "I see your point, but it's still very new. I'd wait until more teams use it."
+        },
+        {
+          "en": "A friend says you should buy a house now because prices will only go up. You understand, but you're not ready to take a big loan. Answer.",
+          "ru": "Друг говорит, что надо покупать дом сейчас, потому что цены будут только расти. Ты понимаешь, но не готов брать большой кредит. Ответь.",
+          "answer": "I see your point, but I'm not ready for a loan that big."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we can't rewrite everything in one sprint.",
+          "answer": "I see your point, but we can't rewrite everything in one sprint.",
+          "ru": "Я понимаю, о чём ты, но переписать всё за один спринт мы не сможем."
+        },
+        {
+          "text": "I see your ___, but with two kids, we really need a car.",
+          "answer": "I see your point, but with two kids, we really need a car.",
+          "ru": "Понимаю, но с двумя детьми машина нам правда нужна."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer suggests that writing tests slows a startup down. You understand the idea, but you disagree. Answer politely with a reason.",
+          "ru": "На собеседовании интервьюер говорит, что тесты тормозят стартап. Ты понимаешь эту мысль, но не согласен. Вежливо ответь с доводом.",
+          "model": "I see your point, but without tests, every release gets slower and scarier. A few key tests pay off quickly."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the disagreement more polite.",
+            "ru": "Возрази вежливее."
+          },
+          "source": "No, that's wrong. We need more time.",
+          "model": "I see your point, but I think we need more time."
+        }
+      ],
+      "own": {
+        "en": "Think of advice you got recently and didn't follow. Show you understood it, then explain why you disagree.",
+        "ru": "Вспомни недавний совет, которому ты не последовал. Покажи, что понял его, а затем объясни, почему не согласен."
+      },
+      "examples": [
+        {
+          "en": "I see your point, but the client asked for this feature.",
+          "ru": "Понимаю, о чём ты, но эту функцию попросил клиент."
+        },
+        {
+          "en": "I see where you're coming from, but I'd rather rent for now.",
+          "ru": "Понимаю твою логику, но я пока лучше поснимаю жильё."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.im-not-sure-i-agree",
+      "kind": "formula",
+      "form": "I'm not sure I agree",
+      "variants": ["I'm not so sure I agree", "I'm not sure I'd agree"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A colleague says that juniors shouldn't do code reviews. You think they can learn a lot from them. Disagree softly.",
+          "ru": "Коллега говорит, что джунам не стоит делать код-ревью. Ты считаешь, что им это очень полезно. Мягко возрази.",
+          "answer": "I'm not sure I agree. Reviewing code is one of the best ways for juniors to learn."
+        },
+        {
+          "en": "A friend says that people who aren't on social media miss out on everything. You doubt it. Answer politely.",
+          "ru": "Друг говорит, что люди без соцсетей всё пропускают. Ты сомневаешься. Вежливо ответь.",
+          "answer": "Hmm, I'm not sure I agree. My sister isn't on social media, and she seems pretty happy."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ with that. The old design had its problems too.",
+          "answer": "I'm not sure I agree with that. The old design had its problems too.",
+          "ru": "Не уверен, что соглашусь. У старого дизайна тоже были проблемы."
+        },
+        {
+          "text": "I'm not sure I ___. Big cities can be lonely too.",
+          "answer": "I'm not sure I agree. Big cities can be lonely too.",
+          "ru": "Не знаю, согласен ли я. В больших городах тоже бывает одиноко."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, someone says the sprint failed because QA was too slow. You think the real problem was the late designs. Disagree politely.",
+          "ru": "На ретро кто-то говорит, что спринт провалился из-за медленного тестирования. Ты считаешь, что настоящая проблема — поздние макеты. Вежливо возрази.",
+          "model": "I'm not sure I agree. QA got the build only two days before the end because the designs came late."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer.",
+            "ru": "Скажи мягче."
+          },
+          "source": "I disagree.",
+          "model": "I'm not sure I agree."
+        }
+      ],
+      "own": {
+        "en": "Name a popular opinion about work or life that you don't fully share. Disagree with it softly.",
+        "ru": "Назови популярное мнение о работе или жизни, которое ты разделяешь не полностью. Мягко с ним не согласись."
+      },
+      "examples": [
+        {
+          "en": "I'm not sure I agree. Remote work isn't for everyone.",
+          "ru": "Не уверен, что соглашусь: удалёнка подходит не всем."
+        },
+        {
+          "en": "— Breakfast is the most important meal. — I'm not so sure I agree.",
+          "ru": "— Завтрак — самый важный приём пищи. — Ну, тут я бы поспорил."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.i-see-it-a-bit-differently",
+      "kind": "formula",
+      "form": "I see it a bit differently",
+      "variants": ["I see it differently", "I see it a little differently", "I see things a bit differently", "I see things a little differently"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your lead thinks the app is slow because of the network. You believe the real problem is the database. Offer your view gently.",
+          "ru": "Лид считает, что приложение тормозит из-за сети. Ты думаешь, что настоящая проблема в базе данных. Мягко изложи свою точку зрения.",
+          "answer": "I see it a bit differently. The network calls are fast, but the database queries take almost two seconds."
+        },
+        {
+          "en": "A friend says the movie you both watched had a sad ending. To you, the ending felt hopeful. Share your view.",
+          "ru": "Друг говорит, что у фильма, который вы смотрели, грустный финал. Тебе он показался обнадёживающим. Поделись своим взглядом.",
+          "answer": "Really? I see it a bit differently. I think the ending was hopeful."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That's one view, but ___. For me, the problem isn't the price.",
+          "answer": "That's one view, but I see it a bit differently. For me, the problem isn't the price.",
+          "ru": "Это один взгляд, но я смотрю на это немного иначе. Для меня проблема не в цене."
+        },
+        {
+          "text": "I see it a bit ___. I think he left because of the team, not the money.",
+          "answer": "I see it a bit differently. I think he left because of the team, not the money.",
+          "ru": "Я вижу это немного по-другому. По-моему, он ушёл из-за команды, а не из-за денег."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Some people say Clean Architecture is overkill for mobile apps. Do you agree?” You don't. Give your view politely.",
+          "ru": "На собеседовании: «Некоторые считают, что Clean Architecture для мобильных приложений избыточна. Вы согласны?» Ты не согласен. Вежливо изложи свой взгляд.",
+          "model": "I see it a bit differently. Even in a small app, separate layers make testing and changes much easier."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a discussion in your family or at work where your view was different. Explain how you see it.",
+        "ru": "Вспомни спор в семье или на работе, где у тебя было другое мнение. Объясни, как ты на это смотришь."
+      },
+      "examples": [
+        {
+          "en": "I see it a bit differently. Users aren't confused, they just don't need this feature.",
+          "ru": "Я смотрю на это немного иначе: пользователи не путаются, им просто не нужна эта функция."
+        },
+        {
+          "en": "I see things a little differently, but I respect your choice.",
+          "ru": "Я вижу это немного по-другому, но уважаю твой выбор."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.thats-true-to-some-extent-but",
+      "kind": "formula",
+      "form": "That's true to some extent, but …",
+      "variants": ["That's true to a certain extent, but …", "That's true to an extent, but …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A teammate says AI tools will soon replace junior developers. You think that's only partly right. Agree a little, then disagree.",
+          "ru": "Коллега говорит, что AI-инструменты скоро заменят джунов. Ты считаешь, что это верно лишь отчасти. Немного согласись, а затем возрази.",
+          "answer": "That's true to some extent, but someone still needs to check the code and understand the product."
+        },
+        {
+          "en": "A friend says money can't buy happiness. You partly agree, but you think it helps a lot. Say so.",
+          "ru": "Друг говорит, что счастье за деньги не купишь. Ты отчасти согласен, но считаешь, что они сильно помогают. Скажи это.",
+          "answer": "That's true to some extent, but it's hard to be happy when you can't pay the rent."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we still need someone who knows the old code.",
+          "answer": "That's true to some extent, but we still need someone who knows the old code.",
+          "ru": "Отчасти это так, но нам всё равно нужен человек, который знает старый код."
+        },
+        {
+          "text": "That's true to some ___, but the kids love that place.",
+          "answer": "That's true to some extent, but the kids love that place.",
+          "ru": "В какой-то степени да, но детям там очень нравится."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Isn't it faster to build one app for both platforms with a cross-platform tool?” Partly agree, then explain the limits.",
+          "ru": "На собеседовании: «Разве не быстрее сделать одно приложение для обеих платформ на кросс-платформенном фреймворке?» Отчасти согласись, а затем объясни ограничения.",
+          "model": "That's true to some extent, but for complex features you often end up writing native code anyway."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a common saying, like “practice makes perfect”. Agree with it partly and add your “but”.",
+        "ru": "Вспомни расхожую фразу вроде «практика ведёт к совершенству». Отчасти согласись с ней и добавь своё «но»."
+      },
+      "examples": [
+        {
+          "en": "That's true to some extent, but every project is different.",
+          "ru": "В какой-то мере это так, но все проекты разные."
+        },
+        {
+          "en": "That's true to a certain extent, but you still need a plan.",
+          "ru": "Отчасти верно, но план всё равно нужен."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.with-all-due-respect",
+      "kind": "formula",
+      "form": "With all due respect, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "It sounds polite, but it usually warns that strong disagreement is coming, often with someone senior. Used too often or in the wrong tone, it can sound rude. In everyday team talk, I see it a bit differently is safer.",
+        "ru": "Звучит вежливо, но обычно предупреждает о серьёзном несогласии, часто со старшим по должности. Если говорить так слишком часто или с неверной интонацией, фраза звучит грубо. В повседневном общении с командой безопаснее I see it a bit differently."
+      },
+      "cues": [
+        {
+          "en": "A senior manager wants to cut testing time in half before a big release. You strongly disagree but want to stay respectful. Start your objection.",
+          "ru": "Старший менеджер хочет вдвое сократить время на тестирование перед крупным релизом. Ты категорически не согласен, но хочешь сохранить уважительный тон. Начни возражение.",
+          "answer": "With all due respect, cutting testing now could cost us much more after the release."
+        },
+        {
+          "en": "An older relative says that working in IT isn't a real job. You strongly disagree but stay polite. Answer.",
+          "ru": "Пожилой родственник говорит, что работа в IT — это не настоящая работа. Ты категорически не согласен, но остаёшься вежливым. Ответь.",
+          "answer": "With all due respect, I work as hard as anyone. It's just a different kind of work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I don't think the client understands how long this takes.",
+          "answer": "With all due respect, I don't think the client understands how long this takes.",
+          "ru": "При всём уважении, не думаю, что клиент понимает, сколько времени это займёт."
+        },
+        {
+          "text": "With all due ___, that's not what we agreed on last week.",
+          "answer": "With all due respect, that's not what we agreed on last week.",
+          "ru": "При всём уважении, на прошлой неделе мы договаривались не об этом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A consultant tells your team to drop all unit tests to ship faster. You strongly disagree. Respond respectfully but firmly.",
+          "ru": "Консультант советует вашей команде отказаться от всех юнит-тестов, чтобы выпускаться быстрее. Ты категорически не согласен. Ответь уважительно, но твёрдо.",
+          "model": "With all due respect, our tests caught three serious bugs last month. Without them, we'd ship faster, but we'd ship broken code."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine an expert says something about your job that you strongly disagree with. Answer respectfully but firmly.",
+        "ru": "Представь, что эксперт говорит о твоей работе то, с чем ты категорически не согласен. Ответь уважительно, но твёрдо."
+      },
+      "examples": [
+        {
+          "en": "With all due respect, the numbers say otherwise.",
+          "ru": "При всём уважении, цифры говорят обратное."
+        },
+        {
+          "en": "With all due respect, you weren't there when it happened.",
+          "ru": "При всём уважении, тебя там не было, когда это случилось."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.lets-agree-to-disagree",
+      "kind": "formula",
+      "form": "Let's agree to disagree",
+      "variants": ["We'll have to agree to disagree", "Let's just agree to disagree"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Use it to end a friendly argument where nobody will change their mind. Don't use it when the team actually needs a decision — then look for a compromise or ask someone to decide.",
+        "ru": "Так заканчивают дружеский спор, в котором никто не передумает. Не годится, когда команде нужно принять решение: тогда ищут компромисс или просят кого-то решить."
+      },
+      "cues": [
+        {
+          "en": "You and a friend have been arguing about the best football team for twenty minutes. Neither of you will change your mind. End the argument in a friendly way.",
+          "ru": "Вы с другом уже двадцать минут спорите о лучшей футбольной команде. Никто не собирается менять мнение. Дружелюбно закончи спор.",
+          "answer": "Okay, let's agree to disagree. Want another coffee?"
+        },
+        {
+          "en": "You and a colleague can't agree on tabs versus spaces, and it doesn't really matter. Close the topic with a smile.",
+          "ru": "Вы с коллегой не можете договориться, что лучше — табы или пробелы, а это, по сути, неважно. Закрой тему с улыбкой.",
+          "answer": "Let's agree to disagree. The formatter will decide anyway."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We clearly see this differently. ___.",
+          "answer": "We clearly see this differently. Let's agree to disagree.",
+          "ru": "Мы явно смотрим на это по-разному. Останемся каждый при своём мнении."
+        },
+        {
+          "text": "I guess we'll have to agree to ___ on this one.",
+          "answer": "I guess we'll have to agree to disagree on this one.",
+          "ru": "Видимо, тут каждый останется при своём."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At dinner, your uncle insists that electric cars are a bad idea. You've explained your view twice, and he won't change his. End the topic politely.",
+          "ru": "За ужином дядя настаивает, что электромобили — плохая идея. Ты дважды объяснил свою позицию, но он не меняет мнения. Вежливо закрой тему.",
+          "model": "I guess we'll have to agree to disagree. Can you pass the salad, please?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a topic you and a friend will never agree on. Name it and end the argument in a friendly way.",
+        "ru": "Вспомни тему, в которой вы с другом никогда не сойдётесь. Назови её и дружелюбно закончи спор."
+      },
+      "examples": [
+        {
+          "en": "— Cats are better than dogs. — Let's agree to disagree.",
+          "ru": "— Кошки лучше собак. — Давай останемся каждый при своём."
+        },
+        {
+          "en": "We'll have to agree to disagree, but thanks for explaining your side.",
+          "ru": "Останемся при своих мнениях, но спасибо, что объяснил свою позицию."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.id-push-back-on-that-a-little",
+      "kind": "formula",
+      "form": "I'd push back on that a little",
+      "variants": ["I'd push back on that", "I would push back on that", "I'd like to push back on that"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Push back means to resist an idea or a plan, politely but clearly. It's very common in American workplaces: you can push back on a deadline, a request or a decision. A little makes it softer.",
+        "ru": "Push back — вежливо, но ясно возражать против идеи или плана. Очень частое выражение в американских компаниях: можно push back on a deadline, a request или a decision. A little смягчает фразу."
+      },
+      "cues": [
+        {
+          "en": "Your product manager wants to add three more features to this sprint. You think that's too much. Resist the idea politely.",
+          "ru": "Продакт хочет добавить в спринт ещё три фичи. Ты считаешь, что это слишком. Вежливо возрази.",
+          "answer": "I'd push back on that a little. We're already at full capacity this sprint."
+        },
+        {
+          "en": "A friend says you should never lend money to family. You think it depends. Challenge his idea gently.",
+          "ru": "Друг говорит, что родственникам никогда нельзя давать в долг. Ты считаешь, что всё зависит от ситуации. Мягко поставь его мысль под сомнение.",
+          "answer": "I'd push back on that a little. Sometimes family is exactly who you should help."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. Two days isn't enough to test the payment flow.",
+          "answer": "I'd push back on that a little. Two days isn't enough to test the payment flow.",
+          "ru": "Тут я бы немного возразил: двух дней мало, чтобы протестировать оплату."
+        },
+        {
+          "text": "I'd push ___ on that a bit. Most users never open the settings screen.",
+          "answer": "I'd push back on that a bit. Most users never open the settings screen.",
+          "ru": "Тут я бы немного поспорил: большинство пользователей вообще не открывают настройки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “We expect developers to answer messages in the evening too. Is that a problem?” You'd like to set limits politely. Answer.",
+          "ru": "На собеседовании: «Мы ожидаем, что разработчики отвечают на сообщения и вечером. Это проблема?» Ты хочешь вежливо обозначить границы. Ответь.",
+          "model": "I'd push back on that a little. I'm happy to help in emergencies, but I do my best work when I can rest in the evening."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a request or a deadline at work or school that felt unfair. Show how you'd politely resist it.",
+        "ru": "Вспомни просьбу или срок на работе или учёбе, которые казались несправедливыми. Покажи, как бы ты вежливо возразил."
+      },
+      "examples": [
+        {
+          "en": "I'd push back on that a little. The data doesn't really support it.",
+          "ru": "Тут я бы немного поспорил: данные это не особо подтверждают."
+        },
+        {
+          "en": "She pushed back on the deadline, and they gave her an extra week.",
+          "ru": "Она возразила против срока, и ей дали ещё неделю."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.im-not-convinced",
+      "kind": "formula",
+      "form": "I'm not convinced",
+      "variants": ["I'm still not convinced", "I am not convinced", "I'm not totally convinced", "I'm not fully convinced"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A colleague explains why the team should switch to a new state management library. His arguments don't persuade you yet. Say so.",
+          "ru": "Коллега объясняет, почему команде стоит перейти на новую библиотеку управления состоянием. Его доводы тебя пока не убеждают. Скажи об этом.",
+          "answer": "I'm not convinced. What problem does it solve that we can't solve now?"
+        },
+        {
+          "en": "A salesperson says an expensive phone case will protect your phone from any fall. You doubt it. React.",
+          "ru": "Продавец уверяет, что дорогой чехол защитит телефон при любом падении. Ты сомневаешься. Отреагируй.",
+          "answer": "Hmm, I'm not convinced. It looks pretty thin."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I read the article, but ___ that coffee is bad for you.",
+          "answer": "I read the article, but I'm not convinced that coffee is bad for you.",
+          "ru": "Статью я прочитал, но не уверен, что кофе вреден."
+        },
+        {
+          "text": "I'm still not ___. Can you show me some numbers?",
+          "answer": "I'm still not convinced. Can you show me some numbers?",
+          "ru": "Меня это всё ещё не убеждает. Можешь показать цифры?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a design review, a teammate says one huge module is easier to maintain than several small ones. You need stronger arguments to accept this. Respond.",
+          "ru": "На обсуждении архитектуры коллега говорит, что один огромный модуль поддерживать проще, чем несколько маленьких. Чтобы согласиться, тебе нужны доводы посильнее. Ответь.",
+          "model": "I'm not convinced. With one big module, every small change rebuilds everything."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a popular trend — a diet, a gadget or a new tool. Say why it doesn't convince you.",
+        "ru": "Вспомни модный тренд — диету, гаджет или новый инструмент. Скажи, почему он тебя не убеждает."
+      },
+      "examples": [
+        {
+          "en": "I'm not convinced we need a new framework for this.",
+          "ru": "Не уверен, что нам для этого нужен новый фреймворк."
+        },
+        {
+          "en": "He says it's safe, but I'm still not convinced.",
+          "ru": "Он говорит, что это безопасно, но меня это всё ещё не убеждает."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.im-afraid-i-disagree",
+      "kind": "formula",
+      "form": "I'm afraid I disagree",
+      "variants": ["I'm afraid I don't agree", "I'm afraid I have to disagree", "I am afraid I disagree"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Here I'm afraid has nothing to do with fear. It softens bad news or a no: I'm afraid I disagree = I'm sorry, but I don't agree. It sounds a little formal and works well in meetings with clients.",
+        "ru": "Здесь I'm afraid не про страх: так смягчают неприятное или отказ. I'm afraid I disagree = «к сожалению, я не согласен». Звучит немного официально — подходит для встреч с клиентами."
+      },
+      "cues": [
+        {
+          "en": "A client says users don't care about app speed. You know from the data that they do. Disagree politely but clearly.",
+          "ru": "Клиент говорит, что пользователям безразлична скорость приложения. По данным ты знаешь, что это не так. Возрази вежливо, но чётко.",
+          "answer": "I'm afraid I disagree. Our data shows people leave when a screen takes more than three seconds."
+        },
+        {
+          "en": "At a book club, someone says the main character is a hero. You think he's selfish. Disagree politely.",
+          "ru": "В книжном клубе кто-то говорит, что главный герой — настоящий герой. По-твоему, он эгоист. Вежливо не согласись.",
+          "answer": "I'm afraid I disagree. He only thinks about himself."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. The old process worked better for our team.",
+          "answer": "I'm afraid I disagree. The old process worked better for our team.",
+          "ru": "Боюсь, я не соглашусь. Старый процесс подходил нашей команде лучше."
+        },
+        {
+          "text": "I'm afraid I have to ___. That's not what the contract says.",
+          "answer": "I'm afraid I have to disagree. That's not what the contract says.",
+          "ru": "Вынужден возразить: в договоре сказано не это."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they say good developers never need to ask questions. You disagree. Answer politely and explain.",
+          "ru": "На собеседовании говорят, что хорошим разработчикам никогда не нужно задавать вопросы. Ты не согласен. Вежливо ответь и объясни.",
+          "model": "I'm afraid I disagree. Good developers ask the right questions early, and that saves the team a lot of time."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it more polite and a bit more formal.",
+            "ru": "Скажи вежливее и чуть официальнее."
+          },
+          "source": "No, you're wrong.",
+          "model": "I'm afraid I disagree."
+        }
+      ],
+      "own": {
+        "en": "Think of a statement you heard recently that you don't agree with. Disagree politely and give a reason.",
+        "ru": "Вспомни недавно услышанное утверждение, с которым ты не согласен. Вежливо возрази и приведи довод."
+      },
+      "examples": [
+        {
+          "en": "I'm afraid I disagree. The deadline is realistic if we cut the extras.",
+          "ru": "Боюсь, не соглашусь: срок реальный, если убрать всё лишнее."
+        },
+        {
+          "en": "I'm afraid I don't agree with the second point.",
+          "ru": "Боюсь, со вторым пунктом я не согласен."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.i-dont-know-about-that",
+      "kind": "formula",
+      "form": "I don't know about that",
+      "variants": ["I don't know about this"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "This isn't about missing information. In a doubtful tone, it's a soft, casual way to say “I doubt that” or “I'm not sure I agree”: — This plan is perfect. — Hmm, I don't know about that.",
+        "ru": "Здесь речь не о нехватке информации. С сомневающейся интонацией это мягкое разговорное «сомневаюсь» или «не уверен, что согласен»: — This plan is perfect. — Hmm, I don't know about that."
+      },
+      "cues": [
+        {
+          "en": "A friend says you can easily learn Japanese in three months. You doubt it. React casually.",
+          "ru": "Друг говорит, что японский можно запросто выучить за три месяца. Ты сомневаешься. Отреагируй непринуждённо.",
+          "answer": "Hmm, I don't know about that. Three months sounds way too short."
+        },
+        {
+          "en": "A teammate says the new feature will be done in a day. You doubt it. React.",
+          "ru": "Коллега говорит, что новая фича будет готова за день. Ты сомневаешься. Отреагируй.",
+          "answer": "I don't know about that. We haven't even seen the designs yet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— This is the best burger in the city. — ___. I've had better.",
+          "answer": "— This is the best burger in the city. — I don't know about that. I've had better.",
+          "ru": "— Это лучший бургер в городе. — Ну, не знаю. Я ел и получше."
+        },
+        {
+          "text": "— Users will love the new menu. — Hmm, I don't know ___ that.",
+          "answer": "— Users will love the new menu. — Hmm, I don't know about that.",
+          "ru": "— Пользователям понравится новое меню. — Хм, сомневаюсь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A coworker says nobody uses the app's dark mode, so you can remove it. You suspect quite a few people do. React and suggest checking.",
+          "ru": "Коллега говорит, что тёмной темой в приложении никто не пользуется, поэтому её можно удалить. Ты подозреваешь, что пользуются многие. Отреагируй и предложи проверить.",
+          "model": "Hmm, I don't know about that. Let's check the analytics before we remove anything."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a bold claim you heard from a friend or in an ad. React with doubt and say why.",
+        "ru": "Вспомни смелое заявление, которое ты слышал от друга или в рекламе. Вырази сомнение и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "— We'll be millionaires by forty. — I don't know about that.",
+          "ru": "— К сорока станем миллионерами. — Ну, не знаю."
+        },
+        {
+          "en": "Hmm, I don't know about that. It worked fine on my phone.",
+          "ru": "Хм, сомневаюсь. У меня на телефоне всё работало."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.not-necessarily",
+      "kind": "formula",
+      "form": "Not necessarily",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend says expensive restaurants always have better food. You disagree: sometimes cheap places are amazing. Answer.",
+          "ru": "Друг говорит, что в дорогих ресторанах всегда вкуснее. Ты не согласен: иногда дешёвые места просто потрясающие. Ответь.",
+          "answer": "Not necessarily. Some of the best food I've had was from street stalls."
+        },
+        {
+          "en": "A teammate says more developers on the project means faster delivery. You don't think that's always true. Answer.",
+          "ru": "Коллега говорит, что чем больше разработчиков на проекте, тем быстрее сдадим. Ты считаешь, что это не всегда так. Ответь.",
+          "answer": "Not necessarily. New people need time to learn the code, and that slows everyone down at first."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— If it compiles, it works, right? — ___. Let's run the tests.",
+          "answer": "— If it compiles, it works, right? — Not necessarily. Let's run the tests.",
+          "ru": "— Раз компилируется, значит, работает? — Не обязательно. Давай прогоним тесты."
+        },
+        {
+          "text": "— A bigger apartment means a better life. — Not ___. It also means more cleaning.",
+          "answer": "— A bigger apartment means a better life. — Not necessarily. It also means more cleaning.",
+          "ru": "— Квартира больше — значит, и жизнь лучше. — Не факт. Это ещё и больше уборки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “So a senior developer is someone with ten years of experience?” Answer that experience alone isn't the point, and explain.",
+          "ru": "На собеседовании: «То есть сеньор — это тот, у кого десять лет опыта?» Ответь, что дело не только в стаже, и объясни.",
+          "model": "Not necessarily. For me, a senior developer is someone who can own a feature from start to finish and help others grow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a common belief like “older means wiser”. Answer it with the phrase and explain.",
+        "ru": "Вспомни расхожее убеждение вроде «старше — значит мудрее». Ответь на него этой фразой и объясни."
+      },
+      "examples": [
+        {
+          "en": "— Newer is always better. — Not necessarily.",
+          "ru": "— Новое всегда лучше. — Не обязательно."
+        },
+        {
+          "en": "— More features mean more users. — Not necessarily.",
+          "ru": "— Больше функций — больше пользователей. — Не факт."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.thats-not-always-the-case",
+      "kind": "formula",
+      "form": "That's not always the case",
+      "variants": ["That isn't always the case", "That's not always true", "That's not necessarily the case"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend says people from big cities are unfriendly. In your experience, that's not true everywhere. Disagree politely.",
+          "ru": "Друг говорит, что жители больших городов недружелюбные. По твоему опыту, это не везде так. Вежливо возрази.",
+          "answer": "That's not always the case. My neighbors in the city were really kind."
+        },
+        {
+          "en": "A colleague says bugs in production always mean someone was careless. You disagree: some bugs are very hard to catch. Answer.",
+          "ru": "Коллега говорит, что баги на проде всегда означают, что кто-то был невнимателен. Ты не согласен: некоторые баги очень трудно поймать. Ответь.",
+          "answer": "That's not always the case. Some bugs only appear on one device model in one country."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "People think freelancers earn more, but ___.",
+          "answer": "People think freelancers earn more, but that's not always the case.",
+          "ru": "Считается, что фрилансеры зарабатывают больше, но это не всегда так."
+        },
+        {
+          "text": "— Cheap flights are always uncomfortable. — That's not always the ___.",
+          "answer": "— Cheap flights are always uncomfortable. — That's not always the case.",
+          "ru": "— Дешёвые перелёты всегда неудобные. — Не всегда."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Isn't native always faster than cross-platform?” Give a careful, balanced answer.",
+          "ru": "На собеседовании: «Разве нативная разработка не всегда быстрее кросс-платформенной?» Дай аккуратный, взвешенный ответ.",
+          "model": "That's not always the case. For simple screens, users won't notice any difference. It matters more for heavy animations."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a stereotype about your profession or your country. Answer it politely with the phrase.",
+        "ru": "Вспомни стереотип о твоей профессии или стране. Вежливо ответь на него этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— Programmers don't like people. — That's not always the case!",
+          "ru": "— Программисты не любят людей. — Это не всегда так!"
+        },
+        {
+          "en": "Everyone says mornings are best for focus, but that isn't always the case.",
+          "ru": "Все говорят, что утром легче сосредоточиться, но это не всегда так."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.i-hear-you-but",
+      "kind": "formula",
+      "form": "I hear you, but …",
+      "variants": ["I hear what you're saying, but …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "I hear you shows that you listened and understood the other person's feelings or concerns — not that you agree. It's very common in American English before a “but”.",
+        "ru": "I hear you показывает, что ты выслушал и понял чувства или опасения собеседника, но не что ты согласен. В американском английском очень часто звучит перед «но»."
+      },
+      "cues": [
+        {
+          "en": "Your teammate is tired of fixing bugs and wants to build new features instead. You understand, but bugs come first right now. Answer.",
+          "ru": "Коллеге надоело чинить баги, и он хочет делать новые фичи. Ты понимаешь его, но сейчас баги важнее. Ответь.",
+          "answer": "I hear you, but we have to fix the crashes first. Then we can move to new features."
+        },
+        {
+          "en": "Your teenage nephew says he doesn't need math because computers do everything. You understand his frustration, but you disagree.",
+          "ru": "Племянник-подросток говорит, что математика ему не нужна: компьютеры всё сделают. Ты понимаешь его недовольство, но не согласен.",
+          "answer": "I hear you, but math teaches you how to think, not just how to count."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we can't move the deadline again.",
+          "answer": "I hear you, but we can't move the deadline again.",
+          "ru": "Я тебя понимаю, но перенести срок ещё раз мы не можем."
+        },
+        {
+          "text": "I hear what you're ___, but the gym is good for you.",
+          "answer": "I hear what you're saying, but the gym is good for you.",
+          "ru": "Понимаю, о чём ты, но спортзал тебе на пользу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague complains that code reviews take too long and wants to merge without them. You understand, but you don't want to skip reviews. Respond and offer a solution.",
+          "ru": "Коллега жалуется, что код-ревью занимают слишком много времени, и хочет мёржить без них. Ты понимаешь, но отказываться от ревью не хочешь. Ответь и предложи решение.",
+          "model": "I hear you, but skipping reviews is risky. What if we make the pull requests smaller so reviews go faster?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a complaint a friend or coworker shared with you. Show you understand it, then add your “but”.",
+        "ru": "Вспомни жалобу, которой поделился с тобой друг или коллега. Покажи, что понимаешь её, и добавь своё «но»."
+      },
+      "examples": [
+        {
+          "en": "I hear you, but it's only for one more week.",
+          "ru": "Понимаю тебя, но это всего на неделю."
+        },
+        {
+          "en": "I hear you, but let's look at the numbers first.",
+          "ru": "Я тебя услышал, но давай сначала посмотрим на цифры."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.thats-a-fair-point-but",
+      "kind": "formula",
+      "form": "That's a fair point, but …",
+      "variants": ["Fair point, but …", "That's a fair point. However, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A colleague says the new library is too heavy for the app. You admit that's reasonable, but it saves a lot of work. Answer.",
+          "ru": "Коллега говорит, что новая библиотека слишком тяжёлая для приложения. Ты признаёшь, что это резонно, но она экономит кучу работы. Ответь.",
+          "answer": "That's a fair point, but it saves us weeks of work. I think it's worth the extra size."
+        },
+        {
+          "en": "A friend says flying is faster than taking the train. You agree, but the train is more comfortable and you can work on it. Answer.",
+          "ru": "Друг говорит, что самолётом быстрее, чем поездом. Ты согласен, но в поезде удобнее и можно работать. Ответь.",
+          "answer": "Fair point, but on the train I can work the whole way."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we've already paid for the tickets.",
+          "answer": "That's a fair point, but we've already paid for the tickets.",
+          "ru": "Резонно, но билеты мы уже оплатили."
+        },
+        {
+          "text": "That's a fair ___, but the users asked for this feature.",
+          "answer": "That's a fair point, but the users asked for this feature.",
+          "ru": "Справедливо, но пользователи сами просили эту функцию."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you choose a big company? You grow faster at a startup.” Accept the argument, then explain your choice.",
+          "ru": "На собеседовании: «Почему вы выбрали крупную компанию? В стартапе растёшь быстрее». Признай довод, затем объясни свой выбор.",
+          "model": "That's a fair point, but at a big company I learned how to work with a large codebase and strict processes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time someone criticized your choice. Accept their point, then explain why you still made that choice.",
+        "ru": "Вспомни, как кто-то критиковал твой выбор. Признай его довод, а затем объясни, почему ты всё же так решил."
+      },
+      "examples": [
+        {
+          "en": "That's a fair point, but the client won't wait another month.",
+          "ru": "Справедливо, но клиент ещё месяц ждать не будет."
+        },
+        {
+          "en": "Fair point, but I still think we should try.",
+          "ru": "Резонно, но я всё же думаю, что стоит попробовать."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.i-agree-up-to-a-point",
+      "kind": "formula",
+      "form": "I agree up to a point",
+      "variants": ["I agree with you up to a point", "I agree to a point", "I agree with that up to a point"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend says kids today spend too much time online. You partly agree, but you think that's also how they learn. Answer.",
+          "ru": "Друг говорит, что дети сегодня слишком много времени проводят в интернете. Ты отчасти согласен, но считаешь, что так они ещё и учатся. Ответь.",
+          "answer": "I agree up to a point. But a lot of them learn useful things online too."
+        },
+        {
+          "en": "Your lead says every function must have a comment. You agree only partly. Answer.",
+          "ru": "Лид говорит, что у каждой функции должен быть комментарий. Ты согласен лишь отчасти. Ответь.",
+          "answer": "I agree up to a point. Complex logic needs comments, but simple functions should explain themselves."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, but I don't think we need to ban phones at work.",
+          "answer": "I agree up to a point, but I don't think we need to ban phones at work.",
+          "ru": "Отчасти я согласен, но запрещать телефоны на работе, по-моему, не нужно."
+        },
+        {
+          "text": "I agree with you up to a ___. The plan is good, but the timing is wrong.",
+          "answer": "I agree with you up to a point. The plan is good, but the timing is wrong.",
+          "ru": "До определённой степени я с тобой согласен: план хороший, но время неудачное."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a retro, a teammate says the project was late only because the requirements kept changing. You think that's partly true, but the estimates were also too optimistic. Answer.",
+          "ru": "На ретро коллега говорит, что проект опоздал только из-за меняющихся требований. Ты считаешь, что это отчасти так, но и оценки были слишком оптимистичными. Ответь.",
+          "model": "I agree up to a point. The requirements changed a lot, but our estimates were also too optimistic."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Take the statement “Working from home is better than working in an office.” Agree with it only partly and explain.",
+        "ru": "Возьми утверждение «Работать из дома лучше, чем в офисе». Согласись с ним лишь отчасти и объясни."
+      },
+      "examples": [
+        {
+          "en": "I agree up to a point, but a lot depends on the team.",
+          "ru": "Отчасти согласен, но многое зависит от команды."
+        },
+        {
+          "en": "I agree with that up to a point. Price matters, but so does quality.",
+          "ru": "До определённой степени согласен: цена важна, но и качество тоже."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.are-you-sure-about-that",
+      "kind": "formula",
+      "form": "Are you sure about that?",
+      "variants": ["Are you sure about this?", "Are you sure that's …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In a calm, curious tone, this question is a soft way to disagree: you invite the other person to check again. In a sharp tone, it can sound like an attack.",
+        "ru": "Спокойным, заинтересованным тоном этот вопрос — мягкий способ не согласиться: ты предлагаешь собеседнику перепроверить. Резким тоном он звучит как нападение."
+      },
+      "cues": [
+        {
+          "en": "A colleague says the API returns dates in local time. You remember it was UTC. Question this gently.",
+          "ru": "Коллега говорит, что API возвращает даты в местном времени. Ты помнишь, что в UTC. Мягко усомнись.",
+          "answer": "Are you sure about that? I thought it was UTC."
+        },
+        {
+          "en": "A friend says the last bus leaves at midnight. You think it's earlier. Question it.",
+          "ru": "Друг говорит, что последний автобус уходит в полночь. Тебе кажется, что раньше. Усомнись.",
+          "answer": "Are you sure about that? I think the last one is at eleven."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ The sign says the museum is closed on Tuesdays.",
+          "answer": "Are you sure about that? The sign says the museum is closed on Tuesdays.",
+          "ru": "Ты уверен? На табличке написано, что по вторникам музей закрыт."
+        },
+        {
+          "text": "Are you sure ___ that? I saw him in the office this morning.",
+          "answer": "Are you sure about that? I saw him in the office this morning.",
+          "ru": "Ты точно уверен? Я видел его в офисе сегодня утром."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a meeting, the PM says the old app version has no active users anymore, so you can turn off its API. You suspect some people still use it. Question this politely.",
+          "ru": "На встрече продакт говорит, что у старой версии приложения больше нет активных пользователей и её API можно отключать. Ты подозреваешь, что ею ещё пользуются. Вежливо усомнись.",
+          "model": "Are you sure about that? Last month we still had a few thousand users on that version."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time someone told you something that sounded wrong. Repeat what they said and question it.",
+        "ru": "Вспомни, как тебе сказали что-то, что звучало неправдоподобно. Перескажи это и вырази сомнение."
+      },
+      "examples": [
+        {
+          "en": "Are you sure about that? The docs say something else.",
+          "ru": "Ты уверен? В документации написано иначе."
+        },
+        {
+          "en": "— It's a ten-minute walk. — Are you sure about that? The map says thirty.",
+          "ru": "— Тут десять минут пешком. — Точно? По карте — полчаса."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.the-problem-with-that-is",
+      "kind": "pattern",
+      "form": "The problem with that is …",
+      "variants": ["The only problem with that is …", "The problem with this is …", "The trouble with that is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A teammate suggests storing user passwords on the device to make login faster. Point out the main weakness of the idea.",
+          "ru": "Коллега предлагает хранить пароли пользователей на устройстве, чтобы вход был быстрее. Укажи главный недостаток идеи.",
+          "answer": "The problem with that is security. If the phone is stolen, the password is too."
+        },
+        {
+          "en": "A friend suggests driving through the night to save money on a hotel. Point out the weak spot of the plan.",
+          "ru": "Друг предлагает ехать всю ночь, чтобы сэкономить на отеле. Укажи слабое место плана.",
+          "answer": "The problem with that is we'll be too tired to enjoy the first day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We could release on Friday. ___ nobody will be around if something breaks.",
+          "answer": "We could release on Friday. The problem with that is nobody will be around if something breaks.",
+          "ru": "Можно выпустить в пятницу. Проблема в том, что, если что-то сломается, никого не будет на месте."
+        },
+        {
+          "text": "It's a nice idea. The only problem with ___ is the price.",
+          "answer": "It's a nice idea. The only problem with that is the price.",
+          "ru": "Идея хорошая. Единственная проблема — цена."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why not just load all the data when the app starts?” Explain the weak spot of this approach.",
+          "ru": "На собеседовании: «Почему бы просто не загружать все данные при старте приложения?» Объясни слабое место такого подхода.",
+          "model": "The problem with that is startup time. If the data is big, users will wait on a blank screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a popular idea for saving time or money. Explain its weak spot.",
+        "ru": "Вспомни популярную идею, как сэкономить время или деньги. Объясни её слабое место."
+      },
+      "examples": [
+        {
+          "en": "The problem with that is it only works on new phones.",
+          "ru": "Проблема в том, что это работает только на новых телефонах."
+        },
+        {
+          "en": "The only problem with that is the weather. It rains all spring there.",
+          "ru": "Единственная проблема — погода: там всю весну дожди."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.thats-not-quite-right",
+      "kind": "formula",
+      "form": "That's not quite right",
+      "variants": ["That's not quite true", "That isn't quite right", "I don't think that's quite right"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A new teammate says the app supports Android 7 and up. It actually starts from Android 8. Correct him politely.",
+          "ru": "Новый коллега говорит, что приложение поддерживает Android 7 и выше. На самом деле — с Android 8. Вежливо поправь его.",
+          "answer": "That's not quite right. We dropped Android 7 last year, so it's eight and up now."
+        },
+        {
+          "en": "A friend says you first met at a party. Actually, it was at a conference. Correct her gently.",
+          "ru": "Подруга говорит, что вы впервые встретились на вечеринке. На самом деле — на конференции. Мягко поправь её.",
+          "answer": "That's not quite right. We met at the conference, remember?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— So the meeting is on Thursday? — ___. It's on Wednesday.",
+          "answer": "— So the meeting is on Thursday? — That's not quite right. It's on Wednesday.",
+          "ru": "— Значит, встреча в четверг? — Не совсем так. Она в среду."
+        },
+        {
+          "text": "That's not quite ___. The price includes breakfast, but not dinner.",
+          "answer": "That's not quite right. The price includes breakfast, but not dinner.",
+          "ru": "Не совсем так: в цену входит завтрак, но не ужин."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer sums up your experience as “three years with Java”. In fact, you've worked mostly with Kotlin for the last two. Correct this politely.",
+          "ru": "На собеседовании интервьюер подытоживает твой опыт как «три года на Java». На самом деле последние два года ты в основном пишешь на Kotlin. Вежливо поправь.",
+          "model": "That's not quite right. I started with Java, but for the last two years I've worked mostly with Kotlin."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Correct the person more politely.",
+            "ru": "Поправь собеседника вежливее."
+          },
+          "source": "You're wrong. It's on Friday.",
+          "model": "That's not quite right. I think it's on Friday."
+        }
+      ],
+      "own": {
+        "en": "Remember a time someone got a fact about you wrong. Correct it politely.",
+        "ru": "Вспомни, как кто-то перепутал факт о тебе. Вежливо поправь."
+      },
+      "examples": [
+        {
+          "en": "That's not quite right. The bug only happens offline.",
+          "ru": "Не совсем так: баг проявляется только без сети."
+        },
+        {
+          "en": "I don't think that's quite right. She moved to Boston, not New York.",
+          "ru": "По-моему, это не совсем так: она переехала в Бостон, а не в Нью-Йорк."
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.correct-me-if-im-wrong-but",
+      "kind": "formula",
+      "form": "Correct me if I'm wrong, but …",
+      "variants": ["Correct me if I am wrong, but …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "It sounds humble, but people often say it when they're fairly sure they're right. It's a polite way to point out a mistake without blaming anyone.",
+        "ru": "Звучит скромно, но обычно так говорят, когда почти уверены в своей правоте. Это вежливый способ указать на ошибку, никого не обвиняя."
+      },
+      "cues": [
+        {
+          "en": "In a code review, you notice the function never closes the database connection. Point it out politely.",
+          "ru": "На код-ревью ты замечаешь, что функция не закрывает соединение с базой. Вежливо укажи на это.",
+          "answer": "Correct me if I'm wrong, but it looks like the connection is never closed here."
+        },
+        {
+          "en": "Your friend is leading the way, but you think you just walked past the restaurant. Say so politely.",
+          "ru": "Друг ведёт вас, но тебе кажется, что вы только что прошли мимо ресторана. Вежливо скажи об этом.",
+          "answer": "Correct me if I'm wrong, but wasn't the restaurant back there?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ didn't we agree to keep the old API until March?",
+          "answer": "Correct me if I'm wrong, but didn't we agree to keep the old API until March?",
+          "ru": "Поправь меня, если ошибаюсь, но разве мы не договорились оставить старый API до марта?"
+        },
+        {
+          "text": "Correct me if I'm ___, but the price was lower last week.",
+          "answer": "Correct me if I'm wrong, but the price was lower last week.",
+          "ru": "Поправьте, если я ошибаюсь, но на прошлой неделе цена была ниже."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer says the company releases once a month. Earlier, the recruiter told you it was every two weeks. Check this politely.",
+          "ru": "На собеседовании интервьюер говорит, что компания выпускает релизы раз в месяц. А рекрутер раньше говорил, что раз в две недели. Вежливо уточни.",
+          "model": "Correct me if I'm wrong, but the recruiter mentioned releases every two weeks. Has that changed?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a fact you're quite sure about that people often get wrong. Correct a friend politely with the phrase.",
+        "ru": "Вспомни факт, в котором ты почти уверен, а люди часто ошибаются. Вежливо поправь друга этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Correct me if I'm wrong, but this screen was approved last week.",
+          "ru": "Поправьте, если ошибаюсь, но этот экран утвердили на прошлой неделе."
+        },
+        {
+          "en": "Correct me if I'm wrong, but isn't it your turn to cook?",
+          "ru": "Поправь меня, если я ошибаюсь, но разве сегодня не твоя очередь готовить?"
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.let-me-play-devils-advocate",
+      "kind": "idiom",
+      "form": "Let me play devil's advocate",
+      "variants": ["To play devil's advocate, …", "I'll play devil's advocate"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Playing devil's advocate means arguing for the other side on purpose — not because you believe it, but to test an idea. Say it before a counterargument so nobody takes it personally.",
+        "ru": "Play devil's advocate — намеренно выступать за другую сторону: не потому что так думаешь, а чтобы проверить идею на прочность. Скажи это перед контрдоводом, чтобы никто не принял его на свой счёт."
+      },
+      "cues": [
+        {
+          "en": "Everyone on the team loves the plan to rewrite the app in Compose. You want to test the idea by arguing against it on purpose. Start.",
+          "ru": "Всей команде нравится план переписать приложение на Compose. Ты хочешь проверить идею, специально выступив против. Начни.",
+          "answer": "Let me play devil's advocate. What if the rewrite takes twice as long as we think?"
+        },
+        {
+          "en": "Your friends all agree that a trip to Paris in August is a great idea. You want to raise the other side, just to check. Start.",
+          "ru": "Все друзья согласны, что поездка в Париж в августе — отличная идея. Ты хочешь озвучить противоположную точку зрения, просто для проверки. Начни.",
+          "answer": "Just to play devil's advocate, August is hot and crowded. Is that what we want?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. Do our users actually need this feature?",
+          "answer": "Let me play devil's advocate. Do our users actually need this feature?",
+          "ru": "Побуду адвокатом дьявола: а нашим пользователям эта функция вообще нужна?"
+        },
+        {
+          "text": "Just to play devil's ___, what happens if the server goes down?",
+          "answer": "Just to play devil's advocate, what happens if the server goes down?",
+          "ru": "Чисто чтобы проверить: что будет, если сервер упадёт?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an architecture discussion, everyone wants to add a cache layer. You think it's probably fine but want to check the risks. Raise a counterargument on purpose.",
+          "ru": "На обсуждении архитектуры все хотят добавить слой кеша. Ты думаешь, что это, скорее всего, нормально, но хочешь проверить риски. Намеренно приведи контрдовод.",
+          "model": "Let me play devil's advocate. A cache means stale data. How will users know they're seeing old prices?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a plan your friends or family love. Argue against it on purpose, just to test it.",
+        "ru": "Вспомни план, который очень нравится твоим друзьям или семье. Специально выступи против, просто чтобы проверить его."
+      },
+      "examples": [
+        {
+          "en": "Let me play devil's advocate: what if nobody signs up?",
+          "ru": "Побуду адвокатом дьявола: а если никто не зарегистрируется?"
+        },
+        {
+          "en": "I'll play devil's advocate here. Is a bigger team really faster?",
+          "ru": "Сыграю роль скептика: а большая команда правда работает быстрее?"
+        }
+      ]
+    },
+    {
+      "id": "polite-disagreement.thats-one-way-to-look-at-it",
+      "kind": "formula",
+      "form": "That's one way to look at it",
+      "variants": ["That's one way of looking at it", "That's one way to see it"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "It sounds polite, but it usually means “I don't really agree”. You accept the other view as possible and open the door for yours: That's one way to look at it. Another way is…",
+        "ru": "Звучит вежливо, но обычно значит «я не очень согласен». Ты признаёшь чужую точку зрения как возможную и открываешь дорогу своей: That's one way to look at it. Another way is…"
+      },
+      "cues": [
+        {
+          "en": "A friend says losing his job is a disaster. You think it could also be a chance to start something new. Answer gently.",
+          "ru": "Друг говорит, что потерять работу — катастрофа. Ты считаешь, что это может быть и шансом начать что-то новое. Мягко ответь.",
+          "answer": "That's one way to look at it. But it could also be a chance to try something new."
+        },
+        {
+          "en": "A colleague says the failed release was a waste of three months. You think the team learned a lot from it. Answer.",
+          "ru": "Коллега говорит, что неудачный релиз — это три месяца впустую. Ты считаешь, что команда многому на нём научилась. Ответь.",
+          "answer": "That's one way to look at it. I'd say we learned more in those three months than in the whole year."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Rain ruined our vacation. — ___. At least we finally read those books.",
+          "answer": "— Rain ruined our vacation. — That's one way to look at it. At least we finally read those books.",
+          "ru": "— Дождь испортил нам отпуск. — Можно и так посмотреть. Зато мы наконец прочитали те книги."
+        },
+        {
+          "text": "That's one way to look ___ it. Another way is that we saved money.",
+          "answer": "That's one way to look at it. Another way is that we saved money.",
+          "ru": "Можно и так на это смотреть. А можно — что мы сэкономили деньги."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they say your two years at a small startup were “not real enterprise experience”. Respond calmly and show the value of that time.",
+          "ru": "На собеседовании говорят, что два года в маленьком стартапе — это «не настоящий корпоративный опыт». Спокойно ответь и покажи ценность этого времени.",
+          "model": "That's one way to look at it. But at the startup I owned whole features, from the API design to the release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a bad event in your life that had a good side. Show both views with the phrase.",
+        "ru": "Вспомни неприятное событие в своей жизни, у которого была и хорошая сторона. Покажи обе точки зрения с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "That's one way to look at it, but I think the price is fair.",
+          "ru": "Можно и так посмотреть, но, по-моему, цена справедливая."
+        },
+        {
+          "en": "— The project was canceled, so it was all for nothing. — That's one way of looking at it.",
+          "ru": "— Проект закрыли, значит, всё было зря. — Это лишь один взгляд на вещи."
+        }
+      ]
+    }
+  ]
+}

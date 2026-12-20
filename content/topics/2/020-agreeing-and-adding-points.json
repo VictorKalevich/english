@@ -1,0 +1,1263 @@
+{
+  "id": "agreeing-and-adding-points",
+  "stage": 2,
+  "order": 20,
+  "title": {
+    "en": "Agreeing and adding points",
+    "ru": "Согласиться и добавить довод"
+  },
+  "benefit": {
+    "en": "Agree with real energy instead of a plain “I agree”, and build on someone's idea with one more argument.",
+    "ru": "Соглашаться живо, а не только «I agree», и развивать чужую мысль, добавляя свой довод."
+  },
+  "items": [
+    {
+      "id": "agreeing-and-adding-points.i-couldnt-agree-more",
+      "kind": "formula",
+      "form": "I couldn't agree more",
+      "variants": ["I could not agree more", "Couldn't agree more"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "It sounds negative, but it means the opposite: you agree 100%. Literally, “it's impossible for me to agree more”. Say it in a warm, confident tone.",
+        "ru": "Звучит как отрицание, но значит обратное: ты согласен на все сто. Буквально: «согласиться сильнее невозможно». Произноси тепло и уверенно."
+      },
+      "cues": [
+        {
+          "en": "A colleague says that the best code is the code you don't have to write. You agree one hundred percent. Show it strongly.",
+          "ru": "Коллега говорит, что лучший код — тот, который не пришлось писать. Ты согласен на все сто. Покажи это ярко.",
+          "answer": "I couldn't agree more. Less code means fewer bugs."
+        },
+        {
+          "en": "A friend says the city needs more bike lanes. You've been saying this for years. React with strong agreement.",
+          "ru": "Друг говорит, что городу нужно больше велодорожек. Ты твердишь это уже много лет. Ответь, что полностью согласен.",
+          "answer": "I couldn't agree more. Riding to work here is dangerous."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— We should stop scheduling meetings on Friday afternoons. — ___. Nobody's focused by then.",
+          "answer": "— We should stop scheduling meetings on Friday afternoons. — I couldn't agree more. Nobody's focused by then.",
+          "ru": "— Пора перестать ставить встречи на вечер пятницы. — Абсолютно согласен. К этому времени никто уже не соображает."
+        },
+        {
+          "text": "— A good night's sleep fixes almost everything. — I couldn't ___ more.",
+          "answer": "— A good night's sleep fixes almost everything. — I couldn't agree more.",
+          "ru": "— Хороший сон решает почти все проблемы. — Не могу не согласиться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the hiring manager says they value clear communication more than coding speed. You feel exactly the same. React and add a short reason.",
+          "ru": "На собеседовании нанимающий менеджер говорит, что ценит ясную коммуникацию выше скорости написания кода. Ты думаешь точно так же. Отреагируй и коротко объясни почему.",
+          "model": "I couldn't agree more. Fast code doesn't help if nobody understands what it does."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make your agreement much stronger.",
+            "ru": "Вырази согласие гораздо сильнее."
+          },
+          "source": "I agree.",
+          "model": "I couldn't agree more."
+        }
+      ],
+      "own": {
+        "en": "Think of an opinion a friend or colleague shared recently that you fully support. Repeat it and react.",
+        "ru": "Вспомни мнение друга или коллеги, которое ты полностью поддерживаешь. Перескажи его и отреагируй."
+      },
+      "examples": [
+        {
+          "en": "— Tests should run before every merge. — I couldn't agree more.",
+          "ru": "— Тесты должны прогоняться перед каждым мёржем. — Полностью согласен."
+        },
+        {
+          "en": "— This is the best pizza in town. — Couldn't agree more!",
+          "ru": "— Это лучшая пицца в городе. — Ещё бы!"
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.thats-a-good-point",
+      "kind": "formula",
+      "form": "That's a good point",
+      "variants": ["That's a great point", "Good point", "That is a good point"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Use it when someone says something smart or new to you, even if you don't fully agree. It shows respect and keeps the discussion friendly. Usually you add your own thought after it.",
+        "ru": "Так говорят, когда собеседник сказал что-то толковое или новое для тебя, даже если ты согласен не полностью. Это знак уважения, который делает разговор дружелюбнее. Обычно дальше добавляют свою мысль."
+      },
+      "cues": [
+        {
+          "en": "In a review, a teammate notices that your new screen doesn't handle a slow internet connection. You hadn't thought of that. React.",
+          "ru": "На ревью коллега замечает, что твой новый экран не учитывает медленный интернет. Ты об этом не подумал. Отреагируй.",
+          "answer": "That's a good point. I'll add a loading state and a timeout."
+        },
+        {
+          "en": "You're planning a picnic. A friend reminds you that the park gets crowded on Sundays. React.",
+          "ru": "Вы планируете пикник. Друг напоминает, что по воскресеньям в парке толпы. Отреагируй.",
+          "answer": "Good point. Let's go on Saturday instead."
+        },
+        {
+          "en": "At an interview, the interviewer notices that your solution doesn't handle an empty list. React gracefully before you fix it.",
+          "ru": "На собеседовании интервьюер замечает, что твоё решение не обрабатывает пустой список. Отреагируй достойно, прежде чем исправить.",
+          "answer": "That's a good point. Let me add a check for that."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hmm, ___. I didn't think about users with older phones.",
+          "answer": "Hmm, that's a good point. I didn't think about users with older phones.",
+          "ru": "Хм, верно подмечено. Я не подумал о пользователях со старыми телефонами."
+        },
+        {
+          "text": "That's a good ___, but we still need to finish by Friday.",
+          "answer": "That's a good point, but we still need to finish by Friday.",
+          "ru": "Резонно, но закончить всё равно надо к пятнице."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend says you should check the visa rules before booking flights. That's smart advice. React and say what you'll do.",
+          "ru": "Друг советует проверить визовые правила, прежде чем покупать билеты. Совет дельный. Отреагируй и скажи, что сделаешь.",
+          "model": "That's a good point. I'll check the embassy website tonight."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a useful remark someone made at work or at home recently. Say what it was and react to it.",
+        "ru": "Вспомни полезное замечание, которое тебе недавно сделали на работе или дома. Перескажи его и отреагируй."
+      },
+      "examples": [
+        {
+          "en": "— What if the user turns off notifications? — That's a good point.",
+          "ru": "— А если пользователь отключит уведомления? — Резонно."
+        },
+        {
+          "en": "Good point. Let's ask the designer before we change anything.",
+          "ru": "Дельная мысль. Давай спросим дизайнера, прежде чем что-то менять."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.youve-got-a-point",
+      "kind": "formula",
+      "form": "You've got a point",
+      "variants": ["You have a point", "She's got a point", "He's got a point"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "You've got a point means “you're partly right — I didn't see it that way before”. It's often a soft way to change your mind: You've got a point, maybe we don't need a car after all.",
+        "ru": "You've got a point — «в твоих словах есть резон, я раньше так не смотрел». Часто так мягко признают, что передумали: You've got a point, maybe we don't need a car after all."
+      },
+      "cues": [
+        {
+          "en": "You wanted to drive to the city center, but your friend says parking there is expensive and hard to find. You see she's right. Admit it.",
+          "ru": "Ты хотел ехать в центр на машине, но подруга говорит, что парковка там дорогая и её трудно найти. Ты видишь, что она права. Признай это.",
+          "answer": "You've got a point. Let's take the subway."
+        },
+        {
+          "en": "You argued for a big refactoring, but a teammate reminds you that the release is in two weeks. You realize he's partly right. Say so.",
+          "ru": "Ты выступал за большой рефакторинг, но коллега напоминает, что релиз через две недели. Ты понимаешь, что он отчасти прав. Скажи это.",
+          "answer": "You've got a point. Let's do the refactoring after the release."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Okay, ___. A cheaper hotel would leave more money for food.",
+          "answer": "Okay, you've got a point. A cheaper hotel would leave more money for food.",
+          "ru": "Ладно, в этом что-то есть. Дешёвый отель — больше денег на еду."
+        },
+        {
+          "text": "She's ___ a point. We don't really need three different logging libraries.",
+          "answer": "She's got a point. We don't really need three different logging libraries.",
+          "ru": "А она права: три разные библиотеки для логов нам ни к чему."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You say you'll learn Spanish only from apps. A friend says you also need real conversations. You think about it and partly agree. React.",
+          "ru": "Ты говоришь, что будешь учить испанский только по приложениям. Друг возражает: нужна ещё живая практика. Ты задумываешься и отчасти соглашаешься. Отреагируй.",
+          "model": "Hmm, you've got a point. Maybe I'll find a conversation club too."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time someone changed your mind with a good argument. Say what they told you and how you reacted.",
+        "ru": "Вспомни, как кто-то переубедил тебя хорошим доводом. Скажи, что тебе сказали и как ты отреагировал."
+      },
+      "examples": [
+        {
+          "en": "You've got a point. Maybe we're overthinking this.",
+          "ru": "А ведь ты прав. Может, мы слишком усложняем."
+        },
+        {
+          "en": "— Why build our own chart library? — You have a point there.",
+          "ru": "— Зачем писать свою библиотеку графиков? — Тут ты прав."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.im-with-you-on-that",
+      "kind": "formula",
+      "form": "I'm with you on that",
+      "variants": ["I'm with you there", "I'm totally with you on that", "I am with you on that"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A teammate says the team should stop working late every evening. You support her completely. Show you're on her side.",
+          "ru": "Коллега говорит, что команде пора перестать задерживаться каждый вечер. Ты её полностью поддерживаешь. Покажи, что ты на её стороне.",
+          "answer": "I'm with you on that. We're all exhausted."
+        },
+        {
+          "en": "A friend says the new season of your favorite show is disappointing. You feel the same. Back him up.",
+          "ru": "Друг говорит, что новый сезон вашего любимого сериала разочаровывает. Ты думаешь так же. Поддержи его.",
+          "answer": "I'm with you on that. The first season was so much better."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— We need a proper design system before we add more screens. — ___. It's getting messy.",
+          "answer": "— We need a proper design system before we add more screens. — I'm with you on that. It's getting messy.",
+          "ru": "— Прежде чем добавлять экраны, нам нужна нормальная дизайн-система. — Тут я с тобой согласен. Уже начинается бардак."
+        },
+        {
+          "text": "— Let's skip dessert and go for a walk. — I'm with you ___ that.",
+          "answer": "— Let's skip dessert and go for a walk. — I'm with you on that.",
+          "ru": "— Давай обойдёмся без десерта и пойдём прогуляемся. — Я только за."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retrospective, someone suggests shorter stand-ups: two minutes per person, no details. You fully support the idea. Say so and add a reason.",
+          "ru": "На ретро кто-то предлагает сократить стендапы: две минуты на человека, без подробностей. Ты полностью за. Скажи это и добавь причину.",
+          "model": "I'm with you on that. Details can go to Slack, and we'll save fifteen minutes a day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name an idea from friends or coworkers that you fully support, and show you're on their side.",
+        "ru": "Назови идею друзей или коллег, которую ты полностью поддерживаешь, и покажи, что ты на их стороне."
+      },
+      "examples": [
+        {
+          "en": "— This office is way too cold. — Oh, I'm with you on that.",
+          "ru": "— В офисе ужасно холодно. — Ох, полностью согласен."
+        },
+        {
+          "en": "I'm with you there. We should ask users before we build it.",
+          "ru": "Тут я с тобой: надо спросить пользователей, прежде чем это делать."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.on-top-of-that",
+      "kind": "linker",
+      "form": "On top of that, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks why you left your old apartment. It was expensive, and there was another problem: noisy neighbors. Add the second reason.",
+          "ru": "Друг спрашивает, почему ты съехал со старой квартиры. Она была дорогой, и была ещё одна проблема: шумные соседи. Добавь вторую причину.",
+          "answer": "It was too expensive. On top of that, the neighbors were really loud."
+        },
+        {
+          "en": "Explain to your lead why the release is late. The API changed, and then the test devices broke too. Add the second problem.",
+          "ru": "Объясни лиду, почему задерживается релиз. Поменялся API, а потом ещё и тестовые устройства сломались. Добавь вторую проблему.",
+          "answer": "The API changed last week. On top of that, two of our test devices stopped working."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The flight was delayed. ___, they lost my luggage.",
+          "answer": "The flight was delayed. On top of that, they lost my luggage.",
+          "ru": "Рейс задержали. Вдобавок ко всему ещё и багаж потеряли."
+        },
+        {
+          "text": "The library is free. On ___ of that, it has great documentation.",
+          "answer": "The library is free. On top of that, it has great documentation.",
+          "ru": "Библиотека бесплатная. К тому же у неё отличная документация."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do you want to join our company?” Give one reason, then add another one.",
+          "ru": "На собеседовании: «Почему вы хотите работать у нас?» Назови одну причину, а потом добавь ещё одну.",
+          "model": "I really like your product, and I use it myself. On top of that, I've heard great things about your engineering culture."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe a really bad or a really great day you had recently. Give one detail and then add another with the phrase.",
+        "ru": "Опиши недавний очень неудачный или, наоборот, отличный день. Назови одну деталь, а затем добавь ещё одну с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "The hotel was close to the beach. On top of that, breakfast was included.",
+          "ru": "Отель был рядом с пляжем, да ещё и с завтраком."
+        },
+        {
+          "en": "We fixed the crash. On top of that, the app now starts twice as fast.",
+          "ru": "Мы исправили вылет, а ко всему прочему приложение теперь запускается вдвое быстрее."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.whats-more",
+      "kind": "linker",
+      "form": "What's more, …",
+      "variants": ["What is more, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "What's more adds a stronger, often more important point. It sounds a bit more formal than plus or on top of that, so it works well at interviews and in presentations.",
+        "ru": "What's more добавляет более весомый, часто главный довод. Звучит чуть официальнее, чем plus или on top of that, поэтому хорошо подходит для собеседований и презентаций."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you chose Kotlin for your side project. Give one reason, then add a stronger one.",
+          "ru": "Интервьюер спрашивает, почему ты выбрал Kotlin для своего проекта. Назови одну причину, затем добавь более весомую.",
+          "answer": "Kotlin is shorter and safer than Java. What's more, I can share code with iOS later."
+        },
+        {
+          "en": "Convince a friend to join your running club. It's free, and there's an even better reason: great people.",
+          "ru": "Уговори друга вступить в твой беговой клуб. Он бесплатный, а есть причина ещё лучше — отличные люди.",
+          "answer": "It's completely free. What's more, the people there are really nice."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new build system is faster. ___, it's much easier to set up.",
+          "answer": "The new build system is faster. What's more, it's much easier to set up.",
+          "ru": "Новая система сборки быстрее. Более того, её гораздо проще настроить."
+        },
+        {
+          "text": "The course is short. What's ___, you can take it at your own pace.",
+          "answer": "The course is short. What's more, you can take it at your own pace.",
+          "ru": "Курс короткий. К тому же его можно проходить в своём темпе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a team meeting, you suggest moving to a new image-loading library. Give a first argument, then add a stronger one.",
+          "ru": "На встрече ты предлагаешь перейти на новую библиотеку загрузки картинок. Приведи первый довод, а затем добавь более сильный.",
+          "model": "It uses less memory than our current one. What's more, it supports Compose out of the box."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Recommend a place, an app or a book to someone. Give one reason, then add a stronger one.",
+        "ru": "Порекомендуй кому-нибудь место, приложение или книгу. Назови одну причину, затем добавь более весомую."
+      },
+      "examples": [
+        {
+          "en": "The apartment is bright and quiet. What's more, it's five minutes from the subway.",
+          "ru": "Квартира светлая и тихая. Более того, до метро пять минут."
+        },
+        {
+          "en": "Unit tests catch bugs early. What's more, they show how the code should work.",
+          "ru": "Юнит-тесты ловят баги на ранней стадии. Более того, они показывают, как должен работать код."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.not-only-but-also",
+      "kind": "pattern",
+      "form": "Not only …, but also …",
+      "variants": ["Not only …, but … also …", "Not only … but … too", "Not only … but … as well"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Inside a sentence, the word order is normal: It's not only faster but also cheaper. At the start of a sentence, use question order after Not only: Not only does it save time, but it also cuts costs. In speech, the first pattern is more common.",
+        "ru": "Внутри предложения порядок слов обычный: It's not only faster but also cheaper. В начале предложения после Not only — вопросительный порядок: Not only does it save time, but it also cuts costs. В речи чаще встречается первый вариант."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what you gained from mentoring a junior developer. You learned two things: to explain clearly and to be patient. Mention both in one sentence.",
+          "ru": "Интервьюер спрашивает, что тебе дало наставничество над джуном. Ты научился двум вещам: понятно объяснять и быть терпеливым. Назови обе в одном предложении.",
+          "answer": "It taught me not only to explain things clearly, but also to be patient."
+        },
+        {
+          "en": "A friend asks about the new café downstairs. The coffee is great, and it's cheap too. Describe it in one sentence.",
+          "ru": "Друг спрашивает о новом кафе внизу. Кофе отличный, да ещё и недорогой. Опиши его одним предложением.",
+          "answer": "The coffee there is not only great, but also really cheap."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new version is ___ faster, but also uses less battery.",
+          "answer": "The new version is not only faster, but also uses less battery.",
+          "ru": "Новая версия не только быстрее, но и меньше расходует батарею."
+        },
+        {
+          "text": "She speaks not only Spanish, but ___ Portuguese.",
+          "answer": "She speaks not only Spanish, but also Portuguese.",
+          "ru": "Она говорит не только по-испански, но и по-португальски."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What was the result of your work on app performance?” Mention two results: faster startup and fewer crashes.",
+          "ru": "На собеседовании: «Каков был результат вашей работы над производительностью приложения?» Назови два результата: быстрый запуск и меньше вылетов.",
+          "model": "Not only did the app start twice as fast, but we also had forty percent fewer crashes."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Combine the two sentences into one.",
+            "ru": "Объедини два предложения в одно."
+          },
+          "source": "The hotel was cheap. It was also very clean.",
+          "model": "The hotel was not only cheap, but also very clean."
+        }
+      ],
+      "own": {
+        "en": "Describe someone you admire, naming two strong qualities in one sentence.",
+        "ru": "Опиши человека, которым ты восхищаешься, назвав два сильных качества в одном предложении."
+      },
+      "examples": [
+        {
+          "en": "This change not only fixes the bug, but also makes the code easier to read.",
+          "ru": "Эта правка не только исправляет баг, но и делает код понятнее."
+        },
+        {
+          "en": "Not only did we miss the train, but we also left the tickets at home.",
+          "ru": "Мало того что мы опоздали на поезд, так ещё и билеты дома забыли."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.thats-exactly-what-i-was-thinking",
+      "kind": "formula",
+      "form": "That's exactly what I was thinking",
+      "variants": ["That's just what I was thinking", "That's exactly what I was going to say", "That is exactly what I was thinking"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You and a friend are deciding where to eat. He suggests the Thai place — the same place you had in mind. React.",
+          "ru": "Вы с другом решаете, где поесть. Он предлагает тайский ресторан — то самое место, о котором думал ты. Отреагируй.",
+          "answer": "That's exactly what I was thinking! Let's go."
+        },
+        {
+          "en": "In a meeting, a teammate suggests adding logs instead of guessing the cause of the bug. You had the same idea a second ago. React.",
+          "ru": "На встрече коллега предлагает добавить логи, а не гадать о причине бага. Секунду назад тебе пришла та же мысль. Отреагируй.",
+          "answer": "That's exactly what I was thinking. Let's add logs and wait for the next crash."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Maybe we should leave before it starts raining. — ___.",
+          "answer": "— Maybe we should leave before it starts raining. — That's exactly what I was thinking.",
+          "ru": "— Может, уйдём, пока не начался дождь? — Я как раз об этом подумал."
+        },
+        {
+          "text": "— Should we ask the backend team first? — That's exactly what I was ___ to say.",
+          "answer": "— Should we ask the backend team first? — That's exactly what I was going to say.",
+          "ru": "— Может, сначала спросим бэкендеров? — Именно это я и хотел сказать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a design discussion, the tech lead says the feature is too big and should be split into two releases. You were about to suggest the same. React and add a detail.",
+          "ru": "На обсуждении архитектуры техлид говорит, что фича слишком большая и её надо разбить на два релиза. Ты как раз собирался предложить то же самое. Отреагируй и добавь деталь.",
+          "model": "That's exactly what I was thinking. We could release the basic version first and add the settings later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a moment when someone said the exact idea you had in mind. Describe it and react.",
+        "ru": "Вспомни момент, когда кто-то озвучил ровно ту мысль, что была у тебя в голове. Опиши его и отреагируй."
+      },
+      "examples": [
+        {
+          "en": "— Pizza tonight? — That's exactly what I was thinking.",
+          "ru": "— Пиццу на ужин? — Я как раз об этом думал."
+        },
+        {
+          "en": "That's just what I was thinking. The old screen was easier to use.",
+          "ru": "Вот и я так думал: старым экраном пользоваться было проще."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.youre-absolutely-right",
+      "kind": "formula",
+      "form": "You're absolutely right",
+      "variants": ["You're totally right", "You're so right", "You are absolutely right"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your lead points out that you forgot to update the documentation after your change. He's correct. Admit it.",
+          "ru": "Лид замечает, что ты забыл обновить документацию после своего изменения. Он прав. Признай это.",
+          "answer": "You're absolutely right. I'll update it today."
+        },
+        {
+          "en": "A friend says you work too much and need a real vacation. You know she's right. React.",
+          "ru": "Подруга говорит, что ты слишком много работаешь и тебе нужен настоящий отпуск. Ты знаешь, что она права. Отреагируй.",
+          "answer": "You're absolutely right. I haven't had a proper break in a year."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. I should have tested it on a real device.",
+          "answer": "You're absolutely right. I should have tested it on a real device.",
+          "ru": "Ты абсолютно прав. Надо было проверить на реальном устройстве."
+        },
+        {
+          "text": "You're ___ right, the café is closed on Mondays.",
+          "answer": "You're absolutely right, the café is closed on Mondays.",
+          "ru": "Ты совершенно прав: по понедельникам кафе закрыто."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they point out that your solution won't work if two users edit the same item at once. They're correct. Respond and suggest a fix.",
+          "ru": "На собеседовании тебе указывают, что твоё решение не сработает, если два пользователя одновременно редактируют одну запись. Они правы. Ответь и предложи исправление.",
+          "model": "You're absolutely right. I'd add a version number to each item and check it before saving."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time someone corrected you and was right. Say what they said and how you admitted it.",
+        "ru": "Вспомни, как тебя поправили и были правы. Скажи, что тебе сказали и как ты это признал."
+      },
+      "examples": [
+        {
+          "en": "— We need a backup before the migration. — You're absolutely right.",
+          "ru": "— Перед миграцией нужен бэкап. — Абсолютно верно."
+        },
+        {
+          "en": "You're so right. I always forget how cold it gets here at night.",
+          "ru": "Ты прав. Я всё забываю, как здесь холодно по ночам."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.absolutely",
+      "kind": "formula",
+      "form": "Absolutely",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Absolutely on its own is a strong, warm yes: — Can you help? — Absolutely! For a strong no, say Absolutely not. It sounds more enthusiastic than yes or sure.",
+        "ru": "Absolutely само по себе — сильное, тёплое «да»: — Can you help? — Absolutely! Сильное «нет» — Absolutely not. Звучит с большим энтузиазмом, чем yes или sure."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks if you can review his pull request today. You're happy to. Answer with enthusiasm.",
+          "ru": "Коллега спрашивает, сможешь ли ты сегодня посмотреть его пул-реквест. Ты с радостью. Ответь с энтузиазмом.",
+          "answer": "Absolutely. Send me the link."
+        },
+        {
+          "en": "A friend asks if you'd recommend the hiking trip you just took. You loved it. Answer.",
+          "ru": "Друг спрашивает, посоветуешь ли ты поход, из которого ты только что вернулся. Тебе очень понравилось. Ответь.",
+          "answer": "Absolutely! It was the best weekend I've had in months."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Do you think it's worth learning Compose? — ___. Most new projects use it.",
+          "answer": "— Do you think it's worth learning Compose? — Absolutely. Most new projects use it.",
+          "ru": "— Думаешь, Compose стоит учить? — Однозначно. Большинство новых проектов на нём."
+        },
+        {
+          "text": "— Can I bring my dog? — ___! He's always welcome.",
+          "answer": "— Can I bring my dog? — Absolutely! He's always welcome.",
+          "ru": "— Можно я возьму собаку? — Конечно! Ей у нас всегда рады."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, they ask if you'd be comfortable presenting your work to the client sometimes. You'd love to. Answer.",
+          "ru": "В конце собеседования спрашивают, готов ли ты иногда показывать свою работу клиенту. Ты будешь только рад. Ответь.",
+          "model": "Absolutely. I enjoy demos, and it helps to hear feedback directly."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Answer with a stronger, warmer yes.",
+            "ru": "Ответь более сильным и тёплым «да»."
+          },
+          "source": "— Will you come to the party? — Yes.",
+          "model": "— Will you come to the party? — Absolutely!"
+        }
+      ],
+      "own": {
+        "en": "Name something you'd say a strong yes to right now — a trip, a job or a plan — and answer as if someone just offered it.",
+        "ru": "Назови то, на что ты сейчас без колебаний сказал бы «да», — поездку, работу или план — и ответь, будто тебе это только что предложили."
+      },
+      "examples": [
+        {
+          "en": "— Are you ready for the demo? — Absolutely.",
+          "ru": "— Готов к демо? — Абсолютно."
+        },
+        {
+          "en": "— Would you do it again? — Absolutely not!",
+          "ru": "— Повторил бы? — Ни за что!"
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.agreed",
+      "kind": "formula",
+      "form": "Agreed",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Agreed on its own is a short, businesslike way to accept a point or a decision. It's common in meetings and work chats: — Let's release on Tuesday. — Agreed.",
+        "ru": "Agreed само по себе — короткое деловое «согласен», когда принимаешь довод или решение. Часто звучит на встречах и в рабочих чатах: — Let's release on Tuesday. — Agreed."
+      },
+      "cues": [
+        {
+          "en": "Your lead says the team should fix the crash first and do everything else later. You accept this. Answer in one word, then add a short comment.",
+          "ru": "Лид говорит, что сначала надо исправить вылет, а всё остальное потом. Ты согласен. Ответь одним словом и добавь короткий комментарий.",
+          "answer": "Agreed. The crash is the top priority."
+        },
+        {
+          "en": "You and your roommate are discussing chores. She suggests a simple rule: whoever cooks doesn't wash the dishes. You accept.",
+          "ru": "Вы с соседкой обсуждаете домашние дела. Она предлагает простое правило: кто готовит, тот не моет посуду. Ты согласен.",
+          "answer": "Agreed. That sounds fair."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— So we meet every Monday at ten? — ___. I'll send the invite.",
+          "answer": "— So we meet every Monday at ten? — Agreed. I'll send the invite.",
+          "ru": "— Значит, встречаемся каждый понедельник в десять? — Договорились. Я разошлю приглашение."
+        },
+        {
+          "text": "— No phones at dinner. — ___. Starting tonight.",
+          "answer": "— No phones at dinner. — Agreed. Starting tonight.",
+          "ru": "— За ужином без телефонов. — Принято. Начиная с сегодняшнего вечера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of a technical discussion, the architect sums up: “We'll keep the old API for one more version and then remove it.” Confirm that you accept the decision.",
+          "ru": "В конце технического обсуждения архитектор подводит итог: «Оставляем старый API ещё на одну версию, потом удаляем». Подтверди, что принимаешь решение.",
+          "model": "Agreed. I'll add a deprecation warning in the next release."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in one word, the way people do in meetings.",
+            "ru": "Скажи одним словом, как говорят на встречах."
+          },
+          "source": "I accept your suggestion.",
+          "model": "Agreed."
+        }
+      ],
+      "own": {
+        "en": "Remember a recent decision you agreed on with someone. Say what they suggested and how you accepted it.",
+        "ru": "Вспомни недавнее решение, о котором вы с кем-то договорились. Скажи, что предложили и как ты согласился."
+      },
+      "examples": [
+        {
+          "en": "— Let's not deploy on Friday. — Agreed.",
+          "ru": "— Давай не будем выкатывать в пятницу. — Согласен."
+        },
+        {
+          "en": "— We split the bill fifty-fifty. — Agreed.",
+          "ru": "— Счёт делим пополам. — Договорились."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.tell-me-about-it",
+      "kind": "idiom",
+      "form": "Tell me about it",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "This isn't a request for a story. Said in a tired, knowing tone, it means “I know exactly what you mean — I've had the same bad experience”. People say it about annoying things: traffic, bugs, bosses, weather.",
+        "ru": "Это не просьба что-то рассказать. Сказанное с усталой, понимающей интонацией, оно значит «и не говори, сам через это прошёл». Так реагируют на неприятное: пробки, баги, начальство, погоду."
+      },
+      "cues": [
+        {
+          "en": "A coworker complains that the build is so slow today. You've been waiting for yours all morning too. React in a knowing way.",
+          "ru": "Коллега жалуется, что сборка сегодня жутко медленная. Ты тоже всё утро ждёшь свою. Отреагируй с пониманием.",
+          "answer": "Tell me about it. I've been waiting twenty minutes for mine."
+        },
+        {
+          "en": "A neighbor says the heat this summer is unbearable. You've been suffering too. React.",
+          "ru": "Сосед говорит, что жара этим летом невыносимая. Ты тоже страдаешь. Отреагируй.",
+          "answer": "Tell me about it. I haven't slept well in a week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Moving is so stressful. — ___. I've moved three times in two years.",
+          "answer": "— Moving is so stressful. — Tell me about it. I've moved three times in two years.",
+          "ru": "— Переезд — такой стресс. — И не говори. Я за два года переезжал три раза."
+        },
+        {
+          "text": "— Merge conflicts on a Friday are the worst. — Tell me ___ it.",
+          "answer": "— Merge conflicts on a Friday are the worst. — Tell me about it.",
+          "ru": "— Конфликты при мёрже в пятницу — это худшее. — Не то слово."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Another candidate in the waiting room says that interviews with five rounds are exhausting. You've been through several of them. React and add a detail.",
+          "ru": "Другой кандидат в приёмной говорит, что собеседования в пять этапов выматывают. Ты прошёл через несколько таких. Отреагируй и добавь деталь.",
+          "model": "Tell me about it. My last one took almost a month."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something annoying that everyone around you complains about. Repeat a typical complaint and react.",
+        "ru": "Вспомни что-нибудь раздражающее, на что жалуются все вокруг. Перескажи типичную жалобу и отреагируй."
+      },
+      "examples": [
+        {
+          "en": "— This printer never works. — Tell me about it.",
+          "ru": "— Этот принтер вечно не работает. — И не говори."
+        },
+        {
+          "en": "— Kids are so expensive. — Tell me about it! I have three.",
+          "ru": "— Дети — это так дорого. — Мне ли не знать! У меня трое."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.thats-so-true",
+      "kind": "formula",
+      "form": "That's so true",
+      "variants": ["So true", "That's very true", "That's true"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend says you only notice how much you love a city after you leave it. You know this feeling. React.",
+          "ru": "Друг говорит, что понимаешь, как любишь город, только когда уезжаешь из него. Тебе знакомо это чувство. Отреагируй.",
+          "answer": "That's so true. I miss my hometown more every year."
+        },
+        {
+          "en": "A teammate says the hardest part of programming is naming things. You feel the same. React with a laugh.",
+          "ru": "Коллега говорит, что самое трудное в программировании — придумывать названия. Ты с этим согласен. Отреагируй со смехом.",
+          "answer": "Ha, that's so true. I spent ten minutes naming one variable today."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— You never really know a city until you get lost in it. — ___!",
+          "answer": "— You never really know a city until you get lost in it. — That's so true!",
+          "ru": "— Город по-настоящему узнаёшь, только когда в нём заблудишься. — Это точно!"
+        },
+        {
+          "text": "— Good tests make refactoring less scary. — Oh, so ___.",
+          "answer": "— Good tests make refactoring less scary. — Oh, so true.",
+          "ru": "— С хорошими тестами рефакторинг уже не так страшен. — О да, чистая правда."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Over lunch, a colleague says the best ideas come when you're away from the computer. It often happens to you too. React and give an example.",
+          "ru": "За обедом коллега говорит, что лучшие идеи приходят, когда ты не за компьютером. У тебя часто так же. Отреагируй и приведи пример.",
+          "model": "That's so true. I solved my last bug in the shower."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share a saying or an observation about life that you find very true, and react to it.",
+        "ru": "Вспомни поговорку или наблюдение о жизни, которое кажется тебе очень верным, и отреагируй на него."
+      },
+      "examples": [
+        {
+          "en": "— Time flies when you're busy. — That's so true.",
+          "ru": "— Когда ты занят, время летит. — Чистая правда."
+        },
+        {
+          "en": "— The last ten percent of a project takes the longest. — So true.",
+          "ru": "— Последние десять процентов проекта занимают больше всего времени. — Это точно."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.good-call",
+      "kind": "formula",
+      "form": "Good call",
+      "variants": ["That's a good call", "Great call"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Good call praises a decision someone made or suggested: “that was a smart choice”. It's very common in American offices: — I booked the bigger room. — Good call.",
+        "ru": "Good call — похвала чужому решению: «удачный ход». Очень частое выражение в американских офисах: — I booked the bigger room. — Good call."
+      },
+      "cues": [
+        {
+          "en": "Your teammate decided to add a feature flag so the new screen can be turned off. That turned out to be smart. Praise the decision.",
+          "ru": "Коллега решил добавить фича-флаг, чтобы новый экран можно было отключить. Решение оказалось удачным. Похвали его.",
+          "answer": "Good call on the feature flag. We just had to turn it off."
+        },
+        {
+          "en": "A friend suggested taking umbrellas, and ten minutes later it starts pouring. React.",
+          "ru": "Друг предложил взять зонты, и через десять минут начался ливень. Отреагируй.",
+          "answer": "Good call on the umbrellas!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I ordered extra pizza in case more people come. — ___. The whole team is here.",
+          "answer": "— I ordered extra pizza in case more people come. — Good call. The whole team is here.",
+          "ru": "— Я заказал пиццу с запасом на случай, если придёт больше людей. — Правильно сделал. Пришла вся команда."
+        },
+        {
+          "text": "Booking the tickets early was a good ___. Prices doubled last week.",
+          "answer": "Booking the tickets early was a good call. Prices doubled last week.",
+          "ru": "Купить билеты заранее было удачным решением: на прошлой неделе цены выросли вдвое."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a release, a colleague says he made a backup of the database before the migration. The migration has just failed. React.",
+          "ru": "Во время релиза коллега говорит, что сделал бэкап базы перед миграцией. Миграция только что упала. Отреагируй.",
+          "model": "Good call! Let's restore it and figure out what went wrong."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a smart decision someone around you made recently. Describe it and praise it.",
+        "ru": "Вспомни удачное решение, которое недавно принял кто-то из твоего окружения. Опиши его и похвали."
+      },
+      "examples": [
+        {
+          "en": "— I moved the meeting to the morning. — Good call. Everyone's tired after lunch.",
+          "ru": "— Я перенёс встречу на утро. — Правильно. После обеда все уставшие."
+        },
+        {
+          "en": "Taking the train instead of driving was a great call.",
+          "ru": "Поехать поездом, а не на машине, было отличной идеей."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.plus",
+      "kind": "linker",
+      "form": "Plus, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In speech, plus at the start of a sentence means “and also”: It's cheap. Plus, it's close to work. It sounds casual — at an interview, also or on top of that work too.",
+        "ru": "В устной речи plus в начале фразы значит «к тому же»: It's cheap. Plus, it's close to work. Звучит непринуждённо; на собеседовании подойдут и also или on top of that."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you like working from home. You save time on the commute, and you can also walk your dog at lunch. Give both reasons casually.",
+          "ru": "Друг спрашивает, почему тебе нравится работать из дома. Ты экономишь время на дорогу, а ещё можешь в обед выгулять собаку. Назови обе причины непринуждённо.",
+          "answer": "I don't waste time on the commute. Plus, I can walk my dog at lunch."
+        },
+        {
+          "en": "Convince a teammate to use the new linter. It catches bugs, and it formats the code automatically too.",
+          "ru": "Убеди коллегу пользоваться новым линтером. Он ловит баги, а ещё автоматически форматирует код.",
+          "answer": "It catches a lot of bugs. Plus, it formats the code for you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's take a taxi. It's late, ___ it's starting to rain.",
+          "answer": "Let's take a taxi. It's late, plus it's starting to rain.",
+          "ru": "Давай возьмём такси. Уже поздно, да и дождь начинается."
+        },
+        {
+          "text": "The job pays well. ___, the office is right next to my house.",
+          "answer": "The job pays well. Plus, the office is right next to my house.",
+          "ru": "Работа хорошо оплачивается. К тому же офис прямо рядом с домом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks why you want to move the project to Kotlin coroutines. Give one reason and quickly add another.",
+          "ru": "Менеджер спрашивает, почему ты хочешь перевести проект на корутины Kotlin. Назови одну причину и быстро добавь ещё одну.",
+          "model": "The code becomes much easier to read. Plus, we can remove two old libraries."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say why you like the place where you live. Give one reason, then casually add another one.",
+        "ru": "Скажи, чем тебе нравится место, где ты живёшь. Назови одну причину, а затем непринуждённо добавь ещё одну."
+      },
+      "examples": [
+        {
+          "en": "I love this gym. It's open 24/7, plus it's never crowded.",
+          "ru": "Обожаю этот зал: работает круглосуточно, да ещё и народу никогда нет."
+        },
+        {
+          "en": "Let's ship it now. Plus, we can fix the small stuff in the next update.",
+          "ru": "Давай выпускать сейчас. К тому же мелочи можно поправить в следующем обновлении."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.besides",
+      "kind": "linker",
+      "form": "Besides, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Besides at the start of a sentence adds one more, often final reason: I don't want to go out. Besides, it's raining. Don't mix it up with beside without s, which means “next to”.",
+        "ru": "Besides в начале фразы добавляет ещё один, часто решающий довод: I don't want to go out. Besides, it's raining. Не путай с beside без s — это «рядом с»."
+      },
+      "cues": [
+        {
+          "en": "A friend invites you to a late movie. You're tired, and there's another reason: you have an early meeting. Say no and give both reasons.",
+          "ru": "Друг зовёт тебя на поздний сеанс. Ты устал, а есть и ещё причина: у тебя ранняя встреча. Откажись, назвав обе причины.",
+          "answer": "I'm really tired. Besides, I have a meeting at eight tomorrow."
+        },
+        {
+          "en": "A teammate wants to write a custom date picker. You think it's not needed: it takes time, and a standard one already exists. Argue.",
+          "ru": "Коллега хочет написать собственный выбор даты. Ты считаешь, что не нужно: это займёт время, да и стандартный уже есть. Возрази.",
+          "answer": "It would take at least a week. Besides, the standard one works fine."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We don't need a bigger car. ___, we hardly ever drive.",
+          "answer": "We don't need a bigger car. Besides, we hardly ever drive.",
+          "ru": "Машина побольше нам не нужна. Да и ездим мы редко."
+        },
+        {
+          "text": "Don't worry about the bug. ___, it only affects one old device.",
+          "answer": "Don't worry about the bug. Besides, it only affects one old device.",
+          "ru": "Не переживай из-за бага. К тому же он проявляется только на одном старом устройстве."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend feels bad about missing your party. Comfort him: it wasn't that great, and you're having another one next month.",
+          "ru": "Друг расстраивается, что пропустил твою вечеринку. Утешь его: она была так себе, да и через месяц будет ещё одна.",
+          "model": "Don't worry, it wasn't that great. Besides, we're having another one next month."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Explain why you didn't do something recently. Give one reason, then add a final one.",
+        "ru": "Объясни, почему ты недавно чего-то не сделал. Назови одну причину, а затем добавь решающую."
+      },
+      "examples": [
+        {
+          "en": "I didn't buy the jacket. It was too expensive. Besides, I already have two.",
+          "ru": "Куртку я не купил: слишком дорогая. Да и у меня уже есть две."
+        },
+        {
+          "en": "Let's not add another library. Besides, we can write this in ten lines.",
+          "ru": "Не будем тащить ещё одну библиотеку. Тем более это можно написать в десять строк."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.not-to-mention",
+      "kind": "linker",
+      "form": "not to mention …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if living in the city center is worth it. It's noisy and expensive, and parking is a nightmare. Add the last point as something extra.",
+          "ru": "Друг спрашивает, стоит ли жить в центре. Там шумно и дорого, а уж про парковку и говорить нечего. Добавь последний пункт как нечто сверху.",
+          "answer": "It's noisy and expensive, not to mention the parking."
+        },
+        {
+          "en": "Your lead asks why the old screen should be rewritten. It's slow and hard to test, and there's also a crash every week. Answer.",
+          "ru": "Лид спрашивает, зачем переписывать старый экран. Он медленный и плохо тестируется, а ещё каждую неделю падает. Ответь.",
+          "answer": "It's slow and hard to test, not to mention the crash we see every week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The trip was too long, ___ how expensive it was.",
+          "answer": "The trip was too long, not to mention how expensive it was.",
+          "ru": "Поездка была слишком долгой, не говоря уже о том, какой дорогой."
+        },
+        {
+          "text": "She speaks four languages, not ___ mention her coding skills.",
+          "answer": "She speaks four languages, not to mention her coding skills.",
+          "ru": "Она говорит на четырёх языках, не говоря уже о её навыках программирования."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you leave your previous team?” Give a calm answer with two reasons and add a third one at the end.",
+          "ru": "На собеседовании: «Почему вы ушли из прошлой команды?» Спокойно назови две причины и добавь третью в конце.",
+          "model": "The project was almost finished, and I wanted new challenges, not to mention a shorter commute."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe a job, a city or a gadget in a couple of points, and add one more at the end with the phrase.",
+        "ru": "Опиши работу, город или гаджет парой пунктов и добавь в конце ещё один с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "The new phone is fast and light, not to mention the amazing camera.",
+          "ru": "Новый телефон быстрый и лёгкий, не говоря уже о потрясающей камере."
+        },
+        {
+          "en": "Rewriting it would take months, not to mention the risk.",
+          "ru": "На переписывание уйдут месяцы, не говоря уже о риске."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.and-another-thing",
+      "kind": "linker",
+      "form": "And another thing, …",
+      "variants": ["Another thing is …", "One more thing, …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're complaining to a friend about your landlord. He raised the rent, and there's something else: he never fixes anything. Add it.",
+          "ru": "Ты жалуешься другу на арендодателя. Он поднял плату, а есть кое-что ещё: он никогда ничего не чинит. Добавь это.",
+          "answer": "He raised the rent again. And another thing, he never fixes anything."
+        },
+        {
+          "en": "At a retro, you've already mentioned slow code reviews. Now add one more problem: unclear tickets.",
+          "ru": "На ретро ты уже сказал о медленных код-ревью. Теперь добавь ещё одну проблему: нечёткие задачи.",
+          "answer": "And another thing, a lot of tickets don't have clear acceptance criteria."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need more test devices. ___, the old ones keep running out of battery.",
+          "answer": "We need more test devices. And another thing, the old ones keep running out of battery.",
+          "ru": "Нам нужно больше тестовых устройств. И ещё: старые постоянно разряжаются."
+        },
+        {
+          "text": "The plan sounds good. And another ___, we should invite the designers too.",
+          "answer": "The plan sounds good. And another thing, we should invite the designers too.",
+          "ru": "План хороший. И вот ещё что: дизайнеров тоже стоит позвать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're giving feedback on a friend's travel plan. You've already said the hotel is far from the center. Now add one more concern: the flight lands at 2 a.m.",
+          "ru": "Ты высказываешься о плане поездки друга. Ты уже сказал, что отель далеко от центра. Теперь добавь ещё одно опасение: самолёт садится в два ночи.",
+          "model": "And another thing, your flight lands at two in the morning. How will you get to the hotel?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Complain about something small in your daily life, then add one more complaint with the phrase.",
+        "ru": "Пожалуйся на какую-нибудь мелочь в повседневной жизни, а затем добавь ещё одну жалобу с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "And another thing, who keeps leaving dirty cups in the sink?",
+          "ru": "И ещё: кто постоянно оставляет грязные чашки в раковине?"
+        },
+        {
+          "en": "Another thing is the price. It's twice what we paid last year.",
+          "ru": "Ещё один момент — цена: вдвое больше, чем мы платили в прошлом году."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.to-add-to-that",
+      "kind": "formula",
+      "form": "To add to that, …",
+      "variants": ["To add to what … said, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "In a meeting, a colleague explains why the app needs an offline mode. You want to add one more argument about users on the subway.",
+          "ru": "На встрече коллега объясняет, зачем приложению офлайн-режим. Ты хочешь добавить ещё один довод — про пользователей в метро.",
+          "answer": "To add to that, a lot of our users open the app on the subway, where there's no signal."
+        },
+        {
+          "en": "Your friend is telling someone why the museum is worth a visit. You want to add that it's free on Sundays.",
+          "ru": "Друг рассказывает приятелю, почему в музей стоит сходить. Ты хочешь добавить, что по воскресеньям вход бесплатный.",
+          "answer": "Just to add to that, it's free on Sundays."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, we also need to update the privacy policy.",
+          "answer": "To add to that, we also need to update the privacy policy.",
+          "ru": "В дополнение к этому нам нужно обновить политику конфиденциальности."
+        },
+        {
+          "text": "Just to add to what Anna ___, the designs are ready too.",
+          "answer": "Just to add to what Anna said, the designs are ready too.",
+          "ru": "Дополню то, что сказала Анна: макеты тоже готовы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a group interview, another candidate explains why code reviews matter. You want to add your own point about learning from senior developers. Join in politely.",
+          "ru": "На групповом собеседовании другой кандидат объясняет, почему важны код-ревью. Ты хочешь добавить свою мысль — об обучении у старших коллег. Вежливо подключись.",
+          "model": "Just to add to what he said, reviews are also the best way for juniors to learn from senior developers."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a friend just explained why exercise is important. Add one more point of your own.",
+        "ru": "Представь, что друг только что объяснил, почему важен спорт. Добавь свой довод."
+      },
+      "examples": [
+        {
+          "en": "To add to that, the old API stops working in March.",
+          "ru": "Добавлю: в марте старый API перестанет работать."
+        },
+        {
+          "en": "Just to add to what Tom said, the venue has free parking.",
+          "ru": "Дополню Тома: у площадки есть бесплатная парковка."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.building-on-what-said",
+      "kind": "formula",
+      "form": "Building on what … said, …",
+      "variants": ["Building on that, …", "To build on what … said, …", "To build on that, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Use it in meetings to take someone's idea one step further. It shows you listened and you're adding to the idea, not competing with it: Building on what Sam said, we could also cache the results.",
+        "ru": "Так на встречах развивают чужую идею на шаг дальше. Это показывает, что ты слушал и дополняешь, а не соревнуешься: Building on what Sam said, we could also cache the results."
+      },
+      "cues": [
+        {
+          "en": "A teammate suggests showing a tip to new users on the first launch. Take the idea further: also show it after big updates.",
+          "ru": "Коллега предлагает показывать подсказку новым пользователям при первом запуске. Разверни идею: показывать её и после крупных обновлений.",
+          "answer": "Building on what Max said, we could also show the tip after big updates."
+        },
+        {
+          "en": "Friends are planning a birthday dinner for a friend. Someone suggests her favorite restaurant. Develop the idea: invite her old classmates too.",
+          "ru": "Друзья планируют ужин в честь дня рождения подруги. Кто-то предлагает её любимый ресторан. Разверни идею: позвать ещё её бывших одноклассников.",
+          "answer": "Building on that, we could invite some of her old classmates too."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ what Lisa said, we could use the same approach for the settings screen.",
+          "answer": "Building on what Lisa said, we could use the same approach for the settings screen.",
+          "ru": "Развивая мысль Лизы: тот же подход можно применить к экрану настроек."
+        },
+        {
+          "text": "Building on ___, maybe we could start the trip a day earlier.",
+          "answer": "Building on that, maybe we could start the trip a day earlier.",
+          "ru": "Если развить эту мысль, может, начнём поездку на день раньше?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a design discussion, the tech lead suggests caching API responses for one hour. Develop the idea: refresh the cache when the user pulls down to refresh.",
+          "ru": "На обсуждении архитектуры техлид предлагает кешировать ответы API на час. Разверни идею: обновлять кеш, когда пользователь тянет экран вниз.",
+          "model": "Building on what you said, we could also refresh the cache when the user pulls down to refresh."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an idea your team or family discussed recently. Take it one step further with the phrase.",
+        "ru": "Вспомни идею, которую недавно обсуждали в команде или в семье. Разверни её на шаг дальше с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Building on what Kate said, let's add a short survey after the purchase.",
+          "ru": "Развивая мысль Кейт: давайте добавим короткий опрос после покупки."
+        },
+        {
+          "en": "Building on that, we could make it a monthly tradition.",
+          "ru": "Если развить эту идею, можно сделать это ежемесячной традицией."
+        }
+      ]
+    },
+    {
+      "id": "agreeing-and-adding-points.the-same-goes-for",
+      "kind": "pattern",
+      "form": "The same goes for …",
+      "variants": ["Same goes for …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Use it to say that what you just said is also true about something else: Keep your phone away at dinner. The same goes for laptops. Same goes for… is shorter and more casual.",
+        "ru": "Так говорят, что сказанное верно и для чего-то ещё: Keep your phone away at dinner. The same goes for laptops. Same goes for… — короче и разговорнее."
+      },
+      "cues": [
+        {
+          "en": "You say the login screen needs clearer error messages. The sign-up screen has the same problem. Add it.",
+          "ru": "Ты говоришь, что экрану входа нужны понятные сообщения об ошибках. У экрана регистрации та же проблема. Добавь это.",
+          "answer": "The login screen needs clearer error messages. The same goes for the sign-up screen."
+        },
+        {
+          "en": "You tell a friend that the bakery near your house is great. The café next to it is great too. Add that.",
+          "ru": "Ты рассказываешь другу, что пекарня у твоего дома отличная. Кафе рядом с ней тоже. Добавь это.",
+          "answer": "The bakery near my house is amazing. The same goes for the café next door."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't push directly to main. ___ the release branch.",
+          "answer": "Don't push directly to main. The same goes for the release branch.",
+          "ru": "Не пушь напрямую в main. И в релизную ветку тоже."
+        },
+        {
+          "text": "I love my job. Same ___ for my team, actually.",
+          "answer": "I love my job. Same goes for my team, actually.",
+          "ru": "Я люблю свою работу. И команду, кстати, тоже."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks for advice before visiting your country. Tell him to carry cash in small villages, and say this is also true for some taxis.",
+          "ru": "Друг просит совета перед поездкой в твою страну. Скажи, что в маленьких деревнях нужна наличка и что это касается и некоторых такси.",
+          "model": "Take some cash for small villages. The same goes for some taxis, they don't take cards."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give one rule or tip you follow, and say it also applies to something else.",
+        "ru": "Назови правило или совет, которому ты следуешь, и скажи, что это относится и к чему-то ещё."
+      },
+      "examples": [
+        {
+          "en": "Everyone needs a break sometimes. The same goes for managers.",
+          "ru": "Отдых иногда нужен всем. Менеджерам тоже."
+        },
+        {
+          "en": "Write tests for the ViewModel. Same goes for the repository.",
+          "ru": "Пишите тесты на ViewModel. И на репозиторий тоже."
+        }
+      ]
+    }
+  ]
+}

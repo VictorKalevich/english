@@ -1,0 +1,1169 @@
+{
+  "id": "examples-and-clarifying",
+  "stage": 2,
+  "order": 50,
+  "title": {
+    "en": "Examples and clarifying",
+    "ru": "Примеры и уточнения"
+  },
+  "benefit": {
+    "en": "Make your point clear: give an example, say it another way and check that the listener follows — especially when you explain something technical.",
+    "ru": "Донести мысль: привести пример, сказать иначе и проверить, что тебя поняли, — особенно когда объясняешь что-то техническое."
+  },
+  "items": [
+    {
+      "id": "examples-and-clarifying.for-instance",
+      "kind": "linker",
+      "form": "For instance, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "For instance means the same as for example. It can go at the start, in the middle or at the end: For instance, Kotlin… / Some languages, for instance Kotlin, … / …like Kotlin, for instance.",
+        "ru": "For instance значит то же, что for example. Может стоять в начале, в середине или в конце: For instance, Kotlin… / Some languages, for instance Kotlin, … / …like Kotlin, for instance."
+      },
+      "cues": [
+        {
+          "en": "You told your manager that the app has some accessibility problems. Give one concrete example: some buttons are too small.",
+          "ru": "Ты сказал менеджеру, что у приложения есть проблемы с доступностью. Приведи конкретный пример: некоторые кнопки слишком маленькие.",
+          "answer": "For instance, some buttons are too small to tap with one finger."
+        },
+        {
+          "en": "A friend asks what's good about living in your city. You said there's a lot to do. Give an example.",
+          "ru": "Друг спрашивает, чем хорош твой город. Ты сказал, что там много чем можно заняться. Приведи пример.",
+          "answer": "There's a lot to do. For instance, there are free concerts in the park every weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Some features are rarely used. ___, almost nobody opens the settings screen.",
+          "answer": "Some features are rarely used. For instance, almost nobody opens the settings screen.",
+          "ru": "Некоторыми функциями почти не пользуются. Например, экран настроек почти никто не открывает."
+        },
+        {
+          "text": "You can eat really well here for cheap. Street tacos, for ___, cost two dollars.",
+          "answer": "You can eat really well here for cheap. Street tacos, for instance, cost two dollars.",
+          "ru": "Здесь можно отлично и недорого поесть. Уличные тако, например, стоят два доллара."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “You said you care about performance. Can you be more concrete?” Give one example from your work.",
+          "ru": "На собеседовании: «Вы сказали, что вам важна производительность. А конкретнее?» Приведи пример из своей работы.",
+          "model": "Sure. For instance, I cut the app's startup time from three seconds to one by loading data lazily."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a quality you have, like patience or curiosity, and back it up with an example.",
+        "ru": "Назови своё качество, например терпение или любопытство, и подкрепи его примером."
+      },
+      "examples": [
+        {
+          "en": "Some apps, for instance banking apps, have very strict security rules.",
+          "ru": "У некоторых приложений, например банковских, очень строгие требования к безопасности."
+        },
+        {
+          "en": "He's really thoughtful. For instance, he always remembers birthdays.",
+          "ru": "Он очень внимательный. Например, всегда помнит про дни рождения."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.take-for-example",
+      "kind": "pattern",
+      "form": "Take … for example",
+      "variants": ["Take … for instance"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Put the example right after take: Take Spotify, for example. It works as a short sentence on its own, and then you explain: Take our login screen, for example. It has five steps.",
+        "ru": "Пример ставят сразу после take: Take Spotify, for example. Это отдельная короткая фраза, а дальше идёт объяснение: Take our login screen, for example. It has five steps."
+      },
+      "cues": [
+        {
+          "en": "You're explaining to your team that the app has too many steps. Pick the checkout screen as an example and describe it.",
+          "ru": "Ты объясняешь команде, что в приложении слишком много шагов. Возьми в пример экран оформления заказа и опиши его.",
+          "answer": "Take the checkout screen, for example. You need six taps to pay."
+        },
+        {
+          "en": "A friend says public transport here is bad. You disagree. Pick the subway as an example.",
+          "ru": "Друг говорит, что общественный транспорт здесь плохой. Ты не согласен. Возьми в пример метро.",
+          "answer": "Take the subway, for example. It's clean, and trains come every three minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Prices have gone up a lot. ___ coffee, for example. It used to be two dollars.",
+          "answer": "Prices have gone up a lot. Take coffee, for example. It used to be two dollars.",
+          "ru": "Цены сильно выросли. Взять хотя бы кофе: раньше он стоил два доллара."
+        },
+        {
+          "text": "Big apps can still feel fast. Take Google Maps, for ___.",
+          "answer": "Big apps can still feel fast. Take Google Maps, for example.",
+          "ru": "Большие приложения тоже могут работать быстро. Взять, к примеру, Google Карты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do you think good error messages matter?” Use one real case from an app you know as your example.",
+          "ru": "На собеседовании: «Почему вы считаете, что важны понятные сообщения об ошибках?» Возьми в пример реальный случай из знакомого тебе приложения.",
+          "model": "Take our payment screen, for example. It used to say “Error 403”, and users kept calling support. After we changed the text, the calls dropped by half."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Make a general statement about your city or your job, then support it with “take … for example”.",
+        "ru": "Сделай общее утверждение о своём городе или работе, а затем подкрепи его конструкцией «take … for example»."
+      },
+      "examples": [
+        {
+          "en": "Take my brother, for example. He learned to code at forty.",
+          "ru": "Взять хотя бы моего брата: он научился программировать в сорок."
+        },
+        {
+          "en": "Take this function, for example. It does four different things.",
+          "ru": "Вот, например, эта функция: она делает четыре разные вещи."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.what-im-trying-to-say-is",
+      "kind": "formula",
+      "form": "What I'm trying to say is …",
+      "variants": ["What I was trying to say is …", "What I'm saying is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You explained your idea about the release plan, but your team looks confused. Start again and state your main idea simply.",
+          "ru": "Ты объяснил идею насчёт плана релиза, но команда выглядит растерянной. Начни заново и просто сформулируй главную мысль.",
+          "answer": "Sorry, what I'm trying to say is that we should release the fixes first and the new features later."
+        },
+        {
+          "en": "Your friend thinks you're criticizing her cooking, but you only meant the dish was a bit salty. Clarify.",
+          "ru": "Подруга думает, что ты критикуешь её стряпню, а ты просто имел в виду, что блюдо чуть пересолено. Проясни.",
+          "answer": "No, no, what I'm trying to say is it's great, just a little salty."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we need more time, not more people.",
+          "answer": "What I'm trying to say is we need more time, not more people.",
+          "ru": "Я пытаюсь сказать, что нам нужно больше времени, а не больше людей."
+        },
+        {
+          "text": "What I'm ___ to say is that I really appreciate your help.",
+          "answer": "What I'm trying to say is that I really appreciate your help.",
+          "ru": "Я хочу сказать, что очень ценю твою помощь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you gave a long, messy answer about your role in the project. Sum it up clearly in one sentence.",
+          "ru": "На собеседовании ты дал длинный и сумбурный ответ о своей роли в проекте. Чётко сформулируй суть одним предложением.",
+          "model": "What I'm trying to say is that I owned the whole payment module, from the design to the release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time someone misunderstood you. Clarify what you really meant with the phrase.",
+        "ru": "Вспомни, как тебя кто-то неправильно понял. Проясни, что ты имел в виду на самом деле."
+      },
+      "examples": [
+        {
+          "en": "What I'm trying to say is, I don't want to leave the team.",
+          "ru": "Я пытаюсь сказать, что не хочу уходить из команды."
+        },
+        {
+          "en": "What I'm saying is, the bug isn't in our code.",
+          "ru": "Я к тому, что баг не в нашем коде."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.in-other-words",
+      "kind": "linker",
+      "form": "In other words, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You've explained a complex caching rule to a product manager. Now repeat it in simple words: users see new prices only after one hour.",
+          "ru": "Ты объяснил продакт-менеджеру сложное правило кеширования. Теперь повтори его простыми словами: новые цены пользователи увидят только через час.",
+          "answer": "In other words, users will see the new prices only after an hour."
+        },
+        {
+          "en": "A friend tells a long story about his rent, taxes and a new car. Sum up what he really means: he's short on money.",
+          "ru": "Друг долго рассказывает про аренду, налоги и новую машину. Подытожь, что он на самом деле имеет в виду: у него туго с деньгами.",
+          "answer": "In other words, you're a little short on money this month?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The server can handle a thousand users at once. ___, we're fine for now.",
+          "answer": "The server can handle a thousand users at once. In other words, we're fine for now.",
+          "ru": "Сервер выдерживает тысячу пользователей одновременно. Другими словами, пока всё нормально."
+        },
+        {
+          "text": "She said she was “very busy” all month. In other ___, she's not coming.",
+          "answer": "She said she was “very busy” all month. In other words, she's not coming.",
+          "ru": "Она сказала, что «очень занята» весь месяц. Иными словами, она не придёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you described a complex architecture with many layers. Finish with a simple version for the HR person on the call.",
+          "ru": "На собеседовании ты описал сложную архитектуру со множеством слоёв. Закончи простой версией для HR-специалиста на звонке.",
+          "model": "In other words, each part of the app does one job, so we can change it without breaking everything else."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your job in a technical way, then say it again in simple words a child would understand.",
+        "ru": "Опиши свою работу техническим языком, а затем повтори простыми словами — так, чтобы понял ребёнок."
+      },
+      "examples": [
+        {
+          "en": "The flight is overbooked. In other words, someone won't get a seat.",
+          "ru": "Рейс перебронирован. Иными словами, кому-то не хватит места."
+        },
+        {
+          "en": "We have no tests for this module. In other words, any change is risky.",
+          "ru": "На этот модуль нет тестов. Другими словами, любое изменение рискованно."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.let-me-put-it-another-way",
+      "kind": "formula",
+      "form": "Let me put it another way",
+      "variants": ["Let me put it differently", "Let me put it this way", "Let me rephrase that"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You explained an idea about the app's architecture, but your colleague still looks lost. Offer to explain it differently.",
+          "ru": "Ты объяснил идею насчёт архитектуры приложения, но коллега всё ещё выглядит растерянным. Предложи объяснить по-другому.",
+          "answer": "Let me put it another way. Think of each module as a separate small app."
+        },
+        {
+          "en": "Your grandmother doesn't understand what “cloud storage” is. Try a different explanation.",
+          "ru": "Бабушка не понимает, что такое «облачное хранилище». Попробуй объяснить иначе.",
+          "answer": "Let me put it another way. Your photos are kept on a big computer far away, and you can see them from any phone."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Okay, ___. If we don't fix this now, it'll cost us twice as much later.",
+          "answer": "Okay, let me put it another way. If we don't fix this now, it'll cost us twice as much later.",
+          "ru": "Ладно, скажу иначе: если не исправим это сейчас, потом обойдётся вдвое дороже."
+        },
+        {
+          "text": "Let me put it another ___: the app forgets you every time you close it.",
+          "answer": "Let me put it another way: the app forgets you every time you close it.",
+          "ru": "Скажу по-другому: приложение забывает тебя каждый раз, когда ты его закрываешь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you explain dependency injection, and the interviewer frowns. Try again with a simple, everyday comparison.",
+          "ru": "На собеседовании ты объясняешь внедрение зависимостей, а интервьюер хмурится. Попробуй ещё раз с простым бытовым сравнением.",
+          "model": "Let me put it another way. A class doesn't make its own tools. Someone hands it the tools it needs, so we can swap them in tests."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Explain one of your hobbies, then say it again in a different, simpler way.",
+        "ru": "Объясни одно из своих хобби, а затем повтори иначе, проще."
+      },
+      "examples": [
+        {
+          "en": "Let me put it another way: we're out of budget.",
+          "ru": "Скажу иначе: у нас закончился бюджет."
+        },
+        {
+          "en": "Let me rephrase that. I'm not against the plan, I just have questions.",
+          "ru": "Перефразирую: я не против плана, у меня просто есть вопросы."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.to-be-more-specific",
+      "kind": "linker",
+      "form": "To be more specific, …",
+      "variants": ["To be more precise, …", "More specifically, …", "Specifically, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You told your lead the app is slow. Now give the exact details: the search screen takes four seconds to load.",
+          "ru": "Ты сказал лиду, что приложение медленное. Теперь дай точные детали: экран поиска грузится четыре секунды.",
+          "answer": "To be more specific, the search screen takes about four seconds to load."
+        },
+        {
+          "en": "A friend asks when you're coming to visit. You said “in the summer”. Now give the exact dates.",
+          "ru": "Друг спрашивает, когда ты приедешь в гости. Ты сказал «летом». Теперь назови точные даты.",
+          "answer": "In the summer. To be more specific, from July 10th to the 20th."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have a problem with notifications. ___, they don't arrive on some Xiaomi phones.",
+          "answer": "We have a problem with notifications. To be more specific, they don't arrive on some Xiaomi phones.",
+          "ru": "У нас проблема с уведомлениями. А именно — они не приходят на некоторые телефоны Xiaomi."
+        },
+        {
+          "text": "I'd like to work on a smaller team. To be more ___, five to ten people.",
+          "answer": "I'd like to work on a smaller team. To be more specific, five to ten people.",
+          "ru": "Мне бы хотелось работать в команде поменьше. Если точнее, от пяти до десяти человек."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about your experience with testing.” You said you write a lot of tests. Now add exact details.",
+          "ru": "На собеседовании: «Расскажите о вашем опыте тестирования». Ты сказал, что пишешь много тестов. Теперь добавь точные подробности.",
+          "model": "To be more specific, I write unit tests for ViewModels and use cases, and a few UI tests for the main user flows."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say in general what you do in your free time, then add exact details with the phrase.",
+        "ru": "Скажи в общем, чем ты занимаешься в свободное время, а затем добавь точные детали с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "The bug is in the login flow. More specifically, in the token refresh.",
+          "ru": "Баг во входе в приложение. Если точнее — в обновлении токена."
+        },
+        {
+          "en": "I live near the center. To be more specific, ten minutes from the main square.",
+          "ru": "Я живу недалеко от центра. Если точнее, в десяти минутах от главной площади."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.such-as",
+      "kind": "linker",
+      "form": "such as …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Such as introduces examples from a group: apps such as Uber and Airbnb. Like works the same way and is more common in casual speech; such as sounds a bit more professional. Don't say such as for example.",
+        "ru": "Such as вводит примеры из группы: apps such as Uber and Airbnb. Like работает так же и чаще звучит в разговорной речи; such as — чуть более деловое. Не говори such as for example."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks which Jetpack libraries you've used. Name a few as examples.",
+          "ru": "Интервьюер спрашивает, какими библиотеками Jetpack ты пользовался. Назови несколько для примера.",
+          "answer": "I've used most of the main ones, such as Room, WorkManager and Navigation."
+        },
+        {
+          "en": "A friend asks what sports you can do near your house. Give a few examples.",
+          "ru": "Друг спрашивает, каким спортом можно заниматься рядом с твоим домом. Приведи несколько примеров.",
+          "answer": "Quite a lot, such as tennis, swimming and yoga."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We support popular payment methods, ___ Google Pay and PayPal.",
+          "answer": "We support popular payment methods, such as Google Pay and PayPal.",
+          "ru": "Мы поддерживаем популярные способы оплаты, например Google Pay и PayPal."
+        },
+        {
+          "text": "I love summer fruit, such ___ peaches and watermelon.",
+          "answer": "I love summer fruit, such as peaches and watermelon.",
+          "ru": "Я люблю летние фрукты — например, персики и арбуз."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What makes an app feel high-quality to you?” Answer and give a few concrete examples.",
+          "ru": "На собеседовании: «Что, по-вашему, делает приложение качественным?» Ответь и приведи несколько конкретных примеров.",
+          "model": "Small details, such as smooth animations, clear error messages and a fast startup."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I like outdoor sports, such as for example hiking.",
+          "model": "I like outdoor sports, such as hiking."
+        }
+      ],
+      "own": {
+        "en": "Name a few things you're good at, using the phrase to give examples.",
+        "ru": "Назови несколько вещей, которые у тебя хорошо получаются, приводя примеры с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "Some cities, such as Austin and Denver, are growing fast.",
+          "ru": "Некоторые города, например Остин и Денвер, быстро растут."
+        },
+        {
+          "en": "We track key metrics, such as crash rate and startup time.",
+          "ru": "Мы отслеживаем ключевые метрики, например долю вылетов и время запуска."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.what-i-mean-by-is",
+      "kind": "pattern",
+      "form": "What I mean by … is …",
+      "variants": ["By … I mean …", "What I mean is …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You told your team the code needs to be “cleaner”. A teammate asks what exactly you mean. Explain the word.",
+          "ru": "Ты сказал команде, что код должен быть «чище». Коллега спрашивает, что именно ты имеешь в виду. Объясни слово.",
+          "answer": "What I mean by cleaner is shorter functions and clearer names."
+        },
+        {
+          "en": "You told a friend you want a “quiet” vacation. He pictures a monastery. Explain what you really mean.",
+          "ru": "Ты сказал другу, что хочешь «тихий» отпуск. Он представил себе монастырь. Объясни, что ты имеешь в виду.",
+          "answer": "What I mean by quiet is no crowds and no schedule, not total silence."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ “done” is tested, reviewed and merged.",
+          "answer": "What I mean by “done” is tested, reviewed and merged.",
+          "ru": "Под «готово» я имею в виду: протестировано, проверено на ревью и смёржено."
+        },
+        {
+          "text": "What I ___ by a good manager is someone who protects the team.",
+          "answer": "What I mean by a good manager is someone who protects the team.",
+          "ru": "Хороший менеджер, по-моему, — это тот, кто защищает команду."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you said you want “more ownership” in your next role. The interviewer asks what that means. Explain.",
+          "ru": "На собеседовании ты сказал, что хочешь «больше ответственности» на следующей работе. Интервьюер спрашивает, что это значит. Объясни.",
+          "model": "What I mean by ownership is being responsible for a feature from the first idea to the release, not just coding tickets."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Pick a word you use about yourself, like “organized” or “flexible”, and explain what you mean by it.",
+        "ru": "Выбери слово, которым ты описываешь себя, например «организованный» или «гибкий», и объясни, что ты под ним понимаешь."
+      },
+      "examples": [
+        {
+          "en": "What I mean by simple is that a new user gets it in ten seconds.",
+          "ru": "Под «простым» я имею в виду, что новичок разберётся за десять секунд."
+        },
+        {
+          "en": "By “soon” I mean this week, not next month.",
+          "ru": "«Скоро» — это на этой неделе, а не в следующем месяце."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.and-things-like-that",
+      "kind": "formula",
+      "form": "… and things like that",
+      "variants": ["… and stuff like that", "… and that kind of thing"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Put it at the end of a short list to show there are more similar examples: I like hiking, camping and things like that. And stuff like that is more casual. In a formal talk, use and so on.",
+        "ru": "Ставится в конце короткого списка, чтобы показать, что есть и другие похожие примеры: I like hiking, camping and things like that. And stuff like that — разговорнее. В официальной речи лучше and so on."
+      },
+      "cues": [
+        {
+          "en": "A new colleague asks what you do on weekends. Name two activities and show that there are more of the same kind.",
+          "ru": "Новый коллега спрашивает, чем ты занимаешься по выходным. Назови два занятия и покажи, что есть ещё похожие.",
+          "answer": "I go hiking, ride my bike and things like that."
+        },
+        {
+          "en": "An interviewer asks what your daily tasks are besides coding. Name a couple and show the list goes on.",
+          "ru": "Интервьюер спрашивает, чем ты занимаешься помимо написания кода. Назови пару дел и покажи, что список можно продолжить.",
+          "answer": "Code reviews, planning meetings, helping juniors and things like that."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need to buy plates, cups, napkins ___.",
+          "answer": "We need to buy plates, cups, napkins and things like that.",
+          "ru": "Надо купить тарелки, стаканы, салфетки и всё в таком духе."
+        },
+        {
+          "text": "The app handles payments, refunds and ___ like that.",
+          "answer": "The app handles payments, refunds and things like that.",
+          "ru": "Приложение занимается платежами, возвратами и тому подобным."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks what you're learning these days. Mention a couple of things casually, without listing everything.",
+          "ru": "Друг спрашивает, что ты сейчас изучаешь. Небрежно упомяни пару вещей, не перечисляя всё.",
+          "model": "Mostly English, a bit of guitar and things like that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a couple of things you usually do in the evening, and end your list with the phrase.",
+        "ru": "Назови пару дел, которыми ты обычно занимаешься вечером, и закончи список этой фразой."
+      },
+      "examples": [
+        {
+          "en": "We talked about work, travel and things like that.",
+          "ru": "Мы говорили о работе, путешествиях и всяком таком."
+        },
+        {
+          "en": "I fix small bugs, update libraries and stuff like that.",
+          "ru": "Я чиню мелкие баги, обновляю библиотеки и всё в таком роде."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.a-good-example-is",
+      "kind": "pattern",
+      "form": "A good example is …",
+      "variants": ["A good example of this is …", "A good example of that is …", "A great example is …", "One example is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You told an interviewer that you like solving hard problems. Name one case that shows it: a memory leak nobody could find.",
+          "ru": "Ты сказал интервьюеру, что любишь решать сложные задачи. Назови случай, который это показывает: утечка памяти, которую никто не мог найти.",
+          "answer": "A good example is a memory leak I fixed last year. Nobody on the team could find it for weeks."
+        },
+        {
+          "en": "A friend says small towns can be exciting. Back him up with one place you visited.",
+          "ru": "Друг говорит, что маленькие городки бывают интересными. Поддержи его, назвав место, где ты был.",
+          "answer": "A good example is the town where we stayed last summer. There was a festival every weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Some features don't need a server. ___ the offline notes screen.",
+          "answer": "Some features don't need a server. A good example is the offline notes screen.",
+          "ru": "Некоторым функциям сервер не нужен. Хороший пример — экран офлайн-заметок."
+        },
+        {
+          "text": "Simple design can be beautiful. A good example of this ___ the old iPod.",
+          "answer": "Simple design can be beautiful. A good example of this is the old iPod.",
+          "ru": "Простой дизайн бывает красивым. Хороший тому пример — старый iPod."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Can you tell me about a time you improved a process?” Start with a strong example from your work.",
+          "ru": "На собеседовании: «Расскажите о случае, когда вы улучшили какой-то процесс». Начни с яркого примера из своей работы.",
+          "model": "A good example is our release process. I automated the build and upload, and releases went from half a day to twenty minutes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say whether people in your country are friendly or not, and give a good example.",
+        "ru": "Скажи, дружелюбны ли люди в твоей стране, и приведи хороший пример."
+      },
+      "examples": [
+        {
+          "en": "A good example is how they handle refunds. It takes one tap.",
+          "ru": "Хороший пример — как у них устроен возврат денег: в одно касание."
+        },
+        {
+          "en": "One example is the night train to the coast.",
+          "ru": "Например, ночной поезд к морю."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.lets-say",
+      "kind": "pattern",
+      "form": "Let's say …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Let's say… introduces a made-up example or a situation to think about: Let's say the user goes offline. What happens? It's very common in technical interviews and when you explain ideas.",
+        "ru": "Let's say… вводит условный пример или ситуацию для размышления: Let's say the user goes offline. What happens? Очень часто звучит на технических собеседованиях и при объяснении идей."
+      },
+      "cues": [
+        {
+          "en": "You're explaining to a junior developer why the app needs retries. Invent a situation: the user is in an elevator and loses the connection.",
+          "ru": "Ты объясняешь джуну, зачем приложению повторные запросы. Придумай ситуацию: пользователь в лифте и теряет связь.",
+          "answer": "Let's say the user is in an elevator and loses the connection. Without a retry, the payment just fails."
+        },
+        {
+          "en": "A friend can't decide how much to save each month. Give a simple example with a made-up number.",
+          "ru": "Друг не может решить, сколько откладывать каждый месяц. Приведи простой пример с условной цифрой.",
+          "answer": "Let's say you save two hundred dollars a month. In a year, that's almost two and a half thousand."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we have a million users. Will the database handle it?",
+          "answer": "Let's say we have a million users. Will the database handle it?",
+          "ru": "Допустим, у нас миллион пользователей. База выдержит?"
+        },
+        {
+          "text": "Let's ___ you miss the last train. What's your plan B?",
+          "answer": "Let's say you miss the last train. What's your plan B?",
+          "ru": "Допустим, ты опоздал на последний поезд. Какой у тебя запасной план?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a technical interview, you want to show how your caching solution works. Start with an imagined situation and walk through it.",
+          "ru": "На техническом собеседовании ты хочешь показать, как работает твоё решение с кешем. Начни с условной ситуации и пройди по ней.",
+          "model": "Let's say the user opens the product list. First we show cached data, then we load fresh data in the background and update the screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a situation in your future, starting with the phrase, and say what you'd do.",
+        "ru": "Представь ситуацию из своего будущего, начав с этой фразы, и скажи, что бы ты сделал."
+      },
+      "examples": [
+        {
+          "en": "Let's say it takes two weeks. Can we still make the deadline?",
+          "ru": "Допустим, это займёт две недели. Мы всё ещё успеваем к сроку?"
+        },
+        {
+          "en": "Let's say you have a free day. What do you do?",
+          "ru": "Скажем, у тебя свободный день. Чем займёшься?"
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.in-particular",
+      "kind": "linker",
+      "form": "in particular",
+      "variants": ["particularly"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks what you liked about your last project. You liked a lot, but one thing stands out: the code review culture.",
+          "ru": "Интервьюер спрашивает, что тебе понравилось на прошлом проекте. Понравилось многое, но особенно выделяется культура код-ревью.",
+          "answer": "I liked a lot of things, but the code review culture in particular."
+        },
+        {
+          "en": "A friend asks about your trip to Italy. Everything was great, but the food stood out most. Say so.",
+          "ru": "Друг спрашивает о поездке в Италию. Всё было здорово, но особенно запомнилась еда. Скажи это.",
+          "answer": "Everything was great, but the food in particular was amazing."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need to test on older phones, Android 9 ___.",
+          "answer": "We need to test on older phones, Android 9 in particular.",
+          "ru": "Нам надо тестировать на старых телефонах, особенно на Android 9."
+        },
+        {
+          "text": "I love music, and jazz in ___.",
+          "answer": "I love music, and jazz in particular.",
+          "ru": "Я люблю музыку, а джаз — особенно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, the lead asks what slowed the team down this sprint. Several things did, but one was the biggest: unclear requirements. Answer.",
+          "ru": "На ретро лид спрашивает, что тормозило команду в этом спринте. Мешало многое, но больше всего — нечёткие требования. Ответь.",
+          "model": "A few things, but the unclear requirements in particular. We rewrote the filters screen twice."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a kind of book, music or food you like, and then point out one favorite in particular.",
+        "ru": "Назови жанр книг, музыки или кухню, которые тебе нравятся, а затем выдели что-то одно особенно."
+      },
+      "examples": [
+        {
+          "en": "Is there anything in particular you'd like to know?",
+          "ru": "Вы хотели бы узнать что-то конкретное?"
+        },
+        {
+          "en": "The new design is better, the home screen in particular.",
+          "ru": "Новый дизайн лучше, особенно главный экран."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.to-put-it-simply",
+      "kind": "linker",
+      "form": "To put it simply, …",
+      "variants": ["Simply put, …", "To put it very simply, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your non-technical manager asks what an API is. Explain it in the simplest possible way.",
+          "ru": "Менеджер, далёкий от техники, спрашивает, что такое API. Объясни как можно проще.",
+          "answer": "To put it simply, an API is how two programs talk to each other."
+        },
+        {
+          "en": "A friend asks why you're switching banks. There are many reasons, but give the simplest summary.",
+          "ru": "Друг спрашивает, почему ты меняешь банк. Причин много, но дай самое простое объяснение.",
+          "answer": "To put it simply, the new bank is cheaper and the app is better."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the app saves your data on the phone first and sends it later.",
+          "answer": "To put it simply, the app saves your data on the phone first and sends it later.",
+          "ru": "Если по-простому: приложение сначала сохраняет данные на телефоне, а отправляет позже."
+        },
+        {
+          "text": "To put it ___, we spent more than we earned.",
+          "answer": "To put it simply, we spent more than we earned.",
+          "ru": "Проще говоря, мы потратили больше, чем заработали."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the HR manager asks you to explain your current project to someone who isn't technical. Give a simple version.",
+          "ru": "На собеседовании HR-менеджер просит объяснить твой текущий проект человеку не из IT. Дай простую версию.",
+          "model": "To put it simply, we build an app that helps people find a doctor and book a visit in two minutes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Explain something complicated from your field to a child, starting with the phrase.",
+        "ru": "Объясни что-то сложное из своей области ребёнку, начав с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "To put it simply, the cache remembers answers so we don't ask the server again.",
+          "ru": "Проще говоря, кеш запоминает ответы, чтобы не спрашивать сервер ещё раз."
+        },
+        {
+          "en": "Simply put, the trip was a disaster.",
+          "ru": "Короче говоря, поездка была катастрофой."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.does-that-make-sense",
+      "kind": "formula",
+      "form": "Does that make sense?",
+      "variants": ["Does this make sense?", "Make sense?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Ask this after explaining something to check that the listener follows. It's friendlier than Do you understand?, which can sound like you doubt the other person.",
+        "ru": "Так спрашивают после объяснения, чтобы проверить, что собеседник успевает следить. Звучит дружелюбнее, чем Do you understand?: этот вопрос может прозвучать так, будто ты сомневаешься в собеседнике."
+      },
+      "cues": [
+        {
+          "en": "You've just explained to a new teammate how the release process works. Check that it's clear to him.",
+          "ru": "Ты только что объяснил новому коллеге, как устроен процесс релиза. Проверь, всё ли ему понятно.",
+          "answer": "So first QA tests it, then we upload it to the store. Does that make sense?"
+        },
+        {
+          "en": "You've given a friend directions to your place: two buses and a short walk. Check that she follows.",
+          "ru": "Ты объяснил подруге, как до тебя добраться: два автобуса и немного пешком. Проверь, всё ли ей ясно.",
+          "answer": "Take the 12, then the 40, and walk two minutes. Does that make sense?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We cache the result for an hour, so the second request is instant. ___",
+          "answer": "We cache the result for an hour, so the second request is instant. Does that make sense?",
+          "ru": "Мы кешируем результат на час, поэтому второй запрос мгновенный. Понятно?"
+        },
+        {
+          "text": "So you pay now and get the refund later. Does that ___ sense?",
+          "answer": "So you pay now and get the refund later. Does that make sense?",
+          "ru": "То есть ты платишь сейчас, а деньги возвращают позже. Понятно?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a technical interview, you've just explained your approach to the problem. Before you start coding, check with the interviewer.",
+          "ru": "На техническом собеседовании ты только что объяснил свой подход к задаче. Прежде чем писать код, сверься с интервьюером.",
+          "model": "So I'll use a map to count the items and then sort by count. Does that make sense, or should I try a different approach?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Check that the listener follows, but in a friendlier way.",
+            "ru": "Проверь, понимает ли собеседник, но дружелюбнее."
+          },
+          "source": "Do you understand?",
+          "model": "Does that make sense?"
+        }
+      ],
+      "own": {
+        "en": "Explain how to get from your home to your favorite café, then check that the listener follows.",
+        "ru": "Объясни, как добраться от твоего дома до любимого кафе, а затем проверь, понятно ли собеседнику."
+      },
+      "examples": [
+        {
+          "en": "We'll do the backend part first, then the UI. Does that make sense?",
+          "ru": "Сначала сделаем серверную часть, потом интерфейс. Логично?"
+        },
+        {
+          "en": "— Does that make sense? — Yes, totally.",
+          "ru": "— Понятно объясняю? — Да, вполне."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.just-to-clarify",
+      "kind": "formula",
+      "form": "Just to clarify, …",
+      "variants": ["To clarify, …", "Just to be clear, …", "To be clear, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Use just to clarify to make something you said clearer or to check one detail. Just to be clear sounds firmer: it stops a misunderstanding before it starts.",
+        "ru": "Just to clarify — чтобы прояснить сказанное или уточнить деталь. Just to be clear звучит твёрже: так пресекают недопонимание заранее."
+      },
+      "cues": [
+        {
+          "en": "You told the team the release is on Friday. Some may think you mean this Friday, but you mean next week. Make it clear.",
+          "ru": "Ты сказал команде, что релиз в пятницу. Кто-то может решить, что речь об этой пятнице, а ты имеешь в виду следующую. Проясни.",
+          "answer": "Just to clarify, I mean next Friday, not this one."
+        },
+        {
+          "en": "Your friend is planning your birthday party. Make it clear that you don't want any gifts.",
+          "ru": "Друг планирует твой день рождения. Дай понять, что подарков ты не хочешь.",
+          "answer": "Just to be clear, no gifts, okay? I just want to see everyone."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the price includes taxes, right?",
+          "answer": "Just to clarify, the price includes taxes, right?",
+          "ru": "Просто уточню: в цену входят налоги, да?"
+        },
+        {
+          "text": "Just to be ___, I'm not leaving the company. I'm just moving to another team.",
+          "answer": "Just to be clear, I'm not leaving the company. I'm just moving to another team.",
+          "ru": "Чтобы не было недопонимания: я не ухожу из компании, а просто перехожу в другую команду."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the recruiter mentions that the role is “hybrid”. Before going on, you want to check what exactly that means for you.",
+          "ru": "На собеседовании рекрутер упоминает, что формат работы «гибридный». Прежде чем продолжить, ты хочешь уточнить, что именно это значит для тебя.",
+          "model": "Just to clarify, how many days a week would I need to be in the office?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a detail about you or your job that people often get wrong. Clear it up with the phrase.",
+        "ru": "Вспомни деталь о тебе или твоей работе, которую люди часто понимают неправильно. Проясни её с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "Just to clarify, the bug is only on tablets.",
+          "ru": "Уточню: баг только на планшетах."
+        },
+        {
+          "en": "Just to be clear, this is a draft, not the final version.",
+          "ru": "Чтобы было понятно: это черновик, а не итоговая версия."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.like-what",
+      "kind": "formula",
+      "form": "Like what?",
+      "variants": ["Such as?", "For example?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A short, natural question to ask for examples: — There are some problems with the plan. — Like what? It sounds friendly and curious, not rude.",
+        "ru": "Короткий естественный вопрос, чтобы попросить примеры: — There are some problems with the plan. — Like what? Звучит дружелюбно и заинтересованно, а не грубо."
+      },
+      "cues": [
+        {
+          "en": "A colleague says there are “a few issues” with your pull request but doesn't say which. Ask for examples, short and casual.",
+          "ru": "Коллега говорит, что в твоём пул-реквесте есть «пара проблем», но не говорит какие. Попроси примеры — коротко и непринуждённо.",
+          "answer": "Oh, like what? I'll fix them now."
+        },
+        {
+          "en": "A friend says there's a lot to do in her new town. You're curious. Ask for examples.",
+          "ru": "Подруга говорит, что в её новом городе есть чем заняться. Тебе интересно. Попроси примеры.",
+          "answer": "Like what? Museums, bars, nature?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— We should change a few things in the design. — ___? The colors?",
+          "answer": "— We should change a few things in the design. — Like what? The colors?",
+          "ru": "— В дизайне надо кое-что поменять. — Например? Цвета?"
+        },
+        {
+          "text": "— There are lots of ways to save money. — Like ___?",
+          "answer": "— There are lots of ways to save money. — Like what?",
+          "ru": "— Сэкономить можно кучей способов. — Например?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the manager says the role has “some interesting challenges”. Ask for concrete examples.",
+          "ru": "В конце собеседования менеджер говорит, что у роли есть «интересные вызовы». Попроси конкретные примеры.",
+          "model": "That sounds interesting. Like what? Is it more about performance or about new features?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a friend says, “There are many good things about remote work.” Ask for examples, then answer your own question.",
+        "ru": "Представь, что друг говорит: «У удалёнки много плюсов». Попроси примеры, а затем сам ответь на свой вопрос."
+      },
+      "examples": [
+        {
+          "en": "— I have a few ideas for the weekend. — Like what?",
+          "ru": "— У меня есть пара идей на выходные. — Например?"
+        },
+        {
+          "en": "— The new phone has some cool features. — Such as?",
+          "ru": "— В новом телефоне есть классные функции. — Какие, например?"
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.in-my-case",
+      "kind": "linker",
+      "form": "In my case, …",
+      "variants": ["In our case, …", "In his case, …", "In her case, …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team is discussing how people get into IT. Explain your own path: you started as a QA engineer.",
+          "ru": "Команда обсуждает, как люди приходят в IT. Расскажи свой путь: ты начинал тестировщиком.",
+          "answer": "In my case, I started as a QA engineer and moved to Android development after two years."
+        },
+        {
+          "en": "A friend says everyone needs eight hours of sleep. Explain that you're different: six is enough for you.",
+          "ru": "Друг говорит, что всем нужно восемь часов сна. Объясни, что у тебя иначе: тебе хватает шести.",
+          "answer": "Maybe, but in my case six hours is enough."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Some teams release every week. ___, we release once a month.",
+          "answer": "Some teams release every week. In our case, we release once a month.",
+          "ru": "Некоторые команды выпускают релизы каждую неделю. У нас — раз в месяц."
+        },
+        {
+          "text": "Usually it takes a month to get a visa. In my ___, it took three.",
+          "answer": "Usually it takes a month to get a visa. In my case, it took three.",
+          "ru": "Обычно визу дают за месяц. Мне пришлось ждать три."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Many developers find testing boring. What about you?” Talk about your own experience.",
+          "ru": "На собеседовании: «Многие разработчики считают тестирование скучным. А вы?» Расскажи о своём опыте.",
+          "model": "In my case, it's the opposite. I like writing tests because they let me refactor without fear."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that's true for most people but not for you. Explain your case.",
+        "ru": "Вспомни то, что верно для большинства людей, но не для тебя. Объясни, как у тебя."
+      },
+      "examples": [
+        {
+          "en": "In my case, the problem was an old Gradle version.",
+          "ru": "В моём случае проблема была в старой версии Gradle."
+        },
+        {
+          "en": "In our case, renting made more sense than buying.",
+          "ru": "В нашем случае снимать было разумнее, чем покупать."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.in-a-nutshell",
+      "kind": "idiom",
+      "form": "In a nutshell, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks how your long, complicated week went. Sum it all up in one short sentence.",
+          "ru": "Друг спрашивает, как прошла твоя длинная и сложная неделя. Подытожь всё одной короткой фразой.",
+          "answer": "In a nutshell, too much work and not enough sleep."
+        },
+        {
+          "en": "After a long technical discussion, your manager asks for the short version. Give it.",
+          "ru": "После долгого технического обсуждения менеджер просит краткую версию. Дай её.",
+          "answer": "In a nutshell, the app is fine, but the server needs an upgrade."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the movie is about a robot who wants to be human.",
+          "answer": "In a nutshell, the movie is about a robot who wants to be human.",
+          "ru": "Если в двух словах, фильм про робота, который хочет стать человеком."
+        },
+        {
+          "text": "In a ___, we need more people or more time.",
+          "answer": "In a nutshell, we need more people or more time.",
+          "ru": "Короче говоря, нам нужно больше людей или больше времени."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask you to describe your current role in one sentence. Give a short summary.",
+          "ru": "На собеседовании просят описать текущую роль одной фразой. Дай краткое резюме.",
+          "model": "In a nutshell, I lead the Android side of a fintech app and help the team ship every two weeks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Sum up your last vacation or your last month in one short sentence with the phrase.",
+        "ru": "Опиши свой последний отпуск или прошедший месяц одной короткой фразой с этим выражением."
+      },
+      "examples": [
+        {
+          "en": "In a nutshell, it was the best trip of my life.",
+          "ru": "Если в двух словах — лучшая поездка в моей жизни."
+        },
+        {
+          "en": "That's the plan in a nutshell.",
+          "ru": "Вот вкратце и весь план."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.its-a-bit-like",
+      "kind": "pattern",
+      "form": "It's a bit like …",
+      "variants": ["It's kind of like …", "It's a little like …", "It's like …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A comparison with everyday things is a great way to explain a technical idea: A cache is a bit like a notebook where you write down answers. Kind of like sounds more casual.",
+        "ru": "Сравнение с бытовыми вещами — отличный способ объяснить техническую идею: A cache is a bit like a notebook where you write down answers. Kind of like звучит разговорнее."
+      },
+      "cues": [
+        {
+          "en": "Your friend asks what a version control system is. Explain it by comparing it to something everyday.",
+          "ru": "Друг спрашивает, что такое система контроля версий. Объясни через сравнение с чем-то бытовым.",
+          "answer": "It's a bit like the history in a Google Doc. You can always go back to an older version."
+        },
+        {
+          "en": "A colleague from another country asks about a winter holiday in your hometown. Compare it to something he knows.",
+          "ru": "Коллега из другой страны спрашивает о зимнем празднике в твоём родном городе. Сравни его с тем, что ему знакомо.",
+          "answer": "It's a bit like Thanksgiving, but with a lot more snow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A ViewModel survives screen rotation. ___ a backpack you keep when you change rooms.",
+          "answer": "A ViewModel survives screen rotation. It's a bit like a backpack you keep when you change rooms.",
+          "ru": "ViewModel переживает поворот экрана. Это как рюкзак, который остаётся с тобой, когда переходишь из комнаты в комнату."
+        },
+        {
+          "text": "The new office is huge. It's kind ___ an airport.",
+          "answer": "The new office is huge. It's kind of like an airport.",
+          "ru": "Новый офис огромный. Чем-то похож на аэропорт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the HR manager asks what a feature flag is. Explain it with an everyday comparison.",
+          "ru": "На собеседовании HR-менеджер спрашивает, что такое фича-флаг. Объясни через бытовое сравнение.",
+          "model": "It's a bit like a light switch for a new feature. We can turn it on for some users and turn it off if something goes wrong."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Explain what you do at work by comparing it to something from everyday life.",
+        "ru": "Объясни, чем ты занимаешься на работе, сравнив это с чем-то из повседневной жизни."
+      },
+      "examples": [
+        {
+          "en": "A thread pool is a bit like a team of waiters in a restaurant.",
+          "ru": "Пул потоков чем-то похож на команду официантов в ресторане."
+        },
+        {
+          "en": "Learning a language is kind of like going to the gym.",
+          "ru": "Учить язык — это примерно как ходить в спортзал."
+        }
+      ]
+    },
+    {
+      "id": "examples-and-clarifying.im-talking-about",
+      "kind": "pattern",
+      "form": "I'm talking about …",
+      "variants": ["I'm not talking about …", "I was talking about …", "I am talking about …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your lead thinks you want to rewrite the whole app. You only mean small fixes in the old screens. Clarify.",
+          "ru": "Лид думает, что ты хочешь переписать всё приложение. А ты имеешь в виду лишь мелкие правки в старых экранах. Уточни.",
+          "answer": "No, I'm not talking about a rewrite. I'm talking about small fixes in the old screens."
+        },
+        {
+          "en": "A friend thinks you mean the expensive Italian place downtown, but you mean the small one near your house. Clarify.",
+          "ru": "Друг думает, что ты говоришь о дорогом итальянском ресторане в центре, а ты имеешь в виду маленький возле дома. Уточни.",
+          "answer": "No, I'm talking about the little place near my house, not the one downtown."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new phone, not the old one.",
+          "answer": "I'm talking about the new phone, not the old one.",
+          "ru": "Я про новый телефон, а не про старый."
+        },
+        {
+          "text": "I'm not ___ about money. I'm talking about time.",
+          "answer": "I'm not talking about money. I'm talking about time.",
+          "ru": "Я не про деньги, я про время."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a meeting, a teammate thinks you're blaming QA for the bugs. You actually mean the process, not the people. Clarify politely.",
+          "ru": "На встрече коллега думает, что ты обвиняешь тестировщиков в багах. А ты имеешь в виду процесс, а не людей. Вежливо уточни.",
+          "model": "I'm not talking about people. I'm talking about the process. QA gets the build too late to test it properly."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time someone misunderstood which thing you meant. Clarify it with the phrase.",
+        "ru": "Вспомни, как кто-то не понял, о чём именно ты говоришь. Уточни с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "I'm talking about the login bug, not the crash.",
+          "ru": "Я про баг со входом, а не про вылет."
+        },
+        {
+          "en": "I'm not talking about a big change, just a new button.",
+          "ru": "Я не про большие изменения, а всего лишь про новую кнопку."
+        }
+      ]
+    }
+  ]
+}

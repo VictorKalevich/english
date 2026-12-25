@@ -1,0 +1,1356 @@
+{
+  "id": "trade-offs-and-technical-choices",
+  "stage": 2,
+  "order": 280,
+  "title": {
+    "en": "Trade-offs",
+    "ru": "Компромиссы и выбор решений"
+  },
+  "benefit": {
+    "en": "Explain why you chose one solution over another, name its pluses and minuses, and argue against doing too much or too little.",
+    "ru": "Объяснять, почему выбрал именно это решение, называть его плюсы и минусы и спорить, когда предлагают сделать слишком много или слишком мало."
+  },
+  "items": [
+    {
+      "id": "trade-offs-and-technical-choices.we-went-for-because",
+      "kind": "pattern",
+      "form": "We went for … because …",
+      "variants": ["I went for … because …", "went for … because …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Go for = choose. Talking about a finished choice, use the past: we went for. After for, use a noun or a verb with -ing.",
+        "ru": "Go for — выбрать, остановиться на чём-то. О сделанном выборе — в прошедшем: we went for. После for — существительное или глагол с -ing."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you chose Compose and not XML for a new app. The reason: much less code.",
+          "ru": "Интервьюер спрашивает, почему для нового приложения вы выбрали Compose, а не XML. Причина: гораздо меньше кода.",
+          "answer": "We went for Compose because it needs much less code."
+        },
+        {
+          "en": "A friend asks why you and your wife bought a used car. It was half the price of a new one.",
+          "ru": "Друг спрашивает, почему вы с женой купили подержанную машину. Она стоила вдвое дешевле новой.",
+          "answer": "We went for a used one because it was half the price."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ a native app because the camera had to work perfectly.",
+          "answer": "We went for a native app because the camera had to work perfectly.",
+          "ru": "Мы выбрали нативное приложение, потому что камера должна была работать идеально."
+        },
+        {
+          "text": "There were two seats left, and I went ___ the one by the window because I love watching the clouds.",
+          "answer": "There were two seats left, and I went for the one by the window because I love watching the clouds.",
+          "ru": "Оставалось два места, и я выбрал то, что у окна: люблю смотреть на облака."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “Why did you take a ready-made chart library and not write your own?” Explain the choice your team made.",
+          "ru": "Интервьюер спрашивает: «Почему вы взяли готовую библиотеку графиков, а не написали свою?» Объясни выбор команды.",
+          "model": "We went for a ready-made library because we only had two weeks, and charts are harder than they look."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of your last big purchase or technical choice. What did you choose, and why?",
+        "ru": "Вспомни свою последнюю крупную покупку или техническое решение. Что ты выбрал и почему?"
+      },
+      "examples": [
+        {
+          "en": "We went for the smaller hotel because it was right on the beach.",
+          "ru": "Мы выбрали отель поменьше, потому что он стоял прямо у пляжа."
+        },
+        {
+          "en": "I went for Room because the whole team already knew it.",
+          "ru": "Я выбрал Room, потому что его уже знала вся команда."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.it-comes-at-a-cost",
+      "kind": "idiom",
+      "form": "It comes at a cost",
+      "variants": ["comes at a cost", "come at a cost", "came at a cost"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Something is good, but you lose something else: time, comfort, simplicity. It's usually not about money. To name the loss: at the cost of quality.",
+        "ru": "Что-то хорошо, но чем-то приходится платить: временем, удобством, простотой. Обычно речь не о деньгах. Чем именно: at the cost of quality."
+      },
+      "cues": [
+        {
+          "en": "A colleague sees only pluses in splitting the app into fifty modules. Warn her that there's a minus too: a complicated setup.",
+          "ru": "Коллега видит одни плюсы в том, чтобы разбить приложение на пятьдесят модулей. Предупреди, что есть и минус: сложная настройка.",
+          "answer": "It helps, but it comes at a cost: the setup gets much more complicated."
+        },
+        {
+          "en": "A friend became a director. Now he works every weekend and never sees his kids. Comment on this kind of success.",
+          "ru": "Друг стал директором. Теперь он работает каждые выходные и не видит детей. Прокомментируй такой успех.",
+          "answer": "Success like that comes at a cost."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Living downtown is great, but it ___: the noise never stops.",
+          "answer": "Living downtown is great, but it comes at a cost: the noise never stops.",
+          "ru": "Жить в центре здорово, но за это приходится платить: шум не стихает никогда."
+        },
+        {
+          "text": "Every new library comes at a ___: the app gets bigger, and updates take time.",
+          "answer": "Every new library comes at a cost: the app gets bigger, and updates take time.",
+          "ru": "У каждой новой библиотеки есть цена: приложение растёт, а обновления отнимают время."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Do you like animations in apps?” Say that they're nice, but there's a price, and name it.",
+          "ru": "На собеседовании: «Вам нравятся анимации в приложениях?» Скажи, что они приятны, но у них есть цена, и назови её.",
+          "model": "I do, but they come at a cost. On cheap phones, they can make the app feel slow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something good in your life that you pay for with time, energy or comfort.",
+        "ru": "Назови что-то хорошее в своей жизни, за что ты платишь временем, силами или комфортом."
+      },
+      "examples": [
+        {
+          "en": "Freedom comes at a cost: nobody tells you when to stop working.",
+          "ru": "За свободу надо платить: никто не скажет тебе, когда хватит работать."
+        },
+        {
+          "en": "The speed came at a cost. The code was hard to read.",
+          "ru": "Скорость далась не бесплатно: код стало трудно читать."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.at-the-expense-of",
+      "kind": "linker",
+      "form": "at the expense of …",
+      "variants": [],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "One thing gets better, and another one suffers. After of comes the thing that suffers: at the expense of quality.",
+        "ru": "Одно выигрывает, а другое страдает: «в ущерб, за счёт». После of — то, что страдает: at the expense of quality."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what you think about very fast releases. You like them, but quality mustn't suffer.",
+          "ru": "Интервьюер спрашивает, что ты думаешь об очень быстрых релизах. Они тебе нравятся, но качество не должно страдать.",
+          "answer": "I like fast releases, but not at the expense of quality."
+        },
+        {
+          "en": "A friend is building a career and sleeps four hours a night. Tell him that his health is suffering for it.",
+          "ru": "Друг строит карьеру и спит по четыре часа. Скажи ему, что из-за этого страдает его здоровье.",
+          "answer": "Your career is growing at the expense of your health."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new design is beautiful, but ___ speed: every screen takes ages to open.",
+          "answer": "The new design is beautiful, but at the expense of speed: every screen takes ages to open.",
+          "ru": "Новый дизайн красивый, но в ущерб скорости: каждый экран открывается целую вечность."
+        },
+        {
+          "text": "She got top grades at the ___ of sleep and friends.",
+          "answer": "She got top grades at the expense of sleep and friends.",
+          "ru": "Она получала лучшие оценки за счёт сна и друзей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The team wants to remove all the hints from a screen to make it look cleaner. New users won't understand it. Object.",
+          "ru": "Команда хочет убрать с экрана все подсказки, чтобы он выглядел чище. Новые пользователи в нём не разберутся. Возрази.",
+          "model": "I like the clean look, but not at the expense of new users. They won't know where to tap."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Has work ever hurt your sleep, hobbies or family time? Tell what happened.",
+        "ru": "Бывало, что от работы страдали твой сон, хобби или время с семьёй? Расскажи, как это было."
+      },
+      "examples": [
+        {
+          "en": "He's always joking at the expense of other people.",
+          "ru": "Он вечно шутит за чужой счёт."
+        },
+        {
+          "en": "We made the code shorter at the expense of readability.",
+          "ru": "Мы сделали код короче, но читать его стало труднее."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.sacrifice-for",
+      "kind": "pattern",
+      "form": "sacrifice … for …",
+      "variants": ["sacrificed … for …", "sacrificing … for …", "sacrifices … for …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Sacrifice what you lose for what you get: sacrifice sleep for work. Stress the first syllable: SAC-rifice.",
+        "ru": "Sacrifice то, что теряешь, for то, что получаешь: sacrifice sleep for work. Ударение на первый слог: SAC-rifice [СЭ-крифайс]."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what you'd give up to finish on time. Some visual details, yes. The safety of user data, never.",
+          "ru": "Интервьюер спрашивает, чем бы ты поступился, чтобы успеть в срок. Мелочами в дизайне — да. Безопасностью данных — никогда.",
+          "answer": "I'd sacrifice some visual details for speed, but never the safety of user data."
+        },
+        {
+          "en": "Friends ask how you two saved enough money for an apartment. You didn't go on vacation for three years.",
+          "ru": "Друзья спрашивают, как вы вдвоём накопили на квартиру. Вы три года не ездили в отпуск.",
+          "answer": "We sacrificed our vacations for it, three years in a row."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't want to ___ my weekends for a slightly bigger salary.",
+          "answer": "I don't want to sacrifice my weekends for a slightly bigger salary.",
+          "ru": "Не хочу жертвовать выходными ради чуть большей зарплаты."
+        },
+        {
+          "text": "They ___ battery life for a thinner phone, and the buyers weren't happy.",
+          "answer": "They sacrificed battery life for a thinner phone, and the buyers weren't happy.",
+          "ru": "Они пожертвовали временем работы ради тонкого корпуса, и покупатели остались недовольны."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Would you choose clean code or a faster release?” Say what you'd agree to lose and what you wouldn't.",
+          "ru": "На собеседовании: «Что вы выберете: чистый код или более быстрый релиз?» Скажи, чем ты готов поступиться, а чем нет.",
+          "model": "I can sacrifice some elegance for a fast release, but I wouldn't skip tests for the main features."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you given up to reach an important goal? Was it the right choice?",
+        "ru": "От чего ты отказался ради важной цели? Это был верный выбор?"
+      },
+      "examples": [
+        {
+          "en": "Don't sacrifice your health for a job.",
+          "ru": "Не жертвуй здоровьем ради работы."
+        },
+        {
+          "en": "We sacrificed a bit of accuracy for speed.",
+          "ru": "Мы немного пожертвовали точностью ради скорости."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.its-overkill",
+      "kind": "formula",
+      "form": "It's overkill",
+      "variants": ["overkill", "that's overkill"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Much more than the task needs. No article: it's overkill, not “an overkill”. To name the task, add for: overkill for a small app.",
+        "ru": "Намного больше, чем нужно для задачи: «перебор», «из пушки по воробьям». Без артикля: it's overkill. Для чего — с for: overkill for a small app."
+      },
+      "cues": [
+        {
+          "en": "A teammate wants ten modules and a complex framework for an app with two screens. Say that it's far too much.",
+          "ru": "Коллега хочет десять модулей и сложный фреймворк для приложения с двумя экранами. Скажи, что это чересчур.",
+          "answer": "That's overkill for an app with two screens."
+        },
+        {
+          "en": "Your friend is packing three suitcases for a weekend trip. Tell her that it's way too much.",
+          "ru": "Подруга собирает три чемодана для поездки на выходные. Скажи ей, что это явный перебор.",
+          "answer": "Three suitcases for a weekend? It's overkill."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A whole framework for one tiny class? ___. Just pass it in the constructor.",
+          "answer": "A whole framework for one tiny class? It's overkill. Just pass it in the constructor.",
+          "ru": "Целый фреймворк ради одного крошечного класса? Это перебор. Просто передай его в конструктор."
+        },
+        {
+          "text": "Renting a truck to move one chair is ___. It'll fit in my car.",
+          "answer": "Renting a truck to move one chair is overkill. It'll fit in my car.",
+          "ru": "Арендовать грузовик, чтобы перевезти один стул, — это перебор. Он влезет ко мне в машину."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks if you'd use a full database to save one setting: light or dark theme. Give your opinion and a simpler option.",
+          "ru": "Интервьюер спрашивает, взял бы ты полноценную базу данных ради одной настройки: светлая или тёмная тема. Скажи, что думаешь, и предложи вариант попроще.",
+          "model": "I think a database is overkill here. DataStore is enough for one setting."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Five meetings about one button is an overkill.",
+          "model": "Five meetings about one button is overkill."
+        }
+      ],
+      "own": {
+        "en": "Have you ever used a tool, a gadget or a plan that was way too much for the task? What was it?",
+        "ru": "Ты когда-нибудь брал инструмент, гаджет или план, который был явно избыточным для задачи? Что это было?"
+      },
+      "examples": [
+        {
+          "en": "Two meetings a day is overkill.",
+          "ru": "Две встречи в день — это перебор."
+        },
+        {
+          "en": "Is a separate module overkill for this?",
+          "ru": "Отдельный модуль для этого — не слишком?"
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.good-enough-for-now",
+      "kind": "formula",
+      "form": "good enough for now",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your screen is simple, but it works. A colleague wants to keep polishing it. Say that you can leave it like this until later.",
+          "ru": "Твой экран простой, но рабочий. Коллега хочет шлифовать его дальше. Скажи, что пока можно оставить так.",
+          "answer": "It's good enough for now. We can polish it after the release."
+        },
+        {
+          "en": "You and your brother are painting a room, and it's almost midnight. The wall isn't perfect, but it'll do until the weekend.",
+          "ru": "Вы с братом красите комнату, уже почти полночь. Стена не идеальна, но до выходных сойдёт.",
+          "answer": "Let's stop here. It's good enough for now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This old laptop is ___, but I'll need a faster one next year.",
+          "answer": "This old laptop is good enough for now, but I'll need a faster one next year.",
+          "ru": "Пока мне хватает этого старого ноутбука, но в следующем году понадобится побыстрее."
+        },
+        {
+          "text": "The search is basic, but it's good ___ for now. We'll add filters in the next version.",
+          "answer": "The search is basic, but it's good enough for now. We'll add filters in the next version.",
+          "ru": "Поиск простенький, но пока сойдёт. Фильтры добавим в следующей версии."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you know when to stop improving a feature?” Explain when you leave it and move to the next task.",
+          "ru": "На собеседовании: «Как вы понимаете, что пора перестать улучшать функцию?» Объясни, когда ты её оставляешь и берёшь следующую задачу.",
+          "model": "If it's stable and solves the user's problem, it's good enough for now. I'd rather get feedback early."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What in your home, your phone or your work isn't perfect, but you're not going to change it yet?",
+        "ru": "Что у тебя дома, в телефоне или на работе не идеально, но менять это ты пока не собираешься?"
+      },
+      "examples": [
+        {
+          "en": "My English is good enough for now, but I want more.",
+          "ru": "Пока моего английского хватает, но я хочу большего."
+        },
+        {
+          "en": "One server is good enough for now.",
+          "ru": "Пока достаточно одного сервера."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.its-worth-the-effort",
+      "kind": "formula",
+      "form": "It's worth the effort",
+      "variants": ["worth the effort"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Worth goes with be: it's worth, it was worth. After it, use a noun or a verb with -ing: worth the effort, worth trying.",
+        "ru": "Worth работает с be: it's worth, it was worth. После него — существительное или глагол с -ing: worth the effort, worth trying."
+      },
+      "cues": [
+        {
+          "en": "A junior complains that writing tests is slow, hard work. Encourage him: the result pays back all that work.",
+          "ru": "Джуниор жалуется, что писать тесты долго и тяжело. Подбодри его: результат окупает весь этот труд.",
+          "answer": "I know it's slow, but it's worth the effort. You'll find bugs much earlier."
+        },
+        {
+          "en": "A friend isn't sure about a hard three-hour climb to a lake. You did it last summer, and the view was fantastic. Convince her.",
+          "ru": "Подруга сомневается насчёт тяжёлого трёхчасового подъёма к озеру. Ты был там прошлым летом, вид потрясающий. Убеди её.",
+          "answer": "Go! It's a hard climb, but it's worth the effort."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Learning Kotlin took me two hard months, but it was ___: I write code much faster now.",
+          "answer": "Learning Kotlin took me two hard months, but it was worth the effort: I write code much faster now.",
+          "ru": "На Kotlin у меня ушло два трудных месяца, но оно того стоило: теперь я пишу код гораздо быстрее."
+        },
+        {
+          "text": "Homemade pasta takes all morning, but it's worth the ___.",
+          "answer": "Homemade pasta takes all morning, but it's worth the effort.",
+          "ru": "На домашнюю пасту уходит всё утро, но она стоит затраченных сил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “Moving a big app to Compose takes months. Why do it at all?” Defend this hard work with one good reason.",
+          "ru": "Интервьюер спрашивает: «Перевод большого приложения на Compose занимает месяцы. Зачем вообще это делать?» Защити эту тяжёлую работу одним хорошим доводом.",
+          "model": "For a big app that keeps changing, it's worth the effort. New screens take half the time after that."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "The recipe is long, but it worths the effort.",
+          "model": "The recipe is long, but it's worth the effort."
+        }
+      ],
+      "own": {
+        "en": "What was hard for you to learn or do, but you're glad you did it?",
+        "ru": "Что было трудно выучить или сделать, но ты рад, что справился?"
+      },
+      "examples": [
+        {
+          "en": "Is it really worth the effort?",
+          "ru": "Это правда стоит таких усилий?"
+        },
+        {
+          "en": "Cleaning the garage took two days, but it was worth the effort.",
+          "ru": "Уборка в гараже заняла два дня, но оно того стоило."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.its-not-worth-it",
+      "kind": "formula",
+      "form": "It's not worth it",
+      "variants": ["not worth it", "isn't worth it", "wasn't worth it"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Worth is not a verb, so don't say “it doesn't worth”. Use be: it's not worth it, it wasn't worth it.",
+        "ru": "Worth — не глагол, поэтому «it doesn't worth» — ошибка. Нужен be: it's not worth it, it wasn't worth it."
+      },
+      "cues": [
+        {
+          "en": "A colleague wants to spend a week to make a rarely used screen a tiny bit faster. Say that the gain is too small for that much work.",
+          "ru": "Коллега хочет потратить неделю, чтобы чуть-чуть ускорить экран, которым почти не пользуются. Скажи, что выигрыш слишком мал для такой работы.",
+          "answer": "It's not worth it. Nobody will even notice the difference."
+        },
+        {
+          "en": "It's 2 a.m., and your friend is still arguing with strangers online. Tell him that it's a waste of energy.",
+          "ru": "Два часа ночи, а друг всё ещё спорит с незнакомцами в интернете. Скажи ему, что он зря тратит силы.",
+          "answer": "Go to bed. It's not worth it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We could drive an hour to save five dollars, but it's ___.",
+          "answer": "We could drive an hour to save five dollars, but it's not worth it.",
+          "ru": "Можно ехать час, чтобы сэкономить пять долларов, но оно того не стоит."
+        },
+        {
+          "text": "I waited two hours in line for that burger. It wasn't ___ it.",
+          "answer": "I waited two hours in line for that burger. It wasn't worth it.",
+          "ru": "Я два часа стоял в очереди за этим бургером. Оно того не стоило."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “You have an old module that works fine but looks ugly. Do you rewrite it?” Nobody plans to change it. Answer.",
+          "ru": "На собеседовании: «Есть старый модуль: работает хорошо, но выглядит страшно. Перепишете?» Менять его никто не планирует. Ответь.",
+          "model": "If nobody needs to change it, it's not worth it. I'd spend that time on something users can see."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Don't argue with him. It doesn't worth it.",
+          "model": "Don't argue with him. It's not worth it."
+        }
+      ],
+      "own": {
+        "en": "What have you stopped doing because the result was too small for the time you spent?",
+        "ru": "Что ты перестал делать, потому что результат не стоил потраченного времени?"
+      },
+      "examples": [
+        {
+          "en": "Don't lie to get the job. It's not worth it.",
+          "ru": "Не ври, чтобы получить работу. Оно того не стоит."
+        },
+        {
+          "en": "We tried a cheaper service, but it wasn't worth it.",
+          "ru": "Мы попробовали сервис подешевле, но овчинка выделки не стоила."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.strike-a-balance-between",
+      "kind": "collocation",
+      "form": "strike a balance between …",
+      "variants": [
+        "strikes a balance between …",
+        "struck a balance between …",
+        "striking a balance between …",
+        "strike a balance",
+        "strike the right balance between …"
+      ],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Strike a balance between A and B = give enough of each. Also: find a balance. Strike – struck – struck.",
+        "ru": "Strike a balance between A and B — найти золотую середину. Ещё говорят find a balance. Strike – struck – struck."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how much documentation a project needs. Too much is bad, and too little is bad too. You look for the middle.",
+          "ru": "Интервьюер спрашивает, сколько документации нужно проекту. Слишком много — плохо, слишком мало — тоже. Ты ищешь середину.",
+          "answer": "You have to strike a balance between too much and too little."
+        },
+        {
+          "en": "A new father asks how you manage a job and three kids. You try to give enough time to both sides of your life.",
+          "ru": "Молодой отец спрашивает, как ты справляешься и с работой, и с тремя детьми. Ты стараешься давать достаточно времени и тому и другому.",
+          "answer": "I try to strike a balance between work and family. Some weeks are harder than others."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A good app ___ between simple and powerful: beginners aren't lost, and experts aren't bored.",
+          "answer": "A good app strikes a balance between simple and powerful: beginners aren't lost, and experts aren't bored.",
+          "ru": "Хорошее приложение находит баланс между простотой и мощью: новички не теряются, а опытные не скучают."
+        },
+        {
+          "text": "It's hard to strike a ___ between saving money and enjoying life.",
+          "answer": "It's hard to strike a balance between saving money and enjoying life.",
+          "ru": "Трудно найти баланс между экономией и радостями жизни."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Do you prefer speed or quality?” You don't want to choose one: say that you need both, and how you do it.",
+          "ru": "На собеседовании: «Для вас важнее скорость или качество?» Ты не хочешь выбирать одно: скажи, что нужны оба, и как ты этого добиваешься.",
+          "model": "I try to strike a balance between the two: quick releases, but small ones, so every change is easy to check."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which two things in your life both need your time? How do you share it between them?",
+        "ru": "Каким двум вещам в твоей жизни нужно твоё время? Как ты делишь его между ними?"
+      },
+      "examples": [
+        {
+          "en": "We struck a balance between a nice hotel and a normal price.",
+          "ru": "Мы нашли золотую середину: и отель приличный, и цена нормальная."
+        },
+        {
+          "en": "Teachers have to strike a balance between being kind and being strict.",
+          "ru": "Учителю приходится искать баланс между добротой и строгостью."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.our-options-were",
+      "kind": "pattern",
+      "form": "Our options were …",
+      "variants": ["My options were …", "Our options are …", "My options are …", "The options were …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "List the choices before you name your decision. Use nouns or to + verb: Our options were to wait or to pay.",
+        "ru": "Так перечисляют варианты, прежде чем назвать решение. Дальше — существительные или to + глагол: Our options were to wait or to pay."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how your team dealt with a slow screen. First, say what you could choose from: fix the old one or write a new one.",
+          "ru": "Интервьюер спрашивает, как команда справилась с медленным экраном. Сначала скажи, из чего вы выбирали: чинить старый или писать новый.",
+          "answer": "Our options were to fix the old screen or write a new one."
+        },
+        {
+          "en": "Your flight was canceled at midnight. Tell friends what you could choose from: a hotel near the airport or a night bus.",
+          "ru": "Твой рейс отменили в полночь. Расскажи друзьям, из чего ты мог выбирать: отель у аэропорта или ночной автобус.",
+          "answer": "My options were a hotel near the airport or a night bus."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a train at 5 a.m. or no train at all, so we set the alarm.",
+          "answer": "Our options were a train at 5 a.m. or no train at all, so we set the alarm.",
+          "ru": "Выбор был такой: поезд в пять утра или никакого поезда, так что мы завели будильник."
+        },
+        {
+          "text": "Our ___ to wait for the backend team or to use fake data. We chose the second one.",
+          "answer": "Our options were to wait for the backend team or to use fake data. We chose the second one.",
+          "ru": "Варианты были такие: ждать бэкенд или взять фейковые данные. Мы выбрали второе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a difficult technical decision.” Start with the two or three choices your team had.",
+          "ru": "На собеседовании: «Расскажите о сложном техническом решении». Начни с двух-трёх вариантов, которые были у команды.",
+          "model": "Our options were to buy a ready-made solution, to build our own or to drop the feature. We compared the price and the time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when you had to choose. Say what you were choosing between and what you did.",
+        "ru": "Вспомни, когда тебе пришлось выбирать. Скажи, между чем ты выбирал и что сделал."
+      },
+      "examples": [
+        {
+          "en": "Our options were limited: pay now or lose the tickets.",
+          "ru": "Вариантов было немного: заплатить сейчас или потерять билеты."
+        },
+        {
+          "en": "My options are a loan or another year in this tiny apartment.",
+          "ru": "Мои варианты — кредит или ещё год в этой крошечной квартире."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.the-main-advantage-of-is",
+      "kind": "pattern",
+      "form": "The main advantage of … is …",
+      "variants": [
+        "The biggest advantage of … is …",
+        "The main advantage is …",
+        "The main advantage of … was …"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Advantage of something, but advantage over a competitor: Its main advantage over Java is null safety. After is, you can add that + sentence.",
+        "ru": "Advantage of — преимущество чего-то, а advantage over — перед кем-то: Its main advantage over Java is null safety. После is можно сказать that + предложение."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what's best about Kotlin for you. Name the number one plus: null safety.",
+          "ru": "Интервьюер спрашивает, что для тебя лучшее в Kotlin. Назови плюс номер один: null safety.",
+          "answer": "The main advantage of Kotlin is null safety. It saves us from a lot of crashes."
+        },
+        {
+          "en": "A coworker asks what's best about living outside the city. For you, the number one plus is the silence.",
+          "ru": "Коллега спрашивает, чем лучше всего жизнь за городом. Для тебя плюс номер один — тишина.",
+          "answer": "The main advantage of living here is the silence."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ trains is that you can work on the way.",
+          "answer": "The main advantage of trains is that you can work on the way.",
+          "ru": "Главное преимущество поездов в том, что в дороге можно работать."
+        },
+        {
+          "text": "The main ___ of small pull requests is that people actually read them.",
+          "answer": "The main advantage of small pull requests is that people actually read them.",
+          "ru": "Главный плюс маленьких пулреквестов в том, что их действительно читают."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Convince me that we need a design system.” Give the number one plus and one short explanation.",
+          "ru": "На собеседовании: «Убедите меня, что нам нужна дизайн-система». Назови плюс номер один и коротко объясни.",
+          "model": "The main advantage of a design system is speed. You build a new screen from ready parts, and it looks right."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's the best thing about the city, the job or the phone you have now? Give one plus.",
+        "ru": "Что самое хорошее в твоём нынешнем городе, работе или телефоне? Назови один плюс."
+      },
+      "examples": [
+        {
+          "en": "The main advantage of this route is the view.",
+          "ru": "Главное достоинство этой дороги — вид."
+        },
+        {
+          "en": "The main advantage of native apps is that they feel right on each phone.",
+          "ru": "Главный плюс нативных приложений — на каждом телефоне они ощущаются как родные."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.one-drawback-is",
+      "kind": "pattern",
+      "form": "One drawback is …",
+      "variants": [
+        "One drawback of … is …",
+        "The main drawback is …",
+        "The main drawback of … is …",
+        "The only drawback is …"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Drawback = disadvantage. After is, use a noun or that + sentence. Interviewers like it when you name a weak point yourself.",
+        "ru": "Drawback — недостаток. После is — существительное или that + предложение. На собеседовании хорошо, когда ты сам называешь слабое место."
+      },
+      "cues": [
+        {
+          "en": "You've listed all the good sides of Compose at an interview. Be honest and add a weak point: previews can be slow.",
+          "ru": "На собеседовании ты перечислил все плюсы Compose. Будь честен и добавь слабое место: превью бывают медленными.",
+          "answer": "One drawback is that previews can be slow."
+        },
+        {
+          "en": "You're telling a friend about your building: quiet, cheap, near a park. Add the one bad thing: there's no elevator.",
+          "ru": "Ты рассказываешь подруге про свой дом: тихий, недорогой, рядом парк. Добавь единственный минус: нет лифта.",
+          "answer": "The only drawback is that there's no elevator."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I love this camera. ___ its weight: my shoulder hurts after an hour.",
+          "answer": "I love this camera. One drawback is its weight: my shoulder hurts after an hour.",
+          "ru": "Обожаю эту камеру. Один минус — вес: через час болит плечо."
+        },
+        {
+          "text": "The main ___ of this library is that nobody has updated it for two years.",
+          "answer": "The main drawback of this library is that nobody has updated it for two years.",
+          "ru": "Главный недостаток этой библиотеки в том, что её два года никто не обновлял."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer says: “You chose many small modules. Is everything perfect about that?” Admit one weak side.",
+          "ru": "Интервьюер говорит: «Вы выбрали много мелких модулей. И что, всё в этом идеально?» Признай одну слабую сторону.",
+          "model": "Not everything. One drawback is that new people need more time to find their way around."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Take something you really like: your phone, your city, your job. What's one bad thing about it?",
+        "ru": "Возьми то, что тебе очень нравится: телефон, город, работу. Какой у этого один минус?"
+      },
+      "examples": [
+        {
+          "en": "One drawback of working from home is that I hardly walk.",
+          "ru": "Один из минусов работы из дома — я почти не хожу пешком."
+        },
+        {
+          "en": "The main drawback is the price.",
+          "ru": "Главный недостаток — цена."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.technical-debt",
+      "kind": "collocation",
+      "form": "technical debt",
+      "variants": ["tech debt"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Quick solutions in the code that you'll have to fix later. Uncountable: a lot of technical debt. You build it up, then you pay it off. The b in debt is silent: [det].",
+        "ru": "Быстрые решения в коде, которые потом придётся исправлять. Неисчисляемое: a lot of technical debt. Долг накапливают (build up) и отдают (pay off). Буква b в debt не читается: [дэт]."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what happens if a team always picks the fastest fix. The code gets messy, and later every change is slow.",
+          "ru": "Интервьюер спрашивает, что будет, если команда всегда выбирает самое быстрое исправление. Код становится грязным, и потом каждое изменение идёт медленно.",
+          "answer": "You build up technical debt, and later every change takes longer."
+        },
+        {
+          "en": "At planning, ask for one day per sprint to clean up all the quick hacks from last year.",
+          "ru": "На планировании попроси один день в спринт, чтобы разгрести все прошлогодние костыли.",
+          "answer": "I'd like one day per sprint to pay off our technical debt."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Skipping refactoring saves time today but creates ___ that you'll pay for next year.",
+          "answer": "Skipping refactoring saves time today but creates technical debt that you'll pay for next year.",
+          "ru": "Отказ от рефакторинга экономит время сегодня, но создаёт технический долг, за который придётся платить через год."
+        },
+        {
+          "text": "We took on some technical ___ to launch before Christmas, and we fixed it in January.",
+          "answer": "We took on some technical debt to launch before Christmas, and we fixed it in January.",
+          "ru": "Мы влезли в технический долг, чтобы запуститься до Рождества, а в январе всё исправили."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A manager asks why simple tasks now take twice as long as a year ago. Explain it without blaming anyone.",
+          "ru": "Менеджер спрашивает, почему простые задачи теперь занимают вдвое больше времени, чем год назад. Объясни, никого не обвиняя.",
+          "model": "It's technical debt. We made a lot of quick fixes last year, and now they slow us down."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We have too many technical debts in this app.",
+          "model": "We have too much technical debt in this app."
+        }
+      ],
+      "own": {
+        "en": "What quick solutions in your project or at home are waiting to be done properly?",
+        "ru": "Какие временные решения в твоём проекте или дома ждут, когда их сделают как следует?"
+      },
+      "examples": [
+        {
+          "en": "Some technical debt is normal. Too much of it is dangerous.",
+          "ru": "Немного технического долга — это нормально. Слишком много — опасно."
+        },
+        {
+          "en": "My balcony is pure technical debt: I've been meaning to fix it since 2020.",
+          "ru": "Мой балкон — чистый технический долг: собираюсь починить его с 2020 года."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.cut-corners",
+      "kind": "idiom",
+      "form": "cut corners",
+      "variants": ["cuts corners", "cutting corners"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Do something badly to save time or money. It's always negative. The form doesn't change in the past: they cut corners.",
+        "ru": "Делать кое-как, экономя время или деньги: «халтурить». Всегда с осуждением. В прошедшем форма та же: they cut corners."
+      },
+      "cues": [
+        {
+          "en": "A manager wants to skip all the checks and release a week earlier. Refuse: you don't want to do a sloppy job.",
+          "ru": "Менеджер хочет пропустить все проверки и выпустить релиз на неделю раньше. Откажись: ты не хочешь делать кое-как.",
+          "answer": "I don't want to cut corners here. We'll pay for it later."
+        },
+        {
+          "en": "A year after the repairs, your roof leaks. The builders saved on materials and hurried. Explain it to a neighbor.",
+          "ru": "Через год после ремонта течёт крыша. Строители сэкономили на материалах и спешили. Объясни соседу.",
+          "answer": "The builders cut corners, and now the roof leaks."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Good restaurants never ___ on the quality of their food, even when it's expensive.",
+          "answer": "Good restaurants never cut corners on the quality of their food, even when it's expensive.",
+          "ru": "Хорошие рестораны никогда не экономят на качестве продуктов, даже когда это дорого."
+        },
+        {
+          "text": "We were in a hurry and started cutting ___: no tests, no reviews. A month later, we were fixing bugs all day.",
+          "answer": "We were in a hurry and started cutting corners: no tests, no reviews. A month later, we were fixing bugs all day.",
+          "ru": "Мы спешили и начали халтурить: ни тестов, ни ревью. Через месяц мы целыми днями чинили баги."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “The release is tomorrow, and you're not ready. Do you skip testing?” Say what you'd do and what you'd never do.",
+          "ru": "На собеседовании: «Релиз завтра, а вы не готовы. Пропустите тестирование?» Скажи, что ты сделаешь, а чего — никогда.",
+          "model": "I'd remove a small feature from the release, but I wouldn't cut corners on testing."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever paid for work that someone did in a hurry and badly? What happened?",
+        "ru": "Тебе приходилось платить за работу, которую сделали второпях и плохо? Что случилось?"
+      },
+      "examples": [
+        {
+          "en": "You can't cut corners on safety.",
+          "ru": "На безопасности экономить нельзя."
+        },
+        {
+          "en": "He's fast because he cuts corners.",
+          "ru": "Он быстрый, потому что халтурит."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.premature-optimization",
+      "kind": "collocation",
+      "form": "premature optimization",
+      "variants": [],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Making code faster before you know what is really slow. In the US, premature is usually pree-muh-CHOOR.",
+        "ru": "Ускорять код раньше, чем стало ясно, что именно тормозит. Premature в американском произношении обычно [при-ма-ЧУР]."
+      },
+      "cues": [
+        {
+          "en": "A teammate is making a loop a tiny bit faster, but the feature itself doesn't work yet. Name this mistake.",
+          "ru": "Коллега чуть-чуть ускоряет цикл, хотя сама функция ещё не работает. Назови эту ошибку.",
+          "answer": "That's premature optimization. Let's make it work first."
+        },
+        {
+          "en": "An interviewer asks why you didn't work on speed from day one. You had no numbers yet, so nobody knew what was slow.",
+          "ru": "Интервьюер спрашивает, почему вы не занялись скоростью с первого дня. Цифр ещё не было, и никто не знал, что тормозит.",
+          "answer": "It would have been premature optimization. We measured first and then fixed the slow parts."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't cache everything on day one. That's ___: you don't even know what's slow yet.",
+          "answer": "Don't cache everything on day one. That's premature optimization: you don't even know what's slow yet.",
+          "ru": "Не кэшируй всё с первого дня. Это преждевременная оптимизация: ты ещё даже не знаешь, что тормозит."
+        },
+        {
+          "text": "Buying running shoes for a marathon before your first run is a kind of premature ___.",
+          "answer": "Buying running shoes for a marathon before your first run is a kind of premature optimization.",
+          "ru": "Покупать марафонские кроссовки до первой пробежки — тоже своего рода преждевременная оптимизация."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Would you design the app for ten million users right away?” The product has no users yet. Answer.",
+          "ru": "На собеседовании: «Вы бы сразу проектировали приложение на десять миллионов пользователей?» У продукта ещё нет ни одного. Ответь.",
+          "model": "No, that would be premature optimization. I'd keep the design clean and look at real numbers later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you try to make something perfect too early, at work or in life?",
+        "ru": "Когда ты пытался довести что-то до идеала слишком рано — на работе или в жизни?"
+      },
+      "examples": [
+        {
+          "en": "Measure first. It helps you avoid premature optimization.",
+          "ru": "Сначала измерь — так ты избежишь преждевременной оптимизации."
+        },
+        {
+          "en": "This trick is just premature optimization, and it makes the code hard to read.",
+          "ru": "Этот приём — просто преждевременная оптимизация, да ещё и код из-за него трудно читать."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.reinvent-the-wheel",
+      "kind": "idiom",
+      "form": "reinvent the wheel",
+      "variants": ["reinventing the wheel", "reinvented the wheel"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Waste time creating something that already exists. In Russian, it's a bicycle; in English, it's a wheel.",
+        "ru": "Тратить время на то, что уже придумано. По-русски изобретают велосипед, а по-английски — колесо."
+      },
+      "cues": [
+        {
+          "en": "A colleague wants to write his own library for loading images. Good ones already exist. Stop him.",
+          "ru": "Коллега хочет написать свою библиотеку для загрузки картинок. Хорошие уже есть. Останови его.",
+          "answer": "Let's not reinvent the wheel. There are good libraries for that."
+        },
+        {
+          "en": "You're planning a wedding, and a friend sends you her own detailed checklist. Say thanks: now you don't have to start from zero.",
+          "ru": "Ты готовишь свадьбу, и подруга присылает свой подробный чек-лист. Поблагодари: теперь не придётся начинать с нуля.",
+          "answer": "Thanks! Now I don't have to reinvent the wheel."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Android already has a date picker. Why ___?",
+          "answer": "Android already has a date picker. Why reinvent the wheel?",
+          "ru": "В Android уже есть выбор даты. Зачем изобретать велосипед?"
+        },
+        {
+          "text": "We spent a month reinventing the ___, and then we found a free tool that did the same thing.",
+          "answer": "We spent a month reinventing the wheel, and then we found a free tool that did the same thing.",
+          "ru": "Мы месяц изобретали велосипед, а потом нашли бесплатный инструмент, который делает то же самое."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Do you write your own solution or take a library?” Say how you usually decide.",
+          "ru": "На собеседовании: «Вы пишете своё решение или берёте библиотеку?» Расскажи, как ты обычно решаешь.",
+          "model": "I don't like to reinvent the wheel. If there's a popular library that people still update, I take it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever built or invented something and then found out that it already existed?",
+        "ru": "Ты когда-нибудь делал или придумывал что-то, а потом узнавал, что это уже существует?"
+      },
+      "examples": [
+        {
+          "en": "Ask the other team first, so we don't reinvent the wheel.",
+          "ru": "Спроси сначала другую команду, чтобы нам не изобретать велосипед."
+        },
+        {
+          "en": "Sometimes you learn a lot by reinventing the wheel.",
+          "ru": "Иногда, изобретая велосипед, многому учишься."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.future-proof",
+      "kind": "collocation",
+      "form": "future-proof",
+      "variants": ["future-proofing"],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Ready for later changes. It's an adjective (a future-proof design) and a verb (to future-proof the app). Like waterproof: water can't hurt it.",
+        "ru": "Готовый к будущим изменениям, «с заделом на будущее». Это и прилагательное (a future-proof design), и глагол (to future-proof the app). Сравни: waterproof — не боится воды."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you save a currency with every price, though you sell only in the US. You may enter other markets, and then you won't need big changes.",
+          "ru": "Интервьюер спрашивает, зачем хранить валюту у каждой цены, если вы продаёте только в США. Вы можете выйти на другие рынки, и тогда больших переделок не понадобится.",
+          "answer": "We wanted a future-proof solution. We may start selling in other countries."
+        },
+        {
+          "en": "You're putting extra outlets in every room of your new house, for devices you'll buy years from now. Explain why.",
+          "ru": "Ты делаешь в каждой комнате нового дома лишние розетки — для техники, которую купишь через годы. Объясни зачем.",
+          "answer": "I want the house to be future-proof. We'll have more devices in ten years."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "No design is completely ___, because nobody knows what users will want in five years.",
+          "answer": "No design is completely future-proof, because nobody knows what users will want in five years.",
+          "ru": "Ни одно решение не рассчитано на все будущие перемены: никто не знает, чего захотят пользователи через пять лет."
+        },
+        {
+          "text": "To ___-proof your career, learn how to learn new things.",
+          "answer": "To future-proof your career, learn how to learn new things.",
+          "ru": "Чтобы карьера не боялась перемен, научись учиться новому."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate wants to support only one payment method, fixed in the code. More methods will surely come. Suggest a better design.",
+          "ru": "Коллега хочет поддержать только один способ оплаты, жёстко прописав его в коде. Наверняка появятся и другие. Предложи решение получше.",
+          "model": "Let's make it future-proof: one interface for all the payment methods. Adding a new one will take a day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you do today so that your work or your home is ready for changes in five years?",
+        "ru": "Что ты делаешь сегодня, чтобы твоя работа или дом были готовы к переменам через пять лет?"
+      },
+      "examples": [
+        {
+          "en": "Is this laptop future-proof, or will I need a new one in two years?",
+          "ru": "Этот ноутбук с запасом на будущее или через два года понадобится новый?"
+        },
+        {
+          "en": "Don't try to future-proof everything. Solve today's problem.",
+          "ru": "Не пытайся предусмотреть всё будущее. Реши сегодняшнюю проблему."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.keep-it-simple",
+      "kind": "formula",
+      "form": "keep it simple",
+      "variants": ["keep things simple", "kept it simple", "keeping it simple", "keeping things simple"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A junior shows you a plan with six classes for one small dialog. Give friendly advice: he needs fewer parts.",
+          "ru": "Джуниор показывает план с шестью классами для одного небольшого диалога. Дай дружеский совет: частей нужно меньше.",
+          "answer": "I'd keep it simple. One class is enough here."
+        },
+        {
+          "en": "Your friends are planning a complicated menu for your birthday. You just want pizza and no stress.",
+          "ru": "Друзья планируют сложное меню на твой день рождения. А ты хочешь просто пиццу и никакой суеты.",
+          "answer": "Let's keep it simple: pizza and ice cream."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If you speak to a big audience, ___: one idea per slide, short sentences.",
+          "answer": "If you speak to a big audience, keep it simple: one idea per slide, short sentences.",
+          "ru": "Если выступаешь перед большой аудиторией, не усложняй: одна мысль на слайд, короткие предложения."
+        },
+        {
+          "text": "We had only two weeks, so we kept it ___: one screen, one button.",
+          "answer": "We had only two weeks, so we kept it simple: one screen, one button.",
+          "ru": "У нас было всего две недели, так что мы не усложняли: один экран, одна кнопка."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's your main principle when you design a new feature?” Yours is to avoid extra complexity. Explain it.",
+          "ru": "На собеседовании: «Какой у вас главный принцип, когда вы проектируете новую функцию?» Твой — избегать лишней сложности. Объясни.",
+          "model": "Keep it simple. I start with the smallest solution that works, and I add more only when we really need it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do people around you make too complicated? How would you do it?",
+        "ru": "Что люди вокруг тебя слишком усложняют? Как бы сделал ты?"
+      },
+      "examples": [
+        {
+          "en": "When I cook for guests, I like to keep things simple.",
+          "ru": "Когда готовлю для гостей, люблю не усложнять."
+        },
+        {
+          "en": "Keep it simple and use the standard button.",
+          "ru": "Не усложняй, возьми стандартную кнопку."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.it-depends-on-the-use-case",
+      "kind": "formula",
+      "form": "It depends on the use case",
+      "variants": ["depends on the use case", "depending on the use case"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A strong start for “Which is better?” questions, but don't stop there: name one or two cases and your choice for each. Use case sounds like [yoos kays]: use is a noun here.",
+        "ru": "Хорошее начало ответа на «Что лучше?», но не останавливайся: назови один-два случая и свой выбор для каждого. Use здесь существительное и звучит со звуком [s]: [юс кейс]."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks: “Which is better, a database or key-value storage?” First, you need to know what the app will do with it.",
+          "ru": "Интервьюер спрашивает: «Что лучше: база данных или хранилище ключ-значение?» Сначала нужно понять, что приложение будет с этим делать.",
+          "answer": "It depends on the use case. For long lists, I'd take a database, and for settings, key-value storage."
+        },
+        {
+          "en": "A tech-loving friend asks: “Tablet or laptop?” You can't answer until you know what he'll do with it. Say so in his geeky language.",
+          "ru": "Друг, помешанный на технике, спрашивает: «Планшет или ноутбук?» Ты не можешь ответить, пока не знаешь, для чего ему. Скажи это на его гиковском языке.",
+          "answer": "It depends on the use case. Do you want to work on it or just watch movies?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Should data load on every launch? ___: for news, yes, but for a dictionary, no.",
+          "answer": "Should data load on every launch? It depends on the use case: for news, yes, but for a dictionary, no.",
+          "ru": "Нужно ли загружать данные при каждом запуске? Зависит от сценария: для новостей — да, а для словаря — нет."
+        },
+        {
+          "text": "We choose between Flow and a simple suspend function depending on the use ___.",
+          "answer": "We choose between Flow and a simple suspend function depending on the use case.",
+          "ru": "Мы выбираем между Flow и обычной suspend-функцией в зависимости от сценария."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “Is it a good idea to write one app for Android and iOS together?” Show that you see different sides.",
+          "ru": "Интервьюер спрашивает: «Хорошая ли идея — писать одно приложение сразу для Android и iOS?» Покажи, что видишь разные стороны.",
+          "model": "It depends on the use case. For a simple catalog, it saves time. For an app that works a lot with the camera, I'd go native."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Choose two tools you use for similar tasks. When do you take one, and when the other?",
+        "ru": "Выбери два инструмента для похожих задач. Когда ты берёшь один, а когда другой?"
+      },
+      "examples": [
+        {
+          "en": "Is it fast enough? It depends on the use case.",
+          "ru": "Достаточно ли это быстро? Зависит от задачи."
+        },
+        {
+          "en": "The right image size depends on the use case.",
+          "ru": "Нужный размер картинки зависит от того, где она используется."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.theres-no-silver-bullet",
+      "kind": "idiom",
+      "form": "There's no silver bullet",
+      "variants": ["no silver bullet", "isn't a silver bullet", "not a silver bullet"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "No single simple solution fixes everything. In old stories, only a silver bullet kills a werewolf. Add for: no silver bullet for performance.",
+        "ru": "Нет одного простого решения всех проблем. В старых легендах оборотня берёт только серебряная пуля. С for: no silver bullet for performance."
+      },
+      "cues": [
+        {
+          "en": "A manager hopes that one new tool will solve every problem with the app. Tell her that such magic solutions don't exist.",
+          "ru": "Менеджер надеется, что один новый инструмент решит все проблемы приложения. Скажи ей, что таких волшебных средств не бывает.",
+          "answer": "It'll help, but there's no silver bullet. We'll have to work on each problem."
+        },
+        {
+          "en": "A friend keeps looking for one perfect method to learn a language fast. Say that a magic method doesn't exist.",
+          "ru": "Друг всё ищет один идеальный метод, чтобы быстро выучить язык. Скажи, что волшебного метода не существует.",
+          "answer": "There's no silver bullet. You just need to practice every day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ for back pain: you need exercise, a good chair and regular breaks.",
+          "answer": "There's no silver bullet for back pain: you need exercise, a good chair and regular breaks.",
+          "ru": "Волшебного средства от боли в спине нет: нужны упражнения, хорошее кресло и регулярные перерывы."
+        },
+        {
+          "text": "Clean architecture isn't a silver ___. Bad code is possible there too.",
+          "answer": "Clean architecture isn't a silver bullet. Bad code is possible there too.",
+          "ru": "Чистая архитектура — не панацея. Плохой код можно написать и там."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Will Kotlin Multiplatform solve all our problems with two apps?” Be positive but realistic.",
+          "ru": "На собеседовании: «Решит ли Kotlin Multiplatform все наши проблемы с двумя приложениями?» Ответь позитивно, но реалистично.",
+          "model": "It can save a lot of work on shared logic, but it's not a silver bullet. You still need people who know both platforms."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which popular tool, diet or method do people expect too much from? What do you think of it?",
+        "ru": "От какого популярного инструмента, диеты или метода люди ждут слишком многого? Что ты о нём думаешь?"
+      },
+      "examples": [
+        {
+          "en": "When it comes to testing, there's no silver bullet.",
+          "ru": "В тестировании универсального решения нет."
+        },
+        {
+          "en": "More money isn't a silver bullet for bad schools.",
+          "ru": "Одни только деньги плохие школы не исправят."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.a-proven-solution",
+      "kind": "collocation",
+      "form": "a proven solution",
+      "variants": ["proven solution", "proven solutions"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Proven = people have used it for a long time, and it works. Stands before a noun: a proven method, a proven track record.",
+        "ru": "Proven — проверенный: им давно пользуются, и он работает. Стоит перед существительным: a proven method, a proven track record."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you didn't try a brand-new database in a banking app. You wanted one that thousands of teams have used for years.",
+          "ru": "Интервьюер спрашивает, почему вы не взяли новейшую базу данных для банковского приложения. Вы хотели такую, которой годами пользуются тысячи команд.",
+          "answer": "For a banking app, we wanted a proven solution, not an experiment."
+        },
+        {
+          "en": "A friend can't sleep and wants to buy a strange new gadget. Recommend something that has helped people for ages: a walk before bed.",
+          "ru": "Друг плохо спит и хочет купить странный новый гаджет. Посоветуй то, что помогает людям испокон веков: прогулку перед сном.",
+          "answer": "Try a proven solution first: a walk before bed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This library is ten years old and still works great. For payments, I prefer ___ to new and shiny ones.",
+          "answer": "This library is ten years old and still works great. For payments, I prefer proven solutions to new and shiny ones.",
+          "ru": "Этой библиотеке десять лет, и она до сих пор отлично работает. Для платежей я предпочитаю проверенные решения, а не новые и модные."
+        },
+        {
+          "text": "Hot tea with honey is a ___ solution. My grandmother has used it all her life.",
+          "answer": "Hot tea with honey is a proven solution. My grandmother has used it all her life.",
+          "ru": "Горячий чай с мёдом — проверенное средство. Бабушка пользуется им всю жизнь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior wants to use a library that came out last week in your main app. Suggest something safer, but don't kill his interest.",
+          "ru": "Джуниор хочет взять в главное приложение библиотеку, которая вышла на прошлой неделе. Предложи что-то надёжнее, но не отбей интерес.",
+          "model": "It looks cool, so try it in a small demo. For the main app, let's take a proven solution."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What always helps you when you're tired, stuck or sick? Recommend it like an old, tested recipe.",
+        "ru": "Что тебе всегда помогает, когда ты устал, застрял или приболел? Посоветуй это как старый проверенный рецепт."
+      },
+      "examples": [
+        {
+          "en": "We need a proven solution, not another demo.",
+          "ru": "Нам нужно проверенное решение, а не очередная демка."
+        },
+        {
+          "en": "Proven solutions are sometimes boring, and that's fine.",
+          "ru": "Проверенные решения порой скучны, и это нормально."
+        }
+      ]
+    },
+    {
+      "id": "trade-offs-and-technical-choices.given-that",
+      "kind": "linker",
+      "form": "Given that …, …",
+      "variants": ["given that …", "given the …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Name a fact, then a decision that follows from it. Given that + sentence, or given + noun: given the deadline. A bit more formal than since.",
+        "ru": "Сначала факт, потом решение, которое из него следует: «учитывая, что…». Given that + предложение или given + существительное: given the deadline. Чуть формальнее, чем since."
+      },
+      "cues": [
+        {
+          "en": "Explain your choice at an interview, starting with the fact: there were only two developers. So you picked the simplest architecture.",
+          "ru": "Объясни на собеседовании свой выбор, начав с факта: разработчиков было всего двое. Поэтому вы взяли самую простую архитектуру.",
+          "answer": "Given that we only had two developers, we picked the simplest architecture."
+        },
+        {
+          "en": "It's snowing hard, and you have a flight at noon. Start with the snow and suggest leaving an hour earlier.",
+          "ru": "Сильный снегопад, а у вас рейс в полдень. Начни со снега и предложи выехать на час раньше.",
+          "answer": "Given that it's snowing so hard, let's leave an hour earlier."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ half of our users have slow internet, small images are a must.",
+          "answer": "Given that half of our users have slow internet, small images are a must.",
+          "ru": "Учитывая, что у половины наших пользователей медленный интернет, без маленьких картинок не обойтись."
+        },
+        {
+          "text": "He plays really well, ___ that he only started last year.",
+          "answer": "He plays really well, given that he only started last year.",
+          "ru": "Он играет очень хорошо, учитывая, что начал только в прошлом году."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how you'd test an app if you had only one day before the release. Name this limit first, then your plan.",
+          "ru": "Интервьюер спрашивает, как бы ты тестировал приложение, если до релиза всего один день. Сначала назови это ограничение, потом план.",
+          "model": "Given that there's only one day, I'd test the main path: sign in, search and payment. The rest can wait."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a fact about your life right now: little time, a small apartment, a new job. What decision follows from it?",
+        "ru": "Назови факт о своей жизни сейчас: мало времени, маленькая квартира, новая работа. Какое решение из него следует?"
+      },
+      "examples": [
+        {
+          "en": "Given that it's your first marathon, just try to finish.",
+          "ru": "Учитывая, что это твой первый марафон, постарайся просто добежать."
+        },
+        {
+          "en": "Given the deadline, we have to choose the easy way.",
+          "ru": "С учётом срока придётся выбрать путь попроще."
+        }
+      ]
+    }
+  ]
+}

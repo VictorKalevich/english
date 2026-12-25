@@ -1,0 +1,1392 @@
+{
+  "id": "android-topics-in-conversation",
+  "stage": 2,
+  "order": 270,
+  "title": {
+    "en": "Talking Android",
+    "ru": "Разговор об Android"
+  },
+  "benefit": {
+    "en": "Talk about everyday Android work — threads, crashes, offline mode, releases — in the words developers really use.",
+    "ru": "Говорить о повседневной Android-разработке — потоках, падениях, офлайн-режиме, релизах — теми словами, которыми пользуются сами разработчики."
+  },
+  "items": [
+    {
+      "id": "android-topics-in-conversation.in-the-background",
+      "kind": "collocation",
+      "form": "in the background",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The preposition is in, and you need the: in the background, not “on background”. The opposite for apps is in the foreground.",
+        "ru": "Предлог in и обязательно the: in the background, а не «on background». Для приложений противоположное — in the foreground."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how your app uploads long videos. The upload continues even when the user leaves the app.",
+          "ru": "Интервьюер спрашивает, как ваше приложение загружает длинные видео. Загрузка продолжается, даже когда пользователь вышел из приложения.",
+          "answer": "The upload runs in the background, so the user can leave the app."
+        },
+        {
+          "en": "A coworker asks if the radio bothers you while you code. You like it playing quietly while you do something else.",
+          "ru": "Коллега спрашивает, не мешает ли тебе радио, пока ты пишешь код. Тебе нравится, когда оно тихо играет, а ты занят другим.",
+          "answer": "Not at all. I like having some music on in the background."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The app syncs your photos ___ while you use other apps.",
+          "answer": "The app syncs your photos in the background while you use other apps.",
+          "ru": "Приложение синхронизирует фото в фоне, пока ты пользуешься другими."
+        },
+        {
+          "text": "I can hear a dog barking in the ___. Is that yours?",
+          "answer": "I can hear a dog barking in the background. Is that yours?",
+          "ru": "Слышу, на заднем плане лает собака. Это твоя?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “The app needs to send logs to the server once a day. How would you do it?” Say that users shouldn't notice it.",
+          "ru": "На собеседовании: «Приложению нужно раз в день отправлять логи на сервер. Как бы вы это сделали?» Скажи, что пользователь не должен этого замечать.",
+          "model": "I'd use WorkManager. It sends the logs in the background, and the user doesn't notice anything."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "The app updates the data on background.",
+          "model": "The app updates the data in the background."
+        }
+      ],
+      "own": {
+        "en": "What do you like to have on while you work or cook: music, a podcast, TV? Or do you need silence?",
+        "ru": "Что у тебя обычно включено, пока ты работаешь или готовишь: музыка, подкаст, телевизор? Или тебе нужна тишина?"
+      },
+      "examples": [
+        {
+          "en": "Too many apps are running in the background.",
+          "ru": "В фоне работает слишком много приложений."
+        },
+        {
+          "en": "We watched the snow with some quiet jazz in the background.",
+          "ru": "Мы смотрели на снег, а фоном играл тихий джаз."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.survive-a-configuration-change",
+      "kind": "collocation",
+      "form": "survive a configuration change",
+      "variants": [
+        "survives a configuration change",
+        "survive configuration changes",
+        "survives configuration changes"
+      ],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A configuration change is a rotation, a new language, dark mode and so on. By default, Android destroys the Activity and creates it again. Survive has no preposition after it.",
+        "ru": "Configuration change — поворот экрана, смена языка, тёмная тема и так далее. По умолчанию Android уничтожает Activity и создаёт заново. После survive предлог не нужен."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you keep the state in a ViewModel. After a rotation, the Activity is new, but the ViewModel is still alive.",
+          "ru": "Интервьюер спрашивает, почему ты держишь состояние во ViewModel. После поворота Activity новая, а ViewModel всё ещё жива.",
+          "answer": "Because a ViewModel survives configuration changes, like a rotation."
+        },
+        {
+          "en": "A tester typed a comment and rotated the phone, and the text was gone. Explain: the state lives only in the Activity.",
+          "ru": "Тестировщик набрал комментарий, повернул телефон, и текст пропал. Объясни: состояние живёт только в Activity.",
+          "answer": "We keep the text only in the Activity, so it doesn't survive a configuration change."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A plain variable in an Activity won't ___ a configuration change, so save it somewhere else.",
+          "answer": "A plain variable in an Activity won't survive a configuration change, so save it somewhere else.",
+          "ru": "Обычная переменная в Activity не переживёт смену конфигурации, так что сохрани её в другом месте."
+        },
+        {
+          "text": "With rememberSaveable, your state can survive a ___, like a new system language.",
+          "answer": "With rememberSaveable, your state can survive a configuration change, like a new system language.",
+          "ru": "С rememberSaveable состояние переживёт смену конфигурации — например, другой язык системы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “A user fills in a long form and turns the phone sideways. What happens, and what would you do about it?”",
+          "ru": "На собеседовании: «Пользователь заполняет длинную форму и поворачивает телефон набок. Что произойдёт и что вы с этим сделаете?»",
+          "model": "The Activity is recreated, so I'd keep the form in a ViewModel. It survives configuration changes, and nothing is lost."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Rotate your phone in your favorite app. What stays on the screen, and what gets lost? Explain it like a developer.",
+        "ru": "Поверни телефон в любимом приложении. Что остаётся на экране, а что теряется? Объясни как разработчик."
+      },
+      "examples": [
+        {
+          "en": "Does the scroll position survive a configuration change?",
+          "ru": "Позиция прокрутки сохраняется при смене конфигурации?"
+        },
+        {
+          "en": "Make sure the dialog survives configuration changes.",
+          "ru": "Проверь, что диалог переживает смену конфигурации."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.block-the-main-thread",
+      "kind": "collocation",
+      "form": "block the main thread",
+      "variants": ["blocks the main thread", "blocked the main thread", "blocking the main thread"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The main thread (or UI thread) draws the screen and reacts to touches. If it's busy with heavy work, the app freezes. Always with the.",
+        "ru": "Main thread (он же UI thread) рисует экран и реагирует на касания. Если занять его тяжёлой работой, приложение зависнет. Всегда с the."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you never read big files right in a click listener. The whole UI would freeze.",
+          "ru": "Интервьюер спрашивает, почему ты никогда не читаешь большие файлы прямо в обработчике клика. Завис бы весь интерфейс.",
+          "answer": "Because it would block the main thread, and the UI would freeze."
+        },
+        {
+          "en": "In a review, you see a heavy calculation in onCreate. Say what's wrong: the screen can't react until it finishes.",
+          "ru": "На ревью ты видишь тяжёлые вычисления в onCreate. Скажи, что не так: экран не реагирует, пока они не закончатся.",
+          "answer": "This calculation blocks the main thread. Let's run it on a background dispatcher."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If you ___ for too long, the user will see an “App isn't responding” message.",
+          "answer": "If you block the main thread for too long, the user will see an “App isn't responding” message.",
+          "ru": "Если надолго занять главный поток, пользователь увидит сообщение «Приложение не отвечает»."
+        },
+        {
+          "text": "Parsing that huge file was blocking the main ___, so the whole screen froze.",
+          "answer": "Parsing that huge file was blocking the main thread, so the whole screen froze.",
+          "ru": "Разбор того огромного файла блокировал главный поток, и весь экран зависал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer says: “Users complain that the app freezes when they open the gallery. Where do you look first?”",
+          "ru": "Интервьюер говорит: «Пользователи жалуются, что приложение зависает, когда открываешь галерею. Куда посмотрите в первую очередь?»",
+          "model": "I'd check if something is blocking the main thread, like decoding images. If so, I'd move that work off it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which app on your phone freezes most often? Guess, like a developer, what's going wrong.",
+        "ru": "Какое приложение на твоём телефоне зависает чаще всего? Предположи как разработчик, что там идёт не так."
+      },
+      "examples": [
+        {
+          "en": "Suspend functions shouldn't block the main thread.",
+          "ru": "Suspend-функции не должны блокировать главный поток."
+        },
+        {
+          "en": "One slow query blocked the main thread for two seconds.",
+          "ru": "Один медленный запрос занял главный поток на две секунды."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.memory-leak",
+      "kind": "collocation",
+      "form": "memory leak",
+      "variants": ["memory leaks", "leak memory", "leaks memory", "leaking memory"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Objects that aren't needed stay in memory and can't be removed. You can have, cause, find or fix a memory leak.",
+        "ru": "Ненужные объекты остаются в памяти, и их нельзя удалить. Говорят have, cause, find, fix a memory leak."
+      },
+      "cues": [
+        {
+          "en": "A junior stores an Activity in a global object. Name the problem: Android can never free that closed screen.",
+          "ru": "Джуниор хранит Activity в глобальном объекте. Назови проблему: Android никогда не сможет освободить закрытый экран.",
+          "answer": "That's a classic memory leak. The Activity can never be garbage collected."
+        },
+        {
+          "en": "A program on your laptop takes more and more RAM every hour and never gives it back. Tell a friend what it probably is.",
+          "ru": "Программа на ноутбуке с каждым часом забирает всё больше оперативки и не отдаёт. Скажи другу, что это, скорее всего.",
+          "answer": "It's probably a memory leak. Just restart the program for now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Every time you open this screen, the app takes 20 MB more and never frees it. We have a ___.",
+          "answer": "Every time you open this screen, the app takes 20 MB more and never frees it. We have a memory leak.",
+          "ru": "При каждом открытии этого экрана приложение занимает ещё 20 МБ и не освобождает их. У нас утечка памяти."
+        },
+        {
+          "text": "We forgot to unregister a listener, and that caused a memory ___.",
+          "answer": "We forgot to unregister a listener, and that caused a memory leak.",
+          "ru": "Мы забыли отписать слушатель, и это вызвало утечку памяти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “After an hour of use, the app crashes with an out-of-memory error. How do you investigate?”",
+          "ru": "На собеседовании: «Через час работы приложение падает с ошибкой out of memory. Как будете разбираться?»",
+          "model": "I'd look for a memory leak first. The profiler shows which screens stay in memory after they're closed."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever hunted for a problem like this in an app? How did you find it? If not, how would you start?",
+        "ru": "Тебе приходилось искать такую проблему в приложении? Как ты её нашёл? Если нет, с чего бы начал?"
+      },
+      "examples": [
+        {
+          "en": "I fixed two memory leaks last week.",
+          "ru": "На прошлой неделе я исправил две утечки памяти."
+        },
+        {
+          "en": "I have a memory leak too: I forget names in five seconds.",
+          "ru": "У меня тоже утечка памяти: забываю имена через пять секунд."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.handle-errors",
+      "kind": "collocation",
+      "form": "handle errors",
+      "variants": [
+        "handle the error",
+        "handle … errors",
+        "handles errors",
+        "handled the error",
+        "handling errors",
+        "error handling"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks what your app does when the server is down. The repository catches the problem, and the user sees a Retry button.",
+          "ru": "Интервьюер спрашивает, что делает ваше приложение, когда сервер лежит. Репозиторий ловит проблему, а пользователь видит кнопку «Повторить».",
+          "answer": "We handle errors in the repository, and the user sees a Retry button."
+        },
+        {
+          "en": "In a review, the code only works when everything goes well. Ask the author what it does when a request fails.",
+          "ru": "На ревью ты видишь код, который работает, только если всё идёт хорошо. Спроси автора, что будет, если запрос не пройдёт.",
+          "answer": "How do we handle errors here? The request can fail."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We don't ___ here at all: if the request fails, the app just crashes.",
+          "answer": "We don't handle errors here at all: if the request fails, the app just crashes.",
+          "ru": "Мы здесь вообще не обрабатываем ошибки: если запрос не пройдёт, приложение просто упадёт."
+        },
+        {
+          "text": "With good error ___, the user always knows what went wrong and what to do next.",
+          "answer": "With good error handling, the user always knows what went wrong and what to do next.",
+          "ru": "Когда ошибки обрабатываются хорошо, пользователь всегда понимает, что случилось и что делать дальше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “The user taps Pay, and the connection drops. What should the app do?”",
+          "ru": "На собеседовании: «Пользователь нажимает «Оплатить», и связь пропадает. Что должно сделать приложение?»",
+          "model": "It should handle the error calmly: explain what happened, keep the order and check the payment before trying again."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a bad error message you've seen in an app. How would you do it better?",
+        "ru": "Вспомни неудачное сообщение об ошибке в каком-нибудь приложении. Как бы ты сделал лучше?"
+      },
+      "examples": [
+        {
+          "en": "We handle network errors in one place.",
+          "ru": "Сетевые ошибки мы обрабатываем в одном месте."
+        },
+        {
+          "en": "Good teams handle errors without blaming anyone.",
+          "ru": "Хорошие команды разбираются с ошибками, никого не обвиняя."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.cache-locally",
+      "kind": "collocation",
+      "form": "cache … locally",
+      "variants": ["caches … locally", "cached … locally", "caching … locally", "cached locally"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Cache sounds exactly like cash [kash]. It's both a verb (we cache data) and a noun (clear the cache).",
+        "ru": "Cache звучит точно как cash — [кэш], а не «кейч». Это и глагол (we cache data), и существительное (clear the cache)."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how the news screen opens without internet. You keep the latest articles on the phone.",
+          "ru": "Интервьюер спрашивает, как экран новостей открывается без интернета. Вы храните последние статьи на телефоне.",
+          "answer": "We cache the latest articles locally."
+        },
+        {
+          "en": "A colleague notices that the app downloads the same profile photos again and again. Suggest keeping them on the phone.",
+          "ru": "Коллега замечает, что приложение снова и снова скачивает одни и те же фото профиля. Предложи хранить их на телефоне.",
+          "answer": "Let's cache the photos locally, so we only download them once."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ the user's settings locally, so the app doesn't have to ask the server every time.",
+          "answer": "We cache the user's settings locally, so the app doesn't have to ask the server every time.",
+          "ru": "Мы кэшируем настройки пользователя на устройстве, чтобы приложение не запрашивало сервер каждый раз."
+        },
+        {
+          "text": "The map is cached ___, on your phone, so it works even in the mountains.",
+          "answer": "The map is cached locally, on your phone, so it works even in the mountains.",
+          "ru": "Карта сохранена на самом телефоне, поэтому работает даже в горах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “The product list takes three seconds to load every time. How would you make it feel faster?”",
+          "ru": "На собеседовании: «Список товаров каждый раз грузится три секунды. Как сделать, чтобы он ощущался быстрее?»",
+          "model": "I'd cache the list locally and show it right away. Then I'd update it when fresh data arrives."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which data in your favorite app would you keep on the phone, and which should always come from the server?",
+        "ru": "Какие данные в любимом приложении ты бы хранил на телефоне, а какие всегда брал бы с сервера?"
+      },
+      "examples": [
+        {
+          "en": "The app caches images locally to save traffic.",
+          "ru": "Приложение кэширует картинки на устройстве, чтобы экономить трафик."
+        },
+        {
+          "en": "Prices are never cached locally, because they change every hour.",
+          "ru": "Цены на устройстве не кэшируются, потому что меняются каждый час."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.work-offline",
+      "kind": "collocation",
+      "form": "work offline",
+      "variants": ["works offline", "worked offline", "working offline"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend flies a lot and needs a notes app. Recommend yours: it doesn't need the internet.",
+          "ru": "Друг много летает, и ему нужно приложение для заметок. Посоветуй своё: ему не нужен интернет.",
+          "answer": "Try this one. It works offline, so you can use it on the plane."
+        },
+        {
+          "en": "An interviewer asks what was special about your delivery app. Drivers used it in places with no signal.",
+          "ru": "Интервьюер спрашивает, что было особенного в вашем приложении для доставки. Водители пользовались им там, где нет связи.",
+          "answer": "It had to work offline, because drivers often had no signal."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Download the dictionary before the trip. Then it'll ___ even without a SIM card.",
+          "answer": "Download the dictionary before the trip. Then it'll work offline even without a SIM card.",
+          "ru": "Скачай словарь до поездки. Тогда он будет работать офлайн даже без сим-карты."
+        },
+        {
+          "text": "I love working ___ on trains. No messages, no news, just me and my text.",
+          "answer": "I love working offline on trains. No messages, no news, just me and my text.",
+          "ru": "Люблю работать в поезде без интернета. Ни сообщений, ни новостей — только я и мой текст."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “A user writes a comment on the subway, with no connection. What should happen?”",
+          "ru": "На собеседовании: «Пользователь пишет комментарий в метро, связи нет. Что должно произойти?»",
+          "model": "The app should work offline: save the comment on the phone and send it when the connection is back."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which apps on your phone are useful without the internet? When was the last time you needed one?",
+        "ru": "Какие приложения на твоём телефоне полезны без интернета? Когда тебе в последний раз такое понадобилось?"
+      },
+      "examples": [
+        {
+          "en": "Does this map work offline?",
+          "ru": "Эта карта работает без интернета?"
+        },
+        {
+          "en": "The first version only worked online. Now everything works offline.",
+          "ru": "Первая версия работала только с интернетом. Теперь всё работает офлайн."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.support-older-versions",
+      "kind": "collocation",
+      "form": "support older versions",
+      "variants": [
+        "support older … versions",
+        "supports older versions",
+        "supporting older versions",
+        "supported older versions"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "The lowest version your app runs on is your minimum SDK: Our minimum SDK is 26 = Android 8 and up.",
+        "ru": "Самая старая версия, на которой работает приложение, — minimum SDK: Our minimum SDK is 26 — это Android 8 и выше."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you still test on Android 9. Some of your users have phones from that time, and the app must run there.",
+          "ru": "Интервьюер спрашивает, почему вы всё ещё тестируете на Android 9. У части пользователей телефоны тех времён, и приложение должно там работать.",
+          "answer": "We still support older versions, because some of our users don't buy new phones."
+        },
+        {
+          "en": "A user with a ten-year-old phone can't install your app. Tell him politely that it only runs on newer Android.",
+          "ru": "Пользователь с телефоном десятилетней давности не может установить ваше приложение. Вежливо скажи, что оно работает только на более новых Android.",
+          "answer": "I'm sorry, but we don't support older versions of Android anymore."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We can't use this new API everywhere, because we have to ___ of Android too.",
+          "answer": "We can't use this new API everywhere, because we have to support older versions of Android too.",
+          "ru": "Мы не можем везде использовать этот новый API: нужно поддерживать и более старые версии Android."
+        },
+        {
+          "text": "The new game doesn't support ___ versions of Windows, so my old laptop can't run it.",
+          "answer": "The new game doesn't support older versions of Windows, so my old laptop can't run it.",
+          "ru": "Новая игра не поддерживает старые версии Windows, поэтому на моём старом ноутбуке не идёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you choose the lowest Android version for a new app?” Say what you'd look at.",
+          "ru": "На собеседовании: «Как вы выбираете минимальную версию Android для нового приложения?» Скажи, на что бы ты посмотрел.",
+          "model": "I'd look at our audience. If many people have old phones, we should support older versions, even if it's more work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How old is your phone or laptop? Is there anything that doesn't run on it anymore?",
+        "ru": "Сколько лет твоему телефону или ноутбуку? Есть что-нибудь, что на нём уже не работает?"
+      },
+      "examples": [
+        {
+          "en": "It's hard to support older versions forever.",
+          "ru": "Поддерживать старые версии вечно трудно."
+        },
+        {
+          "en": "We support older Android versions, starting from Android 8.",
+          "ru": "Мы поддерживаем и старые версии Android, начиная с восьмой."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.be-compatible-with",
+      "kind": "pattern",
+      "form": "be compatible with …",
+      "variants": [
+        "is compatible with …",
+        "are compatible with …",
+        "isn't compatible with …",
+        "aren't compatible with …",
+        "compatible with …"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "With, not to. The stress is on the second syllable: com-PAT-ible.",
+        "ru": "Предлог with, не to. Ударение на второй слог: com-PAT-ible."
+      },
+      "cues": [
+        {
+          "en": "You're buying headphones and aren't sure they'll work together with your Android phone. Ask the shop assistant.",
+          "ru": "Ты покупаешь наушники и не уверен, что они подойдут к твоему Android-телефону. Спроси продавца.",
+          "answer": "Are these headphones compatible with Android phones?"
+        },
+        {
+          "en": "You wanted to update a library, but it doesn't work together with your Kotlin version. Tell the team.",
+          "ru": "Ты хотел обновить библиотеку, но она не работает с вашей версией Kotlin. Скажи команде.",
+          "answer": "The new version isn't compatible with our Kotlin version, so we can't update yet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This charger is ___ most laptops, so take just one on the trip.",
+          "answer": "This charger is compatible with most laptops, so take just one on the trip.",
+          "ru": "Эта зарядка подходит к большинству ноутбуков, так что бери в поездку только её."
+        },
+        {
+          "text": "The plugin isn't compatible ___ the latest Gradle, so the project won't build.",
+          "answer": "The plugin isn't compatible with the latest Gradle, so the project won't build.",
+          "ru": "Плагин несовместим с последней версией Gradle, поэтому проект не собирается."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a meeting, the backend team wants a new response format. Old app versions that people still use would stop working. Object.",
+          "ru": "На встрече бэкенд предлагает новый формат ответа. Старые версии приложения, которыми люди ещё пользуются, перестанут работать. Возрази.",
+          "model": "The new format has to be compatible with old app versions. Many people don't update for months."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "This cable is compatible to my old laptop.",
+          "model": "This cable is compatible with my old laptop."
+        }
+      ],
+      "own": {
+        "en": "Have you ever bought something that didn't fit your other devices? What happened?",
+        "ru": "Ты когда-нибудь покупал вещь, которая не подошла к другим твоим устройствам? Что было дальше?"
+      },
+      "examples": [
+        {
+          "en": "Is the watch compatible with my phone?",
+          "ru": "Эти часы совместимы с моим телефоном?"
+        },
+        {
+          "en": "Night shifts aren't compatible with small kids.",
+          "ru": "Ночные смены и маленькие дети несовместимы."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.migrate-from-to",
+      "kind": "pattern",
+      "form": "migrate from … to …",
+      "variants": [
+        "migrated from … to …",
+        "migrating from … to …",
+        "migration from … to …",
+        "migrate … from … to …",
+        "migrated … from … to …",
+        "migrating … from … to …"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Migrate = move a project, data or people to a new technology or place, usually step by step. The noun is migration: a migration from Java to Kotlin.",
+        "ru": "Migrate — переводить проект, данные или людей на новую технологию, обычно постепенно. Существительное — migration: a migration from Java to Kotlin."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks about your biggest technical project. The whole UI was in XML, and now it's all Compose.",
+          "ru": "Интервьюер спрашивает о твоём самом большом техническом проекте. Весь интерфейс был на XML, а теперь он на Compose.",
+          "answer": "We migrated from XML layouts to Compose."
+        },
+        {
+          "en": "A cousin asks why you're busy with old family photos. They were on disks, and you're putting them all in the cloud.",
+          "ru": "Двоюродная сестра спрашивает, что ты делаешь со старыми семейными фото. Они лежали на дисках, а ты переносишь их все в облако.",
+          "answer": "I'm migrating our photos from old disks to the cloud."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It took us a year to ___ Java to Kotlin, one file at a time.",
+          "answer": "It took us a year to migrate from Java to Kotlin, one file at a time.",
+          "ru": "Переход с Java на Kotlin занял у нас год — файл за файлом."
+        },
+        {
+          "text": "These birds ___ from Canada to Mexico every fall.",
+          "answer": "These birds migrate from Canada to Mexico every fall.",
+          "ru": "Каждую осень эти птицы улетают из Канады в Мексику."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “Our app is full of RxJava, and we want coroutines. How would you plan it?” Suggest a gradual move.",
+          "ru": "Интервьюер спрашивает: «У нас всё приложение на RxJava, а мы хотим корутины. Как бы вы это спланировали?» Предложи переходить постепенно.",
+          "model": "I'd migrate from RxJava to coroutines step by step: new code first, then one module at a time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you changed one tool or service for another: a bank, a notes app, a framework. How did it go?",
+        "ru": "Вспомни, как ты менял один инструмент или сервис на другой: банк, приложение для заметок, фреймворк. Как всё прошло?"
+      },
+      "examples": [
+        {
+          "en": "The migration from Groovy to Kotlin scripts was painless.",
+          "ru": "Переход со скриптов на Groovy на Kotlin прошёл безболезненно."
+        },
+        {
+          "en": "We migrated the data from the old server to the new one overnight.",
+          "ru": "За ночь мы перенесли данные со старого сервера на новый."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.app-startup-time",
+      "kind": "collocation",
+      "form": "app startup time",
+      "variants": ["startup time"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "How long the app takes to open. A cold start is when the app starts from zero; a warm start is faster, because part of it is still in memory.",
+        "ru": "Сколько времени открывается приложение. Cold start — запуск с нуля; warm start быстрее, потому что часть приложения ещё в памяти."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what you improved recently. The app needed four seconds to open, and now it needs less than two.",
+          "ru": "Интервьюер спрашивает, что ты недавно улучшил. Приложение открывалось четыре секунды, а теперь — меньше двух.",
+          "answer": "I worked on the app startup time. It went from four seconds to under two."
+        },
+        {
+          "en": "Reviews say your app takes forever to open. At planning, name the number that the team should improve first.",
+          "ru": "В отзывах пишут, что ваше приложение открывается целую вечность. На планировании назови показатель, который нужно улучшить первым.",
+          "answer": "Let's improve our startup time first. Nobody wants to wait four seconds."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We stopped loading two heavy libraries at launch, and the app ___ dropped by 30%.",
+          "answer": "We stopped loading two heavy libraries at launch, and the app startup time dropped by 30%.",
+          "ru": "Мы перестали загружать при запуске две тяжёлые библиотеки, и время старта сократилось на 30%."
+        },
+        {
+          "text": "Measure the startup ___ on a cheap phone, not on a brand-new one.",
+          "answer": "Measure the startup time on a cheap phone, not on a brand-new one.",
+          "ru": "Измеряй время запуска на дешёвом телефоне, а не на новейшем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Our app shows a white screen for three seconds before the first page. How would you fix it?”",
+          "ru": "На собеседовании: «Наше приложение три секунды показывает белый экран перед первой страницей. Как бы вы это исправили?»",
+          "model": "I'd measure the app startup time and see what runs before the first screen. Many things can load later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which app or program opens too slowly for you? How long do you usually wait?",
+        "ru": "Какое приложение или программа открывается для тебя слишком долго? Сколько ты обычно ждёшь?"
+      },
+      "examples": [
+        {
+          "en": "Startup time matters more than animations.",
+          "ru": "Время запуска важнее анимаций."
+        },
+        {
+          "en": "We check the app startup time before every release.",
+          "ru": "Мы проверяем время запуска приложения перед каждым релизом."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.smooth-scrolling",
+      "kind": "collocation",
+      "form": "smooth scrolling",
+      "variants": ["scroll smoothly", "scrolls smoothly", "scrolled smoothly"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Smooth is an adjective (smooth scrolling), smoothly is an adverb (the list scrolls smoothly). The opposite is laggy or jerky.",
+        "ru": "Smooth — прилагательное (smooth scrolling), smoothly — наречие (the list scrolls smoothly). Противоположное — laggy, jerky."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what matters most to you in long lists. The list should move under your finger without jumping or freezing.",
+          "ru": "Интервьюер спрашивает, что для тебя важнее всего в длинных списках. Список должен двигаться под пальцем без рывков и зависаний.",
+          "answer": "Smooth scrolling. The list shouldn't jump or freeze."
+        },
+        {
+          "en": "A user complained that the photo feed jumps when he moves through it. You've fixed that. Give him the good news.",
+          "ru": "Пользователь жаловался, что лента фото дёргается, когда он её листает. Ты это исправил. Сообщи хорошую новость.",
+          "answer": "It's fixed! The feed scrolls smoothly now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Heavy work in list items kills ___, and the feed starts to jump.",
+          "answer": "Heavy work in list items kills smooth scrolling, and the feed starts to jump.",
+          "ru": "Тяжёлая работа в элементах списка убивает плавную прокрутку, и лента начинает дёргаться."
+        },
+        {
+          "text": "Even a list of ten thousand songs scrolls ___ on my old phone, with no jumps at all.",
+          "answer": "Even a list of ten thousand songs scrolls smoothly on my old phone, with no jumps at all.",
+          "ru": "Даже список из десяти тысяч песен на моём старом телефоне листается плавно, без единого рывка."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer says: “The feed in our app is slow and jumpy. What would you check?” Name two or three things.",
+          "ru": "Интервьюер говорит: «Лента в нашем приложении медленная и дёргается. Что бы вы проверили?» Назови две-три вещи.",
+          "model": "For smooth scrolling, I'd check the image sizes, extra recompositions and any heavy work in the list items."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare two apps with long lists on your phone. In which one is it nicer to move through the list, and why?",
+        "ru": "Сравни два приложения с длинными списками на твоём телефоне. В каком листать приятнее и почему?"
+      },
+      "examples": [
+        {
+          "en": "Users notice smooth scrolling right away.",
+          "ru": "Плавную прокрутку пользователи замечают сразу."
+        },
+        {
+          "en": "The map scrolls smoothly even with hundreds of pins.",
+          "ru": "Карта прокручивается плавно даже с сотнями меток."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.drain-the-battery",
+      "kind": "collocation",
+      "form": "drain the battery",
+      "variants": [
+        "drains the battery",
+        "draining the battery",
+        "drained the battery",
+        "drain … battery",
+        "drains … battery",
+        "draining … battery"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Since you installed a new navigation app, your phone is dead by noon. Complain to a friend about the app.",
+          "ru": "С тех пор как ты поставил новый навигатор, телефон садится к полудню. Пожалуйся другу на это приложение.",
+          "answer": "This navigation app drains my battery. My phone is dead by noon."
+        },
+        {
+          "en": "An interviewer asks why your app doesn't check the location every second. The phone would run out of power fast.",
+          "ru": "Интервьюер спрашивает, почему ваше приложение не проверяет геопозицию каждую секунду. Телефон бы быстро разрядился.",
+          "answer": "Because it would drain the battery. Once a minute is enough for us."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Long video calls ___ really fast, so bring a charger.",
+          "answer": "Long video calls drain the battery really fast, so bring a charger.",
+          "ru": "Долгие видеозвонки очень быстро сажают батарею, так что возьми зарядку."
+        },
+        {
+          "text": "Turn off Bluetooth if you don't need it. It's draining your ___.",
+          "answer": "Turn off Bluetooth if you don't need it. It's draining your battery.",
+          "ru": "Выключи Bluetooth, если он не нужен. Он сажает тебе батарею."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Reviews say that our fitness app kills phones in half a day. What could be the reason?”",
+          "ru": "На собеседовании: «В отзывах пишут, что наш фитнес-трекер убивает телефон за полдня. В чём может быть причина?»",
+          "model": "Maybe the app uses GPS all the time. That drains the battery, so I'd check how often we ask for the location."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How long does your phone last after a full charge? Which app uses the most power?",
+        "ru": "На сколько тебе хватает полного заряда телефона? Какое приложение съедает больше всего?"
+      },
+      "examples": [
+        {
+          "en": "Cold weather drains the battery too.",
+          "ru": "Холод тоже сажает батарею."
+        },
+        {
+          "en": "Background work shouldn't drain the user's battery.",
+          "ru": "Фоновая работа не должна сажать батарею пользователя."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.ask-for-permission",
+      "kind": "collocation",
+      "form": "ask for permission",
+      "variants": [
+        "asks for permission",
+        "asked for permission",
+        "asking for permission",
+        "ask … for permission",
+        "asked … for permission"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In general, permission has no article: ask for permission. An Android permission is countable: the camera permission, two permissions.",
+        "ru": "В общем смысле permission — без артикля: ask for permission. Разрешения в Android можно считать: the camera permission, two permissions."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks when your app requests access to the camera. Only at the moment when the user opens the scanner.",
+          "ru": "Интервьюер спрашивает, когда приложение запрашивает доступ к камере. Только в тот момент, когда пользователь открывает сканер.",
+          "answer": "We ask for permission only when the user opens the scanner."
+        },
+        {
+          "en": "Your teenage son took your car without saying a word to you. Tell him what he must do next time.",
+          "ru": "Сын-подросток взял твою машину, не сказав ни слова. Скажи ему, что он должен сделать в следующий раз.",
+          "answer": "Next time, ask for permission first."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't trust a flashlight app that ___ to read my contacts.",
+          "answer": "I don't trust a flashlight app that asks for permission to read my contacts.",
+          "ru": "Не доверяю фонарику, который просит разрешения читать мои контакты."
+        },
+        {
+          "text": "You have to ask the museum ___ to film inside.",
+          "answer": "You have to ask the museum for permission to film inside.",
+          "ru": "Чтобы снимать внутри, нужно попросить разрешения у музея."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer says: “Many users refuse location access on the first launch. What would you change?”",
+          "ru": "Интервьюер говорит: «Многие пользователи отказывают в доступе к геопозиции при первом запуске. Что бы вы изменили?»",
+          "model": "I'd ask for permission later, when the user opens the map, and explain why we need it."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "The app asks the permission to use the camera.",
+          "model": "The app asks for permission to use the camera."
+        }
+      ],
+      "own": {
+        "en": "Which requests from apps do you usually refuse, and which do you accept? Why?",
+        "ru": "В каких запросах приложений ты обычно отказываешь, а какие принимаешь? Почему?"
+      },
+      "examples": [
+        {
+          "en": "Never ask for all the permissions at once.",
+          "ru": "Никогда не запрашивай все разрешения сразу."
+        },
+        {
+          "en": "She didn't ask for permission. She just painted the wall blue.",
+          "ru": "Она не спрашивала разрешения. Просто взяла и покрасила стену в синий."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.reproduce-a-bug",
+      "kind": "collocation",
+      "form": "reproduce a bug",
+      "variants": [
+        "reproduce the bug",
+        "reproduce this bug",
+        "reproduced the bug",
+        "reproduce it",
+        "reproduced it"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Reproduce = make the bug happen again. Say steps to reproduce for the list of actions that leads to it.",
+        "ru": "Reproduce — добиться, чтобы баг повторился. Список действий, которые к нему ведут, — steps to reproduce."
+      },
+      "cues": [
+        {
+          "en": "QA found a crash. You've tried the same steps for an hour, but on your phone everything works. Tell them.",
+          "ru": "QA нашли падение. Ты час повторяешь те же шаги, но на твоём телефоне всё работает. Скажи им.",
+          "answer": "I can't reproduce the bug. Everything works on my phone."
+        },
+        {
+          "en": "An interviewer asks what you do first when a user reports a problem. You try to see it on your own device.",
+          "ru": "Интервьюер спрашивает, что ты делаешь первым делом, когда пользователь сообщает о проблеме. Ты пытаешься увидеть её на своём устройстве.",
+          "answer": "First, I try to reproduce the bug on my own device."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for the steps! Now I can ___ every time: open the menu, tap Back twice, crash.",
+          "answer": "Thanks for the steps! Now I can reproduce the bug every time: open the menu, tap Back twice, crash.",
+          "ru": "Спасибо за шаги! Теперь баг воспроизводится каждый раз: открыть меню, дважды нажать «Назад» — падение."
+        },
+        {
+          "text": "It only happens on one tablet, so we can't ___ the bug in the office.",
+          "answer": "It only happens on one tablet, so we can't reproduce the bug in the office.",
+          "ru": "Это происходит только на одном планшете, поэтому в офисе мы не можем воспроизвести баг."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A tester writes only: “The profile doesn't work.” Ask for the information you need to see the problem yourself.",
+          "ru": "Тестировщик пишет только: «Профиль не работает». Попроси информацию, которая нужна, чтобы увидеть проблему самому.",
+          "model": "Could you send me the steps and your phone model? I need to reproduce the bug first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a strange problem that you couldn't make happen again. What was it?",
+        "ru": "Вспомни странную проблему, которую никак не удавалось повторить. Что это было?"
+      },
+      "examples": [
+        {
+          "en": "If you can reproduce a bug, you can fix it.",
+          "ru": "Если баг удаётся воспроизвести, его можно исправить."
+        },
+        {
+          "en": "I finally reproduced the bug on a slow connection.",
+          "ru": "Я наконец воспроизвёл баг на медленном интернете."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.the-crash-rate",
+      "kind": "collocation",
+      "form": "the crash rate",
+      "variants": ["crash rate"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "The share of sessions or users with a crash. It can be high or low; it goes up or drops. The opposite number: 99.8% crash-free sessions.",
+        "ru": "Доля сессий или пользователей с падениями. Она бывает high или low, растёт (goes up) или падает (drops). Обратный показатель: 99.8% crash-free sessions."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks which number shows that a release is healthy. You check how often the app suddenly closes.",
+          "ru": "Интервьюер спрашивает, какой показатель говорит, что релиз здоровый. Ты смотришь, как часто приложение внезапно закрывается.",
+          "answer": "We watch the crash rate. If it goes up, we stop the release."
+        },
+        {
+          "en": "After your fix, the app closes by itself three times less often. Share the news with the team and name the metric.",
+          "ru": "После твоего исправления приложение само закрывается втрое реже. Поделись новостью с командой и назови метрику.",
+          "answer": "Great news: the crash rate is three times lower now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After the update, ___ jumped from 0.1% to 2% of sessions, so we stopped the release.",
+          "answer": "After the update, the crash rate jumped from 0.1% to 2% of sessions, so we stopped the release.",
+          "ru": "После обновления доля падений подскочила с 0,1% до 2% сессий, и мы остановили релиз."
+        },
+        {
+          "text": "The app is very stable: the crash ___ is only 0.05%.",
+          "answer": "The app is very stable: the crash rate is only 0.05%.",
+          "ru": "Приложение очень стабильное: доля падений всего 0,05%."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a result you're proud of.” Talk about making an unstable app stable, with numbers.",
+          "ru": "На собеседовании: «Расскажите о результате, которым гордитесь». Расскажи с цифрами, как нестабильное приложение стало стабильным.",
+          "model": "When I joined, the crash rate was almost three percent. In half a year, we got it down to 0.2."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How stable are the apps you use every day? Which one closes by itself most often?",
+        "ru": "Насколько стабильны приложения, которыми ты пользуешься каждый день? Какое чаще всего закрывается само?"
+      },
+      "examples": [
+        {
+          "en": "The crash rate is higher on old tablets.",
+          "ru": "На старых планшетах доля падений выше."
+        },
+        {
+          "en": "We check the crash rate every morning over coffee.",
+          "ru": "Каждое утро за кофе мы смотрим долю падений."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.write-unit-tests",
+      "kind": "collocation",
+      "form": "write unit tests",
+      "variants": [
+        "write a unit test",
+        "writes unit tests",
+        "wrote unit tests",
+        "wrote a unit test",
+        "writing unit tests",
+        "written unit tests"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Write tests for something: write unit tests for the ViewModel. To start them, say run the tests.",
+        "ru": "Write tests for something: write unit tests for the ViewModel. Запустить тесты — run the tests."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how you check your business logic. For every class, you add small automatic checks of its functions.",
+          "ru": "Интервьюер спрашивает, как ты проверяешь бизнес-логику. Для каждого класса ты добавляешь маленькие автоматические проверки функций.",
+          "answer": "I write unit tests for every class with business logic."
+        },
+        {
+          "en": "You fixed a bug in the date function. Suggest adding a small automatic check so that it never comes back.",
+          "ru": "Ты исправил баг в функции с датами. Предложи добавить маленькую автоматическую проверку, чтобы он не вернулся.",
+          "answer": "Let's write a unit test for this function, so the bug never comes back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before I change old code, I ___ for it. Then I run them after every step.",
+          "answer": "Before I change old code, I write unit tests for it. Then I run them after every step.",
+          "ru": "Прежде чем менять старый код, я пишу для него модульные тесты. Потом запускаю их после каждого шага."
+        },
+        {
+          "text": "We write ___ tests for single classes and UI tests for whole screens.",
+          "answer": "We write unit tests for single classes and UI tests for whole screens.",
+          "ru": "Для отдельных классов мы пишем модульные тесты, а для целых экранов — UI-тесты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “There's no time before the release. What would you never skip?” Talk about checking the most important logic.",
+          "ru": "На собеседовании: «Перед релизом нет времени. Что вы никогда не пропустите?» Скажи о проверке самой важной логики.",
+          "model": "Even with no time, I'd write unit tests for the payment logic. A bug there costs real money."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you test your code? What do you check automatically, and what do you check by hand?",
+        "ru": "Как ты тестируешь свой код? Что проверяешь автоматически, а что — руками?"
+      },
+      "examples": [
+        {
+          "en": "I like writing unit tests before the code.",
+          "ru": "Мне нравится писать модульные тесты до кода."
+        },
+        {
+          "en": "Nobody wrote unit tests for this module, and it shows.",
+          "ru": "Для этого модуля никто не писал тестов, и это заметно."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.break-the-build",
+      "kind": "collocation",
+      "form": "break the build",
+      "variants": ["breaks the build", "broke the build", "broken the build", "breaking the build"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Break the build = make a change after which the project doesn't compile or the checks fail. You can also say: The build is broken.",
+        "ru": "Break the build — внести изменение, после которого проект не собирается или не проходит проверки. Ещё говорят: The build is broken."
+      },
+      "cues": [
+        {
+          "en": "After your merge, the project doesn't compile, and the whole team is waiting. Admit it in the team chat.",
+          "ru": "После твоего мержа проект не компилируется, и вся команда ждёт. Признайся в командном чате.",
+          "answer": "Sorry, I broke the build. The fix is coming in five minutes."
+        },
+        {
+          "en": "A new teammate asks why every pull request is checked by a robot. Without it, one mistake could stop everyone from compiling.",
+          "ru": "Новый коллега спрашивает, зачем каждый пулреквест проверяет робот. Без него одна ошибка могла бы помешать всем собирать проект.",
+          "answer": "It's there so that nobody breaks the build for the whole team."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Whoever ___ brings donuts for everyone. So far, I've bought three boxes.",
+          "answer": "Whoever breaks the build brings donuts for everyone. So far, I've bought three boxes.",
+          "ru": "Кто ломает сборку, тот приносит всем пончики. Я пока купил три коробки."
+        },
+        {
+          "text": "Someone renamed a file and broke the ___. Nothing compiles now.",
+          "answer": "Someone renamed a file and broke the build. Nothing compiles now.",
+          "ru": "Кто-то переименовал файл и сломал сборку. Теперь ничего не компилируется."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's Friday, 6 p.m. A teammate wants to merge a big change without running the checks. Talk him out of it.",
+          "ru": "Пятница, шесть вечера. Коллега хочет влить большое изменение, не запуская проверки. Отговори его.",
+          "model": "Please run the checks first. If you break the build now, someone will spend the evening fixing it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's the funniest or worst thing you've ever broken at work? How did the team react?",
+        "ru": "Что самое смешное или самое страшное ты ломал на работе? Как отреагировала команда?"
+      },
+      "examples": [
+        {
+          "en": "One missing import broke the build.",
+          "ru": "Один пропущенный импорт сломал сборку."
+        },
+        {
+          "en": "I've broken the build twice this week. Not my best week.",
+          "ru": "На этой неделе я дважды ломал сборку. Не лучшая моя неделя."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.roll-back",
+      "kind": "phrasal",
+      "form": "roll … back",
+      "variants": ["roll back", "rolled back", "rolling back", "rolled … back", "rolling … back"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Return to the previous version. A pronoun goes inside: roll it back. You can roll back a release or roll back to the old version. The noun is one word: a rollback.",
+        "ru": "Вернуться к предыдущей версии. Местоимение — внутри: roll it back. Говорят roll back a release и roll back to the old version. Существительное — одним словом: a rollback."
+      },
+      "cues": [
+        {
+          "en": "Ten minutes after a server update, payments stopped working. Suggest returning to the previous version.",
+          "ru": "Через десять минут после обновления сервера перестали работать платежи. Предложи вернуться к предыдущей версии.",
+          "answer": "Let's roll it back now and look for the problem after that."
+        },
+        {
+          "en": "An interviewer asks what you did when a new backend version caused errors. In an hour, the old version was working again.",
+          "ru": "Интервьюер спрашивает, что вы сделали, когда новая версия бэкенда вызвала ошибки. Через час снова работала старая версия.",
+          "answer": "We rolled the release back within an hour."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The update broke the login page, so we had to ___ to the old version.",
+          "answer": "The update broke the login page, so we had to roll back to the old version.",
+          "ru": "Обновление сломало страницу входа, и пришлось откатиться на старую версию."
+        },
+        {
+          "text": "Customers hated the new menu, so the café ___ it back after a week.",
+          "answer": "Customers hated the new menu, so the café rolled it back after a week.",
+          "ru": "Новое меню гостям не понравилось, и через неделю кафе вернуло старое."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Your new API version returns errors to 5% of users. What do you do first?”",
+          "ru": "На собеседовании: «Новая версия вашего API возвращает ошибки пяти процентам пользователей. Что сделаете первым делом?»",
+          "model": "First, I'd roll back to the previous version. Then we'd have time to find the cause calmly."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember an update that made an app worse. Would you like the old version back? Why?",
+        "ru": "Вспомни обновление, после которого приложение стало хуже. Хотел бы ты вернуть старую версию? Почему?"
+      },
+      "examples": [
+        {
+          "en": "If something goes wrong, we can roll the changes back.",
+          "ru": "Если что-то пойдёт не так, мы сможем откатить изменения."
+        },
+        {
+          "en": "The city rolled back the new parking rules.",
+          "ru": "Город отменил новые правила парковки."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.behind-a-feature-flag",
+      "kind": "collocation",
+      "form": "behind a feature flag",
+      "variants": ["behind a flag", "behind feature flags", "behind the feature flag"],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "The code is already in the app, but a remote switch decides who can see it. Usually: be, put or keep something behind a feature flag.",
+        "ru": "Код уже в приложении, но удалённый переключатель решает, кто его видит. Обычно: be, put, keep something behind a feature flag."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how you ship unfinished screens safely. The code is there, but a switch on the server keeps it off.",
+          "ru": "Интервьюер спрашивает, как вы безопасно выпускаете незаконченные экраны. Код уже там, но переключатель на сервере держит его выключенным.",
+          "answer": "We put them behind a feature flag and turn them on when they're ready."
+        },
+        {
+          "en": "A manager worries that the new checkout may have bugs. Calm her down: you can switch it off remotely at any moment.",
+          "ru": "Менеджер боится, что в новом оформлении заказа будут баги. Успокой её: его можно в любой момент выключить удалённо.",
+          "answer": "Don't worry, it's behind a feature flag. We can turn it off at any time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new chat is already in the app, but it's ___, so only testers can see it.",
+          "answer": "The new chat is already in the app, but it's behind a feature flag, so only testers can see it.",
+          "ru": "Новый чат уже есть в приложении, но он закрыт фича-флагом, так что видят его только тестировщики."
+        },
+        {
+          "text": "Let's keep the dark theme behind a feature ___ and turn it on for 5% of users first.",
+          "answer": "Let's keep the dark theme behind a feature flag and turn it on for 5% of users first.",
+          "ru": "Давайте закроем тёмную тему фича-флагом и сначала включим её для пяти процентов пользователей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “The marketing team wants to launch a feature at noon on Friday, but app review can take days. What do you suggest?”",
+          "ru": "На собеседовании: «Маркетинг хочет запустить функцию в пятницу в полдень, а проверка в магазине приложений может занять дни. Что предложите?»",
+          "model": "I'd release the code early behind a feature flag. Then on Friday at noon, we just turn it on."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you could switch one feature off in an app you use, for yourself or for everyone. Which one? Explain it in developer terms.",
+        "ru": "Представь, что можешь выключить одну функцию в приложении — для себя или для всех. Какую? Объясни на языке разработчиков."
+      },
+      "examples": [
+        {
+          "en": "Big changes always go behind a feature flag.",
+          "ru": "Большие изменения всегда идут под фича-флагом."
+        },
+        {
+          "en": "Is the new search behind a flag, or can everyone see it?",
+          "ru": "Новый поиск под флагом или его видят все?"
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.under-heavy-load",
+      "kind": "collocation",
+      "form": "under heavy load",
+      "variants": ["under a heavy load", "under high load", "under load"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Load here is the amount of work a system gets: many users, many requests. A test for this is a load test.",
+        "ru": "Load здесь — нагрузка на систему: много пользователей, много запросов. Проверка на это — load test, нагрузочный тест."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks when exactly your server got slow. Only at the times when thousands of people used it at once.",
+          "ru": "Интервьюер спрашивает, когда именно ваш сервер начинал тормозить. Только в те моменты, когда им пользовались тысячи людей сразу.",
+          "answer": "It was fine most of the time. It only slowed down under heavy load."
+        },
+        {
+          "en": "On the first day of a big sale, a store's website crashed: a million people came at once. Explain to a friend why it happened.",
+          "ru": "В первый день распродажи сайт магазина упал: зашёл сразу миллион человек. Объясни подруге, почему так вышло.",
+          "answer": "Sites often crash under heavy load, and a million people came at once."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The site is fast at night, but it gets slow ___, when everyone is shopping.",
+          "answer": "The site is fast at night, but it gets slow under heavy load, when everyone is shopping.",
+          "ru": "Ночью сайт быстрый, но под большой нагрузкой, когда все покупают, начинает тормозить."
+        },
+        {
+          "text": "Test your backend under heavy ___ before the holidays, when traffic grows ten times.",
+          "answer": "Test your backend under heavy load before the holidays, when traffic grows ten times.",
+          "ru": "Проверь бэкенд под большой нагрузкой до праздников, когда трафик вырастает в десять раз."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “The server returns errors when too many people use it. What can the mobile app do to help?”",
+          "ru": "На собеседовании: «Сервер возвращает ошибки, когда им пользуется слишком много людей. Чем может помочь мобильное приложение?»",
+          "model": "Under heavy load, the app shouldn't retry right away. I'd wait a little longer before each new attempt."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which site or service crashed or got slow when too many people used it? What were you trying to do?",
+        "ru": "Какой сайт или сервис падал или тормозил, когда им пользовалось слишком много людей? Что ты тогда пытался сделать?"
+      },
+      "examples": [
+        {
+          "en": "The system stayed fast even under heavy load.",
+          "ru": "Система оставалась быстрой даже под большой нагрузкой."
+        },
+        {
+          "en": "This old elevator isn't great under heavy load.",
+          "ru": "Этот старый лифт неважно справляется с большой нагрузкой."
+        }
+      ]
+    },
+    {
+      "id": "android-topics-in-conversation.rewrite-in",
+      "kind": "pattern",
+      "form": "rewrite … in …",
+      "variants": ["rewrote … in …", "rewriting … in …", "rewritten … in …", "rewritten in …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In + language or framework: rewrite it in Kotlin, not on Kotlin. The same goes for written in Java. Rewrite – rewrote – rewritten.",
+        "ru": "In + язык или фреймворк: rewrite it in Kotlin, а не on Kotlin, хотя по-русски «на Kotlin». Так же: written in Java. Rewrite – rewrote – rewritten."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what happened to the old Java module. Now all of its code is Kotlin.",
+          "ru": "Интервьюер спрашивает, что стало со старым модулем на Java. Теперь весь его код на Kotlin.",
+          "answer": "We rewrote it in Kotlin."
+        },
+        {
+          "en": "Your friend's cover letter is full of long formal words. Advise her to make a new version with simple English.",
+          "ru": "Сопроводительное письмо подруги полно длинных официальных слов. Посоветуй сделать новую версию простым английским.",
+          "answer": "I'd rewrite it in simple English."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The settings screen was in XML, and last month I ___ it in Compose.",
+          "answer": "The settings screen was in XML, and last month I rewrote it in Compose.",
+          "ru": "Экран настроек был на XML, а в прошлом месяце я переписал его на Compose."
+        },
+        {
+          "text": "We don't want to rewrite the whole app ___ Flutter. Our users are happy with the native one.",
+          "answer": "We don't want to rewrite the whole app in Flutter. Our users are happy with the native one.",
+          "ru": "Мы не хотим переписывать всё приложение на Flutter. Нативное пользователей устраивает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “The app is 80% Java. Would you move everything to Kotlin at once?” Give your opinion.",
+          "ru": "Интервьюер спрашивает: «Приложение на 80% состоит из Java. Вы бы сразу перевели всё на Kotlin?» Скажи своё мнение.",
+          "model": "Not at once. I'd write new code in Kotlin and rewrite old classes in Kotlin only when we need to change them."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We rewrote the module on Kotlin.",
+          "model": "We rewrote the module in Kotlin."
+        }
+      ],
+      "own": {
+        "en": "Which old text, script or program of yours would you like to write again, and how?",
+        "ru": "Какой свой старый текст, скрипт или программу ты хотел бы написать заново и как?"
+      },
+      "examples": [
+        {
+          "en": "Half of the project has been rewritten in Kotlin.",
+          "ru": "Половину проекта уже переписали на Kotlin."
+        },
+        {
+          "en": "He rewrote the song in English, and it became a hit.",
+          "ru": "Он переписал песню на английском, и она стала хитом."
+        }
+      ]
+    }
+  ]
+}

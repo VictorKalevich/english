@@ -1,0 +1,1358 @@
+{
+  "id": "hr-motivation-and-job-change",
+  "stage": 2,
+  "order": 330,
+  "title": {
+    "en": "HR round: motivation",
+    "ru": "HR-часть: мотивация"
+  },
+  "benefit": {
+    "en": "Explain calmly why you're changing jobs, what you're looking for and what drives you — with no complaints about your old company and no empty words.",
+    "ru": "Спокойно объяснять, почему ты меняешь работу, что ищешь и что тобой движет, — без жалоб на прежнюю компанию и без пустых слов."
+  },
+  "items": [
+    {
+      "id": "hr-motivation-and-job-change.im-looking-for-a-role-where",
+      "kind": "pattern",
+      "form": "I'm looking for a role where …",
+      "variants": ["I'm looking for a job where …", "looking for a role where …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A role is a position with its tasks. After where, use a full sentence. Don't forget for: I'm looking for, not I search a job.",
+        "ru": "Role — должность с её задачами. После where — целое предложение: a role where I can grow. Не забывай for: I'm looking for a job, а не I search a job."
+      },
+      "cues": [
+        {
+          "en": "A recruiter calls: “What do you want from your next position?” You'd like to work closely with designers.",
+          "ru": "Звонит рекрутер: «Чего вы ждёте от следующей должности?» Тебе хочется тесно работать с дизайнерами.",
+          "answer": "I'm looking for a role where I can work closely with designers."
+        },
+        {
+          "en": "A neighbor hears that you're leaving the office. You want your next job to be outdoors. Tell her.",
+          "ru": "Соседка узнала, что ты уходишь из офиса. Ты хочешь, чтобы следующая работа была на свежем воздухе. Скажи ей об этом.",
+          "answer": "I'm looking for a job where I can be outdoors all day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I can use both my languages, Spanish and English.",
+          "answer": "I'm looking for a role where I can use both my languages, Spanish and English.",
+          "ru": "Я ищу работу, где мне пригодятся оба моих языка: испанский и английский."
+        },
+        {
+          "text": "She's a great nurse, and now she's looking for a role ___ she can teach others.",
+          "answer": "She's a great nurse, and now she's looking for a role where she can teach others.",
+          "ru": "Она отличная медсестра и теперь ищет место, где сможет учить других."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An old colleague writes to you: “We have an open position. What would you like to do next?” You want to make product decisions, not only take tasks.",
+          "ru": "Тебе пишет бывший коллега: «У нас открылась вакансия. Чем ты хочешь заниматься дальше?» Ты хочешь принимать решения о продукте, а не только брать задачи.",
+          "model": "I'm looking for a role where I can make product decisions, not just take tasks. Is yours like that?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I search a role where I can work with maps.",
+          "model": "I'm looking for a role where I can work with maps."
+        }
+      ],
+      "own": {
+        "en": "Describe your next job in one sentence: what should you be able to do there?",
+        "ru": "Опиши свою следующую работу одним предложением: чем ты сможешь там заниматься?"
+      },
+      "examples": [
+        {
+          "en": "I'm looking for a role where every day is different.",
+          "ru": "Я ищу работу, где каждый день не похож на другой."
+        },
+        {
+          "en": "I'm looking for a role where quality matters more than speed.",
+          "ru": "Я ищу место, где качество важнее скорости."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.im-ready-for-a-new-challenge",
+      "kind": "formula",
+      "form": "I'm ready for a new challenge",
+      "variants": ["ready for a new challenge", "ready for a bigger challenge"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A positive reason to leave: you don't complain, you want something harder. Add what you're going to do next, or it sounds empty.",
+        "ru": "Позитивная причина ухода: ты не жалуешься, а хочешь задачу посложнее. Добавь, чего именно хочешь, иначе звучит пусто."
+      },
+      "cues": [
+        {
+          "en": "“Why are you leaving after six years?” Nothing is wrong. You know everything there, and you want something harder. Give a short positive reason.",
+          "ru": "«Почему вы уходите через шесть лет?» Всё хорошо. Просто ты там всё знаешь и хочешь чего-то посложнее. Назови короткую позитивную причину.",
+          "answer": "I've learned a lot there, and now I'm ready for a new challenge."
+        },
+        {
+          "en": "You've run five short races, and now you're signing up for a marathon. A friend asks why. You need something more difficult.",
+          "ru": "Ты пробежал пять коротких забегов и теперь записываешься на марафон. Друг спрашивает зачем. Тебе нужно что-то потруднее.",
+          "answer": "Short races are easy now. I'm ready for a new challenge."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After twenty years as a teacher, she opened a café. She was just ___ a new challenge.",
+          "answer": "After twenty years as a teacher, she opened a café. She was just ready for a new challenge.",
+          "ru": "Проработав двадцать лет учительницей, она открыла кафе. Просто она была готова к чему-то новому."
+        },
+        {
+          "text": "I've done all the puzzles in this book. I'm ready for a new ___.",
+          "answer": "I've done all the puzzles in this book. I'm ready for a new challenge.",
+          "ru": "Я решил все головоломки в этой книге. Мне нужен новый вызов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager is surprised that you want to change teams. You like the people, but the work has become too easy. Explain it without criticism.",
+          "ru": "Начальник удивлён, что ты хочешь сменить команду. Люди тебе нравятся, но работа стала слишком лёгкой. Объясни это без критики.",
+          "model": "I really like this team, but the work has become easy for me. I'm ready for a new challenge."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is your work easy or difficult for you now? What more difficult work would you like to try?",
+        "ru": "Легко тебе сейчас на работе или трудно? За что посложнее ты хотел бы взяться?"
+      },
+      "examples": [
+        {
+          "en": "He's bored in the kitchen and ready for a new challenge.",
+          "ru": "На кухне ему скучно, он готов к новым вызовам."
+        },
+        {
+          "en": "I've shipped three apps for banks, and I'm ready for a new challenge.",
+          "ru": "Я выпустил три банковских приложения и готов взяться за что-то новое."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.i-want-to-grow-as",
+      "kind": "pattern",
+      "form": "I want to grow as …",
+      "variants": ["I'd like to grow as …", "grow as …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Name the profession with a or an: grow as a developer, as an engineer. You can also say grow as a person.",
+        "ru": "«Развиваться как…». Профессия — с артиклем a или an: grow as a developer, as an engineer. Можно и grow as a person — «расти как личность»."
+      },
+      "cues": [
+        {
+          "en": "“Why do you go to so many courses and conferences?” You'd like to become a stronger engineer. Name this reason.",
+          "ru": "«Зачем вы ходите на столько курсов и конференций?» Ты хочешь стать более сильным инженером. Назови эту причину.",
+          "answer": "I want to grow as an engineer."
+        },
+        {
+          "en": "You're taking acting classes, but you don't plan to be an actor. You want to develop yourself, not your career. Explain to a friend.",
+          "ru": "Ты ходишь на актёрские курсы, хотя актёром быть не собираешься. Тебе важно развивать себя, а не карьеру. Объясни другу.",
+          "answer": "I want to grow as a person, not just as a professional."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She left the clinic because she wanted to ___ a surgeon, and there she only filled out forms.",
+          "answer": "She left the clinic because she wanted to grow as a surgeon, and there she only filled out forms.",
+          "ru": "Она ушла из клиники, потому что хотела развиваться как хирург, а там только заполняла бумаги."
+        },
+        {
+          "text": "I love coding, but I also want to grow ___ a leader.",
+          "answer": "I love coding, but I also want to grow as a leader.",
+          "ru": "Я люблю писать код, но хочу расти и как руководитель."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At your yearly review, your manager asks which skills you'd like to develop. You'd like to speak in public and teach others. Suggest a workshop.",
+          "ru": "На ежегодной оценке начальник спрашивает, какие навыки ты хотел бы развивать. Тебе хочется выступать и учить других. Предложи провести воркшоп.",
+          "model": "I want to grow as a speaker and a mentor. Could I run the next workshop?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I want to grow as developer.",
+          "model": "I want to grow as a developer."
+        }
+      ],
+      "own": {
+        "en": "In what role do you want to become better this year: at work, at home, in a hobby? How?",
+        "ru": "В какой роли ты хочешь стать лучше в этом году: на работе, дома, в хобби? Каким образом?"
+      },
+      "examples": [
+        {
+          "en": "You can't grow as a musician if you never play for people.",
+          "ru": "Нельзя расти как музыкант, если никогда не играешь для людей."
+        },
+        {
+          "en": "I'd like to grow as an Android developer and learn more about architecture.",
+          "ru": "Я хочу развиваться как Android-разработчик и лучше разобраться в архитектуре."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.ive-been-there-for",
+      "kind": "pattern",
+      "form": "I've been there for …",
+      "variants": ["he's been there for …", "she's been there for …", "I've been here for …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Use it if you still work there. If you've already left, use the past simple: I was there for four years.",
+        "ru": "Говори так, если ты всё ещё там работаешь. Если уже ушёл — past simple: I was there for four years. Не I work there four years."
+      },
+      "cues": [
+        {
+          "en": "You work at a small game studio. A recruiter asks how long. It's four years now, and you like the people.",
+          "ru": "Ты работаешь в небольшой студии игр. Рекрутер спрашивает, как давно. Уже четыре года, и люди тебе нравятся.",
+          "answer": "I've been there for four years, and I like the people."
+        },
+        {
+          "en": "A friend asks about your boxing club. You joined it three years ago, and you still go. How long is that?",
+          "ru": "Друг спрашивает про твой боксёрский клуб. Ты пришёл туда три года назад и до сих пор ходишь. Сколько это уже длится?",
+          "answer": "I've been there for three years, and I still love it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My dad still works at the same post office. He's ___ thirty years.",
+          "answer": "My dad still works at the same post office. He's been there for thirty years.",
+          "ru": "Папа до сих пор работает на той же почте. Он там уже тридцать лет."
+        },
+        {
+          "text": "Mia started in May. She's ___ there for only a month, but she already knows everybody.",
+          "answer": "Mia started in May. She's been there for only a month, but she already knows everybody.",
+          "ru": "Миа вышла в мае. Она там всего месяц, но уже всех знает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“You have a job now. Why are you talking to us?” You joined your bank six years ago and learned a lot, but now the product isn't changing.",
+          "ru": "«У вас сейчас есть работа. Почему вы говорите с нами?» Ты пришёл в банк шесть лет назад и многому научился, но теперь продукт не меняется.",
+          "model": "I've been there for six years, and I've learned a lot. But the product isn't changing anymore, and I'd like to build something new."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I work there since five years.",
+          "model": "I've been there for five years."
+        }
+      ],
+      "own": {
+        "en": "Name a place you still go to: a job, a club, a favorite café. How long has it been, and why do you stay?",
+        "ru": "Назови место, куда ты до сих пор ходишь: работу, клуб, любимое кафе. Сколько это длится и почему ты не уходишь?"
+      },
+      "examples": [
+        {
+          "en": "I've been there for two years, and I've never seen the director.",
+          "ru": "Я там уже два года и ни разу не видел директора."
+        },
+        {
+          "en": "I've been there for a while, so I know the old code well.",
+          "ru": "Я там уже давно, поэтому хорошо знаю старый код."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.room-for-growth",
+      "kind": "collocation",
+      "form": "room for growth",
+      "variants": ["room to grow"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Room here means “space, a chance,” so there's no a and no plural: There's no room for growth. Same idea: room for improvement.",
+        "ru": "Room здесь — «место, возможность», поэтому без a и без множественного числа: There's no room for growth. Так же строится room for improvement — «есть что улучшить»."
+      },
+      "cues": [
+        {
+          "en": "“Why do you want to leave such a nice company?” The team is tiny, and nobody ever gets promoted. Name the problem.",
+          "ru": "«Почему вы хотите уйти из такой хорошей компании?» Команда крошечная, и никого никогда не повышают. Назови проблему.",
+          "answer": "It's a nice company, but there's no room for growth."
+        },
+        {
+          "en": "Your niece chose a small bank over a famous one. In the small one, she can become a manager in two years. Explain her choice.",
+          "ru": "Племянница выбрала маленький банк, а не известный. В маленьком она уже через два года может стать менеджером. Объясни её выбор.",
+          "answer": "She chose the small one because there's more room for growth."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The salary is average, but there's a lot of ___: half the managers here started as interns.",
+          "answer": "The salary is average, but there's a lot of room for growth: half the managers here started as interns.",
+          "ru": "Зарплата средняя, зато есть куда расти: половина менеджеров начинала здесь стажёрами."
+        },
+        {
+          "text": "In a team of two people, there isn't much ___ for growth.",
+          "answer": "In a team of two people, there isn't much room for growth.",
+          "ru": "В команде из двух человек расти особо некуда."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's your turn to ask questions at the interview. You'd like to know if developers there can move up and become leads or architects.",
+          "ru": "На собеседовании твоя очередь задавать вопросы. Ты хочешь узнать, могут ли там разработчики стать тимлидами или архитекторами.",
+          "model": "Is there room for growth here? For example, do developers become leads or architects?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Can people move up where you work now? What would your next position be?",
+        "ru": "Можно ли расти там, где ты сейчас работаешь? Какой могла бы быть твоя следующая должность?"
+      },
+      "examples": [
+        {
+          "en": "I love this shop, but there's no room for growth here.",
+          "ru": "Я люблю этот магазин, но расти здесь некуда."
+        },
+        {
+          "en": "Startups are risky, but they give you a lot of room to grow.",
+          "ru": "Стартап — это риск, но расти там есть куда."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.what-attracted-me-to-is",
+      "kind": "pattern",
+      "form": "What attracted me to … is …",
+      "variants": ["What attracted me to … was …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Attract goes with to: attracted me to this role. You can finish with is or was; then use a noun or that + a sentence.",
+        "ru": "После attracted me — предлог to: attracted me to this role. Дальше можно is или was, а затем существительное или that + предложение."
+      },
+      "cues": [
+        {
+          "en": "“Why do you want to work here?” You liked one thing most: their apps help sick people. Name it in a formal way.",
+          "ru": "«Почему вы хотите работать у нас?» Больше всего тебе понравилось одно: их приложения помогают больным людям. Скажи это официальным тоном.",
+          "answer": "What attracted me to your company is that your apps help sick people."
+        },
+        {
+          "en": "You saw twenty apartments and chose an old one. A friend asks what you liked about it. The huge kitchen.",
+          "ru": "Ты посмотрел двадцать квартир и выбрал старую. Друг спрашивает, чем она тебе понравилась. Огромной кухней.",
+          "answer": "What attracted me to this apartment was the huge kitchen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ this job was the team. Everyone laughed during the interview.",
+          "answer": "What attracted me to this job was the team. Everyone laughed during the interview.",
+          "ru": "В этой работе меня привлекла команда. На собеседовании все смеялись."
+        },
+        {
+          "text": "What ___ me to climbing was the silence up there.",
+          "answer": "What attracted me to climbing was the silence up there.",
+          "ru": "В скалолазание меня привела тишина там, наверху."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“You ignored my other messages. Why did you answer this one?” the recruiter asks. This job ad was honest about the old code. Answer.",
+          "ru": "«На другие мои сообщения вы не отвечали. Почему ответили на это?» — спрашивает рекрутер. В этой вакансии честно написали про старый код. Ответь.",
+          "model": "What attracted me to this role was the honest ad. You wrote openly about the old code, and I like that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Why did you choose your profession, your hobby or your city? Name the one thing you liked most.",
+        "ru": "Почему ты выбрал свою профессию, хобби или город? Назови то, что понравилось больше всего."
+      },
+      "examples": [
+        {
+          "en": "What attracted me to teaching was the long summer, honestly.",
+          "ru": "В преподавании меня, честно говоря, привлекло длинное лето."
+        },
+        {
+          "en": "What attracted me to Android was how many people use it.",
+          "ru": "В Android меня привлекло то, сколько людей им пользуется."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.ive-done-some-reading-about",
+      "kind": "pattern",
+      "form": "I've done some reading about …",
+      "variants": ["did some reading about …", "did some reading on …", "done some reading on …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "You read several things to prepare or to understand a topic. It's modest: you're not an expert yet. You can use about or on.",
+        "ru": "«Почитал кое-что по теме»: прочёл несколько источников, чтобы подготовиться. Звучит скромно: ты ещё не эксперт. Можно и about, и on."
+      },
+      "cues": [
+        {
+          "en": "“What do you know about us?” Last night, you looked through several articles about their products. Start your answer with this.",
+          "ru": "«Что вы о нас знаете?» Вчера вечером ты просмотрел несколько статей об их продуктах. Начни ответ с этого.",
+          "answer": "I've done some reading about your products, and I love the one for schools."
+        },
+        {
+          "en": "Your son wants a parrot. You spent an evening with articles about them, and it turns out they can live for fifty years. Tell him.",
+          "ru": "Сын хочет попугая. Ты провёл вечер за статьями о них, и оказалось, что они живут до пятидесяти лет. Расскажи ему.",
+          "answer": "I've done some reading about parrots, and they can live for fifty years!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before the trip, I ___ local customs, so I knew when to take off my shoes.",
+          "answer": "Before the trip, I did some reading about local customs, so I knew when to take off my shoes.",
+          "ru": "Перед поездкой я почитал о местных обычаях и знал, когда нужно разуваться."
+        },
+        {
+          "text": "I'm no doctor, but I've done some ___ on sleep, and coffee after lunch is a bad idea.",
+          "answer": "I'm no doctor, but I've done some reading on sleep, and coffee after lunch is a bad idea.",
+          "ru": "Я не врач, но кое-что читал о сне: кофе после обеда — плохая идея."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The team uses Kotlin Multiplatform, and you've never worked with it. But you looked through the docs and built a small app. What do you say?",
+          "ru": "Команда использует Kotlin Multiplatform, а ты с ним никогда не работал. Но ты просмотрел документацию и сделал маленькое приложение. Что скажешь?",
+          "model": "I haven't used it at work, but I've done some reading about Kotlin Multiplatform, and I built a small app with it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What topic have you been curious about lately? What did you find out from articles or books?",
+        "ru": "Какая тема тебя заинтересовала в последнее время? Что ты узнал из статей или книг?"
+      },
+      "examples": [
+        {
+          "en": "I've done some reading about your founder. What a story!",
+          "ru": "Я почитал об основателе вашей компании. Вот это история!"
+        },
+        {
+          "en": "She did some reading on taxes before she opened her shop.",
+          "ru": "Прежде чем открыть магазин, она почитала про налоги."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.its-a-good-fit",
+      "kind": "formula",
+      "form": "It's a good fit",
+      "variants": ["a good fit", "a great fit", "a perfect fit"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A person and a job suit each other. Works both ways: The job is a good fit for me; I'm a good fit for the team. After fit, use for.",
+        "ru": "Человек и работа подходят друг другу. Работает в обе стороны: The job is a good fit for me; I'm a good fit for the team. После fit — for."
+      },
+      "cues": [
+        {
+          "en": "“Why should we choose you?” They need someone who knows payments and likes teaching. That's exactly you. Say that you suit them.",
+          "ru": "«Почему нам стоит выбрать вас?» Им нужен человек, который знает платежи и любит учить. Это прямо про тебя. Скажи, что ты им подходишь.",
+          "answer": "I know payments, and I love teaching people, so I think I'm a good fit."
+        },
+        {
+          "en": "A calm friend who loves animals was offered a job at a dog shelter. Tell her that this job suits her perfectly.",
+          "ru": "Спокойной подруге, которая любит животных, предложили работу в приюте для собак. Скажи ей, что эта работа ей идеально подходит.",
+          "answer": "Take it! It's a great fit for you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He's a lovely man, but he hates talking on the phone, so sales isn't a good ___ for him.",
+          "answer": "He's a lovely man, but he hates talking on the phone, so sales isn't a good fit for him.",
+          "ru": "Он чудесный человек, но терпеть не может говорить по телефону, так что продажи ему не подходят."
+        },
+        {
+          "text": "You need a guitar player, and I need a band. I think it's ___.",
+          "answer": "You need a guitar player, and I need a band. I think it's a good fit.",
+          "ru": "Вам нужен гитарист, а мне — группа. По-моему, мы друг другу подходим."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After the second interview, the recruiter asks if you're still interested. You like the product, and the team works the way you like to. Answer.",
+          "ru": "После второго собеседования рекрутер спрашивает, интересно ли тебе ещё. Тебе нравится продукт, а команда работает так, как ты любишь. Ответь.",
+          "model": "Yes, very much. I like the product, and your team works the way I like to work. I think it's a good fit."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which job, team or hobby suits you perfectly? Which one doesn't? Why?",
+        "ru": "Какая работа, команда или хобби идеально тебе подходит? А какая — нет? Почему?"
+      },
+      "examples": [
+        {
+          "en": "We liked her, but she wasn't a good fit for a night shift.",
+          "ru": "Она нам понравилась, но для ночных смен не подходила."
+        },
+        {
+          "en": "This library is a good fit for small apps.",
+          "ru": "Эта библиотека хорошо подходит для небольших приложений."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.it-matches-my-experience",
+      "kind": "collocation",
+      "form": "It matches my experience",
+      "variants": ["matches my experience", "match my experience", "matches her experience"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Match takes an object with no preposition: it matches my experience, not matches with. Experience here has no plural.",
+        "ru": "После match предлог не нужен: it matches my experience, а не matches with. Experience в значении «опыт» — без множественного числа."
+      },
+      "cues": [
+        {
+          "en": "A recruiter shows you a job: maps, offline mode, a big team. You've done all of this before. Tell her that the job is close to your background.",
+          "ru": "Рекрутер показывает тебе вакансию: карты, офлайн-режим, большая команда. Ты всё это уже делал. Скажи ей, что вакансия тебе по профилю.",
+          "answer": "It matches my experience really well. I've worked with maps and offline mode for years."
+        },
+        {
+          "en": "A travel agency wants you as a guide. The guide has to drive a bus, and you never have. Explain politely why this isn't for you.",
+          "ru": "Турагентство зовёт тебя гидом. Гид должен водить автобус, а ты ни разу этого не делал. Вежливо объясни, почему это не для тебя.",
+          "answer": "I'm afraid it doesn't match my experience. I've never driven a bus."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I read the job ad twice. ___ perfectly: five years of Kotlin and two apps for banks.",
+          "answer": "I read the job ad twice. It matches my experience perfectly: five years of Kotlin and two apps for banks.",
+          "ru": "Я дважды прочитал вакансию. Она идеально подходит под мой опыт: пять лет Kotlin и два банковских приложения."
+        },
+        {
+          "text": "She was a nurse for ten years, so the job in health insurance ___ her experience.",
+          "answer": "She was a nurse for ten years, so the job in health insurance matches her experience.",
+          "ru": "Она десять лет была медсестрой, так что работа в медицинском страховании ей по профилю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Why did you apply for this position?” Their ad is all about video, and you once built a video player for an online school.",
+          "ru": "«Почему вы откликнулись на эту вакансию?» Она вся про видео, а ты когда-то делал видеоплеер для онлайн-школы.",
+          "model": "It matches my experience. I built a video player for an online school, so I know most of the problems you describe."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "This position matches with my experience.",
+          "model": "This position matches my experience."
+        }
+      ],
+      "own": {
+        "en": "Imagine the perfect job ad for you. Which of its requirements have you already met in real life?",
+        "ru": "Представь идеальную для тебя вакансию. Какие из её требований ты уже выполнял в жизни?"
+      },
+      "examples": [
+        {
+          "en": "The title sounds strange, but the work matches my experience.",
+          "ru": "Должность звучит странно, но сама работа мне по профилю."
+        },
+        {
+          "en": "I only apply for jobs that match my experience.",
+          "ru": "Я откликаюсь только на вакансии, которые подходят под мой опыт."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.the-next-step-in-my-career",
+      "kind": "collocation",
+      "form": "the next step in my career",
+      "variants": ["the next step in her career", "the next step in his career"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "“You're a senior developer. Why do you want to be a team lead now?” For you, it's the natural move forward. Say so.",
+          "ru": "«Вы сеньор. Почему теперь хотите стать тимлидом?» Для тебя это естественное движение вперёд. Скажи так.",
+          "answer": "I think it's the next step in my career. I already help three younger developers."
+        },
+        {
+          "en": "Your sister is a dentist, and she's opening her own clinic. Your aunt doesn't understand why. Explain that it's a natural professional move for her.",
+          "ru": "Твоя сестра — стоматолог и открывает собственную клинику. Тётя не понимает зачем. Объясни, что для её профессионального пути это естественно.",
+          "answer": "She's worked for other people long enough. It's the next step in her career."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've been an assistant for five years. Running my own kitchen is the next ___ in my career.",
+          "answer": "I've been an assistant for five years. Running my own kitchen is the next step in my career.",
+          "ru": "Я пять лет был помощником. Руководить собственной кухней — следующий шаг в моей карьере."
+        },
+        {
+          "text": "I don't want just any job. I want it to be ___ in my career.",
+          "answer": "I don't want just any job. I want it to be the next step in my career.",
+          "ru": "Мне не нужна работа лишь бы какая. Я хочу, чтобы она стала следующим шагом в карьере."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend doesn't understand why you're changing jobs for almost the same money. In the new place, you'll design the whole app. Explain.",
+          "ru": "Друг не понимает, зачем ты меняешь работу почти за те же деньги. На новом месте ты будешь проектировать всё приложение. Объясни.",
+          "model": "The money is almost the same, but it's the next step in my career. I'll design the whole app, not just write parts of it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Where would you like to move from your current position? What do you need for that?",
+        "ru": "Куда ты хотел бы двинуться с нынешней должности? Что для этого нужно?"
+      },
+      "examples": [
+        {
+          "en": "I'm not in a hurry. I'm still thinking about the next step in my career.",
+          "ru": "Я не тороплюсь. Я ещё думаю, каким будет следующий шаг в карьере."
+        },
+        {
+          "en": "A bigger project would be the next step in my career.",
+          "ru": "Проект побольше стал бы для меня следующим шагом в карьере."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.learn-from",
+      "kind": "pattern",
+      "form": "learn from …",
+      "variants": ["learn a lot from …", "learned a lot from …", "learning from …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "From shows your teacher: a person, a book or a mistake. If you learn a lot, put a lot before from: I learned a lot from her.",
+        "ru": "From показывает, кто или что тебя учит: человек, книга, ошибка. A lot ставь перед from: I learned a lot from her."
+      },
+      "cues": [
+        {
+          "en": "“What kind of colleagues do you want?” You want strong people who know more than you, so that you can get better. Say it.",
+          "ru": "«Каких коллег вы хотите?» Сильных, которые знают больше тебя, чтобы и самому расти. Скажи об этом.",
+          "answer": "I want to work with strong people I can learn from."
+        },
+        {
+          "en": "Your son didn't check the brakes and fell off his bike. He's upset about his mistake. Tell him that it can make him smarter.",
+          "ru": "Сын не проверил тормоза и упал с велосипеда. Он расстроен из-за своей ошибки. Скажи ему, что она может сделать его умнее.",
+          "answer": "Everyone makes mistakes. The important thing is to learn from them."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My first boss was strict, but I ___ her: how to plan, how to say no, how to write short emails.",
+          "answer": "My first boss was strict, but I learned a lot from her: how to plan, how to say no, how to write short emails.",
+          "ru": "Моя первая начальница была строгой, но я многому у неё научился: планировать, отказывать, писать короткие письма."
+        },
+        {
+          "text": "Watch your grandfather when he cooks. You can learn a lot ___ him.",
+          "answer": "Watch your grandfather when he cooks. You can learn a lot from him.",
+          "ru": "Смотри, как готовит дедушка. У него можно многому научиться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“You're a senior. Are code reviews still useful for you?” Yes, very: even juniors sometimes show you something new. Give an example.",
+          "ru": "«Вы сеньор. Вам код-ревью ещё полезны?» Да, очень: даже джуниоры иногда показывают что-то новое. Приведи пример.",
+          "model": "Sure, I learn from juniors too. Last week, an intern showed me a much simpler way to write a test."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who has been your best teacher, at work or in life? What did this person show you?",
+        "ru": "Кто был твоим лучшим учителем, на работе или в жизни? Что этот человек тебе показал?"
+      },
+      "examples": [
+        {
+          "en": "I learn from every interview, even the bad ones.",
+          "ru": "Я чему-то учусь на каждом собеседовании, даже на неудачном."
+        },
+        {
+          "en": "Kids learn from what you do, not from what you say.",
+          "ru": "Дети учатся на том, что ты делаешь, а не на том, что говоришь."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.i-left-on-good-terms",
+      "kind": "collocation",
+      "form": "I left on good terms",
+      "variants": ["leave on good terms", "on good terms"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Be on good terms with someone = have a friendly relationship. Always plural: terms.",
+        "ru": "Be on good terms with… — быть в хороших отношениях. Terms всегда во множественном числе. I left on good terms — «ушёл по-хорошему, без конфликта»."
+      },
+      "cues": [
+        {
+          "en": "“Can we call your last employer?” Of course: there was no conflict when you quit, and you still talk to your old boss.",
+          "ru": "«Можно позвонить вашему прошлому работодателю?» Конечно: ты ушёл без конфликта и до сих пор общаешься с бывшим начальником.",
+          "answer": "Of course. I left on good terms, and my old boss and I still talk."
+        },
+        {
+          "en": "Your cousin got divorced last year. Your aunt is worried, but there are no fights: they even celebrate birthdays together. Calm her down.",
+          "ru": "Двоюродная сестра в прошлом году развелась. Тётя переживает, но никаких ссор нет: они даже отмечают вместе дни рождения. Успокой её.",
+          "answer": "Don't worry, they're on good terms. They even celebrate birthdays together."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I found a new person for my position and trained him, so I left on good ___.",
+          "answer": "I found a new person for my position and trained him, so I left on good terms.",
+          "ru": "Я нашёл себе замену и обучил этого человека, так что расстались мы по-хорошему."
+        },
+        {
+          "text": "The drummer quit the band, but they're still ___: he comes to all their concerts.",
+          "answer": "The drummer quit the band, but they're still on good terms: he comes to all their concerts.",
+          "ru": "Барабанщик ушёл из группы, но они в хороших отношениях: он приходит на все концерты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend is quitting today and wants to send his boss an angry letter. The city is small, and he may need a reference. Stop him.",
+          "ru": "Друг сегодня увольняется и хочет отправить начальнику злое письмо. Город маленький, и ему может понадобиться рекомендация. Останови его.",
+          "model": "Don't send it! It's a small city, and you may need a reference. It's always better to leave on good terms."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you still talk to people from your old jobs or your old school? How are things between you?",
+        "ru": "Общаешься ли ты с людьми с прошлых работ или из школы? Какие у вас отношения?"
+      },
+      "examples": [
+        {
+          "en": "We're on good terms with all our neighbors except one.",
+          "ru": "Мы в хороших отношениях со всеми соседями, кроме одного."
+        },
+        {
+          "en": "I left on good terms, and a year later they invited me back.",
+          "ru": "Я ушёл по-хорошему, и через год меня позвали обратно."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.my-contract-is-ending",
+      "kind": "formula",
+      "form": "My contract is ending",
+      "variants": ["his contract is ending", "her contract is ending"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A neutral reason to look for work: nobody fired you, the agreement just finishes. Add in + time: in May, in two weeks.",
+        "ru": "Нейтральная причина искать работу: тебя не увольняют, просто заканчивается договор. Добавь срок с in: in May, in two weeks."
+      },
+      "cues": [
+        {
+          "en": "“Why are you looking for a job right now?” Your agreement with the current client is only until March. Give this neutral reason.",
+          "ru": "«Почему вы сейчас ищете работу?» Договор с нынешним заказчиком действует только до марта. Назови эту нейтральную причину.",
+          "answer": "My contract is ending in March, and the project will be finished by then."
+        },
+        {
+          "en": "A friend asks why your favorite soccer player is leaving the club. He signed for three years, and they finish in June.",
+          "ru": "Друг спрашивает, почему твой любимый футболист уходит из клуба. Он подписал соглашение на три года, и в июне они истекают.",
+          "answer": "His contract is ending in June, and he wants to play abroad."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ in two weeks, so I'm free to start with you in May.",
+          "answer": "My contract is ending in two weeks, so I'm free to start with you in May.",
+          "ru": "Мой контракт заканчивается через две недели, так что в мае я могу выйти к вам."
+        },
+        {
+          "text": "The museum hired her for one season. Her contract is ___ in October.",
+          "answer": "The museum hired her for one season. Her contract is ending in October.",
+          "ru": "Музей нанял её на один сезон. В октябре её контракт заканчивается."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You meet an old colleague in a café. “How's the big project?” It's almost done, and next month you'll be free. Ask if his company needs people.",
+          "ru": "Ты встречаешь в кафе бывшего коллегу. «Как большой проект?» Он почти закончен, и в следующем месяце ты освободишься. Спроси, не нужны ли люди в его компании.",
+          "model": "It's almost done, and my contract is ending next month. Is your company hiring, by the way?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine that your current project finishes next month. Tell a recruiter about it calmly.",
+        "ru": "Представь, что твой нынешний проект завершается в следующем месяце. Спокойно расскажи об этом рекрутеру."
+      },
+      "examples": [
+        {
+          "en": "My contract is ending, but they've asked me to stay.",
+          "ru": "Мой контракт заканчивается, но меня попросили остаться."
+        },
+        {
+          "en": "My contract is ending on Friday, so let's have lunch before that.",
+          "ru": "В пятницу у меня заканчивается контракт, так что давай до этого пообедаем."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.take-a-career-break",
+      "kind": "collocation",
+      "form": "take a career break",
+      "variants": ["took a career break", "taking a career break"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A planned pause of several months or years. At an interview, name the reason calmly and add what you learned during that time.",
+        "ru": "Осознанная пауза в карьере на несколько месяцев или лет. На собеседовании спокойно назови причину и добавь, чему ты за это время научился."
+      },
+      "cues": [
+        {
+          "en": "“You didn't work for almost a year. Why?” You stopped on purpose when your daughter was born. Explain it calmly.",
+          "ru": "«Вы почти год не работали. Почему?» Ты сделал паузу намеренно, когда родилась дочь. Спокойно объясни.",
+          "answer": "I took a career break when my daughter was born."
+        },
+        {
+          "en": "A friend has worked for fifteen years without a pause. He dreams of a year without any job. Support this idea.",
+          "ru": "Друг пятнадцать лет работает без передышки. Он мечтает о годе вообще без работы. Поддержи эту идею.",
+          "answer": "Why don't you take a career break? You've earned it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After ten years in finance, she ___ and spent a year on a farm. Then she went back to the bank.",
+          "answer": "After ten years in finance, she took a career break and spent a year on a farm. Then she went back to the bank.",
+          "ru": "После десяти лет в финансах она сделала перерыв в карьере и год прожила на ферме. А потом вернулась в банк."
+        },
+        {
+          "text": "I'm going to take a career ___ next year and finally write my book.",
+          "answer": "I'm going to take a career break next year and finally write my book.",
+          "ru": "В следующем году я собираюсь сделать паузу в карьере и наконец написать книгу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“You've been away for nine months. Do you still remember Android?” You took care of your father, but you also built two small apps. Answer.",
+          "ru": "«Вас не было девять месяцев. Вы ещё помните Android?» Ты ухаживал за отцом, но заодно сделал два маленьких приложения. Ответь.",
+          "model": "I took a career break to take care of my father. But I didn't stop learning: I built two small apps with Compose."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a whole year without work. What would you do, and how would you explain it to a recruiter later?",
+        "ru": "Представь целый год без работы. Чем бы ты занялся и как потом объяснил бы это рекрутеру?"
+      },
+      "examples": [
+        {
+          "en": "Taking a career break was the best decision of my life.",
+          "ru": "Пауза в карьере — лучшее решение в моей жизни."
+        },
+        {
+          "en": "He took a career break to sail around the world.",
+          "ru": "Он сделал перерыв в карьере, чтобы обойти под парусом вокруг света."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.step-out-of-my-comfort-zone",
+      "kind": "idiom",
+      "form": "step out of my comfort zone",
+      "variants": [
+        "step out of your comfort zone",
+        "stepped out of my comfort zone",
+        "out of my comfort zone"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Do something new that scares you a little. You can also say get out of my comfort zone. Change my to fit the person: your, her, their.",
+        "ru": "Сделать что-то новое и немного страшное: «выйти из зоны комфорта». Можно и get out of. Не забывай менять my: your, her, their."
+      },
+      "cues": [
+        {
+          "en": "“You're afraid of the stage. Why did you give a talk?” You wanted to do something scary and unfamiliar on purpose. Explain.",
+          "ru": "«Вы боитесь сцены. Зачем же вы выступали с докладом?» Ты специально хотел сделать что-то страшное и непривычное. Объясни.",
+          "answer": "I wanted to step out of my comfort zone."
+        },
+        {
+          "en": "Your roommate eats the same food, sees the same people and says he's bored. Tell him to try something unfamiliar and a little scary: salsa.",
+          "ru": "Сосед по квартире ест одно и то же, видит одних и тех же людей и жалуется на скуку. Посоветуй ему что-то непривычное и чуть-чуть страшное: сальсу.",
+          "answer": "You need to step out of your comfort zone. Let's try salsa!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Living with a family in Japan really pushed me out of my ___ zone.",
+          "answer": "Living with a family in Japan really pushed me out of my comfort zone.",
+          "ru": "Жизнь в японской семье по-настоящему вытолкнула меня из зоны комфорта."
+        },
+        {
+          "text": "If you want to meet new people, you have to ___ your comfort zone and say hello first.",
+          "answer": "If you want to meet new people, you have to step out of your comfort zone and say hello first.",
+          "ru": "Если хочешь новых знакомств, придётся выйти из зоны комфорта и поздороваться первым."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Tell me about a decision that scared you.” You moved from a quiet back office to a job where you talk to clients every day.",
+          "ru": "«Расскажите о решении, которое вас пугало». Ты перешёл из тихого бэк-офиса на работу, где каждый день общаешься с клиентами.",
+          "model": "I moved from a quiet back office to a job with clients. I had to step out of my comfort zone every day, and now I enjoy it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you do last year that was scary and new for you? How did it feel?",
+        "ru": "Что страшное и новое для себя ты сделал за последний год? Что ты чувствовал?"
+      },
+      "examples": [
+        {
+          "en": "I stepped out of my comfort zone and sang at a party.",
+          "ru": "Я вышел из зоны комфорта и спел на вечеринке."
+        },
+        {
+          "en": "Interviews in English still take me out of my comfort zone.",
+          "ru": "Собеседования на английском для меня до сих пор выход из зоны комфорта."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.what-motivates-me-is",
+      "kind": "pattern",
+      "form": "What motivates me is …",
+      "variants": ["What really motivates me is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After is, use a noun or a verb with -ing: What motivates me is solving hard problems. A concrete detail sounds better than a big word.",
+        "ru": "После is — существительное или глагол с -ing: What motivates me is solving hard problems. Конкретная деталь убедительнее громких слов."
+      },
+      "cues": [
+        {
+          "en": "“Apart from money, what gives you energy at work?” You love it when you see strangers use your app on the bus.",
+          "ru": "«Что, кроме денег, даёт вам энергию в работе?» Ты обожаешь видеть, как незнакомые люди пользуются твоим приложением в автобусе.",
+          "answer": "What motivates me is seeing strangers use my app on the bus."
+        },
+        {
+          "en": "A friend can't believe that you run in winter. How do you make yourself do it? You think of the hot coffee afterward.",
+          "ru": "Друг не верит, что ты бегаешь зимой. Как ты себя заставляешь? Думаешь о горячем кофе после пробежки.",
+          "answer": "What motivates me is the hot coffee afterward."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Money is nice, but ___ solving a puzzle that nobody else could solve.",
+          "answer": "Money is nice, but what motivates me is solving a puzzle that nobody else could solve.",
+          "ru": "Деньги — это приятно, но по-настоящему меня заводит задача, которую никто не смог решить."
+        },
+        {
+          "text": "I'm a teacher. What ___ me is the moment when a child reads the first word.",
+          "answer": "I'm a teacher. What motivates me is the moment when a child reads the first word.",
+          "ru": "Я учительница. Меня вдохновляет момент, когда ребёнок читает своё первое слово."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your new manager asks: “How can I keep you excited about this job?” You get energy from talking to real customers. Tell him and ask for something.",
+          "ru": "Новый начальник спрашивает: «Как мне сделать, чтобы вам и дальше было интересно?» Тебя заряжает общение с живыми клиентами. Скажи об этом и попроси о чём-нибудь.",
+          "model": "What motivates me is hearing from real customers. Could I join a support call once a month?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Why do you get up and work every day? Give one concrete reason, not only money.",
+        "ru": "Ради чего ты каждый день встаёшь и работаешь? Назови одну конкретную причину, и не только деньги."
+      },
+      "examples": [
+        {
+          "en": "What motivates me is a good team.",
+          "ru": "Меня мотивирует хорошая команда."
+        },
+        {
+          "en": "What really motivates me is finishing things.",
+          "ru": "Больше всего меня мотивирует доводить дело до конца."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.i-work-best-when",
+      "kind": "pattern",
+      "form": "I work best when …",
+      "variants": ["works best when …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Tells people which conditions give your best results. It's more polite than a demand: I need silence! After when, use the present.",
+        "ru": "Рассказывает, в каких условиях у тебя лучше всего получается. Мягче, чем требование I need silence! После when — настоящее время."
+      },
+      "cues": [
+        {
+          "en": "“What conditions are ideal for you?” A clear goal and some freedom: that's how you get your best results.",
+          "ru": "«Какие условия для вас идеальны?» Ясная цель и немного свободы: так у тебя получается лучше всего.",
+          "answer": "I work best when I have a clear goal and some freedom."
+        },
+        {
+          "en": "Your wife doesn't understand why you write reports in a noisy café. At home, it's too quiet, and you fall asleep. Explain.",
+          "ru": "Жена не понимает, почему ты пишешь отчёты в шумном кафе. Дома слишком тихо, и ты засыпаешь. Объясни.",
+          "answer": "I work best when there's some noise around me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please don't call me before ten. I ___ nobody talks to me in the morning.",
+          "answer": "Please don't call me before ten. I work best when nobody talks to me in the morning.",
+          "ru": "Пожалуйста, не звони мне до десяти. Лучше всего мне работается, когда утром меня никто не трогает."
+        },
+        {
+          "text": "Our cook is a strange guy: he works ___ when the kitchen is on fire.",
+          "answer": "Our cook is a strange guy: he works best when the kitchen is on fire.",
+          "ru": "Наш повар — странный парень: лучше всего он работает, когда на кухне всё горит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new manager wants to plan your week. Your head is clear in the morning, and you'd like to have meetings later. Tell her.",
+          "ru": "Новая начальница хочет спланировать твою неделю. Голова у тебя ясная с утра, и встречи лучше ставить позже. Скажи ей.",
+          "model": "I work best when my mornings are quiet. Could we have our meetings after lunch?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When and where do you get the most done? What do you need around you?",
+        "ru": "Когда и где ты успеваешь больше всего? Что тебе для этого нужно?"
+      },
+      "examples": [
+        {
+          "en": "I work best when the deadline is close.",
+          "ru": "Лучше всего мне работается, когда поджимает срок."
+        },
+        {
+          "en": "I work best when I can talk to the designer directly.",
+          "ru": "Лучше всего мне работается, когда можно обсудить всё напрямую с дизайнером."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.im-comfortable-with",
+      "kind": "pattern",
+      "form": "I'm comfortable with …",
+      "variants": ["comfortable with …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Two meanings: “I know it well enough to use it” and “I'm okay with it.” After with, use a noun or a verb with -ing.",
+        "ru": "Два значения: «уверенно этим владею» и «меня это устраивает». После with — существительное или глагол с -ing."
+      },
+      "cues": [
+        {
+          "en": "“How well do you know SQL?” You're not an expert, but you use it without any problems. Give an honest, confident answer.",
+          "ru": "«Насколько хорошо вы знаете SQL?» Ты не эксперт, но пользуешься им без проблем. Ответь честно и уверенно.",
+          "answer": "I'm not an expert, but I'm comfortable with SQL."
+        },
+        {
+          "en": "Before a ride in the mountains, the guide asks if a big horse is okay for you. You've ridden for years and feel confident.",
+          "ru": "Перед прогулкой в горах инструктор спрашивает, не страшно ли тебе на большой лошади. Ты ездишь много лет и чувствуешь себя уверенно.",
+          "answer": "Sure, I'm comfortable with big horses."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She grew up on a farm, so she's very ___ with animals.",
+          "answer": "She grew up on a farm, so she's very comfortable with animals.",
+          "ru": "Она выросла на ферме и с животными чувствует себя очень уверенно."
+        },
+        {
+          "text": "I'm not comfortable ___ sharing my password, sorry.",
+          "answer": "I'm not comfortable with sharing my password, sorry.",
+          "ru": "Извини, но давать свой пароль мне бы не хотелось."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Our plans change all the time. Is that a problem?” You worked at a startup where it was the same, and it was fine with you.",
+          "ru": "«У нас всё время меняются планы. Для вас это проблема?» Ты работал в стартапе, где было так же, и тебя это устраивало.",
+          "model": "Not at all. I worked at a startup where plans changed every week, so I'm comfortable with that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which tools or tasks do you use or do with confidence? Which ones not yet?",
+        "ru": "Какие инструменты или задачи даются тебе уверенно? А какие пока нет?"
+      },
+      "examples": [
+        {
+          "en": "I'm comfortable with Compose, but animations are still new to me.",
+          "ru": "С Compose я на «ты», но анимации мне пока в новинку."
+        },
+        {
+          "en": "Are you comfortable with driving at night?",
+          "ru": "Тебе нормально водить ночью?"
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.i-see-myself",
+      "kind": "pattern",
+      "form": "I see myself …",
+      "variants": ["I can see myself …", "I don't see myself …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The answer to Where do you see yourself in five years? Go on with a verb with -ing (leading a team) or as (as an architect).",
+        "ru": "Ответ на вопрос Where do you see yourself in five years? — «Кем вы видите себя через пять лет?». Дальше — глагол с -ing (leading a team) или as (as an architect)."
+      },
+      "cues": [
+        {
+          "en": "“What about five years from now?” In your picture of the future, you lead a small team and still write some code.",
+          "ru": "«А через пять лет?» В твоей картине будущего ты руководишь небольшой командой и всё ещё немного пишешь код.",
+          "answer": "In five years, I see myself leading a small team and still writing some code."
+        },
+        {
+          "en": "Your wife shows you a photo of an old house with a porch. You can easily imagine coffee there every morning. You like it!",
+          "ru": "Жена показывает тебе фото старого дома с верандой. Ты легко представляешь, как пьёшь там кофе каждое утро. Тебе нравится!",
+          "answer": "I can see myself drinking coffee on that porch every morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "In ten years, ___ living by the sea with two big dogs.",
+          "answer": "In ten years, I see myself living by the sea with two big dogs.",
+          "ru": "Через десять лет я представляю себя в доме у моря с двумя большими собаками."
+        },
+        {
+          "text": "I like kids, but I don't see ___ as a teacher.",
+          "answer": "I like kids, but I don't see myself as a teacher.",
+          "ru": "Я люблю детей, но учителем себя не вижу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Would you like to be a manager one day?” Not really. In your future, you're a technical expert, and other teams come to you for advice.",
+          "ru": "«Вы хотели бы когда-нибудь стать менеджером?» Не особо. В твоём будущем ты технический эксперт, к которому другие команды приходят за советом.",
+          "model": "Not really. I see myself more as a technical expert, someone other teams come to for advice."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine your life five years from now. What are you doing, and where?",
+        "ru": "Представь свою жизнь через пять лет. Что ты делаешь и где?"
+      },
+      "examples": [
+        {
+          "en": "I don't see myself in this city forever.",
+          "ru": "Я не представляю себя в этом городе навсегда."
+        },
+        {
+          "en": "In five years, I see myself running my own small studio.",
+          "ru": "Через пять лет я вижу себя во главе собственной маленькой студии."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.im-a-fast-learner",
+      "kind": "formula",
+      "form": "I'm a fast learner",
+      "variants": ["a fast learner", "a quick learner"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Everybody says this at interviews, so add proof right away: I learned Compose in a month. Quick learner means the same.",
+        "ru": "На собеседованиях так говорят все, поэтому сразу добавь доказательство: I learned Compose in a month. Quick learner — то же самое."
+      },
+      "cues": [
+        {
+          "en": "“You've never used our tools. Will it be hard for you?” No: you pick up new things in days. Describe yourself in one phrase.",
+          "ru": "«Вы никогда не работали с нашими инструментами. Вам будет трудно?» Нет: новое ты схватываешь за считаные дни. Опиши себя одной фразой.",
+          "answer": "I don't think so. I'm a fast learner."
+        },
+        {
+          "en": "Your cousin wants to work in a café but has never made coffee for money. You tell the owner that he'll master it in days.",
+          "ru": "Двоюродный брат хочет работать в кафе, но никогда не варил кофе за деньги. Скажи хозяину, что он освоит всё за пару дней.",
+          "answer": "He has no experience, but he's a fast learner."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After two lessons, she was already driving around the city. She's ___.",
+          "answer": "After two lessons, she was already driving around the city. She's a fast learner.",
+          "ru": "Уже после двух уроков она ездила по городу. Она быстро учится."
+        },
+        {
+          "text": "I'm a fast ___: I needed just a week to get used to the new system.",
+          "answer": "I'm a fast learner: I needed just a week to get used to the new system.",
+          "ru": "Я быстро учусь: чтобы привыкнуть к новой системе, мне хватило недели."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A job needs Flutter, but you only know native Android. Still, you once picked up Compose in a month. Convince the interviewer.",
+          "ru": "Для вакансии нужен Flutter, а ты знаешь только нативный Android. Зато Compose ты когда-то освоил за месяц. Убеди интервьюера.",
+          "model": "I haven't used Flutter yet, but I'm a fast learner. I picked up Compose in a month and shipped a screen with it."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it with a noun instead of a verb.",
+            "ru": "Скажи то же самое через существительное, а не глагол."
+          },
+          "source": "I learn new things quickly.",
+          "model": "I'm a fast learner."
+        }
+      ],
+      "own": {
+        "en": "What did you pick up surprisingly quickly: a tool, a game, a language, a dance? How long did it take?",
+        "ru": "Что ты освоил на удивление быстро: программу, игру, язык, танец? Сколько времени это заняло?"
+      },
+      "examples": [
+        {
+          "en": "The puppy is a fast learner. He already knows “sit.”",
+          "ru": "Щенок быстро учится. Он уже знает команду «сидеть»."
+        },
+        {
+          "en": "I'm a fast learner, but I need a good teacher.",
+          "ru": "Я быстро учусь, но мне нужен хороший учитель."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.company-culture",
+      "kind": "collocation",
+      "form": "company culture",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "It's about how people treat each other and make decisions, not about parties. One company: the company culture. In general: no article.",
+        "ru": "Речь о том, как люди общаются и принимают решения, а не о вечеринках. Об одной компании — the company culture, в общем смысле — без артикля."
+      },
+      "cues": [
+        {
+          "en": "You want to know how people treat each other at the new place: are they open, do they help, are mistakes okay? Ask the recruiter one question.",
+          "ru": "Ты хочешь узнать, как люди на новом месте относятся друг к другу: открыты ли, помогают ли, можно ли ошибаться. Задай рекрутеру один вопрос.",
+          "answer": "How would you describe the company culture?"
+        },
+        {
+          "en": "You left a bank with a great salary. People there were afraid of their bosses and never said what they thought. What didn't you like?",
+          "ru": "Ты ушёл из банка с отличной зарплатой. Люди там боялись начальников и никогда не говорили, что думают. Что тебе не понравилось?",
+          "answer": "The money was great, but I didn't like the company culture."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Nobody writes after six here, and the bosses make their own coffee. I love the ___.",
+          "answer": "Nobody writes after six here, and the bosses make their own coffee. I love the company culture.",
+          "ru": "После шести здесь никто не пишет, а начальники сами варят себе кофе. Обожаю здешнюю корпоративную культуру."
+        },
+        {
+          "text": "Free snacks and a ping-pong table are nice, but they're not company ___.",
+          "answer": "Free snacks and a ping-pong table are nice, but they're not company culture.",
+          "ru": "Бесплатные перекусы и теннисный стол — это приятно, но это ещё не корпоративная культура."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“What's most important to you in an employer?” For you, it's what happens after a mistake: do people learn, or do they look for someone to blame?",
+          "ru": "«Что для вас важнее всего в работодателе?» Для тебя — что происходит после ошибки: люди делают выводы или ищут виноватого?",
+          "model": "Company culture. I want to work in a place where people learn from mistakes and don't look for someone to blame."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do people treat each other where you work or study? What would you change?",
+        "ru": "Как люди относятся друг к другу там, где ты работаешь или учишься? Что бы ты изменил?"
+      },
+      "examples": [
+        {
+          "en": "You can feel the company culture in the first five minutes.",
+          "ru": "Корпоративная культура чувствуется в первые же пять минут."
+        },
+        {
+          "en": "Good company culture starts with honest managers.",
+          "ru": "Хорошая корпоративная культура начинается с честных руководителей."
+        }
+      ]
+    },
+    {
+      "id": "hr-motivation-and-job-change.make-a-bigger-impact",
+      "kind": "collocation",
+      "form": "make a bigger impact",
+      "variants": ["have a bigger impact"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Your work changes more for people or for the business. You can also say have a bigger impact. On shows what changes: on the product.",
+        "ru": "Твоя работа сильнее меняет жизнь людей или бизнес: «приносить больше пользы, сильнее влиять». Можно и have a bigger impact. На что именно — с on: on the product."
+      },
+      "cues": [
+        {
+          "en": "“Why leave a giant company for a team of ten?” There, you changed one button a year. Here, your work will matter much more.",
+          "ru": "«Зачем уходить из гиганта в команду из десяти человек?» Там ты менял одну кнопку в год. Здесь твоя работа будет значить гораздо больше.",
+          "answer": "In a small team, I can make a bigger impact."
+        },
+        {
+          "en": "A friend gives money to a huge charity. You think the same money would change more at the small local shelter. Tell her.",
+          "ru": "Подруга жертвует деньги огромному фонду. Ты думаешь, что в маленьком местном приюте те же деньги изменили бы больше. Скажи ей.",
+          "answer": "I think your money would make a bigger impact at the local shelter."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She left politics and became a teacher because she wanted to ___ on real people.",
+          "answer": "She left politics and became a teacher because she wanted to make a bigger impact on real people.",
+          "ru": "Она ушла из политики в школу, потому что хотела сильнее влиять на жизнь реальных людей."
+        },
+        {
+          "text": "One good teacher can make a bigger ___ than ten new computers.",
+          "answer": "One good teacher can make a bigger impact than ten new computers.",
+          "ru": "Один хороший учитель может изменить больше, чем десять новых компьютеров."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager offers you a choice: the settings screen, which people rarely open, or the search, which a million people use every day. Choose.",
+          "ru": "Начальник предлагает на выбор: экран настроек, который почти не открывают, или поиск, которым каждый день пользуется миллион человек. Выбери.",
+          "model": "I'd take the search. A million people use it every day, so I can make a bigger impact there."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Where could your work or your free time be more useful to other people?",
+        "ru": "Где твоя работа или свободное время могли бы принести людям больше пользы?"
+      },
+      "examples": [
+        {
+          "en": "Small changes sometimes have a bigger impact than big plans.",
+          "ru": "Небольшие перемены иногда дают больше, чем большие планы."
+        },
+        {
+          "en": "I want to make a bigger impact on the product, not just fix bugs.",
+          "ru": "Я хочу сильнее влиять на продукт, а не только исправлять баги."
+        }
+      ]
+    }
+  ]
+}

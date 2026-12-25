@@ -1457,7 +1457,7 @@
         "ru": "Друг зовёт тебя сегодня на громкий концерт, а ты вымотан. Вежливо откажись, объясни и предложи что-то другое."
       },
       "seconds": [60],
-      "model": "Oh, thanks for the invite! I'd love to, but I'm exhausted. I've had a really long week, and I'm not in the mood for a big crowd tonight. Can I take a rain check? How about lunch on Sunday instead? There's a new Georgian place near my house, and I'd like to try it. My treat. Great! Have fun tonight, and tell me how it was.",
+      "model": "Oh, thanks for the invite! I'd love to, but I'm exhausted. I've had a really long week, and I'm not in the mood for a big crowd tonight. Can I take a rain check? How about lunch on Sunday instead? There's a new Mexican place near my house, and I'd like to try it. My treat. Great! Have fun tonight, and tell me how it was.",
       "keyPhrases": [
         "invitations-accepting-declining.id-love-to-but",
         "feelings-and-preferences.im-exhausted",

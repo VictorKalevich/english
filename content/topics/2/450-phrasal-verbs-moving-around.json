@@ -1,0 +1,993 @@
+{
+  "id": "phrasal-verbs-moving-around",
+  "stage": 2,
+  "order": 450,
+  "title": {
+    "en": "Phrasal verbs for getting around",
+    "ru": "Фразовые глаголы: движение и дорога"
+  },
+  "benefit": {
+    "en": "Talk about cars, buses, trips and visits the way Americans do: get in, head out, drop someone off — and open a file on a call with pull up.",
+    "ru": "Говорить о машинах, автобусах, поездках и визитах так, как американцы: get in, head out, drop someone off. А ещё — открыть файл на созвоне с pull up."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-moving-around.come-in",
+      "kind": "phrasal",
+      "form": "come in",
+      "variants": ["came in", "coming in", "comes in"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Come in = enter, when the speaker is already inside: Come in! Before a place, use into: She came into the room. About messages, orders or data, it means “arrive”: New requests are coming in.",
+        "ru": "Come in — войти, когда говорящий уже внутри: Come in! — «Заходи!» Перед местом — into: She came into the room. О сообщениях, заказах и данных — «поступать»: New requests are coming in."
+      },
+      "cues": [
+        {
+          "en": "You're at home. Your neighbor is standing at your open door with a package for you. Invite her inside.",
+          "ru": "Ты дома. В открытых дверях стоит соседка с посылкой для тебя. Пригласи её внутрь.",
+          "answer": "Hi! Come in, please. It's cold out there."
+        },
+        {
+          "en": "After the release, the support team gets a new crash report every minute. Warn your team about it.",
+          "ru": "После релиза поддержка каждую минуту получает новый отчёт о падении. Предупреди команду.",
+          "answer": "Crash reports are coming in every minute. We should stop the rollout."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The door's open, so just ___! I'm in the kitchen.",
+          "answer": "The door's open, so just come in! I'm in the kitchen.",
+          "ru": "Дверь открыта, заходи! Я на кухне."
+        },
+        {
+          "text": "We sent the survey yesterday, and the answers are already coming ___.",
+          "answer": "We sent the survey yesterday, and the answers are already coming in.",
+          "ru": "Опрос мы разослали вчера, и ответы уже приходят."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're interviewing a candidate today. He looks into the meeting room and asks if he's in the right place. Welcome him.",
+          "ru": "Сегодня ты проводишь собеседование. Кандидат заглядывает в переговорку и спрашивает, туда ли он попал. Поприветствуй его.",
+          "model": "Yes, this is it! Come in and have a seat. Would you like some water?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "A friend visits your home for the first time. What do you say at the door?",
+        "ru": "Друг впервые пришёл к тебе в гости. Что ты скажешь ему на пороге?"
+      },
+      "examples": [
+        {
+          "en": "Can I come in, or are you busy?",
+          "ru": "Можно войти или ты занят?"
+        },
+        {
+          "en": "A lot of orders came in over the weekend.",
+          "ru": "За выходные поступило много заказов."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.go-in",
+      "kind": "phrasal",
+      "form": "go in",
+      "variants": ["went in", "going in", "goes in", "gone in"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Go in = enter, when the speaker is outside: Let's go in. If the speaker is inside, it's come in. Before a place, use into: We went into the store.",
+        "ru": "Go in — войти, когда говорящий снаружи: Let's go in — «Давай зайдём». Если говорящий внутри, он скажет come in. Перед местом — into: We went into the store."
+      },
+      "cues": [
+        {
+          "en": "You and a friend are outside a restaurant in the rain. She's still reading the menu in the window. Suggest reading it inside.",
+          "ru": "Вы с подругой стоите под дождём у ресторана. Она всё ещё читает меню в витрине. Предложи почитать его внутри.",
+          "answer": "It's pouring! Let's go in and look at the menu at the table."
+        },
+        {
+          "en": "Your friend has an interview in five minutes. He's standing at the office door and is afraid to open it. Encourage him.",
+          "ru": "У друга через пять минут собеседование. Он стоит у двери офиса и боится её открыть. Подбодри его.",
+          "answer": "You're ready. Take a deep breath and go in."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Entry to the museum was free that day, so we ___ for an hour.",
+          "answer": "Entry to the museum was free that day, so we went in for an hour.",
+          "ru": "В тот день вход в музей был бесплатный, и мы зашли на часок."
+        },
+        {
+          "text": "The door was locked, and nobody could go ___.",
+          "answer": "The door was locked, and nobody could go in.",
+          "ru": "Дверь была заперта, и никто не мог войти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You and a colleague are waiting outside a meeting room. The people inside should have finished five minutes ago. He asks what to do.",
+          "ru": "Вы с коллегой ждёте у переговорки. Люди внутри должны были закончить пять минут назад. Он спрашивает, что делать.",
+          "model": "Let's give them two more minutes, and then we'll just go in."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a store or café that you often walk past but have never visited. Why not?",
+        "ru": "Назови магазин или кафе, мимо которого ты часто проходишь, но ни разу там не был. Почему?"
+      },
+      "examples": [
+        {
+          "en": "I went in for milk and came out with a cake.",
+          "ru": "Я зашёл за молоком, а вышел с тортом."
+        },
+        {
+          "en": "You can go in now. The doctor's ready for you.",
+          "ru": "Можете заходить. Врач вас ждёт."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.get-in",
+      "kind": "phrasal",
+      "form": "get in",
+      "variants": ["got in", "getting in", "gets in", "gotten in"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get in a car or a taxi, but get on a bus, a train or a plane. Get in also means “arrive” about a flight, a train or a traveler: What time do you get in?",
+        "ru": "В машину и такси — get in, в автобус, поезд и самолёт — get on. Ещё get in — «прибыть» о рейсе, поезде или пассажире: What time do you get in? — «Во сколько ты прилетаешь?»"
+      },
+      "cues": [
+        {
+          "en": "You're driving and see a friend walking home in the rain. You stop next to him and open the door. What do you say?",
+          "ru": "Ты едешь на машине и видишь, что друг идёт домой под дождём. Ты останавливаешься рядом и открываешь дверь. Что скажешь?",
+          "answer": "Hey, get in! I'll drive you home."
+        },
+        {
+          "en": "A friend is flying to your city on Saturday, and you want to meet her at the airport. Ask about the arrival time.",
+          "ru": "В субботу к тебе прилетает подруга, и ты хочешь встретить её в аэропорту. Спроси о времени прилёта.",
+          "answer": "What time does your flight get in? I'll meet you at the airport."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The taxi's here. Everybody ___!",
+          "answer": "The taxi's here. Everybody get in!",
+          "ru": "Такси приехало. Все садимся!"
+        },
+        {
+          "text": "My train got ___ after midnight, so I took a cab home.",
+          "answer": "My train got in after midnight, so I took a cab home.",
+          "ru": "Мой поезд пришёл после полуночи, поэтому домой я поехал на такси."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague from another office is flying in tomorrow evening. You'd like to have dinner with her, but only if it's not too late. Write to her.",
+          "ru": "Завтра вечером прилетает коллега из другого офиса. Ты хочешь с ней поужинать, но только если не будет слишком поздно. Напиши ей.",
+          "model": "When do you get in tomorrow? If it's not too late, we could have dinner near your hotel."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of your last long trip. What time did you arrive, and how did you get home or to the hotel?",
+        "ru": "Вспомни свою последнюю дальнюю поездку. Во сколько ты приехал и как добрался до дома или отеля?"
+      },
+      "examples": [
+        {
+          "en": "She got in the car and drove away without a word.",
+          "ru": "Она села в машину и молча уехала."
+        },
+        {
+          "en": "Our bus gets in at six in the morning.",
+          "ru": "Наш автобус приходит в шесть утра."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.get-out",
+      "kind": "phrasal",
+      "form": "get out",
+      "variants": ["got out", "getting out", "gets out", "gotten out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get out of a car, a room or a house: always with of before the place. Get out more = go places and see people. Careful: Get out! on its own is an angry “Leave now!”",
+        "ru": "Выйти из машины, комнаты, дома: перед местом всегда of — get out of the car. Get out more — чаще выбираться из дома. Осторожно: Get out! само по себе — грубое «Убирайся!»"
+      },
+      "cues": [
+        {
+          "en": "Your taxi is stuck in traffic, and your office is just two blocks away. Tell the driver you'll walk from here.",
+          "ru": "Твоё такси застряло в пробке, а до офиса всего два квартала. Скажи водителю, что дальше пойдёшь пешком.",
+          "answer": "I'll get out here, thanks. It's faster to walk."
+        },
+        {
+          "en": "You've worked from home all week and haven't been outside once. Tell your roommate what you need right now.",
+          "ru": "Ты всю неделю работал из дома и ни разу не был на улице. Скажи соседу по квартире, что тебе сейчас нужно.",
+          "answer": "I need to get out of the house. Want to go for a walk?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The elevator stopped between floors, and we couldn't ___ for an hour.",
+          "answer": "The elevator stopped between floors, and we couldn't get out for an hour.",
+          "ru": "Лифт застрял между этажами, и мы целый час не могли выбраться."
+        },
+        {
+          "text": "The other car was so close that I couldn't get ___ of mine.",
+          "answer": "The other car was so close that I couldn't get out of mine.",
+          "ru": "Соседняя машина стояла так близко, что я не мог выйти из своей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend works remotely. He complains that he sits at home all day and feels tired and lonely. Give him some advice.",
+          "ru": "Друг работает удалённо. Он жалуется, что целыми днями сидит дома, устал и чувствует себя одиноко. Дай ему совет.",
+          "model": "You should get out more. Try working from a café twice a week, or join a gym."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How often do you leave home on your days off? Where do you go?",
+        "ru": "Часто ли ты выбираешься из дома в выходные? Куда?"
+      },
+      "examples": [
+        {
+          "en": "The cat got out again. She's on the neighbor's roof.",
+          "ru": "Кошка опять удрала. Сидит у соседей на крыше."
+        },
+        {
+          "en": "Let's get out of here. It's too loud.",
+          "ru": "Пойдём отсюда. Здесь слишком шумно."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.get-on",
+      "kind": "phrasal",
+      "form": "get on",
+      "variants": ["got on", "getting on", "gets on", "gotten on"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get on a bus, a train, a plane or a bike — but get in a car. In British English, get on with someone means “have a good relationship”; Americans say get along.",
+        "ru": "Сесть в автобус, поезд, самолёт или на велосипед — get on, а в машину — get in. В британском get on with someone — «ладить»; американцы говорят get along."
+      },
+      "cues": [
+        {
+          "en": "You're on the phone at the station. Your train is here, and the doors are open. End the call and explain why.",
+          "ru": "Ты говоришь по телефону на вокзале. Подошёл твой поезд, двери открыты. Закончи разговор и объясни почему.",
+          "answer": "I have to go. I'm getting on the train right now."
+        },
+        {
+          "en": "A tourist at the bus stop asks when to pay. In your city, you tap your card at the front door as soon as you're inside.",
+          "ru": "Турист на остановке спрашивает, когда платить. В вашем городе карту прикладывают у передней двери, как только войдёшь.",
+          "answer": "Just tap your card when you get on."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ the wrong bus and ended up at the airport.",
+          "answer": "We got on the wrong bus and ended up at the airport.",
+          "ru": "Мы сели не на тот автобус и оказались в аэропорту."
+        },
+        {
+          "text": "She was the last person to get ___ the plane.",
+          "answer": "She was the last person to get on the plane.",
+          "ru": "Она поднялась в самолёт последней."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your parents are taking the subway downtown for the first time. They need the blue line, the train to City Park, four stops. Explain the way.",
+          "ru": "Твои родители впервые едут на метро в центр. Им нужна синяя ветка, поезд до City Park, четыре остановки. Объясни дорогу.",
+          "model": "Take the blue line and get on the train to City Park. It's just four stops."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Did you ever take the wrong bus or train, or almost do it? What happened?",
+        "ru": "Тебе случалось сесть не в тот автобус или поезд — или чуть не сесть? Что произошло?"
+      },
+      "examples": [
+        {
+          "en": "He got on his bike and rode home.",
+          "ru": "Он сел на велосипед и поехал домой."
+        },
+        {
+          "en": "Let people off before you get on.",
+          "ru": "Сначала дай людям выйти, а потом заходи."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.get-off",
+      "kind": "phrasal",
+      "form": "get off",
+      "variants": ["got off", "getting off", "gets off", "gotten off"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get off a bus, a train, a plane or a bike — but get out of a car. No of is needed: get off the bus. In American English, get off (work) also means “finish work”: I get off at six.",
+        "ru": "Выйти из автобуса, поезда, самолёта — get off, а из машины — get out of. Of не нужно: get off the bus. В американском get off (work) — ещё и «закончить работу»: I get off at six."
+      },
+      "cues": [
+        {
+          "en": "A tourist on your bus is looking for the museum. It's two stops away, on Main Street. Tell her where to leave the bus.",
+          "ru": "Туристка в твоём автобусе ищет музей. До него две остановки, он на Main Street. Скажи ей, где выходить.",
+          "answer": "It's two stops from here. You need to get off at Main Street."
+        },
+        {
+          "en": "A friend wants to have a beer with you tonight. Your workday ends at six. Tell him that and suggest a time.",
+          "ru": "Друг зовёт тебя сегодня на пиво. Твой рабочий день заканчивается в шесть. Скажи ему об этом и предложи время.",
+          "answer": "I get off work at six. How about six thirty?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I was reading and forgot to ___ at my stop.",
+          "answer": "I was reading and forgot to get off at my stop.",
+          "ru": "Я зачитался и забыл выйти на своей остановке."
+        },
+        {
+          "text": "We got ___ the train and walked straight to the beach.",
+          "answer": "We got off the train and walked straight to the beach.",
+          "ru": "Мы вышли из поезда и сразу пошли на пляж."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You fell asleep on the train and went three stations too far. Now you're late for dinner. Call your friend and explain.",
+          "ru": "Ты заснул в поезде и проехал три лишние станции. Теперь ты опаздываешь на ужин. Позвони подруге и объясни.",
+          "model": "Sorry, I fell asleep and got off three stops too late. I'll be there in twenty minutes."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask about the time.",
+            "ru": "Спроси о времени."
+          },
+          "source": "She gets off work at five.",
+          "model": "What time does she get off work?"
+        }
+      ],
+      "own": {
+        "en": "What time does your workday usually end, and what do you do right after that?",
+        "ru": "Во сколько обычно заканчивается твой рабочий день и что ты делаешь сразу после?"
+      },
+      "examples": [
+        {
+          "en": "Everyone has to get off here. It's the last stop.",
+          "ru": "Здесь выходят все. Это конечная."
+        },
+        {
+          "en": "What time do you get off today?",
+          "ru": "Ты сегодня во сколько заканчиваешь?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.turn-around",
+      "kind": "phrasal",
+      "form": "turn around",
+      "variants": [
+        "turned around",
+        "turning around",
+        "turns around",
+        "turn … around",
+        "turned … around",
+        "turning … around"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Turn around = turn to face the other way: Turn around and look! A car can turn around too. Turn something around = make a bad situation good: We turned the project around.",
+        "ru": "Turn around — повернуться или развернуться: Turn around and look! О машине — тоже. Turn something around — выправить плохую ситуацию: We turned the project around — «Мы вытащили проект»."
+      },
+      "cues": [
+        {
+          "en": "You're walking with a friend. There's a huge orange moon behind her, but she can't see it. What do you tell her?",
+          "ru": "Ты гуляешь с подругой. У неё за спиной огромная оранжевая луна, но она её не видит. Что ты ей скажешь?",
+          "answer": "Hey, turn around! Look at that moon!"
+        },
+        {
+          "en": "Your brother is driving. The map shows that you passed the hotel a minute ago. Tell him what to do.",
+          "ru": "Твой брат за рулём. На карте видно, что вы минуту назад проехали отель. Скажи ему, что делать.",
+          "answer": "We just passed the hotel. You need to turn around."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I heard my name and ___, but nobody was there.",
+          "answer": "I heard my name and turned around, but nobody was there.",
+          "ru": "Я услышал своё имя и обернулся, но там никого не было."
+        },
+        {
+          "text": "The project was failing, but the new lead ___ it around in two months.",
+          "answer": "The project was failing, but the new lead turned it around in two months.",
+          "ru": "Проект разваливался, но новый лид вытащил его за два месяца."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a project that was going badly.” The app's rating was 3.1. You fixed the crashes, and three months later it was 4.5.",
+          "ru": "На собеседовании: «Расскажите о проекте, который шёл плохо». Рейтинг приложения был 3,1. Вы исправили падения, и через три месяца он стал 4,5.",
+          "model": "When I joined, the app had a 3.1 rating. We fixed the main crashes and turned it around in three months. It went up to 4.5."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something that was going badly at work or in your life and then got much better. What helped?",
+        "ru": "Расскажи о чём-то на работе или в жизни, что шло плохо, а потом наладилось. Что помогло?"
+      },
+      "examples": [
+        {
+          "en": "The street's too narrow to turn the car around.",
+          "ru": "Улица слишком узкая, машину не развернуть."
+        },
+        {
+          "en": "Turn around. I want to see the back of the jacket.",
+          "ru": "Повернись. Хочу посмотреть на куртку сзади."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.turn-back",
+      "kind": "phrasal",
+      "form": "turn back",
+      "variants": ["turned back", "turning back", "turns back"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Turn back = stop on the way and return, without getting to the place. Go back is wider: just return somewhere. There's no turning back = it's too late to change the decision.",
+        "ru": "Turn back — повернуть назад, не дойдя до цели. Go back шире — просто вернуться куда-то. There's no turning back — «пути назад нет»."
+      },
+      "cues": [
+        {
+          "en": "You're hiking with friends. The top is two hours away, but there are black clouds and thunder. Say what the group should do.",
+          "ru": "Ты в походе с друзьями. До вершины два часа, но небо чёрное и гремит гром. Скажи, что нужно сделать группе.",
+          "answer": "A storm's coming. I think we should turn back."
+        },
+        {
+          "en": "A coworker asks about your trip to the lake. Halfway there, the road was covered with snow, so you drove home. Tell her.",
+          "ru": "Коллега спрашивает о поездке на озеро. На полпути дорогу занесло снегом, и вы поехали домой. Расскажи ей.",
+          "answer": "We never got there. The road was covered with snow, so we had to turn back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Halfway to the airport, I realized my passport was at home, so we had to ___.",
+          "answer": "Halfway to the airport, I realized my passport was at home, so we had to turn back.",
+          "ru": "На полпути в аэропорт я понял, что паспорт остался дома, и пришлось возвращаться."
+        },
+        {
+          "text": "I've already quit my job and bought the ticket. There's no turning ___ now.",
+          "answer": "I've already quit my job and bought the ticket. There's no turning back now.",
+          "ru": "Я уже уволился и купил билет. Пути назад нет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Half of your app is already in Compose. A new developer asks if the team might return to XML layouts. That's not going to happen. Answer him.",
+          "ru": "Половина вашего приложения уже на Compose. Новый разработчик спрашивает, не вернётся ли команда к вёрстке на XML. Этого не будет. Ответь ему.",
+          "model": "No, there's no turning back now. Half of the app is in Compose, and we like it much more."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a trip or a plan that you had to stop halfway. What was the reason?",
+        "ru": "Расскажи о поездке или плане, который пришлось бросить на полпути. Из-за чего?"
+      },
+      "examples": [
+        {
+          "en": "The boat turned back because of the fog.",
+          "ru": "Катер повернул назад из-за тумана."
+        },
+        {
+          "en": "Let's not turn back yet. It's only a little rain.",
+          "ru": "Давай пока не будем поворачивать назад. Это просто небольшой дождь."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.pull-up",
+      "kind": "phrasal",
+      "form": "pull up",
+      "variants": ["pulled up", "pulling up", "pulls up", "pull … up", "pulled … up", "pulling … up"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "About a car: drive to a place and stop there: A taxi pulled up. About a file, a page or a ticket: open it on your screen: Let me pull up the doc. It is very common on calls. With it: pull it up.",
+        "ru": "О машине — подъехать и остановиться: A taxi pulled up. О файле, странице, задаче — открыть на экране: Let me pull up the doc. На созвонах так говорят постоянно. С it: pull it up."
+      },
+      "cues": [
+        {
+          "en": "You're waiting for a taxi and looking out the window. The car has just stopped in front of the house. Tell your wife.",
+          "ru": "Ты ждёшь такси и смотришь в окно. Машина только что остановилась у дома. Скажи жене.",
+          "answer": "The taxi just pulled up. Are you ready?"
+        },
+        {
+          "en": "On a call, a colleague asks about last month's crash numbers. You need a second to open the report on your screen. What do you say?",
+          "ru": "На созвоне коллега спрашивает о числе падений за прошлый месяц. Тебе нужна секунда, чтобы открыть отчёт на экране. Что скажешь?",
+          "answer": "One second, let me pull up the report."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A police car ___ next to us, and the officer asked to see our IDs.",
+          "answer": "A police car pulled up next to us, and the officer asked to see our IDs.",
+          "ru": "Рядом с нами остановилась полицейская машина, и нас попросили показать документы."
+        },
+        {
+          "text": "Can you ___ that ticket up on your screen? I want to read the description.",
+          "answer": "Can you pull that ticket up on your screen? I want to read the description.",
+          "ru": "Можешь открыть эту задачу у себя на экране? Хочу прочитать описание."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you're asked which version of a library you used. You don't remember, but you have the project on your laptop. What do you say?",
+          "ru": "На собеседовании спрашивают, какую версию библиотеки ты использовал. Ты не помнишь, но проект есть у тебя на ноутбуке. Что скажешь?",
+          "model": "I don't remember the exact version, but I can pull up the project and check. Is that okay?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a polite request.",
+            "ru": "Сделай из этого вежливую просьбу."
+          },
+          "source": "Open the design on your screen.",
+          "model": "Could you pull up the design, please?"
+        }
+      ],
+      "own": {
+        "en": "What files, sites or apps do you open first when you sit down at your computer?",
+        "ru": "Какие файлы, сайты или программы ты открываешь первым делом, когда садишься за компьютер?"
+      },
+      "examples": [
+        {
+          "en": "We pulled up to the hotel just before midnight.",
+          "ru": "Мы подъехали к отелю перед самой полуночью."
+        },
+        {
+          "en": "Give me a minute to pull up your account.",
+          "ru": "Дайте мне минуту, я открою ваш аккаунт."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.look-around",
+      "kind": "phrasal",
+      "form": "look around",
+      "variants": ["looked around", "looking around", "looks around"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Look around = walk through a place and see what's there. The place comes right after it: look around the old town. In a store, say I'm just looking around, thanks when you don't need help.",
+        "ru": "Look around — осмотреться, походить и посмотреть. Место — сразу после: look around the old town. В магазине I'm just looking around, thanks — «Спасибо, я просто смотрю»."
+      },
+      "cues": [
+        {
+          "en": "A clerk in a clothing store asks if you need help. You're not going to buy anything specific yet. Answer politely.",
+          "ru": "Продавец в магазине одежды спрашивает, нужна ли помощь. Пока ты не собираешься покупать ничего конкретного. Вежливо ответь.",
+          "answer": "No, thanks. I'm just looking around."
+        },
+        {
+          "en": "You're early for a meeting at a beautiful old office building. Ask the receptionist if you can walk through it and see everything.",
+          "ru": "Ты пришёл на встречу раньше времени, офис — в красивом старом здании. Спроси администратора, можно ли по нему походить и всё посмотреть.",
+          "answer": "I'm a bit early. Is it okay if I look around?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We had two hours before the train, so we ___ the market.",
+          "answer": "We had two hours before the train, so we looked around the market.",
+          "ru": "До поезда оставалось два часа, и мы походили по рынку."
+        },
+        {
+          "text": "Take your time and look ___. We're open until eight.",
+          "answer": "Take your time and look around. We're open until eight.",
+          "ru": "Не торопитесь, осмотритесь. Мы открыты до восьми."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You want to rent an apartment, and the owner has just opened the door. You'd like to see all the rooms first and ask questions later.",
+          "ru": "Ты хочешь снять квартиру, хозяйка только что открыла дверь. Сначала ты хочешь увидеть все комнаты, а вопросы задать потом.",
+          "model": "Thanks for meeting me. Do you mind if I look around first? Then I'll have a few questions."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What place did you visit for the first time recently? What did you see there?",
+        "ru": "Где ты недавно побывал впервые? Что ты там увидел?"
+      },
+      "examples": [
+        {
+          "en": "I looked around, but I didn't see anyone I knew.",
+          "ru": "Я огляделся, но не увидел никого из знакомых."
+        },
+        {
+          "en": "On my first day, I had an hour to look around the office.",
+          "ru": "В первый день у меня был час, чтобы осмотреться в офисе."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.come-along",
+      "kind": "phrasal",
+      "form": "come along",
+      "variants": ["came along", "coming along", "comes along"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Come along = go somewhere together with someone: Want to come along? About a project or a skill in the -ing form, it means “make progress”: How's the app coming along? — It's coming along nicely.",
+        "ru": "Come along — пойти вместе с кем-то: Want to come along? — «Пойдёшь с нами?» О проекте или навыке в форме на -ing — «продвигаться»: How's the app coming along? — It's coming along nicely."
+      },
+      "cues": [
+        {
+          "en": "You and your coworkers are going out for pizza. The new guy is alone at his desk. Invite him.",
+          "ru": "Вы с коллегами идёте есть пиццу. Новенький сидит один за своим столом. Позови его.",
+          "answer": "We're going out for pizza. Want to come along?"
+        },
+        {
+          "en": "Your manager asks about the new search screen. The work is going well, and about half of it is done.",
+          "ru": "Менеджер спрашивает о новом экране поиска. Работа идёт хорошо, готова примерно половина.",
+          "answer": "It's coming along nicely. I'm about halfway there."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "How's your Spanish ___? Are you still taking lessons?",
+          "answer": "How's your Spanish coming along? Are you still taking lessons?",
+          "ru": "Как продвигается твой испанский? Всё ещё берёшь уроки?"
+        },
+        {
+          "text": "We're driving to the beach, and the kids want their friend to come ___ too.",
+          "answer": "We're driving to the beach, and the kids want their friend to come along too.",
+          "ru": "Мы едем на пляж, и дети хотят, чтобы их друг тоже поехал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague asks about the renovation in your apartment. The kitchen is finished, and the bathroom needs one more week. Answer.",
+          "ru": "Коллега спрашивает про ремонт у тебя в квартире. Кухня готова, на ванную нужна ещё неделя. Ответь.",
+          "model": "It's coming along. The kitchen's done, and the bathroom needs one more week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How is your current project, course or hobby going? Is there any progress?",
+        "ru": "Как идут дела с твоим нынешним проектом, курсом или хобби? Есть прогресс?"
+      },
+      "examples": [
+        {
+          "en": "I'm going to the store. You can come along if you want.",
+          "ru": "Я в магазин. Пойдём со мной, если хочешь."
+        },
+        {
+          "en": "He came along to help us with the boxes.",
+          "ru": "Он пошёл с нами, чтобы помочь с коробками."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.set-off",
+      "kind": "phrasal",
+      "form": "set off",
+      "variants": ["setting off", "sets off", "set … off"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Set off = start a trip. In everyday American speech, leave and head out are more common. Set off an alarm = make it ring by accident: The smoke set off the alarm. The past is also set.",
+        "ru": "Set off — отправиться в путь. В обычной американской речи чаще leave и head out. Set off an alarm — случайно включить сигнализацию: The smoke set off the alarm. Прошедшее — тоже set."
+      },
+      "cues": [
+        {
+          "en": "Tomorrow you and your friends are driving to the mountains. It takes six hours, so you want to begin the trip at five a.m. Suggest it.",
+          "ru": "Завтра вы с друзьями едете в горы. Дорога займёт шесть часов, и ты хочешь выехать в пять утра. Предложи это.",
+          "answer": "It's a six-hour drive, so let's set off at five."
+        },
+        {
+          "en": "The fire alarm is ringing in the office, and people are worried. The reason is a burnt sandwich in the kitchen. Explain it to them.",
+          "ru": "В офисе сработала пожарная сигнализация, люди волнуются. Причина — подгоревший сэндвич на кухне. Объясни им.",
+          "answer": "Don't worry, there's no fire. Someone burned a sandwich and set off the alarm."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ before sunrise and reached the coast by noon.",
+          "answer": "We set off before sunrise and reached the coast by noon.",
+          "ru": "Мы выехали до рассвета и к полудню были на побережье."
+        },
+        {
+          "text": "I opened the wrong door and set ___ the alarm.",
+          "answer": "I opened the wrong door and set off the alarm.",
+          "ru": "Я открыл не ту дверь, и сработала сигнализация."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're planning a long bike ride with a friend. It'll be very hot, but he wants to begin at eleven. Suggest an earlier time and explain why.",
+          "ru": "Ты планируешь с другом долгую велопоездку. Будет очень жарко, а он хочет стартовать в одиннадцать. Предложи время пораньше и объясни почему.",
+          "model": "It'll be really hot by noon. Can we set off at seven instead?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When do you like to begin a long trip: early in the morning, during the day or at night? Why?",
+        "ru": "Когда ты любишь выезжать в дальнюю дорогу: рано утром, днём или ночью? Почему?"
+      },
+      "examples": [
+        {
+          "en": "They set off for the lake with two tents and no map.",
+          "ru": "Они отправились на озеро с двумя палатками и без карты."
+        },
+        {
+          "en": "The fireworks set off every car alarm on the street.",
+          "ru": "От салюта на всей улице сработали автосигнализации."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.head-out",
+      "kind": "phrasal",
+      "form": "head out",
+      "variants": ["heading out", "headed out", "heads out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Head out = leave, start going somewhere. It's casual and very common in the US: I'm heading out = I'm leaving now. Add to or for before the place: head out to the airport, head out for lunch.",
+        "ru": "Head out — уходить, выходить, выезжать. В США так говорят постоянно: I'm heading out — «Я пошёл». Перед местом или целью — to или for: head out to the airport, head out for lunch."
+      },
+      "cues": [
+        {
+          "en": "It's six o'clock, and you're finished for today. Say a short goodbye to your coworkers as you leave the office.",
+          "ru": "Шесть часов, на сегодня ты всё закончил. Коротко попрощайся с коллегами, уходя из офиса.",
+          "answer": "I'm heading out. See you tomorrow!"
+        },
+        {
+          "en": "A friend is already at the café and asks where you are. You're putting on your shoes at home. Answer.",
+          "ru": "Друг уже в кафе и спрашивает, где ты. Ты дома, обуваешься. Ответь.",
+          "answer": "I'm just heading out. I'll be there in fifteen minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We should ___ soon if we want to beat the traffic.",
+          "answer": "We should head out soon if we want to beat the traffic.",
+          "ru": "Нам скоро пора выезжать, если не хотим попасть в пробки."
+        },
+        {
+          "text": "She's not here. She headed ___ to the airport an hour ago.",
+          "answer": "She's not here. She headed out to the airport an hour ago.",
+          "ru": "Её нет. Она час назад уехала в аэропорт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're at a friend's party. It's getting late, and you have an early flight tomorrow. Say goodbye to the host.",
+          "ru": "Ты на вечеринке у друга. Уже поздно, а завтра у тебя ранний рейс. Попрощайся с хозяином.",
+          "model": "Thanks for a great evening! I have an early flight, so I'm going to head out."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more casual way.",
+            "ru": "Скажи это более разговорно."
+          },
+          "source": "I am leaving now.",
+          "model": "I'm heading out."
+        }
+      ],
+      "own": {
+        "en": "What time do you usually leave home in the morning? What do you always take with you?",
+        "ru": "Во сколько ты обычно выходишь утром из дома? Что всегда берёшь с собой?"
+      },
+      "examples": [
+        {
+          "en": "Could you turn off the lights before you head out?",
+          "ru": "Выключишь свет перед уходом?"
+        },
+        {
+          "en": "We're heading out for lunch. Do you want anything?",
+          "ru": "Мы идём обедать. Тебе что-нибудь взять?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.come-down",
+      "kind": "phrasal",
+      "form": "come down",
+      "variants": ["came down", "coming down", "comes down"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Come down = move to a lower place, from upstairs or a tree. About prices, a fever or numbers, it means “get lower”: The price came down. Don't confuse it with come down with a cold = get sick.",
+        "ru": "Come down — спуститься. О ценах, температуре, цифрах — «снизиться»: The price came down. Не путай с come down with a cold — «подхватить простуду»."
+      },
+      "cues": [
+        {
+          "en": "You're in a taxi in front of your friend's building. She's in her apartment on the fifth floor. Call her and ask her to meet you at the car.",
+          "ru": "Ты в такси у дома подруги. Она у себя, на пятом этаже. Позвони и попроси её выйти к машине.",
+          "answer": "Hi, I'm outside in a taxi. Can you come down?"
+        },
+        {
+          "en": "You want a new phone, but it's too expensive now. It'll probably be cheaper in spring. Explain why you're waiting.",
+          "ru": "Ты хочешь новый телефон, но сейчас он слишком дорогой. Весной, наверное, будет дешевле. Объясни, почему ждёшь.",
+          "answer": "I'm waiting for the price to come down. It'll probably be cheaper in spring."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Good news: the crash rate has ___ since the last release.",
+          "answer": "Good news: the crash rate has come down since the last release.",
+          "ru": "Хорошая новость: после последнего релиза падений стало меньше."
+        },
+        {
+          "text": "Kids, breakfast is ready! Come ___ before it gets cold.",
+          "answer": "Kids, breakfast is ready! Come down before it gets cold.",
+          "ru": "Дети, завтрак готов! Спускайтесь, пока не остыл."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how your daughter is. Last night she had a high fever, but this morning it's almost normal. Answer.",
+          "ru": "Подруга спрашивает, как твоя дочь. Вчера вечером у неё была высокая температура, а сегодня утром — почти нормальная. Ответь.",
+          "model": "Much better, thanks. Her fever came down overnight, and she's even eating."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What prices would you like to see lower: food, rent, flights? Do you think it'll happen soon?",
+        "ru": "Какие цены тебе хотелось бы видеть пониже: на еду, аренду, авиабилеты? Как думаешь, скоро ли это случится?"
+      },
+      "examples": [
+        {
+          "en": "The cat's in the tree, and she won't come down.",
+          "ru": "Кошка сидит на дереве и не хочет слезать."
+        },
+        {
+          "en": "Rents finally came down a little last year.",
+          "ru": "В прошлом году аренда наконец немного подешевела."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.move-over",
+      "kind": "phrasal",
+      "form": "move over",
+      "variants": ["moved over", "moving over", "moves over"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Move over = change your place a little to give someone space. Alone, it's fine for family and friends. With strangers, say Could you move over a little, please?",
+        "ru": "Move over — подвинуться, чтобы дать кому-то место. Просто Move over! годится для своих. Незнакомым — Could you move over a little, please?"
+      },
+      "cues": [
+        {
+          "en": "You want to sit on the couch, but your brother is lying across all of it. What do you tell him?",
+          "ru": "Ты хочешь сесть на диван, но брат развалился на всю длину. Что ты ему скажешь?",
+          "answer": "Hey, move over! I want to sit down too."
+        },
+        {
+          "en": "A man is sitting right in the middle of a park bench. You're tired and need a seat. Politely ask him to make some room.",
+          "ru": "Мужчина сидит ровно посередине скамейки в парке. Ты устал и хочешь сесть. Вежливо попроси его освободить немного места.",
+          "answer": "Excuse me, could you move over a little?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If everyone ___ a bit, we can fit one more chair here.",
+          "answer": "If everyone moves over a bit, we can fit one more chair here.",
+          "ru": "Если все немного подвинутся, сюда встанет ещё один стул."
+        },
+        {
+          "text": "The dog never moves ___ at night. He thinks it's his bed.",
+          "answer": "The dog never moves over at night. He thinks it's his bed.",
+          "ru": "Пёс ночью никогда не двигается: считает, что это его кровать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You and a colleague are working on one laptop together. He's sitting right in front of it, and you can't read the code. Ask him for some space.",
+          "ru": "Вы с коллегой вместе работаете за одним ноутбуком. Он сидит прямо перед экраном, и тебе не видно код. Попроси его дать тебе место.",
+          "model": "Could you move over a little? I can't see the code from here."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who takes your place on the couch, in bed or at the table at home? What do you say to them?",
+        "ru": "Кто у тебя дома занимает твоё место на диване, в кровати или за столом? Что ты им говоришь?"
+      },
+      "examples": [
+        {
+          "en": "She moved over to make room for me.",
+          "ru": "Она подвинулась, чтобы я мог сесть."
+        },
+        {
+          "en": "Move over, I'll drive. You look tired.",
+          "ru": "Пересядь, я поведу. У тебя усталый вид."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-moving-around.drop-off",
+      "kind": "phrasal",
+      "form": "drop … off",
+      "variants": ["dropped … off", "dropping … off", "drops … off"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Drop off = take someone or something to a place by car and leave them there: drop the kids off at school. The opposite is pick up. A pronoun goes in the middle: Can you drop me off here?",
+        "ru": "Drop off — завезти и оставить: высадить человека, забросить вещь: drop the kids off at school. Наоборот — pick up. Местоимение — в середине: Can you drop me off here?"
+      },
+      "cues": [
+        {
+          "en": "You're driving home, and a colleague is in your car. You pass her street anyway. Offer to take her to her house.",
+          "ru": "Ты едешь домой, с тобой в машине коллега. Её улица всё равно по дороге. Предложи довезти её до дома.",
+          "answer": "I can drop you off at your place. It's on my way."
+        },
+        {
+          "en": "Your manager wants to have a daily call at 8:30, but at that time you take your son to kindergarten. Explain and suggest nine.",
+          "ru": "Менеджер хочет созваниваться каждый день в 8:30, а ты в это время отвозишь сына в садик. Объясни и предложи девять.",
+          "answer": "I drop my son off at kindergarten at 8:30. Could we do nine?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Could you ___ me off at the corner, please?",
+          "answer": "Could you drop me off at the corner, please?",
+          "ru": "Высадите меня на углу, пожалуйста."
+        },
+        {
+          "text": "I need to ___ these books at the library before it closes.",
+          "answer": "I need to drop off these books at the library before it closes.",
+          "ru": "Мне надо забросить эти книги в библиотеку, пока она не закрылась."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You have to return a rental car, but your flight is at seven, and the office opens at nine. Call them and ask where to leave the car.",
+          "ru": "Тебе нужно вернуть прокатную машину, но рейс в семь, а офис открывается в девять. Позвони и спроси, где оставить машину.",
+          "model": "Hi, my flight's at seven, so I'll be there before you open. Where can I drop off the car and the keys?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who or what do you take somewhere before or after work: kids, a friend, packages? Tell about it.",
+        "ru": "Кого или что ты завозишь куда-нибудь до или после работы: детей, друга, посылки? Расскажи."
+      },
+      "examples": [
+        {
+          "en": "The courier dropped off a package for you.",
+          "ru": "Курьер завёз тебе посылку."
+        },
+        {
+          "en": "Just drop me off at the station. I'll take the train.",
+          "ru": "Просто высади меня у вокзала. Дальше я на поезде."
+        }
+      ]
+    }
+  ]
+}

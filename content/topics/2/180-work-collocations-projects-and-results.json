@@ -1,0 +1,1269 @@
+{
+  "id": "work-collocations-projects-and-results",
+  "stage": 2,
+  "order": 180,
+  "title": {
+    "en": "Work collocations: projects and results",
+    "ru": "Рабочие сочетания: проекты и результаты"
+  },
+  "benefit": {
+    "en": "Describe what your team built, shipped and achieved with the natural word pairs interviewers expect when you talk about your projects.",
+    "ru": "Рассказывать, что команда сделала, выпустила и чего добилась, — естественными сочетаниями слов, которых ждут на собеседовании, когда вы говорите о своих проектах."
+  },
+  "items": [
+    {
+      "id": "work-collocations-projects-and-results.launch-a-product",
+      "kind": "collocation",
+      "form": "launch a product",
+      "variants": ["launched a product", "launch the product", "launched the product", "launch … product", "launched … product", "launching … product", "launch … app", "launched … app", "launching … app"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Launch = make something new available to the public for the first time: launch a product, an app, a campaign. For a new version of an existing app, people usually say release or ship.",
+        "ru": "Launch — впервые вывести что-то новое на рынок: launch a product, an app, a campaign. Про очередную версию существующего приложения обычно говорят release или ship."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “What was the biggest moment at your last job?” Your team brought a brand-new banking app to market. Say so.",
+          "ru": "На собеседовании: «Какой момент на прошлой работе был самым важным?» Ваша команда вывела на рынок совершенно новое банковское приложение. Скажи об этом.",
+          "answer": "We launched a new banking app from scratch. In the first month, it got fifty thousand users."
+        },
+        {
+          "en": "A friend's small company is about to start selling its first product: eco-friendly water bottles. Ask her when.",
+          "ru": "Небольшая компания подруги вот-вот начнёт продавать свой первый продукт — экологичные бутылки для воды. Спроси её когда.",
+          "answer": "So when are you launching the product?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're going to ___ in three countries at once.",
+          "answer": "We're going to launch the product in three countries at once.",
+          "ru": "Мы собираемся запустить продукт сразу в трёх странах."
+        },
+        {
+          "text": "The company launched its first ___ in 2019.",
+          "answer": "The company launched its first product in 2019.",
+          "ru": "Компания выпустила свой первый продукт в 2019 году."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you're asked about your time at a startup. You were one of three developers who built and released its first app. Tell them.",
+          "ru": "На собеседовании спрашивают о работе в стартапе. Ты был одним из трёх разработчиков, которые сделали и выпустили его первое приложение. Расскажи.",
+          "model": "I was one of three developers who launched the company's first app. I built the onboarding and the payment screens."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a new product or app that came out recently and that you like. Talk about it.",
+        "ru": "Вспомни новый продукт или приложение, которые недавно вышли и тебе понравились. Расскажи о них."
+      },
+      "examples": [
+        {
+          "en": "We launched the product in Brazil first to test the market.",
+          "ru": "Сначала мы запустили продукт в Бразилии, чтобы проверить рынок."
+        },
+        {
+          "en": "Launching a product is easy. Getting people to use it is hard.",
+          "ru": "Запустить продукт легко. Сложно сделать так, чтобы им пользовались."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.ship-a-feature",
+      "kind": "collocation",
+      "form": "ship a feature",
+      "variants": ["shipped a feature", "ship the feature", "shipped the feature", "ship … feature", "shipped … feature", "shipping … feature", "ship … features", "shipped … features", "ship it", "shipped it"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In tech, ship means release to users — no boats involved: ship a feature, ship a fix, ship it. It's very common in American teams.",
+        "ru": "В IT ship — выпустить для пользователей, корабли тут ни при чём: ship a feature, ship a fix, ship it. Очень частое слово в американских командах."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks when users will get the new dark mode. You plan to release it next Tuesday.",
+          "ru": "Менеджер спрашивает, когда пользователи получат новую тёмную тему. Ты планируешь выпустить её в следующий вторник.",
+          "answer": "We'll ship the feature next Tuesday."
+        },
+        {
+          "en": "At an interview: “What did you achieve last year?” Your team released twelve new features. Say so.",
+          "ru": "На собеседовании: «Чего вы добились в прошлом году?» Ваша команда выпустила двенадцать новых функций. Скажи об этом.",
+          "answer": "Last year, our team shipped twelve new features, and I led four of them."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ on Friday, and by Monday half of our users had tried it.",
+          "answer": "We shipped the feature on Friday, and by Monday half of our users had tried it.",
+          "ru": "Мы выпустили функцию в пятницу, а к понедельнику её попробовала половина пользователей."
+        },
+        {
+          "text": "It's good enough. Let's ship ___.",
+          "answer": "It's good enough. Let's ship it.",
+          "ru": "Достаточно хорошо. Выпускаем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The PM wants to wait until the new search is perfect. You think it's already good enough for users and can be improved later. Say so.",
+          "ru": "Продакт хочет подождать, пока новый поиск станет идеальным. Ты считаешь, что он уже достаточно хорош для пользователей, а доработать можно потом. Скажи об этом.",
+          "model": "I'd rather ship the feature now and improve it based on real feedback."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about the last feature or project you released. What was it, and how did users react?",
+        "ru": "Расскажи о последней функции или проекте, которые ты выпустил. Что это было и как отреагировали пользователи?"
+      },
+      "examples": [
+        {
+          "en": "We ship a new feature almost every week.",
+          "ru": "Мы выпускаем новую функцию почти каждую неделю."
+        },
+        {
+          "en": "Done is better than perfect. Ship it!",
+          "ru": "Лучше сделано, чем идеально. Выпускай!"
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.meet-the-requirements",
+      "kind": "collocation",
+      "form": "meet the requirements",
+      "variants": ["meets the requirements", "met the requirements", "meet … requirements", "meets … requirements", "met … requirements", "meeting … requirements"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Requirements and needs are met: meet the requirements, meet the needs of users. Not answer the requirements or correspond to them.",
+        "ru": "Требованиям «соответствуют» через meet: meet the requirements, meet the needs of users. Не answer the requirements и не correspond to them."
+      },
+      "cues": [
+        {
+          "en": "A client asks if your app will pass the bank's security checks. You've checked every point on their list. Answer.",
+          "ru": "Клиент спрашивает, пройдёт ли ваше приложение проверку безопасности банка. Ты проверил все пункты их списка. Ответь.",
+          "answer": "Yes, it meets all the requirements. We checked every point on the list."
+        },
+        {
+          "en": "At an interview: “Why did you choose this database?” Say it was the only one that did everything the project needed.",
+          "ru": "На собеседовании: «Почему вы выбрали эту базу данных?» Скажи, что только она делала всё, что нужно проекту.",
+          "answer": "It was the only option that met all our requirements, especially offline sync."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The design looks great, but does it ___?",
+          "answer": "The design looks great, but does it meet the requirements?",
+          "ru": "Дизайн отличный, но соответствует ли он требованиям?"
+        },
+        {
+          "text": "Unfortunately, the old app doesn't meet the new accessibility ___.",
+          "answer": "Unfortunately, the old app doesn't meet the new accessibility requirements.",
+          "ru": "К сожалению, старое приложение не отвечает новым требованиям доступности."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your PM asks why you rejected a library a teammate suggested. It doesn't support older Android versions, and the client needs them. Explain.",
+          "ru": "Продакт спрашивает, почему ты отказался от библиотеки, которую предложил коллега. Она не поддерживает старые версии Android, а клиенту они нужны. Объясни.",
+          "model": "It doesn't meet the client's requirements: they need Android 8, and the library starts at Android 10."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an apartment, a job or a car you once chose. What did it have to have? Did your choice have all of it?",
+        "ru": "Вспомни квартиру, работу или машину, которую ты когда-то выбирал. Что в ней обязательно должно было быть? Всё ли это было в твоём выборе?"
+      },
+      "examples": [
+        {
+          "en": "The first version met the basic requirements, nothing more.",
+          "ru": "Первая версия соответствовала базовым требованиям, не больше."
+        },
+        {
+          "en": "None of the candidates met all the requirements, so we kept looking.",
+          "ru": "Ни один кандидат не подошёл по всем требованиям, так что мы продолжили поиски."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.raise-an-issue",
+      "kind": "collocation",
+      "form": "raise an issue",
+      "variants": ["raised an issue", "raise the issue", "raised the issue", "raise … issue", "raised … issue", "raising … issue", "raise a concern", "raise … concern", "raised … concern"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Raise an issue = bring up a problem so people can discuss it. Raise needs an object; rise doesn't: you raise an issue, but prices rise.",
+        "ru": "Raise an issue — поднять проблему, чтобы её обсудили. Raise требует дополнения, rise — нет: you raise an issue, но prices rise."
+      },
+      "cues": [
+        {
+          "en": "At the stand-up, you want to tell the team that the test server has been very slow. Start politely.",
+          "ru": "На стендапе ты хочешь сказать команде, что тестовый сервер в последнее время очень медленный. Начни вежливо.",
+          "answer": "I'd like to raise an issue: the test server is really slow this week."
+        },
+        {
+          "en": "At an interview: “What do you do if you see a problem in the plan?” Say you bring it up early, not at the last minute.",
+          "ru": "На собеседовании: «Что вы делаете, если видите проблему в плане?» Скажи, что говоришь о ней сразу, а не в последний момент.",
+          "answer": "I raise the issue early, while it's still cheap to fix."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for ___. Let's talk about it after the demo.",
+          "answer": "Thanks for raising the issue. Let's talk about it after the demo.",
+          "ru": "Спасибо, что подняли этот вопрос. Обсудим после демо."
+        },
+        {
+          "text": "Several parents raised the ___ of safety at the school meeting.",
+          "answer": "Several parents raised the issue of safety at the school meeting.",
+          "ru": "На школьном собрании несколько родителей подняли вопрос безопасности."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During planning, you notice nobody has thought about how the app will work without a connection. Bring this up.",
+          "ru": "На планировании ты замечаешь, что никто не подумал, как приложение будет работать без сети. Подними этот вопрос.",
+          "model": "Before we finish, I want to raise one issue: what happens when the user is offline?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem at work, at school or at home that you once brought up with others. How did they react?",
+        "ru": "Вспомни проблему на работе, в учёбе или дома, о которой ты однажды заговорил с другими. Как они отреагировали?"
+      },
+      "examples": [
+        {
+          "en": "She raised an important issue about user privacy.",
+          "ru": "Она подняла важный вопрос о конфиденциальности пользователей."
+        },
+        {
+          "en": "If something worries you, raise it at the retro.",
+          "ru": "Если тебя что-то беспокоит, скажи об этом на ретро."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.reach-an-agreement",
+      "kind": "collocation",
+      "form": "reach an agreement",
+      "variants": ["reached an agreement", "reach … agreement", "reached … agreement", "reaching … agreement", "come to an agreement", "came to an agreement"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Agreements are reached or come to: reach an agreement, come to an agreement. Not achieve an agreement or find an agreement.",
+        "ru": "К договорённости приходят через reach или come to: reach an agreement, come to an agreement. Не achieve an agreement и не find an agreement."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks how the talks with the design team ended. After two hours, both sides accepted one plan. Answer.",
+          "ru": "Менеджер спрашивает, чем закончились переговоры с дизайнерами. Через два часа обе стороны приняли один план. Ответь.",
+          "answer": "It took two hours, but we reached an agreement."
+        },
+        {
+          "en": "You and your landlord argued about the rent. In the end, you both accepted a small increase. Tell a friend.",
+          "ru": "Вы с арендодателем спорили о цене. В итоге оба согласились на небольшое повышение. Расскажи другу.",
+          "answer": "We finally came to an agreement: a small increase, but not the one he wanted."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After a long discussion, the two teams ___ on the API format.",
+          "answer": "After a long discussion, the two teams reached an agreement on the API format.",
+          "ru": "После долгого обсуждения команды договорились о формате API."
+        },
+        {
+          "text": "If we can't reach an ___, the CTO will decide.",
+          "answer": "If we can't reach an agreement, the CTO will decide.",
+          "ru": "Если не договоримся, решит технический директор."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a conflict with a colleague.” Explain briefly how you and a backend developer found a solution you both accepted.",
+          "ru": "На собеседовании: «Расскажите о конфликте с коллегой». Кратко объясни, как вы с бэкенд-разработчиком нашли решение, которое устроило обоих.",
+          "model": "We disagreed about who should validate the data. We met, listed the risks and reached an agreement: both sides check the key fields."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you and someone else wanted different things but found a deal in the end. What was it?",
+        "ru": "Вспомни, когда вы с кем-то хотели разного, но в итоге договорились. Что это было?"
+      },
+      "examples": [
+        {
+          "en": "We reached an agreement with the client on the new price.",
+          "ru": "Мы договорились с клиентом о новой цене."
+        },
+        {
+          "en": "My brother and I came to an agreement: he cooks, I do the dishes.",
+          "ru": "Мы с братом договорились: он готовит, я мою посуду."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.do-research",
+      "kind": "collocation",
+      "form": "do research",
+      "variants": ["did research", "doing research", "does research", "do … research", "did … research", "doing … research"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Research is uncountable, and you do it: do research, do some research. Not make a research or a research. You can also use the verb: I researched three libraries.",
+        "ru": "Research — неисчисляемое, и его do: do research, do some research. Не make a research и не a research. Можно и глаголом: I researched three libraries."
+      },
+      "cues": [
+        {
+          "en": "Your lead asks which analytics tool you recommend. You haven't decided yet: you need to read and compare first. Answer.",
+          "ru": "Лид спрашивает, какой инструмент аналитики ты советуешь. Ты пока не решил: сначала нужно почитать и сравнить. Ответь.",
+          "answer": "I need to do some research first. I'll have an answer by Thursday."
+        },
+        {
+          "en": "A friend asks how you chose your new laptop. You read reviews and compared models for a week. Explain.",
+          "ru": "Друг спрашивает, как ты выбрал новый ноутбук. Ты неделю читал обзоры и сравнивал модели. Объясни.",
+          "answer": "I did a lot of research. I read reviews and compared models for a week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before the interview, ___ on the company and its products.",
+          "answer": "Before the interview, do some research on the company and its products.",
+          "ru": "Перед собеседованием изучи компанию и её продукты."
+        },
+        {
+          "text": "We did a lot of ___ before choosing the architecture.",
+          "answer": "We did a lot of research before choosing the architecture.",
+          "ru": "Прежде чем выбрать архитектуру, мы многое изучили."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you start working with a technology you don't know?” Answer.",
+          "ru": "На собеседовании: «С чего вы начинаете работу с незнакомой технологией?» Ответь.",
+          "model": "First, I do some research: I read the official docs and look at a few real projects. Then I build a small prototype."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I made a research about payment providers.",
+          "model": "I did some research on payment providers."
+        }
+      ],
+      "own": {
+        "en": "Before your last big purchase or trip, how did you choose? Describe what you read or compared.",
+        "ru": "Как ты выбирал перед последней крупной покупкой или поездкой? Опиши, что ты читал или сравнивал."
+      },
+      "examples": [
+        {
+          "en": "I did some research, and most users actually prefer the old menu.",
+          "ru": "Я немного покопался, и большинству пользователей на самом деле больше нравится старое меню."
+        },
+        {
+          "en": "She's doing research on sleep and memory.",
+          "ru": "Она исследует связь сна и памяти."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.deliver-results",
+      "kind": "collocation",
+      "form": "deliver results",
+      "variants": ["delivered results", "delivering results", "delivers results", "deliver … results", "delivered … results"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "In business English, deliver means “produce what was promised”: deliver results, deliver a project, deliver on time. It's not only about pizza.",
+        "ru": "В деловом английском deliver — «выдать обещанное»: deliver results, deliver a project, deliver on time. Не только про доставку пиццы."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “Why should we hire you?” Say that you always bring real outcomes, not just effort, and give a number.",
+          "ru": "На собеседовании: «Почему мы должны нанять именно вас?» Скажи, что ты всегда даёшь реальный результат, а не просто стараешься, и приведи цифру.",
+          "answer": "Because I deliver results. In my last job, I cut the app's crash rate in half."
+        },
+        {
+          "en": "Your friend's new manager doesn't care about hours, only about outcomes. Explain how she works.",
+          "ru": "Новой начальнице твоего друга неважно, сколько часов ты работаешь, — важен только итог. Объясни, как она работает.",
+          "answer": "She doesn't care when you work, as long as you deliver results."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new team is small, but they ___ fast.",
+          "answer": "The new team is small, but they deliver results fast.",
+          "ru": "Команда новая и небольшая, но результат выдаёт быстро."
+        },
+        {
+          "text": "We need someone who can deliver ___, not just write nice reports.",
+          "answer": "We need someone who can deliver results, not just write nice reports.",
+          "ru": "Нам нужен человек, который даёт результат, а не просто пишет красивые отчёты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a performance review, your manager asks what you're proudest of this year. Mention one result you can measure.",
+          "ru": "На ревью результатов менеджер спрашивает, чем ты больше всего гордишься в этом году. Назови один измеримый результат.",
+          "model": "I'm proudest of the startup time work. It was hard, but it delivered real results: the app now opens twice as fast."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you did that brought a clear, visible outcome. Describe that outcome.",
+        "ru": "Вспомни, что ты сделал с чётким, заметным итогом. Опиши этот итог."
+      },
+      "examples": [
+        {
+          "en": "Our team delivered great results this quarter.",
+          "ru": "В этом квартале наша команда показала отличные результаты."
+        },
+        {
+          "en": "Talk is cheap. I want to see him deliver results.",
+          "ru": "Говорить все умеют. Я хочу видеть от него результат."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.get-approval",
+      "kind": "collocation",
+      "form": "get approval",
+      "variants": ["got approval", "getting approval", "get … approval", "got … approval", "get … approved", "got … approved", "getting … approved"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Approval is the noun: get approval from someone, get approval for something. You can also get something approved: We got the design approved.",
+        "ru": "Approval — существительное: get approval from someone, get approval for something. Можно и так: get something approved — We got the design approved."
+      },
+      "cues": [
+        {
+          "en": "A teammate wants to start using a paid library. Remind him that the manager has to say yes first.",
+          "ru": "Коллега хочет начать пользоваться платной библиотекой. Напомни, что сначала должен дать добро менеджер.",
+          "answer": "We need to get approval from the manager first. It costs money."
+        },
+        {
+          "en": "Your lead asks about the new design. The client said yes to it this morning. Tell her.",
+          "ru": "Лид спрашивает о новом дизайне. Клиент сегодня утром его одобрил. Скажи ей.",
+          "answer": "Good news: we got the design approved this morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We can't start until we ___ from the security team.",
+          "answer": "We can't start until we get approval from the security team.",
+          "ru": "Мы не можем начать, пока не получим одобрение от службы безопасности."
+        },
+        {
+          "text": "It took three weeks to get the budget ___.",
+          "answer": "It took three weeks to get the budget approved.",
+          "ru": "Утвердить бюджет удалось только за три недели."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you deal with slow decisions in big companies?” Give an example of how you got management to say yes faster.",
+          "ru": "На собеседовании: «Как вы справляетесь с медленными решениями в больших компаниях?» Приведи пример, как ты быстрее добился согласия руководства.",
+          "model": "I prepare a one-page summary with the costs and risks. Last time, that helped us get approval in two days instead of two weeks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you needed permission for — at work, at school or from family. How long did it take?",
+        "ru": "Вспомни, на что тебе нужно было разрешение — на работе, в учёбе или от семьи. Сколько времени это заняло?"
+      },
+      "examples": [
+        {
+          "en": "We got approval for two more developers.",
+          "ru": "Нам одобрили ещё двух разработчиков."
+        },
+        {
+          "en": "You'll need your landlord's approval to have a dog.",
+          "ru": "Чтобы завести собаку, нужно согласие арендодателя."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.cut-costs",
+      "kind": "collocation",
+      "form": "cut costs",
+      "variants": ["cut … costs", "cutting costs", "cutting … costs", "cuts … costs"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks why his company stopped paying for team lunches. The company needs to spend less money. Explain.",
+          "ru": "Друг спрашивает, почему его компания перестала оплачивать командные обеды. Компании нужно тратить меньше денег. Объясни.",
+          "answer": "They're probably trying to cut costs this year."
+        },
+        {
+          "en": "At an interview: “Have you ever saved your company money?” You moved the app's images to a cheaper storage service. Answer.",
+          "ru": "На собеседовании: «Вам доводилось экономить деньги компании?» Ты перенёс картинки приложения в более дешёвое хранилище. Ответь.",
+          "answer": "Yes. I moved our images to a cheaper storage service, and we cut our server costs by thirty percent."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The company is ___, so there's no budget for conferences this year.",
+          "answer": "The company is cutting costs, so there's no budget for conferences this year.",
+          "ru": "Компания урезает расходы, так что денег на конференции в этом году нет."
+        },
+        {
+          "text": "We moved to a smaller office to cut ___.",
+          "answer": "We moved to a smaller office to cut costs.",
+          "ru": "Мы переехали в офис поменьше, чтобы сократить расходы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager wants to turn off all automated tests to save on servers. You disagree: bugs in production cost more. Answer.",
+          "ru": "Менеджер хочет отключить все автотесты, чтобы сэкономить на серверах. Ты не согласен: баги на проде обходятся дороже. Ответь.",
+          "model": "I understand we need to cut costs, but bugs in production will cost us much more than the test servers."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How have you tried to spend less money recently — at home or at work?",
+        "ru": "Как ты в последнее время пытался тратить меньше денег — дома или на работе?"
+      },
+      "examples": [
+        {
+          "en": "Cutting costs is fine, but not at the expense of quality.",
+          "ru": "Сокращать расходы можно, но не за счёт качества."
+        },
+        {
+          "en": "We cut our electricity costs with a smart thermostat.",
+          "ru": "Мы сократили расходы на электричество с помощью умного термостата."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.handle-requests",
+      "kind": "collocation",
+      "form": "handle requests",
+      "variants": ["handle … requests", "handled … requests", "handling … requests", "handles … requests", "handle … request", "handled … request", "handling … request"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Handle = deal with or manage: handle requests, handle complaints, handle errors. In code too: the server handles a thousand requests per second.",
+        "ru": "Handle — обрабатывать, разбираться: handle requests, handle complaints, handle errors. И в коде тоже: the server handles a thousand requests per second."
+      },
+      "cues": [
+        {
+          "en": "A new teammate asks who answers questions from the support team this week. It's you.",
+          "ru": "Новый коллега спрашивает, кто на этой неделе отвечает на вопросы от поддержки. Это ты.",
+          "answer": "I'm handling support requests this week, so just send them to me."
+        },
+        {
+          "en": "At an interview: “How much traffic does your backend get?” At peak, your servers process about two thousand calls per second. Answer.",
+          "ru": "На собеседовании: «Какая нагрузка на ваш бэкенд?» В пике серверы обрабатывают около двух тысяч обращений в секунду. Ответь.",
+          "answer": "At peak, our servers handle about two thousand requests per second."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our support team ___ from users in six languages.",
+          "answer": "Our support team handles requests from users in six languages.",
+          "ru": "Наша поддержка обрабатывает обращения пользователей на шести языках."
+        },
+        {
+          "text": "Who's handling the client's ___ for a new logo?",
+          "answer": "Who's handling the client's request for a new logo?",
+          "ru": "Кто занимается просьбой клиента о новом логотипе?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager wants one developer to answer all the small asks from marketing. You think it takes too much of his time. Suggest a better way.",
+          "ru": "Менеджер хочет, чтобы один разработчик отвечал на все мелкие просьбы маркетинга. Ты считаешь, что это отнимает у него слишком много времени. Предложи вариант получше.",
+          "model": "Handling all those requests alone takes half his week. Let's collect them on one board and review them once a week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do people usually ask you for — at work or at home? How do you deal with it?",
+        "ru": "С какими просьбами к тебе обычно обращаются — на работе или дома? Как ты с ними справляешься?"
+      },
+      "examples": [
+        {
+          "en": "We hired two more people to handle customer requests.",
+          "ru": "Мы наняли ещё двух человек, чтобы обрабатывать обращения клиентов."
+        },
+        {
+          "en": "The new server can handle ten times more requests.",
+          "ru": "Новый сервер выдерживает в десять раз больше запросов."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.a-top-priority",
+      "kind": "collocation",
+      "form": "a top priority",
+      "variants": ["top priority", "top priorities"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your lead asks what you're doing first today. The app crashes on login for some users, and nothing is more important. Answer.",
+          "ru": "Лид спрашивает, чем ты займёшься сегодня в первую очередь. У части пользователей приложение падает при входе, и нет ничего важнее. Ответь.",
+          "answer": "The login crash. It's our top priority right now."
+        },
+        {
+          "en": "A friend asks if you'll travel this summer. You're saving for an apartment, and that comes before everything else.",
+          "ru": "Друг спрашивает, поедешь ли ты куда-нибудь этим летом. Ты копишь на квартиру, и это важнее всего остального.",
+          "answer": "Probably not. Saving for the apartment is my top priority this year."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "User privacy is ___ for our team.",
+          "answer": "User privacy is a top priority for our team.",
+          "ru": "Конфиденциальность пользователей — один из главных приоритетов нашей команды."
+        },
+        {
+          "text": "Fixing the payment bug is our top ___ this week.",
+          "answer": "Fixing the payment bug is our top priority this week.",
+          "ru": "Починить баг с оплатой — наша главная задача на этой неделе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What matters most to you when you join a new team?” Name the most important thing and explain.",
+          "ru": "На собеседовании: «Что для вас главное, когда вы приходите в новую команду?» Назови самое важное и объясни.",
+          "model": "My top priority is to understand the product and the people. Code comes second."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's the most important thing in your life or work right now? Say why.",
+        "ru": "Что сейчас самое важное в твоей жизни или работе? Скажи почему."
+      },
+      "examples": [
+        {
+          "en": "Security is a top priority, so every release gets a security check.",
+          "ru": "Безопасность — главный приоритет, поэтому каждый релиз проходит проверку безопасности."
+        },
+        {
+          "en": "Right now, my kids are my top priority.",
+          "ru": "Сейчас мои дети для меня важнее всего."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.a-long-term-goal",
+      "kind": "collocation",
+      "form": "a long-term goal",
+      "variants": ["long-term goal", "long-term goals"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Long-term and short-term go before a noun, with a hyphen: a long-term goal, a short-term plan. Without a noun, say in the long term or just long term: Long term, I want to lead a team.",
+        "ru": "Long-term и short-term ставятся перед существительным, через дефис: a long-term goal, a short-term plan. Без существительного говорят in the long term или просто long term: Long term, I want to lead a team."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “Where do you see yourself in five years?” Say that your big aim is to become a tech lead.",
+          "ru": "На собеседовании: «Кем вы видите себя через пять лет?» Скажи, что твоя большая цель — стать техлидом.",
+          "answer": "My long-term goal is to become a tech lead and help other developers grow."
+        },
+        {
+          "en": "A friend asks why you're learning Spanish so slowly but every day. Explain that you want to live in Spain one day.",
+          "ru": "Друг спрашивает, почему ты учишь испанский так медленно, но каждый день. Объясни, что хочешь когда-нибудь жить в Испании.",
+          "answer": "It's a long-term goal. One day, I'd like to live in Spain."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our ___ is to make the app work fully offline.",
+          "answer": "Our long-term goal is to make the app work fully offline.",
+          "ru": "Наша долгосрочная цель — чтобы приложение полностью работало без сети."
+        },
+        {
+          "text": "Paying off the mortgage is a long-term ___, not a one-year plan.",
+          "answer": "Paying off the mortgage is a long-term goal, not a one-year plan.",
+          "ru": "Выплатить ипотеку — долгосрочная цель, а не план на год."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a one-on-one, your manager asks what you want from your career — not just this year. Answer.",
+          "ru": "На встрече один на один менеджер спрашивает, чего ты хочешь от карьеры — не только в этом году. Ответь.",
+          "model": "This year, I want to get better at system design. My long-term goal is to become an architect."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one big thing you want to achieve in the next five or ten years and one small step toward it.",
+        "ru": "Назови одну большую цель на ближайшие пять-десять лет и один маленький шаг к ней."
+      },
+      "examples": [
+        {
+          "en": "We have short-term tasks and long-term goals, and both matter.",
+          "ru": "У нас есть текущие задачи и долгосрочные цели, и важно и то и другое."
+        },
+        {
+          "en": "Buying a house is our long-term goal.",
+          "ru": "Купить дом — наша долгосрочная цель."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.make-changes-to",
+      "kind": "collocation",
+      "form": "make changes to …",
+      "variants": ["made changes to …", "making changes to …", "make a change to …", "made a change to …", "make … changes to …", "made … changes to …", "making … changes to …", "make … change to …", "made … change to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You make changes, not do changes. The preposition is to: make changes to the code, to the design, to the plan. Not in.",
+        "ru": "Изменения make, а не do. Предлог — to: make changes to the code, to the design, to the plan. Не in."
+      },
+      "cues": [
+        {
+          "en": "Your lead asks why the tests are failing. You updated the login code an hour ago. Explain.",
+          "ru": "Лид спрашивает, почему падают тесты. Ты час назад поменял код входа. Объясни.",
+          "answer": "That's probably me. I made some changes to the login code an hour ago."
+        },
+        {
+          "en": "Your friend asks if your wedding plan is final. You and your partner decided to switch the venue. Answer.",
+          "ru": "Друг спрашивает, окончательный ли у вас план свадьбы. Вы с партнёром решили сменить площадку. Ответь.",
+          "answer": "Almost. We made one change to the plan: a different venue."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please don't ___ the main branch without a review.",
+          "answer": "Please don't make changes to the main branch without a review.",
+          "ru": "Пожалуйста, не вносите изменения в основную ветку без ревью."
+        },
+        {
+          "text": "The client wants to make a few changes ___ the design.",
+          "answer": "The client wants to make a few changes to the design.",
+          "ru": "Клиент хочет внести в дизайн несколько правок."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What did you do when you joined a project with messy code?” Say you improved it step by step, not all at once.",
+          "ru": "На собеседовании: «Что вы делали, когда пришли на проект с запутанным кодом?» Скажи, что улучшал его постепенно, а не всё сразу.",
+          "model": "I didn't rewrite everything. I made small changes to the code every week, always with tests."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I did some changes in the settings screen.",
+          "model": "I made some changes to the settings screen."
+        }
+      ],
+      "own": {
+        "en": "Think of something you updated recently — in your home, your routine or your code. What exactly is different now?",
+        "ru": "Вспомни, что ты недавно поменял — дома, в распорядке дня или в коде. Что именно теперь по-другому?"
+      },
+      "examples": [
+        {
+          "en": "We made a lot of changes to the onboarding after user tests.",
+          "ru": "После пользовательских тестов мы сильно переделали онбординг."
+        },
+        {
+          "en": "I'd like to make a small change to our plan for Saturday.",
+          "ru": "Хочу немного поменять наш план на субботу."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.reach-a-goal",
+      "kind": "collocation",
+      "form": "reach a goal",
+      "variants": ["reach … goal", "reached … goal", "reaching … goal", "reach … goals", "reached … goals", "achieve … goal", "achieved … goal", "achieve … goals", "achieved … goals"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In speech, reach a goal is the most common; achieve a goal sounds a bit more formal. With numbers, Americans also say hit: we hit our target.",
+        "ru": "В речи чаще всего reach a goal; achieve a goal звучит чуть официальнее. С цифрами американцы говорят ещё hit: we hit our target."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “Tell me about something you planned for yourself.” You wanted to read twenty tech books in a year, and you did. Answer.",
+          "ru": "На собеседовании: «Расскажите о том, что вы себе наметили». Ты хотел прочитать за год двадцать технических книг — и прочитал. Ответь.",
+          "answer": "Last year, I wanted to read twenty tech books, and I reached that goal in November."
+        },
+        {
+          "en": "Your team wanted to bring crash-free sessions to 99.9%. This month, you did it. Tell the team.",
+          "ru": "Команда хотела довести долю сессий без падений до 99,9 %. В этом месяце вам это удалось. Скажи команде.",
+          "answer": "Great news, everyone: we reached our goal of 99.9% crash-free sessions!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ three weeks early.",
+          "answer": "We reached our goal three weeks early.",
+          "ru": "Мы достигли цели на три недели раньше."
+        },
+        {
+          "text": "If we reach this ___, everyone gets a bonus.",
+          "answer": "If we reach this goal, everyone gets a bonus.",
+          "ru": "Если достигнем этой цели, все получат премию."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend is upset: she wanted to lose ten kilos but lost only six. Cheer her up.",
+          "ru": "Подруга расстроена: хотела сбросить десять килограммов, а сбросила только шесть. Подбодри её.",
+          "model": "Six kilos is great! You're very close, and you'll reach your goal in a couple of months."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you wanted to do and finally did — big or small. How did you get there?",
+        "ru": "Назови то, чего ты хотел добиться и наконец добился, — большое или маленькое. Как тебе это удалось?"
+      },
+      "examples": [
+        {
+          "en": "We didn't reach our goal this quarter, but we got close.",
+          "ru": "В этом квартале мы не достигли цели, но были близко."
+        },
+        {
+          "en": "Small steps every day help you reach big goals.",
+          "ru": "Маленькие шаги каждый день помогают достигать больших целей."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.in-charge-of",
+      "kind": "collocation",
+      "form": "in charge of …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Be in charge of = be the person who controls something and makes decisions about it. It's close to responsible for, but stresses leading: I was in charge of the release.",
+        "ru": "Be in charge of — руководить чем-то, принимать по этому решения. Близко к responsible for, но подчёркивает именно управление: I was in charge of the release."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “What was your role in the redesign?” You led the Android part and made the decisions there. Answer.",
+          "ru": "На собеседовании: «Какова была ваша роль в редизайне?» Ты руководил Android-частью и принимал по ней решения. Ответь.",
+          "answer": "I was in charge of the Android part, from the architecture to the release."
+        },
+        {
+          "en": "You arrive at a hotel, and there's a problem with your booking. Ask the receptionist who can decide on it.",
+          "ru": "Ты приезжаешь в отель, а с бронью проблема. Спроси администратора, кто может принять решение.",
+          "answer": "Could I speak to the person in charge of bookings, please?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Who's ___ the release this week?",
+          "answer": "Who's in charge of the release this week?",
+          "ru": "Кто на этой неделе отвечает за релиз?"
+        },
+        {
+          "text": "My sister is in ___ of the music at the wedding.",
+          "answer": "My sister is in charge of the music at the wedding.",
+          "ru": "За музыку на свадьбе отвечает моя сестра."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new developer is confused about who decides on design questions. Explain that one person, Maria, makes those decisions.",
+          "ru": "Новый разработчик не понимает, кто решает вопросы дизайна. Объясни, что такие решения принимает один человек — Мария.",
+          "model": "Maria is in charge of design. If you have a question about a screen, ask her first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about something you led or organized — a project, an event, a family trip.",
+        "ru": "Расскажи о чём-то, чем ты руководил или что организовывал, — проекте, мероприятии, семейной поездке."
+      },
+      "examples": [
+        {
+          "en": "I'm in charge of our CI pipeline, so if the build breaks, it's on me.",
+          "ru": "Я отвечаю за наш CI, так что если сборка ломается — это на мне."
+        },
+        {
+          "en": "Who's in charge here?",
+          "ru": "Кто здесь главный?"
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.out-of-scope",
+      "kind": "collocation",
+      "form": "out of scope",
+      "variants": ["outside the scope of …", "outside … scope"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Scope is what a project or a task includes. Out of scope = not part of this project or task. Scope creep is when new tasks keep sneaking in.",
+        "ru": "Scope — то, что входит в проект или задачу. Out of scope — не входит в этот проект или задачу. Scope creep — когда в проект постоянно просачиваются новые задачи."
+      },
+      "cues": [
+        {
+          "en": "The client asks you to add a chat to the app, but the contract only covers a catalog and payments. Answer politely.",
+          "ru": "Клиент просит добавить в приложение чат, но договор покрывает только каталог и оплату. Вежливо ответь.",
+          "answer": "A chat is out of scope for this contract, but we can discuss it as a second phase."
+        },
+        {
+          "en": "In a code review, a teammate asks you to also refactor the whole network layer. That's not part of your task. Say so.",
+          "ru": "На код-ревью коллега просит заодно переписать весь сетевой слой. Это не входит в твою задачу. Скажи об этом.",
+          "answer": "Good idea, but it's out of scope for this pull request. I'll create a separate ticket."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Tablet support is ___ for now. We'll do phones first.",
+          "answer": "Tablet support is out of scope for now. We'll do phones first.",
+          "ru": "Поддержка планшетов пока не входит в проект. Сначала сделаем телефоны."
+        },
+        {
+          "text": "Sorry, that's out of ___ for this sprint.",
+          "answer": "Sorry, that's out of scope for this sprint.",
+          "ru": "Извини, в этот спринт это не входит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when the client keeps adding new requests in the middle of a project?” Answer.",
+          "ru": "На собеседовании: «Что вы делаете, если клиент посреди проекта всё добавляет новые пожелания?» Ответь.",
+          "model": "I'm open about it. I explain that the new request is out of scope and show how it affects the deadline. Then the client decides."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you were asked to do more than you agreed to — at work or at home. What did you say?",
+        "ru": "Вспомни, когда тебя попросили сделать больше, чем договаривались, — на работе или дома. Что ты ответил?"
+      },
+      "examples": [
+        {
+          "en": "Dark mode is out of scope, but we'll add it later.",
+          "ru": "Тёмная тема в этот проект не входит, но мы добавим её позже."
+        },
+        {
+          "en": "Let's stay focused. That question is outside the scope of this meeting.",
+          "ru": "Давайте не отвлекаться. Этот вопрос выходит за рамки встречи."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.have-an-impact-on",
+      "kind": "collocation",
+      "form": "have an impact on …",
+      "variants": ["had an impact on …", "has an impact on …", "having an impact on …", "make an impact on …", "made an impact on …", "have a … impact on …", "had a … impact on …", "has a … impact on …", "made a … impact on …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Have an impact on something, with on: Remote work had a big impact on our team. Not impact to or influence to. Make an impact also works and sounds a bit more personal.",
+        "ru": "Have an impact on something — с предлогом on: Remote work had a big impact on our team. Не impact to и не influence to. Make an impact тоже можно, звучит чуть личнее."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “What change are you most proud of?” Your new caching made the app much faster for millions of users. Answer.",
+          "ru": "На собеседовании: «Каким изменением вы гордитесь больше всего?» Твоё новое кеширование сильно ускорило приложение для миллионов пользователей. Ответь.",
+          "answer": "The new caching. It had a big impact on app speed for millions of users."
+        },
+        {
+          "en": "A friend asks if moving to a quieter area changed anything. You sleep much better now. Answer.",
+          "ru": "Друг спрашивает, изменил ли что-нибудь переезд в более тихий район. Ты теперь гораздо лучше спишь. Ответь.",
+          "answer": "Yes, it had a huge impact on my sleep."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Bad reviews ___ our downloads last month.",
+          "answer": "Bad reviews had an impact on our downloads last month.",
+          "ru": "В прошлом месяце плохие отзывы сказались на числе скачиваний."
+        },
+        {
+          "text": "Small habits can have a big impact ___ your health.",
+          "answer": "Small habits can have a big impact on your health.",
+          "ru": "Маленькие привычки могут сильно влиять на здоровье."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your PM asks why you want to spend a sprint on app speed instead of new features. Explain why speed matters to the business.",
+          "ru": "Продакт спрашивает, почему ты хочешь потратить спринт на скорость приложения, а не на новые функции. Объясни, почему скорость важна для бизнеса.",
+          "model": "Speed has a direct impact on sales. When the checkout is slow, people just leave."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a person, a book or an event that changed your life or career. How did it change it?",
+        "ru": "Назови человека, книгу или событие, которые изменили твою жизнь или карьеру. Как именно?"
+      },
+      "examples": [
+        {
+          "en": "I want a job where my work has a real impact on people.",
+          "ru": "Хочу работу, где мой труд реально что-то меняет в жизни людей."
+        },
+        {
+          "en": "The new manager made a big impact on the team in her first month.",
+          "ru": "Новая начальница за первый месяц сильно изменила команду."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.pay-off",
+      "kind": "phrasal",
+      "form": "pay off",
+      "variants": ["paid off", "pays off", "paying off"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Pay off = bring good results after effort or risk: All that practice paid off. It also means paying back all of a debt: pay off a loan.",
+        "ru": "Pay off — окупиться, принести результат после усилий или риска: All that practice paid off. А ещё — полностью выплатить долг: pay off a loan."
+      },
+      "cues": [
+        {
+          "en": "You spent a month writing tests for the app. Now releases are calm and easy. Tell a colleague the effort was worth it.",
+          "ru": "Ты месяц писал тесты для приложения. Теперь релизы проходят спокойно и легко. Скажи коллеге, что усилия того стоили.",
+          "answer": "All those weeks of writing tests really paid off. Releases are so calm now."
+        },
+        {
+          "en": "Your friend trained for a marathon for a year and finished in under four hours. Congratulate her.",
+          "ru": "Подруга целый год готовилась к марафону и пробежала его быстрее чем за четыре часа. Поздравь её.",
+          "answer": "Congratulations! All that training paid off."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We took a risk with the new design, and it ___.",
+          "answer": "We took a risk with the new design, and it paid off.",
+          "ru": "Мы рискнули с новым дизайном, и это окупилось."
+        },
+        {
+          "text": "Learning English is slow, but it will pay ___.",
+          "answer": "Learning English is slow, but it will pay off.",
+          "ru": "Английский учится медленно, но это окупится."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you spend your free time on open-source projects?” Explain that it helped your career.",
+          "ru": "На собеседовании: «Зачем вы тратили свободное время на open-source-проекты?» Объясни, что это помогло твоей карьере.",
+          "model": "I learned a lot from other developers' code reviews. It paid off: that's how I got my last job."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an effort that brought you good results later — studies, sport, saving money. Talk about it.",
+        "ru": "Вспомни усилия, которые позже принесли тебе хороший результат, — учёба, спорт, накопления. Расскажи об этом."
+      },
+      "examples": [
+        {
+          "en": "Hard work pays off, but so does rest.",
+          "ru": "Упорный труд окупается, но и отдых тоже."
+        },
+        {
+          "en": "We finally paid off the car loan!",
+          "ru": "Мы наконец выплатили кредит за машину!"
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.meet-expectations",
+      "kind": "collocation",
+      "form": "meet … expectations",
+      "variants": ["met … expectations", "meets … expectations", "meeting … expectations", "exceed … expectations", "exceeded … expectations", "exceeds … expectations"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Expectations are met (or not met), and the best results exceed them. Not justify expectations — that's a word-for-word translation of «оправдать ожидания».",
+        "ru": "Ожидания meet (оправдывают) или exceed (превосходят). Не justify expectations — это дословный перевод «оправдать ожидания»."
+      },
+      "cues": [
+        {
+          "en": "A friend asks about the expensive hotel you stayed at. It was exactly as good as you hoped. Answer.",
+          "ru": "Друг спрашивает о дорогом отеле, где ты останавливался. Он был ровно настолько хорош, как ты надеялся. Ответь.",
+          "answer": "It was worth it. It met all my expectations."
+        },
+        {
+          "en": "At an interview: “How did your last project go?” The results were even better than the client hoped. Answer.",
+          "ru": "На собеседовании: «Как прошёл ваш последний проект?» Результат оказался даже лучше, чем надеялся клиент. Ответь.",
+          "answer": "Really well. The app exceeded the client's expectations: the rating went from 3.8 to 4.6."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new phone didn't ___. The battery is terrible.",
+          "answer": "The new phone didn't meet my expectations. The battery is terrible.",
+          "ru": "Новый телефон меня разочаровал: батарея ужасная."
+        },
+        {
+          "text": "Our first release exceeded all ___.",
+          "answer": "Our first release exceeded all expectations.",
+          "ru": "Наш первый релиз превзошёл все ожидания."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a performance review, your manager says your year was very good. Thank her and say what you want to improve next year.",
+          "ru": "На ревью результатов менеджер говорит, что год у тебя был очень хорошим. Поблагодари и скажи, что хочешь улучшить в следующем году.",
+          "model": "Thank you. I'm glad I met your expectations. Next year, I'd like to improve my system design skills."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I hope I justified your expectations.",
+          "model": "I hope I met your expectations."
+        }
+      ],
+      "own": {
+        "en": "Think of a movie, a trip or a purchase that was better or worse than you hoped. Talk about it.",
+        "ru": "Вспомни фильм, поездку или покупку, которые оказались лучше или хуже, чем ты надеялся. Расскажи."
+      },
+      "examples": [
+        {
+          "en": "The sequel didn't meet fans' expectations.",
+          "ru": "Продолжение не оправдало ожиданий фанатов."
+        },
+        {
+          "en": "We try to exceed expectations, not just meet them.",
+          "ru": "Мы стараемся превзойти ожидания, а не просто оправдать их."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.save-time",
+      "kind": "collocation",
+      "form": "save time",
+      "variants": ["save … time", "saves … time", "saved … time", "saving … time", "saves time", "saving time"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A new teammate asks why you use code templates in the IDE. They let you write common code much faster. Explain.",
+          "ru": "Новый коллега спрашивает, зачем ты пользуешься шаблонами кода в IDE. С ними типовой код пишется гораздо быстрее. Объясни.",
+          "answer": "They save a lot of time. I don't type the same code again and again."
+        },
+        {
+          "en": "A friend asks why you order groceries online. You don't have to go to the store anymore.",
+          "ru": "Друг спрашивает, почему ты заказываешь продукты онлайн. Тебе больше не нужно ходить в магазин.",
+          "answer": "It saves me so much time. I don't have to go to the store anymore."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's split the work. It'll ___.",
+          "answer": "Let's split the work. It'll save time.",
+          "ru": "Давайте разделим работу. Так будет быстрее."
+        },
+        {
+          "text": "The new script saves us ___ every release.",
+          "answer": "The new script saves us a lot of time every release.",
+          "ru": "Новый скрипт экономит нам кучу времени на каждом релизе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Have you ever improved your team's process?” You automated the screenshots for the app store. Say how it helped.",
+          "ru": "На собеседовании: «Вы когда-нибудь улучшали процессы в команде?» Ты автоматизировал скриншоты для магазина приложений. Скажи, чем это помогло.",
+          "model": "Yes. I automated our store screenshots. It saves the team a lot of time — about a day on every release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What trick or tool helps you do things faster in daily life or at work?",
+        "ru": "Какой приём или инструмент помогает тебе делать что-то быстрее в жизни или на работе?"
+      },
+      "examples": [
+        {
+          "en": "To save time, I'll skip the intro and go straight to the demo.",
+          "ru": "Чтобы сэкономить время, пропущу вступление и сразу перейду к демо."
+        },
+        {
+          "en": "Cooking for the whole week on Sunday saves me a lot of time.",
+          "ru": "Готовить на всю неделю в воскресенье — большая экономия времени."
+        }
+      ]
+    },
+    {
+      "id": "work-collocations-projects-and-results.make-a-difference",
+      "kind": "collocation",
+      "form": "make a difference",
+      "variants": ["made a difference", "makes a difference", "making a difference", "make a … difference", "made a … difference", "makes a … difference"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Make a difference = have an important, usually good effect. With make, not do. You can add big, real or huge: It made a huge difference.",
+        "ru": "Make a difference — заметно (обычно к лучшему) повлиять, изменить ситуацию. С make, а не do. Можно усилить: big, real, huge — It made a huge difference."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks if the new code review rules helped. The number of bugs dropped a lot. Answer.",
+          "ru": "Коллега спрашивает, помогли ли новые правила код-ревью. Багов стало гораздо меньше. Ответь.",
+          "answer": "Yes, they made a big difference. We have far fewer bugs now."
+        },
+        {
+          "en": "At an interview: “Why do you want to work on healthcare apps?” Say you want your work to really help people.",
+          "ru": "На собеседовании: «Почему вы хотите работать над медицинскими приложениями?» Скажи, что хочешь, чтобы твоя работа по-настоящему помогала людям.",
+          "answer": "I want to make a difference. It feels good when an app actually helps people."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A good chair ___ when you sit at a desk all day.",
+          "answer": "A good chair makes a big difference when you sit at a desk all day.",
+          "ru": "Хороший стул очень важен, когда весь день сидишь за столом."
+        },
+        {
+          "text": "Even small donations make a ___.",
+          "answer": "Even small donations make a difference.",
+          "ru": "Даже небольшие пожертвования что-то меняют."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team doubts that a five-minute daily look at crash reports is useful. You've done it for a month and seen real results. Convince them.",
+          "ru": "Команда сомневается, что ежедневный пятиминутный просмотр отчётов о падениях полезен. Ты делаешь это уже месяц и видишь реальный результат. Убеди их.",
+          "model": "Trust me, it makes a real difference. In one month, we caught three crashes before users complained."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small change in your life that turned out to be really important. Talk about it.",
+        "ru": "Вспомни небольшое изменение в своей жизни, которое оказалось по-настоящему важным. Расскажи о нём."
+      },
+      "examples": [
+        {
+          "en": "A good mentor makes a huge difference for juniors.",
+          "ru": "Хороший наставник очень много значит для джунов."
+        },
+        {
+          "en": "Does it make a difference if I pay in cash?",
+          "ru": "А есть разница, если я заплачу наличными?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1471 @@
+{
+  "id": "code-review-conversations",
+  "stage": 2,
+  "order": 300,
+  "title": {
+    "en": "Code review",
+    "ru": "Код-ревью"
+  },
+  "benefit": {
+    "en": "Ask for a review, question someone's code politely, suggest changes and close the discussion without hurting anyone.",
+    "ru": "Просить о ревью, вежливо задавать вопросы к чужому коду, предлагать правки и закрывать обсуждение, никого не обидев."
+  },
+  "items": [
+    {
+      "id": "code-review-conversations.open-a-pull-request",
+      "kind": "collocation",
+      "form": "open a pull request",
+      "variants": [
+        "opened a pull request",
+        "opening a pull request",
+        "open a PR",
+        "opened a PR",
+        "opens a pull request"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "You open (or create) a pull request, others review it, and then you merge it. In speech, it's often just a PR [pee-ar].",
+        "ru": "Pull request открывают (open, create), другие его смотрят (review), потом его вливают (merge). В речи чаще просто PR [пи-ар]."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what you do when your code for a task is ready. You send it to the team for review on GitHub.",
+          "ru": "Интервьюер спрашивает, что ты делаешь, когда код по задаче готов. Ты отправляешь его команде на ревью в GitHub.",
+          "answer": "I open a pull request and ask two people to review it."
+        },
+        {
+          "en": "A new teammate has finished his first fix on his own branch and doesn't know how to show it to the team. Tell him the next step.",
+          "ru": "Новый коллега закончил первое исправление в своей ветке и не знает, как показать его команде. Подскажи следующий шаг.",
+          "answer": "Now open a pull request, and we'll review it today."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ an hour ago, and I already have three reviews.",
+          "answer": "I opened a pull request an hour ago, and I already have three reviews.",
+          "ru": "Я открыл пулреквест час назад, и у меня уже три ревью."
+        },
+        {
+          "text": "Found a typo in our open-source docs? Fix it and open a ___.",
+          "answer": "Found a typo in our open-source docs? Fix it and open a pull request.",
+          "ru": "Нашёл опечатку в нашей открытой документации? Исправь и открой пулреквест."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How does a new feature get into your app?” Describe the path from your branch to the main one.",
+          "ru": "На собеседовании: «Как новая функция попадает в ваше приложение?» Опиши путь от твоей ветки до основной.",
+          "model": "I work in my own branch, then I open a pull request. After two approvals and green tests, we merge it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What was your last change in a project about? Tell how you showed it to the team.",
+        "ru": "О чём было твоё последнее изменение в проекте? Расскажи, как ты показал его команде."
+      },
+      "examples": [
+        {
+          "en": "Please run the tests before you open a pull request.",
+          "ru": "Пожалуйста, запускай тесты, прежде чем открывать пулреквест."
+        },
+        {
+          "en": "She opens a pull request almost every day.",
+          "ru": "Она открывает пулреквесты почти каждый день."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.could-you-take-a-look-at",
+      "kind": "pattern",
+      "form": "Could you take a look at …?",
+      "variants": [
+        "Can you take a look at …?",
+        "take a look at …",
+        "took a look at …",
+        "take a quick look at …",
+        "taking a look at …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A soft way to ask for a review or an opinion. Take a look at something; without an object, no at: Could you take a look?",
+        "ru": "Мягкая просьба проверить или высказать мнение. Take a look at something; без объекта at не нужно: Could you take a look?"
+      },
+      "cues": [
+        {
+          "en": "Your pull request has been waiting since morning. Politely ask a teammate to check it.",
+          "ru": "Твой пулреквест ждёт с утра. Вежливо попроси коллегу проверить его.",
+          "answer": "Could you take a look at my pull request when you have a minute?"
+        },
+        {
+          "en": "Your car makes a strange noise. Your neighbor is a mechanic. Politely ask him to check the engine.",
+          "ru": "Машина издаёт странный звук, а твой сосед — механик. Вежливо попроси его проверить двигатель.",
+          "answer": "Could you take a look at my engine? It makes a strange noise."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've changed the intro of my cover letter. ___ look at it before I send it?",
+          "answer": "I've changed the intro of my cover letter. Could you take a look at it before I send it?",
+          "ru": "Я поменял начало сопроводительного письма. Посмотришь, прежде чем я отправлю?"
+        },
+        {
+          "text": "The doctor ___ at my knee and said it was nothing serious.",
+          "answer": "The doctor took a look at my knee and said it was nothing serious.",
+          "ru": "Врач посмотрел моё колено и сказал, что ничего серьёзного."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've written a tricky piece of code for payments, and you want your most experienced teammate to check only that part. She's busy. Ask.",
+          "ru": "Ты написал сложный кусок кода для платежей и хочешь, чтобы самая опытная коллега проверила только его. Она занята. Попроси.",
+          "model": "Hi! Could you take a look at the payment part? It's about fifty lines, and I'm not sure about the error cases."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it more polite.",
+            "ru": "Скажи вежливее."
+          },
+          "source": "Check my code.",
+          "model": "Could you take a look at my code, please?"
+        }
+      ],
+      "own": {
+        "en": "What would you like someone experienced to check for you: your resume, your code, your plan? Ask them.",
+        "ru": "Что ты хотел бы показать опытному человеку: резюме, код, план? Попроси его посмотреть."
+      },
+      "examples": [
+        {
+          "en": "Could you take a look at these photos? Which one is better?",
+          "ru": "Посмотришь на эти фото? Какое лучше?"
+        },
+        {
+          "en": "I'll take a look at your changes after lunch.",
+          "ru": "Посмотрю твои изменения после обеда."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.leave-a-comment",
+      "kind": "collocation",
+      "form": "leave a comment",
+      "variants": [
+        "left a comment",
+        "leave comments",
+        "leaving comments",
+        "leave … comments",
+        "left … comments",
+        "leaves comments",
+        "leave a … comment",
+        "left a … comment"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You leave a comment on something: on the pull request, on the post. Leave – left – left.",
+        "ru": "Leave a comment on something: on the pull request, on the post — предлог on, а не to. Leave – left – left."
+      },
+      "cues": [
+        {
+          "en": "You've checked a teammate's code and written two small remarks next to the lines. Let her know that they're there.",
+          "ru": "Ты проверил код коллеги и написал рядом со строками два небольших замечания. Скажи ей, что они там есть.",
+          "answer": "I left a couple of comments. Nothing serious."
+        },
+        {
+          "en": "A friend liked a cooking video and wants to thank the author. Suggest writing something under it.",
+          "ru": "Подруге понравилось кулинарное видео, и она хочет поблагодарить автора. Предложи написать что-нибудь под ним.",
+          "answer": "Just leave a comment under the video. Authors love that."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If a line isn't clear to you, ___ right next to it, and I'll explain.",
+          "answer": "If a line isn't clear to you, leave a comment right next to it, and I'll explain.",
+          "ru": "Если какая-то строка непонятна, оставь комментарий прямо рядом с ней, и я объясню."
+        },
+        {
+          "text": "Somebody ___ a rude comment under my photo, so I deleted it.",
+          "answer": "Somebody left a rude comment under my photo, so I deleted it.",
+          "ru": "Кто-то оставил под моим фото грубый комментарий, и я его удалил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you review code when you don't agree with something?” Say what you write and how you explain it.",
+          "ru": "На собеседовании: «Как вы проводите ревью, если с чем-то не согласны?» Скажи, что ты пишешь и как это объясняешь.",
+          "model": "I leave a comment with a question, not an order, and I always explain why I'd do it another way."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you write under videos, posts or articles? What was the last thing you wrote?",
+        "ru": "Ты пишешь что-нибудь под видео, постами или статьями? Что написал в последний раз?"
+      },
+      "examples": [
+        {
+          "en": "Please leave a comment on the ticket when you're done.",
+          "ru": "Оставь, пожалуйста, комментарий в задаче, когда закончишь."
+        },
+        {
+          "en": "He leaves comments even on two-line changes.",
+          "ru": "Он оставляет комментарии даже к изменениям на две строки."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.approve",
+      "kind": "collocation",
+      "form": "approve",
+      "variants": ["approved", "approves", "approving"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Approve a pull request, a plan, a budget: say an official yes, no preposition. Approve of something means “think it's good”: My parents don't approve of my motorcycle.",
+        "ru": "Approve a pull request, a plan, a budget — официально одобрить, без предлога. Approve of — считать хорошим: My parents don't approve of my motorcycle."
+      },
+      "cues": [
+        {
+          "en": "You've checked a teammate's changes, and everything is fine. Tell him that you've given your official yes, so he can merge.",
+          "ru": "Ты проверил изменения коллеги, всё хорошо. Скажи, что официально дал добро и можно вливать.",
+          "answer": "I've approved your PR, so you can merge it."
+        },
+        {
+          "en": "A friend asks when you'll start building your house. The city still has to say yes to the plans.",
+          "ru": "Друг спрашивает, когда вы начнёте строить дом. Город ещё должен дать согласие на проект.",
+          "answer": "As soon as the city approves the plans."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Two people have to ___ every change before it goes to the main branch.",
+          "answer": "Two people have to approve every change before it goes to the main branch.",
+          "ru": "Прежде чем изменение попадёт в основную ветку, его должны одобрить два человека."
+        },
+        {
+          "text": "Good news: the bank ___ our loan this morning!",
+          "answer": "Good news: the bank approved our loan this morning!",
+          "ru": "Хорошая новость: сегодня утром банк одобрил нам кредит!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “A pull request is good, but one variable name is unclear. What do you do?” Say that you wouldn't stop your colleague.",
+          "ru": "На собеседовании: «Пулреквест хороший, но одно имя переменной непонятное. Что вы сделаете?» Скажи, что не стал бы задерживать коллегу.",
+          "model": "I'd approve it and leave a small comment about the name. It's not a reason to wait another day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who says the final yes to important decisions in your team or family? How long does it take?",
+        "ru": "Кто в твоей команде или семье даёт окончательное добро на важные решения? Сколько это занимает?"
+      },
+      "examples": [
+        {
+          "en": "My manager approved my vacation.",
+          "ru": "Руководитель согласовал мой отпуск."
+        },
+        {
+          "en": "I can't approve this yet. The tests are failing.",
+          "ru": "Пока не могу это одобрить: тесты падают."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.request-changes",
+      "kind": "collocation",
+      "form": "request changes",
+      "variants": ["requested changes", "requesting changes", "requests changes"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "In a review, the opposite of approve: the author has to fix something first. It isn't rude, but explain what and why. No preposition: request changes, not “request for changes”.",
+        "ru": "На ревью — противоположность approve: сначала автор должен что-то исправить. Это не грубо, но объясни, что и почему. Глагол без предлога: request changes."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks why his pull request isn't approved. You found a crash there, so you marked it as “needs fixing first”. Explain.",
+          "ru": "Коллега спрашивает, почему его пулреквест не одобрен. Ты нашёл там падение, поэтому отметил, что сначала нужны исправления. Объясни.",
+          "answer": "I requested changes because the app crashes with an empty list."
+        },
+        {
+          "en": "A friend is a designer. The client has seen the logo and wants it bluer and bigger, for the fifth time. Share her pain with your partner.",
+          "ru": "Подруга — дизайнер. Клиент посмотрел логотип и в пятый раз хочет сделать его синее и крупнее. Расскажи о её страданиях своей половине.",
+          "answer": "The client has requested changes for the fifth time. Poor Nina!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't be upset when reviewers ___. It happens to seniors too.",
+          "answer": "Don't be upset when reviewers request changes. It happens to seniors too.",
+          "ru": "Не расстраивайся, когда ревьюеры просят правки. С сеньорами такое тоже случается."
+        },
+        {
+          "text": "The publisher liked the book but requested ___ to the last chapter.",
+          "answer": "The publisher liked the book but requested changes to the last chapter.",
+          "ru": "Издателю книга понравилась, но он попросил доработать последнюю главу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “When do you say no to a pull request?” Name a serious reason and say how you do it kindly.",
+          "ru": "На собеседовании: «Когда вы не пропускаете пулреквест?» Назови серьёзную причину и скажи, как делаешь это по-доброму.",
+          "model": "I request changes only for real problems, like a crash or a security risk, and I always suggest a solution."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did someone last ask you to redo your work? What did they want, and were they right?",
+        "ru": "Когда тебя в последний раз просили переделать работу? Чего хотели и были ли правы?"
+      },
+      "examples": [
+        {
+          "en": "She requested changes, but her comments were really helpful.",
+          "ru": "Она попросила правки, но её комментарии были очень полезны."
+        },
+        {
+          "en": "You can request changes to your order until 6 p.m.",
+          "ru": "Изменить заказ можно до шести вечера."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.whats-the-reason-for",
+      "kind": "pattern",
+      "form": "What's the reason for …?",
+      "variants": ["What is the reason for …?", "What was the reason for …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Reason for + noun or -ing: the reason for this delay, for using a map. Not “reason of”. It sounds calmer than “Why did you…?”.",
+        "ru": "Reason for + существительное или -ing: the reason for this delay, for using a map. Не «reason of». Звучит спокойнее, чем «Why did you…?»."
+      },
+      "cues": [
+        {
+          "en": "In a review, you see a two-second delay in the code. There's no comment about it. Ask the author calmly why it's there.",
+          "ru": "На ревью ты видишь в коде задержку в две секунды. Комментария к ней нет. Спокойно спроси автора, зачем она.",
+          "answer": "What's the reason for this delay?"
+        },
+        {
+          "en": "Your landlord writes that the rent is going up by 20%. Ask politely why.",
+          "ru": "Хозяин квартиры пишет, что аренда вырастет на 20%. Вежливо спроси почему.",
+          "answer": "What's the reason for such a big increase?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ this extra check? The value can never be null here.",
+          "answer": "What's the reason for this extra check? The value can never be null here.",
+          "ru": "Зачем здесь эта лишняя проверка? Значение тут никогда не бывает null."
+        },
+        {
+          "text": "What's the ___ for your visit: business or tourism?",
+          "answer": "What's the reason for your visit: business or tourism?",
+          "ru": "Какова причина вашей поездки: дела или туризм?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate has replaced a popular library with his own code. You're surprised, but maybe he had a good cause. Ask without attacking him.",
+          "ru": "Коллега заменил популярную библиотеку своим кодом. Ты удивлён, но, возможно, у него были основания. Спроси, не нападая.",
+          "model": "Nice work! What's the reason for replacing the library? Did you have any problems with it?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound less like an attack.",
+            "ru": "Скажи так, чтобы не звучало как нападение."
+          },
+          "source": "Why did you change this?",
+          "model": "What's the reason for this change?"
+        }
+      ],
+      "own": {
+        "en": "Think of a strange rule or a recent change around you. Ask the people who decided it to explain.",
+        "ru": "Вспомни странное правило или недавнюю перемену вокруг тебя. Попроси тех, кто так решил, объяснить."
+      },
+      "examples": [
+        {
+          "en": "What was the reason for the crash?",
+          "ru": "В чём была причина падения?"
+        },
+        {
+          "en": "What's the reason for this party? Is it your birthday?",
+          "ru": "По какому поводу праздник? У тебя день рождения?"
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.is-there-a-reason-why",
+      "kind": "pattern",
+      "form": "Is there a reason why …?",
+      "variants": ["Is there any reason why …?", "Is there a reason …?"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "After why, use normal word order: Is there a reason why this is public? Not “why is this public”. Say it softly: with a hard tone, it can sound like blame.",
+        "ru": "После why — прямой порядок слов: Is there a reason why this is public? Говори мягко: резким тоном это прозвучит как упрёк."
+      },
+      "cues": [
+        {
+          "en": "In a review, you see a public function that nobody uses outside the class. Maybe it's on purpose. Check politely before you ask to hide it.",
+          "ru": "На ревью ты видишь публичную функцию, которую никто не вызывает снаружи. Может, так и задумано. Вежливо уточни, прежде чем просить её скрыть.",
+          "answer": "Is there a reason why this function is public?"
+        },
+        {
+          "en": "All the windows in the house are open, and it's freezing. Ask your roommate, half-joking, if he did it on purpose.",
+          "ru": "Все окна в доме открыты, а на улице мороз. Полушутя спроси соседа по квартире, нарочно ли он это сделал.",
+          "answer": "Is there a reason why all the windows are open?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ why we load all the photos at once? The first ten would be enough.",
+          "answer": "Is there a reason why we load all the photos at once? The first ten would be enough.",
+          "ru": "Есть ли причина грузить все фото сразу? Хватило бы первых десяти."
+        },
+        {
+          "text": "Is there any ___ I can't bring my dog? He's very quiet.",
+          "answer": "Is there any reason why I can't bring my dog? He's very quiet.",
+          "ru": "А почему мне нельзя прийти с собакой? Он очень тихий."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior's screen makes the same network request twice. It may be a mistake or a trick you don't know. Ask her without making her feel stupid.",
+          "ru": "Экран джуниора дважды делает один и тот же запрос. Это может быть ошибка или приём, которого ты не знаешь. Спроси так, чтобы она не почувствовала себя глупо.",
+          "model": "Is there a reason why we send this request twice? If not, we could save the result of the first one."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the word order.",
+            "ru": "Исправь порядок слов."
+          },
+          "source": "Is there a reason why is this class so big?",
+          "model": "Is there a reason why this class is so big?"
+        }
+      ],
+      "own": {
+        "en": "What in your office, home or city looks strange to you? Politely ask why it's like that.",
+        "ru": "Что в твоём офисе, доме или городе кажется тебе странным? Вежливо спроси, почему это так."
+      },
+      "examples": [
+        {
+          "en": "Is there a reason why the button is red?",
+          "ru": "Кнопка красная с какой-то целью?"
+        },
+        {
+          "en": "Is there a reason why you didn't call me?",
+          "ru": "Ты не позвонил мне по какой-то причине?"
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.can-we-simplify-this",
+      "kind": "formula",
+      "form": "Can we simplify this?",
+      "variants": [
+        "Could we simplify this?",
+        "simplify this",
+        "simplify the …",
+        "simplified this",
+        "simplified the …"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "We makes it softer: the code belongs to the team, not to one person. A suggestion after the question helps even more.",
+        "ru": "We смягчает: код общий, а не чей-то личный. Ещё лучше сразу после вопроса предложить свой вариант."
+      },
+      "cues": [
+        {
+          "en": "In a review, you see five nested if statements that could be one short expression. Suggest making the code less complicated.",
+          "ru": "На ревью ты видишь пять вложенных if, которые можно заменить одним коротким выражением. Предложи сделать код менее сложным.",
+          "answer": "Can we simplify this? One when expression would be enough."
+        },
+        {
+          "en": "You and your wife are looking at your daughter's wedding plan: three locations, four buses, two dresses. It's too complicated. Suggest changing that.",
+          "ru": "Вы с женой смотрите на план свадьбы дочери: три места, четыре автобуса, два платья. Слишком сложно. Предложи это изменить.",
+          "answer": "Can we simplify this? One place and one bus, maybe?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The form has twelve fields. ___? Users only need three.",
+          "answer": "The form has twelve fields. Can we simplify this? Users only need three.",
+          "ru": "В форме двенадцать полей. Можем упростить? Пользователям нужны только три."
+        },
+        {
+          "text": "We ___ the sign-up process, and twice as many people finish it now.",
+          "answer": "We simplified the sign-up process, and twice as many people finish it now.",
+          "ru": "Мы упростили регистрацию, и теперь до конца её проходит вдвое больше людей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate wrote a smart one-line expression, and you needed five minutes to understand it. Ask for something more readable and say why.",
+          "ru": "Коллега написал хитрое выражение в одну строку, и ты пять минут его разбирал. Попроси что-то понятнее и объясни почему.",
+          "model": "It's a clever trick, but could we simplify this? I needed five minutes to understand it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What in your daily life is more complicated than it should be? Suggest a change.",
+        "ru": "Что в твоей повседневной жизни сложнее, чем могло бы быть? Предложи перемену."
+      },
+      "examples": [
+        {
+          "en": "Can we simplify this? Even I don't understand it, and I wrote it.",
+          "ru": "Можем это упростить? Даже я не понимаю, а я это и написал."
+        },
+        {
+          "en": "Let's simplify the menu: three soups, not ten.",
+          "ru": "Давайте упростим меню: три супа вместо десяти."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.id-extract-into",
+      "kind": "pattern",
+      "form": "I'd extract … into …",
+      "variants": ["extract … into …", "extracted … into …", "extracting … into …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Take a piece of code out and give it its own place: extract this into a function, into a separate class. I'd makes it advice, not an order.",
+        "ru": "Вынести кусок кода в отдельное место: extract this into a function, into a separate class. I'd превращает приказ в совет."
+      },
+      "cues": [
+        {
+          "en": "In a review, you see the same ten lines in three places. Advise the author to put them in one function.",
+          "ru": "На ревью ты видишь одни и те же десять строк в трёх местах. Посоветуй автору вынести их в одну функцию.",
+          "answer": "I'd extract these lines into a function."
+        },
+        {
+          "en": "A ViewModel is 800 lines long, and half of it is about payments. Give the author advice: payments need their own class.",
+          "ru": "ViewModel на 800 строк, и половина из них — про оплату. Дай автору совет: для оплаты нужен свой класс.",
+          "answer": "I'd extract the payment logic into a separate class."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This function does two things. I'd ___ the second part into its own function.",
+          "answer": "This function does two things. I'd extract the second part into its own function.",
+          "ru": "Эта функция делает два дела. Вторую часть я бы вынес в отдельную функцию."
+        },
+        {
+          "text": "Both apps needed the same login code, so we extracted it ___ a shared library.",
+          "answer": "Both apps needed the same login code, so we extracted it into a shared library.",
+          "ru": "Обоим приложениям нужен был один и тот же код входа, и мы вынесли его в общую библиотеку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you see a composable that is 300 lines long. The interviewer asks what you'd change first.",
+          "ru": "На собеседовании тебе показывают composable-функцию на 300 строк. Интервьюер спрашивает, что бы ты изменил первым делом.",
+          "model": "I'd extract the header and the list item into separate composables. Then each part is easy to read and preview."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn the order into friendly advice.",
+            "ru": "Преврати приказ в дружеский совет."
+          },
+          "source": "Move this code to another class.",
+          "model": "I'd extract this code into another class."
+        }
+      ],
+      "own": {
+        "en": "Remember a long function or a long document of yours. Which part would you take out, and where would you put it?",
+        "ru": "Вспомни свою длинную функцию или длинный документ. Какую часть ты бы вынес и куда?"
+      },
+      "examples": [
+        {
+          "en": "I'd extract this text into string resources.",
+          "ru": "Я бы вынес этот текст в строковые ресурсы."
+        },
+        {
+          "en": "We extracted the date logic into one small class.",
+          "ru": "Мы вынесли работу с датами в один небольшой класс."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.its-a-matter-of-taste",
+      "kind": "formula",
+      "form": "It's a matter of taste",
+      "variants": ["a matter of taste"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "There's no right answer, just different likes. The same pattern: a matter of time, a matter of habit.",
+        "ru": "Правильного ответа нет, просто всем нравится разное: «дело вкуса». По тому же образцу: a matter of time, a matter of habit."
+      },
+      "cues": [
+        {
+          "en": "Two teammates argue whether a short function should take one line or three. Both ways are fine. Calm them down.",
+          "ru": "Два коллеги спорят, писать ли короткую функцию в одну строку или в три. Оба варианта хороши. Успокой их.",
+          "answer": "Both are fine. It's a matter of taste."
+        },
+        {
+          "en": "A friend can't believe that you like pineapple on pizza. Tell her that people simply like different things.",
+          "ru": "Подруга не верит, что тебе нравится пицца с ананасом. Скажи ей, что людям просто нравится разное.",
+          "answer": "What can I say? It's a matter of taste."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Dark theme or light theme? Neither is better. It's ___.",
+          "answer": "Dark theme or light theme? Neither is better. It's a matter of taste.",
+          "ru": "Тёмная тема или светлая? Ни одна не лучше. Это дело вкуса."
+        },
+        {
+          "text": "I wouldn't paint a bedroom black, but it's a matter of ___.",
+          "answer": "I wouldn't paint a bedroom black, but it's a matter of taste.",
+          "ru": "Я бы не стал красить спальню в чёрный, но это дело вкуса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when a reviewer wants another style, but your code is fine?” Say when you argue and when you just agree.",
+          "ru": "На собеседовании: «Что вы делаете, если ревьюер хочет другой стиль, а ваш код и так хороший?» Скажи, когда ты споришь, а когда просто соглашаешься.",
+          "model": "If it's a matter of taste, I just change it and move on. I only argue when it can cause bugs."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you and your friends or family like differently: music, food, films? Say that both sides are okay.",
+        "ru": "В чём твои вкусы расходятся с друзьями или семьёй: музыка, еда, кино? Скажи, что обе стороны правы."
+      },
+      "examples": [
+        {
+          "en": "Tabs or spaces is just a matter of taste.",
+          "ru": "Табы или пробелы — просто дело вкуса."
+        },
+        {
+          "en": "I find modern art boring, but it's a matter of taste.",
+          "ru": "Мне современное искусство кажется скучным, но это дело вкуса."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.not-a-blocker-but",
+      "kind": "formula",
+      "form": "Not a blocker, but …",
+      "variants": ["not a blocker", "isn't a blocker"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Shows that your remark is small and the author can merge without fixing it. A blocker is a problem that stops everything.",
+        "ru": "Показывает, что замечание мелкое и вливать можно, не исправляя. Blocker — проблема, которая всё останавливает."
+      },
+      "cues": [
+        {
+          "en": "In a review, you'd like a better name for one function. It's a small thing, and the author can merge anyway. Say both things.",
+          "ru": "На ревью тебе хочется имени получше для одной функции. Это мелочь, вливать можно и так. Скажи и то и другое.",
+          "answer": "Not a blocker, but I'd choose a clearer name for this function."
+        },
+        {
+          "en": "You're testing the app before release. Everything works, only one icon looks a bit blurry. Report it, but don't stop the release.",
+          "ru": "Ты проверяешь приложение перед релизом. Всё работает, только одна иконка чуть размыта. Сообщи об этом, но релиз не останавливай.",
+          "answer": "Not a blocker, but the icon on the profile screen looks blurry."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, but could you add a short comment here? You can merge without it.",
+          "answer": "Not a blocker, but could you add a short comment here? You can merge without it.",
+          "ru": "Не критично, но не мог бы ты добавить здесь короткий комментарий? Вливать можно и без него."
+        },
+        {
+          "text": "The missing translation is not a ___. Only testers will see this screen this week.",
+          "answer": "The missing translation is not a blocker. Only testers will see this screen this week.",
+          "ru": "Отсутствие перевода нас не останавливает. На этой неделе экран увидят только тестировщики."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're ready to approve a pull request, but you've noticed that one test has a confusing name. Mention it so that the author doesn't feel forced.",
+          "ru": "Ты готов одобрить пулреквест, но заметил, что у одного теста путаное название. Упомяни это так, чтобы автор не чувствовал себя обязанным.",
+          "model": "Looks great, I'm approving it. Not a blocker, but the name of the last test is a bit confusing."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small thing you'd improve in an app you like. Say it so that it doesn't sound serious.",
+        "ru": "Вспомни мелочь, которую ты бы улучшил в любимом приложении. Скажи так, чтобы это не звучало серьёзно."
+      },
+      "examples": [
+        {
+          "en": "Not a blocker, but we could save one request here.",
+          "ru": "Не критично, но здесь можно сэкономить один запрос."
+        },
+        {
+          "en": "The hotel has no pool. That's not a blocker for me.",
+          "ru": "В отеле нет бассейна. Для меня это не препятствие."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.can-we-split-this-into",
+      "kind": "pattern",
+      "form": "Can we split this into …?",
+      "variants": [
+        "Could we split this into …?",
+        "split this into …",
+        "split it into …",
+        "splitting this into …"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A pull request has 2,000 changed lines: a new screen and a big refactoring together. Suggest making two smaller ones.",
+          "ru": "В пулреквесте две тысячи изменённых строк: новый экран и большой рефакторинг вместе. Предложи сделать из него два поменьше.",
+          "answer": "Can we split this into two pull requests? It would be much easier to review."
+        },
+        {
+          "en": "Your friend's plan for one day in Rome has twelve museums. Suggest doing it over two days.",
+          "ru": "В плане друга на один день в Риме двенадцать музеев. Предложи растянуть это на два дня.",
+          "answer": "Can we split this into two days? My feet will thank you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This task is too big for one sprint. ___ smaller ones?",
+          "answer": "This task is too big for one sprint. Can we split this into smaller ones?",
+          "ru": "Эта задача слишком большая для одного спринта. Можем разбить её на задачи поменьше?"
+        },
+        {
+          "text": "The class has two jobs. Could we ___ into two classes?",
+          "answer": "The class has two jobs. Could we split it into two classes?",
+          "ru": "У класса две обязанности. Может, разобьём его на два?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At planning, the ticket says: “Build the whole profile section.” It's at least three weeks of work, and you want to show progress earlier.",
+          "ru": "На планировании в задаче написано: «Сделать весь раздел профиля». Это минимум три недели работы, а ты хочешь показывать прогресс раньше.",
+          "model": "Can we split this into three tickets: viewing, editing and photos? Then we can show something every week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What big task do you keep putting off? Suggest a way to make small parts out of it.",
+        "ru": "Какое большое дело ты всё откладываешь? Предложи, как сделать из него несколько маленьких."
+      },
+      "examples": [
+        {
+          "en": "Can we split this into smaller functions?",
+          "ru": "Можем разбить это на функции поменьше?"
+        },
+        {
+          "en": "Can we split this into two payments?",
+          "ru": "Можно разбить это на два платежа?"
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.for-consistency",
+      "kind": "linker",
+      "form": "for consistency",
+      "variants": ["for the sake of consistency"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "So that everything looks or works the same way. It's a strong reason in a review, because it isn't about your personal taste. The adjective is consistent.",
+        "ru": "Чтобы всё выглядело или работало одинаково: «для единообразия». Сильный довод на ревью: дело не в личном вкусе. Прилагательное — consistent."
+      },
+      "cues": [
+        {
+          "en": "In a review, one screen's name ends in Page, and all the others end in Screen. Ask to rename it and give the reason: they should all look the same.",
+          "ru": "На ревью название одного экрана заканчивается на Page, а всех остальных — на Screen. Попроси переименовать и назови причину: все должны выглядеть одинаково.",
+          "answer": "Could we rename it to ProfileScreen, for consistency?"
+        },
+        {
+          "en": "You're making name cards for a party. One card is red, and the rest are blue. Suggest making this one blue too, so that they all match.",
+          "ru": "Ты делаешь карточки с именами для праздника. Одна красная, остальные синие. Предложи и эту сделать синей, чтобы все сочетались.",
+          "answer": "Let's make this one blue too, for consistency."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "All the other dates are written as May 5, so let's use the same format here ___.",
+          "answer": "All the other dates are written as May 5, so let's use the same format here for consistency.",
+          "ru": "Все остальные даты написаны как May 5, так что давайте и здесь возьмём этот формат — для единообразия."
+        },
+        {
+          "text": "I'd use the same icon on both screens, just for ___.",
+          "answer": "I'd use the same icon on both screens, just for consistency.",
+          "ru": "Я бы взял одну и ту же иконку на обоих экранах — просто для единообразия."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new teammate handles errors in his own way. It's not bad, but the whole project does it differently. Ask him to change it and explain why.",
+          "ru": "Новый коллега обрабатывает ошибки по-своему. Это неплохо, но весь проект делает иначе. Попроси поменять и объясни почему.",
+          "model": "Your way works too, but for consistency, let's use the same Result class as in the other modules."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you always do the same way, so that things look neat: file names, clothes, your desk?",
+        "ru": "Что ты всегда делаешь одинаково, чтобы был порядок: имена файлов, одежда, рабочий стол?"
+      },
+      "examples": [
+        {
+          "en": "For consistency, please use the same names in the API and in the app.",
+          "ru": "Для единообразия используй, пожалуйста, одинаковые имена в API и в приложении."
+        },
+        {
+          "en": "I write all my recipes in grams, for consistency.",
+          "ru": "Все свои рецепты я пишу в граммах — для единообразия."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.its-hard-to-read",
+      "kind": "formula",
+      "form": "It's hard to read",
+      "variants": ["hard to read", "harder to read", "easier to read", "easy to read"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Talk about the code, not the person: it's hard to read, not “you write badly”. Hard to + verb: hard to read, hard to change.",
+        "ru": "Говори о коде, а не о человеке: it's hard to read, а не «ты плохо пишешь». Hard to + глагол: hard to read, hard to change."
+      },
+      "cues": [
+        {
+          "en": "In a review, one line has four conditions and three question marks. It works, but your eyes hurt. Tell the author what's wrong with it.",
+          "ru": "На ревью в одной строке четыре условия и три вопросительных знака. Она работает, но глаза болят. Скажи автору, что с ней не так.",
+          "answer": "It works, but it's hard to read. Could we use a few simple lines?"
+        },
+        {
+          "en": "Your grandpa squints at a menu with tiny gray letters. Explain the problem to the waiter.",
+          "ru": "Дедушка щурится на меню с крошечными серыми буквами. Объясни проблему официанту.",
+          "answer": "Do you have another menu? This one is really hard to read."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My doctor's handwriting is so ___ that the pharmacy had to call him.",
+          "answer": "My doctor's handwriting is so hard to read that the pharmacy had to call him.",
+          "ru": "Почерк моего врача настолько неразборчивый, что из аптеки ему пришлось звонить."
+        },
+        {
+          "text": "With short functions and clear names, the code is much ___.",
+          "answer": "With short functions and clear names, the code is much easier to read.",
+          "ru": "С короткими функциями и понятными именами код читается гораздо легче."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate has named all the variables a, b and c. The logic is right. Leave a kind remark with a suggestion.",
+          "ru": "Коллега назвал все переменные a, b и c. Логика верная. Оставь доброжелательное замечание с предложением.",
+          "model": "The logic is right, but it's hard to read with names like a and b. How about price and discount?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Talk about the code, not the person.",
+            "ru": "Скажи о коде, а не о человеке."
+          },
+          "source": "You write terrible code.",
+          "model": "This part is a bit hard to read."
+        }
+      ],
+      "own": {
+        "en": "Which texts give you trouble: contracts, medical papers, someone's handwriting? Why?",
+        "ru": "Какие тексты даются тебе с трудом: договоры, медицинские бумаги, чей-то почерк? Почему?"
+      },
+      "examples": [
+        {
+          "en": "White text on a yellow background is hard to read.",
+          "ru": "Белый текст на жёлтом фоне трудно читать."
+        },
+        {
+          "en": "Long functions are hard to read and hard to test.",
+          "ru": "Длинные функции трудно читать и трудно тестировать."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.lets-stick-to",
+      "kind": "pattern",
+      "form": "Let's stick to …",
+      "variants": ["stick to …", "sticks to …", "stuck to …", "sticking to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Stick to a plan, rules, a topic = follow it and don't change it. Stick with is closer to “keep using, don't give up”. In practice, they often mix. Stick – stuck – stuck.",
+        "ru": "Stick to a plan, rules, a topic — держаться плана, правил, темы. Stick with — скорее «остаться с тем, что есть, не бросать». На практике они часто пересекаются. Stick – stuck – stuck."
+      },
+      "cues": [
+        {
+          "en": "A teammate names files in a new style, but the team has agreed on naming rules. Suggest following the rules.",
+          "ru": "Коллега называет файлы в новом стиле, но в команде есть договорённость об именах. Предложи следовать правилам.",
+          "answer": "Let's stick to our naming rules here."
+        },
+        {
+          "en": "You're shopping with a friend. You came for milk and bread, and she's already putting candles in the cart. Remind her of the list.",
+          "ru": "Ты с подругой в магазине. Вы пришли за молоком и хлебом, а она уже кладёт в тележку свечи. Напомни ей о списке.",
+          "answer": "Let's stick to the list, or we'll spend everything here."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "New ideas are great, but the release is on Friday. ___ the plan for now.",
+          "answer": "New ideas are great, but the release is on Friday. Let's stick to the plan for now.",
+          "ru": "Новые идеи — это здорово, но релиз в пятницу. Пока давайте держаться плана."
+        },
+        {
+          "text": "He's on a strict diet and ___ to it even at parties.",
+          "answer": "He's on a strict diet and sticks to it even at parties.",
+          "ru": "Он на строгой диете и придерживается её даже в гостях."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a review chat, two people have moved from the code to the question which language is the best. You have ten minutes left. Bring them back.",
+          "ru": "На обсуждении ревью двое перешли от кода к вопросу, какой язык лучше. Осталось десять минут. Верни их к делу.",
+          "model": "Interesting, but let's stick to the topic. We have ten minutes and three open comments."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is it easy for you to follow a budget, a diet or a schedule? What helps you?",
+        "ru": "Легко ли тебе соблюдать бюджет, диету или расписание? Что помогает?"
+      },
+      "examples": [
+        {
+          "en": "Let's stick to one language in the comments: English.",
+          "ru": "Давайте писать комментарии на одном языке — на английском."
+        },
+        {
+          "en": "I stuck to my running plan for three months.",
+          "ru": "Я три месяца придерживался плана пробежек."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.cover-edge-cases",
+      "kind": "collocation",
+      "form": "cover edge cases",
+      "variants": [
+        "cover the edge cases",
+        "cover all the edge cases",
+        "covers edge cases",
+        "covers the edge cases",
+        "covered the edge cases",
+        "covering edge cases",
+        "cover … edge cases"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Cover here = include, take care of. Tests cover code, cases, scenarios. The noun is coverage: test coverage.",
+        "ru": "Cover здесь — охватывать, предусматривать. Тесты cover code, cases, scenarios. Существительное — coverage: test coverage."
+      },
+      "cues": [
+        {
+          "en": "In a review, the tests check only normal input. Ask the author to add rare situations: an empty string, a huge number.",
+          "ru": "На ревью тесты проверяют только обычный ввод. Попроси автора добавить редкие ситуации: пустую строку, огромное число.",
+          "answer": "Could you cover the edge cases too, like an empty string or a huge number?"
+        },
+        {
+          "en": "An interviewer asks what makes tests really useful for you. They should check rare, strange situations, not only the usual ones.",
+          "ru": "Интервьюер спрашивает, какие тесты для тебя по-настоящему полезны. Те, что проверяют редкие, странные ситуации, а не только обычные.",
+          "answer": "Good tests cover edge cases, not only the usual path."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The function works for normal dates, but the tests don't ___, like the last day of the year.",
+          "answer": "The function works for normal dates, but the tests don't cover edge cases, like the last day of the year.",
+          "ru": "С обычными датами функция работает, но тесты не покрывают крайние случаи вроде последнего дня года."
+        },
+        {
+          "text": "The new parking rules don't cover all the edge ___: what about guests who stay for one night?",
+          "answer": "The new parking rules don't cover all the edge cases: what about guests who stay for one night?",
+          "ru": "Новые правила парковки не учитывают всех крайних случаев: как быть с гостями на одну ночь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “This function counts the days between two dates. How would you test it?” Say what you'd check besides normal dates.",
+          "ru": "На собеседовании: «Эта функция считает дни между двумя датами. Как бы вы её тестировали?» Скажи, что проверишь кроме обычных дат.",
+          "model": "After a normal pair of dates, I'd cover edge cases: the same day, a leap year and dates in the wrong order."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a form you filled in online. Which strange input should its authors have tested?",
+        "ru": "Вспомни форму, которую ты заполнял в интернете. Какой странный ввод стоило проверить её авторам?"
+      },
+      "examples": [
+        {
+          "en": "I added three tests to cover edge cases.",
+          "ru": "Я добавил три теста, чтобы покрыть крайние случаи."
+        },
+        {
+          "en": "No contract can cover all the edge cases of real life.",
+          "ru": "Ни один договор не предусмотрит всех крайностей реальной жизни."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.just-curious",
+      "kind": "formula",
+      "form": "Just curious, …",
+      "variants": ["just curious", "I'm just curious"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Shows that you're asking out of interest, not to criticize. It can stand before or after the question.",
+        "ru": "Показывает, что спрашиваешь из интереса, а не чтобы придраться. Может стоять до вопроса или после него."
+      },
+      "cues": [
+        {
+          "en": "A teammate used Flow where you'd use a simple list. You don't want to criticize, you'd really like to know why. Ask.",
+          "ru": "Коллега использовал Flow там, где ты взял бы обычный список. Ты не критикуешь, тебе правда интересно почему. Спроси.",
+          "answer": "Just curious, why did you choose Flow here?"
+        },
+        {
+          "en": "Your neighbor paints his fence purple. You're not against it, you'd simply like to know why that color. Ask kindly.",
+          "ru": "Сосед красит забор в фиолетовый. Ты не против, просто интересно, почему такой цвет. Спроси по-доброму.",
+          "answer": "Just curious, why purple?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm not going to buy it. ___, how much does a boat like this cost?",
+          "answer": "I'm not going to buy it. Just curious, how much does a boat like this cost?",
+          "ru": "Покупать я не собираюсь. Просто интересно, сколько стоит такая лодка?"
+        },
+        {
+          "text": "Why do you ask? — No special reason, I'm just ___.",
+          "answer": "Why do you ask? — No special reason, I'm just curious.",
+          "ru": "Почему ты спрашиваешь? — Да просто так, любопытно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new colleague's code solves the problem in a way you've never seen. You like it and would like to know where the idea comes from.",
+          "ru": "Код нового коллеги решает задачу способом, которого ты никогда не видел. Тебе нравится, и хочется узнать, откуда идея.",
+          "model": "I've never seen it done this way. Just curious, where did you get the idea?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you always wanted to ask someone at work or in your building? Ask it in a friendly way.",
+        "ru": "Что ты давно хотел спросить у кого-нибудь на работе или в твоём доме? Спроси по-дружески."
+      },
+      "examples": [
+        {
+          "en": "Just curious, how long did this take you?",
+          "ru": "Просто интересно, сколько у тебя на это ушло времени?"
+        },
+        {
+          "en": "Where did you two meet? Just curious.",
+          "ru": "Где вы познакомились? Просто интересно."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.merge-conflict",
+      "kind": "collocation",
+      "form": "merge conflict",
+      "variants": ["merge conflicts"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "You get, have or cause a merge conflict, and then you resolve or fix it. Stress the noun on the first syllable: CON-flict.",
+        "ru": "Merge conflict можно получить (get, have) или вызвать (cause), а потом разрешить (resolve, fix). Ударение на первый слог: CON-flict."
+      },
+      "cues": [
+        {
+          "en": "You and a teammate changed the same lines in different branches, and now Git can't put them together. Tell her what happened.",
+          "ru": "Вы с коллегой изменили одни и те же строки в разных ветках, и теперь Git не может их объединить. Скажи ей, что случилось.",
+          "answer": "We have a merge conflict. We both changed the same lines."
+        },
+        {
+          "en": "An interviewer asks why your team likes branches that live for only one day. When branches live long, people's changes start to clash.",
+          "ru": "Интервьюер спрашивает, почему ваша команда любит ветки, которые живут всего день. Когда ветки живут долго, изменения начинают сталкиваться.",
+          "answer": "Because we get fewer merge conflicts that way."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I can't merge your PR: there's a ___ in the Gradle file. Could you update your branch?",
+          "answer": "I can't merge your PR: there's a merge conflict in the Gradle file. Could you update your branch?",
+          "ru": "Не могу влить твой PR: конфликт слияния в Gradle-файле. Обновишь ветку?"
+        },
+        {
+          "text": "Two months in a separate branch? Get ready for a hundred ___ conflicts.",
+          "answer": "Two months in a separate branch? Get ready for a hundred merge conflicts.",
+          "ru": "Два месяца в отдельной ветке? Готовься к сотне конфликтов слияния."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're not sure whose version of the code is right: yours or your colleague's. Git asks you to choose. Write to him before you do anything.",
+          "ru": "Ты не уверен, чья версия кода правильная: твоя или коллеги. Git просит выбрать. Напиши ему, прежде чем что-то делать.",
+          "model": "Hey, I have a merge conflict in the cart file. Could we look at it together? I don't want to lose your changes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you make sure that you and your teammates don't change the same code at the same time?",
+        "ru": "Как вы в команде следите за тем, чтобы не менять один и тот же код одновременно?"
+      },
+      "examples": [
+        {
+          "en": "I spent the whole morning on merge conflicts.",
+          "ru": "Я всё утро разбирал конфликты слияния."
+        },
+        {
+          "en": "Small pull requests mean fewer merge conflicts.",
+          "ru": "Чем меньше пулреквесты, тем меньше конфликтов."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.tidy-up",
+      "kind": "phrasal",
+      "form": "tidy … up",
+      "variants": ["tidy up", "tidied up", "tidying up", "tidied … up"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Make something neat: a room, a file, code. The object can go inside: tidy it up. Americans say clean up more often, but tidy up is clear to everyone.",
+        "ru": "Навести порядок: в комнате, в файле, в коде. Объект может стоять внутри: tidy it up. Американцы чаще говорят clean up, но tidy up понятно всем."
+      },
+      "cues": [
+        {
+          "en": "Your code works, but there are old logs and unused imports in it. Tell the reviewer you need ten minutes to make it neat.",
+          "ru": "Код работает, но в нём остались старые логи и лишние импорты. Скажи ревьюеру, что тебе нужно десять минут навести порядок.",
+          "answer": "Give me ten minutes. I want to tidy it up first."
+        },
+        {
+          "en": "Guests are coming in half an hour, and there are toys all over the floor. Ask your kids to put the room in order.",
+          "ru": "Гости придут через полчаса, а по всему полу игрушки. Попроси детей навести порядок в комнате.",
+          "answer": "Kids, please tidy up your room. Grandma will be here soon."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before you go home, please ___ your desk. There are five cups on it.",
+          "answer": "Before you go home, please tidy up your desk. There are five cups on it.",
+          "ru": "Прибери, пожалуйста, на столе, прежде чем уйти домой. На нём пять чашек."
+        },
+        {
+          "text": "I tidied the module ___ a bit: removed dead code and renamed two classes.",
+          "answer": "I tidied the module up a bit: removed dead code and renamed two classes.",
+          "ru": "Я немного прибрался в модуле: убрал мёртвый код и переименовал два класса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You opened a file to fix one line and noticed a lot of mess around it. Tell the reviewer that you fixed the bug and made the file neater too.",
+          "ru": "Ты открыл файл, чтобы исправить одну строку, и заметил вокруг беспорядок. Скажи ревьюеру, что исправил баг и заодно привёл файл в порядок.",
+          "model": "The fix is only one line. I also tidied up the file a little: there were a lot of unused functions."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How often do you put your desk, your phone or your project in order? What do you start with?",
+        "ru": "Как часто ты наводишь порядок на столе, в телефоне или в проекте? С чего начинаешь?"
+      },
+      "examples": [
+        {
+          "en": "Let's tidy up the tests while we're here.",
+          "ru": "Раз уж мы здесь, давай приведём в порядок тесты."
+        },
+        {
+          "en": "I tidied up the garage and found my old skates.",
+          "ru": "Я прибрался в гараже и нашёл свои старые коньки."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.am-i-missing-something",
+      "kind": "formula",
+      "form": "Am I missing something?",
+      "variants": ["I'm missing something", "I might be missing something"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You see a problem, but you leave room for being wrong yourself. It's softer than “This is wrong”. A statement works too: I might be missing something, but …",
+        "ru": "Ты видишь проблему, но допускаешь, что ошибаешься сам. Мягче, чем «This is wrong». Можно и утверждением: I might be missing something, but …"
+      },
+      "cues": [
+        {
+          "en": "In a review, it seems that a new function is never called. Maybe you haven't seen the right place. Ask the author.",
+          "ru": "На ревью тебе кажется, что новую функцию никто не вызывает. Может, ты просто не увидел нужное место. Спроси автора.",
+          "answer": "I don't see where we call this function. Am I missing something?"
+        },
+        {
+          "en": "The café bill says $80, but you and your friend only had two coffees. Before you complain, check with your friend if you've overlooked something.",
+          "ru": "В счёте из кафе 80 долларов, а вы с подругой выпили всего два кофе. Прежде чем жаловаться, спроси подругу, не упустил ли ты чего.",
+          "answer": "Eighty dollars for two coffees? Am I missing something?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The meeting is at 10, but there's nobody in the room. ___?",
+          "answer": "The meeting is at 10, but there's nobody in the room. Am I missing something?",
+          "ru": "Встреча в десять, а в комнате никого. Я что-то упускаю?"
+        },
+        {
+          "text": "I might be ___, but doesn't this loop run one time too many?",
+          "answer": "I might be missing something, but doesn't this loop run one time too many?",
+          "ru": "Может, я что-то упускаю, но разве этот цикл не выполняется на один раз больше, чем нужно?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A senior developer has written code that, in your opinion, crashes when there's no internet. You're new on the team. Point it out carefully.",
+          "ru": "Опытный разработчик написал код, который, по-твоему, падает без интернета. Ты в команде новичок. Аккуратно укажи на это.",
+          "model": "What happens here with no internet? I think it crashes, but I'm new here. Am I missing something?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer: maybe you're the one who's wrong.",
+            "ru": "Скажи мягче: вдруг ошибаешься ты сам."
+          },
+          "source": "This code never runs.",
+          "model": "I don't see where this code runs. Am I missing something?"
+        }
+      ],
+      "own": {
+        "en": "What do many people love that you don't understand at all: a show, a trend, a sport? Say it politely.",
+        "ru": "Что любят многие, а ты совсем не понимаешь: сериал, тренд, спорт? Скажи об этом вежливо."
+      },
+      "examples": [
+        {
+          "en": "Everyone is laughing. Am I missing something?",
+          "ru": "Все смеются. Я что-то пропустил?"
+        },
+        {
+          "en": "The two versions look the same to me. Am I missing something?",
+          "ru": "По-моему, эти две версии одинаковые. Я чего-то не вижу?"
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.resolve-a-comment",
+      "kind": "collocation",
+      "form": "resolve a comment",
+      "variants": [
+        "resolve the comment",
+        "resolve comments",
+        "resolve the comments",
+        "resolved the comment",
+        "resolved the comments",
+        "resolve … comments",
+        "resolved … comments",
+        "resolved … comment"
+      ],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Mark a review comment as done, so it closes. In other situations, you resolve a problem, a conflict or an issue: it's more formal than solve.",
+        "ru": "Отметить замечание на ревью как решённое, чтобы оно закрылось. В других случаях говорят resolve a problem, a conflict, an issue — это официальнее, чем solve."
+      },
+      "cues": [
+        {
+          "en": "A reviewer left ten remarks on your code. You've fixed everything and closed each of them. Ask her to look again.",
+          "ru": "Ревьюер оставила к твоему коду десять замечаний. Ты всё исправил и закрыл каждое. Попроси её посмотреть ещё раз.",
+          "answer": "I've resolved all the comments. Could you check it again?"
+        },
+        {
+          "en": "A junior asks when to press the button that closes a remark under his code. Your team's rule: only after fixing the code.",
+          "ru": "Джуниор спрашивает, когда нажимать кнопку, которая закрывает замечание к его коду. Правило вашей команды: только после исправления.",
+          "answer": "We resolve a comment only after the code is fixed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You can't merge yet. You still have to ___ two comments from Maria.",
+          "answer": "You can't merge yet. You still have to resolve two comments from Maria.",
+          "ru": "Вливать пока нельзя. Осталось закрыть два комментария от Марии."
+        },
+        {
+          "text": "Please don't resolve my ___ without an answer. I'd like to know what you think.",
+          "answer": "Please don't resolve my comments without an answer. I'd like to know what you think.",
+          "ru": "Пожалуйста, не закрывай мои комментарии без ответа. Мне интересно твоё мнение."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You disagree with one remark in a review. You've discussed it on a call and agreed to keep your version. Finish the discussion in the PR.",
+          "ru": "Ты не согласен с одним замечанием на ревью. Вы обсудили его на звонке и решили оставить твою версию. Заверши обсуждение в PR.",
+          "model": "We talked on the call and decided to keep it. I'll write down why and resolve the comment."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How does your team finish discussions in a review? Who closes them: the author or the reviewer?",
+        "ru": "Как в вашей команде заканчивают обсуждения на ревью? Кто их закрывает: автор или ревьюер?"
+      },
+      "examples": [
+        {
+          "en": "Who should resolve the comments, the author or the reviewer?",
+          "ru": "Кто должен закрывать комментарии: автор или ревьюер?"
+        },
+        {
+          "en": "I resolved the last comment and merged the PR.",
+          "ru": "Я закрыл последний комментарий и влил PR."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.lets-leave-it-as-is",
+      "kind": "formula",
+      "form": "Let's leave it as is",
+      "variants": ["leave it as is", "left it as is", "leave … as is", "leaving it as is"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Don't change anything. As is never changes: leave them as is, not “as are”.",
+        "ru": "Ничего не менять: «оставим как есть». As is не меняется: leave them as is, а не «as are»."
+      },
+      "cues": [
+        {
+          "en": "A teammate offers to rewrite an old function. It's ugly, but it works, and the release is tomorrow. Suggest not touching it.",
+          "ru": "Коллега предлагает переписать старую функцию. Она некрасивая, но работает, а релиз завтра. Предложи её не трогать.",
+          "answer": "It works, and the release is tomorrow. Let's leave it as is."
+        },
+        {
+          "en": "You've moved the sofa three times, and your partner wants to move it again. You like where it is now.",
+          "ru": "Вы трижды переставляли диван, а твоя половина хочет двигать его снова. Тебе нравится, где он стоит сейчас.",
+          "answer": "I like it here. Let's leave it as is."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The old logo is part of our history, so we decided to ___.",
+          "answer": "The old logo is part of our history, so we decided to leave it as is.",
+          "ru": "Старый логотип — часть нашей истории, и мы решили оставить его как есть."
+        },
+        {
+          "text": "Don't add any salt. Leave the soup ___, it's perfect.",
+          "answer": "Don't add any salt. Leave the soup as is, it's perfect.",
+          "ru": "Не добавляй соли. Оставь суп как есть, он идеальный."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A reviewer suggests renaming a public API method. The new name is better, but it would break other teams' code. Explain your decision.",
+          "ru": "Ревьюер предлагает переименовать метод публичного API. Новое имя лучше, но это сломает код другим командам. Объясни своё решение.",
+          "model": "I like your name better, but other teams already use this method. Let's leave it as is."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What in your home or project isn't perfect, but you don't want anyone to touch it?",
+        "ru": "Что у тебя дома или в проекте не идеально, но ты не хочешь, чтобы это трогали?"
+      },
+      "examples": [
+        {
+          "en": "The tests are green, so let's leave it as is.",
+          "ru": "Тесты зелёные, так что оставим как есть."
+        },
+        {
+          "en": "I wanted to repaint the old door, but I left it as is.",
+          "ru": "Я хотел перекрасить старую дверь, но оставил как есть."
+        }
+      ]
+    },
+    {
+      "id": "code-review-conversations.in-a-separate-pr",
+      "kind": "collocation",
+      "form": "in a separate PR",
+      "variants": ["in a separate pull request", "in a separate …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A polite way to say “good idea, but not here”. The same pattern works for other things: in a separate email, in a separate meeting. Spelling: sepArate.",
+        "ru": "Вежливый способ сказать «хорошая мысль, но не здесь». По тому же образцу: in a separate email, in a separate meeting. Пишется sepArate — с двумя a."
+      },
+      "cues": [
+        {
+          "en": "A reviewer asks you to update all the icons too. Good idea, but this pull request is about login. Agree to do it, but not here.",
+          "ru": "Ревьюер просит заодно обновить все иконки. Идея хорошая, но этот пулреквест — про логин. Согласись сделать, но не здесь.",
+          "answer": "Good idea! I'll do it in a separate PR."
+        },
+        {
+          "en": "A colleague fixed a bug and also reformatted fifty files. It's impossible to find the fix. Ask him to move the formatting out of there.",
+          "ru": "Коллега исправил баг и заодно переформатировал пятьдесят файлов. Найти исправление невозможно. Попроси убрать оттуда форматирование.",
+          "answer": "Could you put the formatting in a separate PR? I can't find the fix."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's keep this one small. I'll add the animations ___ tomorrow.",
+          "answer": "Let's keep this one small. I'll add the animations in a separate PR tomorrow.",
+          "ru": "Пусть этот останется маленьким. Анимации добавлю завтра отдельным пулреквестом."
+        },
+        {
+          "text": "I'll send you the photos in a ___ email, because they're too big for this one.",
+          "answer": "I'll send you the photos in a separate email, because they're too big for this one.",
+          "ru": "Фото пришлю отдельным письмом: для этого они слишком тяжёлые."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “You're fixing a bug and notice old messy code nearby. Do you fix it right there?” Explain how you keep reviews easy.",
+          "ru": "На собеседовании: «Вы чините баг и замечаете рядом старый запутанный код. Исправите сразу?» Объясни, как ты не усложняешь ревью.",
+          "model": "I'd fix the bug first and do the refactoring in a separate PR. That way, each review is short and clear."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you prefer to keep apart from other things: bills, trips, tasks, conversations? Why?",
+        "ru": "Что ты предпочитаешь не смешивать с остальным: счета, поездки, задачи, разговоры? Почему?"
+      },
+      "examples": [
+        {
+          "en": "The library update should go in a separate PR.",
+          "ru": "Обновление библиотеки лучше вынести в отдельный пулреквест."
+        },
+        {
+          "en": "Let's discuss the budget in a separate meeting.",
+          "ru": "Давайте обсудим бюджет на отдельной встрече."
+        }
+      ]
+    }
+  ]
+}

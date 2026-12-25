@@ -1,0 +1,1240 @@
+{
+  "id": "tension-and-conflicts-at-work",
+  "stage": 2,
+  "order": 240,
+  "title": {
+    "en": "Tension and conflicts at work",
+    "ru": "Напряжение и конфликты на работе"
+  },
+  "benefit": {
+    "en": "Bring up a problem with a colleague, talk about feelings without blaming, clear up misunderstandings and find a compromise.",
+    "ru": "Поднять проблему с коллегой, говорить о чувствах без обвинений, прояснять недоразумения и находить компромисс."
+  },
+  "items": [
+    {
+      "id": "tension-and-conflicts-at-work.can-we-talk-about",
+      "kind": "formula",
+      "form": "Can we talk about …?",
+      "variants": ["Could we talk about …?", "Can we talk?", "Do you have a minute to talk about …?", "I'd like to talk about …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "To start a hard conversation, ask for time and name the topic: Can we talk about yesterday's meeting? Find a private place. Can we talk? on its own can sound alarming, so add the topic.",
+        "ru": "Трудный разговор начинают с просьбы о времени и называют тему: Can we talk about yesterday's meeting? Лучше наедине. Просто Can we talk? может напугать — добавь, о чём речь."
+      },
+      "cues": [
+        {
+          "en": "A teammate keeps changing your code without asking. You want to discuss it privately. Start the conversation.",
+          "ru": "Коллега постоянно меняет твой код, не спросив. Ты хочешь обсудить это наедине. Начни разговор.",
+          "answer": "Hey, can we talk about the changes to my code? Do you have a few minutes?"
+        },
+        {
+          "en": "Your roommate never washes the dishes, and you're tired of it. Start a calm conversation about it.",
+          "ru": "Сосед по квартире никогда не моет посуду, и тебе это надоело. Спокойно начни разговор об этом.",
+          "answer": "Can we talk about the dishes? It feels like I'm the only one washing them."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ what happened in the meeting? I think we both got upset.",
+          "answer": "Can we talk about what happened in the meeting? I think we both got upset.",
+          "ru": "Можем поговорить о том, что случилось на встрече? По-моему, мы оба вспылили."
+        },
+        {
+          "text": "Could we ___ about the schedule? Something isn't working for me.",
+          "answer": "Could we talk about the schedule? Something isn't working for me.",
+          "ru": "Можем обсудить график? Кое-что мне не подходит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager gave the project you wanted to a newer colleague without explaining why. You want to understand the decision calmly. Ask for a conversation.",
+          "ru": "Руководитель отдал проект, который ты хотел, новому коллеге и ничего не объяснил. Ты хочешь спокойно разобраться в решении. Попроси о разговоре.",
+          "model": "Do you have a minute to talk about the new project? I'd like to understand how the decision was made."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small problem with someone at home or at work that you haven't discussed yet. Start the conversation.",
+        "ru": "Вспомни небольшую проблему с кем-то дома или на работе, которую вы ещё не обсуждали. Начни разговор."
+      },
+      "examples": [
+        {
+          "en": "Can we talk about the on-call schedule? It's been a tough month.",
+          "ru": "Можем обсудить график дежурств? Месяц выдался тяжёлый."
+        },
+        {
+          "en": "Can we talk about the holidays? I don't want to argue again this year.",
+          "ru": "Давай поговорим о праздниках? Не хочу в этом году снова ссориться."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.i-feel-when",
+      "kind": "pattern",
+      "form": "I feel … when …",
+      "variants": ["I felt … when …", "It makes me feel … when …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Talk about your feelings and the situation, not the other person's character: I feel ignored when my messages get no answer, not You ignore me. This is called an I-statement, and it lowers the tension.",
+        "ru": "Говори о своих чувствах и ситуации, а не о характере собеседника: I feel ignored when my messages get no answer, а не You ignore me. Это называется «я-высказывание», оно снижает напряжение."
+      },
+      "cues": [
+        {
+          "en": "In the team chat, a colleague often answers your questions with “just google it”. It hurts. Tell him how it affects you, without attacking him.",
+          "ru": "В общем чате коллега часто отвечает на твои вопросы «просто погугли». Тебе это неприятно. Скажи, как это на тебя действует, не нападая на него.",
+          "answer": "I feel a bit embarrassed when you say “just google it” in front of the team."
+        },
+        {
+          "en": "Your partner is always on the phone when you talk about your day. Explain how this makes you feel.",
+          "ru": "Партнёр всегда сидит в телефоне, когда ты рассказываешь о своём дне. Объясни, что ты при этом чувствуешь.",
+          "answer": "I feel ignored when you look at your phone while I'm talking."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ frustrated when the plan changes at the last minute.",
+          "answer": "I feel frustrated when the plan changes at the last minute.",
+          "ru": "Меня злит, когда план меняется в последний момент."
+        },
+        {
+          "text": "I feel stressed ___ I get new tasks late on Friday.",
+          "answer": "I feel stressed when I get new tasks late on Friday.",
+          "ru": "Я нервничаю, когда получаю новые задачи в пятницу вечером."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you handle conflicts with teammates?” Show how you'd talk to a colleague who keeps interrupting you in meetings.",
+          "ru": "На собеседовании: «Как вы решаете конфликты с коллегами?» Покажи, как бы ты поговорил с коллегой, который постоянно перебивает тебя на встречах.",
+          "model": "I'd talk to him in private and say something like: “I feel a bit unheard when I get interrupted. Can we work on that?”"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn the accusation into an I-statement.",
+            "ru": "Преврати обвинение в «я-высказывание»."
+          },
+          "source": "You always ignore my messages.",
+          "model": "I feel ignored when my messages don't get an answer."
+        }
+      ],
+      "own": {
+        "en": "Think of a situation that regularly annoys you, at work or at home. Describe your feelings without blaming anyone.",
+        "ru": "Вспомни ситуацию, которая регулярно тебя раздражает, на работе или дома. Опиши свои чувства, никого не обвиняя."
+      },
+      "examples": [
+        {
+          "en": "I feel nervous when we release on Fridays.",
+          "ru": "Я нервничаю, когда мы выпускаем релиз в пятницу."
+        },
+        {
+          "en": "I felt hurt when you didn't come to my party.",
+          "ru": "Мне было обидно, когда ты не пришёл на мой праздник."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.im-frustrated-that",
+      "kind": "pattern",
+      "form": "I'm frustrated that …",
+      "variants": ["I'm frustrated", "I'm so frustrated", "I'm a bit frustrated", "I'm really frustrated", "I was frustrated", "I get frustrated"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Frustrated describes how you feel; frustrating describes the thing that causes it: I'm frustrated because this bug is frustrating. Not I'm frustrating — that means you annoy other people.",
+        "ru": "Frustrated — что чувствуешь ты, frustrating — то, что вызывает это чувство: I'm frustrated because this bug is frustrating. Не I'm frustrating — это значит, что ты сам раздражаешь окружающих."
+      },
+      "cues": [
+        {
+          "en": "For the third time, the requirements for your feature changed after you finished it. Calmly tell your product manager how you feel.",
+          "ru": "Требования к твоей фиче поменялись уже в третий раз после того, как ты её доделал. Спокойно скажи продакту, что ты чувствуешь.",
+          "answer": "I'm frustrated that the requirements changed again after I finished the work."
+        },
+        {
+          "en": "Your internet provider promised to fix your connection a week ago, and nothing has happened. Complain on the phone.",
+          "ru": "Интернет-провайдер неделю назад обещал починить подключение, и ничего не изменилось. Пожалуйся по телефону.",
+          "answer": "I'm frustrated that nobody has come yet. It's been a week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we didn't hear about the delay until the last day.",
+          "answer": "I'm frustrated that we didn't hear about the delay until the last day.",
+          "ru": "Меня расстраивает, что о задержке мы узнали только в последний день."
+        },
+        {
+          "text": "I'm a bit ___ that the gym changed its hours without telling anyone.",
+          "answer": "I'm a bit frustrated that the gym changed its hours without telling anyone.",
+          "ru": "Меня немного злит, что спортзал поменял часы работы, никого не предупредив."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a one-on-one, your manager asks how things are going. You're annoyed that your code reviews wait three days. Say it honestly but professionally.",
+          "ru": "На встрече один на один руководитель спрашивает, как дела. Тебя раздражает, что твои ревью ждут по три дня. Скажи об этом честно, но профессионально.",
+          "model": "Honestly, I'm frustrated that my reviews wait three days. It slows down the whole team."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I'm so frustrating with this bug.",
+          "model": "I'm so frustrated with this bug."
+        }
+      ],
+      "own": {
+        "en": "Think of something that annoyed you this month: a delay, a rule or a service. Calmly say what bothered you.",
+        "ru": "Вспомни, что тебя раздражало в этом месяце: задержка, правило, сервис. Спокойно скажи, что тебя не устроило."
+      },
+      "examples": [
+        {
+          "en": "I'm frustrated that the build keeps failing for no reason.",
+          "ru": "Меня бесит, что сборка падает без всякой причины."
+        },
+        {
+          "en": "I was frustrated that they canceled the flight so late.",
+          "ru": "Меня расстроило, что рейс отменили так поздно."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.i-dont-think-thats-fair",
+      "kind": "formula",
+      "form": "I don't think that's fair",
+      "variants": ["That's not fair", "That isn't fair", "I don't think it's fair", "That doesn't seem fair", "I don't think it was fair"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "At a retro, someone blames you alone for the late release, but the whole team agreed on the estimate. Answer calmly.",
+          "ru": "На ретро кто-то винит в позднем релизе только тебя, хотя оценку согласовывала вся команда. Спокойно ответь.",
+          "answer": "I don't think that's fair. We all agreed on that estimate together."
+        },
+        {
+          "en": "Your brother says you never help your parents. You visit them every weekend. Answer.",
+          "ru": "Брат говорит, что ты никогда не помогаешь родителям. Ты бываешь у них каждые выходные. Ответь.",
+          "answer": "I don't think that's fair. I'm there every weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. I worked late every day that week.",
+          "answer": "I don't think that's fair. I worked late every day that week.",
+          "ru": "По-моему, это несправедливо. Я всю ту неделю задерживался допоздна."
+        },
+        {
+          "text": "I don't think it's ___ that only two people do all the on-call shifts.",
+          "answer": "I don't think it's fair that only two people do all the on-call shifts.",
+          "ru": "Мне кажется несправедливым, что все дежурства достаются только двоим."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager says you're “not a team player” because you skip the Friday drinks. You help teammates a lot during the week. Respond calmly.",
+          "ru": "Руководитель говорит, что ты «не командный игрок», потому что пропускаешь пятничные посиделки. При этом ты много помогаешь коллегам в течение недели. Спокойно ответь.",
+          "model": "I don't think that's fair. I help the team a lot during the week. Friday evenings are just family time for me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you were treated unfairly, at school, at work or at home. Calmly say so and explain why.",
+        "ru": "Вспомни, как с тобой однажды обошлись несправедливо — в школе, на работе или дома. Спокойно скажи об этом и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "I don't think that's fair to the new people on the team.",
+          "ru": "По-моему, это несправедливо по отношению к новичкам в команде."
+        },
+        {
+          "en": "That's not fair! You had a bigger piece last time.",
+          "ru": "Так нечестно! В прошлый раз у тебя был кусок побольше."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.theres-been-a-misunderstanding",
+      "kind": "formula",
+      "form": "There's been a misunderstanding",
+      "variants": ["There must have been a misunderstanding", "There was a misunderstanding", "It was just a misunderstanding", "I think there's been a misunderstanding"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague is angry because he thinks you took his task. In fact, your lead gave it to you. Start clearing this up.",
+          "ru": "Коллега злится, думая, что ты забрал его задачу. На самом деле её отдал тебе лид. Начни прояснять ситуацию.",
+          "answer": "I think there's been a misunderstanding. Our lead asked me to take this task."
+        },
+        {
+          "en": "The hotel says you booked one night, but you booked three. Explain politely at the front desk.",
+          "ru": "В отеле говорят, что ты забронировал одну ночь, а ты бронировал три. Вежливо объясни на ресепшене.",
+          "answer": "There must have been a misunderstanding. I booked three nights. Here's my confirmation."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. I never said the feature was ready.",
+          "answer": "There's been a misunderstanding. I never said the feature was ready.",
+          "ru": "Произошло недоразумение. Я не говорил, что фича готова."
+        },
+        {
+          "text": "Sorry, there must have been a ___. I thought we were meeting at six.",
+          "answer": "Sorry, there must have been a misunderstanding. I thought we were meeting at six.",
+          "ru": "Извини, видимо, мы друг друга не поняли. Я думал, мы встречаемся в шесть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The client is upset because they expected an iOS version too, but your contract was only for Android. Calm things down and explain.",
+          "ru": "Клиент недоволен: он ждал ещё и версию для iOS, а в договоре была только Android. Успокой ситуацию и объясни.",
+          "model": "I'm sorry, I think there's been a misunderstanding. Our contract covers only the Android app. We can discuss iOS as a next step."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when you and someone else understood a plan differently. Explain what happened.",
+        "ru": "Вспомни случай, когда вы с кем-то по-разному поняли договорённость. Объясни, что произошло."
+      },
+      "examples": [
+        {
+          "en": "It was just a misunderstanding. We're fine now.",
+          "ru": "Это было просто недоразумение. Сейчас у нас всё нормально."
+        },
+        {
+          "en": "There's been a misunderstanding about the deadline. It's next Friday.",
+          "ru": "Со сроком вышло недоразумение: он в следующую пятницу."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.i-didnt-mean-it-that-way",
+      "kind": "formula",
+      "form": "I didn't mean it that way",
+      "variants": ["I didn't mean it like that", "That's not what I meant", "That isn't what I meant"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use it when your words hurt someone by accident. It's about what you said; for an action, say I didn't mean to…: I didn't mean to break it.",
+        "ru": "Так говорят, когда слова случайно задели собеседника. Это про сказанное; про действие говорят I didn't mean to…: I didn't mean to break it."
+      },
+      "cues": [
+        {
+          "en": "You joked that a teammate's code is “old school”, and he looks hurt. Explain that you didn't want to offend him.",
+          "ru": "Ты пошутил, что код коллеги «олдскульный», и он выглядит задетым. Объясни, что не хотел его обидеть.",
+          "answer": "Sorry, I didn't mean it that way. I actually like how simple it is."
+        },
+        {
+          "en": "You told your friend she looks “different” with her new glasses, and she got upset. Explain.",
+          "ru": "Ты сказал подруге, что в новых очках она выглядит «по-другому», и она расстроилась. Объясни.",
+          "answer": "Oh no, I didn't mean it that way. They look great on you!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___. I wasn't criticizing you.",
+          "answer": "Sorry, I didn't mean it that way. I wasn't criticizing you.",
+          "ru": "Извини, я не это имел в виду. Я тебя не критиковал."
+        },
+        {
+          "text": "Wait, that's not what I ___. I just asked if the tests were ready.",
+          "answer": "Wait, that's not what I meant. I just asked if the tests were ready.",
+          "ru": "Подожди, я не это имел в виду. Я просто спросил, готовы ли тесты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a chat, you wrote “Did you even test this?”, and your colleague replied angrily. You only wanted to know if he tested it on a tablet. Fix the situation.",
+          "ru": "В чате ты написал «Ты вообще это тестировал?», и коллега резко ответил. Ты только хотел узнать, проверял ли он на планшете. Исправь ситуацию.",
+          "model": "Sorry, I didn't mean it that way. I just wanted to know if you tested it on a tablet."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time your words were taken the wrong way. Explain what you really wanted to say.",
+        "ru": "Вспомни, как твои слова однажды поняли неправильно. Объясни, что ты на самом деле хотел сказать."
+      },
+      "examples": [
+        {
+          "en": "I didn't mean it that way. Your idea is good, it's just not for this release.",
+          "ru": "Я не это имел в виду. Идея хорошая, просто не для этого релиза."
+        },
+        {
+          "en": "That's not what I meant, and I'm sorry it sounded rude.",
+          "ru": "Я не это хотел сказать, и мне жаль, что прозвучало грубо."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.its-nothing-personal",
+      "kind": "formula",
+      "form": "It's nothing personal",
+      "variants": ["Nothing personal", "It's not personal", "It wasn't personal"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're rejecting a colleague's pull request because the approach won't scale. He seems hurt. Make it clear that you're not judging him.",
+          "ru": "Ты отклоняешь пул-реквест коллеги, потому что подход не масштабируется. Он, кажется, задет. Дай понять, что ты не оцениваешь его лично.",
+          "answer": "It's nothing personal. The approach just won't work with more users."
+        },
+        {
+          "en": "You can't come to your friend's party because of a family event. She thinks you're avoiding her. Reassure her.",
+          "ru": "Ты не можешь прийти на вечеринку подруги из-за семейного мероприятия. Ей кажется, что ты её избегаешь. Успокой её.",
+          "answer": "It's nothing personal, I promise. It's my grandma's birthday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We chose another candidate. ___. It was a really close decision.",
+          "answer": "We chose another candidate. It's nothing personal. It was a really close decision.",
+          "ru": "Мы выбрали другого кандидата. Ничего личного: решение далось очень непросто."
+        },
+        {
+          "text": "Sorry, it's not ___. I just need some quiet time today.",
+          "answer": "Sorry, it's not personal. I just need some quiet time today.",
+          "ru": "Прости, дело не в тебе. Мне просто сегодня нужна тишина."
+        }
+      ],
+      "situations": [
+        {
+          "en": "As a tech lead, you moved a developer from the payments feature to another project. He thinks you don't trust him. Explain the real reason.",
+          "ru": "Ты техлид и перевёл разработчика с фичи платежей на другой проект. Он думает, что ты ему не доверяешь. Объясни настоящую причину.",
+          "model": "It's nothing personal. The other project needs someone with your database experience."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you had to say no to someone you like. Explain that your decision wasn't about them.",
+        "ru": "Вспомни, как тебе пришлось отказать человеку, который тебе нравится. Объясни, что решение было не из-за него."
+      },
+      "examples": [
+        {
+          "en": "Nothing personal, but I'd like a different reviewer for this one.",
+          "ru": "Ничего личного, но для этой задачи я бы хотел другого ревьюера."
+        },
+        {
+          "en": "It's nothing personal. I just don't lend my car to anyone.",
+          "ru": "Ничего личного: я просто никому не даю свою машину."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.no-hard-feelings",
+      "kind": "idiom",
+      "form": "No hard feelings",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "No hard feelings means “I'm not angry, and I hope you aren't either”. As a question, No hard feelings? checks that the other person isn't upset.",
+        "ru": "No hard feelings — «я не держу зла и надеюсь, ты тоже». С вопросительной интонацией — проверка, не обижается ли собеседник."
+      },
+      "cues": [
+        {
+          "en": "Your colleague got the promotion you both wanted. Congratulate him and show you're not upset.",
+          "ru": "Коллега получил повышение, на которое вы оба рассчитывали. Поздравь его и покажи, что не держишь обиды.",
+          "answer": "Congratulations! You deserve it. No hard feelings."
+        },
+        {
+          "en": "You beat your friend at tennis, and he looks annoyed. Check that you're still friends.",
+          "ru": "Ты обыграл друга в теннис, и он выглядит раздосадованным. Убедись, что вы всё ещё друзья.",
+          "answer": "Good game! No hard feelings?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We argued a lot about the architecture, but ___. Let's grab lunch.",
+          "answer": "We argued a lot about the architecture, but no hard feelings. Let's grab lunch.",
+          "ru": "Мы много спорили об архитектуре, но я не в обиде. Пойдём пообедаем."
+        },
+        {
+          "text": "— Sorry I was so harsh yesterday. — No hard ___. We were both tired.",
+          "answer": "— Sorry I was so harsh yesterday. — No hard feelings. We were both tired.",
+          "ru": "— Извини, что вчера был так резок. — Да ладно, без обид. Мы оба устали."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a long, heated discussion about the release plan, your team chose another option, not yours. At the end of the meeting, show you're fine with it.",
+          "ru": "После долгого жаркого обсуждения плана релиза команда выбрала не твой вариант. В конце встречи покажи, что ты спокойно это принимаешь.",
+          "model": "Okay, let's go with that plan. No hard feelings. I'll help make it work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an argument or a competition you lost. Show that you're not angry anymore.",
+        "ru": "Вспомни спор или соревнование, которое ты проиграл. Покажи, что больше не злишься."
+      },
+      "examples": [
+        {
+          "en": "He took my parking spot, but no hard feelings.",
+          "ru": "Он занял моё парковочное место, но я не в обиде."
+        },
+        {
+          "en": "No hard feelings, okay? I just had a bad day.",
+          "ru": "Без обид, ладно? У меня просто был плохой день."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.clear-the-air",
+      "kind": "idiom",
+      "form": "clear the air",
+      "variants": ["cleared the air", "clearing the air", "clears the air"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Clear the air means to talk openly about a problem so that the tension goes away: We had a coffee and cleared the air.",
+        "ru": "Clear the air — открыто поговорить о проблеме, чтобы напряжение ушло: We had a coffee and cleared the air."
+      },
+      "cues": [
+        {
+          "en": "You and a teammate argued in front of everyone yesterday, and today it's awkward. Suggest talking about it openly.",
+          "ru": "Вчера вы с коллегой поспорили при всех, и сегодня между вами неловкость. Предложи открыто всё обсудить.",
+          "answer": "About yesterday... I think we should clear the air. Coffee?"
+        },
+        {
+          "en": "Your two best friends haven't spoken since a fight at a party. Suggest that they meet and talk honestly.",
+          "ru": "Двое твоих лучших друзей не разговаривают после ссоры на вечеринке. Предложи им встретиться и честно поговорить.",
+          "answer": "You two should meet and clear the air. This is getting silly."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm glad we talked. It really ___ the air.",
+          "answer": "I'm glad we talked. It really cleared the air.",
+          "ru": "Хорошо, что мы поговорили. Это действительно разрядило обстановку."
+        },
+        {
+          "text": "Let's ___ before the planning meeting. I don't want any tension.",
+          "answer": "Let's clear the air before the planning meeting. I don't want any tension.",
+          "ru": "Давай всё выясним до встречи по планированию. Не хочу никакого напряжения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a conflict with a colleague.” Describe how you and a designer talked after a heated discussion, and how things got better.",
+          "ru": "На собеседовании: «Расскажите о конфликте с коллегой». Опиши, как после жаркого спора вы с дизайнером поговорили и как всё наладилось.",
+          "model": "After a tough meeting, I asked the designer for a quick call to clear the air. We each explained our view, and we've worked well together ever since."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time an honest talk made a tense situation better. Describe it.",
+        "ru": "Вспомни, как честный разговор разрядил напряжённую ситуацию. Опиши его."
+      },
+      "examples": [
+        {
+          "en": "The team lead called a short meeting to clear the air.",
+          "ru": "Тимлид собрал короткую встречу, чтобы разрядить обстановку."
+        },
+        {
+          "en": "We finally cleared the air after months of silence.",
+          "ru": "Спустя месяцы молчания мы наконец во всём разобрались."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.find-a-middle-ground",
+      "kind": "collocation",
+      "form": "find a middle ground",
+      "variants": ["find middle ground", "found a middle ground", "finding a middle ground", "a middle ground", "no middle ground"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The designer wants a big animation; you worry it'll slow the app down. Suggest looking for a compromise.",
+          "ru": "Дизайнер хочет большую анимацию, а ты боишься, что она замедлит приложение. Предложи поискать компромисс.",
+          "answer": "Let's try to find a middle ground. Maybe a shorter, simpler animation?"
+        },
+        {
+          "en": "You want to spend your vacation at the beach, and your partner wants the mountains. Suggest a compromise.",
+          "ru": "Ты хочешь провести отпуск на море, а партнёр — в горах. Предложи компромисс.",
+          "answer": "Let's find a middle ground. What about a lake in the mountains?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The client wanted it in one month, and we asked for three. We found ___ middle ground: two months.",
+          "answer": "The client wanted it in one month, and we asked for three. We found a middle ground: two months.",
+          "ru": "Клиент хотел за месяц, мы просили три. Сошлись посередине — на двух."
+        },
+        {
+          "text": "Is there a middle ___ between working from home and coming in every day?",
+          "answer": "Is there a middle ground between working from home and coming in every day?",
+          "ru": "Есть ли что-то среднее между работой из дома и ежедневными поездками в офис?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when you and a product manager disagree on scope?” Describe how you look for a compromise.",
+          "ru": "На собеседовании: «Что вы делаете, когда не сходитесь с продактом в объёме работ?» Расскажи, как ты ищешь компромисс.",
+          "model": "I try to find a middle ground. For example, we ship the core feature first and add the extras in the next release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a recent disagreement with family or friends about plans or money. Say how you could both get part of what you want.",
+        "ru": "Вспомни недавнее разногласие с семьёй или друзьями из-за планов или денег. Скажи, как вы оба могли бы получить часть желаемого."
+      },
+      "examples": [
+        {
+          "en": "We found a middle ground: two days in the office, three at home.",
+          "ru": "Мы нашли компромисс: два дня в офисе, три дома."
+        },
+        {
+          "en": "There's no middle ground with him. It's his way or nothing.",
+          "ru": "С ним не бывает компромиссов: либо по его, либо никак."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.meet-halfway",
+      "kind": "idiom",
+      "form": "meet … halfway",
+      "variants": ["met … halfway", "meeting … halfway", "meet halfway"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Meet someone halfway means each side gives up part of what they want: Can you meet me halfway on the price? Literally, it can also mean to meet at a place between your two homes.",
+        "ru": "Meet someone halfway — пойти навстречу, когда каждая сторона чем-то уступает: Can you meet me halfway on the price? Буквально — встретиться на полпути между вашими домами."
+      },
+      "cues": [
+        {
+          "en": "A seller wants 500 dollars for a bike, and you offered 400. Suggest that you both give a little.",
+          "ru": "Продавец просит за велосипед 500 долларов, а ты предложил 400. Предложи обоим немного уступить.",
+          "answer": "How about we meet halfway? Four fifty?"
+        },
+        {
+          "en": "Your teammate wants to rewrite the whole module; you just want to fix the bug. Offer a compromise.",
+          "ru": "Коллега хочет переписать весь модуль, а ты — просто починить баг. Предложи компромисс.",
+          "answer": "Let me meet you halfway. We fix the bug now and rewrite the worst part next sprint."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If you do the dishes, I'll cook. Let's ___ halfway.",
+          "answer": "If you do the dishes, I'll cook. Let's meet halfway.",
+          "ru": "Если ты помоешь посуду, я приготовлю. Давай пойдём друг другу навстречу."
+        },
+        {
+          "text": "The client met us ___ on the deadline, so we have two extra weeks.",
+          "answer": "The client met us halfway on the deadline, so we have two extra weeks.",
+          "ru": "Клиент пошёл нам навстречу по срокам, так что у нас ещё две недели."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager wants you on call every weekend this month. You can't do all of them. Offer a compromise.",
+          "ru": "Руководитель хочет, чтобы ты дежурил все выходные в этом месяце. Все ты не потянешь. Предложи компромисс.",
+          "model": "I can't do every weekend, but I can meet you halfway. I'll take two of them."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you and someone else both gave up something to agree. Describe what each of you gave up.",
+        "ru": "Вспомни случай, когда вы с кем-то оба чем-то поступились, чтобы договориться. Опиши, чем поступился каждый."
+      },
+      "examples": [
+        {
+          "en": "They didn't meet us halfway, so we walked away from the deal.",
+          "ru": "Они не пошли нам навстречу, и мы отказались от сделки."
+        },
+        {
+          "en": "My sister lives two hours away, so we meet halfway for lunch.",
+          "ru": "Сестра живёт в двух часах от меня, поэтому мы встречаемся на обед на полпути."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.see-eye-to-eye",
+      "kind": "idiom",
+      "form": "see eye to eye",
+      "variants": ["saw eye to eye", "seeing eye to eye", "sees eye to eye"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "It's usually negative: We don't always see eye to eye = we often disagree. A common interview question: Tell me about a time you didn't see eye to eye with a coworker.",
+        "ru": "Обычно с отрицанием: We don't always see eye to eye — мы часто расходимся во мнениях. Частый вопрос на собеседовании: Tell me about a time you didn't see eye to eye with a coworker."
+      },
+      "cues": [
+        {
+          "en": "You and your lead often disagree about code style, but you respect each other. Describe your relationship.",
+          "ru": "Вы с лидом часто расходитесь во мнениях о стиле кода, но уважаете друг друга. Опиши ваши отношения.",
+          "answer": "We don't always see eye to eye on code style, but we respect each other."
+        },
+        {
+          "en": "You and your dad have very different views on politics. Tell a friend about it.",
+          "ru": "У вас с отцом очень разные политические взгляды. Расскажи об этом другу.",
+          "answer": "My dad and I don't see eye to eye on politics, so we just talk about football."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We didn't ___ eye to eye at first, but now we're a great team.",
+          "answer": "We didn't see eye to eye at first, but now we're a great team.",
+          "ru": "Сначала мы не находили общего языка, а теперь отличная команда."
+        },
+        {
+          "text": "My sister and I see eye to ___ on most things, except music.",
+          "answer": "My sister and I see eye to eye on most things, except music.",
+          "ru": "Мы с сестрой сходимся почти во всём, кроме музыки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time you disagreed with a teammate.” Start a story about a backend developer and the API design.",
+          "ru": "На собеседовании: «Расскажите, как вы однажды не сошлись во мнениях с коллегой». Начни историю о бэкенд-разработчике и дизайне API.",
+          "model": "In my last project, the backend developer and I didn't see eye to eye on the API design. He wanted one big endpoint, and I needed smaller ones."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a person you often disagree with but still like. Describe your relationship.",
+        "ru": "Вспомни человека, с которым вы часто не согласны, но он тебе всё равно нравится. Опиши ваши отношения."
+      },
+      "examples": [
+        {
+          "en": "We don't see eye to eye on remote work.",
+          "ru": "Насчёт удалёнки мы не сходимся во мнениях."
+        },
+        {
+          "en": "They finally saw eye to eye after a long talk.",
+          "ru": "После долгого разговора они наконец пришли к согласию."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.butt-heads",
+      "kind": "idiom",
+      "form": "butt heads",
+      "variants": ["butted heads", "butting heads", "butts heads"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Butt heads means to argue again and again because both people have strong opinions: The two leads butt heads in every meeting. It's casual American English.",
+        "ru": "Butt heads — постоянно сталкиваться лбами, спорить, потому что у обоих сильные мнения: The two leads butt heads in every meeting. Разговорное американское выражение."
+      },
+      "cues": [
+        {
+          "en": "Two senior developers on your team argue about every decision. Warn a new teammate about it.",
+          "ru": "Двое сеньоров в вашей команде спорят из-за каждого решения. Предупреди об этом нового коллегу.",
+          "answer": "Just so you know, those two butt heads all the time. Don't worry, it's normal for them."
+        },
+        {
+          "en": "When you were a teenager, you and your mom argued about everything. Tell a friend.",
+          "ru": "Когда ты был подростком, вы с мамой спорили из-за всего. Расскажи другу.",
+          "answer": "My mom and I butted heads about everything when I was a teenager."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ heads at first, but now we're good friends.",
+          "answer": "We butted heads at first, but now we're good friends.",
+          "ru": "Сначала мы постоянно спорили, а теперь хорошие друзья."
+        },
+        {
+          "text": "The designer and the PM keep butting ___ over the colors.",
+          "answer": "The designer and the PM keep butting heads over the colors.",
+          "ru": "Дизайнер и продакт вечно ругаются из-за цветов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Have you ever had a difficult relationship with a coworker?” Start your answer honestly with a story about a QA lead you often argued with.",
+          "ru": "На собеседовании: «Были ли у вас сложные отношения с коллегой?» Честно начни ответ с истории о лиде тестирования, с которым вы часто спорили.",
+          "model": "Yes. The QA lead and I butted heads a lot at first. We both cared about quality, just in different ways."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone you often argue with: a sibling, a parent, a coworker. Describe what you usually argue about.",
+        "ru": "Вспомни человека, с которым вы часто спорите: брат или сестра, родитель, коллега. Опиши, о чём вы обычно спорите."
+      },
+      "examples": [
+        {
+          "en": "We butt heads, but we always find a solution.",
+          "ru": "Мы спорим, но всегда находим решение."
+        },
+        {
+          "en": "My neighbors butt heads over parking every week.",
+          "ru": "Мои соседи каждую неделю ругаются из-за парковки."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.get-off-on-the-wrong-foot",
+      "kind": "idiom",
+      "form": "get off on the wrong foot",
+      "variants": ["got off on the wrong foot", "getting off on the wrong foot", "off on the wrong foot"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your first meeting with a new colleague went badly: you were late and stressed. A week later, suggest starting over.",
+          "ru": "Первая встреча с новым коллегой прошла плохо: ты опоздал и нервничал. Через неделю предложи начать всё заново.",
+          "answer": "I think we got off on the wrong foot. Can we start over? I'm Alex."
+        },
+        {
+          "en": "On your first day at the gym, you took someone's machine by mistake, and he was annoyed. Tell a friend about it.",
+          "ru": "В первый день в спортзале ты по ошибке занял чужой тренажёр, и человек разозлился. Расскажи об этом другу.",
+          "answer": "We got off on the wrong foot. I took his machine by mistake on my first day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm sorry about yesterday. I think we got off on the ___ foot.",
+          "answer": "I'm sorry about yesterday. I think we got off on the wrong foot.",
+          "ru": "Извини за вчерашнее. Кажется, мы начали знакомство не с той ноги."
+        },
+        {
+          "text": "The project ___ on the wrong foot, but the second month was much better.",
+          "answer": "The project got off on the wrong foot, but the second month was much better.",
+          "ru": "Проект начался неудачно, но второй месяц прошёл гораздо лучше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During your first call with a new client, you corrected them in front of their boss, and they seemed offended. On the next call, fix the relationship.",
+          "ru": "На первом созвоне с новым клиентом ты поправил его при начальнике, и он, кажется, обиделся. На следующем созвоне наладь отношения.",
+          "model": "Before we start, I think we got off on the wrong foot last time. I'm sorry I interrupted you."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a person you didn't like at first but got along with later. Describe how it started.",
+        "ru": "Вспомни человека, который сначала тебе не понравился, но потом вы поладили. Опиши, как всё начиналось."
+      },
+      "examples": [
+        {
+          "en": "We got off on the wrong foot, but now he's my best friend.",
+          "ru": "Мы неудачно начали, а теперь он мой лучший друг."
+        },
+        {
+          "en": "Getting off on the wrong foot with a new manager is really stressful.",
+          "ru": "Неудачное начало с новым руководителем — это настоящий стресс."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.step-on-toes",
+      "kind": "idiom",
+      "form": "step on … toes",
+      "variants": ["stepped on … toes", "stepping on … toes", "steps on … toes"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Step on someone's toes means to do something that is part of another person's job or role and upset them: I don't want to step on anyone's toes. Note the possessive: someone's, his, her.",
+        "ru": "Step on someone's toes — влезть в чужую зону ответственности и задеть человека: I don't want to step on anyone's toes. Обрати внимание на притяжательную форму: someone's, his, her."
+      },
+      "cues": [
+        {
+          "en": "You have ideas for the app's design, but there's a designer on the team. Share your ideas carefully.",
+          "ru": "У тебя есть идеи по дизайну приложения, но в команде есть дизайнер. Аккуратно поделись своими идеями.",
+          "answer": "I don't want to step on anyone's toes, but I have a couple of design ideas."
+        },
+        {
+          "en": "Your mother-in-law reorganized your kitchen while you were away. You're annoyed. Tell your partner how it felt.",
+          "ru": "Тёща переставила всё на твоей кухне, пока тебя не было. Ты раздражён. Скажи жене, как ты это воспринял.",
+          "answer": "I know she meant well, but she really stepped on my toes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry if I stepped on your ___. I didn't know you were already working on it.",
+          "answer": "Sorry if I stepped on your toes. I didn't know you were already working on it.",
+          "ru": "Извини, если влез в твою задачу. Я не знал, что ты уже над ней работаешь."
+        },
+        {
+          "text": "He's new, so he's careful not to ___ on anyone's toes.",
+          "answer": "He's new, so he's careful not to step on anyone's toes.",
+          "ru": "Он новенький, поэтому старается ни в чьи дела не лезть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You noticed a bug in another team's module and want to fix it yourself. Talk to their lead without upsetting him.",
+          "ru": "Ты заметил баг в модуле другой команды и хочешь сам его исправить. Поговори с их лидом, не задев его.",
+          "model": "I found a bug in your module. I don't want to step on your toes, so should I fix it, or would your team prefer to?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you helped with something that wasn't your job. Say how you made sure nobody was upset.",
+        "ru": "Вспомни, как ты помогал с тем, что не входило в твои обязанности. Скажи, как ты убедился, что никто не обиделся."
+      },
+      "examples": [
+        {
+          "en": "I'll ask the QA team first. I don't want to step on their toes.",
+          "ru": "Сначала спрошу тестировщиков: не хочу лезть в их зону."
+        },
+        {
+          "en": "She felt that the new manager was stepping on her toes.",
+          "ru": "Ей казалось, что новый руководитель лезет в её дела."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.put-yourself-in-shoes",
+      "kind": "idiom",
+      "form": "put yourself in … shoes",
+      "variants": ["put myself in … shoes", "putting myself in … shoes", "in your shoes", "in my shoes", "in his shoes", "in her shoes", "in their shoes"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Put yourself in someone's shoes means to imagine their situation: Put yourself in the user's shoes. You'll also hear If I were in your shoes, … = if I were you.",
+        "ru": "Put yourself in someone's shoes — представить себя на чужом месте: Put yourself in the user's shoes. Ещё говорят If I were in your shoes, … — «на твоём месте»."
+      },
+      "cues": [
+        {
+          "en": "A teammate is annoyed that support keeps sending him urgent bugs. Ask him to imagine the support team's situation.",
+          "ru": "Коллегу раздражает, что поддержка постоянно присылает ему срочные баги. Попроси его представить ситуацию со стороны поддержки.",
+          "answer": "Put yourself in their shoes. Angry users call them all day."
+        },
+        {
+          "en": "Your friend is angry that his little brother borrowed his car without asking. Ask him to imagine being seventeen again.",
+          "ru": "Друг злится, что младший брат взял его машину без спроса. Попроси его представить, что ему снова семнадцать.",
+          "answer": "Try to put yourself in his shoes. Remember being seventeen?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before you design the screen, ___ in the user's shoes.",
+          "answer": "Before you design the screen, put yourself in the user's shoes.",
+          "ru": "Прежде чем рисовать экран, поставь себя на место пользователя."
+        },
+        {
+          "text": "If I were in your ___, I'd talk to the manager directly.",
+          "answer": "If I were in your shoes, I'd talk to the manager directly.",
+          "ru": "На твоём месте я бы поговорил с руководителем напрямую."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you deal with a difficult client?” Explain that you try to understand their situation first.",
+          "ru": "На собеседовании: «Как вы работаете с трудным клиентом?» Объясни, что сначала стараешься понять его ситуацию.",
+          "model": "First, I try to put myself in their shoes. Usually they're under pressure from their own boss."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone who annoyed you recently. Imagine their situation and say what might explain their behavior.",
+        "ru": "Вспомни человека, который недавно тебя раздражал. Представь его ситуацию и скажи, что может объяснить его поведение."
+      },
+      "examples": [
+        {
+          "en": "Put yourself in my shoes. Would you accept that offer?",
+          "ru": "Поставь себя на моё место. Ты бы принял такое предложение?"
+        },
+        {
+          "en": "Good designers always put themselves in the user's shoes.",
+          "ru": "Хорошие дизайнеры всегда ставят себя на место пользователя."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.lets-keep-it-professional",
+      "kind": "formula",
+      "form": "Let's keep it professional",
+      "variants": ["Let's keep this professional", "keep it professional", "keep things professional"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "In a meeting, two colleagues start making personal remarks about each other. As the lead, calm things down.",
+          "ru": "На встрече двое коллег начинают переходить на личности. Как лид, успокой обстановку.",
+          "answer": "Okay, let's keep it professional. We're here to talk about the release."
+        },
+        {
+          "en": "Your ex is now your coworker, and she's worried that it'll be awkward. Reassure her.",
+          "ru": "Твоя бывшая теперь твоя коллега, и она боится неловкости. Успокой её.",
+          "answer": "Don't worry. Let's just keep it professional at work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I know you're upset, but ___ and focus on the facts.",
+          "answer": "I know you're upset, but let's keep it professional and focus on the facts.",
+          "ru": "Понимаю, что ты расстроен, но давай по-деловому: только факты."
+        },
+        {
+          "text": "The comments were getting personal, so the moderator asked everyone to keep it ___.",
+          "answer": "The comments were getting personal, so the moderator asked everyone to keep it professional.",
+          "ru": "Комментарии стали переходить на личности, и модератор попросил всех вести себя корректно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In the team chat, a colleague writes that your code is “garbage, as usual”. Reply calmly in front of everyone.",
+          "ru": "Коллега пишет в общем чате, что твой код — «мусор, как обычно». Спокойно ответь при всех.",
+          "model": "Let's keep it professional. If you see problems in the code, please leave comments, and I'll address them."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time a work or family discussion got too emotional. Say what you'd say now to calm it down.",
+        "ru": "Вспомни, как рабочее или семейное обсуждение стало слишком эмоциональным. Скажи, что бы ты сказал сейчас, чтобы его успокоить."
+      },
+      "examples": [
+        {
+          "en": "We disagree a lot, but we keep it professional.",
+          "ru": "Мы часто не согласны, но держимся в рамках."
+        },
+        {
+          "en": "Please keep it professional on the client call.",
+          "ru": "Пожалуйста, на созвоне с клиентом — только по делу."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.put-behind-us",
+      "kind": "idiom",
+      "form": "put … behind us",
+      "variants": ["put … behind me", "put … behind them", "put … behind you", "putting … behind us"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You and a teammate had a big argument last month, but you've talked about it since. Suggest forgetting it and moving on.",
+          "ru": "В прошлом месяце вы с коллегой сильно поссорились, но потом поговорили. Предложи забыть об этом и двигаться дальше.",
+          "answer": "We've talked it over. Let's put it behind us and move on."
+        },
+        {
+          "en": "Your cousin apologized for missing your wedding. Show that you've forgiven him.",
+          "ru": "Двоюродный брат извинился, что не пришёл на твою свадьбу. Покажи, что простил его.",
+          "answer": "It's okay. Let's put it behind us."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The outage was stressful, but we fixed it. Let's ___ it behind us.",
+          "answer": "The outage was stressful, but we fixed it. Let's put it behind us.",
+          "ru": "Сбой был нервным, но мы его устранили. Давайте оставим это в прошлом."
+        },
+        {
+          "text": "It was a hard year, but I'm ready to put it ___ me.",
+          "answer": "It was a hard year, but I'm ready to put it behind me.",
+          "ru": "Год был тяжёлым, но я готов оставить его позади."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a failed release, your team keeps discussing who was guilty. As the lead, suggest moving forward.",
+          "ru": "После неудачного релиза команда продолжает выяснять, кто виноват. Как лид, предложи двигаться дальше.",
+          "model": "We've learned what went wrong. Let's put it behind us and focus on the next release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an argument or a mistake from the past that you've decided to forget. Say so.",
+        "ru": "Вспомни ссору или ошибку из прошлого, о которой ты решил забыть. Скажи об этом."
+      },
+      "examples": [
+        {
+          "en": "They had a fight, but they've put it behind them.",
+          "ru": "Они поссорились, но оставили это в прошлом."
+        },
+        {
+          "en": "Let's put last quarter behind us and start fresh.",
+          "ru": "Давайте забудем прошлый квартал и начнём с чистого листа."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.have-a-disagreement-with",
+      "kind": "collocation",
+      "form": "have a disagreement with …",
+      "variants": ["had a disagreement with …", "had a disagreement about …", "have a disagreement about …", "had a disagreement"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Have a disagreement with someone about something: I had a disagreement with my lead about testing. It's a neutral, professional way to say you argued. Not make a disagreement.",
+        "ru": "Have a disagreement with someone about something: I had a disagreement with my lead about testing. Нейтральный деловой способ сказать, что вы поспорили. Не make a disagreement."
+      },
+      "cues": [
+        {
+          "en": "At an interview, they ask about conflicts. Start a neutral story about arguing with your lead about code reviews.",
+          "ru": "На собеседовании спрашивают о конфликтах. Нейтрально начни историю о том, как вы с лидом спорили о код-ревью.",
+          "answer": "Once I had a disagreement with my lead about how strict our code reviews should be."
+        },
+        {
+          "en": "Your neighbor complained about your dog barking, and you argued a bit. Tell a friend about it calmly.",
+          "ru": "Сосед пожаловался на лай твоей собаки, и вы немного поспорили. Спокойно расскажи об этом другу.",
+          "answer": "I had a disagreement with my neighbor about the dog. Nothing serious, it's fine now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ a disagreement about the budget, but we found a solution.",
+          "answer": "We had a disagreement about the budget, but we found a solution.",
+          "ru": "У нас были разногласия по бюджету, но мы нашли решение."
+        },
+        {
+          "text": "If you have a ___ with a teammate, talk to them first, not to the manager.",
+          "answer": "If you have a disagreement with a teammate, talk to them first, not to the manager.",
+          "ru": "Если ты в чём-то не согласен с коллегой, сначала поговори с ним, а не с руководителем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time you disagreed with your manager.” Begin the story and explain what it was about.",
+          "ru": "На собеседовании: «Расскажите, как вы однажды не согласились с руководителем». Начни историю и объясни, о чём был спор.",
+          "model": "Last year I had a disagreement with my manager about the release date. I thought we needed one more week for testing."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a recent argument with a friend, a coworker or a family member. Describe it in a neutral way.",
+        "ru": "Вспомни недавний спор с другом, коллегой или родственником. Опиши его нейтрально."
+      },
+      "examples": [
+        {
+          "en": "We had a disagreement, but we're still friends.",
+          "ru": "Мы разошлись во мнениях, но остались друзьями."
+        },
+        {
+          "en": "They had a disagreement about who should pay for dinner.",
+          "ru": "Они поспорили, кто должен платить за ужин."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.talk-through",
+      "kind": "phrasal",
+      "form": "talk … through",
+      "variants": ["talked … through", "talking … through", "talk through …", "talked through …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Talk something through means to discuss it calmly and in detail until you understand each other: We sat down and talked it through. With it, put it in the middle: talk it through.",
+        "ru": "Talk something through — спокойно и подробно обсудить, пока не поймёте друг друга: We sat down and talked it through. Местоимение it ставят посередине: talk it through."
+      },
+      "cues": [
+        {
+          "en": "You and a teammate changed the same file, and now you're arguing in the comments. Suggest a call to discuss it properly.",
+          "ru": "Вы с коллегой поменяли один и тот же файл и теперь спорите в комментариях. Предложи созвониться и нормально всё обсудить.",
+          "answer": "This is getting long. Let's get on a call and talk it through."
+        },
+        {
+          "en": "Your partner is upset about your plan to change jobs. Suggest discussing it calmly tonight.",
+          "ru": "Партнёра расстроил твой план сменить работу. Предложи спокойно всё обсудить вечером.",
+          "answer": "I know it's a big change. Can we talk it through tonight?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We sat down and ___ it through, and now everything is clear.",
+          "answer": "We sat down and talked it through, and now everything is clear.",
+          "ru": "Мы сели и всё обсудили, и теперь всё понятно."
+        },
+        {
+          "text": "Before you quit, talk it ___ with someone you trust.",
+          "answer": "Before you quit, talk it through with someone you trust.",
+          "ru": "Прежде чем уволиться, обсуди это с кем-то, кому доверяешь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you solve a conflict in your last team?” Say that you and the colleague met and discussed it calmly.",
+          "ru": "На собеседовании: «Как вы решили конфликт в прошлой команде?» Скажи, что вы с коллегой встретились и спокойно всё обсудили.",
+          "model": "We booked a meeting room and talked it through. Once we understood each other's goals, the solution was easy."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a big decision you made together with someone else. Say how you discussed it.",
+        "ru": "Вспомни важное решение, которое ты принимал вместе с кем-то. Скажи, как вы его обсуждали."
+      },
+      "examples": [
+        {
+          "en": "Let's talk it through before we tell the client.",
+          "ru": "Давай всё обсудим, прежде чем говорить клиенту."
+        },
+        {
+          "en": "My parents always talk things through before they buy anything big.",
+          "ru": "Мои родители всегда всё обсуждают перед крупной покупкой."
+        }
+      ]
+    },
+    {
+      "id": "tension-and-conflicts-at-work.i-owe-you-an-apology",
+      "kind": "formula",
+      "form": "I owe you an apology",
+      "variants": ["I think I owe you an apology", "owe … an apology"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Yesterday you snapped at a colleague in a meeting. Today you feel bad about it. Start the conversation.",
+          "ru": "Вчера ты резко ответил коллеге на встрече. Сегодня тебе неловко. Начни разговор.",
+          "answer": "Hey, I owe you an apology. I was rude in the meeting yesterday."
+        },
+        {
+          "en": "You forgot about your best friend's important exam. Call her and start the conversation the right way.",
+          "ru": "Ты забыл о важном экзамене лучшей подруги. Позвони ей и правильно начни разговор.",
+          "answer": "I owe you an apology. I completely forgot about your exam. How did it go?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. I blamed you for the bug, but it was my mistake.",
+          "answer": "I owe you an apology. I blamed you for the bug, but it was my mistake.",
+          "ru": "Я должен перед тобой извиниться. Я обвинил тебя в баге, а это была моя ошибка."
+        },
+        {
+          "text": "I think I owe you an ___ for last night.",
+          "answer": "I think I owe you an apology for last night.",
+          "ru": "Кажется, мне нужно извиниться за вчерашний вечер."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, you said the QA team was “slow”. Later you learned that half of them were on sick leave. Talk to the QA lead.",
+          "ru": "На ретро ты сказал, что тестировщики «медленные». Потом узнал, что половина из них была на больничном. Поговори с лидом тестирования.",
+          "model": "I owe you an apology. I called your team slow, but I didn't know half of you were sick."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone you treated unfairly. Start the conversation in which you say sorry.",
+        "ru": "Вспомни человека, с которым ты обошёлся несправедливо. Начни разговор, в котором ты извиняешься."
+      },
+      "examples": [
+        {
+          "en": "I owe you an apology. I shouldn't have raised my voice.",
+          "ru": "Я должен извиниться: не стоило повышать голос."
+        },
+        {
+          "en": "He owes the whole team an apology.",
+          "ru": "Он должен извиниться перед всей командой."
+        }
+      ]
+    }
+  ]
+}

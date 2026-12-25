@@ -1,0 +1,683 @@
+{
+  "id": "phrasal-verbs-problems-and-solutions",
+  "stage": 1,
+  "order": 210,
+  "title": {
+    "en": "Phrasal verbs for problems and solutions",
+    "ru": "Фразовые глаголы: проблемы и решения"
+  },
+  "benefit": {
+    "en": "Explain what went wrong and how you fixed it — a broken car, a slow app or a tricky bug at work.",
+    "ru": "Объяснить, что пошло не так и как ты это исправил, — про сломанную машину, медленное приложение или хитрый баг на работе."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-problems-and-solutions.figure-out",
+      "kind": "phrasal",
+      "form": "figure … out",
+      "variants": ["figured … out", "figuring … out", "figures … out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Figure out = understand something or find the answer after thinking: figure out the problem, figure out how to do it. With it, the small word goes in the middle: figure it out. Americans say it all the time.",
+        "ru": "Figure out — разобраться, понять, найти ответ, подумав: figure out the problem, figure out how to do it. С it — в середине: figure it out — «разобраться». В американской речи звучит постоянно."
+      },
+      "cues": [
+        {
+          "en": "A teammate asks why the build was red all morning. After two hours, you finally know the cause: an old Gradle cache.",
+          "ru": "Коллега спрашивает, почему сборка всё утро была красной. Через два часа ты наконец понял причину: старый кеш Gradle.",
+          "answer": "I finally figured it out. It was an old Gradle cache."
+        },
+        {
+          "en": "Your new coffee machine has too many buttons. Tell your roommate you still don't understand how it works.",
+          "ru": "У новой кофемашины слишком много кнопок. Скажи соседу, что до сих пор не понимаешь, как она работает.",
+          "answer": "I still can't figure out how this coffee machine works."
+        },
+        {
+          "en": "A junior is stuck and asks you for the answer. Encourage them to try a little longer on their own.",
+          "ru": "Джун застрял на задаче и просит готовый ответ. Предложи ему ещё немного попробовать самому.",
+          "answer": "Give it another hour. I think you can figure it out yourself."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need to ___ why the app is so slow.",
+          "answer": "We need to figure out why the app is so slow.",
+          "ru": "Нам нужно разобраться, почему приложение так тормозит."
+        },
+        {
+          "text": "Don't worry, we'll figure it ___ together.",
+          "answer": "Don't worry, we'll figure it out together.",
+          "ru": "Не переживай, разберёмся вместе."
+        },
+        {
+          "text": "I can't figure ___ what she wants.",
+          "answer": "I can't figure out what she wants.",
+          "ru": "Не могу понять, чего она хочет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"What do you do when you don't know the answer?\" Say you read the docs, try small experiments and ask for help if you're still stuck.",
+          "ru": "На собеседовании: «Что вы делаете, когда не знаете ответа?» Скажи, что читаешь документацию, ставишь маленькие эксперименты и просишь помощи, если не получается.",
+          "model": "First I try to figure it out myself: I read the docs and try small experiments. If I'm still stuck after an hour, I ask for help."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past: the problem is solved now.",
+            "ru": "Скажи в прошедшем времени: проблема уже решена."
+          },
+          "source": "I'm trying to figure out the problem.",
+          "model": "I figured out the problem."
+        }
+      ],
+      "own": {
+        "en": "Tell about something you had to understand on your own recently: a device, a city or a task.",
+        "ru": "Расскажи, в чём тебе недавно пришлось разбираться самому: в устройстве, городе или задаче."
+      },
+      "examples": [
+        {
+          "en": "It took me a week to figure out the new codebase.",
+          "ru": "Мне понадобилась неделя, чтобы разобраться в новом коде."
+        },
+        {
+          "en": "We're still figuring out where to go this summer.",
+          "ru": "Мы ещё решаем, куда поехать этим летом."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.work-out",
+      "kind": "phrasal",
+      "form": "work … out",
+      "variants": ["worked … out", "working … out", "works … out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Work out = find a solution or an agreement: We'll work it out. Things worked out means 'it all ended well'. Careful: about a person and with no object, work out often means 'exercise': I work out three times a week.",
+        "ru": "Work out — найти решение или договориться: We'll work it out — «Как-нибудь решим». Things worked out — «Всё сложилось». Осторожно: о человеке и без дополнения work out часто значит «тренироваться»: I work out three times a week."
+      },
+      "cues": [
+        {
+          "en": "Two teammates can't agree on the release date. Say you'll all sit down and find a solution together.",
+          "ru": "Двое коллег не могут договориться о дате релиза. Скажи, что вы сядете и вместе найдёте решение.",
+          "answer": "Let's sit down and work it out together."
+        },
+        {
+          "en": "A friend asks how your move to a new apartment went. You were worried, but in the end everything was fine.",
+          "ru": "Друг спрашивает, как прошёл переезд в новую квартиру. Ты волновался, но в итоге всё было хорошо.",
+          "answer": "I was really worried, but everything worked out fine."
+        },
+        {
+          "en": "Your team and the client still need to agree on a few small details of the contract. Tell your manager.",
+          "ru": "Вашей команде и клиенту ещё нужно договориться о нескольких мелочах в контракте. Скажи менеджеру.",
+          "answer": "We still need to work out a few details with the client."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't worry, we'll ___ a plan.",
+          "answer": "Don't worry, we'll work out a plan.",
+          "ru": "Не переживай, придумаем план."
+        },
+        {
+          "text": "I hope things work ___ with your new job.",
+          "answer": "I hope things work out with your new job.",
+          "ru": "Надеюсь, на новой работе всё сложится."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Tell me about a conflict with a coworker.\" You and a designer disagreed about a screen, then found a solution you both liked.",
+          "ru": "На собеседовании: «Расскажите о конфликте с коллегой». Вы с дизайнером спорили об экране, а потом нашли решение, которое понравилось обоим.",
+          "model": "A designer and I disagreed about a screen. We talked it through, worked out a compromise, and users loved the result."
+        },
+        {
+          "en": "Your friend is upset: their vacation plans just fell apart. Calm them down.",
+          "ru": "Друг расстроен: планы на отпуск только что рухнули. Успокой его.",
+          "model": "Hey, it'll work out. Let's look at other options tonight."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a problem in your life that seemed hard but ended well.",
+        "ru": "Расскажи о проблеме в своей жизни, которая казалась сложной, но закончилась хорошо."
+      },
+      "examples": [
+        {
+          "en": "We worked out a schedule that's fine for everyone.",
+          "ru": "Мы составили расписание, которое всех устраивает."
+        },
+        {
+          "en": "It didn't work out with that company, and that's okay.",
+          "ru": "С той компанией не сложилось, и это нормально."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.sort-out",
+      "kind": "phrasal",
+      "form": "sort … out",
+      "variants": ["sorted … out", "sorting … out", "sorts … out"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Sort out = fix a problem or put a messy situation in order: sort out a bug, sort out your papers. With it, the small word goes in the middle: I'll sort it out.",
+        "ru": "Sort out — уладить проблему или навести порядок: sort out a bug — разобраться с багом, sort out your papers — разобрать бумаги. С it — в середине: I'll sort it out — «Я разберусь»."
+      },
+      "cues": [
+        {
+          "en": "A customer says they were charged twice. Promise to fix it today.",
+          "ru": "Клиент говорит, что с него дважды списали деньги. Пообещай уладить это сегодня.",
+          "answer": "I'm so sorry about that. I'll sort it out today."
+        },
+        {
+          "en": "Your desk is covered with old papers and cables. Say you'll deal with it this weekend.",
+          "ru": "Твой стол завален старыми бумагами и проводами. Скажи, что займёшься этим в выходные.",
+          "answer": "I really need to sort out my desk this weekend."
+        },
+        {
+          "en": "Your manager asks about the access problem with the test server. It's fixed now.",
+          "ru": "Менеджер спрашивает о проблеме с доступом к тестовому серверу. Её уже решили.",
+          "answer": "It's all sorted out. Everyone has access now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Give me ten minutes to ___ this mess.",
+          "answer": "Give me ten minutes to sort out this mess.",
+          "ru": "Дай мне десять минут, чтобы разгрести этот бардак."
+        },
+        {
+          "text": "Did you sort ___ the problem with your visa?",
+          "answer": "Did you sort out the problem with your visa?",
+          "ru": "Ты решил проблему с визой?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, a client is angry: after the update, the app logs everyone out. Calm them down and say what you'll do.",
+          "ru": "На созвоне клиент злится: после обновления приложение всех разлогинивает. Успокой его и скажи, что вы сделаете.",
+          "model": "I understand, and I'm sorry. We know what the problem is, and we'll sort it out by tomorrow morning."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a small problem at home or at work that you need to deal with soon.",
+        "ru": "Расскажи о небольшой проблеме дома или на работе, которую тебе скоро нужно уладить."
+      },
+      "examples": [
+        {
+          "en": "Can you sort out the merge conflict? I'm on another call.",
+          "ru": "Можешь разобраться с конфликтом при мёрже? Я на другом созвоне."
+        },
+        {
+          "en": "They sorted everything out in five minutes.",
+          "ru": "Они всё уладили за пять минут."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.look-into",
+      "kind": "phrasal",
+      "form": "look into",
+      "variants": ["looked into", "looking into", "looks into"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Look into = study a problem or check the facts to understand it: I'll look into it. The object comes after into. At work it's a polite promise: you don't have the answer yet, but you'll check.",
+        "ru": "Look into — изучить проблему, проверить, разобраться: I'll look into it — «Я посмотрю». Дополнение — после into. На работе это вежливое обещание: ответа пока нет, но ты проверишь."
+      },
+      "cues": [
+        {
+          "en": "A user reports that photos don't upload on some phones. Thank them and promise to check.",
+          "ru": "Пользователь сообщает, что на некоторых телефонах не загружаются фото. Поблагодари и пообещай проверить.",
+          "answer": "Thanks for reporting it. We'll look into it today."
+        },
+        {
+          "en": "At the stand-up, say what you're doing now: trying to understand why the app uses so much battery.",
+          "ru": "На стендапе скажи, чем ты сейчас занят: пытаешься понять, почему приложение так сильно расходует батарею.",
+          "answer": "I'm looking into why the app uses so much battery."
+        },
+        {
+          "en": "A friend asks if you're moving abroad. You're studying the options, but nothing is decided.",
+          "ru": "Друг спрашивает, переезжаешь ли ты за границу. Ты изучаешь варианты, но ничего не решено.",
+          "answer": "I'm looking into it, but nothing is decided yet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The police are ___ the accident.",
+          "answer": "The police are looking into the accident.",
+          "ru": "Полиция выясняет обстоятельства аварии."
+        },
+        {
+          "text": "Can you look ___ this crash? It only happens on Android 10.",
+          "answer": "Can you look into this crash? It only happens on Android 10.",
+          "ru": "Можешь посмотреть этот краш? Он бывает только на Android 10."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"What do you do if a customer reports a bug you can't reproduce?\" Describe your first steps.",
+          "ru": "На собеседовании: «Что вы делаете, если клиент сообщает о баге, который вы не можете воспроизвести?» Опиши первые шаги.",
+          "model": "First I'd thank them and say we'll look into it. Then I'd check the logs and ask for their phone model and app version."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something you want to study better before you decide: a trip, a course or a big purchase.",
+        "ru": "Расскажи о том, что ты хочешь получше изучить, прежде чем решить: поездку, курс или крупную покупку."
+      },
+      "examples": [
+        {
+          "en": "I looked into it, and it's a known bug in the library.",
+          "ru": "Я посмотрел — это известный баг в библиотеке."
+        },
+        {
+          "en": "We're looking into cheaper flights for the trip.",
+          "ru": "Мы присматриваем билеты подешевле для поездки."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.break-down",
+      "kind": "phrasal",
+      "form": "break down",
+      "variants": ["broke down", "broken down", "breaking down", "breaks down"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Break down = stop working, about a car or a machine: The car broke down on the highway. About a phone or an app, people usually say it stopped working or crashed. The noun is breakdown.",
+        "ru": "Break down — сломаться, перестать работать (о машине или технике): The car broke down on the highway. Про телефон или приложение обычно говорят stopped working или crashed. Существительное — breakdown."
+      },
+      "cues": [
+        {
+          "en": "You're late for a meeting: your car stopped on the highway and won't start. Call your colleague.",
+          "ru": "Ты опаздываешь на встречу: машина заглохла на трассе и не заводится. Позвони коллеге.",
+          "answer": "I'm going to be late. My car broke down on the highway."
+        },
+        {
+          "en": "A friend asks why you're washing the dishes by hand. The dishwasher stopped working last week.",
+          "ru": "Друг спрашивает, почему ты моешь посуду руками. Посудомойка перестала работать на прошлой неделе.",
+          "answer": "Our dishwasher broke down last week, and the repair guy is coming on Monday."
+        },
+        {
+          "en": "Your old washing machine stops working every month. Tell your roommate it's time for a new one.",
+          "ru": "Старая стиральная машина выходит из строя каждый месяц. Скажи соседу, что пора покупать новую.",
+          "answer": "This thing breaks down every month. We need a new one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our bus ___ in the middle of nowhere.",
+          "answer": "Our bus broke down in the middle of nowhere.",
+          "ru": "Наш автобус сломался посреди чистого поля."
+        },
+        {
+          "text": "The coffee machine in the office broke ___ again.",
+          "answer": "The coffee machine in the office broke down again.",
+          "ru": "Кофемашина в офисе опять сломалась."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks about your road trip. On day two, the car stopped working, and you spent a night in a tiny town.",
+          "ru": "Друг спрашивает о вашей поездке на машине. На второй день машина встала, и вы ночевали в крошечном городке.",
+          "model": "On day two, the car broke down, so we spent a night in a tiny town. It was actually kind of fun."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time a car, a bus or a machine stopped working at the worst moment.",
+        "ru": "Расскажи, как машина, автобус или какая-то техника сломалась в самый неподходящий момент."
+      },
+      "examples": [
+        {
+          "en": "The elevator broke down, so we took the stairs to the tenth floor.",
+          "ru": "Лифт сломался, и мы шли пешком на десятый этаж."
+        },
+        {
+          "en": "Our old build server breaks down every time someone updates it.",
+          "ru": "Наш старый сборочный сервер ломается каждый раз, когда его кто-то обновляет."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.run-into",
+      "kind": "phrasal",
+      "form": "run into",
+      "variants": ["ran into", "running into", "runs into"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Run into = meet a problem you didn't expect: We ran into a problem with the API. It also means 'meet someone by chance': I ran into my old boss at the mall.",
+        "ru": "Run into — столкнуться с неожиданной проблемой: We ran into a problem with the API. Ещё — случайно встретить кого-то: I ran into my old boss at the mall — «Я столкнулся с бывшим начальником в торговом центре»."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks why the task isn't finished. There was an unexpected problem with the new library.",
+          "ru": "Менеджер спрашивает, почему задача не готова. Возникла неожиданная проблема с новой библиотекой.",
+          "answer": "We ran into a problem with the new library, so it'll take one more day."
+        },
+        {
+          "en": "You saw your old classmate at the grocery store by chance. Tell your family at dinner.",
+          "ru": "В продуктовом ты случайно встретил бывшего одноклассника. Расскажи об этом за ужином.",
+          "answer": "Guess who I ran into at the store? My old classmate!"
+        },
+        {
+          "en": "A friend is going to a country you visited. Warn them about the trouble you had at the border.",
+          "ru": "Друг едет в страну, где ты был. Предупреди его о трудностях, которые у тебя были на границе.",
+          "answer": "We ran into some trouble at the border, so bring all your documents."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If you ___ any problems, just message me.",
+          "answer": "If you run into any problems, just message me.",
+          "ru": "Если возникнут проблемы, просто напиши мне."
+        },
+        {
+          "text": "We ran ___ a lot of issues during the migration.",
+          "answer": "We ran into a lot of issues during the migration.",
+          "ru": "Во время миграции мы столкнулись с кучей проблем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Tell me about a difficult project.\" Halfway through, the app was too slow on old phones.",
+          "ru": "На собеседовании: «Расскажите о сложном проекте». На середине выяснилось, что на старых телефонах приложение тормозит.",
+          "model": "Halfway through, we ran into performance problems on older phones, so we had to rethink how we loaded images."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a problem you didn't expect on a trip or at work, and what you did about it.",
+        "ru": "Расскажи о неожиданной проблеме в поездке или на работе и о том, что ты сделал."
+      },
+      "examples": [
+        {
+          "en": "Let me know if you run into anything weird.",
+          "ru": "Скажи, если наткнёшься на что-нибудь странное."
+        },
+        {
+          "en": "I ran into Mike at the airport. Small world!",
+          "ru": "Я случайно встретил Майка в аэропорту. Мир тесен!"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.run-out-of",
+      "kind": "phrasal",
+      "form": "run out of",
+      "variants": ["ran out of", "running out of", "runs out of"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Run out of = have no more of something because you used it all: run out of milk, run out of time. Without of, the thing itself is the subject: The milk ran out. Time is running out.",
+        "ru": "Run out of — израсходовать всё, остаться без чего-то: run out of milk — закончилось молоко, run out of time — не хватило времени. Без of подлежащим становится сам предмет: The milk ran out. Time is running out."
+      },
+      "cues": [
+        {
+          "en": "You want to make coffee, but the jar is empty. Tell your roommate.",
+          "ru": "Ты хочешь сварить кофе, но банка пустая. Скажи соседу.",
+          "answer": "We ran out of coffee. Can you grab some on your way home?"
+        },
+        {
+          "en": "You planned to show a demo at the meeting, but the hour was over first. Explain to your manager later.",
+          "ru": "Ты собирался показать на встрече демо, но час закончился раньше. Объясни потом менеджеру.",
+          "answer": "Sorry, we ran out of time before I could show the demo."
+        },
+        {
+          "en": "Your phone died in the middle of a call with a friend. Call them back and explain.",
+          "ru": "Телефон выключился посреди разговора с другом. Перезвони и объясни.",
+          "answer": "Sorry about that! My phone ran out of battery."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're ___ milk. Can you buy some?",
+          "answer": "We're running out of milk. Can you buy some?",
+          "ru": "У нас заканчивается молоко. Купишь?"
+        },
+        {
+          "text": "The startup ran out ___ money after two years.",
+          "answer": "The startup ran out of money after two years.",
+          "ru": "Через два года у стартапа закончились деньги."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Did you finish everything in your last sprint?\" One task didn't fit, so you moved it to the next sprint.",
+          "ru": "На собеседовании: «Вы успели всё в последнем спринте?» Одна задача не влезла, и вы перенесли её в следующий спринт.",
+          "model": "Almost. We ran out of time for one task, so we moved it to the next sprint and told the client early."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time something important was all gone: money, time, gas or patience.",
+        "ru": "Расскажи, когда у тебя закончилось что-то важное: деньги, время, бензин или терпение."
+      },
+      "examples": [
+        {
+          "en": "We ran out of gas ten miles from the city.",
+          "ru": "У нас кончился бензин километрах в пятнадцати от города."
+        },
+        {
+          "en": "I'm running out of ideas for the team name.",
+          "ru": "У меня заканчиваются идеи для названия команды."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.give-up",
+      "kind": "phrasal",
+      "form": "give up",
+      "variants": ["gave up", "giving up", "gives up", "given up"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Give up = stop trying, or stop doing something for good: Don't give up! I gave up smoking. After give up, use -ing: give up eating sugar.",
+        "ru": "Give up — сдаться, перестать пытаться или бросить привычку: Don't give up! — «Не сдавайся!», I gave up smoking — «Я бросил курить». После give up — форма на -ing: give up eating sugar."
+      },
+      "cues": [
+        {
+          "en": "Your friend failed the driving test twice and wants to stop trying. Encourage them.",
+          "ru": "Друг дважды провалил экзамен по вождению и хочет всё бросить. Подбодри его.",
+          "answer": "Don't give up! Third time's the charm."
+        },
+        {
+          "en": "Someone asks if you still play the guitar. You stopped two years ago because you had no time.",
+          "ru": "Тебя спрашивают, играешь ли ты ещё на гитаре. Ты бросил два года назад: не было времени.",
+          "answer": "No, I gave up two years ago. I just didn't have time."
+        },
+        {
+          "en": "An interviewer asks about a really hard bug. It took you three days, and you didn't stop until you found it.",
+          "ru": "Интервьюер спрашивает о по-настоящему сложном баге. Он занял у тебя три дня, и ты не остановился, пока не нашёл его.",
+          "answer": "It took three days, but I didn't give up, and in the end I found it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I tried to fix the old printer, but I ___ after an hour.",
+          "answer": "I tried to fix the old printer, but I gave up after an hour.",
+          "ru": "Я пытался починить старый принтер, но через час сдался."
+        },
+        {
+          "text": "She gave ___ sugar, and she feels much better.",
+          "answer": "She gave up sugar, and she feels much better.",
+          "ru": "Она отказалась от сахара и чувствует себя гораздо лучше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"What's your biggest strength?\" Say you keep going when things get hard, and give a short example.",
+          "ru": "На собеседовании: «Ваша главная сильная сторона?» Скажи, что не отступаешь, когда становится трудно, и приведи короткий пример.",
+          "model": "I don't give up easily. Last year I spent a week on a crash nobody could reproduce, and I finally fixed it."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past.",
+            "ru": "Скажи в прошедшем времени."
+          },
+          "source": "I give up.",
+          "model": "I gave up."
+        }
+      ],
+      "own": {
+        "en": "Tell about a habit or hobby you stopped, or something you almost stopped but didn't.",
+        "ru": "Расскажи о привычке или хобби, которые ты бросил, — или о том, что почти бросил, но не стал."
+      },
+      "examples": [
+        {
+          "en": "I almost gave up on English, but now I'm glad I didn't.",
+          "ru": "Я чуть не бросил английский, но теперь рад, что не бросил."
+        },
+        {
+          "en": "Okay, I give up. What's the answer?",
+          "ru": "Ладно, сдаюсь. Какой ответ?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.slow-down",
+      "kind": "phrasal",
+      "form": "slow down",
+      "variants": ["slowed down", "slowing down", "slows down", "slow … down", "slows … down", "slowed … down"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Slow down = become slower or make something slower: The app slows down after an hour. Slow down! It also means 'live or work at a calmer pace': I need to slow down a bit.",
+        "ru": "Slow down — замедлиться или замедлить что-то: The app slows down after an hour — «Через час приложение начинает тормозить». Slow down! — «Потише!». Ещё — сбавить темп жизни или работы: I need to slow down a bit."
+      },
+      "cues": [
+        {
+          "en": "Your friend is driving too fast on a wet road. Tell them.",
+          "ru": "Друг гонит по мокрой дороге. Скажи ему.",
+          "answer": "Hey, slow down! The road is wet."
+        },
+        {
+          "en": "Users say the app gets slower and slower after an hour. Report it to your team.",
+          "ru": "Пользователи жалуются, что через час приложение работает всё медленнее. Сообщи команде.",
+          "answer": "Users say the app slows down after about an hour. Maybe it's a memory leak."
+        },
+        {
+          "en": "You've worked twelve hours a day for a month. A friend says you look tired. Agree that you need a calmer pace.",
+          "ru": "Ты месяц работаешь по двенадцать часов в день. Друг говорит, что ты выглядишь уставшим. Согласись, что пора сбавить обороты.",
+          "answer": "You're right. I really need to slow down a bit."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This old library ___ the whole app.",
+          "answer": "This old library slows down the whole app.",
+          "ru": "Эта старая библиотека тормозит всё приложение."
+        },
+        {
+          "text": "The bus slowed ___ and stopped near the bridge.",
+          "answer": "The bus slowed down and stopped near the bridge.",
+          "ru": "Автобус сбросил скорость и остановился у моста."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Your app is slow on old phones. What do you check first?\" Say you'd use the profiler to find the cause.",
+          "ru": "На собеседовании: «Ваше приложение тормозит на старых телефонах. Что проверите первым делом?» Скажи, что найдёшь причину профайлером.",
+          "model": "First, I'd use the profiler to see what slows it down. Usually it's heavy work on the main thread or big images."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time in your life when you had to live or work at a calmer pace.",
+        "ru": "Расскажи о периоде, когда тебе пришлось сбавить темп в жизни или работе."
+      },
+      "examples": [
+        {
+          "en": "Too many animations can slow down the app.",
+          "ru": "Слишком много анимаций может замедлить приложение."
+        },
+        {
+          "en": "The economy is slowing down, so companies are hiring less.",
+          "ru": "Экономика замедляется, и компании нанимают меньше людей."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-problems-and-solutions.look-up",
+      "kind": "phrasal",
+      "form": "look … up",
+      "variants": ["looked … up", "looking … up", "looks … up"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Look up = search for information in a dictionary, online or in a list: look up a word, look up the address. With it, the small word goes in the middle: I'll look it up.",
+        "ru": "Look up — найти информацию в словаре, интернете или списке: look up a word — посмотреть слово, look up the address — найти адрес. С it — в середине: I'll look it up — «Сейчас посмотрю»."
+      },
+      "cues": [
+        {
+          "en": "Someone uses an English word you don't know. Say you'll check the meaning on your phone.",
+          "ru": "Собеседник использует незнакомое тебе английское слово. Скажи, что проверишь значение в телефоне.",
+          "answer": "Sorry, I don't know that word. Let me look it up."
+        },
+        {
+          "en": "A friend asks what time the museum closes. You don't know, but your phone is in your hand.",
+          "ru": "Друг спрашивает, во сколько закрывается музей. Ты не знаешь, но телефон у тебя в руке.",
+          "answer": "No idea. I'll look it up."
+        },
+        {
+          "en": "A junior asks about an error message you've never seen. Suggest searching for it online together.",
+          "ru": "Джун спрашивает об ошибке, которую ты никогда не видел. Предложи вместе поискать её в интернете.",
+          "answer": "I've never seen it either. Let's look up the error message together."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I had to ___ the address because my GPS stopped working.",
+          "answer": "I had to look up the address because my GPS stopped working.",
+          "ru": "Пришлось искать адрес, потому что навигатор перестал работать."
+        },
+        {
+          "text": "If you don't know a word, look it ___.",
+          "answer": "If you don't know a word, look it up.",
+          "ru": "Если не знаешь слово, посмотри в словаре."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you're asked about an Android API you don't remember well. Answer honestly and say what you'd do at work.",
+          "ru": "На собеседовании спрашивают про Android API, который ты плохо помнишь. Ответь честно и скажи, как поступил бы на работе.",
+          "model": "To be honest, I don't remember the exact parameters. At work, I'd just look them up in the docs."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell what you searched for online today or yesterday, and why.",
+        "ru": "Расскажи, что ты сегодня или вчера искал в интернете и зачем."
+      },
+      "examples": [
+        {
+          "en": "I looked up the restaurant's reviews before we went.",
+          "ru": "Перед походом в ресторан я почитал отзывы о нём."
+        },
+        {
+          "en": "Don't remember the syntax? Just look it up.",
+          "ru": "Не помнишь синтаксис? Просто посмотри."
+        }
+      ]
+    }
+  ]
+}

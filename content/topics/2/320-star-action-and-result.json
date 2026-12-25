@@ -1,0 +1,1432 @@
+{
+  "id": "star-action-and-result",
+  "stage": 2,
+  "order": 320,
+  "title": {
+    "en": "STAR: action and result",
+    "ru": "STAR: действия и результат"
+  },
+  "benefit": {
+    "en": "Tell what you did, step by step, how it ended and what you learned from it — so that your story has a clear finish and you look good in it.",
+    "ru": "Рассказывать, что ты сделал шаг за шагом, чем всё кончилось и чему это тебя научило, — чтобы у истории был понятный финал, а ты выглядел в ней достойно."
+  },
+  "items": [
+    {
+      "id": "star-action-and-result.the-first-thing-i-did-was",
+      "kind": "pattern",
+      "form": "The first thing I did was …",
+      "variants": [
+        "The first thing we did was …",
+        "the first thing she did was …",
+        "the first thing he did was …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After was, use the base verb, usually without to: The first thing I did was call her. Not was called.",
+        "ru": "После was — глагол в начальной форме, обычно без to: The first thing I did was call her. Не was called."
+      },
+      "cues": [
+        {
+          "en": "A customer called you in tears: her account was hacked. You blocked her card before anything else. Tell how you began.",
+          "ru": "Клиентка позвонила тебе в слезах: её аккаунт взломали. Прежде всего ты заблокировал ей карту. Расскажи, с чего ты начал.",
+          "answer": "The first thing I did was block her card."
+        },
+        {
+          "en": "You came home and saw water all over the kitchen. Before anything else, you turned it off. Tell a friend.",
+          "ru": "Ты пришёл домой, а вся кухня в воде. Прежде всего ты перекрыл воду. Расскажи другу.",
+          "answer": "The first thing I did was turn off the water."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When we got the keys to the apartment, ___ open all the windows.",
+          "answer": "When we got the keys to the apartment, the first thing we did was open all the windows.",
+          "ru": "Когда нам дали ключи от квартиры, мы первым делом открыли все окна."
+        },
+        {
+          "text": "I'd just landed in Rome. The first ___ I did was order an espresso.",
+          "answer": "I'd just landed in Rome. The first thing I did was order an espresso.",
+          "ru": "Я только прилетел в Рим. И первым делом заказал эспрессо."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You became the lead of a team where people hardly spoke to each other. A friend asks how you began. You met with every person alone.",
+          "ru": "Ты возглавил команду, где люди почти не разговаривали друг с другом. Друг спрашивает, с чего ты начал. Ты встретился с каждым наедине.",
+          "model": "The first thing I did was meet with everyone one-on-one. I asked what was wrong and just listened."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember the first morning of your last vacation. How did you begin the day?",
+        "ru": "Вспомни первое утро своего последнего отпуска. С чего ты начал день?"
+      },
+      "examples": [
+        {
+          "en": "The first thing I did was check the logs.",
+          "ru": "Первым делом я проверил логи."
+        },
+        {
+          "en": "The first thing she did was hug the dog, and then me.",
+          "ru": "Первым делом она обняла собаку, а потом уже меня."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.i-started-by",
+      "kind": "pattern",
+      "form": "I started by …",
+      "variants": ["we started by …", "started by …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "By + verb with -ing names step one of a longer process: I started by reading the code. Then go on with Then I….",
+        "ru": "By + глагол с -ing называет первый шаг долгой работы: I started by reading the code — «начал с того, что прочитал код». Не started from."
+      },
+      "cues": [
+        {
+          "en": "How did you make a slow app fast? Step one: you measured how long every screen took to open.",
+          "ru": "Как ты ускорил медленное приложение? Шаг первый: ты замерил, сколько открывается каждый экран.",
+          "answer": "I started by measuring how long every screen took to open."
+        },
+        {
+          "en": "A neighbor loves your garden and asks how you made it. Step one: you took out the old trees.",
+          "ru": "Соседке очень нравится ваш сад, и она спрашивает, как вы его сделали. Шаг первый: вы убрали старые деревья.",
+          "answer": "We started by taking out the old trees."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new coach ___ asking every player the same question: why are you here?",
+          "answer": "The new coach started by asking every player the same question: why are you here?",
+          "ru": "Новый тренер начал с того, что задал каждому игроку один и тот же вопрос: зачем ты здесь?"
+        },
+        {
+          "text": "I couldn't cook at all, so I started ___ copying my grandmother's recipes.",
+          "answer": "I couldn't cook at all, so I started by copying my grandmother's recipes.",
+          "ru": "Готовить я совсем не умел, поэтому начал с того, что повторял бабушкины рецепты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On your first day, you got two hundred old bug reports. Tell the interviewer what step one was: you closed those that were already fixed.",
+          "ru": "В первый день тебе досталось двести старых баг-репортов. Расскажи интервьюеру про первый шаг: ты закрыл те, что уже были исправлены.",
+          "model": "I started by closing the ones that were already fixed. That was almost half of them."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I started from reading the documentation.",
+          "model": "I started by reading the documentation."
+        }
+      ],
+      "own": {
+        "en": "Think of something big you did: a renovation, a move, a course. What was step one?",
+        "ru": "Вспомни какое-нибудь большое дело: ремонт, переезд, курс. Каким был первый шаг?"
+      },
+      "examples": [
+        {
+          "en": "I started by drawing the whole thing on paper.",
+          "ru": "Я начал с того, что нарисовал всё на бумаге."
+        },
+        {
+          "en": "She started by thanking everyone, and then came the bad news.",
+          "ru": "Сначала она всех поблагодарила, а потом перешла к плохим новостям."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.instead-of",
+      "kind": "linker",
+      "form": "Instead of …, …",
+      "variants": ["instead of …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After of, use a noun or a verb with -ing: instead of arguing. It shows that you had a choice and did something smarter.",
+        "ru": "После of — существительное или глагол с -ing: instead of arguing — «вместо того чтобы спорить». Не instead to argue."
+      },
+      "cues": [
+        {
+          "en": "A client shouted at you on the phone. You didn't argue. You asked him to show you the problem. Say it in one sentence.",
+          "ru": "Клиент кричал на тебя по телефону. Ты не стал спорить, а попросил показать проблему. Скажи это одним предложением.",
+          "answer": "Instead of arguing, I asked him to show me the problem."
+        },
+        {
+          "en": "This summer, your family didn't fly to the sea. You rented a boat on a lake near home. Tell a friend.",
+          "ru": "Этим летом вы с семьёй не полетели на море, а арендовали лодку на озере рядом с домом. Расскажи другу.",
+          "answer": "Instead of flying to the sea, we rented a boat on a lake near home."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ writing a long email, I just walked over to her desk.",
+          "answer": "Instead of writing a long email, I just walked over to her desk.",
+          "ru": "Вместо того чтобы писать длинное письмо, я просто подошёл к её столу."
+        },
+        {
+          "text": "Let's take the stairs ___ the elevator. It's only the third floor.",
+          "answer": "Let's take the stairs instead of the elevator. It's only the third floor.",
+          "ru": "Давай поднимемся по лестнице, а не на лифте. Тут всего третий этаж."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Two developers were fighting over whose solution was faster. You didn't choose one. You built small versions of both and measured them. Tell the story.",
+          "ru": "Два разработчика спорили, чьё решение быстрее. Ты не стал выбирать, а сделал маленькие версии обоих и замерил. Расскажи.",
+          "model": "Instead of choosing a side, I built small versions of both and measured them. The numbers ended the fight."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you do something differently from everyone else? What did they do, and what did you do?",
+        "ru": "Когда ты поступил не так, как все? Что сделали они, а что — ты?"
+      },
+      "examples": [
+        {
+          "en": "Instead of a big party, we had a picnic with two friends.",
+          "ru": "Вместо большого праздника мы устроили пикник с двумя друзьями."
+        },
+        {
+          "en": "Instead of adding a new library, I wrote ten lines of code.",
+          "ru": "Вместо того чтобы подключать новую библиотеку, я написал десять строк кода."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.i-suggested-that-we",
+      "kind": "pattern",
+      "form": "I suggested that we …",
+      "variants": ["suggested that we …", "I suggested we …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "After that we, use the base verb: I suggested that we wait. You can drop that. Never suggested us to wait.",
+        "ru": "После that we — глагол в начальной форме: I suggested that we wait. That можно опустить. Нельзя: suggested us to wait."
+      },
+      "cues": [
+        {
+          "en": "The team argued in the chat for two days. Your idea was a ten-minute call. Tell what you proposed.",
+          "ru": "Команда два дня спорила в чате. Твоей идеей был десятиминутный созвон. Расскажи, что ты предложил.",
+          "answer": "I suggested that we have a ten-minute call."
+        },
+        {
+          "en": "Your friends couldn't choose between the beach and the mountains. Your idea was Montenegro: it has both. Tell what you proposed.",
+          "ru": "Друзья не могли выбрать между пляжем и горами. Твоей идеей была Черногория: там есть и то и другое. Расскажи, что ты предложил.",
+          "answer": "I suggested that we go to Montenegro. It has both."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It was raining hard, so ___ stay in and play cards.",
+          "answer": "It was raining hard, so I suggested that we stay in and play cards.",
+          "ru": "Лил дождь, и я предложил остаться дома и поиграть в карты."
+        },
+        {
+          "text": "Nobody wanted to cook, so Dad ___ that we order pizza.",
+          "answer": "Nobody wanted to cook, so Dad suggested that we order pizza.",
+          "ru": "Готовить никто не хотел, и папа предложил заказать пиццу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The design was late, and the developers just sat and waited. You had an idea: begin with the screens that wouldn't change. Tell the interviewer.",
+          "ru": "Дизайн задерживался, и разработчики просто сидели и ждали. У тебя была идея: начать с экранов, которые не поменяются. Расскажи интервьюеру.",
+          "model": "I suggested that we begin with the screens that wouldn't change. That way, nobody had to sit and wait."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I suggested us to wait a day.",
+          "model": "I suggested that we wait a day."
+        }
+      ],
+      "own": {
+        "en": "What was your last good idea for your team, family or friends? What did you offer to do together?",
+        "ru": "Какой была твоя последняя хорошая идея для команды, семьи или друзей? Что ты предложил сделать вместе?"
+      },
+      "examples": [
+        {
+          "en": "I suggested that we ask the users first.",
+          "ru": "Я предложил сначала спросить пользователей."
+        },
+        {
+          "en": "She suggested that we meet halfway, at the café by the bridge.",
+          "ru": "Она предложила встретиться на полпути, в кафе у моста."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.i-got-everyone-together",
+      "kind": "collocation",
+      "form": "I got everyone together",
+      "variants": [
+        "got everyone together",
+        "get everyone together",
+        "got the team together",
+        "got the whole family together",
+        "gets everyone together"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Get people together = bring them to one place to talk or have fun. The people go in the middle: got the team together.",
+        "ru": "Собрать людей в одном месте — для разговора или праздника. Кого собрали, ставь в середину: got the team together."
+      },
+      "cues": [
+        {
+          "en": "After a failed release, people were blaming each other in the chat. You brought the whole team into one room to talk. Tell it.",
+          "ru": "После неудачного релиза люди обвиняли друг друга в чате. Ты собрал всю команду в одной комнате, чтобы поговорить. Расскажи.",
+          "answer": "I got everyone together in one room, and we talked for an hour."
+        },
+        {
+          "en": "Your grandma turned ninety. Your relatives live in five different cities, but thanks to you, they all came. Tell a friend.",
+          "ru": "Бабушке исполнилось девяносто. Родственники живут в пяти разных городах, но благодаря тебе приехали все. Расскажи другу.",
+          "answer": "I got everyone together for Grandma's ninetieth birthday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The captain got ___ together on the beach and explained the plan.",
+          "answer": "The captain got everyone together on the beach and explained the plan.",
+          "ru": "Капитан собрал всех на берегу и объяснил план."
+        },
+        {
+          "text": "We live far from each other, but once a year Mom ___ and makes a huge dinner.",
+          "answer": "We live far from each other, but once a year Mom gets everyone together and makes a huge dinner.",
+          "ru": "Мы живём далеко друг от друга, но раз в год мама собирает всех и готовит огромный ужин."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Support, testers and developers told you three different stories about one problem. How did you find out the truth? With one short meeting for all of them.",
+          "ru": "Поддержка, тестировщики и разработчики рассказывали тебе об одной проблеме три разные истории. Как ты выяснил правду? С помощью одной короткой встречи для всех.",
+          "model": "I got everyone together for half an hour. When they heard each other's stories, the answer was clear."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you last organize a meeting of many people: friends, family or colleagues? What was it for?",
+        "ru": "Когда ты в последний раз собирал много людей: друзей, родных или коллег? По какому поводу?"
+      },
+      "examples": [
+        {
+          "en": "I got the team together and told them the truth.",
+          "ru": "Я собрал команду и сказал им правду."
+        },
+        {
+          "en": "It's hard to get everyone together in August.",
+          "ru": "В августе трудно собрать всех вместе."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.i-made-sure-that",
+      "kind": "pattern",
+      "form": "I made sure that …",
+      "variants": ["made sure that …", "I made sure …", "made sure …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "You checked something or did what was needed so that it was true. That is often dropped. After it, use a full sentence.",
+        "ru": "Проверил или сделал всё, чтобы было именно так: «убедился», «проследил, чтобы». That часто опускают. Дальше — целое предложение."
+      },
+      "cues": [
+        {
+          "en": "You sent a customer an important file. You didn't just hope that it opened: you called and checked. Tell your boss.",
+          "ru": "Ты отправил клиентке важный файл. Ты не просто понадеялся, что он откроется, а позвонил и проверил. Расскажи начальнику.",
+          "answer": "I called her and made sure that the file opened."
+        },
+        {
+          "en": "You left your cat with a neighbor for a week. Before you left, you checked the cat food: there was plenty. Tell your wife.",
+          "ru": "Ты оставил кота соседу на неделю. Перед отъездом ты проверил корм: его хватит с запасом. Скажи жене.",
+          "answer": "Don't worry, I made sure that there was enough food."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before the hike, I ___ everyone had water and a hat.",
+          "answer": "Before the hike, I made sure that everyone had water and a hat.",
+          "ru": "Перед походом я проверил, что у всех есть вода и шляпа."
+        },
+        {
+          "text": "The nurse made ___ that he was asleep, and then she turned off the light.",
+          "answer": "The nurse made sure that he was asleep, and then she turned off the light.",
+          "ru": "Медсестра убедилась, что он спит, и выключила свет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You had to change an online store's database during the day. The store could lose its orders, so you took care of a backup and tested it. Tell the interviewer.",
+          "ru": "Тебе надо было менять базу данных интернет-магазина прямо днём. Магазин мог потерять заказы, поэтому ты позаботился о резервной копии и проверил её. Расскажи интервьюеру.",
+          "model": "I made a backup first, and I made sure that we could really restore it. Only then did we touch the database."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you check before your last long trip or your last big task?",
+        "ru": "Что ты проверил перед последней долгой поездкой или большой задачей?"
+      },
+      "examples": [
+        {
+          "en": "I made sure that nobody was left behind.",
+          "ru": "Я проследил, чтобы никого не забыли."
+        },
+        {
+          "en": "We made sure the app worked on small screens too.",
+          "ru": "Мы проверили, что приложение работает и на маленьких экранах."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.i-took-the-initiative",
+      "kind": "collocation",
+      "form": "I took the initiative",
+      "variants": ["took the initiative", "take the initiative"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "You did something useful, and nobody told you to. Go on with and + the action: I took the initiative and called them.",
+        "ru": "Сделал что-то полезное сам, без указаний. Дальше — and и действие: I took the initiative and called them. В английском the обязательно."
+      },
+      "cues": [
+        {
+          "en": "There was no guide for new developers. Nobody asked you, but you wrote one. Tell your manager about it at your yearly review.",
+          "ru": "Инструкции для новых разработчиков не было. Тебя никто не просил, но ты её написал. Расскажи об этом начальнику на ежегодной оценке.",
+          "answer": "I took the initiative and wrote a guide for new developers."
+        },
+        {
+          "en": "The swings at the playground were broken, and all the parents just waited. Your wife didn't wait and fixed them. Praise her.",
+          "ru": "Качели на детской площадке сломались, и все родители просто ждали. А твоя жена ждать не стала и починила их. Похвали её.",
+          "answer": "She took the initiative and fixed them herself."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't wait for orders. If you see a problem, ___ and fix it.",
+          "answer": "Don't wait for orders. If you see a problem, take the initiative and fix it.",
+          "ru": "Не жди указаний. Если видишь проблему, прояви инициативу и исправь её."
+        },
+        {
+          "text": "We both wanted to talk, but neither of us was brave enough to take the ___.",
+          "answer": "We both wanted to talk, but neither of us was brave enough to take the initiative.",
+          "ru": "Мы оба хотели поговорить, но ни одному не хватило смелости сделать первый шаг."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Tell me about something useful you did that wasn't your task.” People kept calling support about passwords, and you added a help screen.",
+          "ru": "«Расскажите о чём-то полезном, что не входило в ваши задачи». Люди всё время звонили в поддержку из-за паролей, и ты добавил экран с подсказками.",
+          "model": "People kept calling support about passwords. I took the initiative and added a short help screen, and the calls almost stopped."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something useful you did, even though nobody asked you to.",
+        "ru": "Расскажи о чём-то полезном, что ты сделал, хотя тебя никто не просил."
+      },
+      "examples": [
+        {
+          "en": "I took the initiative and booked the tickets for everyone.",
+          "ru": "Я не стал ждать и сам забронировал билеты на всех."
+        },
+        {
+          "en": "We like people who take the initiative.",
+          "ru": "Нам нравятся инициативные люди."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.step-by-step",
+      "kind": "collocation",
+      "form": "step by step",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "How did you give a huge app a new design and never stop the releases? Slowly, one screen after another. Describe this way of working.",
+          "ru": "Как вы сменили дизайн огромного приложения, не прекращая релизов? Постепенно, экран за экраном. Опиши такой способ работы.",
+          "answer": "We did it step by step, one screen at a time."
+        },
+        {
+          "en": "Your mom is afraid of her new banking app. Promise to show her everything slowly, from the beginning to the end.",
+          "ru": "Мама боится нового банковского приложения. Пообещай, что покажешь ей всё не спеша, от начала до конца.",
+          "answer": "Don't worry, I'll show you everything step by step."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The book has pictures and explains everything ___, even how to hold the knife.",
+          "answer": "The book has pictures and explains everything step by step, even how to hold the knife.",
+          "ru": "В книге есть картинки, и всё объясняется шаг за шагом, даже как держать нож."
+        },
+        {
+          "text": "After the accident, he learned to walk again, step ___ step.",
+          "answer": "After the accident, he learned to walk again, step by step.",
+          "ru": "После аварии он шаг за шагом заново учился ходить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Would you rewrite our whole app at once?” The interviewer looks worried. Calm her down: you'd replace small parts and test each one.",
+          "ru": "«Вы бы переписали всё наше приложение сразу?» Интервьюер встревожена. Успокой её: ты бы заменял его небольшими частями и проверял каждую.",
+          "model": "No, that's too risky. I'd do it step by step: replace one small part, test it and then take the next one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What difficult thing did you learn slowly, one small part after another?",
+        "ru": "Что трудное ты освоил постепенно, небольшими частями?"
+      },
+      "examples": [
+        {
+          "en": "Step by step, we won their trust.",
+          "ru": "Шаг за шагом мы завоевали их доверие."
+        },
+        {
+          "en": "Let's go through the crash step by step.",
+          "ru": "Давай разберём падение по шагам."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.i-convinced-to",
+      "kind": "pattern",
+      "form": "I convinced … to …",
+      "variants": ["convinced … to …", "convince … to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Convince + person + to + verb: I convinced him to stay. It means it worked: he stayed. If it didn't work: I tried to convince him.",
+        "ru": "Convince + кого + to + глагол: I convinced him to stay. Это уже результат: «убедил, уговорил». Если не вышло: I tried to convince him."
+      },
+      "cues": [
+        {
+          "en": "Your director didn't want to pay for a tester. You showed her the numbers, and she changed her mind. Tell the interviewer.",
+          "ru": "Директор не хотела платить за тестировщика. Ты показал ей цифры, и она передумала. Расскажи интервьюеру.",
+          "answer": "I convinced my director to hire a tester."
+        },
+        {
+          "en": "Your dad refused to see a doctor. You talked to him every day for a week, and he finally went. Tell your sister.",
+          "ru": "Папа отказывался идти к врачу. Ты уговаривал его каждый день целую неделю, и он наконец пошёл. Расскажи сестре.",
+          "answer": "I finally convinced Dad to see a doctor."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My wife ___ me to get a dog, and now I'm the one who walks it.",
+          "answer": "My wife convinced me to get a dog, and now I'm the one who walks it.",
+          "ru": "Жена уговорила меня завести собаку, и теперь гуляю с ней я."
+        },
+        {
+          "text": "He hates the stage! How did you convince him ___ sing?",
+          "answer": "He hates the stage! How did you convince him to sing?",
+          "ru": "Он же ненавидит сцену! Как ты уговорил его спеть?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The team wanted a big release right before the holidays. You reminded them of last year's disaster, and they agreed to wait. Tell what you did.",
+          "ru": "Команда хотела сделать большой релиз прямо перед праздниками. Ты напомнил о прошлогодней катастрофе, и все согласились подождать. Расскажи, что ты сделал.",
+          "model": "I showed them what happened last December and convinced them to wait until January."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "He stayed because of you. Say it in one short sentence.",
+            "ru": "Он остался благодаря тебе. Скажи это одним коротким предложением."
+          },
+          "source": "He wanted to leave. We talked, and he stayed.",
+          "model": "I convinced him to stay."
+        }
+      ],
+      "own": {
+        "en": "When did you change someone's mind? What did they do in the end?",
+        "ru": "Когда тебе удалось кого-то переубедить? Что этот человек в итоге сделал?"
+      },
+      "examples": [
+        {
+          "en": "We convinced the landlord to fix the roof.",
+          "ru": "Мы уговорили хозяина починить крышу."
+        },
+        {
+          "en": "I convinced the designer to use standard buttons.",
+          "ru": "Я убедил дизайнера взять стандартные кнопки."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.what-worked-was",
+      "kind": "pattern",
+      "form": "What worked was …",
+      "variants": ["What really worked was …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "You tried several things, and this one gave the result. After was, use a noun or a verb with -ing.",
+        "ru": "Пробовал разное, а помогло именно это. После was — существительное или глагол с -ing: What worked was talking to people."
+      },
+      "cues": [
+        {
+          "en": "Your gym tried ads and discounts to get old members back. Nothing helped except personal phone calls. Name the successful method.",
+          "ru": "Ваш спортзал пытался вернуть бывших клиентов рекламой и скидками. Не помогало ничего, кроме личных звонков. Назови удачный способ.",
+          "answer": "What worked was calling people personally."
+        },
+        {
+          "en": "You slept badly for months. Tea and pills didn't help. Then you began leaving your phone in the kitchen, and that was the solution.",
+          "ru": "Ты месяцами плохо спал. Чай и таблетки не помогали. Потом ты стал оставлять телефон на кухне — и это решило проблему.",
+          "answer": "What worked was leaving my phone in the kitchen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We tried three kinds of hints, and people closed all of them. ___ a ten-second video.",
+          "answer": "We tried three kinds of hints, and people closed all of them. What worked was a ten-second video.",
+          "ru": "Мы попробовали три вида подсказок, и люди закрывали их все. Помогло десятисекундное видео."
+        },
+        {
+          "text": "I had ten books about Spanish, but what really ___ was talking to my neighbor every day.",
+          "answer": "I had ten books about Spanish, but what really worked was talking to my neighbor every day.",
+          "ru": "У меня было десять книг по испанскому, но по-настоящему помогли ежедневные разговоры с соседкой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“How did you get your team to write tests?” Rules and reminders did nothing. Then you all wrote the first ones together, and it helped.",
+          "ru": "«Как вы добились, чтобы команда писала тесты?» Правила и напоминания не действовали. А потом вы вместе написали первые, и это помогло.",
+          "model": "Rules didn't help. What worked was writing the first tests together. People saw that it wasn't scary."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem you solved after a few tries. What finally helped?",
+        "ru": "Вспомни проблему, которую ты решил не с первой попытки. Что в итоге помогло?"
+      },
+      "examples": [
+        {
+          "en": "What worked was a simple list on the fridge.",
+          "ru": "Помог простой список на холодильнике."
+        },
+        {
+          "en": "What really worked was showing the client a prototype.",
+          "ru": "По-настоящему сработало то, что мы показали клиенту прототип."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.thanks-to-that",
+      "kind": "linker",
+      "form": "Thanks to that, …",
+      "variants": ["thanks to that"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Links a good action to its good result. For a bad result, say Because of that. Don't mix it up with Thanks for that, which means “thank you.”",
+        "ru": "Связывает хорошее действие с хорошим итогом: «благодаря этому». Для плохого итога — Because of that. Не путай с Thanks for that — «спасибо за это»."
+      },
+      "cues": [
+        {
+          "en": "Your team used a checklist for every release. It helped: not one release failed that year. Add this good result.",
+          "ru": "Ваша команда проходила по чек-листу перед каждым релизом. Это помогло: за год не сорвался ни один. Добавь этот хороший итог.",
+          "answer": "Thanks to that, not one release failed that year."
+        },
+        {
+          "en": "You've just told a friend that you spent every summer with your aunt in Italy. Add the good result: your Italian.",
+          "ru": "Ты только что рассказал другу, что каждое лето проводил у тёти в Италии. Добавь, что хорошего это дало: твой итальянский.",
+          "answer": "Thanks to that, I speak pretty good Italian."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My dad taught me to save a little every month. ___, I bought a car at twenty.",
+          "answer": "My dad taught me to save a little every month. Thanks to that, I bought a car at twenty.",
+          "ru": "Папа приучил меня каждый месяц немного откладывать. Благодаря этому в двадцать лет я купил машину."
+        },
+        {
+          "text": "We noticed the leak early. Thanks ___, the floor was fine.",
+          "answer": "We noticed the leak early. Thanks to that, the floor was fine.",
+          "ru": "Мы рано заметили протечку. Благодаря этому пол не пострадал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You wrote down customers' exact words on every call. Tell the interviewer about it and its good result: later, nobody argued about what customers wanted.",
+          "ru": "На каждом созвоне ты дословно записывал, что говорят клиенты. Расскажи об этом интервьюеру и назови пользу: потом никто не спорил, чего хотят клиенты.",
+          "model": "I wrote down customers' exact words on every call. Thanks to that, we never argued about what they wanted."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a good habit or a lucky event in your life. What good result did it bring?",
+        "ru": "Назови хорошую привычку или счастливый случай в своей жизни. Что хорошего это тебе дало?"
+      },
+      "examples": [
+        {
+          "en": "She'd kept all the receipts. Thanks to that, we got our money back.",
+          "ru": "Она сохранила все чеки. Благодаря этому нам вернули деньги."
+        },
+        {
+          "en": "The code had good tests. Thanks to that, we changed it without fear.",
+          "ru": "Код был хорошо покрыт тестами. Благодаря этому мы меняли его без страха."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.we-managed-to",
+      "kind": "pattern",
+      "form": "We managed to …",
+      "variants": ["I managed to …", "managed to …", "manage to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "It was hard, but you did it. For one success in the past, say managed to, not could: I managed to open the door.",
+        "ru": "Было трудно, но получилось: «удалось». Про один конкретный успех в прошлом говори managed to, а не could: I managed to open the door."
+      },
+      "cues": [
+        {
+          "en": "One day before your conference, the hotel canceled your booking. It was hard, but by evening you had a new place. Tell about this success.",
+          "ru": "За день до вашей конференции отель отменил бронь зала. Было трудно, но к вечеру у вас уже было новое место. Расскажи об этом успехе.",
+          "answer": "We managed to find a new place by evening."
+        },
+        {
+          "en": "The concert sold out in five minutes, but you were fast and got two tickets. Share the good news.",
+          "ru": "Билеты на концерт разобрали за пять минут, но ты был быстрее и взял два. Поделись радостью.",
+          "answer": "I managed to get two tickets!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The door was locked, but we ___ climb in through the window.",
+          "answer": "The door was locked, but we managed to climb in through the window.",
+          "ru": "Дверь была заперта, но нам удалось залезть через окно."
+        },
+        {
+          "text": "You painted the whole house in a weekend? How did you ___ do that?",
+          "answer": "You painted the whole house in a weekend? How did you manage to do that?",
+          "ru": "Ты покрасил весь дом за выходные? Как тебе это удалось?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your biggest client was ready to leave. You fixed their three main problems in a month, and they're still with you. Tell the interviewer how it ended.",
+          "ru": "Ваш крупнейший клиент был готов уйти. За месяц вы решили три его главные проблемы, и он до сих пор с вами. Расскажи интервьюеру, чем кончилось дело.",
+          "model": "It wasn't easy, but we managed to keep them. We fixed their three biggest problems in a month."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake: it was hard, but it worked once.",
+            "ru": "Исправь ошибку: было трудно, но в тот раз получилось."
+          },
+          "source": "After an hour, I could open the old lock.",
+          "model": "After an hour, I managed to open the old lock."
+        }
+      ],
+      "own": {
+        "en": "What difficult thing have you done this year? Was it hard to finish?",
+        "ru": "Что трудное тебе удалось в этом году? Тяжело ли было довести это до конца?"
+      },
+      "examples": [
+        {
+          "en": "We managed to save most of the photos.",
+          "ru": "Нам удалось спасти большую часть фотографий."
+        },
+        {
+          "en": "I managed to fix it without restarting the server.",
+          "ru": "Мне удалось всё исправить без перезапуска сервера."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.we-cut-by",
+      "kind": "pattern",
+      "form": "We cut … by …",
+      "variants": ["cut … by …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "By shows the difference, to shows the final number: from ten minutes, we cut it by four, to six. Cut stays the same in the past.",
+        "ru": "By — на сколько, to — до какого числа: было десять минут, cut it by four — убрали четыре, cut it to six — стало шесть. В прошедшем времени cut не меняется."
+      },
+      "cues": [
+        {
+          "en": "A build took twenty minutes. Now it takes twelve. Tell the team how much shorter it is, in minutes.",
+          "ru": "Сборка занимала двадцать минут, а теперь двенадцать. Скажи команде, на сколько минут она стала короче.",
+          "answer": "We cut the build time by eight minutes."
+        },
+        {
+          "en": "You and your wife now spend thirty percent less on food. Tell a friend about this achievement.",
+          "ru": "Вы с женой теперь тратите на еду на тридцать процентов меньше. Похвастайся другу.",
+          "answer": "We cut our food bill by thirty percent."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new bridge ___ the trip by an hour. You don't have to drive around the lake anymore.",
+          "answer": "The new bridge cut the trip by an hour. You don't have to drive around the lake anymore.",
+          "ru": "Новый мост сократил дорогу на час. Больше не нужно объезжать озеро."
+        },
+        {
+          "text": "We cut the size of the app ___ forty percent, from fifty megabytes to thirty.",
+          "answer": "We cut the size of the app by forty percent, from fifty megabytes to thirty.",
+          "ru": "Мы уменьшили размер приложения на сорок процентов: с пятидесяти мегабайт до тридцати."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Did your new help pages change anything?” Yes: there were a thousand support calls a month, and now there are six hundred. Give the percentage.",
+          "ru": "«Новые страницы помощи что-нибудь изменили?» Да: в поддержку звонили тысячу раз в месяц, а теперь шестьсот. Назови разницу в процентах.",
+          "model": "Yes, we cut support calls by forty percent. People can finally find the answers themselves."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you spend less time or money on now than before? How much less?",
+        "ru": "На что ты теперь тратишь меньше времени или денег, чем раньше? На сколько меньше?"
+      },
+      "examples": [
+        {
+          "en": "They cut the price by twenty dollars, so I bought two.",
+          "ru": "Цену снизили на двадцать долларов, и я взял две штуки."
+        },
+        {
+          "en": "The hospital cut waiting times by half.",
+          "ru": "Больница сократила время ожидания вдвое."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.the-result-was",
+      "kind": "pattern",
+      "form": "The result was …",
+      "variants": ["the end result was …", "the result was"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Finishes a story. After was, use a noun, or that + a sentence: The result was that nobody came.",
+        "ru": "Завершает рассказ: «в результате получилось…». После was — существительное или that + предложение: The result was that nobody came."
+      },
+      "cues": [
+        {
+          "en": "You worked for three months on a library app for blind people. How did it end? They can now order books without help. Finish the story.",
+          "ru": "Ты три месяца работал над библиотечным приложением для незрячих. Чем всё закончилось? Теперь они заказывают книги без помощи. Закончи рассказ.",
+          "answer": "The result was an app that blind people could use without any help."
+        },
+        {
+          "en": "Your little son decided to wash the cat. How did it end? A wet bathroom and an angry cat. Finish the story.",
+          "ru": "Твой маленький сын решил помыть кота. Чем всё кончилось? Мокрой ванной и злым котом. Закончи рассказ.",
+          "answer": "The result was a wet bathroom and a very angry cat."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We mixed all the old paint in one bucket. ___ a strange green color.",
+          "answer": "We mixed all the old paint in one bucket. The result was a strange green color.",
+          "ru": "Мы смешали всю старую краску в одном ведре. В результате получился странный зелёный цвет."
+        },
+        {
+          "text": "Everyone talked, and no one listened. The ___ was a mess.",
+          "answer": "Everyone talked, and no one listened. The result was a mess.",
+          "ru": "Все говорили, и никто не слушал. В результате вышла неразбериха."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Finish your interview story. You removed four extra steps from an online checkout, and now fifteen percent more people complete their orders.",
+          "ru": "Закончи свой рассказ на собеседовании. Ты убрал из онлайн-оформления четыре лишних шага, и теперь заказы завершают на пятнадцать процентов больше людей.",
+          "model": "The result was fifteen percent more completed orders, just because we removed four steps."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell in two sentences about an experiment of yours, at work or in the kitchen. How did it end?",
+        "ru": "Расскажи в двух предложениях о каком-нибудь своём эксперименте, на работе или на кухне. Чем он закончился?"
+      },
+      "examples": [
+        {
+          "en": "We asked for help too late, and the result was a sleepless week.",
+          "ru": "Мы поздно попросили помощи, и в результате неделю не спали."
+        },
+        {
+          "en": "The result was that both teams started talking to each other.",
+          "ru": "В результате обе команды начали общаться друг с другом."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.it-went-from-to",
+      "kind": "pattern",
+      "form": "It went from … to …",
+      "variants": ["went from … to …", "go from … to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Shows before and after in one breath. It works for numbers (from three to five) and for states (from bad to worse).",
+        "ru": "Показывает «было — стало» одной фразой. Годится и для чисел (from three to five), и для состояний (from bad to worse)."
+      },
+      "cues": [
+        {
+          "en": "Your app's rating was 3.2 before the update. Now it's 4.6. Describe the change in one short sentence.",
+          "ru": "До обновления рейтинг приложения был 3,2. Теперь 4,6. Опиши это изменение одним коротким предложением.",
+          "answer": "It went from three point two to four point six."
+        },
+        {
+          "en": "On your mountain trip, the weather changed in one hour. First it was sunny, and then there was snow. Describe it.",
+          "ru": "В горах погода поменялась за час. Сначала было солнечно, а потом пошёл снег. Опиши это.",
+          "answer": "It went from sunny to snowy in an hour."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "In two years, the startup ___ three people to three hundred.",
+          "answer": "In two years, the startup went from three people to three hundred.",
+          "ru": "За два года стартап вырос с трёх человек до трёхсот."
+        },
+        {
+          "text": "He quit smoking, and his mood went ___ bad to terrible for a week.",
+          "answer": "He quit smoking, and his mood went from bad to terrible for a week.",
+          "ru": "Он бросил курить, и на неделю настроение у него из плохого стало ужасным."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Did the new welcome screens help?” Before them, forty percent of new users were still there after a week. Now it's sixty-five.",
+          "ru": "«Новые приветственные экраны помогли?» До них через неделю оставалось сорок процентов новых пользователей. Теперь шестьдесят пять.",
+          "model": "Yes, a lot. The share of people who stay for a week went from forty to sixty-five percent."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What has changed a lot in your life or work in a few years? Compare before and now.",
+        "ru": "Что сильно изменилось в твоей жизни или работе за несколько лет? Сравни, как было и как стало."
+      },
+      "examples": [
+        {
+          "en": "The party went from boring to wild in ten minutes.",
+          "ru": "За десять минут вечеринка из скучной превратилась в безумную."
+        },
+        {
+          "en": "Startup time went from four seconds to one.",
+          "ru": "Время запуска сократилось с четырёх секунд до одной."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.the-feedback-was-positive",
+      "kind": "formula",
+      "form": "The feedback was positive",
+      "variants": ["the feedback was very positive", "positive feedback"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Feedback has no plural and no a: some feedback, a lot of feedback, The feedback was good.",
+        "ru": "У feedback нет множественного числа и артикля a: some feedback, a lot of feedback, The feedback was good. Не feedbacks."
+      },
+      "cues": [
+        {
+          "en": "You showed a new design to twenty users. Almost all of them liked it. Your boss asks what they said. Answer in general.",
+          "ru": "Ты показал новый дизайн двадцати пользователям. Почти всем он понравился. Начальник спрашивает, что они говорят. Ответь в общих чертах.",
+          "answer": "The feedback was very positive. Almost everyone liked it."
+        },
+        {
+          "en": "You gave your first talk at a meetup. Afterward, people wrote nice comments and asked for the slides. Tell your wife how they took it.",
+          "ru": "Ты впервые выступил на митапе. Потом люди писали хорошие комментарии и просили слайды. Расскажи жене, как они приняли доклад.",
+          "answer": "The feedback was positive. People even asked for the slides."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We tested the new menu on our neighbors. ___ positive, except for the soup.",
+          "answer": "We tested the new menu on our neighbors. The feedback was positive, except for the soup.",
+          "ru": "Мы проверили новое меню на соседях. Отзывы были хорошие, не понравился только суп."
+        },
+        {
+          "text": "People love the dark theme. We got a lot of positive ___ about it.",
+          "answer": "People love the dark theme. We got a lot of positive feedback about it.",
+          "ru": "Людям нравится тёмная тема. Мы получили о ней много хороших отзывов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're finishing a story about a quiz app you made for one school. Say how the teachers reacted: they liked it and wanted it in every class.",
+          "ru": "Ты заканчиваешь рассказ о приложении с викторинами, которое сделал для одной школы. Скажи, как отреагировали учителя: им понравилось, и они захотели его в каждый класс.",
+          "model": "The feedback was positive. The teachers liked it so much that they wanted it in every class."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We got many positive feedbacks after the show.",
+          "model": "We got a lot of positive feedback after the show."
+        }
+      ],
+      "own": {
+        "en": "How did people react to something you made or did recently?",
+        "ru": "Как люди отреагировали на то, что ты недавно сделал?"
+      },
+      "examples": [
+        {
+          "en": "The feedback was positive, but only five people answered.",
+          "ru": "Отзывы были хорошие, но ответили всего пять человек."
+        },
+        {
+          "en": "Positive feedback gives you energy for weeks.",
+          "ru": "Хорошие отзывы заряжают энергией на несколько недель."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.we-delivered-it-on-time",
+      "kind": "collocation",
+      "form": "We delivered it on time",
+      "variants": ["delivered … on time", "deliver … on time", "delivers … on time"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Deliver a project = finish it and give it to the client. On time = on the agreed day, not later.",
+        "ru": "Deliver a project — закончить проект и сдать заказчику. On time — в оговорённый срок, не позже."
+      },
+      "cues": [
+        {
+          "en": "How did your project for the airline end? They got the finished app on the agreed day. Tell it with pride.",
+          "ru": "Чем закончился ваш проект для авиакомпании? Она получила готовое приложение в оговорённый день. Скажи об этом с гордостью.",
+          "answer": "We delivered it on time, and the airline was happy."
+        },
+        {
+          "en": "Your sister bakes wedding cakes. She had the flu last week, but the cake was at the restaurant at noon, as she'd promised. Tell a friend.",
+          "ru": "Твоя сестра печёт свадебные торты. На прошлой неделе у неё был грипп, но торт был в ресторане в полдень, как она и обещала. Расскажи другу.",
+          "answer": "She had the flu, but she still delivered the cake on time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Half the team was on vacation, but the client got the app on Monday, as promised. We ___ it on time.",
+          "answer": "Half the team was on vacation, but the client got the app on Monday, as promised. We delivered it on time.",
+          "ru": "Половина команды была в отпуске, но клиент получил приложение в понедельник, как и обещали. Мы сдали его в срок."
+        },
+        {
+          "text": "This store never delivers furniture ___. Order your bed a month early.",
+          "answer": "This store never delivers furniture on time. Order your bed a month early.",
+          "ru": "Этот магазин никогда не привозит мебель вовремя. Заказывай кровать за месяц."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Did you have any trouble with the deadline?” The plan changed twice, but you agreed to drop two small features, and the client got the app on the right day.",
+          "ru": "«У вас были проблемы со сроками?» План менялся дважды, но вы договорились убрать две мелкие функции, и клиент получил приложение в нужный день.",
+          "model": "The plan changed twice, but we delivered it on time. We agreed with the client to drop two small features."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a piece of work you finished exactly on the promised day. Was it hard?",
+        "ru": "Расскажи о работе, которую ты сдал точно в обещанный день. Трудно было?"
+      },
+      "examples": [
+        {
+          "en": "We delivered it on time, but nobody slept that week.",
+          "ru": "Мы сдали всё в срок, но всю неделю никто не спал."
+        },
+        {
+          "en": "If you can't deliver it on time, say so early.",
+          "ru": "Если не успеваешь сдать в срок, скажи об этом заранее."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.it-worked-out-in-the-end",
+      "kind": "idiom",
+      "form": "It worked out in the end",
+      "variants": ["worked out in the end", "work out in the end"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "There were problems, but the finish was good. In this meaning, work out has no object: It worked out, not I worked it out.",
+        "ru": "Были проблемы, но всё кончилось хорошо: «в итоге всё сложилось». В этом значении у work out нет дополнения: It worked out. I worked it out — уже «я разобрался»."
+      },
+      "cues": [
+        {
+          "en": "Your flight was canceled and the hotel lost your booking, but after that, the vacation was great. Finish the story on a good note.",
+          "ru": "Рейс отменили, отель потерял вашу бронь, но потом отпуск прошёл отлично. Закончи рассказ на хорошей ноте.",
+          "answer": "The first day was a nightmare, but it worked out in the end."
+        },
+        {
+          "en": "A colleague remembers your risky move to a new database. There were two terrible weeks, and then everything was fine. Tell him how it finished.",
+          "ru": "Коллега вспоминает ваш рискованный переход на новую базу данных. Две недели всё было ужасно, а потом наладилось. Скажи, чем дело кончилось.",
+          "answer": "We had two terrible weeks, but it worked out in the end."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We lost the rings an hour before the wedding, but it all ___ in the end.",
+          "answer": "We lost the rings an hour before the wedding, but it all worked out in the end.",
+          "ru": "За час до свадьбы мы потеряли кольца, но в итоге всё обошлось."
+        },
+        {
+          "text": "Stop worrying. Things usually work out in the ___.",
+          "answer": "Stop worrying. Things usually work out in the end.",
+          "ru": "Хватит переживать. Обычно в итоге всё складывается."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend didn't get the job he wanted. The same thing happened to you once, and then you found a better one. Cheer him up.",
+          "ru": "Друг не получил работу, о которой мечтал. С тобой однажды случилось то же самое, а потом ты нашёл работу получше. Подбодри его.",
+          "model": "I didn't get my dream job either, and I was really upset. But it worked out in the end: the next one was better."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a day or a plan that started badly but finished well.",
+        "ru": "Расскажи о дне или плане, который начался плохо, а закончился хорошо."
+      },
+      "examples": [
+        {
+          "en": "It wasn't the plan, but it worked out in the end.",
+          "ru": "Планировали мы не так, но в итоге всё сложилось."
+        },
+        {
+          "en": "I was scared to move to a new team, but it worked out in the end.",
+          "ru": "Я боялся переходить в новую команду, но в итоге всё вышло хорошо."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.id-do-the-same-again",
+      "kind": "formula",
+      "form": "I'd do the same again",
+      "variants": ["I would do the same again", "I'd do the same thing again"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "I'd = I would: in that situation, my choice wouldn't change. It shows that you don't regret it.",
+        "ru": "I'd = I would: «окажись я там снова, поступил бы так же». Показывает, что ты ни о чём не жалеешь."
+      },
+      "cues": [
+        {
+          "en": "You stopped a release because of one bug. Some people were angry, but your decision was right, and your choice wouldn't change. Say it.",
+          "ru": "Ты остановил релиз из-за одного бага. Кто-то злился, но решение было верным, и ты бы его не изменил. Скажи об этом.",
+          "answer": "Some people were angry, but I'd do the same again."
+        },
+        {
+          "en": "You let a woman with a baby take the last taxi and walked home in the rain. Your wife asks if you regret it. Not at all.",
+          "ru": "Ты уступил последнее такси женщине с ребёнком и пошёл домой под дождём. Жена спрашивает, не жалеешь ли ты. Ни капли.",
+          "answer": "I got completely wet, but I'd do the same again."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I told the truth, and it cost me my job. I don't regret it. ___.",
+          "answer": "I told the truth, and it cost me my job. I don't regret it. I'd do the same again.",
+          "ru": "Я сказал правду, и это стоило мне работы. Я не жалею. Я бы и снова так поступил."
+        },
+        {
+          "text": "Leaving the big city was hard, but I'd do the ___ again tomorrow.",
+          "answer": "Leaving the big city was hard, but I'd do the same again tomorrow.",
+          "ru": "Уехать из большого города было трудно, но я бы хоть завтра сделал это снова."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“You told the client about the delay yourself. Any regrets?” He was unhappy that day, but later he thanked you.",
+          "ru": "«Вы сами сказали клиенту о задержке. Не жалеете?» В тот день он был недоволен, но потом сказал тебе спасибо.",
+          "model": "None. He wasn't happy that day, but later he thanked me for being honest. I'd do the same again."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a difficult decision that you don't regret at all. Why not?",
+        "ru": "Назови трудное решение, о котором ты совсем не жалеешь. Почему?"
+      },
+      "examples": [
+        {
+          "en": "It was a crazy trip, and I'd do the same again.",
+          "ru": "Поездка была безумная, но я бы повторил."
+        },
+        {
+          "en": "I took a lower salary to learn Android, and I'd do the same again.",
+          "ru": "Я согласился на меньшую зарплату, чтобы учиться Android, и поступил бы так снова."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.what-id-do-differently-is",
+      "kind": "pattern",
+      "form": "What I'd do differently is …",
+      "variants": ["What I would do differently is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "An honest way to show that you've learned something. After is, use the base verb: What I'd do differently is ask earlier.",
+        "ru": "Честный способ показать, что ты сделал выводы: «в следующий раз я бы…». После is — глагол в начальной форме: What I'd do differently is ask earlier."
+      },
+      "cues": [
+        {
+          "en": "Your project went well, but you talked to real users too late. Next time, you'd talk to them in the first week. Tell the interviewer.",
+          "ru": "Проект прошёл хорошо, но с живыми пользователями вы поговорили слишком поздно. В следующий раз ты бы сделал это в первую же неделю. Скажи интервьюеру.",
+          "answer": "What I'd do differently is talk to users in the first week."
+        },
+        {
+          "en": "Your camping trip was fun, but you carried too much food. Next time, you'd take half of it. Tell your friends.",
+          "ru": "Поход был отличный, но вы тащили слишком много еды. В следующий раз ты бы взял вдвое меньше. Скажи друзьям.",
+          "answer": "What I'd do differently is take half the food."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It was a great party. ___ invite fewer people.",
+          "answer": "It was a great party. What I'd do differently is invite fewer people.",
+          "ru": "Вечеринка была отличная. Только в следующий раз я бы позвал меньше людей."
+        },
+        {
+          "text": "I loved the trip. What I'd do ___ is learn a few words of Greek first.",
+          "answer": "I loved the trip. What I'd do differently is learn a few words of Greek first.",
+          "ru": "Поездка была чудесная. Но в следующий раз я бы сначала выучил пару слов по-гречески."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“You made that game all alone in a year. What would you change?” You did even the music yourself and got very tired. Next time, you'd ask for help.",
+          "ru": "«Вы год делали эту игру в одиночку. Что бы вы изменили?» Ты даже музыку писал сам и страшно устал. В следующий раз ты бы попросил помощи.",
+          "model": "What I'd do differently is ask for help much earlier. I even wrote the music myself, and I was exhausted."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of your last project or trip. What would you change next time?",
+        "ru": "Вспомни свой последний проект или поездку. Что бы ты изменил в следующий раз?"
+      },
+      "examples": [
+        {
+          "en": "What I'd do differently is start small.",
+          "ru": "Сейчас я бы начал с малого."
+        },
+        {
+          "en": "What I'd do differently is write the tests before the code, not after.",
+          "ru": "В следующий раз я бы писал тесты до кода, а не после."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.the-biggest-takeaway-was",
+      "kind": "pattern",
+      "form": "The biggest takeaway was …",
+      "variants": ["The main takeaway was …", "My biggest takeaway was …"],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A takeaway is the main idea you keep after a project, a talk or a book. After was, use that + a sentence, to + verb or a noun.",
+        "ru": "Takeaway — главный вывод из проекта, доклада, книги. После was — that + предложение, to + глагол или существительное."
+      },
+      "cues": [
+        {
+          "en": "You spent two days at a conference about mobile apps. A colleague wants just the one most important idea: simple screens win.",
+          "ru": "Ты два дня провёл на конференции о мобильных приложениях. Коллега хочет услышать одну, самую важную мысль: простые экраны побеждают.",
+          "answer": "The biggest takeaway was that simple screens win."
+        },
+        {
+          "en": "You read a thick book about sleep. A friend won't read it, but wants the most important idea: go to bed at the same time every day.",
+          "ru": "Ты прочитал толстую книгу о сне. Друг читать её не будет, но хочет знать самое важное: ложиться каждый день в одно и то же время.",
+          "answer": "The biggest takeaway was to go to bed at the same time every day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I learned a lot on that project, but the biggest ___ was to ask “stupid” questions early.",
+          "answer": "I learned a lot on that project, but the biggest takeaway was to ask “stupid” questions early.",
+          "ru": "На том проекте я многому научился, но главный вывод такой: «глупые» вопросы надо задавать сразу."
+        },
+        {
+          "text": "The doctor talked for an hour. The main ___ was simple: walk more and worry less.",
+          "answer": "The doctor talked for an hour. The main takeaway was simple: walk more and worry less.",
+          "ru": "Врач говорил целый час. Главный вывод был простой: больше ходить и меньше волноваться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your last launch failed. Later, the team found the most important reason: everyone had tested the app on fast office Wi-Fi. Share this conclusion at an interview.",
+          "ru": "Ваш последний запуск провалился. Потом команда поняла главную причину: все проверяли приложение на быстром офисном Wi-Fi. Поделись этим выводом на собеседовании.",
+          "model": "The biggest takeaway was that we'd only tested on fast office Wi-Fi. Now we always test with a weak signal too."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a talk, a book or a course. What is the one idea you remember best?",
+        "ru": "Вспомни лекцию, книгу или курс. Какую одну мысль ты запомнил лучше всего?"
+      },
+      "examples": [
+        {
+          "en": "The biggest takeaway was that people don't read long texts.",
+          "ru": "Главный вывод: длинные тексты люди не читают."
+        },
+        {
+          "en": "My biggest takeaway was how kind strangers can be.",
+          "ru": "Главное, что я для себя вынес: незнакомые люди бывают очень добрыми."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.it-taught-me-to",
+      "kind": "pattern",
+      "form": "It taught me to …",
+      "variants": ["taught me to …", "taught me how to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "An experience teaches, and a person learns: It taught me to wait = I learned to wait. Never it learned me.",
+        "ru": "Опыт учит (teach), а человек учится (learn): It taught me to wait = I learned to wait. Нельзя сказать it learned me."
+      },
+      "cues": [
+        {
+          "en": "You worked in a call center as a student. The useful skill you got there: listen first, then answer. Say what this job gave you.",
+          "ru": "Студентом ты работал в колл-центре. Полезный навык оттуда: сначала слушать, потом отвечать. Скажи, что дала тебе эта работа.",
+          "answer": "It taught me to listen first and then answer."
+        },
+        {
+          "en": "As a kid, you often went sailing with your uncle. Because of this, you respect the weather. Say what sailing gave you.",
+          "ru": "В детстве ты часто ходил с дядей под парусом. С тех пор ты с уважением относишься к погоде. Скажи, что тебе дал парусный спорт.",
+          "answer": "It taught me to respect the weather."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I grew up with four brothers. It ___ eat fast.",
+          "answer": "I grew up with four brothers. It taught me to eat fast.",
+          "ru": "Я рос с четырьмя братьями. Это научило меня быстро есть."
+        },
+        {
+          "text": "That mistake ___ me to read every contract twice.",
+          "answer": "That mistake taught me to read every contract twice.",
+          "ru": "Та ошибка научила меня читать каждый договор дважды."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“What did you get from freelancing?” You had three clients and no manager, so you learned to plan your day and to say no.",
+          "ru": "«Что вам дал фриланс?» У тебя было три клиента и ни одного начальника, и ты научился планировать день и говорить «нет».",
+          "model": "I had three clients and no manager. It taught me to plan my day and to say no."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "That job learned me to be patient.",
+          "model": "That job taught me to be patient."
+        }
+      ],
+      "own": {
+        "en": "Think of a difficult job, a trip or a mistake. What useful thing do you do now because of it?",
+        "ru": "Вспомни трудную работу, поездку или ошибку. Что полезное ты теперь делаешь благодаря этому опыту?"
+      },
+      "examples": [
+        {
+          "en": "Chess taught me to think before I move.",
+          "ru": "Шахматы научили меня сначала думать, а потом делать ход."
+        },
+        {
+          "en": "It taught me to write code that other people can read.",
+          "ru": "Это научило меня писать код, понятный другим."
+        }
+      ]
+    },
+    {
+      "id": "star-action-and-result.since-then-ive",
+      "kind": "pattern",
+      "form": "Since then, I've …",
+      "variants": ["since then, we've …", "since then, she's …", "since then, I haven't …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "From that moment until now, so use the present perfect: Since then, I've changed two jobs. A good last line for a story.",
+        "ru": "С того момента и до сих пор, поэтому нужен present perfect: Since then, I've changed two jobs. Хорошая последняя фраза для рассказа."
+      },
+      "cues": [
+        {
+          "en": "Years ago, you lost a whole day of work because you hadn't saved it. From that day on, you save your code every hour. Finish the story.",
+          "ru": "Много лет назад ты потерял целый день работы, потому что не сохранил её. С того дня ты сохраняешь код каждый час. Закончи рассказ.",
+          "answer": "Since then, I've saved my code every hour."
+        },
+        {
+          "en": "You ran your first race in 2019. Tell what you've done from that moment until today: four marathons.",
+          "ru": "В 2019 году ты пробежал свой первый забег. Скажи, что ты сделал с того момента до сегодняшнего дня: четыре марафона.",
+          "answer": "Since then, I've run four marathons."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I got sick from oysters on a ferry in 2018. ___ eaten them even once.",
+          "answer": "I got sick from oysters on a ferry in 2018. Since then, I haven't eaten them even once.",
+          "ru": "В 2018 году я отравился устрицами на пароме. С тех пор я не ел их ни разу."
+        },
+        {
+          "text": "I met Dana on a train ten years ago. Since ___, we've been best friends.",
+          "answer": "I met Dana on a train ten years ago. Since then, we've been best friends.",
+          "ru": "Я познакомился с Даной в поезде десять лет назад. С тех пор мы лучшие друзья."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Did you change anything after that bad release?” Yes: now a small group of users gets every update first. There haven't been any serious problems.",
+          "ru": "«Вы что-нибудь изменили после того неудачного релиза?» Да: теперь каждое обновление сначала получает небольшая группа пользователей. Серьёзных проблем не было.",
+          "model": "Yes. Since then, we've given every update to a small group first, and we haven't had any serious problems."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name an event that changed you or your habits. What has been different from that day until now?",
+        "ru": "Назови событие, которое изменило тебя или твои привычки. Что с того дня и до сих пор по-другому?"
+      },
+      "examples": [
+        {
+          "en": "I moved here in May. Since then, I've made a few good friends.",
+          "ru": "Я переехал сюда в мае. С тех пор у меня появилось несколько хороших друзей."
+        },
+        {
+          "en": "We added tests in 2022. Since then, we've broken the login only once.",
+          "ru": "В 2022 году мы добавили тесты. С тех пор мы сломали вход только один раз."
+        }
+      ]
+    }
+  ]
+}

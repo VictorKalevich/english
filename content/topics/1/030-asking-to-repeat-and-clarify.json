@@ -1,0 +1,1087 @@
+{
+  "id": "asking-to-repeat-and-clarify",
+  "stage": 1,
+  "order": 30,
+  "title": {
+    "en": "Asking to repeat and clarify",
+    "ru": "Переспросить и уточнить"
+  },
+  "benefit": {
+    "en": "Ask people to repeat or explain, buy time to think and handle a bad connection on an interview call.",
+    "ru": "Переспросить, уточнить, взять паузу на раздумье и справиться с плохой связью на собеседовании."
+  },
+  "items": [
+    {
+      "id": "asking-to-repeat-and-clarify.could-you-repeat-that",
+      "kind": "survival",
+      "form": "Could you repeat that?",
+      "variants": ["Can you repeat that?", "Could you repeat the question?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks a question, but a loud car passes outside and you miss it. Politely ask for the question one more time.",
+          "ru": "Интервьюер задаёт вопрос, но за окном с рёвом проезжает машина, и ты его пропускаешь. Вежливо попроси задать вопрос ещё раз.",
+          "answer": "Sorry, could you repeat that?"
+        },
+        {
+          "en": "Your team lead lists your tasks too fast, and you lose the second one. Ask them to go back to it.",
+          "ru": "Тимлид слишком быстро перечисляет твои задачи, и вторую ты упускаешь. Попроси вернуться к ней.",
+          "answer": "Sorry, could you repeat that last part? I missed the second task."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ The sound cut out for a second.",
+          "answer": "Sorry, could you repeat that? The sound cut out for a second.",
+          "ru": "Извините, можете повторить? На секунду пропал звук."
+        },
+        {
+          "text": "I'm sorry, ___ I didn't hear the end of the question.",
+          "answer": "I'm sorry, could you repeat that? I didn't hear the end of the question.",
+          "ru": "Простите, можете повторить? Я не услышал конец вопроса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a technical interview, the interviewer asks a long question about coroutines. Your dog starts barking and you miss the end. What do you say?",
+          "ru": "На техническом собеседовании интервьюер задаёт длинный вопрос про корутины. Начинает лаять собака, и конец вопроса ты пропускаешь. Что скажешь?",
+          "model": "Sorry, my dog was barking. Could you repeat that, please? I missed the end of the question."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it polite.",
+            "ru": "Скажи вежливо."
+          },
+          "source": "What? Repeat, please.",
+          "model": "Sorry, could you repeat that, please?"
+        }
+      ],
+      "own": {
+        "en": "Ask someone to repeat something and give a real reason why you could miss it at your home or office.",
+        "ru": "Попроси повторить и назови настоящую причину, по которой ты можешь что-то не расслышать у себя дома или в офисе."
+      },
+      "examples": [
+        {
+          "en": "Sorry, could you repeat that? I think I missed a word.",
+          "ru": "Извините, можете повторить? Кажется, я пропустил слово."
+        },
+        {
+          "en": "Could you repeat the question, please? I want to answer the right thing.",
+          "ru": "Повторите, пожалуйста, вопрос — хочу ответить именно на то, что вы спросили."
+        },
+        {
+          "en": "— Could you repeat that? — Sure. What's your experience with Jetpack Compose?",
+          "ru": "— Можете повторить? — Конечно. Какой у вас опыт с Jetpack Compose?"
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.could-you-say-that-again",
+      "kind": "survival",
+      "form": "Could you say that again?",
+      "variants": ["Can you say that again?", "Could you say it again?", "Can you say it again?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're in a noisy bar with a friend. They tell you something, but you can't hear a word over the music.",
+          "ru": "Ты с другом в шумном баре. Он что-то говорит, но из-за музыки ты не разобрал ни слова.",
+          "answer": "Sorry, could you say that again? The music's really loud."
+        },
+        {
+          "en": "A friend gives you their new phone number over the phone. You only got the first few digits.",
+          "ru": "Друг диктует по телефону свой новый номер. Ты успел записать только первые цифры.",
+          "answer": "Wait, could you say that again? I only got the first three digits."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hold on, ___ I was looking for a pen.",
+          "answer": "Hold on, could you say that again? I was looking for a pen.",
+          "ru": "Подожди, можешь повторить? Я искал ручку."
+        },
+        {
+          "text": "Sorry, ___ It's really loud in here.",
+          "answer": "Sorry, can you say that again? It's really loud in here.",
+          "ru": "Прости, можешь ещё раз? Тут очень шумно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, a coworker names a new library. The name sounds strange, and you're not sure you heard it right. What do you say?",
+          "ru": "На созвоне коллега называет новую библиотеку. Название странное, и ты не уверен, что правильно его услышал. Что скажешь?",
+          "model": "Sorry, could you say that again? What's the name of the library?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a noisy place you often go to. Ask someone to say something again and explain what makes it hard to hear there.",
+        "ru": "Вспомни шумное место, где ты часто бываешь. Попроси собеседника повторить и объясни, что там мешает слышать."
+      },
+      "examples": [
+        {
+          "en": "Sorry, could you say that again? A truck just drove by.",
+          "ru": "Прости, можешь повторить? Тут грузовик проехал."
+        },
+        {
+          "en": "Can you say that again, but slower? I want to write it down.",
+          "ru": "Можешь ещё раз, только помедленнее? Хочу записать."
+        },
+        {
+          "en": "— The sprint ends on the 14th. — Could you say that again? The 14th or the 4th?",
+          "ru": "— Спринт заканчивается 14-го. — Повтори, пожалуйста: 14-го или 4-го?"
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.i-didnt-catch-that",
+      "kind": "survival",
+      "form": "I didn't catch that.",
+      "variants": ["I didn't quite catch that", "I didn't catch the last part", "I didn't catch your name"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At the start of the call, the interviewer says her name very fast, and it goes right past you. Tell her politely.",
+          "ru": "В начале звонка интервьюер очень быстро называет своё имя, и оно пролетает мимо тебя. Вежливо скажи ей об этом.",
+          "answer": "Sorry, I didn't catch your name."
+        },
+        {
+          "en": "Your manager explains something on a call, and a notification sound covers his words right in the middle. Tell him.",
+          "ru": "Менеджер что-то объясняет на созвоне, и посреди фразы его слова заглушает звук уведомления. Скажи ему об этом.",
+          "answer": "Sorry, I didn't quite catch that. A notification went off right in the middle."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ Could you say it one more time?",
+          "answer": "Sorry, I didn't catch that. Could you say it one more time?",
+          "ru": "Простите, я не расслышал. Можете сказать ещё раз?"
+        },
+        {
+          "text": "I'm sorry, ___ Was it Flow or LiveData?",
+          "answer": "I'm sorry, I didn't quite catch that. Was it Flow or LiveData?",
+          "ru": "Простите, я не совсем расслышал. Вы сказали Flow или LiveData?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter calls you. The line is bad: she names the company, but you only hear half of the word. What do you say?",
+          "ru": "Тебе звонит рекрутер. Связь плохая: она называет компанию, но ты слышишь только половину слова. Что скажешь?",
+          "model": "Sorry, I didn't catch that. What's the name of the company again?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a real call this week where you missed something. Say what you missed and ask about it.",
+        "ru": "Вспомни реальный звонок на этой неделе, где ты что-то пропустил. Скажи, что именно, и переспроси."
+      },
+      "examples": [
+        {
+          "en": "Sorry, I didn't catch your name. Is it Ryan or Brian?",
+          "ru": "Простите, я не расслышал ваше имя. Райан или Брайан?"
+        },
+        {
+          "en": "I didn't quite catch that. Did you say Monday or Sunday?",
+          "ru": "Я не совсем расслышал. Вы сказали в понедельник или в воскресенье?"
+        },
+        {
+          "en": "Sorry, I didn't catch the last part. Something about the release?",
+          "ru": "Простите, я не расслышал конец. Что-то про релиз?"
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.could-you-speak-a-bit-more-slowly",
+      "kind": "survival",
+      "form": "Could you speak a bit more slowly?",
+      "variants": [
+        "Could you speak a little more slowly?",
+        "Could you speak more slowly?",
+        "Can you speak a bit more slowly?",
+        "Could you slow down a bit?"
+      ],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're asking a local for directions in New York. He talks really fast, and you understand almost nothing.",
+          "ru": "Ты спрашиваешь дорогу у местного в Нью-Йорке. Он тараторит, и ты почти ничего не понимаешь.",
+          "answer": "Sorry, could you speak a bit more slowly? My English isn't perfect yet."
+        },
+        {
+          "en": "A new teammate from Texas explains the project. You know the words, but he's too fast for you.",
+          "ru": "Новый коллега из Техаса рассказывает о проекте. Слова тебе знакомы, но он говорит слишком быстро для тебя.",
+          "answer": "Could you speak a little more slowly? I want to follow everything."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ English isn't my first language.",
+          "answer": "Sorry, could you speak a bit more slowly? English isn't my first language.",
+          "ru": "Извините, можете говорить чуть медленнее? Английский у меня не родной."
+        },
+        {
+          "text": "Hey, ___ I'm trying to take notes.",
+          "answer": "Hey, could you speak a bit more slowly? I'm trying to take notes.",
+          "ru": "Слушай, можешь чуть помедленнее? Я пытаюсь записывать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A hotel receptionist tells you about breakfast, the Wi-Fi password and checkout, all at once and very fast. What do you say?",
+          "ru": "Администратор отеля на одном дыхании рассказывает про завтрак, пароль от Wi-Fi и выезд. Что скажешь?",
+          "model": "Sorry, that's a lot of information. Could you speak a bit more slowly? What was the Wi-Fi password?"
+        },
+        {
+          "en": "On a call, the interviewer describes a coding task very fast and with a strong accent. You want to understand it before you start. What do you say?",
+          "ru": "На звонке интервьюер очень быстро и с сильным акцентом описывает задачу. Ты хочешь понять её, прежде чем начать. Что скажешь?",
+          "model": "Sorry, could you speak a little more slowly? I want to understand the task before I start."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it polite.",
+            "ru": "Скажи вежливо."
+          },
+          "source": "Speak slower!",
+          "model": "Sorry, could you speak a bit more slowly, please?"
+        }
+      ],
+      "own": {
+        "en": "Ask someone to speak more slowly and say honestly what is still hard for you in spoken English.",
+        "ru": "Попроси собеседника говорить медленнее и честно скажи, что тебе пока трудно в устном английском."
+      },
+      "examples": [
+        {
+          "en": "Could you speak a bit more slowly, please? I'm still getting used to the accent.",
+          "ru": "Можете говорить чуть медленнее? Я ещё привыкаю к акценту."
+        },
+        {
+          "en": "Sorry, could you slow down a bit? You lost me after the second step.",
+          "ru": "Прости, можешь помедленнее? После второго шага я потерялся."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.what-do-you-mean-by",
+      "kind": "survival",
+      "form": "What do you mean by …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks how you'd make an app more robust. You're not sure what exactly they want. Ask about that word.",
+          "ru": "Интервьюер спрашивает, как бы ты сделал приложение more robust. Ты не уверен, чего именно от тебя ждут. Спроси про это слово.",
+          "answer": "Sorry, what do you mean by robust? Fewer crashes, or better error handling?"
+        },
+        {
+          "en": "A friend says your weekend plan is \"a bit much.\" You can't tell if that's good or bad.",
+          "ru": "Друг говорит, что твой план на выходные — «a bit much». Ты не понимаешь, хорошо это или плохо.",
+          "answer": "What do you mean by \"a bit much\"? Too many things for one weekend?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ scalable? More users, or more features?",
+          "answer": "What do you mean by scalable? More users, or more features?",
+          "ru": "Что вы называете масштабируемостью? Больше пользователей или больше функций?"
+        },
+        {
+          "text": "Sorry, ___ clean code? Everyone has a different idea.",
+          "answer": "Sorry, what do you mean by clean code? Everyone has a different idea.",
+          "ru": "Простите, а что для вас чистый код? У всех своё представление."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Tell me about a time you worked with legacy code.\" You're not sure how old or how bad the code has to be. What do you say?",
+          "ru": "Интервьюер просит: «Расскажите, как вы работали с легаси-кодом». Ты не уверен, насколько старым или плохим должен быть этот код. Что скажешь?",
+          "model": "What do you mean by legacy code here? Just old code, or code without any tests?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a word your coworkers or friends use that you don't fully understand. Ask about it with this phrase.",
+        "ru": "Вспомни слово, которое говорят твои коллеги или друзья и которое тебе не до конца понятно. Спроси о нём этой фразой."
+      },
+      "examples": [
+        {
+          "en": "What do you mean by done? Merged, or already in production?",
+          "ru": "«Готово» — это как? Смержено или уже в продакшене?"
+        },
+        {
+          "en": "Sorry, what do you mean by later? Today or next week?",
+          "ru": "Прости, «позже» — это когда? Сегодня или на следующей неделе?"
+        },
+        {
+          "en": "You keep saying it should be fast. What do you mean by that exactly?",
+          "ru": "Вы всё время говорите, что должно быть быстро. А что конкретно вы имеете в виду?"
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.do-you-mean",
+      "kind": "survival",
+      "form": "Do you mean …?",
+      "variants": ["You mean …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about your last project. But you worked on two at the same time: a banking app and a delivery app. Check which one.",
+          "ru": "Интервьюер спрашивает про твой последний проект. А ты вёл два одновременно: банковское приложение и сервис доставки. Уточни, про какой речь.",
+          "answer": "Do you mean the banking app or the delivery app? I worked on both at the same time."
+        },
+        {
+          "en": "A friend says, \"Let's meet at the usual place.\" There are two cafes you both like. Check which one.",
+          "ru": "Друг говорит: «Встретимся на нашем обычном месте». Но вам нравятся два кафе. Уточни, какое из них.",
+          "answer": "Do you mean the place near the park or the one downtown?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the crash on Android 14, or the one on older devices?",
+          "answer": "Do you mean the crash on Android 14, or the one on older devices?",
+          "ru": "Вы про падение на Android 14 или про то, что на старых устройствах?"
+        },
+        {
+          "text": "Sorry, ___ this Friday or next Friday?",
+          "answer": "Sorry, do you mean this Friday or next Friday?",
+          "ru": "Простите, вы про эту пятницу или про следующую?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the stand-up, your lead says, \"Can you take a look at the bug from yesterday?\" But there were two bugs yesterday. What do you say?",
+          "ru": "На стендапе тимлид говорит: «Посмотришь вчерашний баг?» Но вчера их было два. Что скажешь?",
+          "model": "Sure. Do you mean the push notification bug or the login one?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a question that confused you recently. Check what the person meant by offering two options.",
+        "ru": "Вспомни недавний вопрос, который тебя запутал. Уточни, что имел в виду собеседник, предложив два варианта."
+      },
+      "examples": [
+        {
+          "en": "— Can you send me the file? — Do you mean the design or the API docs?",
+          "ru": "— Пришлёшь мне файл? — Тебе макет или документацию по API?"
+        },
+        {
+          "en": "Do you mean thread safety in general, or in coroutines specifically?",
+          "ru": "Вы имеете в виду потокобезопасность в целом или именно в корутинах?"
+        },
+        {
+          "en": "You mean the old version of the app? Yeah, I remember it.",
+          "ru": "Ты про старую версию приложения? Да, помню её."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.what-does-mean",
+      "kind": "survival",
+      "form": "What does … mean?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your American friend says the movie was \"a total flop.\" You've never heard this word before. Ask about it.",
+          "ru": "Друг-американец говорит, что фильм был «a total flop». Ты никогда раньше не слышал этого слова. Спроси о нём.",
+          "answer": "Sorry, what does flop mean?"
+        },
+        {
+          "en": "You see the letters ETA in a work chat and have no idea what they stand for. Ask a coworker.",
+          "ru": "В рабочем чате ты видишь буквы ETA и понятия не имеешь, что за ними стоит. Спроси коллегу.",
+          "answer": "Quick question, what does ETA mean?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My son keeps saying \"no cap.\" ___",
+          "answer": "My son keeps saying \"no cap.\" What does that mean?",
+          "ru": "Сын всё время говорит «no cap». Что это значит?"
+        },
+        {
+          "text": "The reviewer left LGTM on my pull request. ___",
+          "answer": "The reviewer left LGTM on my pull request. What does LGTM mean?",
+          "ru": "Ревьюер написал LGTM под моим пул-реквестом. Что это значит?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, the interviewer says their teams are \"pretty siloed.\" You don't know this word, and it sounds important. What do you say?",
+          "ru": "На звонке интервьюер говорит, что команды у них «pretty siloed». Ты не знаешь этого слова, а оно кажется важным. Что скажешь?",
+          "model": "Sorry, what does siloed mean? I haven't heard that word before."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an English word you saw this week and didn't understand. Ask about it.",
+        "ru": "Вспомни английское слово, которое встретил на этой неделе и не понял. Спроси о нём."
+      },
+      "examples": [
+        {
+          "en": "What does heads-up mean? Is it like a warning?",
+          "ru": "Что значит heads-up? Это что-то вроде предупреждения?"
+        },
+        {
+          "en": "Sorry, what does WFH mean? Oh, working from home, right.",
+          "ru": "Прости, что значит WFH? А, работа из дома, точно."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.if-i-understand-correctly",
+      "kind": "survival",
+      "form": "If I understand correctly, …",
+      "variants": ["If I understood correctly, …", "If I'm understanding correctly, …", "If I understand you correctly, …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer explains a task: an app that loads users from an API and shows them in a list. Before you start, say the main point in your own words.",
+          "ru": "Интервьюер объясняет задачу: приложение загружает пользователей из API и показывает их списком. Прежде чем начать, перескажи суть своими словами.",
+          "answer": "If I understand correctly, I need to load users from the API and show them in a list."
+        },
+        {
+          "en": "A friend tells a long story about their weekend plans. Sum up the main idea to check it.",
+          "ru": "Друг долго рассказывает о планах на выходные. Перескажи главное, чтобы свериться.",
+          "answer": "So, if I understand correctly, you're going to the lake on Saturday and coming back on Sunday?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the app should work offline too?",
+          "answer": "If I understand correctly, the app should work offline too?",
+          "ru": "Если я правильно понимаю, приложение должно работать и офлайн?"
+        },
+        {
+          "text": "So, ___ the release is moving to next week.",
+          "answer": "So, if I understand correctly, the release is moving to next week.",
+          "ru": "То есть, если я правильно понял, релиз переносится на следующую неделю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says, \"Our app crashes a lot, and users say it's slow. Where would you start?\" Check the problem first, then answer.",
+          "ru": "Интервьюер говорит: «Наше приложение часто падает, и пользователи жалуются, что оно тормозит. С чего бы вы начали?» Сначала сверь проблему, потом отвечай.",
+          "model": "If I understand correctly, there are two problems: crashes and slow performance. I'd start with the crashes, because they hurt users the most."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Retell in one sentence something your manager or a friend asked you to do recently. Start with this phrase.",
+        "ru": "Перескажи одной фразой, о чём тебя недавно попросил руководитель или друг. Начни с этого выражения."
+      },
+      "examples": [
+        {
+          "en": "If I understand correctly, the backend team owns the API, and we just use it.",
+          "ru": "Если я правильно понимаю, API делает команда бэкенда, а мы его только используем."
+        },
+        {
+          "en": "If I understood correctly, you'd like me to start in January?",
+          "ru": "Если я правильно понял, вы хотите, чтобы я вышел в январе?"
+        },
+        {
+          "en": "So, if I understand you correctly, the trip is off?",
+          "ru": "То есть, если я тебя правильно понял, поездка отменяется?"
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.just-to-make-sure-i-got-it-right",
+      "kind": "survival",
+      "form": "Just to make sure I got it right, …",
+      "variants": ["Just to make sure I understand, …", "Just to make sure I've got it right, …", "Just to make sure I understood, …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At the end of the interview, the recruiter explains the next steps. Say them back briefly to check yourself.",
+          "ru": "В конце собеседования рекрутер рассказывает о следующих этапах. Коротко повтори их, чтобы проверить себя.",
+          "answer": "Just to make sure I got it right, the next step is a technical interview, and then a call with the team lead?"
+        },
+        {
+          "en": "Your lead gives you a task: fix the crash on the settings screen by Thursday. Repeat the details before you hang up.",
+          "ru": "Тимлид даёт задачу: исправить падение на экране настроек до четверга. Перед тем как отключиться, повтори детали.",
+          "answer": "Just to make sure I got it right, I'm fixing the crash on the settings screen, and the deadline is Thursday?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the take-home task is due on Monday morning?",
+          "answer": "Just to make sure I got it right, the take-home task is due on Monday morning?",
+          "ru": "Хочу свериться: тестовое задание нужно сдать в понедельник утром?"
+        },
+        {
+          "text": "Okay, ___ we're meeting at seven, not at six?",
+          "answer": "Okay, just to make sure I got it right, we're meeting at seven, not at six?",
+          "ru": "Так, чтобы не перепутать: встречаемся в семь, а не в шесть?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer gives you a coding task: write a function that removes duplicates from a list and keeps the order. Check the details before you start.",
+          "ru": "Интервьюер даёт задачу: написать функцию, которая убирает дубликаты из списка и сохраняет порядок. Перед тем как писать код, сверь детали.",
+          "model": "Just to make sure I got it right, I need to remove the duplicates but keep the original order of the items?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer and more polite.",
+            "ru": "Скажи мягче и вежливее."
+          },
+          "source": "So the deadline is Friday. Right?",
+          "model": "Just to make sure I got it right, the deadline is Friday?"
+        }
+      ],
+      "own": {
+        "en": "Think of plans you made with someone this week. Repeat the time and place back with this phrase.",
+        "ru": "Вспомни, о чём ты договорился с кем-то на этой неделе. Повтори время и место с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Just to make sure I got it right, you need the build by tomorrow?",
+          "ru": "Сверюсь: сборка нужна вам к завтрашнему дню?"
+        },
+        {
+          "en": "Just to make sure I understand, the job is fully remote?",
+          "ru": "Хочу убедиться, что правильно понимаю: работа полностью удалённая?"
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.let-me-think-for-a-second",
+      "kind": "survival",
+      "form": "Let me think for a second.",
+      "variants": ["Let me think for a moment", "Let me think about that for a second", "Let me think about it for a second"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks a hard question about memory leaks. You need a few seconds to collect your thoughts. Say so, so the silence doesn't feel strange.",
+          "ru": "Интервьюер задаёт сложный вопрос про утечки памяти. Тебе нужно несколько секунд, чтобы собраться с мыслями. Скажи об этом, чтобы пауза не выглядела странно.",
+          "answer": "Hmm, let me think for a second."
+        },
+        {
+          "en": "A friend asks what you want for your birthday. You really don't know yet.",
+          "ru": "Друг спрашивает, что тебе подарить на день рождения. Ты правда пока не знаешь.",
+          "answer": "Oh, let me think for a second... Maybe a new backpack?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hmm, ___ Okay, I'd use Room here.",
+          "answer": "Hmm, let me think for a second. Okay, I'd use Room here.",
+          "ru": "Хм, секунду, подумаю. Так, здесь я бы взял Room."
+        },
+        {
+          "text": "That's a tricky one. ___",
+          "answer": "That's a tricky one. Let me think for a second.",
+          "ru": "Непростой вопрос. Дайте секунду подумать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"How would you build offline mode for a notes app?\" You need a moment to organize your ideas. What do you say before you answer?",
+          "ru": "Интервьюер спрашивает: «Как бы вы сделали офлайн-режим для приложения с заметками?» Тебе нужно время, чтобы собраться с мыслями. Что скажешь перед ответом?",
+          "model": "Let me think for a second. Okay, I'd save the notes locally first and sync them with the server later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Answer honestly: what's the hardest bug you've ever fixed? Start with this phrase.",
+        "ru": "Ответь честно: какой самый сложный баг ты когда-либо исправлял? Начни с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "Let me think for a second. Yeah, it was in 2022, on my second project.",
+          "ru": "Секунду, дайте подумать. Да, это было в 2022-м, на моём втором проекте."
+        },
+        {
+          "en": "Hmm, let me think about that for a second. I'd probably go with MVVM.",
+          "ru": "Хм, дайте секунду подумать. Наверное, я бы выбрал MVVM."
+        },
+        {
+          "en": "— Where should we eat? — Let me think for a moment... How about Thai?",
+          "ru": "— Где поедим? — Дай подумать... Может, тайская кухня?"
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.thats-a-good-question",
+      "kind": "survival",
+      "form": "That's a good question.",
+      "variants": ["That's a great question", "That is a good question"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks why you want to leave your current job. It's not easy to answer. React first to win a little time.",
+          "ru": "Интервьюер спрашивает, почему ты хочешь уйти с нынешней работы. Ответить непросто. Сначала отреагируй, чтобы выиграть немного времени.",
+          "answer": "That's a good question. Mostly, I'm looking for a bigger product and a stronger team."
+        },
+        {
+          "en": "Your kid asks you why the sky is blue. You're not sure you know.",
+          "ru": "Ребёнок спрашивает, почему небо голубое. Ты не уверен, что знаешь ответ.",
+          "answer": "Hmm, that's a good question. Let's look it up together."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hmm, ___ I've never looked at it that way.",
+          "answer": "Hmm, that's a good question. I've never looked at it that way.",
+          "ru": "Хм, хороший вопрос. Никогда не смотрел на это с такой стороны."
+        },
+        {
+          "text": "Oh, ___ Let me give you an example from my last project.",
+          "answer": "Oh, that's a good question. Let me give you an example from my last project.",
+          "ru": "О, хороший вопрос. Приведу пример с моего последнего проекта."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After your talk at a meetup, someone asks why your team chose Kotlin Multiplatform. You need a second to start. What do you say?",
+          "ru": "После твоего доклада на митапе кто-то спрашивает, почему ваша команда выбрала Kotlin Multiplatform. Тебе нужна секунда, чтобы начать. Что скажешь?",
+          "model": "That's a good question. We mostly wanted to share the business logic between Android and iOS."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Answer honestly: why did you become a developer? Start with this phrase.",
+        "ru": "Ответь честно: почему ты стал разработчиком? Начни с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "That's a good question. Honestly, I'd start with the logs.",
+          "ru": "Хороший вопрос. Честно говоря, я бы начал с логов."
+        },
+        {
+          "en": "That's a great question, and the short answer is: it depends on the team.",
+          "ru": "Отличный вопрос, и если коротко — зависит от команды."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.im-not-sure-but",
+      "kind": "survival",
+      "form": "I'm not sure, but …",
+      "variants": ["I'm not a hundred percent sure, but …", "I'm not totally sure, but …", "I am not sure, but …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks which Android version added a feature. You don't remember exactly, but you have a guess. Answer honestly.",
+          "ru": "Интервьюер спрашивает, в какой версии Android появилась одна функция. Точно ты не помнишь, но догадка есть. Ответь честно.",
+          "answer": "I'm not sure, but it was probably Android 13."
+        },
+        {
+          "en": "A tourist asks you where the nearest pharmacy is. You have a rough idea, but you don't know for a fact.",
+          "ru": "Турист спрашивает, где ближайшая аптека. Примерно ты представляешь, но точно не знаешь.",
+          "answer": "I'm not sure, but there should be one around the corner, next to the bank."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ it might be a problem with the cache.",
+          "answer": "I'm not sure, but it might be a problem with the cache.",
+          "ru": "Не уверен, но, возможно, дело в кеше."
+        },
+        {
+          "text": "Hmm, ___ the bus probably comes every twenty minutes.",
+          "answer": "Hmm, I'm not sure, but the bus probably comes every twenty minutes.",
+          "ru": "Хм, точно не знаю, но автобус, кажется, ходит раз в двадцать минут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks why a RecyclerView might lag during fast scrolling. You aren't certain, but you have some ideas. Give your best guess.",
+          "ru": "Интервьюер спрашивает, почему RecyclerView может тормозить при быстрой прокрутке. Точного ответа у тебя нет, но есть идеи. Выскажи догадку.",
+          "model": "I'm not sure, but maybe there's too much work in onBindViewHolder, like loading big images."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Make a guess about your city or your company, something you don't know for a fact. Use this phrase.",
+        "ru": "Сделай предположение о своём городе или компании — о том, чего ты точно не знаешь. Используй эту фразу."
+      },
+      "examples": [
+        {
+          "en": "I'm not sure, but the office might be closed on Monday.",
+          "ru": "Не уверен, но, по-моему, в понедельник офис закрыт."
+        },
+        {
+          "en": "I'm not a hundred percent sure, but this looks like a threading issue.",
+          "ru": "Не уверен на сто процентов, но похоже на проблему с потоками."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.i-havent-worked-with",
+      "kind": "survival",
+      "form": "I haven't worked with …, but …",
+      "variants": ["I haven't used …, but …", "I have not worked with …, but …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about your experience with GraphQL. You've never used it, but you know REST APIs very well. Answer honestly and positively.",
+          "ru": "Интервьюер спрашивает про твой опыт с GraphQL. Ты им никогда не пользовался, зато хорошо знаешь REST. Ответь честно и без минора.",
+          "answer": "I haven't worked with GraphQL, but I've used REST APIs a lot, so I know how APIs work in general."
+        },
+        {
+          "en": "A friend asks you to help with their WordPress site. You've never touched WordPress, but you know some web basics.",
+          "ru": "Друг просит помочь с сайтом на WordPress. Ты с ним никогда не сталкивался, но основы веба знаешь.",
+          "answer": "I haven't worked with WordPress, but I can take a look. I know some HTML and CSS."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ Jetpack Compose in production, but I've built a few side projects with it.",
+          "answer": "I haven't worked with Jetpack Compose in production, but I've built a few side projects with it.",
+          "ru": "В продакшене я с Jetpack Compose не работал, но сделал на нём несколько своих проектов."
+        },
+        {
+          "text": "To be honest, ___ Flutter, but I'm happy to learn it.",
+          "answer": "To be honest, I haven't worked with Flutter, but I'm happy to learn it.",
+          "ru": "Честно говоря, с Flutter я не работал, но с удовольствием его освою."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Have you used Espresso for UI tests?\" You never have, but you've written lots of unit tests with JUnit and MockK. What do you say?",
+          "ru": "Интервьюер спрашивает: «Вы писали UI-тесты на Espresso?» Ни разу, зато unit-тестов на JUnit и MockK у тебя много. Что скажешь?",
+          "model": "I haven't worked with Espresso, but I've written a lot of unit tests with JUnit and MockK, so testing isn't new to me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a real technology you've never tried and say what similar thing you already know.",
+        "ru": "Назови технологию, которую ты на самом деле ещё не пробовал, и скажи, что похожее ты уже знаешь."
+      },
+      "examples": [
+        {
+          "en": "I haven't worked with Ktor, but I've used Retrofit for years.",
+          "ru": "С Ktor я не работал, зато Retrofit использую уже много лет."
+        },
+        {
+          "en": "I haven't used Swift much, but I can read the code.",
+          "ru": "На Swift я почти не писал, но код читать могу."
+        },
+        {
+          "en": "I haven't worked with big teams before, but I learn fast.",
+          "ru": "В больших командах я раньше не работал, но быстро учусь."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.youre-breaking-up",
+      "kind": "survival",
+      "form": "You're breaking up.",
+      "variants": ["You are breaking up", "You keep breaking up"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Here \"break up\" is about sound: the other person's voice comes through in pieces. It has nothing to do with relationships.",
+        "ru": "Здесь break up — про звук: голос собеседника доходит обрывками. К расставанию это не имеет отношения."
+      },
+      "cues": [
+        {
+          "en": "On a video call, the interviewer's voice keeps cutting in and out, and you hear only half of the words. Tell them.",
+          "ru": "На видеозвонке голос интервьюера то пропадает, то появляется, и ты слышишь только половину слов. Скажи ему об этом.",
+          "answer": "Sorry, you're breaking up a little. I only hear every other word."
+        },
+        {
+          "en": "Your friend is calling you from a train. The sound keeps disappearing.",
+          "ru": "Друг звонит тебе из поезда. Звук постоянно пропадает.",
+          "answer": "Hey, you're breaking up. Can you call me back when you're off the train?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ Could you turn off your video? That might help.",
+          "answer": "Sorry, you're breaking up a little. Could you turn off your video? That might help.",
+          "ru": "Простите, вас плохо слышно, звук прерывается. Может, выключите видео? Это может помочь."
+        },
+        {
+          "text": "Hey, ___ I only got the first part.",
+          "answer": "Hey, you're breaking up. I only got the first part.",
+          "ru": "Слушай, связь прерывается. Я услышал только начало."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a stand-up on Zoom, your teammate Alex starts talking about a release problem, but his sound keeps freezing. What do you say?",
+          "ru": "На стендапе в Zoom коллега Алекс начинает рассказывать о проблеме с релизом, но его звук всё время подвисает. Что скажешь?",
+          "model": "Sorry, Alex, you're breaking up a little. Could you go back to the part about the release?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a real call with bad sound. Say what you'd tell the other person, using this phrase.",
+        "ru": "Вспомни реальный звонок с плохим звуком. Скажи, что ты сказал бы собеседнику, с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "You're breaking up a little. Maybe try moving closer to your router?",
+          "ru": "Тебя плохо слышно, звук прерывается. Может, подойдёшь поближе к роутеру?"
+        },
+        {
+          "en": "Sorry, you're breaking up. I'll call you right back.",
+          "ru": "Прости, связь пропадает. Сейчас перезвоню."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.i-think-youre-on-mute",
+      "kind": "survival",
+      "form": "I think you're on mute.",
+      "variants": ["You're on mute", "You're still on mute", "You are on mute"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer's lips are moving, but you hear nothing. There's a crossed-out microphone icon next to her name.",
+          "ru": "Губы интервьюера двигаются, но ты ничего не слышишь. Рядом с её именем — перечёркнутый значок микрофона.",
+          "answer": "Sorry, I think you're on mute."
+        },
+        {
+          "en": "Your teammate starts talking at the stand-up, but nobody can hear him. Let him know.",
+          "ru": "Коллега начинает говорить на стендапе, но его никто не слышит. Дай ему знать.",
+          "answer": "Hey Mike, I think you're on mute."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry to interrupt, but ___ We can't hear you.",
+          "answer": "Sorry to interrupt, but I think you're on mute. We can't hear you.",
+          "ru": "Простите, что перебиваю, но, кажется, у вас выключен микрофон. Вас не слышно."
+        },
+        {
+          "text": "Hmm, ___ Try clicking the microphone button.",
+          "answer": "Hmm, I think you're on mute. Try clicking the microphone button.",
+          "ru": "Хм, похоже, у тебя выключен микрофон. Попробуй нажать на кнопку микрофона."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter joins the call and starts talking. You can see her, but you can't hear anything. What do you say?",
+          "ru": "Рекрутер подключается к звонку и начинает говорить. Ты её видишь, но ничего не слышишь. Что скажешь?",
+          "model": "Sorry, I think you're on mute. I can see you, but I can't hear anything."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more gently, as a guess and not a fact.",
+            "ru": "Скажи мягче — как предположение, а не как факт."
+          },
+          "source": "You're on mute.",
+          "model": "Sorry, I think you're on mute."
+        }
+      ],
+      "own": {
+        "en": "Think of a real call where someone forgot to unmute. Say what you'd tell them.",
+        "ru": "Вспомни реальный звонок, где кто-то забыл включить микрофон. Скажи, что бы ты ему сказал."
+      },
+      "examples": [
+        {
+          "en": "— ...and that's my plan for the sprint. — Sorry, I think you were on mute the whole time.",
+          "ru": "— ...вот такой у меня план на спринт. — Прости, кажется, у тебя всё это время был выключен микрофон."
+        },
+        {
+          "en": "I think you're on mute. Oh, now I can hear you.",
+          "ru": "Кажется, у вас выключен микрофон. О, теперь слышно."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.can-you-see-my-screen",
+      "kind": "survival",
+      "form": "Can you see my screen?",
+      "variants": ["Can everyone see my screen?", "Can you all see my screen?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At a technical interview, you start sharing your screen to show your code. Check that it works on the interviewer's side.",
+          "ru": "На техническом собеседовании ты включаешь демонстрацию экрана, чтобы показать код. Проверь, что у интервьюера всё отображается.",
+          "answer": "Okay, I'm sharing now. Can you see my screen?"
+        },
+        {
+          "en": "You're about to show the whole team a demo of a new feature on a call. Before you begin, check with everyone.",
+          "ru": "Ты собираешься показать всей команде на созвоне демо новой фичи. Перед началом сверься со всеми.",
+          "answer": "Before I start the demo, can everyone see my screen?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm going to open Android Studio. ___",
+          "answer": "I'm going to open Android Studio. Can you see my screen?",
+          "ru": "Сейчас открою Android Studio. Вам виден мой экран?"
+        },
+        {
+          "text": "Okay, ___ Or is it still loading?",
+          "answer": "Okay, can you see my screen? Or is it still loading?",
+          "ru": "Так, мой экран видно? Или он ещё грузится?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks you to show a project from your portfolio. You start screen sharing, but she says nothing for a few seconds. What do you say?",
+          "ru": "Интервьюер просит показать проект из портфолио. Ты включаешь демонстрацию экрана, но она несколько секунд молчит. Что скажешь?",
+          "model": "Can you see my screen? This is the weather app I built last year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something real you could show on a call: a project, photos, a plan. Check the screen, then say one true thing about it.",
+        "ru": "Вспомни, что ты на самом деле мог бы показать на звонке: проект, фото, план. Проверь экран и скажи об этом что-то правдивое."
+      },
+      "examples": [
+        {
+          "en": "Can you see my screen? I'm in the project folder now.",
+          "ru": "Мой экран видно? Я сейчас в папке проекта."
+        },
+        {
+          "en": "— Can everyone see my screen? — Not yet, it's still black.",
+          "ru": "— Всем виден мой экран? — Пока нет, он ещё чёрный."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.my-connection-dropped",
+      "kind": "survival",
+      "form": "My connection dropped.",
+      "variants": ["My connection just dropped", "My internet dropped", "My internet just dropped"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "In the middle of your answer, the call freezes and you get disconnected. You join again. Explain what happened.",
+          "ru": "Посреди твоего ответа звонок зависает, и тебя выкидывает. Ты подключаешься снова. Объясни, что случилось.",
+          "answer": "Sorry about that, my connection dropped. How much did you hear?"
+        },
+        {
+          "en": "You're playing an online game with friends on voice chat. You disappear for a minute and come back.",
+          "ru": "Ты играешь с друзьями в онлайн-игру с голосовым чатом. На минуту пропадаешь и возвращаешься.",
+          "answer": "Guys, I'm back. My internet dropped for a minute."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ What was the last thing you heard?",
+          "answer": "Sorry, my connection dropped. What was the last thing you heard?",
+          "ru": "Простите, у меня пропала связь. Что вы услышали последним?"
+        },
+        {
+          "text": "I'm back! ___ for a second there.",
+          "answer": "I'm back! My connection just dropped for a second there.",
+          "ru": "Я вернулся! Связь на секунду пропала."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're explaining your app's architecture to the interviewer when the video freezes. You rejoin a minute later. What do you say?",
+          "ru": "Ты рассказываешь интервьюеру об архитектуре своего приложения, и тут видео зависает. Через минуту ты подключаешься снова. Что скажешь?",
+          "model": "Sorry, my connection dropped. I was talking about the data layer. Should I start from there?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you'd tell people after your call drops, and add a true detail about your internet at home.",
+        "ru": "Скажи, что ты говоришь людям после обрыва связи, и добавь правдивую деталь о своём домашнем интернете."
+      },
+      "examples": [
+        {
+          "en": "Sorry, my connection dropped. Can we go back to the last question?",
+          "ru": "Простите, у меня отвалилась связь. Можно вернуться к последнему вопросу?"
+        },
+        {
+          "en": "My internet just dropped, so I'll join from my phone.",
+          "ru": "У меня пропал интернет, подключусь с телефона."
+        }
+      ]
+    },
+    {
+      "id": "asking-to-repeat-and-clarify.could-you-put-in-the-chat",
+      "kind": "survival",
+      "form": "Could you put … in the chat?",
+      "variants": ["Can you put … in the chat?", "Could you type … in the chat?", "Could you drop … in the chat?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer mentions a library with a long, strange name. You want to see how it's spelled. Ask during the video call.",
+          "ru": "Интервьюер упоминает библиотеку с длинным странным названием. Ты хочешь увидеть, как оно пишется. Попроси об этом прямо на видеозвонке.",
+          "answer": "Sorry, could you put it in the chat? I want to spell it right."
+        },
+        {
+          "en": "On a team call, your lead reads out a long link to the design file. Nobody can remember it.",
+          "ru": "На командном созвоне тимлид зачитывает вслух длинную ссылку на макет. Запомнить её никто не может.",
+          "answer": "Could you put the link in the chat? It's a bit long."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That's a long name. ___ Thanks!",
+          "answer": "That's a long name. Could you put it in the chat? Thanks!",
+          "ru": "Длинное название. Можете написать его в чат? Спасибо!"
+        },
+        {
+          "text": "Sorry, ___ I don't want to get the email address wrong.",
+          "answer": "Sorry, could you type it in the chat? I don't want to get the email address wrong.",
+          "ru": "Простите, можете написать в чат? Не хочу ошибиться в адресе почты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of the interview, the recruiter says her email address very fast. You need it to send your portfolio. What do you say?",
+          "ru": "В конце собеседования рекрутер очень быстро называет свой email. Он нужен тебе, чтобы отправить портфолио. Что скажешь?",
+          "model": "Sorry, could you put your email in the chat? I'll send you my portfolio today."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something people often say too fast on your calls: names, links, numbers. Ask for it in the chat.",
+        "ru": "Вспомни, что на твоих созвонах часто говорят слишком быстро: имена, ссылки, цифры. Попроси прислать это в чат."
+      },
+      "examples": [
+        {
+          "en": "Could you put the repo link in the chat? I'll check it after the call.",
+          "ru": "Можешь кинуть ссылку на репозиторий в чат? Посмотрю после созвона."
+        },
+        {
+          "en": "— It's called Turbine. — Sorry, could you type that in the chat?",
+          "ru": "— Она называется Turbine. — Простите, можете написать это в чат?"
+        }
+      ]
+    }
+  ]
+}

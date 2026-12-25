@@ -1,0 +1,1314 @@
+{
+  "id": "reacting-to-stories",
+  "stage": 2,
+  "order": 80,
+  "title": {
+    "en": "Reacting to stories",
+    "ru": "Реакции на чужие истории"
+  },
+  "benefit": {
+    "en": "Show that you're listening, keep the story going and react with the right feeling — surprise, sympathy or relief.",
+    "ru": "Показывать, что слушаешь, поддерживать рассказ и реагировать с нужной эмоцией — удивлением, сочувствием или облегчением."
+  },
+  "items": [
+    {
+      "id": "reacting-to-stories.what-happened-next",
+      "kind": "formula",
+      "form": "What happened next?",
+      "variants": ["What happened then?", "And then what happened?", "Then what happened?", "What happened after that?", "Then what?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend is telling you how she got lost in a foreign city at night. She stops at the most exciting moment. Ask her to go on.",
+          "ru": "Подруга рассказывает, как заблудилась ночью в незнакомом городе, и замолкает на самом интересном месте. Попроси её продолжить.",
+          "answer": "Oh no! What happened next?"
+        },
+        {
+          "en": "A colleague is telling the story of last night's outage. He says the database stopped responding and then pauses. Ask him to continue.",
+          "ru": "Коллега рассказывает о ночном сбое. Он говорит, что база перестала отвечать, и делает паузу. Попроси его продолжить.",
+          "answer": "And then what happened?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— So the police stopped our car. — Seriously? ___",
+          "answer": "— So the police stopped our car. — Seriously? What happened next?",
+          "ru": "— И тут нашу машину остановила полиция. — Серьёзно? И что было дальше?"
+        },
+        {
+          "text": "— The client said they'd never use the app. — Wow. What happened ___?",
+          "answer": "— The client said they'd never use the app. — Wow. What happened then?",
+          "ru": "— Клиент сказал, что никогда не будет пользоваться приложением. — Ничего себе. И что потом?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer tells you about a crisis: their main app was removed from the store for a day. Then they pause. Show interest and ask for the rest.",
+          "ru": "На собеседовании интервьюер рассказывает о кризисе: их главное приложение на сутки удалили из магазина. Потом он делает паузу. Прояви интерес и спроси, что было дальше.",
+          "model": "Wow, a whole day! What happened next? How did you get it back?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a story a friend told you recently. Show how you'd ask them to go on at the most exciting moment.",
+        "ru": "Вспомни историю, которую тебе недавно рассказал друг. Покажи, как бы ты попросил его продолжить на самом интересном месте."
+      },
+      "examples": [
+        {
+          "en": "— And then the lights went out. — No way! What happened next?",
+          "ru": "— И тут погас свет. — Да ладно! А дальше что?"
+        },
+        {
+          "en": "Then what happened? Did they fix it in time?",
+          "ru": "А потом что? Они успели всё починить?"
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.youre-kidding",
+      "kind": "formula",
+      "form": "You're kidding!",
+      "variants": ["Are you kidding?", "You've got to be kidding!", "You must be kidding!"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "It shows surprise or disbelief, not that you think the person is lying. In a friendly tone, it's also a happy reaction: You got the job? You're kidding! That's amazing!",
+        "ru": "Это удивление или «не может быть!», а не обвинение во лжи. Дружелюбным тоном это и радостная реакция: You got the job? You're kidding! That's amazing!"
+      },
+      "cues": [
+        {
+          "en": "Your friend says he won a trip to Hawaii in a radio contest. You can hardly believe it. React.",
+          "ru": "Друг говорит, что выиграл поездку на Гавайи в конкурсе на радио. Ты с трудом в это веришь. Отреагируй.",
+          "answer": "You're kidding! That's amazing!"
+        },
+        {
+          "en": "A teammate says a whole sprint of work was lost because nobody pushed it to the server. React with shock.",
+          "ru": "Коллега говорит, что работа за целый спринт пропала, потому что никто не запушил её на сервер. Отреагируй с изумлением.",
+          "answer": "You're kidding me. The whole sprint?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— They raised the rent by forty percent. — ___ That's way too much.",
+          "answer": "— They raised the rent by forty percent. — You're kidding! That's way too much.",
+          "ru": "— Аренду подняли на сорок процентов. — Да ты шутишь! Это же слишком."
+        },
+        {
+          "text": "— The interview lasted five hours. — Are you ___ me?",
+          "answer": "— The interview lasted five hours. — Are you kidding me?",
+          "ru": "— Собеседование длилось пять часов. — Ты серьёзно?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your sister calls to say she's been chosen to be on a big TV quiz show. React and ask a follow-up question.",
+          "ru": "Сестра звонит и говорит, что её выбрали участницей большой телевикторины. Отреагируй и задай уточняющий вопрос.",
+          "model": "You're kidding! That's amazing! When is it on?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of the most surprising news a friend told you this year. Show how you reacted.",
+        "ru": "Вспомни самую неожиданную новость, которую друг рассказал тебе в этом году. Покажи, как ты отреагировал."
+      },
+      "examples": [
+        {
+          "en": "— I'm moving to Australia. — You're kidding! When?",
+          "ru": "— Я переезжаю в Австралию. — Шутишь! Когда?"
+        },
+        {
+          "en": "You've got to be kidding me. They canceled the release again?",
+          "ru": "Ты издеваешься? Релиз опять отменили?"
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.that-must-have-been",
+      "kind": "formula",
+      "form": "That must have been …",
+      "variants": ["That must've been …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "React to someone's past experience by naming how it probably felt: That must have been scary, That must have been so much fun. Follow it with an adjective or a noun. In speech, it sounds like must've.",
+        "ru": "Так реагируют на чужой рассказ, называя, каким это, наверное, было: That must have been scary, That must have been so much fun. После идёт прилагательное или существительное. В речи звучит как must've."
+      },
+      "cues": [
+        {
+          "en": "Your friend tells you he was stuck in an elevator for two hours, alone, with no phone signal. React with sympathy.",
+          "ru": "Друг рассказывает, что два часа просидел один в застрявшем лифте без связи. Посочувствуй.",
+          "answer": "Two hours alone? That must have been terrifying."
+        },
+        {
+          "en": "A colleague tells you she presented to the CEO on her second day at the company. React.",
+          "ru": "Коллега рассказывает, что выступала перед гендиректором на второй день работы в компании. Отреагируй.",
+          "answer": "On your second day? That must have been so stressful."
+        },
+        {
+          "en": "Your neighbor tells you he saw whales from a small boat on his vacation. React with excitement.",
+          "ru": "Сосед рассказывает, как в отпуске видел китов с маленькой лодки. Отреагируй с восторгом.",
+          "answer": "Wow, that must have been amazing!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— We drove all night to get to the wedding. — ___ exhausting.",
+          "answer": "— We drove all night to get to the wedding. — That must have been exhausting.",
+          "ru": "— Мы всю ночь ехали на свадьбу. — Ох, это, наверное, было изматывающе."
+        },
+        {
+          "text": "— I got a job offer the day after my interview. — That must have ___ a nice surprise!",
+          "answer": "— I got a job offer the day after my interview. — That must have been a nice surprise!",
+          "ru": "— Мне сделали предложение на следующий день после собеседования. — Вот это, наверное, был приятный сюрприз!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer mentions that their team rebuilt the whole app in three months. React with respect before you ask a question.",
+          "ru": "На собеседовании интервьюер упоминает, что их команда переписала всё приложение за три месяца. Отреагируй с уважением, прежде чем задать вопрос.",
+          "model": "Three months for the whole app? That must have been intense. How did you keep the old version running?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "The friend is talking about last week. React to the past, not the present.",
+            "ru": "Друг рассказывает о прошлой неделе. Отреагируй о прошлом, а не о настоящем."
+          },
+          "source": "That's so scary.",
+          "model": "That must have been so scary."
+        }
+      ],
+      "own": {
+        "en": "Remember a story a friend told you about a hard or exciting experience. React to it as if you were hearing it now.",
+        "ru": "Вспомни рассказ друга о трудном или захватывающем опыте. Отреагируй на него так, будто слышишь впервые."
+      },
+      "examples": [
+        {
+          "en": "That must have been really hard for your family.",
+          "ru": "Вашей семье, наверное, было очень тяжело."
+        },
+        {
+          "en": "You fixed it at 3 a.m.? That must've been a long night.",
+          "ru": "Ты чинил это в три ночи? Длинная, наверное, выдалась ночка."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.how-did-you-feel-about-it",
+      "kind": "formula",
+      "form": "How did you feel about it?",
+      "variants": ["How did you feel about that?", "How did that make you feel?", "How did you feel when …?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend tells you her company moved her to a new team without asking her. Ask about her emotions.",
+          "ru": "Подруга рассказывает, что компания перевела её в другую команду, не спросив её. Спроси о её чувствах.",
+          "answer": "Wow, without asking you? How did you feel about it?"
+        },
+        {
+          "en": "A colleague says his feature was removed from the app one week after the release. Ask how he took it.",
+          "ru": "Коллега говорит, что его фичу убрали из приложения через неделю после релиза. Спроси, как он это воспринял.",
+          "answer": "How did you feel about that? You worked on it for months."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— My parents sold the house I grew up in. — Oh. ___",
+          "answer": "— My parents sold the house I grew up in. — Oh. How did you feel about it?",
+          "ru": "— Родители продали дом, в котором я вырос. — Ох. И как ты к этому отнёсся?"
+        },
+        {
+          "text": "— They gave the project to another team. — Really? How did you ___ about that?",
+          "answer": "— They gave the project to another team. — Really? How did you feel about that?",
+          "ru": "— Проект отдали другой команде. — Правда? И что ты при этом чувствовал?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend tells you he finally quit his job after ten years and opened a small business. Ask a follow-up question about his emotions at the time.",
+          "ru": "Друг рассказывает, что после десяти лет наконец уволился и открыл свой небольшой бизнес. Задай уточняющий вопрос о том, что он тогда чувствовал.",
+          "model": "After ten years? That's a big step. How did you feel about it when you handed in your notice?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a big change a friend or relative went through. Ask them about their feelings, as you would in a real conversation.",
+        "ru": "Вспомни большую перемену в жизни друга или родственника. Спроси о его чувствах, как в настоящем разговоре."
+      },
+      "examples": [
+        {
+          "en": "How did you feel about moving so far away?",
+          "ru": "А как ты относился к тому, чтобы переехать так далеко?"
+        },
+        {
+          "en": "How did you feel when they told you the news?",
+          "ru": "Что ты почувствовал, когда тебе сообщили эту новость?"
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.i-can-imagine",
+      "kind": "formula",
+      "form": "I can imagine",
+      "variants": ["I can only imagine", "I can't imagine", "I can't even imagine"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "I can imagine shows that you understand how someone felt, usually after a story about something hard or annoying: — It was a nightmare. — I can imagine. I can't imagine… means it's so extreme that it's hard for you to picture.",
+        "ru": "I can imagine показывает, что ты понимаешь, каково было собеседнику, — обычно после рассказа о чём-то трудном или неприятном: — It was a nightmare. — I can imagine. I can't imagine… — это так сильно, что сложно даже представить."
+      },
+      "cues": [
+        {
+          "en": "Your friend says her flight was delayed nine hours and she had to sleep on the airport floor. Show you understand.",
+          "ru": "Подруга говорит, что её рейс задержали на девять часов и ей пришлось спать на полу в аэропорту. Покажи, что понимаешь её.",
+          "answer": "Oh no. I can imagine. Airport floors are the worst."
+        },
+        {
+          "en": "A colleague says the last week before the release was chaos: endless bugs and almost no sleep. Show sympathy.",
+          "ru": "Коллега говорит, что последняя неделя перед релизом была сплошным хаосом: бесконечные баги и почти без сна. Посочувствуй.",
+          "answer": "I can imagine. You look like you need a long weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Living with three roommates was really hard. — ___",
+          "answer": "— Living with three roommates was really hard. — I can imagine.",
+          "ru": "— Жить с тремя соседями было очень тяжело. — Представляю."
+        },
+        {
+          "text": "— We had to rewrite everything in two weeks. — I can only ___ how stressful that was.",
+          "answer": "— We had to rewrite everything in two weeks. — I can only imagine how stressful that was.",
+          "ru": "— Нам пришлось переписать всё за две недели. — Могу только представить, какой это был стресс."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend tells you about her first month with newborn twins: almost no sleep and constant crying. Show you understand.",
+          "ru": "Подруга рассказывает о первом месяце с новорождёнными близнецами: почти без сна и постоянный плач. Покажи, что понимаешь её.",
+          "model": "Twins? I can only imagine. Are you getting any sleep at all?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a hard situation a friend described to you. Respond with sympathy, as you would in real life.",
+        "ru": "Вспомни трудную ситуацию, о которой тебе рассказывал друг. Отреагируй с сочувствием, как в жизни."
+      },
+      "examples": [
+        {
+          "en": "— The kids were sick all week. — I can imagine. You must be exhausted.",
+          "ru": "— Дети всю неделю болели. — Представляю. Ты, наверное, без сил."
+        },
+        {
+          "en": "I can't imagine working there without code review.",
+          "ru": "Даже представить не могу, как там работать без код-ревью."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.oh-no-what-did-you-do",
+      "kind": "formula",
+      "form": "Oh no, what did you do?",
+      "variants": ["What did you do?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend says she locked her keys in the car with the engine running. Ask how she got out of it.",
+          "ru": "Подруга говорит, что захлопнула ключи в машине с работающим двигателем. Спроси, как она выкрутилась.",
+          "answer": "Oh no, what did you do?"
+        },
+        {
+          "en": "A teammate says the client found a serious bug during the live demo. React and ask about his next step.",
+          "ru": "Коллега говорит, что клиент нашёл серьёзный баг прямо во время демо. Отреагируй и спроси, что он сделал дальше.",
+          "answer": "Oh no! What did you do? Did you try to fix it on the spot?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I spilled coffee all over my laptop before the interview. — ___",
+          "answer": "— I spilled coffee all over my laptop before the interview. — Oh no, what did you do?",
+          "ru": "— Перед собеседованием я залил ноутбук кофе. — Ой, и что ты сделал?"
+        },
+        {
+          "text": "— The hotel had no record of our booking. — Oh no, what did you ___?",
+          "answer": "— The hotel had no record of our booking. — Oh no, what did you do?",
+          "ru": "— В отеле не оказалось нашей брони. — Ох, и что вы делали?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend tells you that halfway up a mountain, he realized all the water was still in the car. React and ask how he solved it.",
+          "ru": "Друг рассказывает, что на полпути к вершине понял: вся вода осталась в машине. Отреагируй и спроси, как он выкрутился.",
+          "model": "Oh no, what did you do? Did you go back down?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem a friend once told you about. React and ask how they got out of it.",
+        "ru": "Вспомни проблему, о которой тебе однажды рассказал друг. Отреагируй и спроси, как он выкрутился."
+      },
+      "examples": [
+        {
+          "en": "— My passport expired the day before the flight. — Oh no, what did you do?",
+          "ru": "— Паспорт истёк за день до вылета. — Ой, и что ты сделал?"
+        },
+        {
+          "en": "So what did you do when the server went down?",
+          "ru": "И что вы сделали, когда упал сервер?"
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.no-wonder",
+      "kind": "formula",
+      "form": "No wonder …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "No wonder = “that explains it, it's not surprising”. Say it when new information explains something you'd noticed: You didn't sleep? No wonder you're tired.",
+        "ru": "No wonder = «неудивительно, теперь понятно». Так говорят, когда новая информация объясняет то, что ты заметил: You didn't sleep? No wonder you're tired."
+      },
+      "cues": [
+        {
+          "en": "Your friend tells you she's been working two jobs for a month. You'd noticed she looked very tired. React.",
+          "ru": "Подруга говорит, что уже месяц работает на двух работах. Ты замечал, что она выглядит очень уставшей. Отреагируй.",
+          "answer": "Two jobs? No wonder you look so tired."
+        },
+        {
+          "en": "A colleague tells you the app was loading every image in full size. You'd noticed it was very slow. React.",
+          "ru": "Коллега говорит, что приложение загружало все картинки в полном размере. Ты замечал, что оно сильно тормозит. Отреагируй.",
+          "answer": "Full-size images? No wonder it was so slow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— The restaurant changed its chef. — ___ the food tasted different.",
+          "answer": "— The restaurant changed its chef. — No wonder the food tasted different.",
+          "ru": "— В ресторане сменился шеф-повар. — То-то еда была на вкус другая."
+        },
+        {
+          "text": "— They had no tests at all. — No ___ every release broke something.",
+          "answer": "— They had no tests at all. — No wonder every release broke something.",
+          "ru": "— У них вообще не было тестов. — Неудивительно, что каждый релиз что-то ломал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your neighbor tells you his teenage son has started playing the drums every evening. You've been hearing strange noises for weeks. React with a smile.",
+          "ru": "Сосед говорит, что его сын-подросток начал каждый вечер играть на барабанах. Ты уже несколько недель слышишь странный шум. Отреагируй с улыбкой.",
+          "model": "Ah, drums! No wonder I've been hearing that noise every evening."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a shorter, more natural way.",
+            "ru": "Скажи короче и естественнее."
+          },
+          "source": "It's not surprising that you're tired.",
+          "model": "No wonder you're tired."
+        }
+      ],
+      "own": {
+        "en": "Think of something strange you noticed that later had a simple explanation. React to the explanation.",
+        "ru": "Вспомни что-то странное, что ты заметил и что потом получило простое объяснение. Отреагируй на это объяснение."
+      },
+      "examples": [
+        {
+          "en": "No wonder the battery dies so fast. The GPS is always on.",
+          "ru": "Неудивительно, что батарея так быстро садится: GPS постоянно включён."
+        },
+        {
+          "en": "— She grew up in Spain. — No wonder her Spanish is so good.",
+          "ru": "— Она выросла в Испании. — То-то у неё такой хороший испанский."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.that-explains-a-lot",
+      "kind": "formula",
+      "form": "That explains a lot",
+      "variants": ["That explains it", "That explains everything"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker tells you the new manager used to be a drill sergeant in the army. You'd noticed he's very strict. React with humor.",
+          "ru": "Коллега говорит, что новый менеджер раньше был армейским сержантом-инструктором. Ты замечал, что он очень строгий. Отреагируй с юмором.",
+          "answer": "A drill sergeant? That explains a lot."
+        },
+        {
+          "en": "A friend tells you her cat sleeps on the router at night. Her internet is always slow in the evenings. React.",
+          "ru": "Подруга рассказывает, что её кошка по ночам спит на роутере. А интернет у неё по вечерам всегда тормозит. Отреагируй.",
+          "answer": "On the router? Well, that explains it!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— He's never actually used the app. — Oh. ___",
+          "answer": "— He's never actually used the app. — Oh. That explains a lot.",
+          "ru": "— Он вообще ни разу не пользовался приложением. — А, ну тогда многое понятно."
+        },
+        {
+          "text": "— The clock on the server was two hours off. — That explains ___!",
+          "answer": "— The clock on the server was two hours off. — That explains everything!",
+          "ru": "— Часы на сервере отставали на два часа. — Тогда всё понятно!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, a teammate says the test phones haven't been updated since last year. Your test results made no sense all month. React.",
+          "ru": "На ретро коллега говорит, что тестовые телефоны не обновляли с прошлого года. Весь месяц результаты твоих тестов были странными. Отреагируй.",
+          "model": "They were never updated? That explains a lot. Half of my test results made no sense."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a moment when one small fact explained a big mystery. React to that fact.",
+        "ru": "Вспомни момент, когда один маленький факт объяснил большую загадку. Отреагируй на этот факт."
+      },
+      "examples": [
+        {
+          "en": "— She's a twin. — That explains it! I thought I saw her in two places at once.",
+          "ru": "— У неё есть близнец. — Вот оно что! А я думал, что видел её в двух местах сразу."
+        },
+        {
+          "en": "That explains a lot. I thought the bug was in my code.",
+          "ru": "Это многое объясняет. Я-то думал, баг в моём коде."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.oh-did-you",
+      "kind": "pattern",
+      "form": "Oh, did you?",
+      "variants": ["Did you?", "Did you really?", "Was it?", "Were you?", "Have you?", "Did they?", "Did he?", "Did she?", "Is it?", "Are you?"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Short echo questions show interest and keep the person talking. Repeat the helper verb from their sentence: I went to Rome — Oh, did you? It was huge — Was it? I've quit — Have you? Say it with a rising, interested tone.",
+        "ru": "Короткие встречные вопросы показывают интерес и поддерживают рассказ. Повтори вспомогательный глагол из реплики собеседника: I went to Rome — Oh, did you? It was huge — Was it? I've quit — Have you? Интонация — восходящая, заинтересованная."
+      },
+      "cues": [
+        {
+          "en": "Your colleague says, “I went to a cooking class last weekend.” Show interest with a short question that keeps him talking.",
+          "ru": "Коллега говорит: «В выходные я ходил на кулинарный мастер-класс». Прояви интерес коротким вопросом, чтобы он продолжил.",
+          "answer": "Oh, did you? What did you cook?"
+        },
+        {
+          "en": "A friend says, “The concert was amazing.” Show interest with a short question.",
+          "ru": "Друг говорит: «Концерт был потрясающий». Прояви интерес коротким вопросом.",
+          "answer": "Was it? Who played?"
+        },
+        {
+          "en": "A teammate says, “I've finally fixed that flaky test.” React with a short, surprised question.",
+          "ru": "Коллега говорит: «Я наконец починил тот нестабильный тест». Отреагируй коротким удивлённым вопросом.",
+          "answer": "Have you? What was wrong with it?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I met your old boss at the conference. — Oh, ___ What's he doing now?",
+          "answer": "— I met your old boss at the conference. — Oh, did you? What's he doing now?",
+          "ru": "— Я встретил твоего бывшего начальника на конференции. — Да ну? И чем он сейчас занимается?"
+        },
+        {
+          "text": "— The hotel was right on the beach. — ___ it? That sounds perfect.",
+          "answer": "— The hotel was right on the beach. — Was it? That sounds perfect.",
+          "ru": "— Отель стоял прямо на пляже. — Правда? Звучит идеально."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer says, “I actually started as an Android developer too.” Show interest in a natural way and ask a question.",
+          "ru": "На собеседовании интервьюер говорит: «Я, кстати, тоже начинал как Android-разработчик». Прояви интерес естественно и задай вопрос.",
+          "model": "Oh, did you? What made you move into management?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Replace Really? with a short echo question.",
+            "ru": "Замени Really? коротким встречным вопросом."
+          },
+          "source": "— I went to the new museum yesterday. — Really?",
+          "model": "— I went to the new museum yesterday. — Oh, did you?"
+        }
+      ],
+      "own": {
+        "en": "Think of three things friends told you this week. React to each with a short echo question, as in a real conversation.",
+        "ru": "Вспомни три вещи, которые тебе на этой неделе рассказали друзья. Отреагируй на каждую коротким встречным вопросом, как в живом разговоре."
+      },
+      "examples": [
+        {
+          "en": "— I've started running. — Have you? How far do you go?",
+          "ru": "— Я начал бегать. — Да? И сколько пробегаешь?"
+        },
+        {
+          "en": "— The release went fine. — Did it? Great news.",
+          "ru": "— Релиз прошёл нормально. — Правда? Отличная новость."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.wait-so",
+      "kind": "formula",
+      "form": "Wait, so …?",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Use it to stop a story for a second and check a surprising detail: Wait, so you never got the money back? It shows you're really listening.",
+        "ru": "Так на секунду останавливают рассказ, чтобы уточнить удивительную деталь: Wait, so you never got the money back? Это показывает, что ты внимательно слушаешь."
+      },
+      "cues": [
+        {
+          "en": "Your friend is telling a long story and quickly mentions that the hotel gave her room to someone else. Stop her to check this detail.",
+          "ru": "Подруга рассказывает длинную историю и мимоходом упоминает, что отель отдал её номер кому-то другому. Останови её, чтобы уточнить эту деталь.",
+          "answer": "Wait, so they gave your room to someone else?"
+        },
+        {
+          "en": "A colleague is telling you about the release and mentions that nobody tested the final build. Stop him to check.",
+          "ru": "Коллега рассказывает о релизе и вскользь упоминает, что финальную сборку никто не тестировал. Останови его, чтобы уточнить.",
+          "answer": "Wait, so nobody tested the final build?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— And then he just drove away. — ___ he left you there?",
+          "answer": "— And then he just drove away. — Wait, so he left you there?",
+          "ru": "— И тут он просто уехал. — Подожди, то есть он тебя там бросил?"
+        },
+        {
+          "text": "— We shipped it without the backend. — Wait, ___ the button did nothing?",
+          "answer": "— We shipped it without the backend. — Wait, so the button did nothing?",
+          "ru": "— Мы выпустили это без бэкенда. — Стоп, то есть кнопка ничего не делала?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer says their mobile team is two people and they support five apps. Check that you heard it right, in a natural way.",
+          "ru": "На собеседовании интервьюер говорит, что их мобильная команда — два человека и они поддерживают пять приложений. Естественно переспроси, правильно ли ты понял.",
+          "model": "Wait, so two people support all five apps? That's impressive."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a story where one detail surprised you. Stop the storyteller and check that detail.",
+        "ru": "Вспомни историю, в которой тебя удивила одна деталь. Останови рассказчика и уточни её."
+      },
+      "examples": [
+        {
+          "en": "Wait, so you've never seen the ocean?",
+          "ru": "Стоп, то есть ты ни разу не видел океан?"
+        },
+        {
+          "en": "Wait, so the bug was there for two years?",
+          "ru": "Подожди, то есть этот баг жил два года?"
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.ive-been-there",
+      "kind": "formula",
+      "form": "I've been there",
+      "variants": ["I have been there", "Been there", "We've all been there"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Here I've been there means “I've had the same experience, I know how it feels”, not a place. It's a warm way to show support: — My first code review was a disaster. — Oh, I've been there.",
+        "ru": "Здесь I've been there значит «я через это проходил, знаю, каково это», а не про место. Тёплый способ поддержать: — My first code review was a disaster. — Oh, I've been there."
+      },
+      "cues": [
+        {
+          "en": "A friend tells you he forgot his lines during an important presentation. The same thing once happened to you. Show support.",
+          "ru": "Друг рассказывает, что забыл текст во время важной презентации. С тобой однажды было то же самое. Поддержи его.",
+          "answer": "Oh, I've been there. It's the worst feeling."
+        },
+        {
+          "en": "A junior colleague says he accidentally pushed to the main branch and broke the build. You did the same years ago. Make him feel better.",
+          "ru": "Джун говорит, что случайно запушил в основную ветку и сломал сборку. Ты когда-то сделал то же самое. Подбодри его.",
+          "answer": "Don't worry, I've been there. Let's fix it together."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I can't sleep before big interviews. — ___ Try going for a walk in the evening.",
+          "answer": "— I can't sleep before big interviews. — I've been there. Try going for a walk in the evening.",
+          "ru": "— Перед важными собеседованиями я не могу уснуть. — Знакомо. Попробуй вечером прогуляться."
+        },
+        {
+          "text": "— My first week as a team lead was chaos. — We've all ___ there.",
+          "answer": "— My first week as a team lead was chaos. — We've all been there.",
+          "ru": "— Моя первая неделя в роли тимлида была сплошным хаосом. — Все через это проходили."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend is upset because she failed her driving test for the second time. You failed it twice too. Show support and give her hope.",
+          "ru": "Подруга расстроена: она второй раз не сдала экзамен по вождению. Ты тоже сдал только с третьей попытки. Поддержи её и дай надежду.",
+          "model": "Oh, I've been there. I failed it twice too, and the third time was easy. You'll get it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a common bad experience — a missed flight, a lost phone or a failed exam. Support a friend who just went through it.",
+        "ru": "Вспомни распространённую неприятность — опоздание на рейс, потерянный телефон или проваленный экзамен. Поддержи друга, который только что через это прошёл."
+      },
+      "examples": [
+        {
+          "en": "— Moving with a baby is so hard. — I've been there.",
+          "ru": "— Переезжать с младенцем так тяжело. — Знаю, проходил."
+        },
+        {
+          "en": "Been there. Always check the time zone before you schedule a call.",
+          "ru": "Знакомо. Всегда проверяй часовой пояс, прежде чем назначать созвон."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.the-same-thing-happened-to-me",
+      "kind": "formula",
+      "form": "The same thing happened to me",
+      "variants": ["Same thing happened to me", "The same thing happened to us", "That happened to me too", "That's happened to me too"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend says her bank blocked her card while she was on vacation. You had exactly this problem last year. React.",
+          "ru": "Подруга говорит, что банк заблокировал её карту, пока она была в отпуске. У тебя в прошлом году была ровно такая же проблема. Отреагируй.",
+          "answer": "No way! The same thing happened to me last year in Spain."
+        },
+        {
+          "en": "A colleague says the emulator stopped starting after an update. Yours did that too yesterday. React.",
+          "ru": "Коллега говорит, что после обновления эмулятор перестал запускаться. Вчера у тебя было то же самое. Отреагируй.",
+          "answer": "The same thing happened to me yesterday. I had to wipe the data."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— My flight got canceled because of the snow. — ___ last winter!",
+          "answer": "— My flight got canceled because of the snow. — The same thing happened to me last winter!",
+          "ru": "— Мой рейс отменили из-за снегопада. — Со мной то же самое было прошлой зимой!"
+        },
+        {
+          "text": "— The store sent me the wrong size twice. — Same thing ___ to me with shoes.",
+          "answer": "— The store sent me the wrong size twice. — Same thing happened to me with shoes.",
+          "ru": "— Магазин дважды прислал мне не тот размер. — У меня так же было с обувью."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer says their app once lost user data during a database migration. Your team had a similar story. React and share it briefly.",
+          "ru": "На собеседовании интервьюер рассказывает, что однажды их приложение потеряло данные пользователей при миграции базы. У вашей команды была похожая история. Отреагируй и коротко поделись ею.",
+          "model": "Actually, the same thing happened to us a few years ago. Since then, I always test migrations on a copy of real data."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a friend's story that sounded just like something from your own life. React and share your version.",
+        "ru": "Вспомни рассказ друга, который был очень похож на случай из твоей жизни. Отреагируй и поделись своей версией."
+      },
+      "examples": [
+        {
+          "en": "That happened to me too! I waited two hours for nothing.",
+          "ru": "Со мной тоже такое было! Два часа прождал впустую."
+        },
+        {
+          "en": "The same thing happened to me with the old version of the SDK.",
+          "ru": "У меня было то же самое со старой версией SDK."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.thats-crazy",
+      "kind": "formula",
+      "form": "That's crazy!",
+      "variants": ["That's so crazy!", "That's insane!", "That's wild!"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In American speech, crazy, insane and wild often just mean “very surprising, hard to believe”, in a good or bad way: You ran 40 miles? That's crazy!",
+        "ru": "В американской речи crazy, insane и wild часто просто значат «невероятно, поразительно» — в хорошем или плохом смысле: You ran 40 miles? That's crazy!"
+      },
+      "cues": [
+        {
+          "en": "Your friend says he met his future wife on a plane because they both had the same seat number on their tickets. React with amazement.",
+          "ru": "Друг рассказывает, что познакомился с будущей женой в самолёте: у них в билетах оказался одинаковый номер места. Отреагируй с изумлением.",
+          "answer": "The same seat? That's crazy!"
+        },
+        {
+          "en": "A colleague says one post about your app brought fifty thousand new users in a day. React.",
+          "ru": "Коллега говорит, что один пост о вашем приложении принёс пятьдесят тысяч новых пользователей за день. Отреагируй.",
+          "answer": "Fifty thousand in one day? That's insane!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— She learned to code at sixty and now works at a startup. — ___ Good for her.",
+          "answer": "— She learned to code at sixty and now works at a startup. — That's crazy! Good for her.",
+          "ru": "— Она научилась программировать в шестьдесят и теперь работает в стартапе. — Обалдеть! Молодец."
+        },
+        {
+          "text": "— We found a bear next to our tent. — That's ___! Were you okay?",
+          "answer": "— We found a bear next to our tent. — That's wild! Were you okay?",
+          "ru": "— Мы обнаружили у своей палатки медведя. — С ума сойти! Вы целы?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your neighbor tells you she found a lost wallet, returned it, and the owner was her old school teacher. React.",
+          "ru": "Соседка рассказывает, что нашла потерянный кошелёк, вернула его, а владельцем оказался её бывший школьный учитель. Отреагируй.",
+          "model": "Your old teacher? That's crazy! What are the chances?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember the most unbelievable story you've heard from a friend. React to it now.",
+        "ru": "Вспомни самую невероятную историю, которую ты слышал от друга. Отреагируй на неё."
+      },
+      "examples": [
+        {
+          "en": "That's crazy! I was there the same day.",
+          "ru": "С ума сойти! Я был там в тот же день."
+        },
+        {
+          "en": "You built it in one weekend? That's wild.",
+          "ru": "Ты сделал это за одни выходные? Обалдеть."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.i-had-no-idea",
+      "kind": "formula",
+      "form": "I had no idea",
+      "variants": ["I didn't know that"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker you've known for three years mentions that she used to be a professional dancer. You're surprised. React.",
+          "ru": "Коллега, которую ты знаешь три года, упоминает, что раньше была профессиональной танцовщицей. Ты удивлён. Отреагируй.",
+          "answer": "Really? I had no idea! For how long?"
+        },
+        {
+          "en": "Your lead says thirty percent of users still use the old login screen. You thought nobody used it. React.",
+          "ru": "Лид говорит, что старым экраном входа всё ещё пользуются тридцать процентов пользователей. Ты думал, что им никто не пользуется. Отреагируй.",
+          "answer": "Thirty percent? I had no idea it was that many."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Tom grew up in Alaska. — ___ He never talks about it.",
+          "answer": "— Tom grew up in Alaska. — I had no idea. He never talks about it.",
+          "ru": "— Том вырос на Аляске. — Не знал. Он никогда об этом не рассказывает."
+        },
+        {
+          "text": "— That café closed last month. — Oh, I had no ___. We used to go there every Friday.",
+          "answer": "— That café closed last month. — Oh, I had no idea. We used to go there every Friday.",
+          "ru": "— То кафе закрылось в прошлом месяце. — Ой, а я и не знал. Мы ходили туда каждую пятницу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you learn that hospitals use the company's app, not just regular people. React naturally and ask a question.",
+          "ru": "На собеседовании ты узнаёшь, что приложением компании пользуются больницы, а не только обычные люди. Отреагируй естественно и задай вопрос.",
+          "model": "I had no idea hospitals used it. Does that mean you have stricter rules for releases?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a surprising fact you recently learned about a friend or a colleague. React to it.",
+        "ru": "Вспомни удивительный факт, который ты недавно узнал о друге или коллеге. Отреагируй на него."
+      },
+      "examples": [
+        {
+          "en": "I had no idea you could cook like that!",
+          "ru": "Я и не знал, что ты так готовишь!"
+        },
+        {
+          "en": "I had no idea the API had a limit.",
+          "ru": "Я понятия не имел, что у API есть лимит."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.what-a-relief",
+      "kind": "formula",
+      "form": "What a relief!",
+      "variants": ["That's a relief", "That's such a relief"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend tells you the doctor said her test results are fine. React.",
+          "ru": "Подруга говорит, что врач сказал: с её анализами всё в порядке. Отреагируй.",
+          "answer": "Oh, what a relief! I was so worried."
+        },
+        {
+          "en": "A colleague says the crash only affected the test version, not real users. React.",
+          "ru": "Коллега говорит, что краш затронул только тестовую версию, а не реальных пользователей. Отреагируй.",
+          "answer": "Only the test version? That's a relief."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— They found your bag. It'll be here tomorrow. — ___",
+          "answer": "— They found your bag. It'll be here tomorrow. — What a relief!",
+          "ru": "— Твою сумку нашли, завтра её привезут. — Слава богу!"
+        },
+        {
+          "text": "— The client agreed to move the deadline. — Oh, that's such a ___.",
+          "answer": "— The client agreed to move the deadline. — Oh, that's such a relief.",
+          "ru": "— Клиент согласился перенести срок. — Ох, прямо гора с плеч."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your neighbor tells you her missing dog came home on his own after two days. React.",
+          "ru": "Соседка рассказывает, что её пропавший пёс сам вернулся домой через два дня. Отреагируй.",
+          "model": "He came back on his own? What a relief! You must have been so worried."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when you were worried and then heard good news. Tell the story and show your reaction.",
+        "ru": "Вспомни, как ты волновался, а потом услышал хорошую новость. Расскажи и покажи свою реакцию."
+      },
+      "examples": [
+        {
+          "en": "What a relief! I thought I'd lost all my photos.",
+          "ru": "Фух, слава богу! Я думал, что потерял все фотографии."
+        },
+        {
+          "en": "That's a relief. We can release on time.",
+          "ru": "Ну и хорошо. Значит, выпускаемся вовремя."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.good-thing-you",
+      "kind": "pattern",
+      "form": "Good thing you …",
+      "variants": ["Good thing we …", "Good thing it …", "Good thing he …", "Good thing she …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Good thing (that)… = “it's lucky that…”. React with it when one smart move or lucky detail saved the day: Good thing you had a backup! It's very common in American speech.",
+        "ru": "Good thing (that)… = «хорошо, что…, повезло, что…». Так реагируют, когда одно правильное действие или удачная деталь спасли положение: Good thing you had a backup! Очень частое в американской речи."
+      },
+      "cues": [
+        {
+          "en": "Your friend says she checked her passport a week before the trip and saw it had expired. She renewed it just in time. React.",
+          "ru": "Подруга говорит, что за неделю до поездки проверила паспорт и увидела, что он просрочен. Она успела его продлить. Отреагируй.",
+          "answer": "Wow, good thing you checked it!"
+        },
+        {
+          "en": "A teammate says the bad release was stopped early because he rolled it out to only five percent of users. React.",
+          "ru": "Коллега говорит, что неудачный релиз удалось вовремя остановить, потому что он выкатил его только на пять процентов пользователей. Отреагируй.",
+          "answer": "Good thing you started with five percent!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— The restaurant was full, but we had a reservation. — ___ booked ahead!",
+          "answer": "— The restaurant was full, but we had a reservation. — Good thing you booked ahead!",
+          "ru": "— Ресторан был битком, но у нас была бронь. — Хорошо, что вы заранее забронировали!"
+        },
+        {
+          "text": "— The power went out, but my laptop was charged. — Good thing ___ charged it last night.",
+          "answer": "— The power went out, but my laptop was charged. — Good thing you charged it last night.",
+          "ru": "— Свет отключили, но ноутбук был заряжен. — Хорошо, что ты зарядил его вечером."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague tells you he accidentally deleted his project folder, but he had pushed everything to the server an hour earlier. React.",
+          "ru": "Коллега рассказывает, что случайно удалил папку с проектом, но за час до этого запушил всё на сервер. Отреагируй.",
+          "model": "Good thing you pushed everything first! That could have been a really bad day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when one small action saved you from a big problem. Say how a friend might react.",
+        "ru": "Вспомни, как одно маленькое действие спасло тебя от большой проблемы. Скажи, как мог бы отреагировать друг."
+      },
+      "examples": [
+        {
+          "en": "Good thing we left early. The traffic was terrible.",
+          "ru": "Хорошо, что мы выехали пораньше: пробки были жуткие."
+        },
+        {
+          "en": "Good thing you wrote tests for that part.",
+          "ru": "Хорошо, что ты написал тесты для этой части."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.thats-rough",
+      "kind": "formula",
+      "form": "That's rough",
+      "variants": ["That sounds rough", "That's tough", "That sounds tough"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "That's rough or That's tough is a short, informal way to show sympathy for a hard situation — more casual than I'm sorry to hear that: — I got laid off yesterday. — Oh man, that's rough.",
+        "ru": "That's rough или That's tough — короткий неформальный способ посочувствовать в трудной ситуации, проще, чем I'm sorry to hear that: — I got laid off yesterday. — Oh man, that's rough."
+      },
+      "cues": [
+        {
+          "en": "Your friend says his landlord gave him two weeks to move out. Show sympathy in a casual way.",
+          "ru": "Друг говорит, что арендодатель дал ему две недели на переезд. Посочувствуй по-простому.",
+          "answer": "Two weeks? That's rough, man. Do you need help?"
+        },
+        {
+          "en": "A colleague says she's been on call three weekends in a row. Show sympathy.",
+          "ru": "Коллега говорит, что дежурит уже третьи выходные подряд. Посочувствуй.",
+          "answer": "Three weekends in a row? That sounds rough."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— My car broke down on the way to my exam. — Oh no, ___.",
+          "answer": "— My car broke down on the way to my exam. — Oh no, that's rough.",
+          "ru": "— У меня по дороге на экзамен сломалась машина. — Ох, вот засада."
+        },
+        {
+          "text": "— The client wants everything redone by Monday. — That sounds ___.",
+          "answer": "— The client wants everything redone by Monday. — That sounds tough.",
+          "ru": "— Клиент хочет, чтобы к понедельнику всё переделали. — Тяжко."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend tells you he hurt his knee two days before a ski trip he'd planned all year. Show sympathy and say something kind.",
+          "ru": "Друг рассказывает, что повредил колено за два дня до лыжной поездки, которую планировал целый год. Посочувствуй и скажи что-нибудь доброе.",
+          "model": "Oh no, two days before? That's rough. At least the mountains will still be there next year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a hard week a friend had recently. Show casual sympathy and offer something helpful.",
+        "ru": "Вспомни, какая трудная неделя недавно была у друга. Посочувствуй по-простому и предложи помощь."
+      },
+      "examples": [
+        {
+          "en": "That's rough. I hope it gets better soon.",
+          "ru": "Да, тяжело. Надеюсь, скоро станет легче."
+        },
+        {
+          "en": "Rewriting the whole module? That sounds tough.",
+          "ru": "Переписывать весь модуль? Звучит тяжко."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.how-embarrassing",
+      "kind": "pattern",
+      "form": "How embarrassing!",
+      "variants": ["How awful!", "How annoying!", "How funny!", "How cool!", "How exciting!"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "How + adjective! is a quick reaction to a story: How embarrassing! How annoying! How cool! With a noun, use What a…: What a mess!",
+        "ru": "How + прилагательное! — короткая реакция на рассказ: How embarrassing! How annoying! How cool! С существительным — What a…: What a mess!"
+      },
+      "cues": [
+        {
+          "en": "Your friend tells you he waved at a stranger, thinking it was his boss. React.",
+          "ru": "Друг рассказывает, что помахал незнакомцу, приняв его за своего начальника. Отреагируй.",
+          "answer": "Oh no, how embarrassing!"
+        },
+        {
+          "en": "A colleague says she shared her screen and everyone saw her private messages. React.",
+          "ru": "Коллега говорит, что включила демонстрацию экрана, и все увидели её личные сообщения. Отреагируй.",
+          "answer": "Oh no! How embarrassing! Did anyone say anything?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I called my teacher “Mom” in front of the whole class. — ___",
+          "answer": "— I called my teacher “Mom” in front of the whole class. — How embarrassing!",
+          "ru": "— Я назвал учительницу «мамой» при всём классе. — Какой конфуз!"
+        },
+        {
+          "text": "— The train stopped for an hour, and there was no Wi-Fi. — How ___!",
+          "answer": "— The train stopped for an hour, and there was no Wi-Fi. — How annoying!",
+          "ru": "— Поезд стоял час, а вайфая не было. — Как бесит!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend tells you that at a wedding he gave a speech and called the bride by the wrong name. React, then ask how the guests responded.",
+          "ru": "Друг рассказывает, что на свадьбе произносил тост и назвал невесту чужим именем. Отреагируй и спроси, как отнеслись гости.",
+          "model": "How embarrassing! How did the guests react?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember an embarrassing or annoying moment a friend told you about. React with a short exclamation.",
+        "ru": "Вспомни неловкий или досадный случай, о котором тебе рассказал друг. Отреагируй коротким восклицанием."
+      },
+      "examples": [
+        {
+          "en": "— I got the dates mixed up and came a day early. — How embarrassing!",
+          "ru": "— Я перепутал даты и пришёл на день раньше. — Вот неловко!"
+        },
+        {
+          "en": "— Our app was featured on the main page of the store. — How cool!",
+          "ru": "— Наше приложение попало на главную страницу магазина. — Как круто!"
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.how-did-you-handle-it",
+      "kind": "formula",
+      "form": "How did you handle it?",
+      "variants": ["How did you handle that?", "How did you deal with it?", "How did you deal with that?", "How did the team handle it?"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend says a customer shouted at her at work in front of everyone. Ask how she responded.",
+          "ru": "Подруга рассказывает, что на работе клиент накричал на неё при всех. Спроси, как она отреагировала.",
+          "answer": "That's awful. How did you handle it?"
+        },
+        {
+          "en": "At an interview, the interviewer says their team once had two big releases on the same day. Ask how they managed.",
+          "ru": "На собеседовании интервьюер говорит, что однажды у их команды было два крупных релиза в один день. Спроси, как они справились.",
+          "answer": "Two on the same day? How did you handle that?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Both my kids got sick the week of my exam. — Oh no. ___",
+          "answer": "— Both my kids got sick the week of my exam. — Oh no. How did you handle it?",
+          "ru": "— На неделе экзамена у меня заболели оба ребёнка. — Ох. И как ты справился?"
+        },
+        {
+          "text": "— Our lead quit in the middle of the project. — Wow. How did the team ___ it?",
+          "answer": "— Our lead quit in the middle of the project. — Wow. How did the team handle it?",
+          "ru": "— Наш лид уволился посреди проекта. — Ничего себе. И как команда справилась?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Near the end of an interview, the interviewer mentions that the company lost half its users after a bad redesign last year. Show interest and ask about it.",
+          "ru": "Ближе к концу собеседования интервьюер упоминает, что в прошлом году после неудачного редизайна компания потеряла половину пользователей. Прояви интерес и расспроси об этом.",
+          "model": "That must have been hard. How did you handle it? Did you roll the redesign back?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a tough situation a friend or a colleague went through. Ask how they got through it.",
+        "ru": "Вспомни трудную ситуацию, через которую прошёл друг или коллега. Спроси, как он с ней справился."
+      },
+      "examples": [
+        {
+          "en": "How did you handle it when the client said no?",
+          "ru": "Как ты поступил, когда клиент отказал?"
+        },
+        {
+          "en": "How did you deal with the jet lag?",
+          "ru": "Как ты справлялся с джетлагом?"
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.you-did-the-right-thing",
+      "kind": "formula",
+      "form": "You did the right thing",
+      "variants": ["You made the right call"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend says she returned extra money that a shop gave her by mistake, even though nobody would know. Support her choice.",
+          "ru": "Подруга рассказывает, что вернула лишние деньги, которые ей по ошибке дали в магазине, хотя никто бы не узнал. Поддержи её решение.",
+          "answer": "You did the right thing. I'd do the same."
+        },
+        {
+          "en": "A junior colleague says he stopped the release because he saw a strange error, and now he's afraid he overreacted. Support him.",
+          "ru": "Джун рассказывает, что остановил релиз, увидев странную ошибку, и теперь боится, что перестраховался. Поддержи его.",
+          "answer": "No, you did the right thing. A delay is better than a broken app."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I told my boss about the mistake right away. — ___ Hiding it would be worse.",
+          "answer": "— I told my boss about the mistake right away. — You did the right thing. Hiding it would be worse.",
+          "ru": "— Я сразу рассказал начальнику об ошибке. — Ты правильно сделал. Скрывать было бы хуже."
+        },
+        {
+          "text": "— We canceled the trip because of the storm. — You made the right ___.",
+          "answer": "— We canceled the trip because of the storm. — You made the right call.",
+          "ru": "— Мы отменили поездку из-за шторма. — Правильное решение."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend tells you he turned down a job with a higher salary because the team seemed toxic. Now he's not sure. Support his decision and give a reason.",
+          "ru": "Друг рассказывает, что отказался от работы с более высокой зарплатой, потому что команда показалась ему токсичной. Теперь он сомневается. Поддержи его решение и приведи довод.",
+          "model": "I think you did the right thing. Money doesn't help much if you hate going to work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a hard decision a friend made. Tell them they chose well and explain why.",
+        "ru": "Вспомни трудное решение, которое принял друг. Скажи ему, что он выбрал правильно, и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "You did the right thing by calling the doctor.",
+          "ru": "Ты правильно сделал, что позвонил врачу."
+        },
+        {
+          "en": "Rolling back was the safe choice. You made the right call.",
+          "ru": "Откатиться было безопаснее всего. Ты принял верное решение."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.how-did-you-pull-that-off",
+      "kind": "idiom",
+      "form": "How did you pull that off?",
+      "variants": ["How did you pull it off?", "How did you manage that?", "How did you manage it?"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Pull something off = manage to do something difficult or surprising. The question sounds admiring: You got tickets to the final? How did you pull that off?",
+        "ru": "Pull something off = суметь сделать что-то трудное или неожиданное. Вопрос звучит с восхищением: You got tickets to the final? How did you pull that off?"
+      },
+      "cues": [
+        {
+          "en": "Your friend says he organized a wedding for 150 people in just one month. Ask with admiration how he did it.",
+          "ru": "Друг рассказывает, что организовал свадьбу на 150 человек всего за месяц. С восхищением спроси, как ему это удалось.",
+          "answer": "One month? How did you pull that off?"
+        },
+        {
+          "en": "A colleague says she cut the app's start time from four seconds to one. Ask with admiration.",
+          "ru": "Коллега рассказывает, что сократила время запуска приложения с четырёх секунд до одной. Спроси с восхищением.",
+          "answer": "From four seconds to one? How did you pull that off?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— We got a table at that restaurant on a Saturday night. — ___",
+          "answer": "— We got a table at that restaurant on a Saturday night. — How did you pull that off?",
+          "ru": "— Мы попали в тот ресторан в субботу вечером. — Как вам это удалось?"
+        },
+        {
+          "text": "— We shipped the whole redesign in two sprints. — Wow. How did you pull it ___?",
+          "answer": "— We shipped the whole redesign in two sprints. — Wow. How did you pull it off?",
+          "ru": "— Мы выпустили весь редизайн за два спринта. — Ого. Как вы умудрились?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer mentions that last year their team of three launched the app in six countries. Show admiration and ask how.",
+          "ru": "На собеседовании интервьюер упоминает, что в прошлом году их команда из трёх человек запустила приложение в шести странах. Вырази восхищение и спроси, как им это удалось.",
+          "model": "Six countries with three people? How did you pull that off?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something impressive a friend or a colleague did. Ask them how they managed it.",
+        "ru": "Вспомни что-то впечатляющее, что сделал друг или коллега. Спроси, как ему это удалось."
+      },
+      "examples": [
+        {
+          "en": "You fixed it before the demo? How did you pull that off?",
+          "ru": "Ты успел починить до демо? Как тебе это удалось?"
+        },
+        {
+          "en": "I still don't know how we pulled it off.",
+          "ru": "До сих пор не понимаю, как мы это провернули."
+        }
+      ]
+    },
+    {
+      "id": "reacting-to-stories.im-all-ears",
+      "kind": "idiom",
+      "form": "I'm all ears",
+      "variants": ["I am all ears"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "I'm all ears = “I'm listening carefully, go ahead”. It's friendly and a little playful: — Can I tell you what happened? — Sure, I'm all ears.",
+        "ru": "I'm all ears = «я весь внимание, рассказывай». Звучит дружелюбно и немного шутливо: — Can I tell you what happened? — Sure, I'm all ears."
+      },
+      "cues": [
+        {
+          "en": "Your friend says, “You won't believe what happened on my date last night.” Show you're ready to listen.",
+          "ru": "Подруга говорит: «Ты не поверишь, что было вчера на свидании». Покажи, что готов слушать.",
+          "answer": "Okay, I'm all ears. Tell me everything."
+        },
+        {
+          "en": "A colleague says he has an idea to make the build twice as fast. Show you're ready to listen.",
+          "ru": "Коллега говорит, что у него есть идея, как ускорить сборку вдвое. Покажи, что готов выслушать.",
+          "answer": "Twice as fast? I'm all ears."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Want to hear how I lost my shoe at the zoo? — ___",
+          "answer": "— Want to hear how I lost my shoe at the zoo? — I'm all ears.",
+          "ru": "— Хочешь, расскажу, как я потерял ботинок в зоопарке? — Я весь внимание."
+        },
+        {
+          "text": "— I have a few thoughts about the new design. — Go ahead, I'm all ___.",
+          "answer": "— I have a few thoughts about the new design. — Go ahead, I'm all ears.",
+          "ru": "— У меня есть пара мыслей по новому дизайну. — Давай, я весь внимание."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your teenage nephew says he has a “great business plan” and wants your opinion. With a smile, show you're ready to listen.",
+          "ru": "Племянник-подросток говорит, что у него «гениальный бизнес-план», и хочет узнать твоё мнение. С улыбкой покажи, что готов слушать.",
+          "model": "A business plan? Okay, I'm all ears."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a friend wants to tell you a long story about their trip. Invite them to start.",
+        "ru": "Представь, что друг хочет рассказать тебе длинную историю о поездке. Предложи ему начать."
+      },
+      "examples": [
+        {
+          "en": "If you have a better idea, I'm all ears.",
+          "ru": "Если есть идея получше — я весь внимание."
+        },
+        {
+          "en": "— Guess who I saw today. — I'm all ears.",
+          "ru": "— Угадай, кого я сегодня видел. — Ну-ка, рассказывай."
+        }
+      ]
+    }
+  ]
+}

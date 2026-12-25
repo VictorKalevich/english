@@ -1,0 +1,1043 @@
+{
+  "id": "questions-word-order",
+  "stage": 1,
+  "order": 110,
+  "title": {
+    "en": "Asking questions naturally",
+    "ru": "Вопросы: живой порядок слов"
+  },
+  "benefit": {
+    "en": "Ask people about their work and life, and ask polite indirect questions at an interview with the right word order.",
+    "ru": "Расспрашивать о работе и жизни и задавать на собеседовании вежливые косвенные вопросы с правильным порядком слов."
+  },
+  "items": [
+    {
+      "id": "questions-word-order.what-do-you-do",
+      "kind": "formula",
+      "form": "What do you do?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "What do you do? asks about someone's job. Answer with your job, not with what you're doing now: I'm a developer, or I work in IT. To ask about this moment, say What are you doing?",
+        "ru": "What do you do? — вопрос о профессии. Отвечают про работу, а не про текущее занятие: I'm a developer или I work in IT. Чтобы спросить, что человек делает сейчас, — What are you doing?"
+      },
+      "cues": [
+        {
+          "en": "At a party, you meet someone new. After you say your names, ask about their job.",
+          "ru": "На вечеринке ты знакомишься с новым человеком. Когда вы назвали имена, спроси о его работе.",
+          "answer": "So, what do you do?"
+        },
+        {
+          "en": "On a plane, you're chatting with your neighbor. Ask about their profession in a natural way.",
+          "ru": "В самолёте ты болтаешь с соседом. Естественно спроси о его профессии.",
+          "answer": "What do you do, if you don't mind me asking?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— ___ — I'm a nurse. And you?",
+          "answer": "— What do you do? — I'm a nurse. And you?",
+          "ru": "— Кем работаешь? — Медсестрой. А ты?"
+        },
+        {
+          "text": "So what do you do ___ a living?",
+          "answer": "So what do you do for a living?",
+          "ru": "А ты чем зарабатываешь на жизнь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a tech meetup, you start chatting with someone at the coffee table. Introduce yourself and ask about their work.",
+          "ru": "На митапе ты разговорился с кем-то у стола с кофе. Представься и спроси о его работе.",
+          "model": "Hi, I'm Alex, I'm an Android developer. What do you do?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask about their job, not about this moment.",
+            "ru": "Спроси о профессии, а не о том, что человек делает сейчас."
+          },
+          "source": "What are you doing?",
+          "model": "What do you do?"
+        }
+      ],
+      "own": {
+        "en": "Answer this question about yourself in two sentences, as if you were at a party, and then ask it back.",
+        "ru": "Ответь на этот вопрос о себе в двух предложениях, как будто ты на вечеринке, а потом задай его в ответ."
+      },
+      "examples": [
+        {
+          "en": "— What do you do? — I'm a mobile developer. I build apps for banks.",
+          "ru": "— Чем занимаешься? — Я мобильный разработчик, делаю приложения для банков."
+        },
+        {
+          "en": "And what does your brother do?",
+          "ru": "А чем занимается твой брат?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.what-are-you-working-on",
+      "kind": "formula",
+      "form": "What are you working on?",
+      "variants": ["What's … working on?", "What is … working on?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You meet a developer friend for coffee. Ask about their current project.",
+          "ru": "Ты встретился за кофе с другом-разработчиком. Спроси о его текущем проекте.",
+          "answer": "So what are you working on these days?"
+        },
+        {
+          "en": "At the end of an interview, ask what the team is busy with now.",
+          "ru": "В конце собеседования спроси, чем сейчас занята команда.",
+          "answer": "What's the team working on right now?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hey, ___ Need any help?",
+          "answer": "Hey, what are you working on? Need any help?",
+          "ru": "Привет, над чем работаешь? Помочь?"
+        },
+        {
+          "text": "What are you working ___ this sprint?",
+          "answer": "What are you working on this sprint?",
+          "ru": "Что у тебя в этом спринте?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new teammate joined last week. At lunch, show interest in their tasks.",
+          "ru": "Новый коллега пришёл на прошлой неделе. За обедом прояви интерес к его задачам.",
+          "model": "So how's your first week going? What are you working on?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a colleague or friend this question, then answer it yourself in two sentences.",
+        "ru": "Задай этот вопрос коллеге или другу, а потом сам ответь на него в двух предложениях."
+      },
+      "examples": [
+        {
+          "en": "— What are you working on? — Just a small fix in the settings.",
+          "ru": "— Над чем работаешь? — Да так, мелкая правка в настройках."
+        },
+        {
+          "en": "What's your team working on next quarter?",
+          "ru": "Чем ваша команда будет заниматься в следующем квартале?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.how-long-have-you-been",
+      "kind": "pattern",
+      "form": "How long have you been …?",
+      "variants": ["How long have you …?", "How long has … been …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "To ask about something that started in the past and is still going on, use the present perfect: How long have you been here? Not How long are you here? — that's a word-for-word translation.",
+        "ru": "Чтобы спросить о том, что началось в прошлом и длится до сих пор, нужен Present Perfect: How long have you been here? Не How long are you here? — это калька с русского."
+      },
+      "cues": [
+        {
+          "en": "A new colleague says she lives in your city. Ask how many years she's been there.",
+          "ru": "Новая коллега говорит, что живёт в твоём городе. Спроси, сколько лет она уже здесь.",
+          "answer": "Oh, nice! How long have you been here?"
+        },
+        {
+          "en": "At an interview, you want to know how many years the interviewer has worked at the company.",
+          "ru": "На собеседовании ты хочешь узнать, сколько лет интервьюер уже работает в компании.",
+          "answer": "How long have you been with the company?"
+        },
+        {
+          "en": "Your friend is learning to play the guitar. Ask how long that's been going on.",
+          "ru": "Друг учится играть на гитаре. Спроси, сколько он уже занимается.",
+          "answer": "How long have you been playing?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ working as a developer?",
+          "answer": "How long have you been working as a developer?",
+          "ru": "Сколько вы уже работаете разработчиком?"
+        },
+        {
+          "text": "How long have you ___ learning English?",
+          "answer": "How long have you been learning English?",
+          "ru": "Сколько ты уже учишь английский?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your teammate looks exhausted. They've been debugging something since the morning. Ask about it with sympathy.",
+          "ru": "Коллега выглядит вымотанным: он с утра что-то отлаживает. Спроси об этом с сочувствием.",
+          "model": "You look tired. How long have you been fighting this bug?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "How long are you living here?",
+          "model": "How long have you been living here?"
+        }
+      ],
+      "own": {
+        "en": "Ask someone how long they've been doing their job or hobby, then answer the same question about yourself.",
+        "ru": "Спроси кого-нибудь, сколько он уже занимается своей работой или хобби, а потом ответь на этот вопрос о себе."
+      },
+      "examples": [
+        {
+          "en": "— How long have you been in Android? — About six years.",
+          "ru": "— Сколько ты уже в Android-разработке? — Около шести лет."
+        },
+        {
+          "en": "How long has the app been on Google Play?",
+          "ru": "Сколько приложение уже в Google Play?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.what-kind-of",
+      "kind": "pattern",
+      "form": "What kind of …?",
+      "variants": ["What sort of …?", "What type of …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter calls about a job. Ask about the type of projects you'd work on.",
+          "ru": "Рекрутер звонит насчёт вакансии. Спроси, с какими проектами придётся работать.",
+          "answer": "What kind of projects would I work on?"
+        },
+        {
+          "en": "A new friend says she loves music. Ask about her taste.",
+          "ru": "Новая знакомая говорит, что обожает музыку. Спроси о её вкусах.",
+          "answer": "Oh, cool. What kind of music do you like?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ food do you like? Let's pick a place.",
+          "answer": "What kind of food do you like? Let's pick a place.",
+          "ru": "Какую кухню ты любишь? Давай выберем место."
+        },
+        {
+          "text": "What kind ___ tests do you write — unit or UI?",
+          "answer": "What kind of tests do you write — unit or UI?",
+          "ru": "Какие тесты вы пишете — юнит или UI?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you want to understand what problems the team solves. Ask about their usual tasks.",
+          "ru": "На собеседовании ты хочешь понять, какие задачи решает команда. Спроси о типичных задачах.",
+          "model": "What kind of tasks does the team usually work on?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask someone what kind of books, movies or trips they like, then share your own taste.",
+        "ru": "Спроси кого-нибудь, какие книги, фильмы или поездки ему нравятся, а потом расскажи о своих вкусах."
+      },
+      "examples": [
+        {
+          "en": "What kind of phone do you have? Android or iPhone?",
+          "ru": "Какой у тебя телефон? Android или iPhone?"
+        },
+        {
+          "en": "What sort of company is it? A startup?",
+          "ru": "А что это за компания? Стартап?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.whats-like",
+      "kind": "pattern",
+      "form": "What's … like?",
+      "variants": ["What is … like?", "What was … like?", "What are … like?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "What's it like? asks for a description: What's your new team like? — It's great, everyone's friendly. Not How is your new team like? With like, always use what.",
+        "ru": "What's it like? просит что-то описать: What's your new team like? — It's great, everyone's friendly. Не How is your new team like? С like — всегда what."
+      },
+      "cues": [
+        {
+          "en": "A friend just moved to a new apartment. Ask them to describe it.",
+          "ru": "Друг только что переехал в новую квартиру. Попроси его описать её.",
+          "answer": "So what's the new place like?"
+        },
+        {
+          "en": "Your colleague came back from a trip to Iceland. Ask about it.",
+          "ru": "Коллега вернулся из поездки в Исландию. Расспроси его.",
+          "answer": "What was Iceland like? I've always wanted to go."
+        },
+        {
+          "en": "At an interview, ask the interviewer to describe the culture in the team.",
+          "ru": "На собеседовании попроси интервьюера описать культуру в команде.",
+          "answer": "What's the team culture like?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ your new boss like?",
+          "answer": "What's your new boss like?",
+          "ru": "Ну и какой у тебя новый начальник?"
+        },
+        {
+          "text": "What was the weather ___ in Rome?",
+          "answer": "What was the weather like in Rome?",
+          "ru": "Какая погода была в Риме?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend had a first day at a big tech company. Ask about the people.",
+          "ru": "У друга был первый день в большой IT-компании. Расспроси про людей.",
+          "model": "How was your first day? What are the people like?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "How is your new job like?",
+          "model": "What's your new job like?"
+        }
+      ],
+      "own": {
+        "en": "Ask a friend to describe a place, a person or a job, and then answer the same question yourself.",
+        "ru": "Попроси друга описать место, человека или работу, а потом сам ответь на такой же вопрос."
+      },
+      "examples": [
+        {
+          "en": "— What's the new office like? — Big, bright and really noisy.",
+          "ru": "— Ну как новый офис? — Большой, светлый и очень шумный."
+        },
+        {
+          "en": "What's it like working with Compose every day?",
+          "ru": "Каково это — каждый день работать с Compose?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.what-happened",
+      "kind": "formula",
+      "form": "What happened?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "When who or what is the subject, don't use do or did: What happened? Who called? Who wrote this code? — not What did happen? or Who did write this?",
+        "ru": "Если who или what — подлежащее, do и did не нужны: What happened? Who called? Who wrote this code? — а не What did happen? или Who did write this?"
+      },
+      "cues": [
+        {
+          "en": "Your friend shows up with his arm in a cast. Ask.",
+          "ru": "Друг приходит с рукой в гипсе. Спроси.",
+          "answer": "Oh no! What happened?"
+        },
+        {
+          "en": "The app was fine yesterday, and now it crashes on start. Ask your teammate.",
+          "ru": "Вчера приложение работало, а сейчас падает при запуске. Спроси коллегу.",
+          "answer": "What happened to the app? It crashes on start."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ You look upset.",
+          "answer": "What happened? You look upset.",
+          "ru": "Что случилось? Ты выглядишь расстроенным."
+        },
+        {
+          "text": "What ___ to your old laptop?",
+          "answer": "What happened to your old laptop?",
+          "ru": "Что случилось с твоим старым ноутбуком?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, you want the team to talk about last week's failed release. Start the discussion.",
+          "ru": "На ретро ты хочешь обсудить с командой неудачный релиз на прошлой неделе. Начни обсуждение.",
+          "model": "Let's talk about the release. What happened, and what can we do differently?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "What did happen with the server?",
+          "model": "What happened with the server?"
+        }
+      ],
+      "own": {
+        "en": "Ask a friend about something surprising in their life, starting with this question.",
+        "ru": "Спроси друга о чём-то неожиданном в его жизни, начав с этого вопроса."
+      },
+      "examples": [
+        {
+          "en": "— What happened? — Nothing, I just dropped my phone.",
+          "ru": "— Что случилось? — Ничего, просто уронил телефон."
+        },
+        {
+          "en": "Who wrote this function? It's really clean.",
+          "ru": "Кто написал эту функцию? Очень аккуратно."
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.do-you-have",
+      "kind": "pattern",
+      "form": "Do you have …?",
+      "variants": ["Does … have …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In American English, ask Do you have …?: Do you have a minute? Have you a minute? sounds old-fashioned, and Have you got …? is more British.",
+        "ru": "В американском английском спрашивают Do you have …?: Do you have a minute? Have you a minute? звучит старомодно, а Have you got …? — скорее британский вариант."
+      },
+      "cues": [
+        {
+          "en": "You need five minutes with your team lead. Ask if he's free now.",
+          "ru": "Тебе нужно пять минут поговорить с тимлидом. Спроси, свободен ли он сейчас.",
+          "answer": "Do you have a minute? I have a quick question."
+        },
+        {
+          "en": "Your phone is almost dead. Ask a colleague for a charger.",
+          "ru": "У тебя почти сел телефон. Попроси у коллеги зарядку.",
+          "answer": "Do you have a USB-C charger?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ any questions for us?",
+          "answer": "Do you have any questions for us?",
+          "ru": "У вас есть к нам вопросы?"
+        },
+        {
+          "text": "Does the app ___ a dark mode?",
+          "answer": "Does the app have a dark mode?",
+          "ru": "В приложении есть тёмная тема?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you want to know if the team has a budget for conferences and courses.",
+          "ru": "На собеседовании ты хочешь узнать, есть ли у команды бюджет на конференции и курсы.",
+          "model": "Do you have a budget for conferences or online courses?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it the American way.",
+            "ru": "Скажи по-американски."
+          },
+          "source": "Have you got a pen?",
+          "model": "Do you have a pen?"
+        }
+      ],
+      "own": {
+        "en": "Ask a colleague or friend for two things you need today.",
+        "ru": "Попроси у коллеги или друга две вещи, которые тебе сегодня нужны."
+      },
+      "examples": [
+        {
+          "en": "Do you have time for a quick call today?",
+          "ru": "Есть время на короткий созвон сегодня?"
+        },
+        {
+          "en": "— Do you have kids? — Yes, two boys.",
+          "ru": "— У вас есть дети? — Да, два сына."
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.why-did-you-decide-to",
+      "kind": "pattern",
+      "form": "Why did you decide to …?",
+      "variants": ["What made you decide to …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend just quit a well-paid job to travel. Ask about the reason.",
+          "ru": "Друг бросил хорошо оплачиваемую работу, чтобы путешествовать. Спроси о причине.",
+          "answer": "Wow. Why did you decide to quit?"
+        },
+        {
+          "en": "You're interviewing a candidate who moved from backend to Android. Ask about the switch.",
+          "ru": "Ты собеседуешь кандидата, который перешёл с бэкенда на Android. Спроси об этом переходе.",
+          "answer": "Why did you decide to move to Android?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ learn Kotlin and not Swift?",
+          "answer": "Why did you decide to learn Kotlin and not Swift?",
+          "ru": "Почему ты решил учить Kotlin, а не Swift?"
+        },
+        {
+          "text": "Why did you ___ to leave your last company?",
+          "answer": "Why did you decide to leave your last company?",
+          "ru": "Почему вы решили уйти из прошлой компании?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your colleague moved to a small town far from the capital. Ask about it with interest.",
+          "ru": "Коллега переехал в маленький городок далеко от столицы. С интересом спроси об этом.",
+          "model": "That's a big change! Why did you decide to move there?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend about a big decision they made, then answer the same question about one of yours.",
+        "ru": "Спроси друга о важном решении, которое он принял, а потом ответь на такой же вопрос о своём."
+      },
+      "examples": [
+        {
+          "en": "— Why did you decide to become a developer? — I loved games as a kid.",
+          "ru": "— Почему ты решил стать разработчиком? — В детстве обожал игры."
+        },
+        {
+          "en": "What made you decide to apply here?",
+          "ru": "Что вас побудило податься к нам?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.could-you-tell-me",
+      "kind": "pattern",
+      "form": "Could you tell me …?",
+      "variants": ["Can you tell me …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In indirect questions, use normal statement order: Could you tell me where the office is? — not where is the office. No do or did: Could you tell me what time it starts? — not what time does it start.",
+        "ru": "В косвенном вопросе порядок слов как в утверждении: Could you tell me where the office is?, а не where is the office. Без do и did: Could you tell me what time it starts?, а не what time does it start."
+      },
+      "cues": [
+        {
+          "en": "At an interview, politely ask about the size of the team.",
+          "ru": "На собеседовании вежливо спроси о размере команды.",
+          "answer": "Could you tell me how big the team is?"
+        },
+        {
+          "en": "You're lost in a new city. Politely ask a stranger the way to the station.",
+          "ru": "Ты заблудился в незнакомом городе. Вежливо спроси прохожего, как пройти к вокзалу.",
+          "answer": "Excuse me, could you tell me how to get to the station?"
+        },
+        {
+          "en": "Politely ask the recruiter when you'll get the results.",
+          "ru": "Вежливо спроси рекрутера, когда ты узнаешь результаты.",
+          "answer": "Could you tell me when I'll hear back about the results?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ what the next steps are?",
+          "answer": "Could you tell me what the next steps are?",
+          "ru": "Не подскажете, какие дальше шаги?"
+        },
+        {
+          "text": "Could you ___ me where the meeting room is?",
+          "answer": "Could you tell me where the meeting room is?",
+          "ru": "Не подскажете, где переговорная?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want to know which tech stack they use for the app. Ask politely.",
+          "ru": "В конце собеседования ты хочешь узнать, какой стек у них в приложении. Спроси вежливо.",
+          "model": "Could you tell me what tech stack you use for the app?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it polite. Watch the word order.",
+            "ru": "Сделай вопрос вежливым. Следи за порядком слов."
+          },
+          "source": "Where is the bathroom?",
+          "model": "Could you tell me where the bathroom is?"
+        },
+        {
+          "instruction": {
+            "en": "Fix the word order.",
+            "ru": "Исправь порядок слов."
+          },
+          "source": "Can you tell me what time does the store open?",
+          "model": "Can you tell me what time the store opens?"
+        }
+      ],
+      "own": {
+        "en": "Politely ask an interviewer two questions about the company, starting with this phrase.",
+        "ru": "Вежливо задай интервьюеру два вопроса о компании, начиная с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "Could you tell me how much it costs?",
+          "ru": "Не подскажете, сколько это стоит?"
+        },
+        {
+          "en": "Can you tell me why the build failed? I don't see any errors.",
+          "ru": "Можешь объяснить, почему упала сборка? Я не вижу ошибок."
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.do-you-know-if",
+      "kind": "pattern",
+      "form": "Do you know if …?",
+      "variants": ["Do you know whether …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For a yes/no question inside another question, use if or whether and statement order: Do you know if the build passed? — not Do you know did the build pass?",
+        "ru": "Если внутри вопроса прячется вопрос «да или нет», нужны if или whether и прямой порядок слов: Do you know if the build passed?, а не Do you know did the build pass?"
+      },
+      "cues": [
+        {
+          "en": "You need the meeting room at three. Ask a colleague if it's free.",
+          "ru": "Тебе нужна переговорка в три. Спроси коллегу, свободна ли она.",
+          "answer": "Do you know if the meeting room is free at three?"
+        },
+        {
+          "en": "A friend tells you about a new restaurant. Ask if it's open on Mondays.",
+          "ru": "Друг рассказывает про новый ресторан. Спроси, работает ли тот по понедельникам.",
+          "answer": "Do you know if it's open on Mondays?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ Anna is coming to the meeting?",
+          "answer": "Do you know if Anna is coming to the meeting?",
+          "ru": "Не знаешь, Анна придёт на встречу?"
+        },
+        {
+          "text": "Do you know ___ the new API is ready for testing?",
+          "answer": "Do you know if the new API is ready for testing?",
+          "ru": "Не знаешь, новый API уже готов к тестированию?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you want to know if the job includes trips to the office. Ask the recruiter politely.",
+          "ru": "На собеседовании ты хочешь узнать, предполагает ли работа поездки в офис. Вежливо спроси рекрутера.",
+          "model": "Do you know if the role includes any trips to the office?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the word order.",
+            "ru": "Исправь порядок слов."
+          },
+          "source": "Do you know is the shop open today?",
+          "model": "Do you know if the shop is open today?"
+        }
+      ],
+      "own": {
+        "en": "Ask someone about something you're not sure about, starting with this phrase.",
+        "ru": "Спроси кого-нибудь о том, в чём ты не уверен, начав с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "Do you know if there's a pharmacy near here?",
+          "ru": "Не знаете, тут поблизости есть аптека?"
+        },
+        {
+          "en": "Do you know whether they fixed the login bug?",
+          "ru": "Не в курсе, они починили баг со входом?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.can-i-ask",
+      "kind": "pattern",
+      "form": "Can I ask …?",
+      "variants": ["Could I ask …?", "May I ask …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After Can I ask, the question uses statement order: Can I ask what the salary range is? — not what is the salary range. It sounds softer than a direct question.",
+        "ru": "После Can I ask вопрос строится как утверждение: Can I ask what the salary range is?, а не what is the salary range. Так звучит мягче, чем прямой вопрос."
+      },
+      "cues": [
+        {
+          "en": "At an interview, you want to know the salary range, but in a polite way.",
+          "ru": "На собеседовании ты хочешь узнать вилку зарплаты, но вежливо.",
+          "answer": "Can I ask what the salary range is for this role?"
+        },
+        {
+          "en": "Your colleague is leaving the company. Gently ask about the reason.",
+          "ru": "Коллега уходит из компании. Мягко спроси о причине.",
+          "answer": "Can I ask why you decided to leave?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a quick question about the task?",
+          "answer": "Can I ask a quick question about the task?",
+          "ru": "Можно быстрый вопрос по задаче?"
+        },
+        {
+          "text": "Could I ___ who else is on the team?",
+          "answer": "Could I ask who else is on the team?",
+          "ru": "Можно узнать, кто ещё в команде?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want to know why the position is open. Ask politely.",
+          "ru": "В конце собеседования ты хочешь узнать, почему открыта вакансия. Спроси вежливо.",
+          "model": "Can I ask why this position is open? Is it a new role?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer. Watch the word order.",
+            "ru": "Сделай вопрос мягче. Следи за порядком слов."
+          },
+          "source": "How many people are on the team?",
+          "model": "Can I ask how many people are on the team?"
+        }
+      ],
+      "own": {
+        "en": "Think of a sensitive question you'd like to ask an interviewer, and ask it politely.",
+        "ru": "Придумай деликатный вопрос, который ты хотел бы задать интервьюеру, и задай его вежливо."
+      },
+      "examples": [
+        {
+          "en": "Can I ask you something personal?",
+          "ru": "Можно спросить кое-что личное?"
+        },
+        {
+          "en": "May I ask where you heard about us?",
+          "ru": "Позвольте спросить, откуда вы о нас узнали?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.right",
+      "kind": "pattern",
+      "form": "…, right?",
+      "variants": ["…, isn't it?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Add right? to the end of a sentence to check something you think is true: You're from Spain, right? It's much easier than tags like isn't it or don't you, and Americans use it all the time.",
+        "ru": "Right? в конце фразы — чтобы уточнить то, в чём ты почти уверен: You're from Spain, right? Это гораздо проще разделительных вопросов вроде isn't it или don't you, а американцы говорят так постоянно."
+      },
+      "cues": [
+        {
+          "en": "You think the meeting is at three, but you want to check with a colleague.",
+          "ru": "Тебе кажется, что встреча в три, но ты хочешь уточнить у коллеги.",
+          "answer": "The meeting is at three, right?"
+        },
+        {
+          "en": "You met this person last month, and you think he works in marketing. Check it.",
+          "ru": "Ты знакомился с этим человеком в прошлом месяце, и, кажется, он работает в маркетинге. Уточни.",
+          "answer": "You work in marketing, right?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We don't need to update the tests for this, ___?",
+          "answer": "We don't need to update the tests for this, right?",
+          "ru": "Тесты для этого обновлять не нужно, так?"
+        },
+        {
+          "text": "You're coming tonight, ___?",
+          "answer": "You're coming tonight, right?",
+          "ru": "Ты же сегодня придёшь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want to check a detail you heard earlier: the job is fully remote.",
+          "ru": "В конце собеседования ты хочешь уточнить деталь, которую слышал раньше: работа полностью удалённая.",
+          "model": "Just to check: the role is fully remote, right?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Check two things you think are true about a friend or colleague.",
+        "ru": "Уточни у друга или коллеги две вещи, которые ты, как тебе кажется, о нём знаешь."
+      },
+      "examples": [
+        {
+          "en": "This is the latest version, right?",
+          "ru": "Это ведь последняя версия?"
+        },
+        {
+          "en": "It's cold today, isn't it?",
+          "ru": "Сегодня холодно, правда?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.how-come",
+      "kind": "pattern",
+      "form": "How come …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "How come …? is a casual why. After it, use statement order: How come you're still here? — not How come are you still here?",
+        "ru": "How come …? — разговорное «почему». После него прямой порядок слов: How come you're still here?, а не How come are you still here?"
+      },
+      "cues": [
+        {
+          "en": "Your colleague is in the office at 10 p.m. Ask the reason in a casual way.",
+          "ru": "Коллега в офисе в десять вечера. Непринуждённо спроси, в чём причина.",
+          "answer": "How come you're still here?"
+        },
+        {
+          "en": "The tests pass on your laptop but fail on CI. Ask the team.",
+          "ru": "На твоём ноутбуке тесты проходят, а на CI падают. Спроси команду.",
+          "answer": "How come the tests pass locally but fail on CI?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ you didn't come to the party?",
+          "answer": "How come you didn't come to the party?",
+          "ru": "А почему ты не пришёл на вечеринку?"
+        },
+        {
+          "text": "How ___ the app is so slow on this phone?",
+          "answer": "How come the app is so slow on this phone?",
+          "ru": "Почему приложение так тормозит на этом телефоне?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend speaks great English but never lived abroad. You're curious. Ask.",
+          "ru": "Друг отлично говорит по-английски, хотя никогда не жил за границей. Тебе любопытно. Спроси.",
+          "model": "How come your English is so good? You never lived abroad, right?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the word order.",
+            "ru": "Исправь порядок слов."
+          },
+          "source": "How come is he always late?",
+          "model": "How come he's always late?"
+        }
+      ],
+      "own": {
+        "en": "Ask a friend about something surprising in their life, using this question.",
+        "ru": "Спроси друга о чём-то удивительном в его жизни с помощью этого вопроса."
+      },
+      "examples": [
+        {
+          "en": "How come nobody told me about the meeting?",
+          "ru": "Почему мне никто не сказал о встрече?"
+        },
+        {
+          "en": "— I'm not hungry. — How come? You didn't eat all day.",
+          "ru": "— Я не голоден. — Как так? Ты же весь день не ел."
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.where-are-you-based",
+      "kind": "formula",
+      "form": "Where are you based?",
+      "variants": ["Where is … based?", "Where's … based?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "At work, Where are you based? is the natural way to ask where someone works from. The answer: I'm based in Berlin.",
+        "ru": "В рабочем разговоре Where are you based? — естественный способ спросить, откуда человек работает. Ответ: I'm based in Berlin."
+      },
+      "cues": [
+        {
+          "en": "On a video call with a new remote teammate, ask about their location.",
+          "ru": "На видеозвонке с новым удалённым коллегой спроси, где он находится.",
+          "answer": "By the way, where are you based?"
+        },
+        {
+          "en": "A recruiter from a company calls you. Ask where the company's main office is.",
+          "ru": "Тебе звонит рекрутер компании. Спроси, где у компании главный офис.",
+          "answer": "Where is the company based?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ Are we in the same time zone?",
+          "answer": "Where are you based? Are we in the same time zone?",
+          "ru": "Ты где находишься? Мы в одном часовом поясе?"
+        },
+        {
+          "text": "Where is the rest of the team ___?",
+          "answer": "Where is the rest of the team based?",
+          "ru": "А где находится остальная команда?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview for a remote job, you want to understand the time difference with the team. Ask.",
+          "ru": "На собеседовании на удалённую работу ты хочешь понять разницу во времени с командой. Спроси.",
+          "model": "Where is the team based? I'd like to understand the time difference."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a remote colleague or friend where they're based, and say where you are.",
+        "ru": "Спроси удалённого коллегу или друга, где он находится, и скажи, где ты."
+      },
+      "examples": [
+        {
+          "en": "— Where are you based? — In Warsaw, but I travel a lot.",
+          "ru": "— Ты где находишься? — В Варшаве, но много езжу."
+        },
+        {
+          "en": "Where's your design team based?",
+          "ru": "А где сидят ваши дизайнеры?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.what-does-stand-for",
+      "kind": "pattern",
+      "form": "What does … stand for?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "In a meeting, your manager says “OKR” and you don't know it. Ask.",
+          "ru": "На встрече менеджер говорит «OKR», а ты не знаешь, что это. Спроси.",
+          "answer": "Sorry, what does OKR stand for?"
+        },
+        {
+          "en": "A friend sends you a message with “IMO” in it. Ask about it.",
+          "ru": "Друг пишет тебе сообщение с «IMO». Спроси, что это.",
+          "answer": "What does IMO stand for?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ SDK stand for? I always forget.",
+          "answer": "What does SDK stand for? I always forget.",
+          "ru": "Как расшифровывается SDK? Всё время забываю."
+        },
+        {
+          "text": "What does ETA ___ for?",
+          "answer": "What does ETA stand for?",
+          "ru": "Что значит ETA?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, the interviewer uses the abbreviation “DDD”, and you're not sure what it means. Ask politely before you answer.",
+          "ru": "На собеседовании интервьюер использует сокращение «DDD», а ты не уверен, что оно значит. Вежливо уточни, прежде чем отвечать.",
+          "model": "Sorry, just to be sure — what does DDD stand for here?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name an abbreviation you see often and ask what it stands for — or explain it yourself.",
+        "ru": "Назови сокращение, которое часто встречаешь, и спроси, как оно расшифровывается, — или объясни сам."
+      },
+      "examples": [
+        {
+          "en": "— What does PR stand for? — Pull request.",
+          "ru": "— Что значит PR? — Пул-реквест."
+        },
+        {
+          "en": "What does the K in KMP stand for? Kotlin?",
+          "ru": "А «K» в KMP — это Kotlin?"
+        }
+      ]
+    },
+    {
+      "id": "questions-word-order.whats-the-best-way-to",
+      "kind": "pattern",
+      "form": "What's the best way to …?",
+      "variants": ["What is the best way to …?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're new in the city. Ask a local how to get to the airport.",
+          "ru": "Ты недавно в городе. Спроси местного, как лучше добраться до аэропорта.",
+          "answer": "What's the best way to get to the airport from here?"
+        },
+        {
+          "en": "At the end of a call with a recruiter, ask how to contact her later.",
+          "ru": "В конце звонка с рекрутером спроси, как с ней лучше связаться.",
+          "answer": "What's the best way to reach you if I have questions?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ learn Compose? Any good courses?",
+          "answer": "What's the best way to learn Compose? Any good courses?",
+          "ru": "Как лучше всего выучить Compose? Есть хорошие курсы?"
+        },
+        {
+          "text": "What's the best ___ to test this on old devices?",
+          "answer": "What's the best way to test this on old devices?",
+          "ru": "Как лучше протестировать это на старых устройствах?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You just joined a new team. Ask your lead how to ask questions without interrupting people.",
+          "ru": "Ты только что пришёл в новую команду. Спроси тимлида, как лучше задавать вопросы, чтобы не отвлекать людей.",
+          "model": "What's the best way to ask questions here? In the chat, or should I just call people?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask for advice on something you want to learn or improve.",
+        "ru": "Попроси совета насчёт того, чему ты хочешь научиться или что улучшить."
+      },
+      "examples": [
+        {
+          "en": "What's the best way to improve my listening?",
+          "ru": "Как лучше всего прокачать понимание на слух?"
+        },
+        {
+          "en": "What's the best way to say this politely?",
+          "ru": "Как лучше сказать это вежливо?"
+        }
+      ]
+    }
+  ]
+}

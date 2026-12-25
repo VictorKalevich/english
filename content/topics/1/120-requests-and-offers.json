@@ -1,0 +1,1051 @@
+{
+  "id": "requests-and-offers",
+  "stage": 1,
+  "order": 120,
+  "title": {
+    "en": "Requests and offers",
+    "ru": "Просьбы и предложения помощи"
+  },
+  "benefit": {
+    "en": "Ask for help or permission politely, offer to help, and say yes or no to someone's offer.",
+    "ru": "Вежливо попросить о помощи или разрешении, предложить помощь и принять или отклонить чужое предложение."
+  },
+  "items": [
+    {
+      "id": "requests-and-offers.could-you",
+      "kind": "pattern",
+      "form": "Could you …?",
+      "variants": ["Can you …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "On a call, a teammate mentions a useful article. Politely ask them to send you the link.",
+          "ru": "На созвоне коллега упоминает полезную статью. Вежливо попроси прислать тебе ссылку.",
+          "answer": "Could you send me the link, please?"
+        },
+        {
+          "en": "You're at a café and you need some napkins. Ask the waiter politely.",
+          "ru": "Ты в кафе, и тебе нужны салфетки. Вежливо попроси официанта.",
+          "answer": "Could you bring us some napkins, please?"
+        },
+        {
+          "en": "The interviewer is sharing a task on the screen, but the text is tiny. Ask them to make it bigger.",
+          "ru": "Интервьюер показывает задание на экране, но текст очень мелкий. Попроси его увеличить.",
+          "answer": "Sorry, could you zoom in a little? The text is really small."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ check my pull request when you have a minute?",
+          "answer": "Could you check my pull request when you have a minute?",
+          "ru": "Посмотришь мой пулреквест, когда будет минутка?"
+        },
+        {
+          "text": "Excuse me, ___ take a picture of us?",
+          "answer": "Excuse me, could you take a picture of us?",
+          "ru": "Простите, не могли бы вы нас сфотографировать?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A designer sent you all the screens in one huge PDF. You need each screen as a separate file. Ask for that politely.",
+          "ru": "Дизайнер прислал все экраны одним огромным PDF. Тебе нужен каждый экран отдельным файлом. Вежливо попроси об этом.",
+          "model": "Thanks for the screens! Could you also send them as separate files? It's easier for me to work with."
+        },
+        {
+          "en": "Your neighbor plays loud music late at night. Knock on the door and ask nicely.",
+          "ru": "Сосед поздно вечером громко включает музыку. Постучись и вежливо попроси.",
+          "model": "Hi, sorry to bother you. Could you turn the music down a little? I have to get up early."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make this request more polite.",
+            "ru": "Сделай просьбу вежливее."
+          },
+          "source": "Send me the file.",
+          "model": "Could you send me the file, please?"
+        }
+      ],
+      "own": {
+        "en": "Think of something you need from a coworker or a friend this week. Ask them for it politely.",
+        "ru": "Подумай, что тебе нужно на этой неделе от коллеги или друга. Вежливо попроси об этом."
+      },
+      "examples": [
+        {
+          "en": "Could you add me to the channel? I can't see the messages.",
+          "ru": "Добавишь меня в канал? Я не вижу сообщений."
+        },
+        {
+          "en": "Could you keep an eye on my bag for a minute?",
+          "ru": "Не присмотрите минутку за моей сумкой?"
+        },
+        {
+          "en": "— Could you pass the salt? — Sure, here you go.",
+          "ru": "— Передай, пожалуйста, соль. — Конечно, держи."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.would-you-mind",
+      "kind": "pattern",
+      "form": "Would you mind …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After Would you mind, use the -ing form: Would you mind closing the window? To say yes, people answer No, not at all or Sure — the question literally means 'Is it a problem for you?'",
+        "ru": "После Would you mind ставят глагол с -ing: Would you mind closing the window? Чтобы согласиться, отвечают No, not at all или Sure: дословно вопрос значит «Вы не против?», поэтому «нет» здесь — согласие."
+      },
+      "cues": [
+        {
+          "en": "You're on a train. The window next to another passenger is open, and you're cold. Ask them very politely to close it.",
+          "ru": "Ты в поезде, окно рядом с другим пассажиром открыто, тебе холодно. Очень вежливо попроси его закрыть.",
+          "answer": "Excuse me, would you mind closing the window?"
+        },
+        {
+          "en": "You're working in a café and need to step out for a minute. Ask the person at the next table to watch your laptop.",
+          "ru": "Ты работаешь в кафе, и тебе надо отойти на минутку. Попроси соседа за столиком присмотреть за ноутбуком.",
+          "answer": "Would you mind watching my laptop for a minute?"
+        },
+        {
+          "en": "In a code review, you'd like a teammate to add a few tests before merging. Ask very politely.",
+          "ru": "На код-ревью ты хочешь, чтобы коллега добавил пару тестов перед мёрджем. Попроси очень вежливо.",
+          "answer": "Would you mind adding a couple of tests before we merge?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ waiting five more minutes? Dan is almost here.",
+          "answer": "Would you mind waiting five more minutes? Dan is almost here.",
+          "ru": "Подождёте ещё пять минут? Дэн уже почти пришёл."
+        },
+        {
+          "text": "Would you ___ sharing your screen? I can't see the code.",
+          "answer": "Would you mind sharing your screen? I can't see the code.",
+          "ru": "Не могли бы вы показать экран? Мне не видно код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a plane, you want to sit next to your friend. Ask the person in that seat to switch with you.",
+          "ru": "В самолёте ты хочешь сесть рядом с другом. Попроси человека на этом месте поменяться с тобой.",
+          "model": "Excuse me, would you mind switching seats with me? My friend is sitting right there."
+        },
+        {
+          "en": "At an interview, you'd like to write the code in Kotlin, not Java. Ask the interviewer if that's okay.",
+          "ru": "На собеседовании ты хочешь писать код на Kotlin, а не на Java. Спроси интервьюера, можно ли так.",
+          "model": "Would you mind if I write it in Kotlin? I'm more comfortable with it."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make this request much more polite.",
+            "ru": "Сделай просьбу гораздо вежливее."
+          },
+          "source": "Close the door.",
+          "model": "Would you mind closing the door?"
+        }
+      ],
+      "own": {
+        "en": "Ask someone you live or work with to do something small for you, using this phrase.",
+        "ru": "Попроси того, с кем живёшь или работаешь, о небольшой услуге с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "— Would you mind turning the music down? — No, not at all.",
+          "ru": "— Вы не могли бы сделать музыку потише? — Да, конечно."
+        },
+        {
+          "en": "Would you mind if I joined the call a few minutes late?",
+          "ru": "Ничего, если я подключусь к звонку на пару минут позже?"
+        },
+        {
+          "en": "Would you mind taking a look at this crash log?",
+          "ru": "Не глянешь этот лог падения?"
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.can-i",
+      "kind": "pattern",
+      "form": "Can I …?",
+      "variants": ["Could I …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're visiting a friend and need to charge your phone. Ask for permission to use their charger.",
+          "ru": "Ты в гостях у друга, и нужно зарядить телефон. Спроси, можно ли взять его зарядку.",
+          "answer": "Can I use your charger?"
+        },
+        {
+          "en": "At a coffee shop, the barista is ready to take your order. Ask for a large latte.",
+          "ru": "В кофейне бариста готов принять заказ. Попроси большой латте.",
+          "answer": "Can I get a large latte, please?"
+        },
+        {
+          "en": "The interview is almost over. You have a question about the team. Ask if it's fine to ask it.",
+          "ru": "Собеседование подходит к концу. У тебя есть вопрос о команде. Спроси, можно ли его задать.",
+          "answer": "Can I ask a question about the team?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ ask you something? It's about the release.",
+          "answer": "Can I ask you something? It's about the release.",
+          "ru": "Можно тебя кое о чём спросить? Это насчёт релиза."
+        },
+        {
+          "text": "___ sit here, or is this seat taken?",
+          "answer": "Can I sit here, or is this seat taken?",
+          "ru": "Можно сюда сесть, или место занято?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're in a meeting room. It's very hot, and the window is closed. Ask the others if you can open it.",
+          "ru": "Вы в переговорке, очень жарко, окно закрыто. Спроси остальных, можно ли его открыть.",
+          "model": "It's really hot in here. Can I open the window?"
+        },
+        {
+          "en": "Your team lead is busy, but you need five minutes to discuss a problem. Ask for a bit of their time.",
+          "ru": "Тимлид занят, но тебе нужно пять минут, чтобы обсудить проблему. Попроси уделить тебе время.",
+          "model": "Hey, can I grab you for five minutes? I'm stuck on the payment bug."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn this into a polite question.",
+            "ru": "Преврати это в вежливый вопрос."
+          },
+          "source": "I want to use your pen.",
+          "model": "Can I use your pen?"
+        }
+      ],
+      "own": {
+        "en": "Ask for permission to do something you really want to do this week, like leaving work early or borrowing something.",
+        "ru": "Попроси разрешения на то, что тебе правда хочется сделать на этой неделе: уйти пораньше или что-то одолжить."
+      },
+      "examples": [
+        {
+          "en": "Can I call you back in ten minutes? I'm driving.",
+          "ru": "Можно я перезвоню через десять минут? Я за рулём."
+        },
+        {
+          "en": "Can I take this ticket? It looks like a quick fix.",
+          "ru": "Можно я возьму эту задачу? Похоже, там быстрая правка."
+        },
+        {
+          "en": "— Can I have the check, please? — Sure, one moment.",
+          "ru": "— Можно счёт, пожалуйста? — Конечно, минутку."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.is-it-okay-if-i",
+      "kind": "pattern",
+      "form": "Is it okay if I …?",
+      "variants": ["Is it OK if I …?", "Is it all right if I …?", "Would it be okay if I …?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "During a coding interview, you want to think quietly for a minute. Ask if that's fine.",
+          "ru": "На собеседовании с задачей ты хочешь минуту подумать молча. Спроси, можно ли так.",
+          "answer": "Is it okay if I take a minute to think?"
+        },
+        {
+          "en": "You're staying at a friend's place and want to take a shower. Ask if they don't mind.",
+          "ru": "Ты ночуешь у друга и хочешь принять душ. Спроси, не против ли он.",
+          "answer": "Is it okay if I take a shower?"
+        },
+        {
+          "en": "A plumber is coming tomorrow, so you'd like to work from home. Ask your manager.",
+          "ru": "Завтра придёт сантехник, и ты хочешь поработать из дома. Спроси руководителя.",
+          "answer": "Is it okay if I work from home tomorrow? A plumber is coming."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ leave at four today? I have a dentist appointment.",
+          "answer": "Is it okay if I leave at four today? I have a dentist appointment.",
+          "ru": "Ничего, если я сегодня уйду в четыре? Я записан к стоматологу."
+        },
+        {
+          "text": "Is it okay ___ bring my dog? He's really quiet.",
+          "answer": "Is it okay if I bring my dog? He's really quiet.",
+          "ru": "Можно я возьму с собой собаку? Он очень спокойный."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a technical interview, you forgot the exact name of a method and want to look it up. Ask the interviewer.",
+          "ru": "На техническом собеседовании ты забыл точное название метода и хочешь его поискать. Спроси интервьюера.",
+          "model": "I forgot the exact method name. Is it okay if I look it up quickly?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask in a softer, more polite way.",
+            "ru": "Спроси мягче и вежливее."
+          },
+          "source": "Can I record this call?",
+          "model": "Is it okay if I record this call?"
+        }
+      ],
+      "own": {
+        "en": "Ask your boss, a teacher or a friend for permission to do something, and give a short reason.",
+        "ru": "Попроси у начальника, преподавателя или друга разрешения что-то сделать и коротко объясни причину."
+      },
+      "examples": [
+        {
+          "en": "Is it okay if I share my screen? It's easier to show you.",
+          "ru": "Ничего, если я покажу экран? Так проще объяснить."
+        },
+        {
+          "en": "Is it all right if I open the window?",
+          "ru": "Можно я открою окно?"
+        },
+        {
+          "en": "Is it okay if I bring a friend to the party?",
+          "ru": "Можно я приведу на вечеринку друга?"
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.could-you-do-me-a-favor",
+      "kind": "formula",
+      "form": "Could you do me a favor?",
+      "variants": ["Can you do me a favor?", "Could you do me a quick favor?", "Can you do me a quick favor?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're going on vacation, and someone needs to water your plants. Start the talk with your neighbor by asking for help in general.",
+          "ru": "Ты уезжаешь в отпуск, и кто-то должен поливать цветы. Начни разговор с соседом с общей просьбы о помощи.",
+          "answer": "Hi, could you do me a favor? I'm going away next week."
+        },
+        {
+          "en": "You need a teammate to take your on-call shift on Saturday. Open the conversation softly before you explain.",
+          "ru": "Тебе нужно, чтобы коллега подменил тебя на дежурстве в субботу. Мягко начни разговор, прежде чем объяснять.",
+          "answer": "Hey Tom, could you do me a quick favor?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hey, ___? Can you pick up some milk on the way home?",
+          "answer": "Hey, could you do me a favor? Can you pick up some milk on the way home?",
+          "ru": "Слушай, можешь кое-что для меня сделать? Купишь молока по дороге домой?"
+        },
+        {
+          "text": "Could you do me a ___ and check the logs? My laptop just died.",
+          "answer": "Could you do me a favor and check the logs? My laptop just died.",
+          "ru": "Выручи, пожалуйста, посмотри логи? У меня ноутбук сел."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're stuck in traffic and will be late for a meeting. Call a colleague and ask them to tell everyone to start without you.",
+          "ru": "Ты застрял в пробке и опаздываешь на встречу. Позвони коллеге и попроси передать всем, чтобы начинали без тебя.",
+          "model": "Hi Anna, could you do me a favor? I'm stuck in traffic. Can you tell everyone to start without me?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small favor you might need from a friend soon. Ask for it with this phrase and explain what you need.",
+        "ru": "Подумай, о какой небольшой услуге ты скоро можешь попросить друга. Попроси этой фразой и объясни, что нужно."
+      },
+      "examples": [
+        {
+          "en": "Could you do me a favor and feed my cat this weekend?",
+          "ru": "Можешь меня выручить — покормить кота на выходных?"
+        },
+        {
+          "en": "— Can you do me a quick favor? — Sure, what's up?",
+          "ru": "— Можешь кое-что для меня сделать? — Конечно, что такое?"
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.i-was-wondering-if-you-could",
+      "kind": "pattern",
+      "form": "I was wondering if you could …",
+      "variants": ["I was just wondering if you could …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "The past tense here isn't about the past. It just makes the request softer. It works well when you ask a manager, a client or someone you don't know well.",
+        "ru": "Прошедшее время здесь не про прошлое: оно просто смягчает просьбу. Хорошо подходит, когда просишь руководителя, клиента или малознакомого человека."
+      },
+      "cues": [
+        {
+          "en": "You want to ask your manager for one more day to finish a task. Ask very politely.",
+          "ru": "Ты хочешь попросить у руководителя ещё один день на задачу. Попроси очень вежливо.",
+          "answer": "I was wondering if you could give me one more day for this task."
+        },
+        {
+          "en": "You call a hotel because you'd like to check in early. Ask in a very polite way.",
+          "ru": "Ты звонишь в отель, потому что хочешь заселиться пораньше. Попроси очень вежливо.",
+          "answer": "Hi, I was wondering if you could let me check in early."
+        },
+        {
+          "en": "A senior developer from another team knows Gradle very well. Politely ask them to look at your build problem.",
+          "ru": "Опытный разработчик из соседней команды хорошо знает Gradle. Вежливо попроси его посмотреть твою проблему со сборкой.",
+          "answer": "Hi, I was wondering if you could take a look at my Gradle issue."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ send me the slides from today's talk.",
+          "answer": "I was wondering if you could send me the slides from today's talk.",
+          "ru": "Не могли бы вы прислать мне слайды с сегодняшнего доклада?"
+        },
+        {
+          "text": "Hi, I was ___ if you could help me find this address.",
+          "answer": "Hi, I was wondering if you could help me find this address.",
+          "ru": "Здравствуйте, не подскажете, как найти этот адрес?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want to know what happens next in the hiring process. Ask politely.",
+          "ru": "В конце собеседования ты хочешь узнать, что дальше в процессе найма. Спроси вежливо.",
+          "model": "I was wondering if you could tell me a bit about the next steps."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make this request softer and more formal.",
+            "ru": "Сделай просьбу мягче и официальнее."
+          },
+          "source": "Can you review my code today?",
+          "model": "I was wondering if you could review my code today."
+        }
+      ],
+      "own": {
+        "en": "Think of something you'd like to ask your boss or a teacher for. Ask for it with this phrase.",
+        "ru": "Подумай, о чём хотел бы попросить начальника или преподавателя. Попроси этой фразой."
+      },
+      "examples": [
+        {
+          "en": "I was wondering if you could explain how the payment flow works.",
+          "ru": "Не могли бы вы объяснить, как устроен процесс оплаты?"
+        },
+        {
+          "en": "I was just wondering if you could give me a ride to the station.",
+          "ru": "Слушай, а не подбросишь меня до вокзала?"
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.can-you-give-me-a-hand",
+      "kind": "formula",
+      "form": "Can you give me a hand?",
+      "variants": ["Could you give me a hand?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're carrying a heavy box up the stairs. Your neighbor walks by. Ask for help.",
+          "ru": "Ты несёшь тяжёлую коробку по лестнице. Мимо проходит сосед. Попроси помочь.",
+          "answer": "Hey, can you give me a hand with this box?"
+        },
+        {
+          "en": "You're setting up fifty chairs for a team event. Ask a coworker to help you.",
+          "ru": "Ты расставляешь пятьдесят стульев к мероприятию команды. Попроси коллегу помочь.",
+          "answer": "Can you give me a hand with the chairs?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ with the groceries? My hands are full.",
+          "answer": "Can you give me a hand with the groceries? My hands are full.",
+          "ru": "Поможешь с продуктами? У меня руки заняты."
+        },
+        {
+          "text": "Could you give me a ___ with this table? It's really heavy.",
+          "answer": "Could you give me a hand with this table? It's really heavy.",
+          "ru": "Поможешь с этим столом? Он очень тяжёлый."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The release is tomorrow, and you still have to check twenty screens on test phones. A free teammate walks by. Ask for help.",
+          "ru": "Релиз завтра, а тебе ещё проверять двадцать экранов на тестовых телефонах. Мимо проходит свободный коллега. Попроси помочь.",
+          "model": "Hey, can you give me a hand? I need to check twenty screens before the release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a job at home that's easier with two people. Ask someone to help you with it.",
+        "ru": "Вспомни домашнее дело, с которым проще справиться вдвоём. Попроси кого-нибудь помочь."
+      },
+      "examples": [
+        {
+          "en": "Can you give me a hand? I can't open this jar.",
+          "ru": "Поможешь? Не могу открыть банку."
+        },
+        {
+          "en": "Could you give me a hand with the demo setup? It starts at ten.",
+          "ru": "Поможешь подготовить демо? Оно в десять."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.do-you-want-me-to",
+      "kind": "pattern",
+      "form": "Do you want me to …?",
+      "variants": ["Want me to …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend is looking for a good restaurant nearby. Offer to search for one on your phone.",
+          "ru": "Друг ищет хороший ресторан поблизости. Предложи поискать в телефоне.",
+          "answer": "Do you want me to look it up?"
+        },
+        {
+          "en": "A teammate is stuck with a crash. You know this part of the code. Offer to take a look.",
+          "ru": "Коллега застрял на падении приложения. Ты знаешь эту часть кода. Предложи посмотреть.",
+          "answer": "Do you want me to take a look?"
+        },
+        {
+          "en": "It's raining hard, and your coworker has no umbrella. You came by car. Offer a ride.",
+          "ru": "Идёт сильный дождь, у коллеги нет зонта. Ты на машине. Предложи подвезти.",
+          "answer": "Do you want me to give you a ride?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ book a meeting room for tomorrow?",
+          "answer": "Do you want me to book a meeting room for tomorrow?",
+          "ru": "Забронировать переговорку на завтра?"
+        },
+        {
+          "text": "You look tired. ___ make dinner tonight?",
+          "answer": "You look tired. Do you want me to make dinner tonight?",
+          "ru": "Ты выглядишь уставшим. Давай я сегодня приготовлю ужин?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, a client can't find the new build. You can send them the link right now. Offer it.",
+          "ru": "На звонке клиент не может найти новую сборку. Ты можешь сразу прислать ссылку. Предложи.",
+          "model": "No problem. Do you want me to send you the link in the chat?"
+        },
+        {
+          "en": "Your friend is nervous about calling the landlord in English. Offer to make the call for them.",
+          "ru": "Друг волнуется, что придётся звонить арендодателю по-английски. Предложи позвонить за него.",
+          "model": "Don't worry. Do you want me to call him?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn this into an offer.",
+            "ru": "Преврати это в предложение помощи."
+          },
+          "source": "I can carry your bag.",
+          "model": "Do you want me to carry your bag?"
+        }
+      ],
+      "own": {
+        "en": "Think of someone who's very busy this week. Offer to do something for them.",
+        "ru": "Вспомни, кто очень занят на этой неделе. Предложи что-нибудь сделать за него."
+      },
+      "examples": [
+        {
+          "en": "— Do you want me to write the release notes? — That would be great, thanks.",
+          "ru": "— Хочешь, я напишу описание релиза? — Было бы здорово, спасибо."
+        },
+        {
+          "en": "Want me to grab you a coffee?",
+          "ru": "Взять тебе кофе?"
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.would-you-like-me-to",
+      "kind": "pattern",
+      "form": "Would you like me to …?",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At an interview, you're talking about your project. Offer to show the app on your phone.",
+          "ru": "На собеседовании ты рассказываешь о своём проекте. Предложи показать приложение на телефоне.",
+          "answer": "Would you like me to show you the app?"
+        },
+        {
+          "en": "An older woman at the station is struggling with a big suitcase. Politely offer to carry it.",
+          "ru": "Пожилая женщина на вокзале с трудом справляется с большим чемоданом. Вежливо предложи его донести.",
+          "answer": "Would you like me to carry your suitcase?"
+        },
+        {
+          "en": "A client asks a question you can't answer right now. Offer to check with the team and come back with an answer.",
+          "ru": "Клиент задаёт вопрос, на который ты сейчас не можешь ответить. Предложи уточнить у команды и вернуться с ответом.",
+          "answer": "Would you like me to check with the team and get back to you?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ walk you through the code?",
+          "answer": "Would you like me to walk you through the code?",
+          "ru": "Хотите, я проведу вас по коду?"
+        },
+        {
+          "text": "Would you like ___ call a taxi for you?",
+          "answer": "Would you like me to call a taxi for you?",
+          "ru": "Вызвать вам такси?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a technical interview, you solved the task one way, but you know a faster solution. Offer to explain it.",
+          "ru": "На техническом собеседовании ты решил задачу одним способом, но знаешь более быстрый. Предложи его объяснить.",
+          "model": "This works, but there's a faster way. Would you like me to explain it?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make this offer more polite and formal.",
+            "ru": "Предложи вежливее и официальнее."
+          },
+          "source": "Do you want me to send the report?",
+          "model": "Would you like me to send the report?"
+        }
+      ],
+      "own": {
+        "en": "Imagine a guest has come to your home. Politely offer them two things.",
+        "ru": "Представь, что к тебе пришёл гость. Вежливо предложи ему две вещи."
+      },
+      "examples": [
+        {
+          "en": "Would you like me to send you a summary after the call?",
+          "ru": "Прислать вам краткие итоги после звонка?"
+        },
+        {
+          "en": "Would you like me to take your coat?",
+          "ru": "Давайте я возьму ваше пальто."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.let-me",
+      "kind": "pattern",
+      "form": "Let me …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After let me, use the verb without to: Let me help you — not Let me to help you.",
+        "ru": "После let me глагол идёт без to: Let me help you, а не Let me to help you."
+      },
+      "cues": [
+        {
+          "en": "Your friend has bags in both hands and can't open the door. Offer to do it right away.",
+          "ru": "У друга обе руки заняты сумками, и он не может открыть дверь. Сразу предложи помочь.",
+          "answer": "Here, let me get the door."
+        },
+        {
+          "en": "Someone asks if the server is down. You don't know yet. Say you'll look right now.",
+          "ru": "Тебя спрашивают, не упал ли сервер. Ты пока не знаешь. Скажи, что сейчас посмотришь.",
+          "answer": "Hmm, let me check."
+        },
+        {
+          "en": "A new teammate can't find the build settings. Offer to show them on your screen.",
+          "ru": "Новый коллега не может найти настройки сборки. Предложи показать на своём экране.",
+          "answer": "Let me show you. I'll share my screen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That bag looks heavy. ___ help you with it.",
+          "answer": "That bag looks heavy. Let me help you with it.",
+          "ru": "Сумка, похоже, тяжёлая. Давай помогу."
+        },
+        {
+          "text": "I'm not sure about the price. Let ___ ask my manager.",
+          "answer": "I'm not sure about the price. Let me ask my manager.",
+          "ru": "Не уверен насчёт цены. Сейчас спрошу у руководителя."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how you'd test a screen. Before you answer, you want to draw a quick diagram. Say what you're going to do.",
+          "ru": "Интервьюер спрашивает, как бы ты тестировал экран. Прежде чем ответить, ты хочешь нарисовать схему. Скажи, что собираешься сделать.",
+          "model": "Let me draw a quick diagram first. It'll be easier to explain."
+        },
+        {
+          "en": "You're at a friend's place, and after dinner they start washing the dishes. Offer to do it instead.",
+          "ru": "Ты в гостях, и после ужина друг начинает мыть посуду. Предложи сделать это вместо него.",
+          "model": "No, no, let me do the dishes. You cooked!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a moment today when you could help someone. Offer your help with this phrase.",
+        "ru": "Вспомни момент сегодня, когда ты мог бы кому-то помочь. Предложи помощь этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Let me take a look at the logs, and I'll get back to you.",
+          "ru": "Дай я посмотрю логи, потом тебе отвечу."
+        },
+        {
+          "en": "Let me get this one. You paid last time.",
+          "ru": "Давай я заплачу. В прошлый раз платил ты."
+        },
+        {
+          "en": "— Where's the nearest pharmacy? — Let me see. I think it's on Main Street.",
+          "ru": "— Где ближайшая аптека? — Сейчас соображу. Кажется, на Мейн-стрит."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.ill-handle-it",
+      "kind": "formula",
+      "form": "I'll handle it",
+      "variants": ["I'll handle that", "I'll handle this", "I can handle it", "I will handle it"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At stand-up, the team needs someone to update the privacy text in the app. Volunteer.",
+          "ru": "На дейли нужно, чтобы кто-то обновил текст о конфиденциальности в приложении. Вызовись сам.",
+          "answer": "I'll handle it. It's a quick change."
+        },
+        {
+          "en": "Your friend is worried about booking the hotel for your trip. Tell them not to worry: it's on you now.",
+          "ru": "Друг переживает, как забронировать отель для поездки. Скажи, чтобы не волновался: ты берёшь это на себя.",
+          "answer": "Don't worry, I'll handle it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Who's going to talk to the client? — ___. I know him well.",
+          "answer": "— Who's going to talk to the client? — I'll handle it. I know him well.",
+          "ru": "— Кто поговорит с клиентом? — Я возьму на себя. Я его хорошо знаю."
+        },
+        {
+          "text": "Leave the dishes. I'll ___ it.",
+          "answer": "Leave the dishes. I'll handle it.",
+          "ru": "Оставь посуду. Я сам разберусь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A crash report comes in on Friday evening. Your lead asks who can look at it. You're free. Answer.",
+          "ru": "В пятницу вечером приходит отчёт о падении. Тимлид спрашивает, кто может посмотреть. Ты свободен. Ответь.",
+          "model": "I'll handle it. I'll check the logs and let you know."
+        },
+        {
+          "en": "Your landlord says the kitchen light is broken, but he can't come until next week. You can fix it yourself. Tell him.",
+          "ru": "Арендодатель говорит, что на кухне не работает свет, но прийти он сможет только через неделю. Ты можешь починить сам. Скажи ему.",
+          "model": "That's okay, I'll handle it. It's just a bulb."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a shorter, more confident way.",
+            "ru": "Скажи короче и увереннее."
+          },
+          "source": "I will try to take care of this problem.",
+          "model": "I'll handle it."
+        }
+      ],
+      "own": {
+        "en": "Name one task at work or at home that you usually take on yourself. Say it the way you'd volunteer for it.",
+        "ru": "Назови дело на работе или дома, которое ты обычно берёшь на себя. Скажи так, как вызвался бы его сделать."
+      },
+      "examples": [
+        {
+          "en": "— Can someone fix the broken link? — I'll handle it.",
+          "ru": "— Кто-нибудь может починить сломанную ссылку? — Я займусь."
+        },
+        {
+          "en": "Don't worry about the tickets. I'll handle that.",
+          "ru": "Не переживай насчёт билетов. Это я беру на себя."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.i-can-if-you-want",
+      "kind": "pattern",
+      "form": "I can … if you want",
+      "variants": ["I can … if you like", "I could … if you want"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend's laptop is very slow. You know how to clean it up. Offer casually.",
+          "ru": "У друга очень тормозит ноутбук. Ты знаешь, как его почистить. Предложи между делом.",
+          "answer": "I can clean it up for you if you want."
+        },
+        {
+          "en": "A teammate has a demo tomorrow but no test data. Offer to make some, in a relaxed way.",
+          "ru": "Завтра у коллеги демо, а тестовых данных нет. Непринуждённо предложи их подготовить.",
+          "answer": "I can make some test data if you want."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ pick you up from the airport if you want.",
+          "answer": "I can pick you up from the airport if you want.",
+          "ru": "Могу встретить тебя в аэропорту, если хочешь."
+        },
+        {
+          "text": "I can send you my notes ___.",
+          "answer": "I can send you my notes if you want.",
+          "ru": "Могу скинуть тебе свои заметки, если надо."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new colleague says Kotlin coroutines confuse them. You know them well. Offer some help, but don't push.",
+          "ru": "Новый коллега говорит, что путается в корутинах Kotlin. Ты хорошо в них разбираешься. Предложи помощь, но не навязывайся.",
+          "model": "I can explain the basics after lunch if you want."
+        },
+        {
+          "en": "Your neighbor is going away for the weekend and has a cat. Offer to feed it.",
+          "ru": "Сосед уезжает на выходные, а у него кот. Предложи его покормить.",
+          "model": "I can feed your cat if you want. I'm home all weekend."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make this offer more relaxed, so the person can easily say no.",
+            "ru": "Предложи непринуждённее, чтобы человеку было легко отказаться."
+          },
+          "source": "I will help you move.",
+          "model": "I can help you move if you want."
+        }
+      ],
+      "own": {
+        "en": "Think of something you're good at, like cooking or fixing computers. Offer to use it to help a friend.",
+        "ru": "Вспомни, что у тебя хорошо получается: готовить или чинить компьютеры. Предложи другу помочь с этим."
+      },
+      "examples": [
+        {
+          "en": "I can drive if you want. You look tired.",
+          "ru": "Могу сесть за руль, если хочешь. Ты выглядишь уставшим."
+        },
+        {
+          "en": "I can take the first part of the presentation if you like.",
+          "ru": "Если хочешь, первую часть презентации возьму я."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.do-you-need-any-help",
+      "kind": "formula",
+      "form": "Do you need any help?",
+      "variants": ["Need any help?", "Do you need a hand?", "Need a hand?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A tourist is looking at a subway map and seems confused. Offer your help.",
+          "ru": "Турист разглядывает схему метро и выглядит растерянным. Предложи помощь.",
+          "answer": "Excuse me, do you need any help?"
+        },
+        {
+          "en": "Your teammate has been fighting the same bug all morning. Ask if they'd like some support.",
+          "ru": "Коллега всё утро бьётся с одним и тем же багом. Спроси, не нужна ли поддержка.",
+          "answer": "Hey, do you need any help with that bug?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You've been on that ticket for hours. ___ with it?",
+          "answer": "You've been on that ticket for hours. Do you need any help with it?",
+          "ru": "Ты уже несколько часов сидишь над этой задачей. Помочь?"
+        },
+        {
+          "text": "Need any ___? I'm free for the next hour.",
+          "answer": "Need any help? I'm free for the next hour.",
+          "ru": "Помощь нужна? Я свободен ближайший час."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend is cooking for ten people, and you arrived early. Ask if you can do something.",
+          "ru": "Друг готовит на десять человек, а ты пришёл пораньше. Спроси, можно ли чем-нибудь помочь.",
+          "model": "Wow, that's a lot of food! Do you need any help?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone who looked busy or stressed today. Ask them this question and offer something specific.",
+        "ru": "Вспомни, кто сегодня выглядел занятым или напряжённым. Задай ему этот вопрос и предложи что-то конкретное."
+      },
+      "examples": [
+        {
+          "en": "— Do you need any help? — No, I'm fine, thanks.",
+          "ru": "— Тебе помочь? — Нет, спасибо, справляюсь."
+        },
+        {
+          "en": "Need a hand with the migration? I did one last month.",
+          "ru": "Помочь с миграцией? Я делал такую в прошлом месяце."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.go-ahead",
+      "kind": "formula",
+      "form": "Go ahead",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "In a meeting, a colleague asks, 'Can I add something?' Tell them yes.",
+          "ru": "На встрече коллега спрашивает: «Can I add something?» Разреши ему.",
+          "answer": "Sure, go ahead."
+        },
+        {
+          "en": "A man on the bus points at the empty seat next to you. Show him he can sit there.",
+          "ru": "Мужчина в автобусе показывает на свободное место рядом с тобой. Дай понять, что можно садиться.",
+          "answer": "Go ahead, it's free."
+        },
+        {
+          "en": "You and a teammate start talking at the same time on a call. Let them speak first.",
+          "ru": "Вы с коллегой одновременно заговорили на созвоне. Уступи ему слово.",
+          "answer": "Sorry, go ahead."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Mind if I take the last cookie? — ___!",
+          "answer": "— Mind if I take the last cookie? — Go ahead!",
+          "ru": "— Можно я возьму последнее печенье? — Бери!"
+        },
+        {
+          "text": "— Can I ask a quick question? — Sure, go ___.",
+          "answer": "— Can I ask a quick question? — Sure, go ahead.",
+          "ru": "— Можно короткий вопрос? — Конечно, спрашивай."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're showing your screen in a meeting, and a junior developer raises a hand to ask something. Give them the floor.",
+          "ru": "Ты показываешь экран на встрече, и джуниор поднимает руку, чтобы что-то спросить. Дай ему слово.",
+          "model": "Yes, go ahead. What's your question?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a friend asks to borrow something of yours. Say yes with this phrase and add one condition.",
+        "ru": "Представь, что друг просит одолжить твою вещь. Разреши этой фразой и добавь одно условие."
+      },
+      "examples": [
+        {
+          "en": "— Can I use your bike tomorrow? — Go ahead, just bring it back by six.",
+          "ru": "— Можно я завтра возьму твой велосипед? — Бери, только верни к шести."
+        },
+        {
+          "en": "— Should I merge it? — Yeah, go ahead.",
+          "ru": "— Мёрджить? — Да, давай."
+        }
+      ]
+    },
+    {
+      "id": "requests-and-offers.im-good-thanks",
+      "kind": "formula",
+      "form": "I'm good, thanks",
+      "variants": ["I'm good, thank you", "I'm good"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "When someone offers you something, I'm good, thanks is a polite no: 'I don't need it.' It's not only an answer to How are you?",
+        "ru": "Когда тебе что-то предлагают, I'm good, thanks — вежливый отказ: «спасибо, не нужно». Это не только ответ на How are you?"
+      },
+      "cues": [
+        {
+          "en": "A waiter asks if you want more water. You don't. Say no politely and casually.",
+          "ru": "Официант спрашивает, налить ли ещё воды. Тебе не нужно. Вежливо и непринуждённо откажись.",
+          "answer": "I'm good, thanks."
+        },
+        {
+          "en": "A teammate offers to help with your task, but you're almost finished. Turn down the offer kindly.",
+          "ru": "Коллега предлагает помочь с задачей, но ты почти закончил. Мягко откажись.",
+          "answer": "Thanks, I'm good. I'm almost done."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Do you want some more cake? — ___. I'm full.",
+          "answer": "— Do you want some more cake? — I'm good, thanks. I'm full.",
+          "ru": "— Хочешь ещё торта? — Нет, спасибо. Я наелся."
+        },
+        {
+          "text": "— Need a ride? — No, I'm ___, thanks. I'll walk.",
+          "answer": "— Need a ride? — No, I'm good, thanks. I'll walk.",
+          "ru": "— Подвезти? — Не, спасибо, не надо. Пройдусь пешком."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of a code review call, your lead asks, 'Anything else you need from me?' You have everything. Answer.",
+          "ru": "В конце созвона по код-ревью тимлид спрашивает: «Anything else you need from me?» У тебя всё есть. Ответь.",
+          "model": "No, I'm good, thanks. I'll fix the comments today."
+        },
+        {
+          "en": "A shop assistant asks if you'd like a bag. You brought your own. Answer.",
+          "ru": "Продавец спрашивает, нужен ли пакет. У тебя свой. Ответь.",
+          "model": "I'm good, thanks. I have one."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say no to the offer in a more natural, casual way.",
+            "ru": "Откажись от предложения естественнее и проще."
+          },
+          "source": "No, I don't need it.",
+          "model": "I'm good, thanks."
+        }
+      ],
+      "own": {
+        "en": "Think of something people often offer you, like food or a ride. Say no politely with this phrase and give a reason.",
+        "ru": "Вспомни, что тебе часто предлагают: еду или подвезти. Вежливо откажись этой фразой и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "— Can I get you anything else? — I'm good, thanks. Just the check.",
+          "ru": "— Принести что-нибудь ещё? — Нет, спасибо. Только счёт."
+        },
+        {
+          "en": "— Want a coffee? — I'm good, thanks. I've had three already.",
+          "ru": "— Кофе будешь? — Не, спасибо. Я уже три чашки выпил."
+        }
+      ]
+    }
+  ]
+}

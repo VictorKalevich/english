@@ -1,0 +1,1218 @@
+{
+  "id": "giving-feedback",
+  "stage": 2,
+  "order": 220,
+  "title": {
+    "en": "Giving feedback",
+    "ru": "Как давать обратную связь"
+  },
+  "benefit": {
+    "en": "Praise specific work, point out problems gently and suggest changes in code reviews, retros and everyday life.",
+    "ru": "Хвалить за конкретное, мягко указывать на проблемы и предлагать правки — на код-ревью, ретро и в обычной жизни."
+  },
+  "items": [
+    {
+      "id": "giving-feedback.great-job-on",
+      "kind": "formula",
+      "form": "Great job on …",
+      "variants": ["Good job on …", "Nice job on …", "Great work on …", "Nice work on …", "Good work on …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The usual preposition is on: Great job on the release, not for or in. Name the specific thing — it sounds more sincere than just Good job.",
+        "ru": "Обычный предлог — on: Great job on the release, а не for или in. Называй конкретное — так похвала звучит искреннее, чем просто Good job."
+      },
+      "cues": [
+        {
+          "en": "Your teammate just gave a clear, well-prepared demo to the client. Praise them for it after the call.",
+          "ru": "Коллега только что провёл для клиента понятное, хорошо подготовленное демо. Похвали его после созвона.",
+          "answer": "Great job on the demo! The client looked really happy."
+        },
+        {
+          "en": "Your sister organized a big family dinner, and everything went perfectly. Praise her for it.",
+          "ru": "Сестра устроила большой семейный ужин, и всё прошло идеально. Похвали её.",
+          "answer": "Great job on the dinner! Everyone loved it."
+        },
+        {
+          "en": "A junior developer found and fixed a tricky memory leak on his own. Tell him you're impressed.",
+          "ru": "Джун сам нашёл и исправил хитрую утечку памяти. Скажи, что ты впечатлён.",
+          "answer": "Nice job on that memory leak. That was a tricky one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the release. No crashes so far!",
+          "answer": "Great job on the release. No crashes so far!",
+          "ru": "Отличная работа с релизом. Пока ни одного падения!"
+        },
+        {
+          "text": "Great job ___ the presentation. It was clear and short.",
+          "answer": "Great job on the presentation. It was clear and short.",
+          "ru": "Отличная презентация: понятно и коротко."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you support junior teammates?” Show how you praise good work, with a specific detail.",
+          "ru": "На собеседовании: «Как вы поддерживаете джунов в команде?» Покажи, как ты хвалишь хорошую работу, с конкретной деталью.",
+          "model": "I try to be specific. For example, I'd say: “Great job on the tests. You covered all the edge cases.”"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the praise more specific.",
+            "ru": "Похвали конкретнее."
+          },
+          "source": "Good job.",
+          "model": "Good job on the login screen. It feels much faster now."
+        }
+      ],
+      "own": {
+        "en": "Think of someone who did something well recently, at work or at home. Praise them for that specific thing.",
+        "ru": "Вспомни, кто недавно хорошо что-то сделал — на работе или дома. Похвали его именно за это."
+      },
+      "examples": [
+        {
+          "en": "Great job on the new onboarding. Sign-ups are already growing.",
+          "ru": "Отличная работа с новым онбордингом: регистраций уже больше."
+        },
+        {
+          "en": "Nice job on the garden! It looks amazing.",
+          "ru": "Классно получился сад! Выглядит потрясающе."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.i-really-like-how-you",
+      "kind": "pattern",
+      "form": "I really like how you …",
+      "variants": ["I like how you …", "I love how you …", "I really liked how you …", "I liked how you …", "I really like the way you …", "I like the way you …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After I like how you, keep normal word order: I like how you did it, not I like how did you do it.",
+        "ru": "После I like how you — обычный порядок слов: I like how you did it, а не I like how did you do it."
+      },
+      "cues": [
+        {
+          "en": "In a pull request, a teammate split a huge class into small, clear parts. Praise the way they did it.",
+          "ru": "В пул-реквесте коллега разбил огромный класс на небольшие понятные части. Похвали то, как он это сделал.",
+          "answer": "I really like how you split this class. It's much easier to read now."
+        },
+        {
+          "en": "Your friend redecorated her small kitchen with light colors, and it feels bigger now. Compliment her approach.",
+          "ru": "Подруга переделала свою маленькую кухню в светлых тонах, и теперь она кажется просторнее. Сделай комплимент её подходу.",
+          "answer": "I really like how you used the light colors. The kitchen feels so much bigger."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I really like ___ explained the problem. Even the client understood it.",
+          "answer": "I really like how you explained the problem. Even the client understood it.",
+          "ru": "Мне очень нравится, как ты объяснил проблему: даже клиент понял."
+        },
+        {
+          "text": "___ handled that angry customer. You stayed so calm.",
+          "answer": "I really like how you handled that angry customer. You stayed so calm.",
+          "ru": "Мне очень понравилось, как ты справился с тем сердитым клиентом. Ты был так спокоен."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're reviewing a new teammate's first feature. The code has some problems, but the error handling is excellent. Start your feedback with something positive.",
+          "ru": "Ты смотришь первую фичу нового коллеги. В коде есть проблемы, но обработка ошибок отличная. Начни отзыв с хорошего.",
+          "model": "First of all, I really like how you handled the errors. Every case shows a clear message to the user."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a friend or coworker with a skill you admire. Tell them what exactly you like about the way they do it.",
+        "ru": "Вспомни друга или коллегу, чьим умением ты восхищаешься. Скажи, что именно тебе нравится в том, как он это делает."
+      },
+      "examples": [
+        {
+          "en": "I really like how you named these functions. It reads like a story.",
+          "ru": "Мне очень нравится, как ты назвал эти функции: код читается как рассказ."
+        },
+        {
+          "en": "I love how you decorated the tree this year.",
+          "ru": "Мне ужасно нравится, как ты нарядил ёлку в этом году."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.one-thing-you-could-improve-is",
+      "kind": "pattern",
+      "form": "One thing you could improve is …",
+      "variants": ["One thing you could work on is …", "One area you could improve is …", "One thing that could be better is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A colleague asks for honest feedback on her talk. It was good, but she spoke too fast. Suggest one improvement.",
+          "ru": "Коллега просит честный отзыв о своём выступлении. Оно было хорошим, но говорила она слишком быстро. Предложи одно улучшение.",
+          "answer": "It was really good. One thing you could improve is the speed. Try to slow down a little."
+        },
+        {
+          "en": "Your friend shows you his CV. It's fine, but it's four pages long. Give him one tip.",
+          "ru": "Друг показывает тебе своё резюме. Оно неплохое, но на четыре страницы. Дай ему один совет.",
+          "answer": "One thing you could improve is the length. Two pages would be enough."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the commit messages. Right now they just say “fix”.",
+          "answer": "One thing you could improve is the commit messages. Right now they just say “fix”.",
+          "ru": "Что можно улучшить — сообщения коммитов: сейчас там просто «fix»."
+        },
+        {
+          "text": "One thing you could ___ is your serve. The rest of your game is great.",
+          "answer": "One thing you could improve is your serve. The rest of your game is great.",
+          "ru": "Над чем можно поработать — это подача. В остальном ты играешь отлично."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you give critical feedback to a teammate?” Show how you'd point out one weak spot in their code, kindly and clearly.",
+          "ru": "На собеседовании: «Как вы даёте критическую обратную связь коллеге?» Покажи, как бы ты по-доброму и ясно указал на одно слабое место в его коде.",
+          "model": "I focus on one thing at a time. I might say: “The feature works well. One thing you could improve is test coverage.”"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more gently.",
+            "ru": "Скажи мягче."
+          },
+          "source": "Your tests are bad.",
+          "model": "One thing you could improve is your tests. Some cases are missing."
+        }
+      ],
+      "own": {
+        "en": "Think of a friend's or coworker's work that you saw recently. Give them one kind tip to make it better.",
+        "ru": "Вспомни работу друга или коллеги, которую ты недавно видел. Дай ему один добрый совет, как сделать её лучше."
+      },
+      "examples": [
+        {
+          "en": "One thing you could improve is the loading state. Right now the screen just freezes.",
+          "ru": "Что можно улучшить — состояние загрузки: сейчас экран просто замирает."
+        },
+        {
+          "en": "One thing you could work on is listening. You interrupt people a lot.",
+          "ru": "Над чем стоит поработать — умение слушать: ты часто перебиваешь."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.the-only-thing-id-change-is",
+      "kind": "pattern",
+      "form": "The only thing I'd change is …",
+      "variants": ["The only thing I would change is …", "The one thing I'd change is …", "If I had to change one thing, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A designer shows you a new settings screen. You like almost everything except the tiny font. Give your feedback.",
+          "ru": "Дизайнер показывает новый экран настроек. Тебе нравится почти всё, кроме мелкого шрифта. Дай отзыв.",
+          "answer": "It looks great. The only thing I'd change is the font size. It's a bit small."
+        },
+        {
+          "en": "Your friend asks what you think of the restaurant he picked. Everything was great except the loud music.",
+          "ru": "Друг спрашивает, как тебе ресторан, который он выбрал. Всё было отлично, кроме громкой музыки.",
+          "answer": "I loved it. The only thing I'd change is the music. It was way too loud."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Great plan. ___ the date. Friday is too busy.",
+          "answer": "Great plan. The only thing I'd change is the date. Friday is too busy.",
+          "ru": "Отличный план. Я бы поменял только дату: пятница слишком загружена."
+        },
+        {
+          "text": "The only thing I'd ___ is the color of the button.",
+          "answer": "The only thing I'd change is the color of the button.",
+          "ru": "Единственное, что я бы изменил, — цвет кнопки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate asks you to look at his plan for the next sprint. It's almost perfect, but there's no time for bug fixes. Give your feedback.",
+          "ru": "Коллега просит посмотреть его план на следующий спринт. Он почти идеальный, но в нём нет времени на исправление багов. Дай отзыв.",
+          "model": "It looks solid. The only thing I'd change is to leave a day or two for bug fixes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a place you know well: your home, your office or your city. Name the one improvement you'd make there.",
+        "ru": "Вспомни хорошо знакомое место: дом, офис или город. Назови одно улучшение, которое ты бы там сделал."
+      },
+      "examples": [
+        {
+          "en": "The only thing I'd change is the name of this variable.",
+          "ru": "Я бы поменял только название этой переменной."
+        },
+        {
+          "en": "Great book. The only thing I'd change is the ending. It felt rushed.",
+          "ru": "Отличная книга. Единственное, что я бы изменил, — концовку: она скомканная."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.it-might-be-clearer-if",
+      "kind": "pattern",
+      "form": "It might be clearer if …",
+      "variants": ["It'd be clearer if …", "It would be clearer if …", "It might be easier to read if …", "It might be cleaner if …", "It might be easier if …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Might and would make a suggestion soft. After if, people often use the past form to keep it gentle: It might be clearer if we moved this up. It sounds like an idea, not an order.",
+        "ru": "Might и would смягчают предложение. После if часто ставят прошедшее время, чтобы звучало деликатно: It might be clearer if we moved this up. Это звучит как идея, а не как указание."
+      },
+      "cues": [
+        {
+          "en": "In a code review, you see a function with five boolean parameters. Suggest splitting it, softly.",
+          "ru": "На код-ревью ты видишь функцию с пятью булевыми параметрами. Мягко предложи её разделить.",
+          "answer": "It might be clearer if we split this into two functions."
+        },
+        {
+          "en": "A friend is writing a birthday invitation. It's long, and the date is at the very end. Suggest a better order.",
+          "ru": "Друг пишет приглашение на день рождения. Оно длинное, а дата в самом конце. Предложи порядок получше.",
+          "answer": "It might be clearer if you put the date at the top."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ you added a short summary at the start.",
+          "answer": "It might be clearer if you added a short summary at the start.",
+          "ru": "Может, будет понятнее, если добавить в начало короткое резюме."
+        },
+        {
+          "text": "It might be clearer ___ we called it userId instead of id.",
+          "answer": "It might be clearer if we called it userId instead of id.",
+          "ru": "Наверное, будет понятнее, если назвать это userId, а не id."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate's slides for the sprint demo have a lot of text and no pictures. Suggest a gentle change.",
+          "ru": "В слайдах коллеги для демо спринта много текста и нет картинок. Мягко предложи изменение.",
+          "model": "Nice work. It might be clearer if we showed a few screenshots instead of all this text."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of instructions or a sign that once confused you. Suggest how to make them easier to understand.",
+        "ru": "Вспомни инструкцию или вывеску, которая тебя однажды запутала. Предложи, как сделать её понятнее."
+      },
+      "examples": [
+        {
+          "en": "It might be clearer if the error message said what to do next.",
+          "ru": "Наверное, будет понятнее, если в сообщении об ошибке будет сказано, что делать дальше."
+        },
+        {
+          "en": "It'd be clearer if you drew a little map.",
+          "ru": "Будет понятнее, если ты нарисуешь маленькую схему."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.it-might-be-worth",
+      "kind": "pattern",
+      "form": "It might be worth …",
+      "variants": ["It may be worth …", "It's probably worth …", "It could be worth …", "It might be worth it"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "After worth, use the -ing form: It might be worth adding a test. Not worth to add. It might be worth it also works on its own: — Should I ask? — It might be worth it.",
+        "ru": "После worth ставят форму на -ing: It might be worth adding a test. Не worth to add. Можно сказать и просто It might be worth it: — Should I ask? — It might be worth it."
+      },
+      "cues": [
+        {
+          "en": "A teammate's new feature has no tests for the offline case. Suggest adding some without sounding demanding.",
+          "ru": "В новой фиче коллеги нет тестов на офлайн-режим. Предложи их добавить, не звуча требовательно.",
+          "answer": "It might be worth adding a test for the offline case."
+        },
+        {
+          "en": "Your friend wants to buy a used car from a stranger. Suggest that a mechanic should check it first.",
+          "ru": "Друг хочет купить подержанную машину у незнакомого человека. Предложи сначала показать её механику.",
+          "answer": "It might be worth asking a mechanic to check it first."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ checking with the backend team before we change the API.",
+          "answer": "It might be worth checking with the backend team before we change the API.",
+          "ru": "Может, стоит уточнить у бэкенд-команды, прежде чем менять API."
+        },
+        {
+          "text": "It might be ___ booking a table. That place gets busy on Fridays.",
+          "answer": "It might be worth booking a table. That place gets busy on Fridays.",
+          "ru": "Пожалуй, стоит забронировать столик: по пятницам там много народу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, the team says the release was stressful because bugs were found too late. Suggest trying a short testing day before each release.",
+          "ru": "На ретро команда говорит, что релиз прошёл нервно, потому что баги нашли слишком поздно. Предложи попробовать короткий день тестирования перед каждым релизом.",
+          "model": "It might be worth trying a short testing day before each release. Then we'd find bugs earlier."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a small change that could make your mornings easier. Suggest it, as if you were giving advice to a friend.",
+        "ru": "Вспомни небольшую перемену, которая облегчила бы твои утра. Предложи её, будто советуешь другу."
+      },
+      "examples": [
+        {
+          "en": "It might be worth looking at the crash logs before we guess.",
+          "ru": "Пожалуй, стоит посмотреть логи падений, прежде чем гадать."
+        },
+        {
+          "en": "It's probably worth getting travel insurance this time.",
+          "ru": "В этот раз, наверное, стоит оформить страховку."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.my-only-concern-is",
+      "kind": "pattern",
+      "form": "My only concern is …",
+      "variants": ["My one concern is …", "My main concern is …", "My biggest concern is …", "The only concern I have is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team wants to release a big redesign right before the holidays. You like the redesign, but you worry nobody will be around to fix bugs. Say so.",
+          "ru": "Команда хочет выпустить большой редизайн прямо перед праздниками. Редизайн тебе нравится, но ты боишься, что некому будет чинить баги. Скажи об этом.",
+          "answer": "I like it. My only concern is the timing. Who'll fix bugs during the holidays?"
+        },
+        {
+          "en": "A friend found a cheap apartment he loves. It looks great, but it's far from the metro. Share your worry.",
+          "ru": "Друг нашёл недорогую квартиру, которая ему очень нравится. Она отличная, но далеко от метро. Поделись своим опасением.",
+          "answer": "It looks great. My only concern is the commute. It's really far from the metro."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The design is great. ___ performance on older phones.",
+          "answer": "The design is great. My only concern is performance on older phones.",
+          "ru": "Дизайн отличный. Меня беспокоит только производительность на старых телефонах."
+        },
+        {
+          "text": "My only ___ is the price. Can we afford it?",
+          "answer": "My only concern is the price. Can we afford it?",
+          "ru": "Смущает меня только цена. Мы потянем?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they describe their plan to rewrite the app in six months. You like the plan, but six months sounds too short. Give your view politely.",
+          "ru": "На собеседовании рассказывают о плане переписать приложение за полгода. План тебе нравится, но шесть месяцев кажутся слишком коротким сроком. Вежливо выскажи своё мнение.",
+          "model": "It sounds like a great plan. My only concern is the timeline. Six months is tight for a full rewrite."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a plan for the coming weeks, yours or a friend's. Say what worries you about it.",
+        "ru": "Вспомни план на ближайшие недели — свой или друга. Скажи, что тебя в нём беспокоит."
+      },
+      "examples": [
+        {
+          "en": "My only concern is security. Where do we store the token?",
+          "ru": "Меня беспокоит только безопасность: где мы храним токен?"
+        },
+        {
+          "en": "My main concern is the weather. It might rain all weekend.",
+          "ru": "Больше всего меня смущает погода: дожди могут идти все выходные."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.overall",
+      "kind": "linker",
+      "form": "Overall, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Overall sums up your general impression, often after some details or a small criticism: A few typos, but overall, it's great. In general is different: it's about what is usually true.",
+        "ru": "Overall подводит общее впечатление, часто после деталей или небольшой критики: A few typos, but overall, it's great. In general — другое: о том, что обычно бывает."
+      },
+      "cues": [
+        {
+          "en": "You've reviewed a teammate's pull request and left two small comments. Now sum up your general impression.",
+          "ru": "Ты посмотрел пул-реквест коллеги и оставил два мелких комментария. Теперь подведи общее впечатление.",
+          "answer": "Overall, it looks good. Just fix those two small things, and we can merge."
+        },
+        {
+          "en": "A friend asks how your vacation was. There were a few problems with the hotel, but you had a great time. Sum it up.",
+          "ru": "Друг спрашивает, как прошёл отпуск. С отелем были проблемы, но ты отлично провёл время. Подведи итог.",
+          "answer": "We had a couple of problems with the hotel, but overall, it was a great trip."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There are a few typos, but ___, it's a really strong report.",
+          "answer": "There are a few typos, but overall, it's a really strong report.",
+          "ru": "Есть пара опечаток, но в целом отчёт очень сильный."
+        },
+        {
+          "text": "The food was so-so. ___, though, we had a nice evening.",
+          "answer": "The food was so-so. Overall, though, we had a nice evening.",
+          "ru": "Еда была так себе. Но в целом вечер получился приятным."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did your last project go?” There were some delays, but users loved the result. Give a balanced summary.",
+          "ru": "На собеседовании: «Как прошёл ваш последний проект?» Были задержки, но пользователям результат очень понравился. Дай взвешенную оценку.",
+          "model": "We had some delays in the middle, but overall, it went well. Users loved the new version."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think about this year so far: work, health, family. Mention one problem, then give your general verdict.",
+        "ru": "Подумай о том, как проходит этот год: работа, здоровье, семья. Назови одну проблему, а затем дай общую оценку."
+      },
+      "examples": [
+        {
+          "en": "Overall, the app feels faster and cleaner.",
+          "ru": "В целом приложение стало быстрее и аккуратнее."
+        },
+        {
+          "en": "It rained a lot, but overall, we loved the city.",
+          "ru": "Дождей было много, но в целом город нам очень понравился."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.just-a-small-thing",
+      "kind": "formula",
+      "form": "Just a small thing",
+      "variants": ["One small thing", "Just one small thing", "Just a quick thing", "One quick thing"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're reviewing a colleague's code. It's great, but one log message has a typo. Point it out lightly.",
+          "ru": "Ты смотришь код коллеги. Он отличный, но в одном сообщении лога опечатка. Укажи на это между делом.",
+          "answer": "Looks great. Just a small thing: there's a typo in the log message."
+        },
+        {
+          "en": "Your roommate cooked dinner, and it's delicious. You'd only add a bit more salt next time. Mention it lightly.",
+          "ru": "Сосед по квартире приготовил ужин, и он очень вкусный. В следующий раз ты бы только добавил чуть больше соли. Скажи об этом между делом.",
+          "answer": "This is delicious. Just a small thing: maybe a little more salt next time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___: the button says “Sumbit” instead of “Submit”.",
+          "answer": "Just a small thing: the button says “Sumbit” instead of “Submit”.",
+          "ru": "Мелочь: на кнопке написано «Sumbit» вместо «Submit»."
+        },
+        {
+          "text": "Just a small ___. Could you send the slides before the meeting?",
+          "answer": "Just a small thing. Could you send the slides before the meeting?",
+          "ru": "Небольшая просьба: можешь прислать слайды до встречи?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager's email to the client looks good, but it has the wrong meeting date. Point it out without making a big deal of it.",
+          "ru": "Письмо руководителя клиенту в целом хорошее, но в нём неверная дата встречи. Укажи на это, не раздувая проблему.",
+          "model": "Looks good! Just a small thing: the meeting is on the 14th, not the 15th."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a little habit of someone close to you that you'd like to change. Mention it gently, as a minor point.",
+        "ru": "Вспомни небольшую привычку близкого человека, которую ты бы хотел изменить. Упомяни её мягко, как мелочь."
+      },
+      "examples": [
+        {
+          "en": "Just a small thing: can we rename this to isLoading?",
+          "ru": "Мелочь: давай переименуем это в isLoading?"
+        },
+        {
+          "en": "One small thing: you left your keys in the door.",
+          "ru": "Одна мелочь: ты оставил ключи в двери."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.nit",
+      "kind": "collocation",
+      "form": "nit",
+      "variants": ["nitpick", "nitpicking", "nitpicky", "nits"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "In code reviews, nit (short for nitpick) marks a tiny, optional comment about style or naming: Nit: extra space here. Nitpicking means finding fault with small details, so people often say Sorry to nitpick, but…",
+        "ru": "На код-ревью nit (от nitpick) помечает мелкое необязательное замечание про стиль или названия: Nit: extra space here. Nitpicking — придирки к мелочам, поэтому часто говорят Sorry to nitpick, but…"
+      },
+      "cues": [
+        {
+          "en": "In a code review, the only problem you see is an extra empty line. Say it's a tiny, optional comment.",
+          "ru": "На код-ревью единственное, что ты видишь, — лишняя пустая строка. Скажи, что это мелкое необязательное замечание.",
+          "answer": "Just a nit: there's an extra empty line here. Feel free to ignore it."
+        },
+        {
+          "en": "Your friend's wedding speech is great, but he says the couple met in 2016. It was 2017. Point it out and apologize for being picky.",
+          "ru": "Свадебная речь друга отличная, но он говорит, что пара познакомилась в 2016-м. А это был 2017-й. Укажи на это и извинись за придирчивость.",
+          "answer": "Sorry to nitpick, but they met in 2017, not 2016."
+        },
+        {
+          "en": "A coworker complains that a reviewer left forty tiny comments about commas and spaces. React.",
+          "ru": "Коллега жалуется, что ревьюер оставил сорок мелких замечаний про запятые и пробелы. Отреагируй.",
+          "answer": "Forty comments? That's a lot of nitpicking."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___: maybe call this list users instead of data.",
+          "answer": "Nit: maybe call this list users instead of data.",
+          "ru": "Мелочь: может, назвать этот список users, а не data?"
+        },
+        {
+          "text": "Sorry to ___, but the logo is a little off-center.",
+          "answer": "Sorry to nitpick, but the logo is a little off-center.",
+          "ru": "Извини за придирку, но логотип немного не по центру."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're teaching a junior how to review code. Explain how to mark small comments about style so the author knows they're optional.",
+          "ru": "Ты учишь джуна делать код-ревью. Объясни, как помечать мелкие замечания по стилю, чтобы автор понимал, что они необязательные.",
+          "model": "If it's just style, start the comment with “nit”. Then the author knows it's optional."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone you know who notices every tiny mistake. Describe this habit.",
+        "ru": "Вспомни знакомого, который замечает каждую мелкую ошибку. Опиши эту привычку."
+      },
+      "examples": [
+        {
+          "en": "Nit: this import isn't used anymore.",
+          "ru": "Мелочь: этот импорт больше не используется."
+        },
+        {
+          "en": "My boss is so nitpicky. He even checks the fonts in my emails.",
+          "ru": "Мой начальник такой придира: проверяет даже шрифты в моих письмах."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.keep-up-the-good-work",
+      "kind": "formula",
+      "form": "Keep up the good work",
+      "variants": ["Keep up the great work", "Keep it up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your teammate has closed more bugs than anyone this month. Encourage them to continue like this.",
+          "ru": "За этот месяц коллега закрыл больше багов, чем кто-либо. Подбодри его продолжать в том же духе.",
+          "answer": "You've closed so many bugs this month. Keep up the good work!"
+        },
+        {
+          "en": "Your nephew's grades are better this term because he studied every evening. Encourage him.",
+          "ru": "Племянник стал лучше учиться в этой четверти, потому что занимался каждый вечер. Подбодри его.",
+          "answer": "Your grades are so much better! Keep up the good work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The users love the new design. ___!",
+          "answer": "The users love the new design. Keep up the good work!",
+          "ru": "Пользователям очень нравится новый дизайн. Так держать!"
+        },
+        {
+          "text": "You've run three times a week for a month. Keep ___ the good work!",
+          "answer": "You've run three times a week for a month. Keep up the good work!",
+          "ru": "Ты уже месяц бегаешь три раза в неделю. Так держать!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're a team lead writing a short message to the team after a smooth release. Thank them and encourage them to continue.",
+          "ru": "Ты тимлид и пишешь команде короткое сообщение после гладкого релиза. Поблагодари и подбодри продолжать в том же духе.",
+          "model": "Thanks, everyone. The release went really smoothly. Keep up the good work!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone who is making steady progress in sport, study or work. Encourage them.",
+        "ru": "Вспомни человека, который уверенно движется вперёд — в спорте, учёбе или работе. Подбодри его."
+      },
+      "examples": [
+        {
+          "en": "The crash rate is down again. Keep up the good work, team!",
+          "ru": "Падений снова меньше. Так держать, команда!"
+        },
+        {
+          "en": "— I've lost five kilos! — Wow, keep it up!",
+          "ru": "— Я сбросил пять килограммов! — Ого, так держать!"
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.could-use-some-work",
+      "kind": "pattern",
+      "form": "could use some work",
+      "variants": ["could use a little work", "could use a bit of work", "could use some more work", "could use another pass", "could use …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Here could use means “would be better with”, not ability: This part could use some work = it needs to be improved. You can say it about yourself too: I could use a coffee.",
+        "ru": "Здесь could use значит «не помешало бы», а не «мог бы использовать»: This part could use some work — эту часть стоит доработать. Можно и о себе: I could use a coffee — я бы не отказался от кофе."
+      },
+      "cues": [
+        {
+          "en": "The app's new design is nice, but the settings screen still looks messy. Say it needs improvement, softly.",
+          "ru": "Новый дизайн приложения хороший, но экран настроек всё ещё выглядит неряшливо. Мягко скажи, что его надо доработать.",
+          "answer": "The new design is nice, but the settings screen could use some work."
+        },
+        {
+          "en": "Your friend's essay for a scholarship is strong, but the ending is weak. Tell her gently.",
+          "ru": "Эссе подруги для стипендии сильное, но концовка слабая. Скажи ей об этом мягко.",
+          "answer": "It's really strong. The ending could use a little work, though."
+        },
+        {
+          "en": "After a long week, you really want a few days off. Say it casually.",
+          "ru": "После долгой недели тебе очень хочется пару выходных. Скажи это непринуждённо.",
+          "answer": "I could use a long weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The intro is great, but the middle part ___ some work.",
+          "answer": "The intro is great, but the middle part could use some work.",
+          "ru": "Вступление отличное, а вот середину стоит доработать."
+        },
+        {
+          "text": "Honestly, this README ___ another pass before we publish it.",
+          "answer": "Honestly, this README could use another pass before we publish it.",
+          "ru": "Честно говоря, этот README стоит ещё раз вычитать перед публикацией."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, someone asks what didn't go well. You think the team's release checklist is outdated. Say it needs improving, without blaming anyone.",
+          "ru": "На ретро спрашивают, что прошло не очень. Ты считаешь, что чек-лист релиза устарел. Скажи, что его нужно доработать, никого не обвиняя.",
+          "model": "I think our release checklist could use some work. Half of the steps are outdated."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something in your home or your routine that isn't bad, but could be better. Say what needs improving.",
+        "ru": "Вспомни что-то у тебя дома или в распорядке дня, что неплохо, но могло бы быть лучше. Скажи, что надо доработать."
+      },
+      "examples": [
+        {
+          "en": "The error messages could use some work. Users don't understand them.",
+          "ru": "Сообщения об ошибках стоит доработать: пользователи их не понимают."
+        },
+        {
+          "en": "My Spanish could use some work before the trip.",
+          "ru": "Мой испанский не мешало бы подтянуть перед поездкой."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.can-i-give-you-some-feedback",
+      "kind": "formula",
+      "form": "Can I give you some feedback?",
+      "variants": ["Can I give you some quick feedback?", "Can I give you a bit of feedback?", "Could I give you some feedback?", "Do you mind if I give you some feedback?", "Mind if I give you some feedback?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Feedback is uncountable: some feedback, a lot of feedback, a piece of feedback. Not a feedback or feedbacks. Advice and information work the same way.",
+        "ru": "Feedback — неисчисляемое: some feedback, a lot of feedback, a piece of feedback. Не a feedback и не feedbacks. Так же ведут себя advice и information."
+      },
+      "cues": [
+        {
+          "en": "After a meeting, you want to tell a colleague that he interrupted the client a few times. First, ask if he's open to hearing your comments.",
+          "ru": "После встречи ты хочешь сказать коллеге, что он несколько раз перебил клиента. Сначала спроси, готов ли он выслушать твои замечания.",
+          "answer": "Hey, can I give you some feedback on the meeting?"
+        },
+        {
+          "en": "Your friend is practicing a toast for his brother's wedding. You have a few ideas. Ask if he wants to hear them.",
+          "ru": "Друг репетирует тост на свадьбу брата. У тебя есть пара идей. Спроси, хочет ли он их услышать.",
+          "answer": "That was nice. Can I give you some quick feedback?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ on your presentation? Just a couple of points.",
+          "answer": "Can I give you some feedback on your presentation? Just a couple of points.",
+          "ru": "Можно прокомментирую твою презентацию? Буквально пара моментов."
+        },
+        {
+          "text": "Can I give you ___ feedback? It's nothing serious.",
+          "answer": "Can I give you some feedback? It's nothing serious.",
+          "ru": "Можно небольшой отзыв? Ничего серьёзного."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new teammate keeps pushing code straight to the main branch. You want to talk to him about it privately and kindly. Start the conversation.",
+          "ru": "Новый коллега постоянно пушит код прямо в основную ветку. Ты хочешь поговорить с ним об этом наедине и по-доброму. Начни разговор.",
+          "model": "Hey, do you have a minute? Can I give you some feedback about how we use the main branch?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Can I give you a feedback?",
+          "model": "Can I give you some feedback?"
+        }
+      ],
+      "own": {
+        "en": "Remember a time someone criticized you without any warning. Say how they could have started that conversation better.",
+        "ru": "Вспомни, как тебя однажды раскритиковали без всякого предупреждения. Скажи, как можно было бы лучше начать тот разговор."
+      },
+      "examples": [
+        {
+          "en": "Can I give you some feedback on the PR? Nothing big.",
+          "ru": "Можно я прокомментирую твой пул-реквест? Ничего серьёзного."
+        },
+        {
+          "en": "Do you mind if I give you some feedback on your cover letter?",
+          "ru": "Не против, если я скажу пару слов о твоём сопроводительном письме?"
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.you-nailed-it",
+      "kind": "idiom",
+      "form": "You nailed it",
+      "variants": ["You totally nailed it", "You nailed …", "nailed it", "nailed …", "nail …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your colleague was nervous about her first conference talk, and it went perfectly. Tell her.",
+          "ru": "Коллега волновалась перед первым докладом на конференции, а он прошёл идеально. Скажи ей об этом.",
+          "answer": "You nailed it! Everyone was asking questions afterward."
+        },
+        {
+          "en": "Your friend tried to cook his grandmother's famous soup, and it tastes exactly the same. React.",
+          "ru": "Друг попробовал приготовить знаменитый бабушкин суп, и он на вкус точно такой же. Отреагируй.",
+          "answer": "Wow, you nailed it. It tastes just like hers."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That estimate was perfect. ___. Three days, exactly as you said.",
+          "answer": "That estimate was perfect. You nailed it. Three days, exactly as you said.",
+          "ru": "Оценка была идеальной — в точку. Три дня, ровно как ты сказал."
+        },
+        {
+          "text": "You totally ___ the interview. They want to make you an offer!",
+          "answer": "You totally nailed the interview. They want to make you an offer!",
+          "ru": "Ты блестяще прошёл собеседование. Тебе хотят сделать оффер!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior fixed a hard bug that you couldn't solve yourself, and the fix is clean and simple. Praise him in a casual, excited way.",
+          "ru": "Джун починил сложный баг, с которым ты сам не справился, и исправление простое и чистое. Похвали его с восторгом, по-простому.",
+          "model": "You nailed it! I spent a whole day on that bug, and your fix is just three lines."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you did really well recently. Tell a friend about it with this idiom.",
+        "ru": "Вспомни, что ты недавно сделал очень хорошо. Расскажи об этом другу с этой идиомой."
+      },
+      "examples": [
+        {
+          "en": "You nailed the demo. The client loved it.",
+          "ru": "Демо было блестящим: клиенту очень понравилось."
+        },
+        {
+          "en": "I didn't quite nail the recipe, but it was still tasty.",
+          "ru": "Рецепт у меня получился не идеально, но всё равно было вкусно."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.a-big-improvement",
+      "kind": "collocation",
+      "form": "a big improvement",
+      "variants": ["a huge improvement", "a real improvement", "a great improvement", "a nice improvement", "a massive improvement"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Say an improvement in + what got better (an improvement in speed) and an improvement on or over + the old version (a big improvement on the last one). Not improvement of.",
+        "ru": "Говорят an improvement in + то, что улучшилось (an improvement in speed), и an improvement on или over + прежний вариант (a big improvement on the last one). Не improvement of."
+      },
+      "cues": [
+        {
+          "en": "The new version of the app loads in one second instead of four. Comment on it positively.",
+          "ru": "Новая версия приложения загружается за секунду, а не за четыре. Дай положительный отзыв.",
+          "answer": "This is a big improvement. It used to take four seconds to load."
+        },
+        {
+          "en": "Your son's handwriting is much neater this month. Tell him you can see the progress.",
+          "ru": "Почерк сына в этом месяце стал гораздо аккуратнее. Скажи, что ты видишь прогресс.",
+          "answer": "Look at your handwriting! That's a huge improvement."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new search is ___ improvement over the old one.",
+          "answer": "The new search is a big improvement over the old one.",
+          "ru": "Новый поиск гораздо лучше старого."
+        },
+        {
+          "text": "This draft is a huge ___. It's shorter and much clearer.",
+          "answer": "This draft is a huge improvement. It's shorter and much clearer.",
+          "ru": "Этот черновик намного лучше: он короче и гораздо понятнее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you describe how you changed your team's build setup. Build time went from 12 minutes to 4. Say it was a clear step forward.",
+          "ru": "На собеседовании ты рассказываешь, как перестроил сборку в команде. Время сборки сократилось с 12 до 4 минут. Скажи, что это был заметный шаг вперёд.",
+          "model": "Builds went from twelve minutes to four. It was a big improvement for the whole team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that got much better in your life this year: your home, your health or your English. Describe the change.",
+        "ru": "Вспомни, что в твоей жизни в этом году стало намного лучше: жильё, здоровье или английский. Опиши перемену."
+      },
+      "examples": [
+        {
+          "en": "The new keyboard is a big improvement. My hands don't hurt anymore.",
+          "ru": "Новая клавиатура — совсем другое дело: руки больше не болят."
+        },
+        {
+          "en": "There's been a real improvement in our ratings since the update.",
+          "ru": "После обновления наш рейтинг заметно вырос."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.hard-to-follow",
+      "kind": "collocation",
+      "form": "hard to follow",
+      "variants": ["difficult to follow", "easy to follow"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Follow here means “understand step by step”: The logic is hard to follow. In a conversation, I don't follow means “I don't understand what you mean”.",
+        "ru": "Follow здесь значит «понимать шаг за шагом»: The logic is hard to follow — логику трудно уловить. В разговоре I don't follow значит «не понимаю, о чём ты»."
+      },
+      "cues": [
+        {
+          "en": "A teammate's function has many nested ifs, and you got lost reading it. Say so politely and suggest a fix.",
+          "ru": "В функции коллеги много вложенных if, и ты запутался, пока читал. Вежливо скажи об этом и предложи исправление.",
+          "answer": "This part is a bit hard to follow. Could we split it into smaller functions?"
+        },
+        {
+          "en": "Your friend tells a story with lots of names and keeps jumping back and forth in time. Tell him you're getting lost.",
+          "ru": "Друг рассказывает историю с кучей имён и постоянно прыгает туда-сюда во времени. Скажи, что ты теряешь нить.",
+          "answer": "Wait, this is hard to follow. Who's Mike again?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The instructions were really ___ to follow. I built the shelf in ten minutes.",
+          "answer": "The instructions were really easy to follow. I built the shelf in ten minutes.",
+          "ru": "Инструкция была очень понятной: я собрал полку за десять минут."
+        },
+        {
+          "text": "The second half of the movie was ___. There were too many characters.",
+          "answer": "The second half of the movie was hard to follow. There were too many characters.",
+          "ru": "Во второй половине фильма было сложно разобраться: слишком много персонажей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're reading a teammate's architecture doc. The ideas are good, but they're in a strange order. Give polite feedback and suggest a fix.",
+          "ru": "Ты читаешь документ коллеги по архитектуре. Идеи хорошие, но изложены в странном порядке. Дай вежливый отзыв и предложи, как исправить.",
+          "model": "The ideas are great, but the doc is a little hard to follow. Maybe start with the problem and then explain the solution."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a book, a lecture or a movie that confused you. Say what made it confusing.",
+        "ru": "Вспомни книгу, лекцию или фильм, которые тебя запутали. Скажи, что именно сбивало с толку."
+      },
+      "examples": [
+        {
+          "en": "The logic is hard to follow without comments.",
+          "ru": "Без комментариев логику трудно уловить."
+        },
+        {
+          "en": "Her explanation was clear and easy to follow.",
+          "ru": "Её объяснение было ясным и понятным."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.looks-good-to-me",
+      "kind": "formula",
+      "form": "Looks good to me",
+      "variants": ["LGTM"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In code reviews, LGTM (looks good to me) means “I approve”. People write LGTM, but out loud they usually say the full phrase.",
+        "ru": "На код-ревью LGTM (looks good to me) значит «одобряю». Пишут LGTM, а вслух обычно говорят фразу целиком."
+      },
+      "cues": [
+        {
+          "en": "During a call, a teammate asks you to check a small fix. You see no problems. Approve it.",
+          "ru": "Во время созвона коллега просит проверить небольшое исправление. Ты не видишь проблем. Одобри его.",
+          "answer": "Looks good to me. Go ahead and merge it."
+        },
+        {
+          "en": "Your partner shows you a plan for a weekend trip and asks for your opinion. You're happy with it.",
+          "ru": "Партнёр показывает план поездки на выходные и спрашивает твоё мнение. Тебя всё устраивает.",
+          "answer": "Looks good to me. Let's book it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. Just update the version number before you release.",
+          "answer": "Looks good to me. Just update the version number before you release.",
+          "ru": "По-моему, всё хорошо. Только обнови номер версии перед релизом."
+        },
+        {
+          "text": "— What do you think of the menu? — Looks ___ to me!",
+          "answer": "— What do you think of the menu? — Looks good to me!",
+          "ru": "— Как тебе меню? — По-моему, отлично!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your lead shares a new on-call schedule for the team and asks if anyone has objections. You don't. Answer briefly.",
+          "ru": "Лид присылает команде новый график дежурств и спрашивает, есть ли возражения. У тебя нет. Ответь коротко.",
+          "model": "Looks good to me. Thanks for putting it together."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a friend sends you a plan for a weekend you'll spend together. Approve it and add one detail you like.",
+        "ru": "Представь, что друг прислал план выходных, которые вы проведёте вместе. Одобри его и добавь одну деталь, которая тебе нравится."
+      },
+      "examples": [
+        {
+          "en": "Looks good to me. Nice clean fix.",
+          "ru": "Всё отлично. Аккуратное исправление."
+        },
+        {
+          "en": "— Here's the new logo. — Looks good to me!",
+          "ru": "— Вот новый логотип. — По-моему, отлично!"
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.i-noticed-that",
+      "kind": "pattern",
+      "form": "I noticed that …",
+      "variants": ["I've noticed that …", "I noticed …", "I've noticed …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Good feedback starts with a fact, not a judgment. Compare: I noticed that the last two PRs had no tests (a fact) and You never write tests (an attack).",
+        "ru": "Хорошая обратная связь начинается с факта, а не с оценки. Сравни: I noticed that the last two PRs had no tests (факт) и You never write tests (нападение)."
+      },
+      "cues": [
+        {
+          "en": "A teammate has joined the last few stand-ups late. Mention it calmly, as a fact, not a complaint.",
+          "ru": "Коллега опоздал на несколько последних стендапов. Спокойно скажи об этом как о факте, а не как о претензии.",
+          "answer": "I noticed that you've been a bit late to the last few stand-ups. Is everything okay?"
+        },
+        {
+          "en": "Your friend seems tired and quiet lately. Bring it up gently.",
+          "ru": "Друг в последнее время кажется уставшим и молчаливым. Мягко заговори об этом.",
+          "answer": "I've noticed you've been really quiet lately. Is something going on?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the app crashes when you rotate the screen.",
+          "answer": "I noticed that the app crashes when you rotate the screen.",
+          "ru": "Я заметил, что приложение падает при повороте экрана."
+        },
+        {
+          "text": "I've ___ that you always order the same thing here.",
+          "answer": "I've noticed that you always order the same thing here.",
+          "ru": "Я заметил, что ты здесь всегда заказываешь одно и то же."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're a team lead, and a developer often merges code without tests. Start a private feedback conversation with a fact.",
+          "ru": "Ты тимлид, а один разработчик часто мёржит код без тестов. Начни разговор с ним наедине с факта.",
+          "model": "I noticed that the last two features went in without tests. Can we talk about what's getting in the way?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn the judgment into a neutral observation.",
+            "ru": "Преврати оценку в нейтральное наблюдение."
+          },
+          "source": "You never answer my messages.",
+          "model": "I've noticed that some of my messages don't get an answer."
+        }
+      ],
+      "own": {
+        "en": "Think of a habit, yours or someone else's, that changed recently. Describe it as a simple observation.",
+        "ru": "Вспомни привычку — свою или чужую, — которая недавно изменилась. Опиши её как простое наблюдение."
+      },
+      "examples": [
+        {
+          "en": "I noticed that the login screen has no loading indicator.",
+          "ru": "Я заметил, что на экране входа нет индикатора загрузки."
+        },
+        {
+          "en": "I've noticed that the bakery closes earlier now.",
+          "ru": "Я заметил, что пекарня теперь закрывается раньше."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.dont-be-too-hard-on-yourself",
+      "kind": "formula",
+      "form": "Don't be too hard on yourself",
+      "variants": ["Don't be so hard on yourself"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A junior developer feels terrible because his bug reached production. It was a small one and was fixed quickly. Comfort him.",
+          "ru": "Джун очень расстроен, потому что его баг попал на прод. Баг небольшой, и его быстро исправили. Утешь его.",
+          "answer": "Don't be too hard on yourself. It happens to everyone, and we fixed it in an hour."
+        },
+        {
+          "en": "Your friend failed her driving test and keeps saying she's hopeless. Support her.",
+          "ru": "Подруга провалила экзамен по вождению и твердит, что она безнадёжна. Поддержи её.",
+          "answer": "Don't be so hard on yourself. Lots of people pass on the second try."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. Everyone forgets a birthday sometimes.",
+          "answer": "Don't be too hard on yourself. Everyone forgets a birthday sometimes.",
+          "ru": "Не кори себя. Все иногда забывают про дни рождения."
+        },
+        {
+          "text": "Don't be so ___ on yourself. It was your first marathon!",
+          "answer": "Don't be so hard on yourself. It was your first marathon!",
+          "ru": "Не будь к себе так строг. Это был твой первый марафон!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a one-on-one, a teammate says all the comments on her code review were negative, and she feels like a bad developer. Support her and mention a fact.",
+          "ru": "На встрече один на один коллега говорит, что все комментарии на её ревью были негативными и она чувствует себя плохим разработчиком. Поддержи её и приведи факт.",
+          "model": "Don't be too hard on yourself. Most of those comments were small style things, and the logic was solid."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a mistake you still think about. Say what you'd tell a friend who made the same mistake.",
+        "ru": "Вспомни ошибку, о которой ты до сих пор думаешь. Скажи, что бы ты сказал другу, который совершил такую же."
+      },
+      "examples": [
+        {
+          "en": "Don't be too hard on yourself. You learned something.",
+          "ru": "Не кори себя: ты кое-чему научился."
+        },
+        {
+          "en": "You're too hard on yourself. The talk was fine.",
+          "ru": "Ты слишком строг к себе: доклад прошёл нормально."
+        }
+      ]
+    },
+    {
+      "id": "giving-feedback.give-credit-for",
+      "kind": "collocation",
+      "form": "give … credit for …",
+      "variants": ["gave … credit for …", "give … credit", "gave … credit", "deserves credit for …", "deserve credit for …", "deserves a lot of credit"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Give someone credit for something means “recognize their good work”: I have to give Anna credit for the idea. In interviews, sharing credit with your team sounds mature. Credit can also mean a loan, but not in this phrase.",
+        "ru": "Give someone credit for something — «отдать должное», признать чью-то заслугу: I have to give Anna credit for the idea. На собеседовании это показывает, что ты ценишь команду. Credit бывает и «кредит», но не в этом выражении."
+      },
+      "cues": [
+        {
+          "en": "At an interview, you describe a successful project. The best idea actually came from your designer. Mention this fairly.",
+          "ru": "На собеседовании ты рассказываешь об успешном проекте. Лучшая идея на самом деле принадлежала дизайнеру. Честно упомяни это.",
+          "answer": "I have to give our designer credit for the main idea. I just built it."
+        },
+        {
+          "en": "Your neighbor, who you don't like much, helped you carry a sofa upstairs. Admit he did something good.",
+          "ru": "Сосед, которого ты недолюбливаешь, помог занести диван наверх. Признай, что он поступил хорошо.",
+          "answer": "I'll give him credit for that. He carried the heavy end all the way up."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have to ___ the QA team credit for finding that bug before the release.",
+          "answer": "We have to give the QA team credit for finding that bug before the release.",
+          "ru": "Надо отдать должное тестировщикам: они нашли этот баг до релиза."
+        },
+        {
+          "text": "She deserves a lot of ___ for organizing the trip.",
+          "answer": "She deserves a lot of credit for organizing the trip.",
+          "ru": "Ей большое спасибо за то, что организовала поездку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a demo, your manager praises you for a feature, but a teammate did half the work. Accept the praise and share it fairly.",
+          "ru": "На демо руководитель хвалит тебя за фичу, но половину работы сделал коллега. Прими похвалу и честно её раздели.",
+          "model": "Thanks! But I have to give Sam credit for the offline mode. That part was all him."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone who helped you succeed but didn't get much thanks. Recognize their part.",
+        "ru": "Вспомни человека, который помог тебе добиться успеха, но не получил особой благодарности. Признай его заслугу."
+      },
+      "examples": [
+        {
+          "en": "Give yourself some credit. You built the whole thing alone.",
+          "ru": "Отдай себе должное: ты всё это сделал один."
+        },
+        {
+          "en": "I'll give them credit for fixing it so fast.",
+          "ru": "Надо отдать им должное: починили очень быстро."
+        }
+      ]
+    }
+  ]
+}

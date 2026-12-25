@@ -1,0 +1,33 @@
+import { expect, test } from '@playwright/test';
+
+test('проверка темы на «Легко» засчитывает тему без изучения', async ({ page, isMobile }, info) => {
+  await page.request.post('/api/dev/login', { data: { email: `known-${info.project.name}-${Date.now()}@example.test` } });
+  await page.goto('/session');
+  const topic = page.getByText('Small talk basics', { exact: true });
+  await expect(topic).toBeVisible();
+  await expect(page.getByText('Проверка перед темой')).toBeVisible();
+  for (let i = 0; i < 5; i++) {
+    await page.getByRole('button', { name: 'Показать ответ' }).click();
+    if (isMobile) await page.getByRole('button', { name: /^Легко/ }).click();
+    else await page.keyboard.press('Digit4');
+  }
+  await expect(page.getByText('Тема засчитана')).toBeVisible();
+  // Новые выражения темы убраны из занятия — дальше тема этапа 2 из смеси 80/20, тоже с проверки.
+  await expect(topic).toBeHidden();
+  await expect(page.getByText('Проверка перед темой')).toBeVisible();
+});
+
+test('«Я это знаю» и «Другая ошибка» во время занятия', async ({ page }, info) => {
+  await page.request.post('/api/dev/login', { data: { email: `extras-${info.project.name}-${Date.now()}@example.test` } });
+  await page.goto('/session');
+  for (let i = 0; i < 5; i++) {
+    await page.getByRole('button', { name: 'Показать ответ' }).click();
+    await page.getByRole('button', { name: /^Трудно/ }).click();
+  }
+  await page.getByRole('button', { name: 'Показать ответ' }).click();
+  await page.getByRole('button', { name: 'Другая ошибка' }).click();
+  await page.getByRole('button', { name: 'Артикль' }).click();
+  await expect(page.getByText(/Ошибка отмечена|Добавлено упражнение/)).toBeVisible();
+  await page.getByRole('button', { name: 'Я это знаю' }).click();
+  await expect(page.getByText('Выражение вернётся для проверки через 4 недели')).toBeVisible();
+});

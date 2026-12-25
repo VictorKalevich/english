@@ -1,0 +1,868 @@
+{
+  "id": "phrasal-verbs-home-and-things",
+  "stage": 2,
+  "order": 460,
+  "title": {
+    "en": "Phrasal verbs for home and things",
+    "ru": "Фразовые глаголы: дом и вещи"
+  },
+  "benefit": {
+    "en": "Talk about cleaning, moving, borrowing and returning things — and use the same verbs at work: clean up the code, bring a feature back.",
+    "ru": "Говорить об уборке, переезде, о том, что взял и вернул, — и теми же глаголами о работе: clean up the code, bring a feature back."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-home-and-things.clean-up",
+      "kind": "phrasal",
+      "form": "clean … up",
+      "variants": ["cleaned … up", "cleaning … up", "cleans … up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Clean up = put a place in order, or remove a mess: clean up the kitchen. Developers also clean up code. With it: clean it up. Clean up after someone = clean the mess that person made.",
+        "ru": "Clean up — навести порядок, убрать: clean up the kitchen. Код тоже «чистят»: clean up the code. С it: clean it up. Clean up after someone — убирать за кем-то."
+      },
+      "cues": [
+        {
+          "en": "Your kitchen is a mess after a party. A friend is ready to go home. Ask him to help you first.",
+          "ru": "После вечеринки на кухне бардак. Друг уже собрался домой. Попроси его сначала помочь тебе.",
+          "answer": "Could you help me clean up the kitchen before you go?"
+        },
+        {
+          "en": "It's stand-up. The project is full of old files that nobody uses, and today you're going to put it in order. Say so.",
+          "ru": "Стендап. В проекте полно старых файлов, которыми никто не пользуется, и сегодня ты наведёшь порядок. Скажи об этом.",
+          "answer": "Today I'm going to clean up the project and delete the old files."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You cooked, so I'll ___ after dinner.",
+          "answer": "You cooked, so I'll clean up after dinner.",
+          "ru": "Ты готовила, так что после ужина уберу я."
+        },
+        {
+          "text": "Please clean ___ after your dog. Kids play here.",
+          "answer": "Please clean up after your dog. Kids play here.",
+          "ru": "Пожалуйста, убирайте за собакой. Здесь играют дети."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do with messy old code?” You don't rewrite it all. You improve it a little each time you work on a file.",
+          "ru": "На собеседовании: «Что вы делаете с запутанным старым кодом?» Ты не переписываешь всё сразу, а понемногу улучшаешь файл, когда с ним работаешь.",
+          "model": "I don't rewrite everything at once. When I work on a file, I clean it up a little and add a test."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Use “it” instead of the noun.",
+            "ru": "Замени существительное на it."
+          },
+          "source": "Clean up your desk, please.",
+          "model": "Clean it up, please."
+        }
+      ],
+      "own": {
+        "en": "What needs some order right now: your room, your desk, your phone? What will you do first?",
+        "ru": "Где сейчас пора навести порядок: в комнате, на столе, в телефоне? С чего начнёшь?"
+      },
+      "examples": [
+        {
+          "en": "Who's going to clean up this mess?",
+          "ru": "Кто будет убирать этот бардак?"
+        },
+        {
+          "en": "We cleaned the yard up in two hours.",
+          "ru": "Мы убрали двор за два часа."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.throw-out",
+      "kind": "phrasal",
+      "form": "throw … out",
+      "variants": ["threw … out", "throwing … out", "throws … out", "thrown … out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Throw out = put something in the trash. Throw away means the same. With it or them, the pronoun goes in the middle: throw it out. The past is threw.",
+        "ru": "Throw out — выбросить. Throw away значит то же самое. It и them — в середине: throw it out. Прошедшее — threw."
+      },
+      "cues": [
+        {
+          "en": "The milk in the fridge smells strange. Tell your roommate what you're going to do with it.",
+          "ru": "Молоко в холодильнике странно пахнет. Скажи соседу по квартире, что ты с ним сделаешь.",
+          "answer": "This milk smells weird. I'm going to throw it out."
+        },
+        {
+          "en": "Your mom has found your old school notebooks and wants to put them in the trash. You want to keep them. Stop her.",
+          "ru": "Мама нашла твои старые школьные тетради и хочет отправить их в мусор. Ты хочешь их сохранить. Останови её.",
+          "answer": "Please don't throw them out! I want to keep them."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I finally ___ my old sneakers. They had holes in them.",
+          "answer": "I finally threw out my old sneakers. They had holes in them.",
+          "ru": "Я наконец выбросил старые кроссовки. Они были дырявые."
+        },
+        {
+          "text": "That lamp still works. Don't ___ it out!",
+          "answer": "That lamp still works. Don't throw it out!",
+          "ru": "Лампа ещё работает. Не выбрасывай её!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're moving to a smaller apartment. A friend asks about all your stuff. You'll sell the furniture, and the broken things will go in the trash.",
+          "ru": "Ты переезжаешь в квартиру поменьше. Друг спрашивает, куда денутся все вещи. Мебель ты продашь, а сломанное отправишь в мусор.",
+          "model": "I'll sell the furniture and throw out everything that's broken."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it about yesterday.",
+            "ru": "Скажи это о вчерашнем дне."
+          },
+          "source": "I'm throwing out the old chairs.",
+          "model": "I threw out the old chairs yesterday."
+        }
+      ],
+      "own": {
+        "en": "What useless thing at home can't you say goodbye to? Why do you keep it?",
+        "ru": "С какой бесполезной вещью ты никак не можешь расстаться? Почему ты её хранишь?"
+      },
+      "examples": [
+        {
+          "en": "We throw out too much food.",
+          "ru": "Мы выбрасываем слишком много еды."
+        },
+        {
+          "en": "Someone threw the receipt out, so I can't return the jacket.",
+          "ru": "Кто-то выбросил чек, и теперь я не могу вернуть куртку."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.put-back",
+      "kind": "phrasal",
+      "form": "put … back",
+      "variants": ["putting … back", "puts … back"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Put back = return a thing to the place where it was: Put it back in the drawer. Give back is different: you return a thing to a person. The past is also put.",
+        "ru": "Put back — вернуть вещь на место: Put it back in the drawer. Give back — другое: вернуть вещь человеку. Прошедшее — тоже put."
+      },
+      "cues": [
+        {
+          "en": "Your roommate takes your scissors from the drawer and leaves them all over the apartment. Ask him to change this habit.",
+          "ru": "Сосед по квартире берёт твои ножницы из ящика и бросает их где попало. Попроси его так не делать.",
+          "answer": "When you use my scissors, please put them back in the drawer."
+        },
+        {
+          "en": "You're holding two shirts in a store, but you have money for only one. Tell your friend what you'll do with the blue one.",
+          "ru": "Ты держишь в магазине две рубашки, а денег хватает только на одну. Скажи подруге, что сделаешь с синей.",
+          "answer": "I'll take the white one and put the blue one back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Who took the milk and didn't ___ it back in the fridge?",
+          "answer": "Who took the milk and didn't put it back in the fridge?",
+          "ru": "Кто взял молоко и не поставил его обратно в холодильник?"
+        },
+        {
+          "text": "We removed the search button, but users complained, so we ___.",
+          "answer": "We removed the search button, but users complained, so we put it back.",
+          "ru": "Мы убрали кнопку поиска, но пользователи пожаловались, и мы её вернули."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, you see that a colleague deleted a null check. Now the app can crash when a user has no photo. Ask her to return it.",
+          "ru": "На код-ревью ты видишь, что коллега удалила проверку на null. Теперь приложение может упасть, если у пользователя нет фото. Попроси её вернуть проверку.",
+          "model": "Could you put the null check back? Without it, the app can crash when a user has no photo."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What things at home are never in their place? Who takes them?",
+        "ru": "Какие вещи у тебя дома никогда не лежат на своём месте? Кто их берёт?"
+      },
+      "examples": [
+        {
+          "en": "Put the book back where you found it.",
+          "ru": "Положи книгу туда, где взял."
+        },
+        {
+          "en": "The cake wasn't ready, so I put it back in the oven.",
+          "ru": "Торт был не готов, и я поставил его обратно в духовку."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.put-down",
+      "kind": "phrasal",
+      "form": "put … down",
+      "variants": ["putting … down", "puts … down"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Put down = stop holding something and place it on a surface: put the bag down. I couldn't put it down = the book was so good that I couldn't stop reading. Put someone down = say unkind things to make them feel small.",
+        "ru": "Put down — положить, поставить то, что держишь: put the bag down. I couldn't put it down — о книге: «не мог оторваться». Put someone down — принижать человека."
+      },
+      "cues": [
+        {
+          "en": "A friend is carrying a heavy box for you and asks where to leave it. Show him a place by the window.",
+          "ru": "Друг несёт для тебя тяжёлую коробку и спрашивает, куда её деть. Покажи ему место у окна.",
+          "answer": "You can put it down over there, by the window."
+        },
+        {
+          "en": "Last night you read a detective novel until three in the morning. Tell a friend how good the book was.",
+          "ru": "Вчера ты читал детектив до трёх ночи. Расскажи подруге, какая это была интересная книга.",
+          "answer": "It was so good that I couldn't put it down. I read until three in the morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The cat hates it when people hold her. ___ her down, please.",
+          "answer": "The cat hates it when people hold her. Put her down, please.",
+          "ru": "Кошка терпеть не может, когда её держат. Опусти её на пол, пожалуйста."
+        },
+        {
+          "text": "My arms hurt, so I ___ the shopping bags for a minute.",
+          "answer": "My arms hurt, so I put down the shopping bags for a minute.",
+          "ru": "У меня устали руки, и я на минутку поставил сумки с покупками."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At dinner, your teenage son is watching videos on his phone and doesn't hear your questions. Calmly ask him to stop.",
+          "ru": "За ужином сын-подросток смотрит видео в телефоне и не слышит твоих вопросов. Спокойно попроси его прекратить.",
+          "model": "Could you put your phone down for ten minutes? I'd like to hear about your day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a book, a show or a game that you couldn't stop once you started it.",
+        "ru": "Назови книгу, сериал или игру, от которых ты не мог оторваться."
+      },
+      "examples": [
+        {
+          "en": "He never puts his coffee down, even in meetings.",
+          "ru": "Он не расстаётся с кофе даже на встречах."
+        },
+        {
+          "en": "Good managers don't put people down in front of the team.",
+          "ru": "Хорошие менеджеры не принижают людей при всей команде."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.take-out",
+      "kind": "phrasal",
+      "form": "take … out",
+      "variants": ["took … out", "taking … out", "takes … out", "taken … out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Take out = remove something from inside: take out your phone, take the trash out. Before the place, use of: out of the bag. Take someone out = invite them to a restaurant or a movie and pay.",
+        "ru": "Take out — достать, вынуть, вынести: take out your phone, take the trash out. Перед местом — of: out of the bag. Take someone out — сводить кого-то в ресторан или кино за свой счёт."
+      },
+      "cues": [
+        {
+          "en": "The kitchen trash is full and smells bad. Today it's your roommate's job. Remind him.",
+          "ru": "Мусорное ведро на кухне полное и плохо пахнет. Сегодня это обязанность соседа по квартире. Напомни ему.",
+          "answer": "It's your turn to take out the trash."
+        },
+        {
+          "en": "It's your wife's birthday. A friend asks about your plans. You've booked a table at a new Italian place, and you're paying, of course.",
+          "ru": "У твоей жены день рождения. Друг спрашивает о планах. Ты забронировал столик в новом итальянском ресторане и, конечно, платишь сам.",
+          "answer": "I'm taking her out to dinner at that new Italian place."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He ___ his wallet and paid for everyone.",
+          "answer": "He took out his wallet and paid for everyone.",
+          "ru": "Он достал кошелёк и заплатил за всех."
+        },
+        {
+          "text": "Nobody used the feature, so we took it ___ of the app.",
+          "answer": "Nobody used the feature, so we took it out of the app.",
+          "ru": "Этой функцией никто не пользовался, и мы убрали её из приложения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're at airport security with a laptop and a tablet in your bag. You're not sure about the rules here. Ask the officer.",
+          "ru": "Ты проходишь досмотр в аэропорту, в сумке ноутбук и планшет. Ты не знаешь, какие здесь правила. Спроси сотрудника.",
+          "model": "Do I need to take my laptop out of the bag? And what about the tablet?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who would you like to invite to a nice restaurant? Where would you go, and why there?",
+        "ru": "Кого бы ты хотел пригласить в хороший ресторан? Куда бы вы пошли и почему туда?"
+      },
+      "examples": [
+        {
+          "en": "Take the pizza out of the oven before it burns.",
+          "ru": "Достань пиццу из духовки, пока не сгорела."
+        },
+        {
+          "en": "Our boss took the whole team out for lunch.",
+          "ru": "Начальник сводил всю команду на обед."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.take-back",
+      "kind": "phrasal",
+      "form": "take … back",
+      "variants": ["took … back", "taking … back", "takes … back", "taken … back"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Take back = return something to the store where you bought it: take the shoes back. I take it back = I was wrong to say that. The pronoun is always in the middle.",
+        "ru": "Take back — отнести покупку обратно в магазин: take the shoes back. I take it back — «Беру свои слова обратно». Местоимение — всегда в середине."
+      },
+      "cues": [
+        {
+          "en": "The headphones you bought yesterday don't work. Tell a friend about your plan for tomorrow: you're going to the store with them.",
+          "ru": "Наушники, которые ты купил вчера, не работают. Расскажи другу о планах на завтра: ты пойдёшь с ними в магазин.",
+          "answer": "They don't even turn on. I'm taking them back to the store tomorrow."
+        },
+        {
+          "en": "You said your friend couldn't cook. Then you tried her soup, and it was amazing. Admit that your words were wrong.",
+          "ru": "Ты сказал подруге, что она не умеет готовить. А потом попробовал её суп — потрясающий. Признай, что был неправ.",
+          "answer": "Okay, I take it back. This soup is amazing!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The jacket was too small, so I ___ it back and got a bigger one.",
+          "answer": "The jacket was too small, so I took it back and got a bigger one.",
+          "ru": "Куртка оказалась мала, я отнёс её обратно и взял размер побольше."
+        },
+        {
+          "text": "I'm sorry I called your idea silly. I take it ___.",
+          "answer": "I'm sorry I called your idea silly. I take it back.",
+          "ru": "Прости, что назвал твою идею глупой. Беру свои слова обратно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A month ago, you told a colleague that the new build tool was useless. Now your builds are twice as fast. What do you tell him?",
+          "ru": "Месяц назад ты сказал коллеге, что новый инструмент сборки бесполезен. Теперь сборка идёт вдвое быстрее. Что ты ему скажешь?",
+          "model": "Remember what I said about the new build tool? I take it back. My builds are twice as fast now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever returned something to a store, or regretted your words? What happened?",
+        "ru": "Приходилось ли тебе возвращать покупку в магазин или жалеть о своих словах? Как это было?"
+      },
+      "examples": [
+        {
+          "en": "You can take it back within thirty days.",
+          "ru": "Вернуть товар можно в течение тридцати дней."
+        },
+        {
+          "en": "Take that back! She's a great singer.",
+          "ru": "Возьми свои слова обратно! Она прекрасно поёт."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.give-back",
+      "kind": "phrasal",
+      "form": "give … back",
+      "variants": ["gave … back", "giving … back", "gives … back", "given … back"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Give back = return a thing to its owner: give it back to me, give me back my pen. Give back to the community = help people because you got a lot yourself.",
+        "ru": "Give back — вернуть вещь хозяину: give it back to me, give me back my pen. Give back to the community — делать что-то полезное для других в благодарность за то, что получил сам."
+      },
+      "cues": [
+        {
+          "en": "A friend borrowed your charger a week ago, and today you need it. Ask for it.",
+          "ru": "Неделю назад подруга одолжила у тебя зарядку, а сегодня она нужна тебе. Попроси её.",
+          "answer": "Could you give my charger back? I need it today."
+        },
+        {
+          "en": "It's your last day at work, but you still have the company laptop and your badge. A colleague asks what you have left to do.",
+          "ru": "Твой последний день на работе, но у тебя ещё рабочий ноутбук и пропуск. Коллега спрашивает, что тебе осталось сделать.",
+          "answer": "I just have to give back the laptop and my badge."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I lent him fifty dollars, and he never ___ it back.",
+          "answer": "I lent him fifty dollars, and he never gave it back.",
+          "ru": "Я одолжил ему пятьдесят долларов, и он их так и не вернул."
+        },
+        {
+          "text": "Can you give me ___ my pen when you're done?",
+          "answer": "Can you give me back my pen when you're done?",
+          "ru": "Вернёшь мне ручку, когда закончишь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do you work on open-source projects?” You've used free libraries for years and want to do something useful in return.",
+          "ru": "На собеседовании: «Почему вы участвуете в опенсорсе?» Ты годами пользовался бесплатными библиотеками и хочешь сделать что-то полезное в ответ.",
+          "model": "I've used open-source libraries for years, so I want to give something back to the community."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you borrow and still have at home? Or what did someone borrow from you?",
+        "ru": "Что ты у кого-то одолжил и до сих пор держишь у себя? Или что одолжили у тебя?"
+      },
+      "examples": [
+        {
+          "en": "Give the toy back to your sister.",
+          "ru": "Отдай сестре игрушку."
+        },
+        {
+          "en": "They gave us our money back when the show was canceled.",
+          "ru": "Когда концерт отменили, нам вернули деньги."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.bring-back",
+      "kind": "phrasal",
+      "form": "bring … back",
+      "variants": ["brought … back", "bringing … back", "brings … back"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Bring back = return with something: bring back a souvenir, bring my umbrella back. Also = make something exist again: bring back the old design. A song or a smell can bring back memories.",
+        "ru": "Bring back — привезти или принести обратно: bring back a souvenir. Ещё — вернуть то, что было раньше: bring back the old design. Песня или запах может bring back memories — будить воспоминания."
+      },
+      "cues": [
+        {
+          "en": "A colleague is flying to Japan and asks if you want anything from there. You love Japanese sweets. Ask her.",
+          "ru": "Коллега летит в Японию и спрашивает, не нужно ли тебе чего-нибудь оттуда. Ты обожаешь японские сладости. Попроси её.",
+          "answer": "Could you bring me back some sweets?"
+        },
+        {
+          "en": "The team removed dark mode from the app, and users are angry. They want to have it again. Suggest the obvious solution.",
+          "ru": "Команда убрала из приложения тёмную тему, и пользователи злятся: хотят, чтобы она снова была. Предложи очевидное решение.",
+          "answer": "Users really miss dark mode. Let's bring it back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This song always ___ memories of my first summer job.",
+          "answer": "This song always brings back memories of my first summer job.",
+          "ru": "Эта песня всегда напоминает мне о первой летней подработке."
+        },
+        {
+          "text": "My parents ___ me back a T-shirt from Rome.",
+          "answer": "My parents brought me back a T-shirt from Rome.",
+          "ru": "Родители привезли мне футболку из Рима."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's raining, and a colleague wants to borrow your umbrella to go to lunch. You need it at six. Agree, but on one condition.",
+          "ru": "Идёт дождь, и коллега хочет взять твой зонт, чтобы сходить на обед. Тебе он нужен в шесть. Согласись, но с одним условием.",
+          "model": "Sure, take it. Just bring it back before six, please."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you usually buy for your family or friends when you travel?",
+        "ru": "Что ты обычно покупаешь для семьи или друзей в поездках?"
+      },
+      "examples": [
+        {
+          "en": "What did you bring back from Portugal?",
+          "ru": "Что ты привёз из Португалии?"
+        },
+        {
+          "en": "They should bring back the old logo. This one's ugly.",
+          "ru": "Пусть вернут старый логотип. Этот некрасивый."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.turn-over",
+      "kind": "phrasal",
+      "form": "turn … over",
+      "variants": ["turned … over", "turning … over", "turns … over"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Turn over = move something so that the other side is on top: turn the page over. Without an object, it's about a person lying down: I turned over and went back to sleep.",
+        "ru": "Turn over — перевернуть другой стороной вверх: turn the page over. Без дополнения — перевернуться на другой бок: I turned over and went back to sleep."
+      },
+      "cues": [
+        {
+          "en": "You're teaching a friend to make pancakes. One side is already golden. What should he do now?",
+          "ru": "Ты учишь друга печь блинчики. Одна сторона уже золотистая. Что ему делать теперь?",
+          "answer": "Now turn it over and cook the other side for a minute."
+        },
+        {
+          "en": "A tester can't find the serial number on a phone that is lying on the desk in front of her. It's on the back. Tell her what to do.",
+          "ru": "Тестировщица не может найти серийный номер на телефоне, который лежит перед ней на столе. Он на задней крышке. Скажи ей, что сделать.",
+          "answer": "Turn the phone over. The number is on the back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She ___ the photo over and saw a date on the back.",
+          "answer": "She turned the photo over and saw a date on the back.",
+          "ru": "Она перевернула фотографию и увидела на обороте дату."
+        },
+        {
+          "text": "My alarm rang at six, but I just ___ and went back to sleep.",
+          "answer": "My alarm rang at six, but I just turned over and went back to sleep.",
+          "ru": "Будильник зазвонил в шесть, но я просто перевернулся на другой бок и снова заснул."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're explaining a card game to a friend. Each player takes a card from the top, and everyone must see what's on it. Give the instruction.",
+          "ru": "Ты объясняешь другу правила карточной игры. Каждый игрок берёт верхнюю карту, и все должны увидеть, что на ней. Дай инструкцию.",
+          "model": "Take the top card and turn it over so everyone can see it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you get out of bed as soon as you hear the alarm? Describe your first five minutes.",
+        "ru": "Ты сразу встаёшь, когда слышишь будильник? Опиши свои первые пять минут."
+      },
+      "examples": [
+        {
+          "en": "Don't turn the test over until everyone's ready.",
+          "ru": "Не переворачивайте лист с заданиями, пока все не будут готовы."
+        },
+        {
+          "en": "The boat turned over, but everyone was wearing a life jacket.",
+          "ru": "Лодка перевернулась, но все были в спасательных жилетах."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.put-up",
+      "kind": "phrasal",
+      "form": "put … up",
+      "variants": ["putting … up", "puts … up"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Put up = fix something to a wall or build it: put up a shelf, a poster, a tent. Put someone up = let them sleep at your place: I can put you up. Put up with is different: “tolerate.”",
+        "ru": "Put up — повесить или установить: put up a shelf, a poster, a tent. Put someone up — пустить переночевать: I can put you up. Put up with — совсем другое: «терпеть»."
+      },
+      "cues": [
+        {
+          "en": "You bought three shelves for your living room, and a friend of yours has a drill. Ask him for help.",
+          "ru": "Ты купил три полки в гостиную, а у друга есть дрель. Попроси его помочь.",
+          "answer": "Could you help me put up some shelves this weekend?"
+        },
+        {
+          "en": "An old friend is visiting your city for two nights, and hotels are expensive. You have a free couch. Make him an offer.",
+          "ru": "Старый друг приезжает в твой город на две ночи, а отели дорогие. У тебя есть свободный диван. Предложи ему вариант.",
+          "answer": "Don't book a hotel. I can put you up for a couple of nights."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ the tent in the dark, and an hour later it fell down.",
+          "answer": "We put up the tent in the dark, and an hour later it fell down.",
+          "ru": "Мы поставили палатку в темноте, и через час она упала."
+        },
+        {
+          "text": "The kids put their drawings ___ on the fridge.",
+          "answer": "The kids put their drawings up on the fridge.",
+          "ru": "Дети повесили свои рисунки на холодильник."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's December, and your office looks boring. Your manager asks for ideas to make it more festive. Suggest something.",
+          "ru": "Декабрь, а офис выглядит скучно. Менеджер просит идеи, как сделать его праздничнее. Предложи что-нибудь.",
+          "model": "Why don't we put up a tree in the kitchen and some lights in the windows?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you have on the walls at home: pictures, shelves, a TV? Who did the work?",
+        "ru": "Что у тебя дома на стенах: картины, полки, телевизор? Кто всё это вешал?"
+      },
+      "examples": [
+        {
+          "en": "They put up a sign that says “No dogs.”",
+          "ru": "Они повесили табличку «С собаками нельзя»."
+        },
+        {
+          "en": "My cousin put me up when I first moved to the city.",
+          "ru": "Когда я только переехал в город, меня приютил двоюродный брат."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.pick-out",
+      "kind": "phrasal",
+      "form": "pick … out",
+      "variants": ["picked … out", "picking … out", "picks … out"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Pick out = look at several things and choose the one you like: pick out a gift, pick out a tie. With it: pick it out. Pick up is different: “lift” or “go and get.”",
+        "ru": "Pick out — посмотреть несколько вещей и выбрать одну: pick out a gift, pick out a tie. С it: pick it out. Pick up — другое: «поднять» или «забрать»."
+      },
+      "cues": [
+        {
+          "en": "You're going to a wedding, and you have six ties in front of you. You can't decide. Ask your wife for help.",
+          "ru": "Ты собираешься на свадьбу, перед тобой шесть галстуков. Ты не можешь решить. Попроси жену помочь.",
+          "answer": "Could you help me pick out a tie for the wedding?"
+        },
+        {
+          "en": "You're in a bookstore with your niece. It's her birthday, and she can have any three books she likes. Tell her.",
+          "ru": "Ты в книжном с племянницей. У неё день рождения, и она может взять любые три книги. Скажи ей об этом.",
+          "answer": "It's your birthday, so pick out any three books you like."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We spent an hour at the shelter and finally ___ a small gray cat.",
+          "answer": "We spent an hour at the shelter and finally picked out a small gray cat.",
+          "ru": "Мы провели в приюте час и наконец выбрали маленькую серую кошку."
+        },
+        {
+          "text": "Did you pick that shirt ___ yourself? It looks great on you.",
+          "answer": "Did you pick that shirt out yourself? It looks great on you.",
+          "ru": "Ты сам выбрал эту рубашку? Она тебе очень идёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "New users of your app have to choose one of forty avatars, and many leave at this step. In a design meeting, explain the problem and suggest a fix.",
+          "ru": "Новые пользователи приложения должны выбрать один из сорока аватаров, и многие на этом шаге уходят. На встрече с дизайнерами объясни проблему и предложи решение.",
+          "model": "It takes people too long to pick out an avatar. Let's show just eight and hide the rest."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you choose your clothes alone, or does someone help you? How long does it take?",
+        "ru": "Ты сам выбираешь себе одежду или тебе кто-то помогает? Сколько времени это занимает?"
+      },
+      "examples": [
+        {
+          "en": "Pick out a movie, and I'll make some popcorn.",
+          "ru": "Выбери фильм, а я сделаю попкорн."
+        },
+        {
+          "en": "He picked out the most expensive wine on the list.",
+          "ru": "Он выбрал самое дорогое вино в винной карте."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.hang-up",
+      "kind": "phrasal",
+      "form": "hang up",
+      "variants": ["hung up", "hanging up", "hangs up", "hang … up", "hung … up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Hang up = end a phone call. Hang up on someone = end the call suddenly, because you're angry. The past is hung. You can also hang up a coat. Don't confuse it with hang on = wait.",
+        "ru": "Hang up — положить трубку, закончить звонок. Hang up on someone — бросить трубку посреди разговора. Прошедшее — hung. Ещё — повесить пальто: hang up a coat. Не путай с hang on — «подожди»."
+      },
+      "cues": [
+        {
+          "en": "You've been waiting for a bank operator on the phone for twenty minutes. Your wife asks you to end the call and eat. Explain why you can't.",
+          "ru": "Ты двадцать минут ждёшь на линии оператора банка. Жена просит закончить звонок и идти есть. Объясни, почему не можешь.",
+          "answer": "I can't hang up now. I've been waiting for twenty minutes!"
+        },
+        {
+          "en": "You were arguing with a friend on the phone, and she suddenly ended the call in the middle of your sentence. Tell someone about it.",
+          "ru": "Ты спорил с подругой по телефону, и она вдруг прервала звонок на середине твоей фразы. Расскажи об этом кому-нибудь.",
+          "answer": "She hung up on me! I was in the middle of a sentence."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Wait, don't ___! I have one more question.",
+          "answer": "Wait, don't hang up! I have one more question.",
+          "ru": "Подожди, не клади трубку! У меня ещё один вопрос."
+        },
+        {
+          "text": "I said hello three times, heard nothing and hung ___.",
+          "answer": "I said hello three times, heard nothing and hung up.",
+          "ru": "Я три раза сказал «алло», ничего не услышал и положил трубку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your grandmother gets calls from people who say they're from her bank and ask for her card code. Tell her what to do.",
+          "ru": "Твоей бабушке звонят люди, которые представляются сотрудниками банка и просят код карты. Скажи ей, что делать.",
+          "model": "Don't tell them anything, Grandma. Just hang up and call the bank yourself."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you do when a stranger calls and tries to sell you something?",
+        "ru": "Что ты делаешь, когда звонит незнакомый человек и пытается что-то тебе продать?"
+      },
+      "examples": [
+        {
+          "en": "He hung up before I could answer.",
+          "ru": "Он положил трубку, не дав мне ответить."
+        },
+        {
+          "en": "You can hang up your coat over there.",
+          "ru": "Пальто можно повесить вон там."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.move-in",
+      "kind": "phrasal",
+      "form": "move in",
+      "variants": ["moved in", "moving in", "moves in"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Move in = start living in a new home. Before the place, use into: We moved into a new apartment. Move in with someone = start living together in their home.",
+        "ru": "Move in — въехать, заселиться. Перед местом — into: We moved into a new apartment. Move in with someone — переехать к кому-то, начать жить вместе."
+      },
+      "cues": [
+        {
+          "en": "You and your girlfriend have decided to live together, at her place, starting next month. Tell a friend the news.",
+          "ru": "Вы с девушкой решили жить вместе — у неё, со следующего месяца. Расскажи другу новость.",
+          "answer": "Big news! I'm moving in with my girlfriend next month."
+        },
+        {
+          "en": "You've just signed the papers for a new apartment. You'd like to start living there on March first. Ask the owner if it's possible.",
+          "ru": "Ты только что подписал договор на новую квартиру. Ты хочешь жить там с первого марта. Спроси хозяина, можно ли.",
+          "answer": "Would it be okay if I moved in on March first?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The day we ___, our new neighbors brought us a pie.",
+          "answer": "The day we moved in, our new neighbors brought us a pie.",
+          "ru": "В день, когда мы въехали, новые соседи принесли нам пирог."
+        },
+        {
+          "text": "Someone's moving ___ next door. There's a truck outside.",
+          "answer": "Someone's moving in next door. There's a truck outside.",
+          "ru": "К соседям кто-то въезжает. На улице стоит грузовик."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In the elevator, you meet a neighbor for the first time. You've lived in the building only since Saturday. Say hello and introduce yourself.",
+          "ru": "В лифте ты впервые встречаешь соседку. Ты живёшь в этом доме только с субботы. Поздоровайся и представься.",
+          "model": "Hi! I just moved in on Saturday, apartment 42. Nice to meet you."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember your first day in a new home. What did you do first?",
+        "ru": "Вспомни свой первый день в новом доме. Что ты сделал первым делом?"
+      },
+      "examples": [
+        {
+          "en": "They moved in together after a year of dating.",
+          "ru": "Они съехались после года отношений."
+        },
+        {
+          "en": "The apartment's empty, so you can move in tomorrow.",
+          "ru": "Квартира пустая, можешь въезжать завтра."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-home-and-things.move-out",
+      "kind": "phrasal",
+      "form": "move out",
+      "variants": ["moved out", "moving out", "moves out"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Move out = leave your home to live in another place. Before the place, use of: move out of the apartment. The opposite is move in.",
+        "ru": "Move out — съехать, выехать из жилья. Перед местом — of: move out of the apartment. Наоборот — move in."
+      },
+      "cues": [
+        {
+          "en": "Your roommate has found a job in another city and is leaving the apartment in June. Tell a friend why you need a new roommate.",
+          "ru": "Твой сосед по квартире нашёл работу в другом городе и в июне уезжает. Объясни другу, почему тебе нужен новый сосед.",
+          "answer": "My roommate's moving out in June, so I need to find someone else."
+        },
+        {
+          "en": "A new friend asks at what age you left your parents' home. You were nineteen, and you were starting college. Answer.",
+          "ru": "Новая знакомая спрашивает, во сколько лет ты стал жить отдельно от родителей. Тебе было девятнадцать, ты поступил в университет. Ответь.",
+          "answer": "I moved out at nineteen, when I started college."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The rent went up so much that we had to ___.",
+          "answer": "The rent went up so much that we had to move out.",
+          "ru": "Аренда так подорожала, что нам пришлось съехать."
+        },
+        {
+          "text": "She's moving ___ of her old place this weekend and needs some boxes.",
+          "answer": "She's moving out of her old place this weekend and needs some boxes.",
+          "ru": "В эти выходные она съезжает со старой квартиры, и ей нужны коробки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're leaving your rented apartment on the thirtieth. Call the owner, tell him the date and ask about your deposit.",
+          "ru": "Тридцатого ты уезжаешь из съёмной квартиры. Позвони хозяину, назови дату и спроси про залог.",
+          "model": "Hi, I'm moving out on the thirtieth. When can I get my deposit back?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a question about the time.",
+            "ru": "Преврати это в вопрос о времени."
+          },
+          "source": "The old tenants moved out last week.",
+          "model": "When did the old tenants move out?"
+        }
+      ],
+      "own": {
+        "en": "When did you start living on your own? What was the hardest part?",
+        "ru": "Когда ты начал жить отдельно от родителей? Что было самым трудным?"
+      },
+      "examples": [
+        {
+          "en": "After he moved out, the place felt empty.",
+          "ru": "После того как он съехал, квартира опустела."
+        },
+        {
+          "en": "We have to move out by the end of the month.",
+          "ru": "Мы должны съехать до конца месяца."
+        }
+      ]
+    }
+  ]
+}

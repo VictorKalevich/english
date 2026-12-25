@@ -1,0 +1,942 @@
+{
+  "id": "phrasal-verbs-people-and-emotions",
+  "stage": 2,
+  "order": 470,
+  "title": {
+    "en": "Phrasal verbs for people and emotions",
+    "ru": "Фразовые глаголы: люди и эмоции"
+  },
+  "benefit": {
+    "en": "Talk about relationships, arguments and support — and tell an interviewer how you reach out, stand up for quality and never let the team down.",
+    "ru": "Говорить об отношениях, ссорах и поддержке — а на собеседовании рассказать, как ты обращаешься за помощью, отстаиваешь качество и не подводишь команду."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-people-and-emotions.grow-up",
+      "kind": "phrasal",
+      "form": "grow up",
+      "variants": ["grew up", "growing up", "grows up", "grown up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Grow up = become an adult, or spend your childhood somewhere: I grew up with two brothers. It's about people and animals; plants and prices just grow. Said to an adult, Grow up! means “Stop acting like a child.”",
+        "ru": "Grow up — вырасти, стать взрослым или провести где-то детство: I grew up with two brothers. О людях и животных; растения и цены просто grow. Взрослому Grow up! — «Не веди себя как ребёнок»."
+      },
+      "cues": [
+        {
+          "en": "You're talking with a new friend about childhood dreams. Ask her what job she wanted to have as an adult.",
+          "ru": "Ты говоришь с новой знакомой о детских мечтах. Спроси, кем она хотела стать, когда будет взрослой.",
+          "answer": "What did you want to be when you grew up?"
+        },
+        {
+          "en": "Your brother is thirty, but he still hides your shoes for fun, like a little kid. You're tired of it. What do you tell him?",
+          "ru": "Твоему брату тридцать, но он всё ещё ради шутки прячет твою обувь, как маленький. Тебе это надоело. Что ты ему скажешь?",
+          "answer": "Oh, come on, grow up! You're thirty."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My daughter wants to be a vet when she ___.",
+          "answer": "My daughter wants to be a vet when she grows up.",
+          "ru": "Моя дочь хочет стать ветеринаром, когда вырастет."
+        },
+        {
+          "text": "We grew ___ without smartphones, and somehow we survived.",
+          "answer": "We grew up without smartphones, and somehow we survived.",
+          "ru": "Мы выросли без смартфонов и как-то выжили."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you get interested in computers?” When you were a child, your dad repaired old PCs at home, and you always watched him.",
+          "ru": "На собеседовании: «Как вы увлеклись компьютерами?» Когда ты был маленьким, папа чинил дома старые компьютеры, а ты всегда смотрел.",
+          "model": "I grew up around computers. My dad repaired old PCs at home, and I was always watching him."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you want to be as a child? How different is your life now?",
+        "ru": "Кем ты хотел стать в детстве? Насколько твоя жизнь сейчас отличается от той мечты?"
+      },
+      "examples": [
+        {
+          "en": "Kids grow up so fast.",
+          "ru": "Дети так быстро растут."
+        },
+        {
+          "en": "He lost his father early and had to grow up fast.",
+          "ru": "Он рано потерял отца, и ему пришлось быстро повзрослеть."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.break-up",
+      "kind": "phrasal",
+      "form": "break up",
+      "variants": [
+        "broke up",
+        "breaking up",
+        "breaks up",
+        "broken up",
+        "break … up",
+        "broke … up",
+        "breaking … up"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Break up (with someone) = end a romantic relationship. For a married couple, people usually say get divorced. Break something up = divide it into smaller parts: break the task up. With it: break it up.",
+        "ru": "Break up (with someone) — расстаться, о паре. О супругах обычно — get divorced. Break something up — разбить на части: break the task up. С it: break it up."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why Tom looks so sad. Tom and his girlfriend ended their relationship last week. Tell her.",
+          "ru": "Подруга спрашивает, почему Том такой грустный. На прошлой неделе у них с девушкой закончились отношения. Расскажи ей.",
+          "answer": "Tom and his girlfriend broke up last week."
+        },
+        {
+          "en": "A teammate has sent you a pull request with two thousand lines. Ask him to make several small ones out of it.",
+          "ru": "Коллега прислал тебе пулреквест на две тысячи строк. Попроси сделать из него несколько маленьких.",
+          "answer": "Could you break this up into smaller pull requests? It's really hard to review."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She ___ with him because he never had time for her.",
+          "answer": "She broke up with him because he never had time for her.",
+          "ru": "Она рассталась с ним, потому что у него никогда не было на неё времени."
+        },
+        {
+          "text": "The band broke ___ in the nineties, but I still listen to them.",
+          "answer": "The band broke up in the nineties, but I still listen to them.",
+          "ru": "Группа распалась в девяностых, но я её до сих пор слушаю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A close friend calls you in tears: after five years, she and her boyfriend are not together anymore. Say something warm and offer to visit.",
+          "ru": "Близкая подруга звонит тебе в слезах: после пяти лет они с парнем больше не вместе. Скажи что-нибудь тёплое и предложи приехать.",
+          "model": "I'm so sorry you two broke up. Do you want me to come over? I'll bring ice cream."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask about the reason.",
+            "ru": "Спроси о причине."
+          },
+          "source": "They broke up in May.",
+          "model": "Why did they break up?"
+        }
+      ],
+      "own": {
+        "en": "Is it okay to end a relationship by text message? What do you think?",
+        "ru": "Можно ли закончить отношения сообщением в мессенджере? Что ты думаешь?"
+      },
+      "examples": [
+        {
+          "en": "They break up every summer and get back together in the fall.",
+          "ru": "Каждое лето они расстаются, а осенью снова сходятся."
+        },
+        {
+          "en": "Let's break the training up into three short sessions.",
+          "ru": "Давай разобьём обучение на три коротких занятия."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.settle-down",
+      "kind": "phrasal",
+      "form": "settle down",
+      "variants": ["settled down", "settling down", "settles down"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Settle down = start a quiet life in one place, often with a home and a family. Also = become calm and quiet, about kids, a crowd or a situation: Things have settled down.",
+        "ru": "Settle down — остепениться, осесть: дом, семья, одно место. Ещё — успокоиться, утихнуть: о детях, толпе, ситуации. Things have settled down — «Всё улеглось»."
+      },
+      "cues": [
+        {
+          "en": "Your uncle traveled all his life and never had a home. Now he's bought a house and gotten married. Tell a friend about the change.",
+          "ru": "Твой дядя всю жизнь путешествовал и не имел своего дома. А теперь купил дом и женился. Расскажи другу об этой перемене.",
+          "answer": "My uncle has finally settled down. He bought a house and got married."
+        },
+        {
+          "en": "It's ten p.m., and your friend's kids are jumping on the beds. You're looking after them tonight. What do you tell them?",
+          "ru": "Десять вечера, а дети твоих друзей прыгают на кроватях. Сегодня ты за ними присматриваешь. Что ты им скажешь?",
+          "answer": "Okay, guys, settle down. It's time to sleep."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "They got tired of the big city and ___ in a small town by the ocean.",
+          "answer": "They got tired of the big city and settled down in a small town by the ocean.",
+          "ru": "Они устали от большого города и осели в маленьком городке у океана."
+        },
+        {
+          "text": "Once things settle ___ after the release, I'm taking a week off.",
+          "answer": "Once things settle down after the release, I'm taking a week off.",
+          "ru": "Когда после релиза всё уляжется, я возьму неделю отпуска."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a family dinner, your aunt asks again when you'll get married and buy a home. You're in no hurry. Answer politely.",
+          "ru": "На семейном ужине тётя снова спрашивает, когда ты женишься и купишь жильё. Ты не торопишься. Вежливо ответь.",
+          "model": "I'm not ready to settle down yet. I like my life the way it is."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Would you like to live in one place all your life, or do you like changes? Where would you stay for good?",
+        "ru": "Ты хотел бы всю жизнь прожить на одном месте или любишь перемены? Где бы ты остался насовсем?"
+      },
+      "examples": [
+        {
+          "en": "She wants to settle down and have kids.",
+          "ru": "Она хочет семью, дом и детей."
+        },
+        {
+          "en": "Give the class a minute to settle down.",
+          "ru": "Дай классу минутку успокоиться."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.open-up",
+      "kind": "phrasal",
+      "form": "open up",
+      "variants": ["opened up", "opening up", "opens up"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Open up (to someone) = start talking about your real feelings. About a job, a time slot or a chance, it means “become available”: A position opened up on our team.",
+        "ru": "Open up (to someone) — открыться кому-то, заговорить о том, что на душе. О вакансии, времени, возможности — «появиться, освободиться»: A position opened up on our team."
+      },
+      "cues": [
+        {
+          "en": "A friend never talks about his feelings, but last night he told you about all his problems. Tell your wife.",
+          "ru": "Друг никогда не говорит о своих чувствах, но вчера вечером рассказал тебе обо всех своих проблемах. Расскажи жене.",
+          "answer": "He finally opened up last night. I had no idea how hard it's been for him."
+        },
+        {
+          "en": "A senior developer is leaving your team, so there will be a free position soon. Tell a friend who's looking for a job.",
+          "ru": "Из твоей команды уходит старший разработчик, и скоро будет свободное место. Расскажи другу, который ищет работу.",
+          "answer": "A senior position is opening up on my team. Are you interested?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He's shy, and it takes him a while to ___ to new people.",
+          "answer": "He's shy, and it takes him a while to open up to new people.",
+          "ru": "Он стеснительный и не сразу раскрывается перед новыми людьми."
+        },
+        {
+          "text": "A spot opened ___ in the evening class, so I signed up right away.",
+          "answer": "A spot opened up in the evening class, so I signed up right away.",
+          "ru": "В вечерней группе освободилось место, и я сразу записался."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Interview for a team lead role: “How do you build trust?” You talk about your own mistakes first, and then people are more honest with you.",
+          "ru": "Собеседование на роль тимлида: «Как вы выстраиваете доверие?» Ты первым рассказываешь о своих ошибках, и люди становятся с тобой откровеннее.",
+          "model": "I talk about my own mistakes first. When people see that it's safe, they open up too."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who can you talk to about your worries? Why this person?",
+        "ru": "С кем ты можешь поговорить о том, что тебя беспокоит? Почему именно с этим человеком?"
+      },
+      "examples": [
+        {
+          "en": "You can open up to me. I won't tell anyone.",
+          "ru": "Можешь мне всё рассказать. Я никому не скажу."
+        },
+        {
+          "en": "The doctor's calendar is full, but something may open up on Friday.",
+          "ru": "У врача всё расписано, но в пятницу может освободиться время."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.reach-out",
+      "kind": "phrasal",
+      "form": "reach out",
+      "variants": ["reached out", "reaching out", "reaches out"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Reach out = write to or call someone, often to ask for help or offer it. It's very common in American work emails. Use to before the person: reach out to the client, reach out to me.",
+        "ru": "Reach out — связаться, обратиться к кому-то, часто за помощью или с предложением. В американской деловой переписке — на каждом шагу. Перед человеком — to: reach out to the client, reach out to me."
+      },
+      "cues": [
+        {
+          "en": "You're finishing a call with a client. Tell him that he can write or call you any time if he has questions.",
+          "ru": "Ты заканчиваешь созвон с клиентом. Скажи, что он может писать или звонить тебе в любое время, если появятся вопросы.",
+          "answer": "If you have any questions, feel free to reach out."
+        },
+        {
+          "en": "At stand-up, your lead asks about the bug in the payment library. You've written to its support team, but there's no answer yet.",
+          "ru": "На стендапе лид спрашивает о баге в платёжной библиотеке. Ты написал в её поддержку, но ответа пока нет.",
+          "answer": "I reached out to their support team, and I'm waiting for an answer."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A recruiter ___ to me last week about an Android job.",
+          "answer": "A recruiter reached out to me last week about an Android job.",
+          "ru": "На прошлой неделе мне написал рекрутер насчёт вакансии Android-разработчика."
+        },
+        {
+          "text": "Thanks for reaching ___! I'd love to hear more about the role.",
+          "answer": "Thanks for reaching out! I'd love to hear more about the role.",
+          "ru": "Спасибо, что написали! С радостью узнаю больше о вакансии."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Two years ago you worked with Nina. Now her company is hiring, and you want to ask her about it. Write her a friendly first message.",
+          "ru": "Два года назад ты работал с Ниной. Сейчас её компания набирает людей, и ты хочешь её расспросить. Напиши ей дружелюбное первое сообщение.",
+          "model": "Hi, Nina! It's been a while. I'm reaching out because I saw that your company is hiring. Could I ask you a few questions?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a polite request.",
+            "ru": "Сделай из этого вежливую просьбу."
+          },
+          "source": "Contact the design team.",
+          "model": "Could you reach out to the design team?"
+        }
+      ],
+      "own": {
+        "en": "Who haven't you talked to for a long time but would like to write to? What would you say?",
+        "ru": "С кем ты давно не общался, но хотел бы написать? Что бы ты сказал?"
+      },
+      "examples": [
+        {
+          "en": "I'm glad you reached out.",
+          "ru": "Я рад, что ты написал."
+        },
+        {
+          "en": "If things get hard, reach out to someone you trust.",
+          "ru": "Если станет тяжело, обратись к тому, кому доверяешь."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.put-up-with",
+      "kind": "phrasal",
+      "form": "put up with …",
+      "variants": ["putting up with …", "puts up with …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Put up with = accept something unpleasant without fighting it. The three words stay together: put up with it. After it, use a noun or -ing: put up with waiting. The past is also put.",
+        "ru": "Put up with — мириться с чем-то неприятным, терпеть. Три слова не разделяются: put up with it. Дальше — существительное или -ing: put up with waiting. Прошедшее — тоже put."
+      },
+      "cues": [
+        {
+          "en": "For months, your neighbors have played loud music at night, and you've said nothing. Now you've had enough. Tell a friend.",
+          "ru": "Соседи месяцами включают по ночам громкую музыку, а ты молчал. Теперь твоё терпение кончилось. Расскажи другу.",
+          "answer": "I can't put up with this noise anymore. I'm going to talk to them tonight."
+        },
+        {
+          "en": "A friend's boss shouts at her every day, but she stays and says nothing. You don't understand why. Ask her.",
+          "ru": "На подругу каждый день кричит начальник, а она молчит и не уходит. Ты не понимаешь почему. Спроси её.",
+          "answer": "Why do you put up with that? You could easily find another job."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The commute is terrible, but I ___ it because the pay is great.",
+          "answer": "The commute is terrible, but I put up with it because the pay is great.",
+          "ru": "Дорога на работу ужасная, но я терплю: платят отлично."
+        },
+        {
+          "text": "Thanks for putting up ___ my bad mood this week.",
+          "answer": "Thanks for putting up with my bad mood this week.",
+          "ru": "Спасибо, что терпел моё плохое настроение на этой неделе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At your office, the coffee is awful and the chairs are ancient, but you love your team. A friend asks why you don't leave. Answer.",
+          "ru": "В офисе ужасный кофе и древние стулья, но ты обожаешь свою команду. Друг спрашивает, почему ты не уходишь. Ответь.",
+          "model": "The coffee's awful and the chairs are ancient, but I put up with it because I love my team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What annoys you at home or at work, but you accept it? Why don't you change it?",
+        "ru": "Что тебя раздражает дома или на работе, но ты это терпишь? Почему ничего не меняешь?"
+      },
+      "examples": [
+        {
+          "en": "How do you put up with his jokes?",
+          "ru": "Как ты терпишь его шутки?"
+        },
+        {
+          "en": "I won't put up with lying.",
+          "ru": "Враньё я терпеть не буду."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.look-down-on",
+      "kind": "phrasal",
+      "form": "look down on …",
+      "variants": ["looked down on …", "looking down on …", "looks down on …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Look down on someone = think you're better than they are. The opposite is look up to = respect and admire. The person always goes after on: He looks down on us.",
+        "ru": "Look down on someone — смотреть свысока, считать себя лучше. Наоборот — look up to: уважать, брать пример. Человек — всегда после on: He looks down on us."
+      },
+      "cues": [
+        {
+          "en": "A colleague thinks that developers without a degree are worse than he is. Tell him that this attitude is wrong.",
+          "ru": "Коллега думает, что разработчики без диплома хуже него. Скажи ему, что так относиться к людям неправильно.",
+          "answer": "You shouldn't look down on people without a degree. Some of them are brilliant."
+        },
+        {
+          "en": "Your rich aunt acts like she's better than your family because she has more money. Describe her attitude to a friend.",
+          "ru": "Твоя богатая тётя ведёт себя так, будто она лучше вашей семьи, потому что у неё больше денег. Опиши другу её отношение.",
+          "answer": "She looks down on us because we don't have much money."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He ___ anyone who doesn't drive an expensive car.",
+          "answer": "He looks down on anyone who doesn't drive an expensive car.",
+          "ru": "Он смотрит свысока на всех, у кого нет дорогой машины."
+        },
+        {
+          "text": "Nobody should look down ___ you because of your accent.",
+          "answer": "Nobody should look down on you because of your accent.",
+          "ru": "Никто не должен относиться к тебе свысока из-за акцента."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend started working as a cleaner and is afraid to tell people about it. Support her.",
+          "ru": "Подруга устроилась уборщицей и боится кому-нибудь об этом сказать. Поддержи её.",
+          "model": "There's nothing to be ashamed of. If someone looks down on you for that, it's their problem."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which jobs don't get enough respect in your country? What do you think about it?",
+        "ru": "Какие профессии в твоей стране недостаточно уважают? Что ты об этом думаешь?"
+      },
+      "examples": [
+        {
+          "en": "Some people look down on fast food, but I love it.",
+          "ru": "Некоторые презирают фастфуд, а я его обожаю."
+        },
+        {
+          "en": "He used to look down on testers until he worked with a great one.",
+          "ru": "Он смотрел на тестировщиков свысока, пока не поработал с отличным специалистом."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.blow-up",
+      "kind": "phrasal",
+      "form": "blow up",
+      "variants": ["blew up", "blowing up", "blows up", "blown up"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Blow up = explode. About a person: suddenly get very angry; use at before the other person: He blew up at me. My phone is blowing up = I'm getting tons of messages. The past is blew.",
+        "ru": "Blow up — взорваться. О человеке — вспылить; на кого — at: He blew up at me. My phone is blowing up — «телефон разрывается от сообщений». Прошедшее — blew."
+      },
+      "cues": [
+        {
+          "en": "Your boss is usually calm, but yesterday he suddenly started shouting at a colleague over a tiny mistake. Tell a friend.",
+          "ru": "Твой начальник обычно спокойный, но вчера вдруг начал кричать на коллегу из-за крошечной ошибки. Расскажи другу.",
+          "answer": "He blew up at her over a tiny mistake. I've never seen him like that."
+        },
+        {
+          "en": "You posted a funny video an hour ago, and now you're getting a new message every second. Tell the friend sitting next to you.",
+          "ru": "Час назад ты выложил смешное видео, и теперь каждую секунду приходит новое сообщение. Скажи другу, который сидит рядом.",
+          "answer": "My phone's blowing up! Everyone's texting me about that video."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm sorry I ___ at you yesterday. I was tired and hungry.",
+          "answer": "I'm sorry I blew up at you yesterday. I was tired and hungry.",
+          "ru": "Прости, что вчера на тебя сорвался. Я был уставший и голодный."
+        },
+        {
+          "text": "In the last scene, the bad guy's ship blows ___.",
+          "answer": "In the last scene, the bad guy's ship blows up.",
+          "ru": "В последней сцене корабль злодея взрывается."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do when someone on your team breaks the release?” You never shout. First you find the cause together.",
+          "ru": "На собеседовании: «Что вы делаете, если кто-то из команды сломал релиз?» Ты никогда не кричишь: сначала вы вместе находите причину.",
+          "model": "I never blow up at people. First we find the cause together, and later we talk about how to avoid it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you or someone near you last get really angry? What was the reason?",
+        "ru": "Когда ты или кто-то рядом последний раз по-настоящему вышел из себя? Из-за чего?"
+      },
+      "examples": [
+        {
+          "en": "Dad's going to blow up when he sees the car.",
+          "ru": "Папа взорвётся, когда увидит машину."
+        },
+        {
+          "en": "Something in the lab blew up, but nobody was hurt.",
+          "ru": "В лаборатории что-то взорвалось, но никто не пострадал."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.shut-up",
+      "kind": "phrasal",
+      "form": "shut up",
+      "variants": ["shutting up", "shuts up"],
+      "cefr": "B1",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Careful: Shut up! is rude. Only close friends say it to each other as a joke. The polite way is Could you be quiet, please? Friends also say Shut up! when they hear amazing news: “No way!”",
+        "ru": "Осторожно: Shut up! — грубое «Заткнись!» В шутку так говорят только близкие друзья. Вежливо — Could you be quiet, please? Ещё друзья так реагируют на невероятную новость: «Да ладно!»"
+      },
+      "cues": [
+        {
+          "en": "You're watching the final with your brother, and he talks all the time. You two are always rude to each other as a joke. What do you say?",
+          "ru": "Ты смотришь финал с братом, а он болтает без остановки. Вы с ним в шутку всегда друг другу грубите. Что ты скажешь?",
+          "answer": "Dude, shut up! I can't hear a thing."
+        },
+        {
+          "en": "Your best friend says she's just won a car. You can't believe it. React with a rude phrase that friends use for amazing news.",
+          "ru": "Лучшая подруга говорит, что только что выиграла машину. Ты не веришь своим ушам. Отреагируй грубоватой фразой, которой друзья встречают потрясающие новости.",
+          "answer": "Shut up! Are you serious?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The guy behind us wouldn't ___ during the whole movie.",
+          "answer": "The guy behind us wouldn't shut up during the whole movie.",
+          "ru": "Парень позади нас не затыкался весь фильм."
+        },
+        {
+          "text": "I told my brother to shut ___, and now I feel bad about it.",
+          "answer": "I told my brother to shut up, and now I feel bad about it.",
+          "ru": "Я велел брату заткнуться, и теперь мне неловко."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a party, you made a bad joke, tried to explain it, and it got worse with every word. Tell a close friend and laugh at yourself.",
+          "ru": "На вечеринке ты неудачно пошутил, начал объяснять, и с каждым словом становилось только хуже. Расскажи близкому другу и посмейся над собой.",
+          "model": "I kept explaining the joke, and it got worse and worse. I really should have just shut up."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Someone is talking loudly behind you at the movies. What do you say or do? Why not use the rude phrase?",
+        "ru": "В кино кто-то громко разговаривает у тебя за спиной. Что ты скажешь или сделаешь? Почему не стоит говорить грубую фразу?"
+      },
+      "examples": [
+        {
+          "en": "The neighbor's dog won't shut up tonight.",
+          "ru": "Соседская собака сегодня никак не заткнётся."
+        },
+        {
+          "en": "Shut up! You got the job?",
+          "ru": "Да ладно! Тебя взяли?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.hold-back",
+      "kind": "phrasal",
+      "form": "hold … back",
+      "variants": ["held … back", "holding … back", "holds … back"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Hold someone back = stop them from moving forward: Fear is holding me back. Hold back tears = not let yourself cry. Don't hold back = say or do everything you want. The past is held.",
+        "ru": "Hold someone back — мешать двигаться вперёд: Fear is holding me back. Hold back tears — сдерживать слёзы. Don't hold back — «не стесняйся, говори как есть». Прошедшее — held."
+      },
+      "cues": [
+        {
+          "en": "A colleague writes great code but is afraid to speak at meetings, so he never gets promoted. Explain what his problem is.",
+          "ru": "Коллега пишет отличный код, но боится выступать на встречах, поэтому его не повышают. Объясни, в чём его проблема.",
+          "answer": "His fear of speaking is holding him back."
+        },
+        {
+          "en": "You've practiced your conference talk in front of a friend. You want her full opinion, even the bad parts. Ask her to be honest.",
+          "ru": "Ты отрепетировал перед подругой доклад для конференции. Тебе нужно её полное мнение, даже неприятное. Попроси быть честной.",
+          "answer": "Be honest with me. Don't hold back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You'd be a great team lead. What's ___ you back?",
+          "answer": "You'd be a great team lead. What's holding you back?",
+          "ru": "Из тебя вышел бы отличный тимлид. Что тебя останавливает?"
+        },
+        {
+          "text": "The ending was so sad that I couldn't hold ___ my tears.",
+          "answer": "The ending was so sad that I couldn't hold back my tears.",
+          "ru": "Конец был такой грустный, что я не смог сдержать слёзы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why are you improving your English?” You're strong technically, but because of the language you couldn't join international teams.",
+          "ru": "На собеседовании: «Почему вы подтягиваете английский?» Технически ты силён, но из-за языка не мог попасть в международные команды.",
+          "model": "My technical skills are strong, but my English was holding me back. Now I practice every day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What stops you from doing something you've wanted to do for a long time?",
+        "ru": "Что мешает тебе сделать то, чего ты давно хочешь?"
+      },
+      "examples": [
+        {
+          "en": "Old code is holding the whole team back.",
+          "ru": "Старый код тормозит всю команду."
+        },
+        {
+          "en": "She held back a smile when he dropped the cake.",
+          "ru": "Она сдержала улыбку, когда он уронил торт."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.let-down",
+      "kind": "phrasal",
+      "form": "let … down",
+      "variants": ["letting … down", "lets … down"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Let someone down = not do what they expected from you. The person usually goes in the middle: Don't let me down. The past is also let. I felt let down = I was disappointed in someone.",
+        "ru": "Let someone down — подвести кого-то. Человек обычно в середине: Don't let me down — «Не подведи меня». Прошедшее — тоже let. I felt let down — «Я чувствовал, что меня подвели»."
+      },
+      "cues": [
+        {
+          "en": "You promised to help a friend move on Saturday, but you're sick. You feel bad about it. Call him and apologize.",
+          "ru": "Ты обещал другу помочь с переездом в субботу, но заболел. Тебе неловко. Позвони ему и извинись.",
+          "answer": "I'm really sorry to let you down, but I'm sick. Can I help you next weekend?"
+        },
+        {
+          "en": "A new manager asks if she can give Dan an urgent task. In three years, Dan has always done what he promised. Tell her.",
+          "ru": "Новая начальница спрашивает, можно ли дать Дэну срочную задачу. За три года Дэн всегда делал то, что обещал. Скажи ей об этом.",
+          "answer": "Sure, you can count on Dan. He's never let us down."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I trusted you with one simple thing, and you ___ me down.",
+          "answer": "I trusted you with one simple thing, and you let me down.",
+          "ru": "Я доверил тебе одно простое дело, а ты меня подвёл."
+        },
+        {
+          "text": "Thanks for believing in me. I won't let you ___.",
+          "answer": "Thanks for believing in me. I won't let you down.",
+          "ru": "Спасибо, что веришь в меня. Я тебя не подведу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why should we choose you?” Say that people can count on you, and give an example: you've never missed a release date.",
+          "ru": "На собеседовании: «Почему мы должны выбрать вас?» Скажи, что на тебя можно положиться, и приведи пример: ты ни разу не сорвал дату релиза.",
+          "model": "You can count on me. In five years, I've never let my team down on a release date."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a promise about the future.",
+            "ru": "Преврати это в обещание на будущее."
+          },
+          "source": "I didn't let you down.",
+          "model": "I won't let you down."
+        }
+      ],
+      "own": {
+        "en": "Tell about a time when someone disappointed you, or you disappointed someone. What happened next?",
+        "ru": "Расскажи, как кто-то не оправдал твоих ожиданий или ты — чужих. Что было потом?"
+      },
+      "examples": [
+        {
+          "en": "The battery let me down in the middle of the call.",
+          "ru": "Батарея подвела меня посреди звонка."
+        },
+        {
+          "en": "He feels that he let his parents down.",
+          "ru": "Ему кажется, что он подвёл родителей."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.come-around",
+      "kind": "phrasal",
+      "form": "come around",
+      "variants": ["came around", "coming around", "comes around"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Come around = change your mind and finally agree, after being against something. Use to before the idea: She came around to the plan. It takes time; it's not a quick yes.",
+        "ru": "Come around — передумать и в конце концов согласиться, хотя сначала был против. Перед идеей — to: She came around to the plan. Это происходит не сразу, а со временем."
+      },
+      "cues": [
+        {
+          "en": "Your dad was against your move to another city, but after a few months he likes the idea. Tell a friend how his opinion changed.",
+          "ru": "Папа был против твоего переезда в другой город, но через несколько месяцев эта идея ему нравится. Расскажи другу, как изменилось его мнение.",
+          "answer": "He was against it at first, but he's finally come around."
+        },
+        {
+          "en": "Your team doesn't want to try pair programming. You're sure they'll like it after a week or two. Tell your worried manager.",
+          "ru": "Команда не хочет пробовать парное программирование. Ты уверен, что через неделю-другую им понравится. Скажи это обеспокоенному менеджеру.",
+          "answer": "Give them a week or two. They'll come around."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She hated the new design at first, but she's slowly ___ to it.",
+          "answer": "She hated the new design at first, but she's slowly coming around to it.",
+          "ru": "Сначала новый дизайн ей ужасно не нравился, но постепенно она к нему привыкает."
+        },
+        {
+          "text": "My wife wanted a cat. I said no for a year, and then I came ___.",
+          "answer": "My wife wanted a cat. I said no for a year, and then I came around.",
+          "ru": "Жена хотела кошку. Я год говорил «нет», а потом сдался."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time you convinced someone.” Your lead was against coroutines. You built a small demo, and he changed his mind.",
+          "ru": "На собеседовании: «Расскажите, как вы кого-то убедили». Твой лид был против корутин. Ты сделал небольшое демо, и он передумал.",
+          "model": "My lead was against coroutines, so I built a small demo. When he saw how simple the code was, he came around."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What food, app or idea didn't you like at first, but now you do? What changed?",
+        "ru": "Какая еда, приложение или идея сначала тебе не нравились, а теперь нравятся? Что изменилось?"
+      },
+      "examples": [
+        {
+          "en": "Don't push him. He'll come around.",
+          "ru": "Не дави на него. Он ещё согласится."
+        },
+        {
+          "en": "Grandpa came around to video calls, and now he calls every day.",
+          "ru": "Дедушка наконец оценил видеозвонки и теперь звонит каждый день."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.stand-up-for",
+      "kind": "phrasal",
+      "form": "stand up for …",
+      "variants": ["stood up for …", "standing up for …", "stands up for …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Stand up for = defend a person or an idea when others attack it: stand up for a friend, stand up for yourself. The past is stood. Without for, stand up just means “get on your feet.”",
+        "ru": "Stand up for — заступиться за человека, отстоять идею: stand up for a friend, stand up for yourself — «постоять за себя». Прошедшее — stood. Без for stand up — просто «встать»."
+      },
+      "cues": [
+        {
+          "en": "At a meeting, people blamed a junior developer for a bug that wasn't his. You defended him. Tell a friend what you did.",
+          "ru": "На встрече джуна обвинили в баге, который был не его. Ты его защитил. Расскажи другу, что ты сделал.",
+          "answer": "Everyone was blaming the junior, so I stood up for him."
+        },
+        {
+          "en": "People are often rude to a friend of yours, and she never says anything back. Give her some advice.",
+          "ru": "Твоей подруге часто грубят, а она никогда не отвечает. Дай ей совет.",
+          "answer": "You need to stand up for yourself. Don't let them talk to you like that."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for ___ me in there. Nobody else said a word.",
+          "answer": "Thanks for standing up for me in there. Nobody else said a word.",
+          "ru": "Спасибо, что заступился за меня. Больше никто и слова не сказал."
+        },
+        {
+          "text": "My older sister always stood up ___ me at school.",
+          "answer": "My older sister always stood up for me at school.",
+          "ru": "В школе старшая сестра всегда за меня заступалась."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “A manager wants to release a version with serious bugs. What do you do?” You defend quality, calmly and with numbers.",
+          "ru": "На собеседовании: «Менеджер хочет выпустить версию с серьёзными багами. Что вы сделаете?» Ты защищаешь качество — спокойно и с цифрами.",
+          "model": "I stand up for quality, but calmly. I show the crash numbers and explain what we risk."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you last defend someone, or when did someone defend you? Tell the story.",
+        "ru": "Когда ты последний раз кого-то защищал или кто-то защищал тебя? Расскажи эту историю."
+      },
+      "examples": [
+        {
+          "en": "She always stands up for what she believes in.",
+          "ru": "Она всегда отстаивает то, во что верит."
+        },
+        {
+          "en": "Kids should learn to stand up for themselves.",
+          "ru": "Дети должны учиться постоять за себя."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.make-up",
+      "kind": "phrasal",
+      "form": "make up",
+      "variants": ["made up", "making up", "makes up", "make … up", "made … up", "making … up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Make up (with someone) = become friends again after a fight. Make something up = invent a story or an excuse: He made it up. Don't confuse it with make up your mind = decide.",
+        "ru": "Make up (with someone) — помириться. Make something up — выдумать историю или отговорку: He made it up — «Он это выдумал». Не путай с make up your mind — «решить»."
+      },
+      "cues": [
+        {
+          "en": "Two friends of yours had a fight and didn't talk for a month. Now everything is fine between them again. Tell your sister.",
+          "ru": "Двое твоих друзей поссорились и месяц не разговаривали. Теперь у них снова всё хорошо. Расскажи сестре.",
+          "answer": "Good news: they finally made up!"
+        },
+        {
+          "en": "A coworker was late and told the boss about a broken elevator. But the elevator was fine: the story wasn't true. Tell a friend.",
+          "ru": "Коллега опоздал и рассказал начальнику про сломанный лифт. Но лифт работал: история была неправдой. Расскажи другу.",
+          "answer": "The elevator was fine. He made the whole story up!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "They fight every Sunday and ___ by Monday morning.",
+          "answer": "They fight every Sunday and make up by Monday morning.",
+          "ru": "Они ссорятся каждое воскресенье, а к утру понедельника мирятся."
+        },
+        {
+          "text": "I couldn't think of a real reason, so I ___ one up.",
+          "answer": "I couldn't think of a real reason, so I made one up.",
+          "ru": "Настоящей причины я не нашёл, поэтому выдумал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Yesterday you and your wife had an argument about something silly. Tonight you want peace. Suggest a dinner out.",
+          "ru": "Вчера вы с женой поссорились из-за ерунды. Сегодня вечером ты хочешь мира. Предложи поужинать где-нибудь.",
+          "model": "I don't want to fight. Let's make up. How about dinner at your favorite place?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "After an argument, who usually says sorry first in your family? How?",
+        "ru": "Кто в твоей семье обычно первым просит прощения после ссоры? Как?"
+      },
+      "examples": [
+        {
+          "en": "Grandpa used to make up a new story for us every night.",
+          "ru": "Дедушка каждый вечер придумывал для нас новую сказку."
+        },
+        {
+          "en": "Have you two made up yet?",
+          "ru": "Вы уже помирились?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-emotions.calm-down",
+      "kind": "phrasal",
+      "form": "calm down",
+      "variants": [
+        "calmed down",
+        "calming down",
+        "calms down",
+        "calm … down",
+        "calmed … down",
+        "calms … down"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Calm down = become quiet after stress or anger. Be careful: Calm down! can make an angry person even angrier. Softer: It's okay, take a deep breath. Calm someone down = help them relax.",
+        "ru": "Calm down — успокоиться. Осторожно: Calm down! может разозлить человека ещё больше. Мягче — It's okay, take a deep breath. Calm someone down — успокоить кого-то."
+      },
+      "cues": [
+        {
+          "en": "Your brother is in a panic: he can't find his passport, and the taxi is coming in an hour. What do you say first?",
+          "ru": "Твой брат в панике: не может найти паспорт, а такси приедет через час. Что ты скажешь первым делом?",
+          "answer": "Okay, calm down. We have a whole hour. Where did you see it last?"
+        },
+        {
+          "en": "A friend asks what you do after a stressful interview. You go for a long walk because it relaxes you. Answer.",
+          "ru": "Друг спрашивает, что ты делаешь после напряжённого собеседования. Ты долго гуляешь, потому что это тебя расслабляет. Ответь.",
+          "answer": "I go for a long walk. It helps me calm down."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I was too angry to talk, so I went outside to ___.",
+          "answer": "I was too angry to talk, so I went outside to calm down.",
+          "ru": "Я был слишком зол, чтобы разговаривать, и вышел на улицу успокоиться."
+        },
+        {
+          "text": "Nothing ___ the baby down like this old song.",
+          "answer": "Nothing calms the baby down like this old song.",
+          "ru": "Ничто не успокаивает малыша так, как эта старая песня."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The server is down, and a junior developer is in tears because he thinks it's his fault. What do you say to him?",
+          "ru": "Сервер упал, и джун чуть не плачет: думает, что это из-за него. Что ты ему скажешь?",
+          "model": "Hey, it happens to everyone. Let's calm down and look at the logs together."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What helps you when you're nervous or angry? Does it always work?",
+        "ru": "Что помогает тебе, когда ты нервничаешь или злишься? Это всегда срабатывает?"
+      },
+      "examples": [
+        {
+          "en": "Let's talk when you've calmed down.",
+          "ru": "Давай поговорим, когда ты успокоишься."
+        },
+        {
+          "en": "It took me an hour to calm him down.",
+          "ru": "Мне понадобился час, чтобы его успокоить."
+        }
+      ]
+    }
+  ]
+}

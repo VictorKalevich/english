@@ -1,0 +1,711 @@
+{
+  "id": "phrasal-verbs-work-and-projects",
+  "stage": 1,
+  "order": 190,
+  "title": {
+    "en": "Phrasal verbs at work",
+    "ru": "Фразовые глаголы для работы"
+  },
+  "benefit": {
+    "en": "Talk about tasks, releases and deadlines the way your teammates do — at stand-ups and in interviews.",
+    "ru": "Говорить о задачах, релизах и сроках так, как говорят коллеги, — на стендапах и на собеседованиях."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-work-and-projects.set-up",
+      "kind": "phrasal",
+      "form": "set … up",
+      "variants": ["setting … up", "sets … up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Set up = create, prepare or arrange something so it's ready to use: set up a meeting, set up CI, set up a new phone. The past is also set up. With it or them, the small word goes in the middle: set it up. The noun is one word: setup.",
+        "ru": "Set up — создать, подготовить, настроить, чтобы всё было готово: set up a meeting — назначить встречу, set up CI — настроить CI, set up a new phone — настроить телефон. Прошедшее — тоже set up. С it и them — в середине: set it up. Существительное — слитно: setup."
+      },
+      "cues": [
+        {
+          "en": "A new developer joins your team on Monday. Say you'll help them get their laptop and tools ready.",
+          "ru": "В понедельник в команду приходит новый разработчик. Скажи, что поможешь ему подготовить ноутбук и инструменты к работе.",
+          "answer": "I'll help him set up his laptop and all the tools on Monday."
+        },
+        {
+          "en": "You and a designer need to talk about the new screen. Offer to arrange a call for tomorrow.",
+          "ru": "Тебе с дизайнером нужно обсудить новый экран. Предложи организовать созвон на завтра.",
+          "answer": "I'll set up a call for tomorrow morning."
+        },
+        {
+          "en": "Your parents bought a smart TV and can't get it working. Offer to come on Saturday and help.",
+          "ru": "Родители купили смарт-телевизор и не могут с ним разобраться. Предложи приехать в субботу и помочь.",
+          "answer": "I'll come over on Saturday and set it up for you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ a new CI pipeline last month, and builds are twice as fast now.",
+          "answer": "We set up a new CI pipeline last month, and builds are twice as fast now.",
+          "ru": "В прошлом месяце мы настроили новый CI-пайплайн, и теперь сборки вдвое быстрее."
+        },
+        {
+          "text": "Can you set ___ a meeting with the backend team?",
+          "answer": "Can you set up a meeting with the backend team?",
+          "ru": "Можешь назначить встречу с бэкенд-командой?"
+        },
+        {
+          "text": "It took me a whole day to set everything ___.",
+          "answer": "It took me a whole day to set everything up.",
+          "ru": "У меня целый день ушёл на то, чтобы всё настроить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: \"What did you do in your first month on your last project?\" You created the architecture, the CI and the code style rules.",
+          "ru": "Интервьюер спрашивает: «Чем вы занимались в первый месяц на прошлом проекте?» Ты заложил архитектуру, CI и правила оформления кода.",
+          "model": "In the first month, I set up the architecture, the CI pipeline and the code style rules."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a polite request.",
+            "ru": "Преврати это в вежливую просьбу."
+          },
+          "source": "Set up the meeting.",
+          "model": "Could you set up the meeting, please?"
+        }
+      ],
+      "own": {
+        "en": "Tell about something you got ready from scratch: a home office, a new phone, a project or a trip.",
+        "ru": "Расскажи о чём-то, что ты подготовил с нуля: рабочее место, новый телефон, проект или поездку."
+      },
+      "examples": [
+        {
+          "en": "Setting up the project took longer than writing the first feature.",
+          "ru": "Настройка проекта заняла больше времени, чем первая фича."
+        },
+        {
+          "en": "Let's set up a quick call and talk it through.",
+          "ru": "Давай устроим короткий созвон и всё обсудим."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.roll-out",
+      "kind": "phrasal",
+      "form": "roll … out",
+      "variants": ["rolled … out", "rolling … out", "rolls … out"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Roll out = release something new to users or people, often step by step: first to 5% of users, then to everyone. The noun is rollout: a slow rollout.",
+        "ru": "Roll out — выкатить, запустить что-то новое для пользователей или людей, часто постепенно: сначала на 5%, потом на всех. Существительное — rollout: a slow rollout — постепенная раскатка."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks about the new search. It already works for 10% of users, and next week it will work for everyone.",
+          "ru": "Менеджер спрашивает про новый поиск. Он уже работает у 10% пользователей, а на следующей неделе будет у всех.",
+          "answer": "It's live for 10% of users now. We'll roll it out to everyone next week."
+        },
+        {
+          "en": "A friend asks why their banking app looks different from yours. The bank is updating its users in groups.",
+          "ru": "Друг спрашивает, почему его банковское приложение выглядит не так, как твоё. Банк обновляет пользователей по группам.",
+          "answer": "They're rolling out the new design slowly. You'll get it soon."
+        },
+        {
+          "en": "An interviewer asks how your team releases risky features. Explain your usual approach: small groups of users first.",
+          "ru": "Интервьюер спрашивает, как ваша команда выпускает рискованные фичи. Объясни ваш обычный подход: сначала небольшие группы пользователей.",
+          "answer": "We roll them out step by step: first to 5% of users, then to everyone."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ the update to all users on Tuesday.",
+          "answer": "We rolled out the update to all users on Tuesday.",
+          "ru": "Во вторник мы выкатили обновление на всех пользователей."
+        },
+        {
+          "text": "The company is rolling ___ a new vacation policy next month.",
+          "answer": "The company is rolling out a new vacation policy next month.",
+          "ru": "Со следующего месяца в компании вводят новые правила отпусков."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a stand-up, someone asks about the new payment screen. After the first 20% of users, the crash numbers look fine.",
+          "ru": "На стендапе спрашивают про новый экран оплаты. После первых 20% пользователей с крашами всё в порядке.",
+          "model": "The crash rate looks fine at 20%, so I think we can keep rolling it out today."
+        },
+        {
+          "en": "In an interview: \"Tell me about a release that went wrong.\" A new version caused crashes, and you stopped it at 5% of users.",
+          "ru": "На собеседовании: «Расскажите о релизе, который пошёл не так». Новая версия вызвала краши, и ты остановил её на 5% пользователей.",
+          "model": "We rolled out a new version, and crashes went up. Luckily, it was only at 5%, so we stopped it and fixed the bug."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe a change at work, in your city or in an app you use that came step by step.",
+        "ru": "Опиши изменение на работе, в твоём городе или в приложении, которым ты пользуешься, которое вводили постепенно."
+      },
+      "examples": [
+        {
+          "en": "We usually roll out new features on Tuesdays, never on Fridays.",
+          "ru": "Новые фичи мы обычно выкатываем по вторникам и никогда — по пятницам."
+        },
+        {
+          "en": "The city is rolling out new electric buses this year.",
+          "ru": "В этом году город запускает новые электробусы."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.take-over",
+      "kind": "phrasal",
+      "form": "take over",
+      "variants": ["took over", "taking over", "takes over", "taken over"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Take over = start being responsible for something that someone else had before: I took over the project when the lead left. Without an object, it means 'continue for someone': Can you take over for a minute?",
+        "ru": "Take over — взять на себя то, за что раньше отвечал другой: I took over the project when the lead left — «Я принял проект, когда ушёл лид». Без дополнения — «подменить»: Can you take over for a minute? — «Подменишь меня на минутку?»"
+      },
+      "cues": [
+        {
+          "en": "A colleague is going on vacation for two weeks. Offer to handle their tasks while they're away.",
+          "ru": "Коллега уходит в отпуск на две недели. Предложи заняться его задачами, пока его нет.",
+          "answer": "Don't worry, I can take over your tasks while you're away."
+        },
+        {
+          "en": "An interviewer asks how you became a team lead. The old lead left, and the team became yours.",
+          "ru": "Интервьюер спрашивает, как ты стал тимлидом. Прежний лид ушёл, и команда перешла к тебе.",
+          "answer": "Our team lead left last year, and I took over the team."
+        },
+        {
+          "en": "You're on a long drive with a friend, and you're tired. Ask them to drive for a while.",
+          "ru": "Вы с другом в долгой поездке на машине, и ты устал. Попроси его посидеть за рулём.",
+          "answer": "I'm getting tired. Can you take over for a while?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When Anna left, Mark ___ her project.",
+          "answer": "When Anna left, Mark took over her project.",
+          "ru": "Когда Анна ушла, её проект принял Марк."
+        },
+        {
+          "text": "Can you take ___ the call? I have to step out for a minute.",
+          "answer": "Can you take over the call? I have to step out for a minute.",
+          "ru": "Можешь повести созвон? Мне нужно на минуту выйти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Have you ever worked with old code?\" Another team gave you a five-year-old app with no tests.",
+          "ru": "На собеседовании: «Приходилось работать со старым кодом?» Тебе от другой команды достался пятилетний проект без тестов.",
+          "model": "Yes. I took over a five-year-old app from another team. There were no tests, so I started by writing some."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past.",
+            "ru": "Скажи в прошедшем времени."
+          },
+          "source": "She takes over the release process.",
+          "model": "She took over the release process."
+        }
+      ],
+      "own": {
+        "en": "Tell about a time someone else's work, team or role became yours.",
+        "ru": "Расскажи о случае, когда к тебе перешла чужая работа, команда или роль."
+      },
+      "examples": [
+        {
+          "en": "I took over the Android app after the first developer left.",
+          "ru": "Я принял Android-приложение после того, как ушёл первый разработчик."
+        },
+        {
+          "en": "Can you take over? I need to answer this call.",
+          "ru": "Подменишь меня? Мне надо ответить на звонок."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.take-on",
+      "kind": "phrasal",
+      "form": "take on",
+      "variants": ["took on", "taking on", "takes on", "taken on"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Take on = agree to do a job or accept a responsibility: take on a new project, take on more work. Take over is different: you get something that another person had before.",
+        "ru": "Take on — взяться за работу, взять на себя ответственность: take on a new project, take on more work. Take over — другое: тебе переходит то, что раньше было у другого человека."
+      },
+      "cues": [
+        {
+          "en": "Your manager offers you a new project, but you're already very busy. Say no politely.",
+          "ru": "Менеджер предлагает тебе новый проект, но ты и так очень загружен. Вежливо откажись.",
+          "answer": "I'd love to, but I can't take on anything else right now."
+        },
+        {
+          "en": "An interviewer asks how you grew in your last job. You started leading code reviews and mentoring juniors.",
+          "ru": "Интервьюер спрашивает, как ты вырос на прошлой работе. Ты начал вести код-ревью и менторить джунов.",
+          "answer": "I took on more responsibility: I started leading code reviews and mentoring juniors."
+        },
+        {
+          "en": "A friend says yes to every request and is always stressed. Give them some advice.",
+          "ru": "Друг соглашается на любую просьбу и вечно в стрессе. Дай ему совет.",
+          "answer": "You're taking on too much. It's okay to say no sometimes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't want to ___ too many tasks before my vacation.",
+          "answer": "I don't want to take on too many tasks before my vacation.",
+          "ru": "Не хочу набирать слишком много задач перед отпуском."
+        },
+        {
+          "text": "She took ___ the role of Scrum Master last year.",
+          "answer": "She took on the role of Scrum Master last year.",
+          "ru": "В прошлом году она взяла на себя роль скрам-мастера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Why should we hire you?\" Say you're not afraid of hard tasks, and give an example.",
+          "ru": "На собеседовании: «Почему мы должны взять именно вас?» Скажи, что не боишься сложных задач, и приведи пример.",
+          "model": "I'm not afraid of hard problems. In my last job, I took on the move to Compose and finished it in three months."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a new responsibility you agreed to at work or at home.",
+        "ru": "Расскажи о новой обязанности, за которую ты взялся на работе или дома."
+      },
+      "examples": [
+        {
+          "en": "We can't take on any new clients until spring.",
+          "ru": "До весны мы не можем брать новых клиентов."
+        },
+        {
+          "en": "I took on the release process because nobody else wanted it.",
+          "ru": "Я взялся за релизный процесс, потому что больше никто не хотел."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.fill-out",
+      "kind": "phrasal",
+      "form": "fill … out",
+      "variants": ["filled … out", "filling … out", "fills … out"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Fill out = write the needed information in a form: fill out a form, an application, a survey. In British English people often say fill in. With it, the small word goes in the middle: fill it out.",
+        "ru": "Fill out — заполнить анкету, заявление, опрос. В британском английском чаще говорят fill in. С it — в середине: fill it out."
+      },
+      "cues": [
+        {
+          "en": "You're at a new doctor's office. The receptionist gives you a page of questions. Ask if you should do it now.",
+          "ru": "Ты впервые пришёл в клинику. Администратор даёт тебе лист с вопросами. Спроси, нужно ли сделать это сейчас.",
+          "answer": "Should I fill this out now, or can I do it at home?"
+        },
+        {
+          "en": "A friend asks about your job application. You had to answer twenty questions about yourself on the website.",
+          "ru": "Друг спрашивает, как там твой отклик на вакансию. Тебе пришлось ответить на сайте на двадцать вопросов о себе.",
+          "answer": "I had to fill out a really long form with twenty questions."
+        },
+        {
+          "en": "HR wants feedback about the office through a short survey. Remind your teammates.",
+          "ru": "HR просит оставить отзыв об офисе через короткий опрос. Напомни коллегам.",
+          "answer": "Hey, don't forget to fill out the office survey. It only takes five minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Please ___ this form and sign at the bottom.",
+          "answer": "Please fill out this form and sign at the bottom.",
+          "ru": "Пожалуйста, заполните эту форму и распишитесь внизу."
+        },
+        {
+          "text": "I filled ___ the visa application three times because of one mistake.",
+          "answer": "I filled out the visa application three times because of one mistake.",
+          "ru": "Я трижды заполнял анкету на визу из-за одной ошибки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Users can't finish signing up in your app: the last step asks for too much information. Suggest a fix to the team.",
+          "ru": "Пользователи не могут закончить регистрацию в вашем приложении: на последнем шаге просят слишком много данных. Предложи команде решение.",
+          "model": "People don't want to fill out ten fields just to sign up. Let's ask only for the email first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about the most annoying form or application you've ever had to complete.",
+        "ru": "Расскажи о самой неприятной анкете или заявлении, которые тебе приходилось заполнять."
+      },
+      "examples": [
+        {
+          "en": "I spent the whole morning filling out tax forms.",
+          "ru": "Я всё утро заполнял налоговые бумаги."
+        },
+        {
+          "en": "Fill out the bug report template, or QA won't even look at it.",
+          "ru": "Заполни шаблон баг-репорта, иначе QA его даже не откроет."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.catch-up",
+      "kind": "phrasal",
+      "form": "catch up",
+      "variants": ["caught up", "catching up", "catches up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Catch up = get up to date. Catch up on something = do what you didn't have time for: catch up on emails. Catch up with someone = reach them, or meet and share news: Let's catch up next week.",
+        "ru": "Catch up — наверстать, догнать. Catch up on something — разобрать то, на что не хватило времени: catch up on emails. Catch up with someone — догнать кого-то или встретиться и обменяться новостями: Let's catch up next week."
+      },
+      "cues": [
+        {
+          "en": "You were sick for three days. Your manager asks how you are. Say you need today to go through all the messages and tasks.",
+          "ru": "Ты три дня болел. Менеджер спрашивает, как ты. Скажи, что сегодня тебе нужно разобрать все сообщения и задачи.",
+          "answer": "I'm better, thanks. I just need today to catch up on messages and tasks."
+        },
+        {
+          "en": "You meet an old friend on the street, but you're in a hurry. Suggest having coffee this week and talking properly.",
+          "ru": "Ты встретил на улице старого друга, но спешишь. Предложи выпить кофе на этой неделе и нормально поговорить.",
+          "answer": "I'm in a hurry, but let's grab coffee and catch up this week!"
+        },
+        {
+          "en": "Your friend is walking too fast on a hike, and you're far behind. Ask them to wait.",
+          "ru": "Друг в походе идёт слишком быстро, а ты сильно отстал. Попроси подождать.",
+          "answer": "Wait for me! I can't catch up with you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm going to spend the weekend ___ on sleep.",
+          "answer": "I'm going to spend the weekend catching up on sleep.",
+          "ru": "Все выходные я собираюсь отсыпаться."
+        },
+        {
+          "text": "We haven't talked in ages. We should catch ___ soon.",
+          "answer": "We haven't talked in ages. We should catch up soon.",
+          "ru": "Мы сто лет не разговаривали. Надо бы встретиться и поболтать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're back from a two-week vacation. At the stand-up, say what you'll do today.",
+          "ru": "Ты вернулся из двухнедельного отпуска. На стендапе скажи, чем займёшься сегодня.",
+          "model": "I'm back from vacation, so today I'm mostly catching up on emails and pull requests."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past.",
+            "ru": "Скажи в прошедшем времени."
+          },
+          "source": "I'm catching up on my emails.",
+          "model": "I caught up on my emails."
+        }
+      ],
+      "own": {
+        "en": "Tell what you do when you fall behind: at work, in your studies or with friends.",
+        "ru": "Расскажи, что ты делаешь, когда отстаёшь: на работе, в учёбе или в общении с друзьями."
+      },
+      "examples": [
+        {
+          "en": "Let's catch up after the meeting. I have a few questions.",
+          "ru": "Давай пересечёмся после встречи, у меня пара вопросов."
+        },
+        {
+          "en": "I missed two lessons, so I need to catch up.",
+          "ru": "Я пропустил два урока, так что надо наверстать."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.keep-up",
+      "kind": "phrasal",
+      "form": "keep up",
+      "variants": ["kept up", "keeping up", "keeps up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Keep up = go as fast as others, or follow changes as they happen: keep up with the news, keep up with the class. Keep up the good work! means 'continue doing so well'.",
+        "ru": "Keep up — не отставать, успевать: keep up with the news — следить за новостями, keep up with the class — успевать за группой. Keep up the good work! — «Так держать!»."
+      },
+      "cues": [
+        {
+          "en": "Android changes so fast: new libraries every month. Tell a friend it's hard to follow everything.",
+          "ru": "Android меняется очень быстро: каждый месяц новые библиотеки. Скажи другу, что за всем трудно уследить.",
+          "answer": "It's hard to keep up with all the new libraries."
+        },
+        {
+          "en": "Your English teacher is speaking too fast for you. Tell them.",
+          "ru": "Учитель английского говорит для тебя слишком быстро. Скажи ему об этом.",
+          "answer": "Sorry, could you speak a bit slower? I can't keep up."
+        },
+        {
+          "en": "A junior on your team did a great job on a hard task. Praise them and ask them to continue like this.",
+          "ru": "Джун в твоей команде отлично справился со сложной задачей. Похвали его и попроси продолжать в том же духе.",
+          "answer": "Great job on this! Keep up the good work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "How do you ___ with all the changes in Kotlin?",
+          "answer": "How do you keep up with all the changes in Kotlin?",
+          "ru": "Как ты успеваешь следить за всеми изменениями в Kotlin?"
+        },
+        {
+          "text": "He runs so fast that nobody can keep ___ with him.",
+          "answer": "He runs so fast that nobody can keep up with him.",
+          "ru": "Он бегает так быстро, что за ним никто не успевает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how you stay current with Android. You read the official blog, watch conference talks and try new APIs in small projects.",
+          "ru": "Интервьюер спрашивает, как ты следишь за новинками Android. Ты читаешь официальный блог, смотришь доклады с конференций и пробуешь новые API на маленьких проектах.",
+          "model": "To keep up with Android, I read the official blog, watch conference talks and try new APIs in small side projects."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell how you stay up to date with your field or with the news.",
+        "ru": "Расскажи, как ты следишь за новостями в своей сфере или в мире."
+      },
+      "examples": [
+        {
+          "en": "There's so much work that I can't keep up.",
+          "ru": "Работы столько, что я просто не успеваю."
+        },
+        {
+          "en": "I try to keep up with the news, but it's exhausting.",
+          "ru": "Я стараюсь следить за новостями, но это выматывает."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.back-up",
+      "kind": "phrasal",
+      "form": "back … up",
+      "variants": ["backed … up", "backing … up", "backs … up"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Back up = make a copy of files or data in case something goes wrong. The noun is one word: a backup. With it or them, the small word goes in the middle: back it up.",
+        "ru": "Back up — сделать резервную копию файлов или данных на всякий случай. Существительное — слитно: a backup. С it и them — в середине: back it up."
+      },
+      "cues": [
+        {
+          "en": "Your laptop is going to the repair shop. Say what you'll do with your files first.",
+          "ru": "Ноутбук нужно отдать в ремонт. Скажи, что сначала сделаешь со своими файлами.",
+          "answer": "I'll back up all my files before I take it in."
+        },
+        {
+          "en": "A friend lost all their photos when their phone broke. Give them advice for next time.",
+          "ru": "Друг потерял все фотографии, когда сломался телефон. Дай совет на будущее.",
+          "answer": "Next time, back up your photos to the cloud."
+        },
+        {
+          "en": "Before a big database migration, the team lead asks what you should do first.",
+          "ru": "Перед большой миграцией базы данных тимлид спрашивает, что нужно сделать в первую очередь.",
+          "answer": "First, we need to back up the database. Just in case."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Do you ___ your laptop regularly?",
+          "answer": "Do you back up your laptop regularly?",
+          "ru": "Ты регулярно делаешь бэкап ноутбука?"
+        },
+        {
+          "text": "I lost a week of work because I didn't back it ___.",
+          "answer": "I lost a week of work because I didn't back it up.",
+          "ru": "Я потерял неделю работы, потому что не сделал резервную копию."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"How does your app keep user data safe when people change phones?\" Explain that data is copied to the cloud every night.",
+          "ru": "На собеседовании: «Как ваше приложение сохраняет данные, когда пользователь меняет телефон?» Объясни, что данные каждую ночь копируются в облако.",
+          "model": "The app backs up user data to the cloud every night, so nothing is lost when someone gets a new phone."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell what you do to keep your photos and files safe.",
+        "ru": "Расскажи, что ты делаешь, чтобы не потерять фотографии и файлы."
+      },
+      "examples": [
+        {
+          "en": "My phone backs up everything automatically at night.",
+          "ru": "Мой телефон сам делает бэкап всего по ночам."
+        },
+        {
+          "en": "Always back up the database before a migration.",
+          "ru": "Перед миграцией всегда делай бэкап базы."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.shut-down",
+      "kind": "phrasal",
+      "form": "shut … down",
+      "variants": ["shutting … down", "shuts … down"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Shut down = stop working completely, or make something stop: a company, a service, a server, a computer. The past is also shut down. The noun is shutdown.",
+        "ru": "Shut down — полностью прекратить работу или остановить что-то: компанию, сервис, сервер, компьютер. Прошедшее — тоже shut down. Существительное — shutdown."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you stopped using that music app. The company closed it last year.",
+          "ru": "Друг спрашивает, почему ты больше не пользуешься тем музыкальным приложением. Компания закрыла его в прошлом году.",
+          "answer": "The company shut it down last year, so now I use something else."
+        },
+        {
+          "en": "Your laptop is acting weird. A coworker asks if you've tried restarting. Say you'll turn it fully off and start it again.",
+          "ru": "Ноутбук ведёт себя странно. Коллега спрашивает, пробовал ли ты перезагрузку. Скажи, что полностью его выключишь и включишь заново.",
+          "answer": "Not yet. I'll shut it down and start it again."
+        },
+        {
+          "en": "The old server costs a lot, and nobody uses it. Suggest getting rid of it.",
+          "ru": "Старый сервер стоит дорого, и им никто не пользуется. Предложи от него избавиться.",
+          "answer": "Nobody uses that old server. Let's just shut it down."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The factory ___ after forty years, and hundreds of people lost their jobs.",
+          "answer": "The factory shut down after forty years, and hundreds of people lost their jobs.",
+          "ru": "Завод закрылся после сорока лет работы, и сотни людей остались без работы."
+        },
+        {
+          "text": "Don't forget to shut ___ your computer before you leave.",
+          "answer": "Don't forget to shut down your computer before you leave.",
+          "ru": "Не забудь выключить компьютер перед уходом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Why did you leave your last company?\" The startup had no money left and closed.",
+          "ru": "На собеседовании: «Почему вы ушли из прошлой компании?» У стартапа закончились деньги, и он закрылся.",
+          "model": "The startup ran out of money and shut down, so the whole team had to find new jobs."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a shop, café or app you liked that doesn't exist anymore.",
+        "ru": "Расскажи о магазине, кафе или приложении, которое тебе нравилось, но которого больше нет."
+      },
+      "examples": [
+        {
+          "en": "They shut down the old API in March, so we had to migrate fast.",
+          "ru": "Старый API отключили в марте, так что мигрировать пришлось быстро."
+        },
+        {
+          "en": "My favorite bookstore shut down during the pandemic.",
+          "ru": "Мой любимый книжный закрылся во время пандемии."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-work-and-projects.get-back",
+      "kind": "phrasal",
+      "form": "get back",
+      "variants": ["got back", "getting back", "gets back", "gotten back"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Get back = return, come home: When did you get back? Get back to someone = answer them later, when you know more: I'll get back to you on that. It's a polite way to say you need time.",
+        "ru": "Get back — вернуться, приехать обратно: When did you get back? — «Когда ты вернулся?». Get back to someone — ответить позже, когда будет ясность: I'll get back to you on that — «Я вернусь к вам с ответом». Вежливый способ взять время."
+      },
+      "cues": [
+        {
+          "en": "A client asks about the release date, but you need to check with the team first. Promise an answer tomorrow.",
+          "ru": "Клиент спрашивает о дате релиза, но тебе сначала нужно уточнить у команды. Пообещай ответить завтра.",
+          "answer": "Let me check with the team and get back to you tomorrow."
+        },
+        {
+          "en": "A friend asks when you'll be home from your business trip. You land on Sunday night.",
+          "ru": "Друг спрашивает, когда ты будешь дома после командировки. Ты прилетаешь в воскресенье вечером.",
+          "answer": "I get back on Sunday night."
+        },
+        {
+          "en": "A recruiter wrote to you a week ago, and you still haven't answered. Apologize.",
+          "ru": "Рекрутер написал тебе неделю назад, а ты так и не ответил. Извинись.",
+          "answer": "Sorry it took me so long to get back to you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll ___ to you as soon as I have the numbers.",
+          "answer": "I'll get back to you as soon as I have the numbers.",
+          "ru": "Я вернусь к вам, как только у меня будут цифры."
+        },
+        {
+          "text": "We got ___ from the trip really late last night.",
+          "answer": "We got back from the trip really late last night.",
+          "ru": "Вчера мы вернулись из поездки очень поздно."
+        },
+        {
+          "text": "Okay, let's get ___ to work. We have a lot to do.",
+          "answer": "Okay, let's get back to work. We have a lot to do.",
+          "ru": "Ладно, давайте вернёмся к работе. Дел ещё много."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the recruiter asks about your salary expectations. You'd like to think about it first.",
+          "ru": "В конце собеседования рекрутер спрашивает о твоих ожиданиях по зарплате. Ты хочешь сначала подумать.",
+          "model": "Can I think about it and get back to you by Friday?"
+        },
+        {
+          "en": "At sprint planning, someone asks how long a task will take. You need to look at the code first.",
+          "ru": "На планировании спринта спрашивают, сколько займёт задача. Тебе сначала нужно посмотреть код.",
+          "model": "I need to look at the code first. I'll get back to you after lunch."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it more polite and professional.",
+            "ru": "Скажи вежливее и профессиональнее."
+          },
+          "source": "I don't know. Ask me later.",
+          "model": "I'm not sure yet. Let me check and get back to you."
+        }
+      ],
+      "own": {
+        "en": "Tell about a time you needed some time before answering someone, and what you said.",
+        "ru": "Расскажи, когда тебе понадобилось время, прежде чем кому-то ответить, и что ты сказал."
+      },
+      "examples": [
+        {
+          "en": "Thanks for the offer. I'll get back to you by Monday.",
+          "ru": "Спасибо за предложение. Я отвечу до понедельника."
+        },
+        {
+          "en": "When did you get back from Mexico?",
+          "ru": "Когда ты вернулся из Мексики?"
+        }
+      ]
+    }
+  ]
+}

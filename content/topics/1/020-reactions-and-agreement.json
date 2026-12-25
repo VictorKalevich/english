@@ -1,0 +1,1135 @@
+{
+  "id": "reactions-and-agreement",
+  "stage": 1,
+  "order": 20,
+  "title": {
+    "en": "Reactions and agreement",
+    "ru": "Реакции и согласие"
+  },
+  "benefit": {
+    "en": "React naturally while someone talks: show you understand, agree, feel surprised or care.",
+    "ru": "Живо реагировать на слова собеседника: показать, что понял, согласен, удивлён или сочувствуешь."
+  },
+  "items": [
+    {
+      "id": "reactions-and-agreement.that-makes-sense",
+      "kind": "formula",
+      "form": "That makes sense",
+      "variants": ["Makes sense"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A teammate explains why the app crashes on old phones. Now the reason is clear to you. React.",
+          "ru": "Коллега объясняет, почему приложение падает на старых телефонах. Теперь причина тебе ясна. Отреагируй.",
+          "answer": "Oh, that makes sense. Thanks for explaining."
+        },
+        {
+          "en": "A friend explains why flights are so cheap this month: it's the low season. Now you see why. React.",
+          "ru": "Друг объясняет, почему билеты в этом месяце такие дешёвые: сейчас не сезон. Теперь ты понимаешь почему. Отреагируй.",
+          "answer": "Ah, that makes sense."
+        },
+        {
+          "en": "The interviewer explains why their team uses Kotlin Multiplatform. You follow their reasons. Show it.",
+          "ru": "Интервьюер объясняет, почему их команда использует Kotlin Multiplatform. Ты понимаешь их доводы. Покажи это.",
+          "answer": "That makes sense, especially if you share code between iOS and Android."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Oh, so the API changed last week? ___. That's why the tests failed.",
+          "answer": "Oh, so the API changed last week? That makes sense. That's why the tests failed.",
+          "ru": "А, так API поменяли на прошлой неделе? Тогда понятно. Вот почему упали тесты."
+        },
+        {
+          "text": "— She's tired because she worked all night. — Yeah, ___.",
+          "answer": "— She's tired because she worked all night. — Yeah, that makes sense.",
+          "ru": "— Она устала, потому что работала всю ночь. — Ну да, логично."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, a senior developer explains why you shouldn't call the network on the main thread. You get it now. What do you say?",
+          "ru": "На код-ревью старший разработчик объясняет, почему нельзя ходить в сеть из главного потока. Теперь тебе ясно. Что скажешь?",
+          "model": "Okay, that makes sense. I'll move the call off the main thread."
+        },
+        {
+          "en": "A friend explains why she moved to a smaller apartment: it's closer to work and much cheaper. React and add a comment.",
+          "ru": "Подруга объясняет, почему переехала в квартиру поменьше: она ближе к работе и намного дешевле. Отреагируй и добавь пару слов.",
+          "model": "That makes sense. You save time and money."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it shorter, the way people often do in casual talk.",
+            "ru": "Скажи короче, как часто говорят в непринуждённом разговоре."
+          },
+          "source": "That makes sense.",
+          "model": "Makes sense."
+        }
+      ],
+      "own": {
+        "en": "Think of a rule at your work that seemed strange at first. Say why it exists and react with the phrase.",
+        "ru": "Вспомни правило на работе, которое сначала казалось странным. Объясни, зачем оно нужно, и отреагируй этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— We moved the release to Friday because QA needs more time. — Makes sense.",
+          "ru": "— Мы перенесли релиз на пятницу: тестировщикам нужно больше времени. — Логично."
+        },
+        {
+          "en": "— There's a big game downtown tonight. — Oh, that makes sense. No wonder traffic is so bad.",
+          "ru": "— Сегодня в центре большой матч. — А, тогда понятно. Неудивительно, что такие пробки."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.i-see-what-you-mean",
+      "kind": "formula",
+      "form": "I see what you mean",
+      "variants": ["I see what you're saying"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A colleague says the new design looks nice but is hard to use with one hand. You understand their point. Show it.",
+          "ru": "Коллега говорит, что новый дизайн красивый, но им неудобно пользоваться одной рукой. Ты понимаешь, о чём он. Покажи это.",
+          "answer": "I see what you mean. The button is really far up."
+        },
+        {
+          "en": "A friend says big cities are exciting but tiring. You can understand that view. React before you add your own thought.",
+          "ru": "Друг говорит, что большие города интересные, но утомляют. Ты понимаешь его точку зрения. Отреагируй, прежде чем добавить своё.",
+          "answer": "I see what you mean, but I still love living in the city."
+        },
+        {
+          "en": "In an interview, they say your solution works but may be slow with big lists. Show you get their point.",
+          "ru": "На собеседовании тебе говорят, что решение рабочее, но может тормозить на больших списках. Покажи, что понял замечание.",
+          "answer": "I see what you mean. A HashMap would make the lookups faster."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hmm, ___. Maybe we should split this screen into two.",
+          "answer": "Hmm, I see what you mean. Maybe we should split this screen into two.",
+          "ru": "Хм, понимаю, о чём ты. Может, разбить этот экран на два?"
+        },
+        {
+          "text": "Okay, ___, but let's try it for one week first.",
+          "answer": "Okay, I see what you mean, but let's try it for one week first.",
+          "ru": "Ладно, я понял твою мысль, но давай сначала попробуем неделю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager says your stand-up updates are too long and too detailed. You understand the feedback. Respond.",
+          "ru": "Менеджер говорит, что ты слишком долго и подробно рассказываешь на стендапах. Ты понимаешь замечание. Ответь.",
+          "model": "I see what you mean. I'll keep it short and share the details in Slack."
+        },
+        {
+          "en": "A friend says the movie you both watched was good but way too long. You partly feel the same. React.",
+          "ru": "Друг говорит, что фильм, который вы смотрели, хороший, но слишком длинный. Ты отчасти с ним согласен. Отреагируй.",
+          "model": "Yeah, I see what you mean. The middle part was kind of slow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember some feedback you got at work or school. Say what it was and show that you understood the point.",
+        "ru": "Вспомни замечание, которое тебе делали на работе или в учёбе. Перескажи его и покажи, что понял суть."
+      },
+      "examples": [
+        {
+          "en": "— This code works, but it's hard to read. — Yeah, I see what you mean. I'll rename a few things.",
+          "ru": "— Код работает, но читать его тяжело. — Да, понимаю, о чём ты. Переименую кое-что."
+        },
+        {
+          "en": "I see what you're saying, but the tickets are already paid for.",
+          "ru": "Понимаю, о чём ты, но билеты уже оплачены."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.got-it",
+      "kind": "formula",
+      "form": "Got it",
+      "variants": ["Gotcha"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team lead asks you to merge only after two approvals. Confirm briefly that you heard and will do it.",
+          "ru": "Тимлид просит мёрджить только после двух апрувов. Коротко подтверди, что услышал и сделаешь.",
+          "answer": "Got it. Two approvals, then merge."
+        },
+        {
+          "en": "A friend gives you directions: second street on the left, blue door. Confirm you'll remember.",
+          "ru": "Друг объясняет дорогу: вторая улица налево, синяя дверь. Подтверди, что запомнил.",
+          "answer": "Second left, blue door. Got it."
+        },
+        {
+          "en": "The interviewer explains the task: build a simple list screen in 40 minutes. Show everything is clear and you're ready to start.",
+          "ru": "Интервьюер объясняет задание: за 40 минут сделать простой экран со списком. Покажи, что всё ясно и ты готов начать.",
+          "answer": "Got it. Can I start with the data model?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Okay, ___. I'll send you the logs after lunch.",
+          "answer": "Okay, got it. I'll send you the logs after lunch.",
+          "ru": "Окей, понял. Скину тебе логи после обеда."
+        },
+        {
+          "text": "— Don't forget, the meeting moved to three. — ___, thanks!",
+          "answer": "— Don't forget, the meeting moved to three. — Got it, thanks!",
+          "ru": "— Не забудь, встречу перенесли на три. — Ага, спасибо!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a stand-up, the project manager says the login bug is now your top priority. Respond and say what you'll do first.",
+          "ru": "На стендапе менеджер проекта говорит, что баг со входом теперь твоя главная задача. Ответь и скажи, с чего начнёшь.",
+          "model": "Got it. I'll check the crash reports first."
+        },
+        {
+          "en": "A hotel receptionist tells you breakfast is from seven to ten on the second floor. Respond.",
+          "ru": "Администратор отеля говорит, что завтрак с семи до десяти на втором этаже. Ответь.",
+          "model": "Got it, seven to ten, second floor. Thank you!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a shorter, more casual way.",
+            "ru": "Скажи короче и проще, как в живом разговоре."
+          },
+          "source": "I understand what you want me to do.",
+          "model": "Got it."
+        }
+      ],
+      "own": {
+        "en": "Think of a task someone gave you this week. Say what they asked and how you confirmed it.",
+        "ru": "Вспомни задачу, которую тебе дали на этой неделе. Скажи, о чём попросили и как ты это подтвердил."
+      },
+      "examples": [
+        {
+          "en": "— Use staging, not production. — Got it.",
+          "ru": "— Работай на стейдже, не на проде. — Понял."
+        },
+        {
+          "en": "— The door code is 4512. — Got it, thanks.",
+          "ru": "— Код от двери — 4512. — Запомнил, спасибо."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.exactly",
+      "kind": "formula",
+      "form": "Exactly",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague says the real problem isn't the code, it's the unclear requirements. He just put your own thought into words. Back him up with one word.",
+          "ru": "Коллега говорит, что проблема не в коде, а в непонятных требованиях. Он сформулировал твою мысль. Поддержи его одним словом.",
+          "answer": "Exactly. We need clear requirements first."
+        },
+        {
+          "en": "Your friend asks, 'So the trip is cheaper if we book now?' That's right. Confirm it strongly.",
+          "ru": "Друг спрашивает: «То есть поездка выйдет дешевле, если забронировать сейчас?» Он прав. Уверенно подтверди.",
+          "answer": "Exactly. Prices go up next month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___! That's what I was trying to say.",
+          "answer": "Exactly! That's what I was trying to say.",
+          "ru": "Вот именно! Это я и пытался сказать."
+        },
+        {
+          "text": "— So we cache the data and load it only once? — ___.",
+          "answer": "— So we cache the data and load it only once? — Exactly.",
+          "ru": "— То есть мы кешируем данные и загружаем их один раз? — Именно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a meeting, a designer says users don't read long texts on onboarding screens. You've been saying this for weeks. React.",
+          "ru": "На встрече дизайнер говорит, что пользователи не читают длинные тексты на экранах онбординга. Ты твердишь это уже несколько недель. Отреагируй.",
+          "model": "Exactly. Nobody reads more than one line there."
+        },
+        {
+          "en": "A friend says the best part of a vacation is having no plans at all. React and add why.",
+          "ru": "Друг говорит, что лучшее в отпуске — вообще не иметь планов. Отреагируй и добавь почему.",
+          "model": "Exactly! You just wake up and see what happens."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an idea a friend or colleague shared that you fully support. Say what it was and react with the word.",
+        "ru": "Вспомни мысль друга или коллеги, которую ты полностью разделяешь. Перескажи её и отреагируй этим словом."
+      },
+      "examples": [
+        {
+          "en": "— We should test on real devices, not just emulators. — Exactly.",
+          "ru": "— Надо тестировать на реальных устройствах, а не только на эмуляторах. — Вот именно."
+        },
+        {
+          "en": "— So you want coffee, not tea? — Exactly.",
+          "ru": "— То есть тебе кофе, а не чай? — Именно."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.totally",
+      "kind": "formula",
+      "form": "Totally",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend says the new phone is way too expensive for what it does. You're completely on his side. Back him up casually.",
+          "ru": "Друг говорит, что новый телефон слишком дорогой для своих возможностей. Ты с ним на одной волне. Поддержи его по-свойски.",
+          "answer": "Totally. It's not worth that much."
+        },
+        {
+          "en": "A teammate says releasing on Fridays is a bad idea. You strongly agree. Answer like a friend would, not formally.",
+          "ru": "Коллега говорит, что выкатывать релизы в пятницу — плохая идея. Ты горячо за. Ответь по-дружески, не официально.",
+          "answer": "Totally. Nobody wants to fix bugs on Saturday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— That was the best pizza ever. — ___! Let's come back next week.",
+          "answer": "— That was the best pizza ever. — Totally! Let's come back next week.",
+          "ru": "— Это была лучшая пицца в жизни. — Однозначно! Давай придём ещё на следующей неделе."
+        },
+        {
+          "text": "Oh, ___. I can never focus in an open office.",
+          "answer": "Oh, totally. I can never focus in an open office.",
+          "ru": "О, согласен на все сто. Я в опенспейсе вообще не могу сосредоточиться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a long retro, a colleague says, 'We need fewer meetings and more time to code.' React.",
+          "ru": "После долгой ретроспективы коллега говорит: «Нам нужно меньше встреч и больше времени на код». Отреагируй.",
+          "model": "Totally. Two meetings a day is already too much."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more casual way, like with a friend.",
+            "ru": "Скажи проще, как другу."
+          },
+          "source": "I completely agree with you.",
+          "model": "Totally."
+        }
+      ],
+      "own": {
+        "en": "Name something most of your friends agree on, like a show or a food. Say what one of them said about it and react.",
+        "ru": "Назови то, в чём сходятся почти все твои друзья: сериал или еда. Скажи, что о нём сказал один из них, и отреагируй."
+      },
+      "examples": [
+        {
+          "en": "— This weather is perfect for a walk. — Totally. Let's go now.",
+          "ru": "— Погода — самое то для прогулки. — Согласен на все сто. Пошли прямо сейчас."
+        },
+        {
+          "en": "— Dark mode is just easier on the eyes. — Oh, totally.",
+          "ru": "— С тёмной темой глазам просто легче. — О, однозначно."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.same-here",
+      "kind": "formula",
+      "form": "Same here",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "At lunch, a colleague says she can't start the day without coffee. You're like that too. React in two words.",
+          "ru": "За обедом коллега говорит, что не может начать день без кофе. Ты такой же. Отреагируй двумя словами.",
+          "answer": "Same here. I need two cups before ten."
+        },
+        {
+          "en": "A friend says he's really tired after this long week. You're exhausted too. React.",
+          "ru": "Друг говорит, что страшно устал за эту длинную неделю. Ты тоже без сил. Отреагируй.",
+          "answer": "Same here. I just want to sleep all weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I'm so ready for the weekend. — ___!",
+          "answer": "— I'm so ready for the weekend. — Same here!",
+          "ru": "— Скорей бы выходные. — И не говори!"
+        },
+        {
+          "text": "— I've never used Compose in production. — ___, only in side projects.",
+          "answer": "— I've never used Compose in production. — Same here, only in side projects.",
+          "ru": "— Я ни разу не использовал Compose в продакшене. — Я тоже, только в своих проектах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new teammate says he moved here from another city and still doesn't know many people. You moved recently too. React and add a detail.",
+          "ru": "Новый коллега говорит, что переехал из другого города и пока мало кого знает. Ты тоже недавно переехал. Отреагируй и добавь деталь.",
+          "model": "Same here. I moved in the spring, so I'm still exploring the city."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it shorter, like in casual talk.",
+            "ru": "Скажи короче, как в непринуждённом разговоре."
+          },
+          "source": "I have the same situation.",
+          "model": "Same here."
+        }
+      ],
+      "own": {
+        "en": "Think of something you have in common with a colleague or friend. Say what they told you and how you reacted.",
+        "ru": "Вспомни, что у тебя общего с коллегой или другом. Скажи, что он рассказал и как ты отреагировал."
+      },
+      "examples": [
+        {
+          "en": "— I always forget to update the ticket status. — Ha, same here.",
+          "ru": "— Вечно забываю обновить статус задачи. — Ха, у меня так же."
+        },
+        {
+          "en": "— I'm starving. — Same here. Let's grab a burger.",
+          "ru": "— Умираю с голоду. — Я тоже. Пошли возьмём по бургеру."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.me-too",
+      "kind": "formula",
+      "form": "Me too",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend says, 'I love hiking in the mountains.' You enjoy it just as much. Answer in two words.",
+          "ru": "Друг говорит: «Обожаю ходить в горы». Ты от гор в не меньшем восторге. Ответь двумя словами.",
+          "answer": "Me too! Let's go together sometime."
+        },
+        {
+          "en": "At lunch, a colleague says, 'I'm really excited about the new project.' You're excited about it as well. React.",
+          "ru": "За обедом коллега говорит: «Очень жду новый проект». Ты ждёшь его не меньше. Отреагируй.",
+          "answer": "Me too. It'll be fun to build it from scratch."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I'm going to the concert on Saturday. — Oh, ___! See you there.",
+          "answer": "— I'm going to the concert on Saturday. — Oh, me too! See you there.",
+          "ru": "— Я в субботу иду на концерт. — О, я тоже! Увидимся там."
+        },
+        {
+          "text": "— I switched to Kotlin a few years ago. — ___. I don't miss Java at all.",
+          "answer": "— I switched to Kotlin a few years ago. — Me too. I don't miss Java at all.",
+          "ru": "— Я перешёл на Kotlin несколько лет назад. — Я тоже. По Java вообще не скучаю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a meetup, someone says, 'I'm an Android developer, mostly on fintech apps.' You do the same work. React and keep the talk going.",
+          "ru": "На митапе кто-то говорит: «Я Android-разработчик, в основном делаю финтех-приложения». Ты занимаешься тем же. Отреагируй и продолжи разговор.",
+          "model": "Oh, me too! Which company are you with?"
+        },
+        {
+          "en": "A friend says, 'I want to visit Japan one day.' It's your dream as well. React.",
+          "ru": "Подруга говорит: «Когда-нибудь хочу съездить в Японию». Это и твоя мечта. Отреагируй.",
+          "model": "Me too! It's at the top of my list."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a hobby or habit you share with someone close to you. Say what they told you and how you answered.",
+        "ru": "Назови хобби или привычку, которые у тебя общие с близким человеком. Скажи, что он рассказал и как ты ответил."
+      },
+      "examples": [
+        {
+          "en": "— I'm going to grab a coffee. — Me too, wait for me.",
+          "ru": "— Пойду возьму кофе. — Я тоже, подожди меня."
+        },
+        {
+          "en": "— I loved the new office. — Me too. The view is amazing.",
+          "ru": "— Мне очень понравился новый офис. — Мне тоже. Вид потрясающий."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.me-neither",
+      "kind": "formula",
+      "form": "Me neither",
+      "variants": ["Neither do I"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use it to agree with a negative sentence: 'I don't like spicy food.' — 'Me neither.' After a positive sentence, say 'Me too.'",
+        "ru": "Так соглашаются с отрицанием: «I don't like spicy food». — «Me neither». На утвердительную фразу отвечают «Me too»."
+      },
+      "cues": [
+        {
+          "en": "Your friend says, 'I don't really like horror movies.' They're not your thing either. Agree in two words.",
+          "ru": "Друг говорит: «Я не очень люблю фильмы ужасов». Тебе они тоже не по душе. Согласись двумя словами.",
+          "answer": "Me neither. They give me nightmares."
+        },
+        {
+          "en": "A teammate says, 'I didn't understand the new release process.' You didn't get it either. React.",
+          "ru": "Коллега говорит: «Я не понял новый процесс релиза». Ты в нём тоже не разобрался. Отреагируй.",
+          "answer": "Me neither. Let's ask Anna to walk us through it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I can't stand long meetings. — ___. Half of them could be an email.",
+          "answer": "— I can't stand long meetings. — Me neither. Half of them could be an email.",
+          "ru": "— Терпеть не могу длинные совещания. — Я тоже. Половину из них можно заменить письмом."
+        },
+        {
+          "text": "— I've never been to New York. — ___, but I'd love to go.",
+          "answer": "— I've never been to New York. — Me neither, but I'd love to go.",
+          "ru": "— Я никогда не был в Нью-Йорке. — Я тоже, но очень хочу съездить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Before an interview, another candidate says, 'I didn't sleep well last night.' You didn't either. React kindly.",
+          "ru": "Перед собеседованием другой кандидат говорит: «Я плохо спал этой ночью». Ты тоже. Отреагируй по-доброму.",
+          "model": "Me neither. I guess we're both a little nervous."
+        },
+        {
+          "en": "Your friend says, 'I don't feel like cooking tonight.' You don't either. React and suggest something.",
+          "ru": "Друг говорит: «Мне сегодня неохота готовить». Тебе тоже. Отреагируй и что-нибудь предложи.",
+          "model": "Me neither. Let's order pizza."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Agree with this sentence in two words.",
+            "ru": "Согласись с этой фразой двумя словами."
+          },
+          "source": "I don't watch TV anymore.",
+          "model": "Me neither."
+        }
+      ],
+      "own": {
+        "en": "Name something you don't do or don't like, just like a friend of yours. Say what they said and how you answered.",
+        "ru": "Назови то, чего ты не делаешь или не любишь — как и твой друг. Скажи, что он сказал и как ты ответил."
+      },
+      "examples": [
+        {
+          "en": "— I don't trust these old tests. — Me neither. Let's rewrite them.",
+          "ru": "— Я не доверяю этим старым тестам. — Я тоже. Давай перепишем."
+        },
+        {
+          "en": "— I'm not a morning person. — Me neither.",
+          "ru": "— Я не жаворонок. — Я тоже."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.i-guess-so",
+      "kind": "formula",
+      "form": "I guess so",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks, 'So we're going by bus, right?' You'd prefer a taxi, but okay. Agree without much excitement.",
+          "ru": "Друг спрашивает: «Значит, едем на автобусе, да?» Ты бы предпочёл такси, но ладно. Согласись без особого энтузиазма.",
+          "answer": "I guess so. It's cheaper, at least."
+        },
+        {
+          "en": "A colleague asks, 'Should we just leave this old code as it is?' You're not fully sure, but it seems okay. Answer.",
+          "ru": "Коллега спрашивает: «Может, просто оставим этот старый код как есть?» Ты не до конца уверен, но вроде нормально. Ответь.",
+          "answer": "I guess so. It works, and we don't have time to change it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— It's going to rain, so the picnic is off? — ___. Maybe next weekend.",
+          "answer": "— It's going to rain, so the picnic is off? — I guess so. Maybe next weekend.",
+          "ru": "— Будет дождь, значит, пикник отменяется? — Похоже на то. Может, на следующих выходных."
+        },
+        {
+          "text": "— Is the new version better? — Hmm, ___. It's a bit faster.",
+          "answer": "— Is the new version better? — Hmm, I guess so. It's a bit faster.",
+          "ru": "— Новая версия лучше? — Хм, наверное. Работает чуть быстрее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks, 'Can we release without the dark theme and add it later?' You'd like it in, but you can live without it. Answer.",
+          "ru": "Менеджер спрашивает: «Можем выпустить без тёмной темы и добавить её позже?» Тебе хотелось бы её включить, но можно и без неё. Ответь.",
+          "model": "I guess so. Let's add it in the next update."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you agreed to something you didn't love, like a plan or a restaurant. Say what you were asked and how you answered.",
+        "ru": "Вспомни, как ты без восторга согласился на что-то: на план или ресторан. Скажи, что тебе предложили и как ты ответил."
+      },
+      "examples": [
+        {
+          "en": "— Looks like we'll have to stay late tonight. — I guess so.",
+          "ru": "— Похоже, сегодня придётся задержаться. — Видимо, да."
+        },
+        {
+          "en": "— Was the trip worth it? — I guess so. The hotel wasn't great, but the food was.",
+          "ru": "— Поездка того стоила? — Пожалуй, да. Отель так себе, зато еда отличная."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.kind-of",
+      "kind": "formula",
+      "form": "Kind of",
+      "variants": ["Kinda", "Sort of"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks, 'Did you like the movie?' Some parts were good, some were boring. Give a short in-between answer.",
+          "ru": "Друг спрашивает: «Тебе понравился фильм?» Что-то было хорошо, что-то скучно. Ответь коротко: ни да ни нет.",
+          "answer": "Kind of. The ending was great."
+        },
+        {
+          "en": "Your lead asks, 'Are you done with the login screen?' Most of it is ready, but not the error states. Answer honestly.",
+          "ru": "Тимлид спрашивает: «Ты закончил экран входа?» Почти всё готово, кроме состояний ошибок. Ответь честно.",
+          "answer": "Kind of. I still need to add the error states."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Are you nervous about the interview? — ___. But I'm also excited.",
+          "answer": "— Are you nervous about the interview? — Kind of. But I'm also excited.",
+          "ru": "— Волнуешься перед собеседованием? — Есть немного. Но мне и интересно."
+        },
+        {
+          "text": "— Do you speak Spanish? — ___. I can order food and ask for directions.",
+          "answer": "— Do you speak Spanish? — Kind of. I can order food and ask for directions.",
+          "ru": "— Ты говоришь по-испански? — Ну так. Могу заказать еду и спросить дорогу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new colleague asks, 'Do you know Jetpack Compose?' You've only tried it in a small side project. Answer honestly and explain.",
+          "ru": "Новый коллега спрашивает: «Ты знаешь Jetpack Compose?» Ты пробовал его только в небольшом своём проекте. Ответь честно и поясни.",
+          "model": "Kind of. I've used it in a side project, but not in production yet."
+        },
+        {
+          "en": "A friend asks, 'Is your new apartment close to the center?' It's about twenty minutes by bus. Answer.",
+          "ru": "Друг спрашивает: «Твоя новая квартира близко к центру?» Минут двадцать на автобусе. Ответь.",
+          "model": "Kind of. It's about twenty minutes by bus."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Answer this about yourself with the phrase and one detail: 'Are you a good cook?'",
+        "ru": "Ответь про себя этой фразой и добавь одну подробность: «Are you a good cook?»"
+      },
+      "examples": [
+        {
+          "en": "— Is it cold outside? — Kind of. Take a jacket.",
+          "ru": "— На улице холодно? — Есть немного. Возьми куртку."
+        },
+        {
+          "en": "— Do you get coroutines now? — Kinda. Flows still confuse me.",
+          "ru": "— Разобрался теперь в корутинах? — Более-менее. Во Flow пока путаюсь."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.fair-enough",
+      "kind": "formula",
+      "form": "Fair enough",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You suggested pizza, but your friend says he had pizza yesterday. You accept his reason. React.",
+          "ru": "Ты предложил пиццу, но друг говорит, что ел её вчера. Ты принимаешь его довод. Отреагируй.",
+          "answer": "Fair enough. Sushi, then?"
+        },
+        {
+          "en": "A teammate says she can't review your code today because she's on support duty. You accept that. React.",
+          "ru": "Коллега говорит, что не сможет сегодня посмотреть твой код: она дежурит на поддержке. Тебя это устраивает. Отреагируй.",
+          "answer": "Fair enough. I'll ask someone else."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I'd rather not drive in this snow. — ___. Let's take the train.",
+          "answer": "— I'd rather not drive in this snow. — Fair enough. Let's take the train.",
+          "ru": "— Не хочу ехать на машине в такой снег. — Резонно. Поедем на поезде."
+        },
+        {
+          "text": "___. We can ship it without the animation for now.",
+          "answer": "Fair enough. We can ship it without the animation for now.",
+          "ru": "Справедливо. Пока можно выпустить и без анимации."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You asked for a new laptop. Your manager says there's no budget until next quarter but promises to add it to the plan. React.",
+          "ru": "Ты попросил новый ноутбук. Менеджер говорит, что бюджета нет до следующего квартала, но обещает внести его в план. Отреагируй.",
+          "model": "Fair enough. Thanks for adding it to the plan."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time someone said no to you for a good reason. Say what you asked, what their reason was and how you reacted.",
+        "ru": "Вспомни, как тебе отказали по уважительной причине. Скажи, о чём ты просил, чем объяснили отказ и как ты отреагировал."
+      },
+      "examples": [
+        {
+          "en": "— I can't come tonight, I have an early flight. — Fair enough. Next time!",
+          "ru": "— Сегодня не смогу, у меня ранний рейс. — Понятно, причина уважительная. В другой раз!"
+        },
+        {
+          "en": "— We can't use this library, the license doesn't allow it. — Fair enough.",
+          "ru": "— Эту библиотеку брать нельзя, лицензия не позволяет. — Резонно."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.really",
+      "kind": "formula",
+      "form": "Really?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague says he ran a marathon last weekend. You're surprised and want to hear more. React and ask a question.",
+          "ru": "Коллега рассказывает, что в прошлые выходные пробежал марафон. Ты удивлён и хочешь узнать больше. Отреагируй и задай вопрос.",
+          "answer": "Really? How long did it take you?"
+        },
+        {
+          "en": "A teammate mentions that the app now has a million users. Show mild surprise and interest.",
+          "ru": "Коллега между делом говорит, что у приложения уже миллион пользователей. Покажи лёгкое удивление и интерес.",
+          "answer": "Really? That's amazing."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___? I had no idea you could play the guitar.",
+          "answer": "Really? I had no idea you could play the guitar.",
+          "ru": "Правда? Не знал, что ты играешь на гитаре."
+        },
+        {
+          "text": "— The meeting is canceled. — Oh, ___? Great, more time to code.",
+          "answer": "— The meeting is canceled. — Oh, really? Great, more time to code.",
+          "ru": "— Встречу отменили. — О, правда? Отлично, больше времени на код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At lunch, a coworker says she's moving to Canada next month. React with surprise and ask one question.",
+          "ru": "За обедом коллега говорит, что в следующем месяце переезжает в Канаду. Удивись и задай один вопрос.",
+          "model": "Really? Wow. Did you find a job there?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a surprising fact you heard recently. Say who told you and how you reacted.",
+        "ru": "Вспомни удивительный факт, который ты недавно услышал. Скажи, кто тебе его рассказал и как ты отреагировал."
+      },
+      "examples": [
+        {
+          "en": "— This bug has been in the code for three years. — Really? Nobody noticed?",
+          "ru": "— Этот баг живёт в коде уже три года. — Серьёзно? И никто не заметил?"
+        },
+        {
+          "en": "— I've never seen snow. — Really? Never?",
+          "ru": "— Я ни разу не видел снег. — Правда? Ни разу?"
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.no-way",
+      "kind": "formula",
+      "form": "No way!",
+      "variants": [],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend says she got tickets to the final for free. You can hardly believe it. React with strong surprise.",
+          "ru": "Подруга говорит, что ей бесплатно достались билеты на финал. Ты с трудом веришь. Сильно удивись.",
+          "answer": "No way! How did you get them?"
+        },
+        {
+          "en": "A colleague tells you the whole backend team quit on the same day. You're shocked. React.",
+          "ru": "Коллега рассказывает, что вся бэкенд-команда уволилась в один день. Ты в шоке. Отреагируй.",
+          "answer": "No way! What happened?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___! You met him at the airport? That's crazy.",
+          "answer": "No way! You met him at the airport? That's crazy.",
+          "ru": "Да ладно! Ты встретил его в аэропорту? С ума сойти."
+        },
+        {
+          "text": "— I passed all five rounds and got the offer! — ___! Congrats!",
+          "answer": "— I passed all five rounds and got the offer! — No way! Congrats!",
+          "ru": "— Я прошёл все пять этапов и получил оффер! — Да ну! Поздравляю!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "An old classmate tells you he now works at your company, just on a different floor. React.",
+          "ru": "Бывший однокурсник говорит, что теперь работает в твоей компании, просто на другом этаже. Отреагируй.",
+          "model": "No way! Why didn't you tell me? Let's grab lunch."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember news from a friend that really shocked you, good or bad. Say what it was and react with the phrase.",
+        "ru": "Вспомни новость от друга, которая тебя по-настоящему поразила, хорошую или плохую. Перескажи её и отреагируй этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— The build takes 40 minutes now. — No way! It was five last month.",
+          "ru": "— Сборка теперь идёт 40 минут. — Да ладно! В прошлом месяце было пять."
+        },
+        {
+          "en": "— I won a trip to Bali. — No way! That's amazing.",
+          "ru": "— Я выиграл поездку на Бали. — Да ну! Вот это да."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.that-sounds-great",
+      "kind": "formula",
+      "form": "That sounds great",
+      "variants": ["Sounds great"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend tells you about her plan: a week by the sea with no phone. Show you like the idea.",
+          "ru": "Подруга делится планом: неделя на море без телефона. Покажи, что тебе нравится эта идея.",
+          "answer": "That sounds great. You really need a break."
+        },
+        {
+          "en": "The interviewer says the team builds a big app with millions of users and reviews code every day. Show interest.",
+          "ru": "Интервьюер рассказывает, что команда делает крупное приложение с миллионами пользователей и каждый день проводит код-ревью. Прояви интерес.",
+          "answer": "That sounds great. I really like working in a team like that."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— We're having a barbecue on Saturday. Want to come? — ___! What should I bring?",
+          "answer": "— We're having a barbecue on Saturday. Want to come? — That sounds great! What should I bring?",
+          "ru": "— В субботу у нас барбекю. Придёшь? — Звучит отлично! Что принести?"
+        },
+        {
+          "text": "Oh, ___. I'd love to try that new feature.",
+          "answer": "Oh, that sounds great. I'd love to try that new feature.",
+          "ru": "О, звучит здорово. Очень хочу попробовать эту новую функцию."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague tells you she's starting guitar lessons in the evenings. React with interest and ask something.",
+          "ru": "Коллега рассказывает, что начинает по вечерам заниматься на гитаре. Прояви интерес и что-нибудь спроси.",
+          "model": "That sounds great! How often are the lessons?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone's plan you heard about recently. Say what it was and react to it with the phrase.",
+        "ru": "Вспомни чьи-нибудь планы, о которых ты недавно узнал. Скажи, что это за планы, и отреагируй этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— We're moving to a four-day week in the summer. — That sounds great!",
+          "ru": "— Летом переходим на четырёхдневку. — Звучит отлично!"
+        },
+        {
+          "en": "— I'm thinking of learning to surf. — Sounds great. Where?",
+          "ru": "— Думаю научиться сёрфингу. — Здорово. А где?"
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.good-for-you",
+      "kind": "formula",
+      "form": "Good for you",
+      "variants": ["Good for her", "Good for him"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Say it warmly to praise someone for what they did. In a flat or ironic tone, it can sound like you don't care.",
+        "ru": "Говори тепло: так хвалят человека за то, что он сделал. Сказанная равнодушно или с иронией, фраза звучит пренебрежительно."
+      },
+      "cues": [
+        {
+          "en": "Your friend says he finally quit smoking after ten years. Praise him warmly.",
+          "ru": "Друг говорит, что наконец бросил курить спустя десять лет. Тепло похвали его.",
+          "answer": "Good for you! That's not easy."
+        },
+        {
+          "en": "A junior developer says she fixed her first production bug on her own. Encourage her.",
+          "ru": "Джуниор рассказывает, что сама исправила свой первый баг в продакшене. Подбодри её.",
+          "answer": "Good for you! How did you find it?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— I signed up for a 10K run. — ___! When is it?",
+          "answer": "— I signed up for a 10K run. — Good for you! When is it?",
+          "ru": "— Я записался на забег на 10 км. — Молодец! Когда он?"
+        },
+        {
+          "text": "You asked for a raise? ___. You deserve it.",
+          "answer": "You asked for a raise? Good for you. You deserve it.",
+          "ru": "Ты попросил прибавку? Молодец. Ты её заслужил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a team call, a colleague says she passed her driving test on the first try. React warmly.",
+          "ru": "На командном созвоне коллега рассказывает, что сдала на права с первой попытки. Тепло отреагируй.",
+          "model": "Good for you! First try, that's impressive."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a friend's recent success. Say what they did and react to it with the phrase.",
+        "ru": "Вспомни недавний успех друга. Скажи, чего он добился, и отреагируй этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— I finally finished my pet project and put it on GitHub. — Good for you!",
+          "ru": "— Я наконец доделал свой пет-проект и выложил его на GitHub. — Молодец!"
+        },
+        {
+          "en": "She started her own business? Good for her.",
+          "ru": "Она открыла своё дело? Ну, молодец она."
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.thats-too-bad",
+      "kind": "formula",
+      "form": "That's too bad",
+      "variants": ["That is too bad"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend says the concert you both wanted to see is sold out. Show you're a little disappointed.",
+          "ru": "Друг говорит, что билеты на концерт, куда вы оба хотели пойти, распроданы. Покажи, что немного расстроен.",
+          "answer": "Oh, that's too bad. Maybe next time."
+        },
+        {
+          "en": "A teammate says his vacation was canceled because of the release. Show some sympathy, but keep it light.",
+          "ru": "Коллега говорит, что его отпуск отменили из-за релиза. Посочувствуй, но без драмы.",
+          "answer": "That's too bad. Can you take it next month?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— It rained the whole weekend. — ___. Did you stay home?",
+          "answer": "— It rained the whole weekend. — That's too bad. Did you stay home?",
+          "ru": "— Все выходные шёл дождь. — Жаль. Сидели дома?"
+        },
+        {
+          "text": "Oh, ___. I was really looking forward to that talk.",
+          "answer": "Oh, that's too bad. I was really looking forward to that talk.",
+          "ru": "Эх, как жаль. Я так ждал этот доклад."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague says the conference in Berlin moved online, so nobody from the team will travel. React.",
+          "ru": "Коллега говорит, что конференцию в Берлине перевели в онлайн, так что никто из команды не поедет. Отреагируй.",
+          "model": "That's too bad. I really wanted to see the city."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a warmer, more natural spoken way.",
+            "ru": "Скажи теплее и естественнее, как в живом разговоре."
+          },
+          "source": "That is unfortunate.",
+          "model": "Oh, that's too bad."
+        }
+      ],
+      "own": {
+        "en": "Think of a small piece of bad news a friend told you recently. Say what it was and react with the phrase.",
+        "ru": "Вспомни небольшую неприятную новость, которую тебе недавно рассказал друг. Перескажи её и отреагируй этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— The demo didn't work on the client's phone. — Oh, that's too bad.",
+          "ru": "— Демо не заработало на телефоне клиента. — Эх, обидно."
+        },
+        {
+          "en": "— They don't have my size. — That's too bad. Want to try another store?",
+          "ru": "— Моего размера нет. — Жаль. Может, в другом магазине посмотрим?"
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.sorry-to-hear-that",
+      "kind": "formula",
+      "form": "Sorry to hear that",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use it for real bad news: illness, losing a job, a breakup. For small problems like rain or a late bus, 'That's too bad' fits better.",
+        "ru": "Так отвечают на по-настоящему плохие новости: болезнь, увольнение, расставание. Для мелких неприятностей вроде дождя или опоздавшего автобуса лучше подходит «That's too bad»."
+      },
+      "cues": [
+        {
+          "en": "A colleague says he'll be offline this week because his father is in the hospital. Show sympathy.",
+          "ru": "Коллега говорит, что на этой неделе будет недоступен: его отец в больнице. Вырази сочувствие.",
+          "answer": "I'm so sorry to hear that. Take all the time you need."
+        },
+        {
+          "en": "A friend tells you she lost her job last week. React with care.",
+          "ru": "Подруга рассказывает, что на прошлой неделе потеряла работу. Отреагируй с участием.",
+          "answer": "Oh no, I'm really sorry to hear that. How are you doing?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— My flight got canceled, and I lost two days of my trip. — Oh, ___.",
+          "answer": "— My flight got canceled, and I lost two days of my trip. — Oh, sorry to hear that.",
+          "ru": "— Мой рейс отменили, и я потерял два дня отпуска. — Ох, сочувствую."
+        },
+        {
+          "text": "I'm ___. Let me know if you need anything.",
+          "answer": "I'm sorry to hear that. Let me know if you need anything.",
+          "ru": "Мне очень жаль. Если что-то понадобится, скажи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the start of a call, the interviewer says she's a bit late because her son is sick. Respond politely before you begin.",
+          "ru": "В начале звонка интервьюер говорит, что немного опоздала, потому что заболел сын. Вежливо ответь, прежде чем начать.",
+          "model": "Oh, I'm sorry to hear that. No problem at all. I hope he feels better soon."
+        },
+        {
+          "en": "Your neighbor says his old dog died last week. React.",
+          "ru": "Сосед говорит, что на прошлой неделе умер его старый пёс. Отреагируй.",
+          "model": "I'm so sorry to hear that. He was such a sweet dog."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound warmer and fuller.",
+            "ru": "Скажи теплее и полнее."
+          },
+          "source": "Sorry to hear that.",
+          "model": "Oh, I'm really sorry to hear that."
+        }
+      ],
+      "own": {
+        "en": "Think of a time someone shared bad news with you. Say what happened and how you showed you cared.",
+        "ru": "Вспомни, как кто-то поделился с тобой плохой новостью. Скажи, что случилось и как ты выразил участие."
+      },
+      "examples": [
+        {
+          "en": "— I didn't get the job. — Sorry to hear that. Their loss.",
+          "ru": "— Меня не взяли на работу. — Сочувствую. Это они много потеряли."
+        },
+        {
+          "en": "— I broke my leg skiing. — Oh no, I'm sorry to hear that. Are you okay?",
+          "ru": "— Я сломал ногу на лыжах. — Ох, сочувствую. Ты как?"
+        }
+      ]
+    },
+    {
+      "id": "reactions-and-agreement.glad-to-hear-that",
+      "kind": "formula",
+      "form": "Glad to hear that",
+      "variants": ["Glad to hear it", "That's good to hear"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague says she's feeling much better after being sick last week. React kindly.",
+          "ru": "Коллега говорит, что ей намного лучше после болезни на прошлой неделе. Отреагируй по-доброму.",
+          "answer": "Glad to hear that! We missed you."
+        },
+        {
+          "en": "Your friend says his new job is going really well. React to the good news.",
+          "ru": "Друг говорит, что на новой работе у него всё отлично. Отреагируй на хорошую новость.",
+          "answer": "Oh, glad to hear that. Is the team nice?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— The fix worked, and users stopped complaining. — Great, ___.",
+          "answer": "— The fix worked, and users stopped complaining. — Great, glad to hear that.",
+          "ru": "— Исправление помогло, пользователи перестали жаловаться. — Отлично, рад слышать."
+        },
+        {
+          "text": "I'm ___. I was worried about you.",
+          "answer": "I'm glad to hear that. I was worried about you.",
+          "ru": "Рад это слышать. Я за тебя переживал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a one-on-one, a junior developer tells you the onboarding notes you wrote helped him a lot. React.",
+          "ru": "На встрече один на один джуниор говорит, что твои заметки для новичков ему очень помогли. Отреагируй.",
+          "model": "Oh, I'm glad to hear that. Tell me if anything is missing."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of good news someone shared with you recently. Say what it was and react with the phrase.",
+        "ru": "Вспомни хорошую новость, которой с тобой недавно поделились. Перескажи её и отреагируй этой фразой."
+      },
+      "examples": [
+        {
+          "en": "— The flight was smooth, and we're at the hotel now. — Glad to hear that!",
+          "ru": "— Долетели спокойно, мы уже в отеле. — Рад слышать!"
+        },
+        {
+          "en": "— Google Play approved the update in one day. — Oh, glad to hear that.",
+          "ru": "— Google Play одобрил обновление за один день. — О, вот это хорошая новость."
+        }
+      ]
+    }
+  ]
+}

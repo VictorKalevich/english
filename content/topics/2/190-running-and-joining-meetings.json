@@ -1,0 +1,1175 @@
+{
+  "id": "running-and-joining-meetings",
+  "stage": 2,
+  "order": 190,
+  "title": {
+    "en": "Running and joining meetings",
+    "ru": "Как вести встречу и участвовать в ней"
+  },
+  "benefit": {
+    "en": "Open a meeting, keep it on track, jump into the discussion politely and close it with clear next steps.",
+    "ru": "Открыть встречу, удержать её в рамках, вежливо включиться в обсуждение и закончить с понятными задачами."
+  },
+  "items": [
+    {
+      "id": "running-and-joining-meetings.lets-get-started",
+      "kind": "formula",
+      "form": "Let's get started",
+      "variants": ["Shall we get started?", "Should we get started?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're leading a call. It's 10:02, and everyone has joined. Open the meeting.",
+          "ru": "Ты ведёшь созвон. 10:02, все подключились. Открой встречу.",
+          "answer": "Okay, it looks like everyone's here. Let's get started."
+        },
+        {
+          "en": "Your book club is still chatting about the weekend, and it's time to discuss the book. Gently move everyone to it.",
+          "ru": "Ваш книжный клуб всё ещё болтает о выходных, а пора обсуждать книгу. Мягко переведи всех к делу.",
+          "answer": "Okay, guys, shall we get started? Who wants to go first?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for joining, everyone. ___.",
+          "answer": "Thanks for joining, everyone. Let's get started.",
+          "ru": "Спасибо, что подключились. Давайте начнём."
+        },
+        {
+          "text": "It's ten past. Should we get ___ without Mark?",
+          "answer": "It's ten past. Should we get started without Mark?",
+          "ru": "Уже десять минут прошло. Может, начнём без Марка?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're running your first sprint review with a new client. Everyone is on the call. Open the meeting and say what you'll show.",
+          "ru": "Ты проводишь первое ревью спринта с новым клиентом. Все на связи. Открой встречу и скажи, что покажешь.",
+          "model": "Good morning, everyone. Let's get started. Today, we'll show you the new search and the profile screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a meeting, a class or a family event you lead or could lead. Open it in one or two sentences.",
+        "ru": "Вспомни встречу, занятие или семейное событие, которое ты ведёшь или мог бы вести. Открой его одной-двумя фразами."
+      },
+      "examples": [
+        {
+          "en": "Let's get started. We have a lot to cover.",
+          "ru": "Давайте начинать — нам многое нужно обсудить."
+        },
+        {
+          "en": "Shall we get started? The pizza's getting cold.",
+          "ru": "Ну что, начнём? Пицца остывает."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.lets-give-it-a-few-minutes",
+      "kind": "formula",
+      "form": "Let's give it a few minutes",
+      "variants": ["Let's give it a few more minutes", "Let's give it a couple of minutes", "Let's give it a couple more minutes", "Let's give it a minute", "Let's give people a few minutes"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Give it a few minutes = wait a little before starting. People often add for others to join: Let's give it a few minutes for others to join.",
+        "ru": "Give it a few minutes — немного подождать перед началом. Часто добавляют for others to join — пока подключатся остальные."
+      },
+      "cues": [
+        {
+          "en": "Your meeting should start now, but only three of eight people have joined. Suggest waiting a bit.",
+          "ru": "Встреча должна начаться сейчас, но из восьми человек подключились только трое. Предложи немного подождать.",
+          "answer": "Let's give it a few minutes for others to join."
+        },
+        {
+          "en": "You and your friends are having a movie night, and one guest is just around the corner. Someone wants to start the movie. Suggest waiting.",
+          "ru": "Вы с друзьями устроили вечер кино, а один гость уже совсем рядом. Кто-то хочет включить фильм. Предложи подождать.",
+          "answer": "Let's give it a couple of minutes. Max is almost here."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Only half the team is here. ___ before we start.",
+          "answer": "Only half the team is here. Let's give it a few minutes before we start.",
+          "ru": "Пришла только половина команды. Давайте подождём пару минут, прежде чем начать."
+        },
+        {
+          "text": "Let's give it a couple more ___, then we'll begin.",
+          "answer": "Let's give it a couple more minutes, then we'll begin.",
+          "ru": "Подождём ещё пару минут — и начнём."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're hosting a call with a client. It's time to start, but their manager hasn't joined, and you don't want to start without her. Tell the others.",
+          "ru": "Ты проводишь созвон с клиентом. Пора начинать, но их менеджер не подключилась, а без неё начинать не хочется. Скажи остальным.",
+          "model": "Hi, everyone. Let's give it a few minutes for Laura to join. She'll want to see the demo."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When you meet friends and someone is late, how long do you wait? Say what you usually tell the others.",
+        "ru": "Когда ты встречаешься с друзьями и кто-то опаздывает, сколько вы ждёте? Скажи, что ты обычно говоришь остальным."
+      },
+      "examples": [
+        {
+          "en": "Let's give it a minute. Some people are still joining.",
+          "ru": "Подождём минутку — ещё не все подключились."
+        },
+        {
+          "en": "Let's give it a few minutes, and if he doesn't come, we'll start.",
+          "ru": "Подождём несколько минут, а если он не придёт — начнём."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.the-goal-of-todays-meeting-is",
+      "kind": "pattern",
+      "form": "The goal of today's meeting is …",
+      "variants": ["The goal of this meeting is …", "The goal for today is …", "The purpose of today's meeting is …", "The purpose of this meeting is …", "The goal of today's call is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You open a meeting where the team must choose between two analytics tools. Say what the meeting is for.",
+          "ru": "Ты открываешь встречу, на которой команда должна выбрать один из двух инструментов аналитики. Скажи, для чего эта встреча.",
+          "answer": "The goal of today's meeting is to choose one analytics tool."
+        },
+        {
+          "en": "You've invited your neighbors to discuss the noisy construction next door. Open the meeting by saying what you want to agree on.",
+          "ru": "Ты пригласил соседей обсудить шумную стройку рядом. Открой встречу, сказав, о чём хочешь договориться.",
+          "answer": "Thanks for coming. The goal of this meeting is to agree on what we ask the builders."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ to agree on the release date.",
+          "answer": "The goal of today's meeting is to agree on the release date.",
+          "ru": "Цель сегодняшней встречи — договориться о дате релиза."
+        },
+        {
+          "text": "The goal of today's ___ is simple: we choose the new logo.",
+          "answer": "The goal of today's meeting is simple: we choose the new logo.",
+          "ru": "Цель сегодняшней встречи простая: мы выбираем новый логотип."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're starting a retro after a release that went badly. Open it and say what you want to get out of it — without blaming anyone.",
+          "ru": "Ты начинаешь ретро после неудачного релиза. Открой его и скажи, чего хочешь добиться, — никого не обвиняя.",
+          "model": "The goal of today's meeting is not to blame anyone. It's to understand what went wrong and what we'll change next time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a meeting you'll have soon — at work, school or home. Open it by saying why everyone is there.",
+        "ru": "Вспомни встречу, которая у тебя скоро будет, — на работе, в учёбе или дома. Открой её, сказав, зачем все собрались."
+      },
+      "examples": [
+        {
+          "en": "The goal of today's meeting is to plan the next two sprints.",
+          "ru": "Цель сегодняшней встречи — спланировать два следующих спринта."
+        },
+        {
+          "en": "The goal for today is to leave with a clear list of tasks.",
+          "ru": "Задача на сегодня — разойтись с чётким списком задач."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.on-the-agenda",
+      "kind": "collocation",
+      "form": "on the agenda",
+      "variants": ["on today's agenda", "on … agenda"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The agenda is the list of topics for a meeting. Topics are on the agenda: What's on the agenda? First on the agenda is the budget. Not in the agenda.",
+        "ru": "Agenda — список тем встречи. Пункты стоят on the agenda: What's on the agenda? First on the agenda is the budget. Не in the agenda."
+      },
+      "cues": [
+        {
+          "en": "You join a call a bit late. Ask what topics the meeting is going to cover.",
+          "ru": "Ты подключился к созвону с небольшим опозданием. Спроси, какие темы будут обсуждаться.",
+          "answer": "Sorry I'm late. What's on the agenda today?"
+        },
+        {
+          "en": "You're leading a team meeting. Say there are three topics today: the release, hiring and the holiday party.",
+          "ru": "Ты ведёшь встречу команды. Скажи, что сегодня три темы: релиз, найм и новогодняя вечеринка.",
+          "answer": "We have three things on the agenda today: the release, hiring and the holiday party."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "First ___ is the new release date.",
+          "answer": "First on the agenda is the new release date.",
+          "ru": "Первым пунктом у нас новая дата релиза."
+        },
+        {
+          "text": "Is the budget on today's ___?",
+          "answer": "Is the budget on today's agenda?",
+          "ru": "Бюджет сегодня обсуждаем?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate wants to discuss the office move at today's meeting, but the list of topics is already full. Say you'll add it to next week's meeting.",
+          "ru": "Коллега хочет обсудить переезд офиса на сегодняшней встрече, но список тем уже забит. Скажи, что добавишь вопрос во встречу на следующей неделе.",
+          "model": "Today is already full, but I'll put the office move on the agenda for next week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you're planning a family meeting this weekend. Name three topics you'd want to discuss.",
+        "ru": "Представь, что планируешь семейный совет на выходных. Назови три темы, которые хотел бы обсудить."
+      },
+      "examples": [
+        {
+          "en": "What's on the agenda for tomorrow's call?",
+          "ru": "Что в повестке завтрашнего созвона?"
+        },
+        {
+          "en": "Hiring is on the agenda again.",
+          "ru": "Найм опять в повестке дня."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.lets-move-on-to",
+      "kind": "formula",
+      "form": "Let's move on to …",
+      "variants": ["Let's move on", "Can we move on to …?", "Shall we move on to …?", "Moving on to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The discussion of the budget is finished. Lead the meeting to the next topic: hiring.",
+          "ru": "Обсуждение бюджета закончено. Переведи встречу к следующей теме — найму.",
+          "answer": "Great, I think we're done with the budget. Let's move on to hiring."
+        },
+        {
+          "en": "You're giving a short talk at a meetup. You've finished the part about testing. Take the audience to the next part: performance.",
+          "ru": "Ты выступаешь с коротким докладом на митапе. Часть про тестирование закончена. Переведи слушателей к следующей — производительности.",
+          "answer": "That's it for testing. Now let's move on to performance."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're short on time, so ___ the next point.",
+          "answer": "We're short on time, so let's move on to the next point.",
+          "ru": "Времени мало, так что переходим к следующему пункту."
+        },
+        {
+          "text": "Okay, if there are no more questions, let's move ___.",
+          "answer": "Okay, if there are no more questions, let's move on.",
+          "ru": "Хорошо, если вопросов больше нет, двигаемся дальше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Two colleagues have been arguing about button colors for ten minutes. You're leading the meeting, and there are more important topics. Move things forward politely.",
+          "ru": "Два коллеги уже десять минут спорят о цвете кнопок. Ты ведёшь встречу, а есть темы поважнее. Вежливо продвинь обсуждение дальше.",
+          "model": "Good points on both sides, but we need to keep going. Let's move on to the release plan."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a long conversation that got stuck on one topic. How would you change the subject politely?",
+        "ru": "Вспомни долгий разговор, который застрял на одной теме. Как бы ты вежливо сменил тему?"
+      },
+      "examples": [
+        {
+          "en": "Let's move on to the next item on the list.",
+          "ru": "Переходим к следующему пункту списка."
+        },
+        {
+          "en": "Moving on to questions from the audience.",
+          "ru": "Переходим к вопросам из зала."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.can-we-go-back-to",
+      "kind": "formula",
+      "form": "Can we go back to …?",
+      "variants": ["Could we go back to …?", "Can I go back to …?", "Let's go back to …", "Going back to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The meeting has moved to a new topic, but you still have a question about the budget, which was discussed earlier. Ask to return to it.",
+          "ru": "Встреча уже перешла к новой теме, но у тебя остался вопрос по бюджету, который обсуждали раньше. Попроси вернуться к нему.",
+          "answer": "Sorry, can we go back to the budget for a second? I have one question."
+        },
+        {
+          "en": "At an interview, you realize you forgot an important detail in your answer about testing. Return to it.",
+          "ru": "На собеседовании ты понимаешь, что забыл важную деталь в ответе про тестирование. Вернись к нему.",
+          "answer": "Going back to your question about testing, I forgot to mention that we also used screenshot tests."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the first slide? I didn't understand the numbers.",
+          "answer": "Can we go back to the first slide? I didn't understand the numbers.",
+          "ru": "Можно вернуться к первому слайду? Я не понял цифры."
+        },
+        {
+          "text": "Going back ___ what Anna said, I think she's right about the cache.",
+          "answer": "Going back to what Anna said, I think she's right about the cache.",
+          "ru": "Возвращаясь к тому, что сказала Анна: думаю, насчёт кеша она права."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During planning, the team quickly agreed on a deadline and moved on. Now you see a risk with that date. Ask to return to it.",
+          "ru": "На планировании команда быстро согласовала срок и пошла дальше. Теперь ты видишь в этой дате риск. Попроси к ней вернуться.",
+          "model": "Sorry, can we go back to the deadline? I think the store review could take longer than we planned."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a conversation where you wanted to return to something said earlier. What did you want to add?",
+        "ru": "Вспомни разговор, в котором тебе хотелось вернуться к сказанному раньше. Что ты хотел добавить?"
+      },
+      "examples": [
+        {
+          "en": "Can we go back to the second point? I'm not sure we agreed.",
+          "ru": "Можно вернуться ко второму пункту? Не уверен, что мы договорились."
+        },
+        {
+          "en": "Going back to the price, is delivery included?",
+          "ru": "Возвращаясь к цене: доставка включена?"
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.lets-circle-back-to",
+      "kind": "formula",
+      "form": "Let's circle back to …",
+      "variants": ["Let's circle back", "Can we circle back to …?", "circle back to …", "circle back on …", "I'll circle back"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Circle back = return to a topic later, after other things. It's very common in American offices: Let's circle back to this next week. Some people find it a bit corporate, but you'll hear it all the time.",
+        "ru": "Circle back — вернуться к теме позже, после других дел. Очень частое выражение в американских офисах: Let's circle back to this next week. Некоторым оно кажется канцелярским, но слышать его будешь постоянно."
+      },
+      "cues": [
+        {
+          "en": "A question about pricing comes up, but you need data from finance first. Suggest returning to it later.",
+          "ru": "Всплыл вопрос о ценах, но сначала нужны данные от финансистов. Предложи вернуться к нему позже.",
+          "answer": "Good question. Let's circle back to pricing once we have the numbers from finance."
+        },
+        {
+          "en": "A client asks about a detail you don't know right now. Promise to come back to them with an answer.",
+          "ru": "Клиент спрашивает о детали, которую ты сейчас не знаешь. Пообещай вернуться к нему с ответом.",
+          "answer": "I'm not sure yet. I'll circle back with an answer tomorrow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're out of time, so ___ this on Monday.",
+          "answer": "We're out of time, so let's circle back to this on Monday.",
+          "ru": "Время вышло, так что вернёмся к этому в понедельник."
+        },
+        {
+          "text": "Can we circle ___ to the design question after lunch?",
+          "answer": "Can we circle back to the design question after lunch?",
+          "ru": "Можем вернуться к вопросу дизайна после обеда?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a planning meeting, someone raises a big question about the app's architecture. It's important, but it would take the whole hour. Suggest a plan.",
+          "ru": "На планировании кто-то поднимает большой вопрос об архитектуре приложения. Он важный, но займёт весь час. Предложи план.",
+          "model": "That's an important one, but it needs more time. Let's circle back to it on Thursday with the architects."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a question at work or at home that you keep putting off. Say when you'll come back to it.",
+        "ru": "Вспомни вопрос на работе или дома, который ты всё откладываешь. Скажи, когда к нему вернёшься."
+      },
+      "examples": [
+        {
+          "en": "Let's circle back to this when we have more data.",
+          "ru": "Вернёмся к этому, когда будет больше данных."
+        },
+        {
+          "en": "I'll circle back after I talk to the team.",
+          "ru": "Вернусь к тебе с ответом после разговора с командой."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.lets-take-this-offline",
+      "kind": "idiom",
+      "form": "Let's take this offline",
+      "variants": ["take this offline", "take it offline", "take that offline"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "In a meeting, take something offline means discuss it later, outside this meeting, usually with fewer people. It has nothing to do with the internet.",
+        "ru": "На встрече take something offline — обсудить позже, вне этой встречи, обычно в узком кругу. Интернет тут ни при чём."
+      },
+      "cues": [
+        {
+          "en": "In a team meeting, two developers start a long, detailed talk about a bug that only they care about. Suggest they continue later, just the two of them.",
+          "ru": "На встрече команды два разработчика начинают долгий подробный разговор о баге, который интересен только им. Предложи продолжить потом, вдвоём.",
+          "answer": "This sounds important, but let's take this offline. You two can talk after the meeting."
+        },
+        {
+          "en": "A colleague asks you a detailed question about your code in front of the whole team. Suggest talking about it one-on-one later.",
+          "ru": "Коллега при всей команде задаёт тебе подробный вопрос о твоём коде. Предложи обсудить это потом один на один.",
+          "answer": "Happy to explain, but can we take it offline? I'll message you after the call."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're running late. Can we ___?",
+          "answer": "We're running late. Can we take this offline?",
+          "ru": "Мы выбиваемся из времени. Можем обсудить это отдельно?"
+        },
+        {
+          "text": "Let's take this ___ and update everyone tomorrow.",
+          "answer": "Let's take this offline and update everyone tomorrow.",
+          "ru": "Давайте обсудим это отдельно и завтра расскажем всем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a client call, your colleague starts discussing an internal team problem. You don't want the client to hear it. Stop it politely.",
+          "ru": "Во время созвона с клиентом коллега начинает обсуждать внутреннюю проблему команды. Ты не хочешь, чтобы клиент это слышал. Вежливо останови.",
+          "model": "Good point, Alex. Let's take that offline and talk after this call."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a topic that's better discussed in private than in a group. How would you suggest that?",
+        "ru": "Вспомни тему, которую лучше обсуждать наедине, а не в группе. Как бы ты это предложил?"
+      },
+      "examples": [
+        {
+          "en": "Let's take this offline. I don't want to keep everyone.",
+          "ru": "Давайте обсудим это отдельно — не хочу всех задерживать."
+        },
+        {
+          "en": "We took it offline and solved it in ten minutes.",
+          "ru": "Мы обсудили это отдельно и решили за десять минут."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.can-i-jump-in-here",
+      "kind": "formula",
+      "form": "Can I jump in here?",
+      "variants": ["Can I jump in?", "Could I jump in here?", "Can I just jump in here?", "Mind if I jump in?"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Jump in = join a conversation, often by politely interrupting. It's softer than Can I interrupt? and very common on calls.",
+        "ru": "Jump in — вклиниться в разговор, вежливо перебив. Мягче, чем Can I interrupt?, и очень часто звучит на созвонах."
+      },
+      "cues": [
+        {
+          "en": "On a call, a colleague is explaining the login flow, and you know a detail that changes everything. Politely interrupt.",
+          "ru": "На созвоне коллега объясняет процесс входа, а ты знаешь деталь, которая всё меняет. Вежливо перебей.",
+          "answer": "Sorry, can I jump in here? That flow changed last week."
+        },
+        {
+          "en": "Friends are planning a trip and talking about hotels. You know a great place. Join the conversation.",
+          "ru": "Друзья планируют поездку и обсуждают отели. Ты знаешь отличное место. Включись в разговор.",
+          "answer": "Can I jump in? I know a really nice place near the beach."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___? I think there's a simpler way.",
+          "answer": "Sorry, can I jump in here? I think there's a simpler way.",
+          "ru": "Извините, можно я вставлю слово? Кажется, есть способ проще."
+        },
+        {
+          "text": "Mind if I jump ___? I worked on that screen.",
+          "answer": "Mind if I jump in? I worked on that screen.",
+          "ru": "Можно я вклинюсь? Я делал этот экран."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a big meeting, people are talking about a problem you fixed last month. Nobody has asked you. Join in politely and share what you know.",
+          "ru": "На большой встрече обсуждают проблему, которую ты исправил в прошлом месяце. Тебя никто не спрашивал. Вежливо включись и поделись тем, что знаешь.",
+          "model": "Can I jump in here? I fixed something similar last month. It was a caching issue."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a conversation where you had something useful to add, but it was hard to get a word in. What would you say now?",
+        "ru": "Вспомни разговор, где тебе было что добавить, но было трудно вставить слово. Что бы ты сказал сейчас?"
+      },
+      "examples": [
+        {
+          "en": "Can I jump in for a second? I have a quick question.",
+          "ru": "Можно я на секунду вклинюсь? У меня быстрый вопрос."
+        },
+        {
+          "en": "Feel free to jump in at any time.",
+          "ru": "Не стесняйтесь перебивать в любой момент."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.sorry-i-cut-you-off",
+      "kind": "formula",
+      "form": "Sorry, I cut you off",
+      "variants": ["Sorry to cut you off", "Sorry for cutting you off", "I didn't mean to cut you off", "Sorry, I talked over you"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "On calls, two people often start talking at the same time. Say Sorry, I cut you off, then let the other person finish: Please, go on.",
+        "ru": "На созвонах двое часто начинают говорить одновременно. Скажи Sorry, I cut you off и дай собеседнику договорить: Please, go on."
+      },
+      "cues": [
+        {
+          "en": "On a call, you and a colleague start speaking at the same moment. You realize she was in the middle of a sentence. Apologize and let her finish.",
+          "ru": "На созвоне вы с коллегой заговорили одновременно. Ты понимаешь, что она не договорила. Извинись и дай ей закончить.",
+          "answer": "Oh, sorry, I cut you off. Please, go on."
+        },
+        {
+          "en": "At dinner, you interrupted your friend's story with a joke. Apologize and ask him to continue.",
+          "ru": "За ужином ты перебил рассказ друга шуткой. Извинись и попроси его продолжить.",
+          "answer": "Sorry, I cut you off. What happened next?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. Go ahead, finish your thought.",
+          "answer": "Sorry, I cut you off. Go ahead, finish your thought.",
+          "ru": "Прости, я тебя перебил. Давай, договаривай."
+        },
+        {
+          "text": "Sorry to cut you ___, but we only have five minutes left.",
+          "answer": "Sorry to cut you off, but we only have five minutes left.",
+          "ru": "Извините, что перебиваю, но у нас осталось пять минут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you start answering too quickly and interrupt the interviewer before she finishes her question. Apologize and let her continue.",
+          "ru": "На собеседовании ты слишком поспешил с ответом и перебил интервьюера, не дав ей закончить вопрос. Извинись и дай ей продолжить.",
+          "model": "Sorry, I cut you off. Please, finish your question."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you often interrupt people when you're excited about a topic? Practice apologizing for it.",
+        "ru": "Ты часто перебиваешь людей, когда тема тебя увлекает? Потренируйся извиняться за это."
+      },
+      "examples": [
+        {
+          "en": "Sorry, I talked over you. What were you saying?",
+          "ru": "Прости, я тебя перебил. Что ты говорил?"
+        },
+        {
+          "en": "Sorry to cut you off, but we need to finish soon.",
+          "ru": "Извини, что перебиваю, но нам скоро заканчивать."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.does-anyone-have-anything-to-add",
+      "kind": "formula",
+      "form": "Does anyone have anything to add?",
+      "variants": ["anything to add", "Does anyone want to add anything?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You've finished presenting the sprint plan. Before moving on, check if others want to say something.",
+          "ru": "Ты закончил презентовать план спринта. Прежде чем двигаться дальше, проверь, хотят ли другие что-то сказать.",
+          "answer": "That's the plan. Does anyone have anything to add?"
+        },
+        {
+          "en": "You're leading a family discussion about summer plans. Everyone has spoken except your quiet teenage daughter. Check if anyone wants to say more.",
+          "ru": "Ты ведёшь семейное обсуждение летних планов. Высказались все, кроме твоей молчаливой дочери-подростка. Уточни, хочет ли кто-то ещё что-то сказать.",
+          "answer": "So, beach or mountains? Does anyone have anything to add? Emma?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before we finish, ___?",
+          "answer": "Before we finish, does anyone have anything to add?",
+          "ru": "Прежде чем закончим: кто-нибудь хочет что-то добавить?"
+        },
+        {
+          "text": "Thanks, Sam. Does anyone else have anything to ___?",
+          "answer": "Thanks, Sam. Does anyone else have anything to add?",
+          "ru": "Спасибо, Сэм. Кто-то ещё хочет что-нибудь добавить?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've just explained your idea for a new onboarding flow at a meeting. Before you finish, you want to hear from the designers.",
+          "ru": "Ты только что объяснил на встрече свою идею нового онбординга. Прежде чем закончить, хочешь услышать дизайнеров.",
+          "model": "That's my idea in short. Does anyone have anything to add? Designers, what do you think?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you've just shared your weekend plan with friends. Ask for their ideas in a natural way.",
+        "ru": "Представь, что ты только что рассказал друзьям план на выходные. Естественно спроси, есть ли у них идеи."
+      },
+      "examples": [
+        {
+          "en": "Does anyone have anything to add before we vote?",
+          "ru": "Кто-нибудь хочет что-то добавить перед голосованием?"
+        },
+        {
+          "en": "Anything to add, or are we good?",
+          "ru": "Есть что добавить, или всё ок?"
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.on-the-same-page",
+      "kind": "idiom",
+      "form": "on the same page",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Be on the same page = understand the plan the same way and agree on it. At the end of a meeting: Are we all on the same page?",
+        "ru": "Be on the same page — одинаково понимать план и соглашаться с ним. В конце встречи: Are we all on the same page?"
+      },
+      "cues": [
+        {
+          "en": "You've explained the new release process. Check that everyone understands it and agrees.",
+          "ru": "Ты объяснил новый процесс релизов. Проверь, что все поняли и согласны.",
+          "answer": "Okay, are we all on the same page?"
+        },
+        {
+          "en": "You and your partner kept arguing about the vacation because you each wanted something different. Now you've finally agreed. Tell a friend.",
+          "ru": "Вы с партнёром всё спорили об отпуске, потому что каждый хотел своего. Теперь вы наконец договорились. Расскажи другу.",
+          "answer": "We finally talked it through, and now we're on the same page."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's make sure we're all ___ before we start coding.",
+          "answer": "Let's make sure we're all on the same page before we start coding.",
+          "ru": "Давайте убедимся, что все одинаково понимают задачу, прежде чем писать код."
+        },
+        {
+          "text": "The client and our team weren't on the same ___ about the deadline.",
+          "answer": "The client and our team weren't on the same page about the deadline.",
+          "ru": "Клиент и наша команда по-разному понимали срок."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you avoid misunderstandings with designers?” Answer with one practical habit.",
+          "ru": "На собеседовании: «Как вы избегаете недопонимания с дизайнерами?» Ответь, назвав одну практическую привычку.",
+          "model": "Before I start a screen, I have a short call with the designer. It takes ten minutes, and then we're on the same page."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a time you and someone understood a plan differently. How did you fix it?",
+        "ru": "Вспомни, когда вы с кем-то по-разному поняли план. Как вы это исправили?"
+      },
+      "examples": [
+        {
+          "en": "I'll send a summary so everyone's on the same page.",
+          "ru": "Пришлю итоги, чтобы все понимали одинаково."
+        },
+        {
+          "en": "My parents and I are finally on the same page about my career.",
+          "ru": "Мы с родителями наконец одинаково смотрим на мою карьеру."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.were-almost-out-of-time",
+      "kind": "formula",
+      "form": "We're almost out of time",
+      "variants": ["We're out of time", "We're running out of time", "We're nearly out of time", "We're short on time", "We're running short on time"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Out of time = no time left. Almost out of time or running out of time = only a few minutes left. Short on time = there isn't much time in general.",
+        "ru": "Out of time — время вышло. Almost out of time и running out of time — осталось несколько минут. Short on time — времени в целом мало."
+      },
+      "cues": [
+        {
+          "en": "Your meeting ends in three minutes, and there are still two topics. Tell everyone.",
+          "ru": "Встреча заканчивается через три минуты, а тем осталось ещё две. Скажи всем.",
+          "answer": "We're almost out of time, so let's move the last two topics to Friday."
+        },
+        {
+          "en": "You're at the airport, and the line at security is very long. Your flight boards soon. Tell your partner to hurry.",
+          "ru": "Вы в аэропорту, очередь на досмотр огромная, а посадка скоро. Скажи партнёру поторопиться.",
+          "answer": "Come on, we're running out of time. Boarding starts in twenty minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, so I'll answer the last question by email.",
+          "answer": "We're almost out of time, so I'll answer the last question by email.",
+          "ru": "Время почти вышло, так что на последний вопрос отвечу письмом."
+        },
+        {
+          "text": "Sorry, we're out of ___. Let's continue tomorrow.",
+          "answer": "Sorry, we're out of time. Let's continue tomorrow.",
+          "ru": "Извините, время вышло. Продолжим завтра."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're giving a demo to a client and spent too long on the first feature. Five minutes are left, and there are two more features. Say what you'll do.",
+          "ru": "Ты показываешь клиенту демо и слишком долго рассказывал о первой функции. Осталось пять минут, а функций ещё две. Скажи, как поступишь.",
+          "model": "We're almost out of time, so I'll show the second feature quickly and send you a video of the third one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a situation where time ran out before you finished — a test, a talk, a game. What did you say?",
+        "ru": "Вспомни ситуацию, когда время закончилось раньше, чем ты успел, — экзамен, выступление, игра. Что ты сказал?"
+      },
+      "examples": [
+        {
+          "en": "We're almost out of time. Any last questions?",
+          "ru": "Время почти вышло. Последние вопросы?"
+        },
+        {
+          "en": "We're short on time, so let's skip the intro.",
+          "ru": "Времени мало, так что пропустим вступление."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.i-have-a-hard-stop-at",
+      "kind": "formula",
+      "form": "I have a hard stop at …",
+      "variants": ["I've got a hard stop at …", "a hard stop at …", "a hard stop in …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "A hard stop is a time when you must leave, no matter what. Say it at the start of a meeting so people can plan: I have a hard stop at 3.",
+        "ru": "Hard stop — время, когда ты точно должен уйти, что бы ни происходило. Скажи об этом в начале встречи, чтобы все могли спланировать: I have a hard stop at 3."
+      },
+      "cues": [
+        {
+          "en": "A meeting is starting. You have another important call at 11 and must leave exactly then. Warn everyone.",
+          "ru": "Встреча начинается. В 11 у тебя другой важный созвон, и уйти нужно ровно в это время. Предупреди всех.",
+          "answer": "Just so you know, I have a hard stop at 11."
+        },
+        {
+          "en": "Your friend calls to chat at 5:30. You must get your son from soccer practice at 6. Let her know.",
+          "ru": "Подруга звонит поболтать в 17:30. В шесть тебе нужно забрать сына с футбола. Скажи ей об этом.",
+          "answer": "I'd love to chat, but I have a hard stop at six. I need to pick up my son."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ 4, so let's be quick.",
+          "answer": "Sorry, I have a hard stop at 4, so let's be quick.",
+          "ru": "Извините, в четыре я точно должен уйти, так что давайте быстро."
+        },
+        {
+          "text": "I've got a hard ___ at noon, but I'm all yours until then.",
+          "answer": "I've got a hard stop at noon, but I'm all yours until then.",
+          "ru": "В полдень мне обязательно нужно уйти, но до тех пор я полностью в вашем распоряжении."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer says the conversation might go over the planned hour. You have another commitment right after. Say so politely.",
+          "ru": "Интервьюер говорит, что разговор может затянуться дольше запланированного часа. Сразу после у тебя другие дела. Вежливо скажи об этом.",
+          "model": "No problem, but just to let you know, I have a hard stop at 2. If we need more time, I'm happy to schedule another call."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think about tomorrow. When do you absolutely have to leave or stop working? Say it as if you're warning your colleagues.",
+        "ru": "Подумай о завтрашнем дне. Когда тебе обязательно нужно уйти или закончить работу? Скажи это так, будто предупреждаешь коллег."
+      },
+      "examples": [
+        {
+          "en": "I have a hard stop at 5 today, so let's start on time.",
+          "ru": "Сегодня в пять я точно ухожу, так что давайте начнём вовремя."
+        },
+        {
+          "en": "Mia has a hard stop in twenty minutes, so let's do her part first.",
+          "ru": "Мие через двадцать минут нужно уйти, так что давайте начнём с её части."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.lets-wrap-up",
+      "kind": "phrasal",
+      "form": "Let's wrap up",
+      "variants": ["wrap up", "wrap … up", "wrapping up", "wrapping … up", "wrapped up", "wrapped … up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Wrap up = finish, bring a meeting or a task to an end: Let's wrap up. Let's wrap this up. In status updates: I'm wrapping up the tests.",
+        "ru": "Wrap up — закончить, подвести к концу встречу или задачу: Let's wrap up. Let's wrap this up. В апдейтах: I'm wrapping up the tests (заканчиваю тесты)."
+      },
+      "cues": [
+        {
+          "en": "It's five minutes before the end of the meeting. Start closing it.",
+          "ru": "До конца встречи пять минут. Начни её завершать.",
+          "answer": "Okay, let's wrap up. We have five minutes left."
+        },
+        {
+          "en": "At the stand-up, say that you're finishing the last part of the profile screen today.",
+          "ru": "На стендапе скажи, что сегодня заканчиваешь последнюю часть экрана профиля.",
+          "answer": "Today I'm wrapping up the profile screen. It should be ready this afternoon."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have two minutes left, so let's ___.",
+          "answer": "We have two minutes left, so let's wrap up.",
+          "ru": "Осталось две минуты, так что давайте закругляться."
+        },
+        {
+          "text": "Let's wrap things ___ and go home.",
+          "answer": "Let's wrap things up and go home.",
+          "ru": "Давайте закругляться и по домам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're leading a workshop for new hires. It's almost over, and you want to finish with a short summary and questions. Start the final part.",
+          "ru": "Ты ведёшь воркшоп для новичков. Он почти закончился, и ты хочешь завершить его кратким итогом и вопросами. Начни заключительную часть.",
+          "model": "Let's wrap up with a quick summary, and then I'll take your questions."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a task, a book or a project you're finishing this week.",
+        "ru": "Назови задачу, книгу или проект, которые ты заканчиваешь на этой неделе."
+      },
+      "examples": [
+        {
+          "en": "Let's wrap up. Thanks, everyone!",
+          "ru": "Давайте закругляться. Всем спасибо!"
+        },
+        {
+          "en": "We wrapped up the project just before the holidays.",
+          "ru": "Мы закончили проект прямо перед праздниками."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.just-to-recap",
+      "kind": "formula",
+      "form": "Just to recap, …",
+      "variants": ["To recap, …", "Let me recap", "Let's recap", "a quick recap"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Recap = repeat the main points briefly. It's more conversational than To sum up and works both at the end of a meeting and in the middle of a long discussion.",
+        "ru": "Recap — коротко повторить главное. Звучит разговорнее, чем To sum up, и подходит и в конце встречи, и посреди долгого обсуждения."
+      },
+      "cues": [
+        {
+          "en": "The meeting is ending. Briefly repeat the two decisions: you release on Monday, and Kim writes the release notes.",
+          "ru": "Встреча заканчивается. Коротко повтори два решения: релиз в понедельник, а заметки к релизу пишет Ким.",
+          "answer": "Just to recap: we release on Monday, and Kim writes the release notes."
+        },
+        {
+          "en": "A colleague joins your call ten minutes late. Quickly tell her what you've discussed so far.",
+          "ru": "Коллега подключилась к созвону на десять минут позже. Быстро расскажи ей, что уже обсудили.",
+          "answer": "Let me recap for Jenny: we've agreed on the design, and now we're talking about dates."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we need two things from the client: the logo and the texts.",
+          "answer": "Just to recap, we need two things from the client: the logo and the texts.",
+          "ru": "Если коротко повторить: от клиента нам нужны две вещи — логотип и тексты."
+        },
+        {
+          "text": "So, to ___: dinner at seven, and Tom brings dessert.",
+          "answer": "So, to recap: dinner at seven, and Tom brings dessert.",
+          "ru": "Итак, ещё раз: ужин в семь, Том приносит десерт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the recruiter quickly explains the next steps. Repeat them back to check you understood.",
+          "ru": "В конце собеседования рекрутер быстро объясняет дальнейшие шаги. Повтори их, чтобы убедиться, что ты всё понял.",
+          "model": "Just to recap: a technical interview next week, then a call with the team lead. Did I get that right?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of the last plan you made with friends or family. Repeat the key points briefly.",
+        "ru": "Вспомни последний план, который вы строили с друзьями или семьёй. Коротко повтори главное."
+      },
+      "examples": [
+        {
+          "en": "Just to recap, the bug only happens on Android 12.",
+          "ru": "Если коротко: баг проявляется только на Android 12."
+        },
+        {
+          "en": "Let's do a quick recap before we finish.",
+          "ru": "Давайте коротко подведём итоги, прежде чем закончить."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.action-items",
+      "kind": "collocation",
+      "form": "action items",
+      "variants": ["action item"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Action items are the concrete tasks people agree to do after a meeting, each with an owner: The action items are: Sam updates the docs, and I fix the bug.",
+        "ru": "Action items — конкретные задачи по итогам встречи, у каждой есть ответственный: The action items are: Sam updates the docs, and I fix the bug."
+      },
+      "cues": [
+        {
+          "en": "The meeting is ending. Read out the tasks that people agreed to do.",
+          "ru": "Встреча подходит к концу. Зачитай задачи, которые участники договорились выполнить.",
+          "answer": "So, the action items: Mark updates the API docs, and I fix the crash."
+        },
+        {
+          "en": "You missed yesterday's meeting. Ask a colleague what tasks came out of it.",
+          "ru": "Ты пропустил вчерашнюю встречу. Спроси коллегу, какие по её итогам появились задачи.",
+          "answer": "I missed yesterday's meeting. What were the action items?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll send out the ___ after the call.",
+          "answer": "I'll send out the action items after the call.",
+          "ru": "После созвона разошлю список задач."
+        },
+        {
+          "text": "Each action ___ should have one owner and a date.",
+          "answer": "Each action item should have one owner and a date.",
+          "ru": "У каждой задачи должен быть один ответственный и срок."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you make sure meetings lead to real results?” Answer with one habit.",
+          "ru": "На собеседовании: «Как вы добиваетесь того, чтобы встречи приводили к реальному результату?» Ответь, назвав одну привычку.",
+          "model": "I always end with action items: who does what and by when. Then I post them in the team chat."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a recent meeting or family discussion. What tasks came out of it, and who did what?",
+        "ru": "Вспомни недавнюю встречу или семейное обсуждение. Какие задачи появились после и кто что делал?"
+      },
+      "examples": [
+        {
+          "en": "Let's go over the action items from last week.",
+          "ru": "Давайте пройдёмся по задачам с прошлой недели."
+        },
+        {
+          "en": "There were five action items, and only two are done.",
+          "ru": "Задач было пять, а сделаны только две."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.whos-going-to-own-this",
+      "kind": "formula",
+      "form": "Who's going to own this?",
+      "variants": ["Who's going to own …?", "Who is going to own …?", "Who wants to own this?", "Who owns this?", "I can own …", "I'll own …", "I owned …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "In tech, own a task or a feature means be the one person responsible for it from start to finish: Who's going to own this? I owned the payment flow.",
+        "ru": "В IT own a task или own a feature — быть единственным ответственным за задачу от начала до конца: Who's going to own this? I owned the payment flow."
+      },
+      "cues": [
+        {
+          "en": "The team agrees that someone must update the old documentation, but nobody volunteers. Ask who will be responsible.",
+          "ru": "Команда согласна, что кто-то должен обновить старую документацию, но добровольцев нет. Спроси, кто возьмёт ответственность.",
+          "answer": "Okay, we all agree it's needed. Who's going to own this?"
+        },
+        {
+          "en": "Your manager asks who will take care of the new analytics setup. You'd like to do it. Volunteer.",
+          "ru": "Менеджер спрашивает, кто займётся настройкой новой аналитики. Ты хочешь это сделать. Вызовись.",
+          "answer": "I can own the analytics setup. I did something similar last year."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Great idea. ___? We need one name.",
+          "answer": "Great idea. Who's going to own this? We need one name.",
+          "ru": "Отличная идея. Кто за это возьмётся? Нужен один ответственный."
+        },
+        {
+          "text": "Who's going to ___ the release this month?",
+          "answer": "Who's going to own the release this month?",
+          "ru": "Кто в этом месяце отвечает за релиз?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Have you ever led something without being a manager?” Say you were fully responsible for the app's accessibility work.",
+          "ru": "На собеседовании: «Вы когда-нибудь руководили чем-то, не будучи менеджером?» Скажи, что полностью отвечал за доступность приложения.",
+          "model": "Yes. I owned the accessibility work for our app: I planned it, split the tasks and checked every release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a task at home that nobody wants to do. Ask your family who will take it.",
+        "ru": "Вспомни домашнее дело, за которое никто не хочет браться. Спроси у семьи, кто его возьмёт."
+      },
+      "examples": [
+        {
+          "en": "Who's going to own the follow-up with the client?",
+          "ru": "Кто возьмёт на себя дальнейшее общение с клиентом?"
+        },
+        {
+          "en": "I owned the whole onboarding flow, from design to release.",
+          "ru": "Весь онбординг был на мне — от дизайна до релиза."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.follow-up-on",
+      "kind": "phrasal",
+      "form": "follow up on …",
+      "variants": ["follow up with …", "followed up on …", "followed up with …", "following up on …", "following up with …", "I'll follow up"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Follow up = take the next step after a meeting or a message: check, remind, send more details. Follow up on something, follow up with someone. The noun is a follow-up.",
+        "ru": "Follow up — сделать следующий шаг после встречи или письма: уточнить, напомнить, прислать подробности. Follow up on something, follow up with someone. Существительное — a follow-up."
+      },
+      "cues": [
+        {
+          "en": "In a meeting, nobody knows when the backend fix will be ready. Promise to ask the backend team and come back with the answer.",
+          "ru": "На встрече никто не знает, когда будет готово исправление на бэкенде. Пообещай спросить бэкенд-команду и вернуться с ответом.",
+          "answer": "I'll follow up with the backend team and let you know today."
+        },
+        {
+          "en": "You applied for a job a week ago and haven't heard back. Tell a friend what you plan to do.",
+          "ru": "Неделю назад ты откликнулся на вакансию и пока без ответа. Скажи другу, что собираешься делать.",
+          "answer": "If they don't answer by Friday, I'll follow up with the recruiter."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for the call. I'll ___ the open questions by email.",
+          "answer": "Thanks for the call. I'll follow up on the open questions by email.",
+          "ru": "Спасибо за созвон. По открытым вопросам напишу на почту."
+        },
+        {
+          "text": "Did anyone follow ___ on the client's request?",
+          "answer": "Did anyone follow up on the client's request?",
+          "ru": "Кто-нибудь занялся просьбой клиента?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you do after a meeting where tasks were agreed?” Answer.",
+          "ru": "На собеседовании: «Что вы делаете после встречи, на которой договорились о задачах?» Ответь.",
+          "model": "I send a short summary, and a few days later I follow up on anything that's still open."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you promised to check or ask about this week. Say what you'll do next.",
+        "ru": "Вспомни, что ты обещал проверить или узнать на этой неделе. Скажи, что сделаешь дальше."
+      },
+      "examples": [
+        {
+          "en": "Just following up on my last email. Any news?",
+          "ru": "Хотел уточнить по моему прошлому письму: есть новости?"
+        },
+        {
+          "en": "Let's schedule a follow-up next week.",
+          "ru": "Давайте назначим повторную встречу на следующей неделе."
+        }
+      ]
+    },
+    {
+      "id": "running-and-joining-meetings.take-notes",
+      "kind": "collocation",
+      "form": "take notes",
+      "variants": ["taking notes", "took notes", "takes notes", "take … notes", "took … notes", "taking … notes"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Americans usually say take notes. Who's taking notes? means who will write down what we discuss and decide.",
+        "ru": "Американцы обычно говорят take notes. Who's taking notes? — кто будет записывать, что обсуждаем и решаем?"
+      },
+      "cues": [
+        {
+          "en": "A meeting is starting, and you want someone to write down the decisions. Ask who will do it.",
+          "ru": "Встреча начинается, и ты хочешь, чтобы кто-то записывал решения. Спроси, кто это сделает.",
+          "answer": "Before we start, who's taking notes today?"
+        },
+        {
+          "en": "At a lecture, your friend is surprised that you brought a notebook. Explain why you write things down.",
+          "ru": "На лекции друг удивляется, что ты взял с собой блокнот. Объясни, почему ты записываешь.",
+          "answer": "I always take notes. Otherwise I forget everything."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll ___, so you can focus on the discussion.",
+          "answer": "I'll take notes, so you can focus on the discussion.",
+          "ru": "Я буду записывать, а вы сосредоточьтесь на обсуждении."
+        },
+        {
+          "text": "She took great ___ during the workshop.",
+          "answer": "She took great notes during the workshop.",
+          "ru": "На воркшопе она сделала отличные записи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the start of an interview, you want to write down the interviewer's questions. Ask if that's okay.",
+          "ru": "В начале собеседования ты хочешь записывать вопросы интервьюера. Спроси, можно ли.",
+          "model": "Do you mind if I take notes during our conversation?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you write things down in meetings or classes? Say how and why.",
+        "ru": "Ты записываешь что-нибудь на встречах или занятиях? Скажи как и зачем."
+      },
+      "examples": [
+        {
+          "en": "Can someone take notes and share them in the chat?",
+          "ru": "Может кто-нибудь записывать, а потом скинуть в чат?"
+        },
+        {
+          "en": "I take notes on paper. It helps me remember.",
+          "ru": "Я записываю от руки — так лучше запоминаю."
+        }
+      ]
+    }
+  ]
+}

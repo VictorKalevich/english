@@ -1,0 +1,1582 @@
+{
+  "id": "idioms-at-work-and-in-talk",
+  "stage": 2,
+  "order": 440,
+  "title": {
+    "en": "Idioms at work and in conversation",
+    "ru": "Идиомы на работе и в разговоре"
+  },
+  "benefit": {
+    "en": "Follow American colleagues in meetings and sound natural yourself: the idioms people really use at work.",
+    "ru": "Понимать американских коллег на встречах и самому звучать естественно: идиомы, которые правда говорят на работе."
+  },
+  "items": [
+    {
+      "id": "idioms-at-work-and-in-talk.get-the-ball-rolling",
+      "kind": "idiom",
+      "form": "get the ball rolling",
+      "variants": [
+        "got the ball rolling",
+        "getting the ball rolling",
+        "gets the ball rolling",
+        "to get the ball rolling",
+        "start the ball rolling"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Start something so that others can continue: a project, a discussion. Often in a meeting: I'll get the ball rolling.",
+        "ru": "Начать дело или разговор, чтобы дальше пошло само. На встречах часто говорят: I'll get the ball rolling — «я начну»."
+      },
+      "cues": [
+        {
+          "en": "In a meeting, the host asks for ideas, and everybody is silent. You decide to be the first one. What do you say?",
+          "ru": "На встрече ведущий просит идей, и все молчат. Ты решаешь начать первым. Что ты скажешь?",
+          "answer": "I'll get the ball rolling. What about a shorter sign-up form?"
+        },
+        {
+          "en": "Your family has been talking about a new kitchen for two years. You want to finally start: call a designer today. Tell your wife.",
+          "ru": "Вы в семье два года говорите о новой кухне. Ты хочешь наконец сдвинуться с места: сегодня же позвонить дизайнеру. Скажи жене.",
+          "answer": "Let's get the ball rolling. I'll call a designer today."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "One neighbor painted his fence and ___. By summer, the whole street looked new.",
+          "answer": "One neighbor painted his fence and got the ball rolling. By summer, the whole street looked new.",
+          "ru": "Один сосед покрасил забор, и дело пошло. К лету вся улица выглядела как новая."
+        },
+        {
+          "text": "We don't need all the answers today. We just need to get the ball ___.",
+          "answer": "We don't need all the answers today. We just need to get the ball rolling.",
+          "ru": "Все ответы нам сегодня не нужны. Нужно просто начать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A client has agreed to the project, but the contract will be ready in two weeks. You don't want to lose time. Suggest something that can be started now.",
+          "ru": "Клиент согласился на проект, но договор будет готов через две недели. Терять время не хочется. Предложи, что можно начать уже сейчас.",
+          "model": "While we're waiting for the contract, could you send us your designs? That would help us get the ball rolling."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you been planning for a long time? What small step could start it this week?",
+        "ru": "Что ты давно планируешь? С какого маленького шага можно начать на этой неделе?"
+      },
+      "examples": [
+        {
+          "en": "Who wants to get the ball rolling?",
+          "ru": "Кто хочет начать?"
+        },
+        {
+          "en": "Her donation got the ball rolling.",
+          "ru": "Всё началось с её пожертвования."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.think-outside-the-box",
+      "kind": "idiom",
+      "form": "think outside the box",
+      "variants": [
+        "thinking outside the box",
+        "thinks outside the box",
+        "thought outside the box",
+        "outside the box"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Find a new, unusual solution. Very common at work, sometimes too common, so give a real example after it.",
+        "ru": "Мыслить нестандартно. На работе звучит очень часто, иногда даже слишком, поэтому сразу приводи конкретный пример."
+      },
+      "cues": [
+        {
+          "en": "Your team has tried every normal way to get more users, and nothing works. You want fresh, unusual ideas. Encourage them.",
+          "ru": "Команда перепробовала все обычные способы привлечь пользователей, ничего не работает. Ты хочешь свежих, необычных идей. Подтолкни коллег.",
+          "answer": "We've tried all the usual things. Let's think outside the box."
+        },
+        {
+          "en": "You praise a colleague: everybody wanted to buy a bigger server, but she found a strange and brilliant solution without any money.",
+          "ru": "Ты хвалишь коллегу: все хотели купить сервер помощнее, а она нашла странное и гениальное решение, не потратив ни копейки.",
+          "answer": "I love how you think outside the box. Nobody else saw that!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The zoo had no money for ads, so they had to ___ and started a live camera for the pandas.",
+          "answer": "The zoo had no money for ads, so they had to think outside the box and started a live camera for the pandas.",
+          "ru": "Денег на рекламу у зоопарка не было, пришлось мыслить нестандартно, и они запустили онлайн-камеру с пандами."
+        },
+        {
+          "text": "Good teachers help kids think outside the ___.",
+          "answer": "Good teachers help kids think outside the box.",
+          "ru": "Хорошие учителя помогают детям мыслить нестандартно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks about a creative solution. Your users had very slow internet, so you made the app work with text only first and load pictures later. Tell it.",
+          "ru": "Интервьюер просит рассказать о творческом решении. У пользователей был очень медленный интернет, и вы сделали так, что сначала приходит только текст, а картинки потом. Расскажи.",
+          "model": "Our users had really slow internet, so we had to think outside the box. We showed the text first and loaded pictures only when people asked for them."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you solve a problem in an unusual way? What was the idea?",
+        "ru": "Когда ты решил проблему необычным способом? В чём была идея?"
+      },
+      "examples": [
+        {
+          "en": "We need people who think outside the box.",
+          "ru": "Нам нужны люди, которые мыслят нестандартно."
+        },
+        {
+          "en": "Think outside the box: why not a wedding on a boat?",
+          "ru": "Подумай нестандартно: почему бы не сыграть свадьбу на корабле?"
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.the-big-picture",
+      "kind": "idiom",
+      "form": "the big picture",
+      "variants": ["see the big picture", "look at the big picture", "the bigger picture", "big picture"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The whole situation, not the small details. Common verbs: see, look at, lose sight of the big picture.",
+        "ru": "Общая картина, а не мелкие детали. Частые глаголы: see, look at, lose sight of the big picture."
+      },
+      "cues": [
+        {
+          "en": "The team has spent an hour arguing about the color of one icon. You want them to remember the main goal of the product. Say it.",
+          "ru": "Команда час спорит о цвете одной иконки. Ты хочешь напомнить о главной цели продукта. Скажи это.",
+          "answer": "Guys, let's look at the big picture. Does this icon really matter?"
+        },
+        {
+          "en": "You're new on a project and get only small tasks. You'd like to understand how everything fits together. Ask your team lead for a short talk.",
+          "ru": "Ты новый человек на проекте и получаешь только мелкие задачи. Хочется понять, как всё связано. Попроси тимлида о коротком разговоре.",
+          "answer": "Could you give me the big picture? I'd like to see how my tasks fit in."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He's great with details, but he often misses ___.",
+          "answer": "He's great with details, but he often misses the big picture.",
+          "ru": "С деталями у него отлично, но общей картины он часто не видит."
+        },
+        {
+          "text": "One bad grade isn't a tragedy. Look at the big ___: she loves school, and she has friends.",
+          "answer": "One bad grade isn't a tragedy. Look at the big picture: she loves school, and she has friends.",
+          "ru": "Одна плохая оценка — не трагедия. Посмотри на ситуацию в целом: школу она любит, друзья есть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you're asked how a senior developer is different from a junior. For you, it's about understanding the business, not only the code. Answer.",
+          "ru": "На собеседовании спрашивают, чем сеньор отличается от джуна. По-твоему, он понимает бизнес, а не только код. Ответь.",
+          "model": "A senior sees the big picture. They don't just write code. They ask why we need this feature and what will happen in a year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's the main goal behind your everyday tasks at work or in your studies?",
+        "ru": "Какая главная цель стоит за твоими ежедневными задачами на работе или в учёбе?"
+      },
+      "examples": [
+        {
+          "en": "Don't forget the big picture.",
+          "ru": "Не забывай о главном."
+        },
+        {
+          "en": "This map helps you see the big picture.",
+          "ru": "Эта карта помогает увидеть картину целиком."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.touch-base",
+      "kind": "idiom",
+      "form": "touch base",
+      "variants": [
+        "touching base",
+        "touched base",
+        "let's touch base",
+        "touch base with …",
+        "touched base with …"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Have a short talk to share news. No article: touch base. With a person: touch base with Ann. Office style; with friends, say catch up.",
+        "ru": "Коротко связаться и обменяться новостями. Без артикля: touch base. С кем — with: touch base with Ann. Это офисный стиль, с друзьями — catch up."
+      },
+      "cues": [
+        {
+          "en": "You and a partner are working on different parts of one project. Suggest a very short call on Wednesday, just to check how things are going.",
+          "ru": "Вы с партнёром делаете разные части одного проекта. Предложи совсем короткий созвон в среду, просто чтобы сверить, как дела.",
+          "answer": "Let's touch base on Wednesday. Ten minutes should be enough."
+        },
+        {
+          "en": "Your manager asks if the designer knows about the new date. You're not sure, so you'll have a quick word with her after lunch.",
+          "ru": "Менеджер спрашивает, знает ли дизайнер о новой дате. Ты не уверен, поэтому быстро переговоришь с ней после обеда.",
+          "answer": "I'm not sure. I'll touch base with her after lunch."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I just wanted to ___ and see how the move to the new office is going.",
+          "answer": "I just wanted to touch base and see how the move to the new office is going.",
+          "ru": "Я просто хотел узнать, как дела с переездом в новый офис."
+        },
+        {
+          "text": "We touch ___ with the school every month to talk about our son's progress.",
+          "answer": "We touch base with the school every month to talk about our son's progress.",
+          "ru": "Мы каждый месяц созваниваемся со школой, чтобы обсудить успехи сына."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter said she'd call you last week, but she didn't. Call her yourself. You don't want to sound angry or desperate.",
+          "ru": "Рекрутер обещала позвонить на прошлой неделе, но не позвонила. Позвони ей сам. Не хочется звучать ни сердито, ни отчаянно.",
+          "model": "Hi, it's Andrei. I just wanted to touch base about the Android position. Is there any news from the team?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who do you regularly have short check-in talks with? What do you discuss?",
+        "ru": "С кем ты регулярно коротко созваниваешься или переговариваешься? Что обсуждаете?"
+      },
+      "examples": [
+        {
+          "en": "Can we touch base before the demo?",
+          "ru": "Можем коротко созвониться перед демо?"
+        },
+        {
+          "en": "I touched base with legal yesterday.",
+          "ru": "Я вчера переговорил с юристами."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.learn-the-ropes",
+      "kind": "idiom",
+      "form": "learn the ropes",
+      "variants": [
+        "learned the ropes",
+        "learning the ropes",
+        "learns the ropes",
+        "show me the ropes",
+        "showed me the ropes",
+        "show … the ropes",
+        "showed … the ropes"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Learn how things work in a new job or activity. The helper shows you the ropes. It comes from sailing ships.",
+        "ru": "Осваиваться в новом деле, «входить в курс». Тот, кто помогает, — shows you the ropes. Выражение пришло с парусных кораблей."
+      },
+      "cues": [
+        {
+          "en": "You started a new job two weeks ago. A friend asks how it's going. You're still finding out how everything works there.",
+          "ru": "Две недели назад ты вышел на новую работу. Друг спрашивает, как дела. Ты пока разбираешься, как там всё устроено.",
+          "answer": "It's going well, but I'm still learning the ropes."
+        },
+        {
+          "en": "An intern joins your team on Monday. Offer your lead to teach her how everything works here.",
+          "ru": "В понедельник к вам приходит стажёрка. Предложи тимлиду, что ты её всему научишь.",
+          "answer": "I'd be happy to show her the ropes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It took me about a month to ___ at the bakery. Now I can make croissants with my eyes closed.",
+          "answer": "It took me about a month to learn the ropes at the bakery. Now I can make croissants with my eyes closed.",
+          "ru": "Чтобы освоиться в пекарне, мне понадобился примерно месяц. Теперь я делаю круассаны с закрытыми глазами."
+        },
+        {
+          "text": "An older nurse showed me the ___ during my first night shift.",
+          "answer": "An older nurse showed me the ropes during my first night shift.",
+          "ru": "В мою первую ночную смену всё мне показала медсестра постарше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you're asked how quickly you can start being useful. On your last project, you closed your first task in week one because you asked a lot of questions. Answer.",
+          "ru": "На собеседовании спрашивают, как быстро ты начнёшь приносить пользу. На прошлом проекте ты закрыл первую задачу за неделю, потому что много спрашивал. Ответь.",
+          "model": "I learn the ropes pretty fast because I ask a lot of questions. On my last project, I closed my first task in week one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember your first weeks at a new job or in a new hobby. Who helped you?",
+        "ru": "Вспомни первые недели на новой работе или в новом увлечении. Кто тебе помогал?"
+      },
+      "examples": [
+        {
+          "en": "Give him time. He's still learning the ropes.",
+          "ru": "Дай ему время. Он ещё осваивается."
+        },
+        {
+          "en": "My uncle showed me the ropes in the family business.",
+          "ru": "Дядя ввёл меня в курс дел семейного бизнеса."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.hit-the-ground-running",
+      "kind": "idiom",
+      "form": "hit the ground running",
+      "variants": ["hits the ground running", "hitting the ground running"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Start fast and work well from day one. The past is also hit. A favorite in interviews and job posts.",
+        "ru": "С первого дня взяться за дело в полную силу. Прошедшее тоже hit. Любимая фраза на собеседованиях и в вакансиях."
+      },
+      "cues": [
+        {
+          "en": "An interviewer worries that you'll need months to start. You've used the same tools for five years, so you can be productive from day one.",
+          "ru": "Интервьюер боится, что ты будешь раскачиваться месяцами. А ты пять лет работаешь с теми же инструментами и будешь полезен с первого дня.",
+          "answer": "I've used the same tools for five years, so I can hit the ground running."
+        },
+        {
+          "en": "You praise your new teammate. She joined on Monday and finished two features by Friday. Tell your boss about her start.",
+          "ru": "Ты хвалишь новую коллегу. В понедельник она вышла, а к пятнице закончила две фичи. Расскажи начальнику о её старте.",
+          "answer": "She really hit the ground running: two features in her first week!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new mayor ___ and opened three playgrounds in her first month.",
+          "answer": "The new mayor hit the ground running and opened three playgrounds in her first month.",
+          "ru": "Новый мэр сразу взялась за дело и за первый месяц открыла три детские площадки."
+        },
+        {
+          "text": "Read the documents before Monday, so you can hit the ground ___.",
+          "answer": "Read the documents before Monday, so you can hit the ground running.",
+          "ru": "Прочитай документы до понедельника, чтобы сразу включиться в работу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your vacation ends tomorrow, and a big project starts the same day. Ask a colleague for materials today, and explain why you want them early.",
+          "ru": "Завтра кончается твой отпуск, и в тот же день стартует большой проект. Попроси у коллеги материалы сегодня и объясни, зачем они нужны заранее.",
+          "model": "Could you send me the project notes today? I'd like to hit the ground running tomorrow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How would you prepare for the first day at a new job, so you could be useful right away?",
+        "ru": "Как бы ты подготовился к первому дню на новой работе, чтобы сразу приносить пользу?"
+      },
+      "examples": [
+        {
+          "en": "We need someone who can hit the ground running.",
+          "ru": "Нам нужен человек, который сразу включится в работу."
+        },
+        {
+          "en": "The team hit the ground running after the holidays.",
+          "ru": "После праздников команда сразу взялась за дело."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.up-to-speed",
+      "kind": "idiom",
+      "form": "up to speed",
+      "variants": [
+        "bring … up to speed",
+        "get up to speed",
+        "got up to speed",
+        "brought … up to speed",
+        "bring me up to speed",
+        "getting up to speed",
+        "I'm up to speed",
+        "bringing … up to speed"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Have the latest information. Get up to speed = learn it yourself; bring someone up to speed = tell them. With on: up to speed on the plan.",
+        "ru": "В курсе последних событий. Get up to speed — войти в курс самому; bring someone up to speed — ввести другого. О чём — с on: up to speed on the plan."
+      },
+      "cues": [
+        {
+          "en": "You were on vacation for two weeks, and a lot has changed in the project. Ask a teammate to tell you all the news.",
+          "ru": "Ты две недели был в отпуске, и в проекте многое изменилось. Попроси коллегу рассказать все новости.",
+          "answer": "I missed a lot. Can you bring me up to speed?"
+        },
+        {
+          "en": "A new developer joins tomorrow and knows nothing about your app. Offer to spend a day with him and tell him everything he needs.",
+          "ru": "Завтра выходит новый разработчик, он ничего не знает о вашем приложении. Предложи провести с ним день и всё рассказать.",
+          "answer": "I can spend a day with him and bring him up to speed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I read all the emails on the plane, so I'm ___. Let's talk about the budget.",
+          "answer": "I read all the emails on the plane, so I'm up to speed. Let's talk about the budget.",
+          "ru": "Я прочитал всю почту в самолёте, так что я в курсе. Давайте обсудим бюджет."
+        },
+        {
+          "text": "It takes a few weeks to get up to ___ when you change projects.",
+          "answer": "It takes a few weeks to get up to speed when you change projects.",
+          "ru": "Когда меняешь проект, нужно несколько недель, чтобы войти в курс дела."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You join a call fifteen minutes late because of another meeting. The team is already deep in the discussion. Apologize and ask for a one-minute summary.",
+          "ru": "Ты заходишь на созвон с опозданием на пятнадцать минут из-за другой встречи. Команда уже вовсю обсуждает. Извинись и попроси вкратце рассказать, о чём речь.",
+          "model": "Sorry, my last meeting ran over. Could someone quickly bring me up to speed?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a polite request.",
+            "ru": "Преврати это в вежливую просьбу."
+          },
+          "source": "Tell me what I missed.",
+          "model": "Could you bring me up to speed, please?"
+        }
+      ],
+      "own": {
+        "en": "You come back after a long vacation. How do you find out what you missed?",
+        "ru": "Ты возвращаешься из долгого отпуска. Как узнаёшь, что пропустил?"
+      },
+      "examples": [
+        {
+          "en": "Are you up to speed on the new rules?",
+          "ru": "Ты в курсе новых правил?"
+        },
+        {
+          "en": "She got up to speed in three days.",
+          "ru": "Она вошла в курс дела за три дня."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.in-the-same-boat",
+      "kind": "idiom",
+      "form": "in the same boat",
+      "variants": [
+        "We're all in the same boat",
+        "we're in the same boat",
+        "I'm in the same boat",
+        "be in the same boat"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In the same difficult situation. Use it to show support: Don't worry, we're all in the same boat.",
+        "ru": "В одинаково трудном положении. Удобно, чтобы поддержать: Don't worry, we're all in the same boat."
+      },
+      "cues": [
+        {
+          "en": "A classmate is ashamed that he doesn't understand the new topic. Nobody in the group does, including you. Comfort him.",
+          "ru": "Одногруппник стесняется, что не понимает новую тему. Её не понимает никто, включая тебя. Утешь его.",
+          "answer": "Don't worry. We're all in the same boat."
+        },
+        {
+          "en": "Your neighbor complains that her heating is off. Yours has been off since morning, too. Answer her.",
+          "ru": "Соседка жалуется, что у неё отключили отопление. У тебя тоже с утра холодные батареи. Ответь ей.",
+          "answer": "I'm in the same boat. Mine's been off since this morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Every parent in this room hasn't slept for months, so we're ___.",
+          "answer": "Every parent in this room hasn't slept for months, so we're in the same boat.",
+          "ru": "Все родители в этой комнате не спят месяцами, так что мы товарищи по несчастью."
+        },
+        {
+          "text": "Hundreds of people had canceled flights that night. Strangers shared food because they were in the same ___.",
+          "answer": "Hundreds of people had canceled flights that night. Strangers shared food because they were in the same boat.",
+          "ru": "Той ночью у сотен людей отменили рейсы. Незнакомцы делились едой: все оказались в одинаковом положении."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your company has announced layoffs. A colleague is scared and asks if you know anything. You don't, and you're worried too. Support him.",
+          "ru": "В компании объявили о сокращениях. Коллега напуган и спрашивает, знаешь ли ты что-нибудь. Ты не знаешь и сам волнуешься. Поддержи его.",
+          "model": "I don't know anything either. We're all in the same boat. Let's update our résumés together, just in case."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it with an idiom.",
+            "ru": "Скажи с идиомой."
+          },
+          "source": "I have exactly the same problem as you.",
+          "model": "I'm in the same boat."
+        }
+      ],
+      "own": {
+        "en": "Think of a hard situation you shared with other people. How did you help each other?",
+        "ru": "Вспомни трудную ситуацию, в которой ты оказался вместе с другими. Как вы друг другу помогали?"
+      },
+      "examples": [
+        {
+          "en": "You can't find a parking spot? I'm in the same boat.",
+          "ru": "Не можешь найти парковку? У меня та же беда."
+        },
+        {
+          "en": "Small shops are all in the same boat right now.",
+          "ru": "Все маленькие магазины сейчас в одинаковом положении."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.take-it-with-a-grain-of-salt",
+      "kind": "idiom",
+      "form": "Take it with a grain of salt",
+      "variants": [
+        "take … with a grain of salt",
+        "took … with a grain of salt",
+        "taking … with a grain of salt",
+        "takes … with a grain of salt",
+        "with a grain of salt"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Don't believe it completely. The object goes in the middle: Take his stories with a grain of salt. British English: a pinch of salt.",
+        "ru": "Не верить на все сто, «делить на два». Объект — в середине: Take his stories with a grain of salt. В Британии — a pinch of salt."
+      },
+      "cues": [
+        {
+          "en": "Your friend read on a forum that a new phone will cost only a hundred dollars. The author is unknown. Warn your friend not to believe it fully.",
+          "ru": "Друг прочитал на форуме, что новый телефон будет стоить всего сто долларов. Автор неизвестен. Предупреди, чтобы не особо верил.",
+          "answer": "It's just a forum. I'd take it with a grain of salt."
+        },
+        {
+          "en": "Your uncle tells the kids he once caught a fish as big as a car. The kids are amazed. Whisper to your wife about his stories.",
+          "ru": "Дядя рассказывает детям, что поймал рыбу размером с машину. Дети в восторге. Шепни жене, что думаешь о его рассказах.",
+          "answer": "You have to take his stories with a grain of salt."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Online reviews can be fake, so ___.",
+          "answer": "Online reviews can be fake, so take them with a grain of salt.",
+          "ru": "Отзывы в интернете бывают фальшивыми, так что не верь им на все сто."
+        },
+        {
+          "text": "I take weather forecasts for next month with a grain of ___.",
+          "answer": "I take weather forecasts for next month with a grain of salt.",
+          "ru": "К прогнозам погоды на месяц вперёд я отношусь скептически."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate shows a test: a new library is ten times faster. But the authors of the library made the test themselves. Share your doubts and suggest a next step.",
+          "ru": "Коллега показывает тест: новая библиотека в десять раз быстрее. Но тест делали сами авторы библиотеки. Поделись сомнениями и предложи, что делать.",
+          "model": "Their own numbers? I'd take them with a grain of salt. Let's measure it in our app first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What kind of news, ads or advice do you never believe completely?",
+        "ru": "Каким новостям, рекламе или советам ты никогда не веришь до конца?"
+      },
+      "examples": [
+        {
+          "en": "He exaggerates, so take it with a grain of salt.",
+          "ru": "Он любит преувеличить, так что дели на два."
+        },
+        {
+          "en": "Take my advice with a grain of salt. I'm not a lawyer.",
+          "ru": "К моему совету относись с осторожностью. Я не юрист."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.go-the-extra-mile",
+      "kind": "idiom",
+      "form": "go the extra mile",
+      "variants": [
+        "went the extra mile",
+        "goes the extra mile",
+        "going the extra mile",
+        "gone the extra mile",
+        "go the extra mile for …"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Do more than people expect from you. A compliment, and a popular phrase in interviews. Back it up with an example.",
+        "ru": "Сделать больше, чем от тебя ждут. Это похвала и популярная фраза на собеседованиях — подкрепляй её примером."
+      },
+      "cues": [
+        {
+          "en": "You thank a hotel worker. She not only found your lost passport but also brought it to the airport on her day off.",
+          "ru": "Ты благодаришь сотрудницу отеля. Она не только нашла твой паспорт, но и привезла его в аэропорт в свой выходной.",
+          "answer": "Thank you so much. You really went the extra mile for me."
+        },
+        {
+          "en": "A colleague asks why clients love working with Sam. He always does a bit more than the contract says. Explain.",
+          "ru": "Коллега спрашивает, почему клиенты обожают Сэма. Он всегда делает чуть больше, чем записано в договоре. Объясни.",
+          "answer": "Because he always goes the extra mile."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our teacher ___: she stayed after class every day to help us with the exam.",
+          "answer": "Our teacher went the extra mile: she stayed after class every day to help us with the exam.",
+          "ru": "Наша учительница делала больше, чем обязана: каждый день оставалась после уроков и готовила нас к экзамену."
+        },
+        {
+          "text": "I don't mind going the extra ___ when people appreciate it.",
+          "answer": "I don't mind going the extra mile when people appreciate it.",
+          "ru": "Я не против постараться сверх положенного, когда люди это ценят."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you're asked for an example of real dedication. You once wrote a simple guide for users because the support team was drowning in questions. Tell it.",
+          "ru": "На собеседовании просят пример, когда ты по-настоящему выложился. Однажды ты сам написал простую инструкцию для пользователей, потому что поддержка тонула в вопросах. Расскажи.",
+          "model": "I like to go the extra mile. Once, our support team was getting too many questions, so I wrote a short guide for users, and we got half as many."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you do more than you had to, for a person or a project? Was it worth it?",
+        "ru": "Когда ты сделал для человека или проекта больше, чем был должен? Стоило того?"
+      },
+      "examples": [
+        {
+          "en": "This restaurant goes the extra mile for its guests.",
+          "ru": "В этом ресторане для гостей делают всё и даже больше."
+        },
+        {
+          "en": "You don't have to go the extra mile every day.",
+          "ru": "Не обязательно каждый день выкладываться на сто десять процентов."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.the-elephant-in-the-room",
+      "kind": "idiom",
+      "form": "the elephant in the room",
+      "variants": [
+        "elephant in the room",
+        "address the elephant in the room",
+        "talk about the elephant in the room"
+      ],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "A big problem that everyone sees but nobody wants to mention. Often: Let's address the elephant in the room.",
+        "ru": "Большая проблема, которую все видят, но о которой молчат. Часто: Let's address the elephant in the room. Это не русское «слона-то я и не приметил»."
+      },
+      "cues": [
+        {
+          "en": "In a meeting, people talk about small bugs, but everyone knows the main problem: the biggest client has left. Nobody says it. You decide to.",
+          "ru": "На встрече обсуждают мелкие баги, но все знают главную проблему: ушёл крупнейший клиент. Все молчат. Ты решаешь заговорить об этом.",
+          "answer": "Let's talk about the elephant in the room: we've lost our biggest client."
+        },
+        {
+          "en": "At a family dinner, everyone discusses the weather. Your brother came without his wife, and nobody dares to ask. Whisper to your sister.",
+          "ru": "На семейном ужине все говорят о погоде. Брат пришёл без жены, и никто не решается спросить. Шепни сестре.",
+          "answer": "Is anyone going to mention the elephant in the room? Where's his wife?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Money was ___. We planned the whole wedding without saying who would pay.",
+          "answer": "Money was the elephant in the room. We planned the whole wedding without saying who would pay.",
+          "ru": "О деньгах все знали и все молчали. Мы спланировали всю свадьбу и так и не сказали, кто платит."
+        },
+        {
+          "text": "She finally addressed the elephant in the ___ and asked why half of the team wanted to leave.",
+          "answer": "She finally addressed the elephant in the room and asked why half of the team wanted to leave.",
+          "ru": "Она наконец заговорила о том, о чём все молчали, и спросила, почему половина команды хочет уйти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retrospective, everybody is polite. But the last three releases failed because nobody tests the app before them. Bring it up without blaming anyone.",
+          "ru": "На ретроспективе все очень вежливы. Но последние три релиза провалились, потому что перед ними никто не тестирует приложение. Подними эту тему, никого не обвиняя.",
+          "model": "I'd like to address the elephant in the room. Our last three releases failed, and I think it's because we don't have time for testing. How can we change that?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which problem does everybody in your city or office see, but nobody talks about?",
+        "ru": "Какую проблему в твоём городе или офисе все видят, но никто не обсуждает?"
+      },
+      "examples": [
+        {
+          "en": "Nobody mentioned the elephant in the room: the budget.",
+          "ru": "О главном, то есть о бюджете, все промолчали."
+        },
+        {
+          "en": "His age was the elephant in the room.",
+          "ru": "Все думали о его возрасте, но вслух никто не говорил."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.bite-off-more-than-i-can-chew",
+      "kind": "idiom",
+      "form": "bite off more than I can chew",
+      "variants": [
+        "bit off more than I could chew",
+        "bite off more than you can chew",
+        "bit off more than he could chew",
+        "bit off more than we could chew",
+        "biting off more than … can chew",
+        "bitten off more than … can chew",
+        "bite off more than we can chew",
+        "bit off more than … could chew",
+        "bite off more than I could chew"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Take on more than you can manage. Change the person: more than you can chew. The past: I bit off more than I could chew.",
+        "ru": "Взять на себя больше, чем можешь осилить. Меняй лицо: more than you can chew. В прошедшем: I bit off more than I could chew."
+      },
+      "cues": [
+        {
+          "en": "You signed up for three online courses, a gym, and a marathon in one month. Now you're exhausted. Admit your mistake to a friend.",
+          "ru": "Ты за месяц записался на три онлайн-курса, в зал и на марафон. Теперь сил нет совсем. Признайся другу в своей ошибке.",
+          "answer": "Three courses and a marathon? I bit off more than I could chew."
+        },
+        {
+          "en": "Your brother wants to build a two-story house alone, and he's never held a hammer. Warn him.",
+          "ru": "Брат хочет в одиночку построить двухэтажный дом, а сам ни разу не держал молотка. Предостереги его.",
+          "answer": "Start with a small shed. Don't bite off more than you can chew."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I said no to the second project, because I didn't want to ___.",
+          "answer": "I said no to the second project, because I didn't want to bite off more than I could chew.",
+          "ru": "От второго проекта я отказался: не хотел взваливать на себя больше, чем потяну."
+        },
+        {
+          "text": "She opened four restaurants in a year and bit off more than she could ___.",
+          "answer": "She opened four restaurants in a year and bit off more than she could chew.",
+          "ru": "За год она открыла четыре ресторана и надорвалась: взяла на себя слишком много."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team is planning a sprint and has already taken twelve big tasks. Usually you finish seven. Suggest being more careful.",
+          "ru": "Команда планирует спринт и уже набрала двенадцать крупных задач. Обычно вы успеваете семь. Предложи быть осторожнее.",
+          "model": "We usually finish seven of these. Let's not bite off more than we can chew. Which five can wait?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you agree to too many things at once? What did you give up in the end?",
+        "ru": "Когда ты согласился сразу на слишком многое? От чего в итоге отказался?"
+      },
+      "examples": [
+        {
+          "en": "I think he's bitten off more than he can chew.",
+          "ru": "По-моему, он взвалил на себя слишком много."
+        },
+        {
+          "en": "Take one class first. Don't bite off more than you can chew.",
+          "ru": "Начни с одного курса. Не взваливай на себя слишком много."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.a-no-brainer",
+      "kind": "idiom",
+      "form": "It's a no-brainer",
+      "variants": ["a no-brainer", "was a no-brainer", "That's a no-brainer", "a total no-brainer"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A decision so easy that you don't need to think. It's about the choice, not about a stupid person.",
+        "ru": "Решение, над которым и думать нечего: «тут и думать нечего». Это о выборе, а не о глупом человеке."
+      },
+      "cues": [
+        {
+          "en": "You have two job offers: one pays twice as much, is close to home, and has a better team. A friend asks which one you'll take.",
+          "ru": "У тебя два предложения: в одном платят вдвое больше, офис рядом с домом и команда лучше. Друг спрашивает, какое ты выберешь.",
+          "answer": "The first one, of course. It's a no-brainer."
+        },
+        {
+          "en": "The store offers a three-year warranty for one dollar. Your wife asks if you should take it. There's nothing to think about.",
+          "ru": "Магазин предлагает гарантию на три года за один доллар. Жена спрашивает, брать ли. Тут и раздумывать не о чем.",
+          "answer": "For one dollar? That's a no-brainer. Let's take it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The train is faster, cheaper, and has Wi-Fi, so choosing it was ___.",
+          "answer": "The train is faster, cheaper, and has Wi-Fi, so choosing it was a no-brainer.",
+          "ru": "Поезд быстрее, дешевле, и в нём есть вайфай, так что выбор был очевиден."
+        },
+        {
+          "text": "Free coffee or paid coffee? That's a no-___.",
+          "answer": "Free coffee or paid coffee? That's a no-brainer.",
+          "ru": "Бесплатный кофе или платный? Тут и думать нечего."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The team is discussing if you should turn on automatic checks before every merge. It takes ten minutes to set up and catches most mistakes. Give your view.",
+          "ru": "Команда обсуждает, включать ли автоматические проверки перед каждым мержем. Настройка займёт десять минут, а ловят они большинство ошибок. Выскажись.",
+          "model": "For me, it's a no-brainer. It takes ten minutes to set up, and it'll catch most of our mistakes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What was the easiest decision you've ever made? Why was it so clear?",
+        "ru": "Какое решение далось тебе легче всего? Почему всё было так очевидно?"
+      },
+      "examples": [
+        {
+          "en": "Moving closer to work was a no-brainer.",
+          "ru": "Переехать поближе к работе — тут и думать было нечего."
+        },
+        {
+          "en": "With a discount like that, it's a no-brainer.",
+          "ru": "С такой скидкой и думать нечего."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.the-tip-of-the-iceberg",
+      "kind": "idiom",
+      "form": "the tip of the iceberg",
+      "variants": ["just the tip of the iceberg", "only the tip of the iceberg", "tip of the iceberg"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A small visible part of a much bigger problem. Usually with just or only: This is just the tip of the iceberg.",
+        "ru": "«Верхушка айсберга»: видна малая часть большой проблемы. Обычно с just или only."
+      },
+      "cues": [
+        {
+          "en": "You're repairing an old house. You found one broken pipe, and the builder says there are many more problems inside the walls. What does he say?",
+          "ru": "Ты ремонтируешь старый дом. Ты нашёл одну сломанную трубу, а строитель говорит, что в стенах проблем гораздо больше. Как он это скажет?",
+          "answer": "I'm afraid this pipe is just the tip of the iceberg."
+        },
+        {
+          "en": "A user reported one crash. You looked at the logs and saw hundreds of errors nobody knew about. Report it to your lead.",
+          "ru": "Пользователь сообщил об одном падении. Ты посмотрел логи и увидел сотни ошибок, о которых никто не знал. Доложи тимлиду.",
+          "answer": "That crash is only the tip of the iceberg. There are hundreds of errors in the logs."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The missing thousand dollars was ___. The accountant had been stealing for years.",
+          "answer": "The missing thousand dollars was the tip of the iceberg. The accountant had been stealing for years.",
+          "ru": "Пропавшая тысяча долларов оказалась верхушкой айсберга. Бухгалтер воровал годами."
+        },
+        {
+          "text": "The plastic we see on beaches is only the tip of the ___. Most of it is deep under water.",
+          "answer": "The plastic we see on beaches is only the tip of the iceberg. Most of it is deep under water.",
+          "ru": "Пластик, который мы видим на пляжах, — лишь верхушка айсберга. Большая его часть глубоко под водой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend sees your life as a developer like this: you just type code. Explain that writing code is a small part; there are also meetings, reviews, testing, and documents.",
+          "ru": "Друг думает, что работа разработчика — просто печатать код. Объясни, что код лишь малая часть: есть ещё встречи, ревью, тесты, документация.",
+          "model": "Writing code is just the tip of the iceberg. There are meetings, reviews, testing, documents, and a lot of thinking."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a job or hobby that looks simple from outside. What don't people see?",
+        "ru": "Вспомни работу или хобби, которые со стороны кажутся простыми. Чего люди не видят?"
+      },
+      "examples": [
+        {
+          "en": "These three complaints are the tip of the iceberg.",
+          "ru": "Эти три жалобы — верхушка айсберга."
+        },
+        {
+          "en": "What you see on social media is only the tip of the iceberg.",
+          "ru": "То, что видно в соцсетях, — лишь верхушка айсберга."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.drop-the-ball",
+      "kind": "idiom",
+      "form": "drop the ball",
+      "variants": ["dropped the ball", "dropping the ball", "drops the ball", "dropped the ball on …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Make a mistake because you didn't do your part. A good way to take responsibility: I dropped the ball on this one.",
+        "ru": "Подвести, не сделать свою часть. Хороший способ признать вину: I dropped the ball on this one."
+      },
+      "cues": [
+        {
+          "en": "You promised to invite the client to the demo, but you forgot, and he didn't come. Take responsibility in front of the team.",
+          "ru": "Ты обещал позвать клиента на демо, но забыл, и он не пришёл. Признай вину перед командой.",
+          "answer": "I'm sorry, I dropped the ball. I forgot to invite him."
+        },
+        {
+          "en": "The moving company sent a truck to the wrong city. Your things will come a week later. Tell your wife who's at fault.",
+          "ru": "Компания по переездам отправила грузовик не в тот город. Вещи приедут на неделю позже. Скажи жене, кто виноват.",
+          "answer": "The moving company dropped the ball. They sent the truck to the wrong city."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Everyone did their part except the caterers. They ___, and we had no food at the party.",
+          "answer": "Everyone did their part except the caterers. They dropped the ball, and we had no food at the party.",
+          "ru": "Свою часть сделали все, кроме кейтеринга. Они нас подвели, и мы остались на празднике без еды."
+        },
+        {
+          "text": "This client is very important, so we can't drop the ___ this time.",
+          "answer": "This client is very important, so we can't drop the ball this time.",
+          "ru": "Это очень важный клиент, так что на этот раз нам нельзя его подвести."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you're asked about a mistake. You once didn't warn your team that you were falling behind, and the release was late. Say what you changed after that.",
+          "ru": "На собеседовании спрашивают об ошибке. Однажды ты не предупредил команду, что не успеваешь, и релиз задержался. Скажи, что ты с тех пор изменил.",
+          "model": "Once, I dropped the ball: I didn't tell my team that I was falling behind, and the release was late. Now I speak up on day one."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Take responsibility, the way people do at work.",
+            "ru": "Возьми вину на себя, как говорят на работе."
+          },
+          "source": "The report is late because nobody reminded me.",
+          "model": "The report is late. I dropped the ball on that one."
+        }
+      ],
+      "own": {
+        "en": "Tell about a time you let your team or friends down by not doing your part. What did you do next?",
+        "ru": "Расскажи, как ты однажды подвёл команду или друзей, не сделав свою часть. Что было дальше?"
+      },
+      "examples": [
+        {
+          "en": "Somebody dropped the ball, and the bill wasn't paid.",
+          "ru": "Кто-то недоглядел, и счёт не оплатили."
+        },
+        {
+          "en": "Sorry, I dropped the ball on the tickets.",
+          "ru": "Прости, с билетами я оплошал."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.keep-an-eye-on",
+      "kind": "idiom",
+      "form": "keep an eye on …",
+      "variants": ["keeping an eye on …", "kept an eye on …", "keeps an eye on …", "keep an eye on it"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Watch something or someone to make sure all is well. One eye, singular: an eye, not “eyes”.",
+        "ru": "Присматривать, следить, чтобы всё было в порядке. Глаз один, в единственном числе: an eye, не eyes."
+      },
+      "cues": [
+        {
+          "en": "You're at an airport café and need the restroom. Ask the woman next to you to watch your suitcase for a minute.",
+          "ru": "Ты в кафе в аэропорту, тебе надо отойти в туалет. Попроси соседку по столику минуту присмотреть за чемоданом.",
+          "answer": "Excuse me, could you keep an eye on my suitcase for a minute?"
+        },
+        {
+          "en": "The new version came out an hour ago, and everything looks fine. The manager asks what you're going to do tonight. You'll watch the crash numbers.",
+          "ru": "Час назад вышла новая версия, всё вроде хорошо. Менеджер спрашивает, что ты будешь делать вечером. Ты будешь следить за числом падений.",
+          "answer": "So far, so good. I'll keep an eye on the crash reports tonight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can you ___ the soup? I need to answer the door.",
+          "answer": "Can you keep an eye on the soup? I need to answer the door.",
+          "ru": "Присмотришь за супом? Мне надо открыть дверь."
+        },
+        {
+          "text": "Our neighbor keeps an ___ on our house when we travel.",
+          "answer": "Our neighbor keeps an eye on our house when we travel.",
+          "ru": "Когда мы в отъезде, за домом присматривает сосед."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A client noticed that the app has been using more battery since the last update. You see a small increase, but it's not critical yet. Answer the client.",
+          "ru": "Клиент заметил, что после обновления приложение сильнее расходует батарею. Ты видишь небольшой рост, но пока это не критично. Ответь клиенту.",
+          "model": "Thanks for telling us. We see a small increase, too. We'll keep an eye on it this week and fix it if it grows."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you check often to make sure everything's okay: your health, money, kids, a project?",
+        "ru": "За чем ты постоянно следишь, чтобы всё было в порядке: здоровье, деньги, дети, проект?"
+      },
+      "examples": [
+        {
+          "en": "Keep an eye on the time. We leave at six.",
+          "ru": "Следи за временем. Выходим в шесть."
+        },
+        {
+          "en": "I'm keeping an eye on ticket prices.",
+          "ru": "Я слежу за ценами на билеты."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.low-hanging-fruit",
+      "kind": "idiom",
+      "form": "low-hanging fruit",
+      "variants": ["the low-hanging fruit", "low hanging fruit"],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Easy tasks that quickly give a good result. No plural s: fruit, not “fruits”. Popular in planning meetings.",
+        "ru": "Лёгкие задачи, которые быстро дают результат. Без s: fruit, не fruits. Частый гость на планированиях."
+      },
+      "cues": [
+        {
+          "en": "You have a list of forty improvements. Some of them take an hour and help a lot. Suggest starting with those.",
+          "ru": "У вас список из сорока улучшений. Некоторые займут час, а пользы дадут много. Предложи начать с них.",
+          "answer": "Let's start with the low-hanging fruit and see what we get."
+        },
+        {
+          "en": "You want to spend less money. The easiest step gives a quick result: stop buying coffee on the way to work. Tell your wife.",
+          "ru": "Ты хочешь меньше тратить. Самый простой шаг, который сразу даст результат, — не покупать кофе по дороге на работу. Скажи жене.",
+          "answer": "Coffee on the way to work is low-hanging fruit. Let's make it at home."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "To make the app faster, we picked ___ first: we made the images smaller.",
+          "answer": "To make the app faster, we picked the low-hanging fruit first: we made the images smaller.",
+          "ru": "Чтобы ускорить приложение, мы сначала взялись за самое простое: уменьшили картинки."
+        },
+        {
+          "text": "Turning off the lights is low-hanging ___ if you want to save energy.",
+          "answer": "Turning off the lights is low-hanging fruit if you want to save energy.",
+          "ru": "Выключать свет — самое простое, что можно сделать, если хочешь экономить электричество."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The app is slow, and the director wants to see a result in a week. A full rewrite would take months. Offer a realistic plan.",
+          "ru": "Приложение тормозит, и директор хочет увидеть результат через неделю. Полностью переписать — это месяцы. Предложи реалистичный план.",
+          "model": "We can't rewrite everything in a week, but there's some low-hanging fruit. We can load fewer images and cache the main screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What small, easy change would quickly make your home, work or health better?",
+        "ru": "Какая маленькая и лёгкая перемена быстро улучшила бы твой дом, работу или здоровье?"
+      },
+      "examples": [
+        {
+          "en": "We've already fixed the low-hanging fruit.",
+          "ru": "Всё, что легко исправить, мы уже исправили."
+        },
+        {
+          "en": "The low-hanging fruit is gone. Now comes the hard part.",
+          "ru": "Лёгкие задачи кончились. Теперь начинается самое трудное."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.a-win-win",
+      "kind": "idiom",
+      "form": "a win-win",
+      "variants": ["It's a win-win", "a win-win situation", "a win-win for everyone", "win-win"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Good for both sides. It works as a noun, It's a win-win, or before a noun: a win-win situation.",
+        "ru": "Выгодно обеим сторонам. Можно как существительное — It's a win-win — или перед ним: a win-win situation."
+      },
+      "cues": [
+        {
+          "en": "Your neighbor loves your dog, and you travel a lot. He'd walk the dog for free and get some exercise. Tell him why the plan is great.",
+          "ru": "Сосед обожает твою собаку, а ты часто в разъездах. Он будет бесплатно с ней гулять и заодно двигаться. Скажи, чем хорош этот план.",
+          "answer": "You get exercise, and my dog gets a walk. It's a win-win!"
+        },
+        {
+          "en": "You want to work from home on Fridays. You'd have quiet time for hard tasks, and the company would save office space. Persuade your boss.",
+          "ru": "Ты хочешь по пятницам работать из дома. У тебя будет тишина для сложных задач, а компания сэкономит место в офисе. Убеди начальника.",
+          "answer": "I'd get more done, and you'd save office space. It's a win-win."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The café gives old bread to the farm, and the farm gives them eggs. It's ___.",
+          "answer": "The café gives old bread to the farm, and the farm gives them eggs. It's a win-win.",
+          "ru": "Кафе отдаёт ферме старый хлеб, а ферма им — яйца. Всем хорошо."
+        },
+        {
+          "text": "Students get experience, and the museum gets free guides: a win-win ___.",
+          "answer": "Students get experience, and the museum gets free guides: a win-win situation.",
+          "ru": "Студенты получают опыт, а музей — бесплатных экскурсоводов. Выгодно всем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're discussing an offer. The company can't pay more now, but you'd be happy with extra vacation days. Suggest a solution that's good for both.",
+          "ru": "Ты обсуждаешь оффер. Больше платить компания сейчас не может, но тебя устроят дополнительные дни отпуска. Предложи решение, выгодное обоим.",
+          "model": "I understand the budget is limited. What about five extra vacation days? It'd be a win-win: you stay within budget, and I get more family time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a deal or agreement where both sides were happy. What did each side get?",
+        "ru": "Вспомни сделку или договорённость, которой были довольны обе стороны. Что получил каждый?"
+      },
+      "examples": [
+        {
+          "en": "Carpooling is a win-win for everyone.",
+          "ru": "Ездить вместе на одной машине выгодно всем."
+        },
+        {
+          "en": "Look for a win-win, not a fight.",
+          "ru": "Ищи решение, выгодное обоим, а не ссору."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.play-it-safe",
+      "kind": "idiom",
+      "form": "play it safe",
+      "variants": ["played it safe", "playing it safe", "plays it safe", "to play it safe"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Avoid risk, choose the careful option. The word it is always there: play it safe, not “play safe” in American English.",
+        "ru": "Не рисковать, перестраховаться. Слово it обязательно: play it safe."
+      },
+      "cues": [
+        {
+          "en": "The sky is gray, and you're going for a long walk. It may stay dry, but you don't want to take a chance. Suggest umbrellas.",
+          "ru": "Небо серое, а вы идёте на долгую прогулку. Может, дождя и не будет, но рисковать не хочется. Предложи взять зонты.",
+          "answer": "Let's play it safe and take umbrellas."
+        },
+        {
+          "en": "Your flight is at noon. The road takes an hour, but there may be traffic. Your wife asks why you want to leave at eight.",
+          "ru": "Рейс в полдень. Дорога занимает час, но могут быть пробки. Жена спрашивает, почему ты хочешь выехать в восемь.",
+          "answer": "I'd rather play it safe. There might be traffic."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I wasn't sure if the mushrooms were good, so I ___ and threw them away.",
+          "answer": "I wasn't sure if the mushrooms were good, so I played it safe and threw them away.",
+          "ru": "Я не был уверен, что грибы съедобные, поэтому решил не рисковать и выбросил их."
+        },
+        {
+          "text": "Our coach never plays ___ safe: he puts young players in the most important games.",
+          "answer": "Our coach never plays it safe: he puts young players in the most important games.",
+          "ru": "Наш тренер никогда не осторожничает: выпускает молодых в самых важных матчах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's Friday evening. The new feature is ready, but only one person has tested it. The manager wants to release it now. Suggest a more careful plan.",
+          "ru": "Вечер пятницы. Новая фича готова, но проверил её только один человек. Менеджер хочет выпустить её сейчас. Предложи план поосторожнее.",
+          "model": "Let's play it safe and release it on Monday. If something breaks tonight, nobody will be here to fix it."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a suggestion for the group.",
+            "ru": "Преврати это в предложение для всех."
+          },
+          "source": "We shouldn't take any risks.",
+          "model": "Let's play it safe."
+        }
+      ],
+      "own": {
+        "en": "Do you usually take risks, or do you choose the careful option? Give an example.",
+        "ru": "Ты обычно рискуешь или выбираешь осторожный вариант? Приведи пример."
+      },
+      "examples": [
+        {
+          "en": "You'll never win if you always play it safe.",
+          "ru": "Если всё время осторожничать, никогда не выиграешь."
+        },
+        {
+          "en": "To play it safe, I made two copies.",
+          "ru": "На всякий случай я сделал две копии."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.hands-on",
+      "kind": "collocation",
+      "form": "hands-on",
+      "variants": [
+        "hands-on experience",
+        "a hands-on manager",
+        "very hands-on",
+        "hands-on practice",
+        "more hands-on"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Practical: doing it yourself, not just reading about it. Hands-on experience is a must in interviews. A hands-on manager still does real tasks.",
+        "ru": "«Практический»: делать самому, а не только читать. На собеседовании пригодится hands-on experience. A hands-on manager — тот, кто сам работает руками."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks if you only read about Compose or really used it. You've built two real apps with it.",
+          "ru": "Интервьюер спрашивает, ты только читал о Compose или правда им пользовался. Ты сделал на нём два настоящих приложения.",
+          "answer": "I have hands-on experience. I've built two apps with it."
+        },
+        {
+          "en": "You're choosing a cooking class. In one, you watch a chef; in the other, you cook everything yourself. Tell a friend which one you like more.",
+          "ru": "Ты выбираешь кулинарный курс. На одном смотришь на шефа, на другом готовишь всё сам. Скажи другу, какой тебе больше нравится.",
+          "answer": "The second one. It's more hands-on: you cook everything yourself."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Medical students need ___ practice, not only lectures.",
+          "answer": "Medical students need hands-on practice, not only lectures.",
+          "ru": "Студентам-медикам нужна практика, а не только лекции."
+        },
+        {
+          "text": "My boss is very ___: he still writes code every day.",
+          "answer": "My boss is very hands-on: he still writes code every day.",
+          "ru": "Мой начальник не только руководит: он до сих пор каждый день пишет код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're asked at an interview how you'd train junior developers. You believe people learn best by doing real tasks with support. Explain.",
+          "ru": "На собеседовании спрашивают, как бы ты обучал джуниоров. Ты считаешь, что лучше всего учатся на реальных задачах с поддержкой. Объясни.",
+          "model": "I'd keep it hands-on. I'd give them a small real task in the first week and sit with them when they get stuck."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you learned by doing it yourself, not from books or videos?",
+        "ru": "Чему ты научился на практике, а не по книгам или видео?"
+      },
+      "examples": [
+        {
+          "en": "The museum has a hands-on science room for kids.",
+          "ru": "В музее есть зал науки, где детям можно всё трогать руками."
+        },
+        {
+          "en": "I'm looking for a more hands-on role.",
+          "ru": "Я ищу роль, где больше практической работы."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.all-your-eggs-in-one-basket",
+      "kind": "idiom",
+      "form": "put all your eggs in one basket",
+      "variants": [
+        "all your eggs in one basket",
+        "put all my eggs in one basket",
+        "putting all your eggs in one basket",
+        "all our eggs in one basket",
+        "all my eggs in one basket",
+        "putting all my eggs in one basket",
+        "put all our eggs in one basket",
+        "all his eggs in one basket",
+        "put all his eggs in one basket",
+        "putting all her eggs in one basket"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Risk everything on one plan. Mostly advice: Don't put all your eggs in one basket. The verb is put, and it doesn't change in the past.",
+        "ru": "Поставить всё на одну карту. Чаще совет: Don't put all your eggs in one basket. Глагол put в прошедшем не меняется."
+      },
+      "cues": [
+        {
+          "en": "Your friend wants to spend all his savings on the shares of one small company. Warn him about the risk.",
+          "ru": "Друг хочет вложить все сбережения в акции одной маленькой компании. Предупреди его о риске.",
+          "answer": "Don't put all your eggs in one basket. What if the company fails?"
+        },
+        {
+          "en": "You're looking for a job, and one company seems perfect. But you're still going to other interviews. A friend asks why.",
+          "ru": "Ты ищешь работу, и одна компания кажется идеальной. Но ты всё равно ходишь на другие собеседования. Друг спрашивает почему.",
+          "answer": "I don't want to put all my eggs in one basket."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The farmer grows five different crops, because he doesn't want to ___.",
+          "answer": "The farmer grows five different crops, because he doesn't want to put all his eggs in one basket.",
+          "ru": "Фермер выращивает пять разных культур: он не хочет ставить всё на одну карту."
+        },
+        {
+          "text": "She applied to only one college, and that was putting all her eggs in one ___.",
+          "answer": "She applied to only one college, and that was putting all her eggs in one basket.",
+          "ru": "Она подала документы только в один колледж, то есть поставила всё на одну карту."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Ninety percent of your company's money comes from one client. At a meeting, the director asks what worries you. Say it and offer an idea.",
+          "ru": "Девяносто процентов денег компании приносит один клиент. На встрече директор спрашивает, что тебя беспокоит. Скажи и предложи идею.",
+          "model": "We have all our eggs in one basket. If this client leaves, we're in trouble. I think we should look for two or three smaller ones."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "In what part of your life do you always have a plan B?",
+        "ru": "В какой сфере жизни у тебя всегда есть план Б?"
+      },
+      "examples": [
+        {
+          "en": "I keep money in two banks so I don't have all my eggs in one basket.",
+          "ru": "Я держу деньги в двух банках, чтобы не рисковать всем сразу."
+        },
+        {
+          "en": "Learning only one framework is putting all your eggs in one basket.",
+          "ru": "Учить только один фреймворк — значит ставить всё на одну карту."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.a-rule-of-thumb",
+      "kind": "idiom",
+      "form": "a rule of thumb",
+      "variants": ["rule of thumb", "as a rule of thumb", "a good rule of thumb", "my rule of thumb"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A simple practical rule that works most of the time, not an exact law. Often: As a rule of thumb, … or A good rule of thumb is to …",
+        "ru": "Простое практическое правило, которое обычно работает, хоть и не всегда точно. Часто: As a rule of thumb, … или A good rule of thumb is to …"
+      },
+      "cues": [
+        {
+          "en": "A friend asks how much pasta to cook for guests. You don't measure exactly; you usually take a hundred grams per person.",
+          "ru": "Друг спрашивает, сколько макарон варить на гостей. Точно ты не отмеряешь, обычно берёшь сто граммов на человека.",
+          "answer": "As a rule of thumb, a hundred grams per person."
+        },
+        {
+          "en": "A junior asks when a function is too long. There's no strict law, but you usually split it if it doesn't fit on the screen.",
+          "ru": "Джуниор спрашивает, когда функция слишком длинная. Строгого закона нет, но обычно ты делишь её, если она не помещается на экран.",
+          "answer": "My rule of thumb is simple: if it doesn't fit on the screen, split it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "As ___, you should save three months of expenses for a rainy day.",
+          "answer": "As a rule of thumb, you should save three months of expenses for a rainy day.",
+          "ru": "Обычно советуют отложить на чёрный день сумму на три месяца жизни."
+        },
+        {
+          "text": "A good rule of ___ is to drink a glass of water before every coffee.",
+          "answer": "A good rule of thumb is to drink a glass of water before every coffee.",
+          "ru": "Хорошее простое правило — выпивать стакан воды перед каждой чашкой кофе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A manager asks how you estimate tasks. You think about the time you need and then multiply it by one and a half, because surprises happen. Explain.",
+          "ru": "Менеджер спрашивает, как ты оцениваешь задачи. Ты прикидываешь время и умножаешь на полтора, потому что бывают сюрпризы. Объясни.",
+          "model": "I have a rule of thumb: I estimate the work and multiply it by one and a half. Something unexpected always comes up."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What simple rules do you follow with money, food or work?",
+        "ru": "Каким простым правилам ты следуешь в деньгах, еде или работе?"
+      },
+      "examples": [
+        {
+          "en": "It's just a rule of thumb, not a law.",
+          "ru": "Это просто практическое правило, а не закон."
+        },
+        {
+          "en": "As a rule of thumb, book flights two months ahead.",
+          "ru": "Как правило, билеты на самолёт лучше брать за два месяца."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.cross-that-bridge",
+      "kind": "idiom",
+      "form": "We'll cross that bridge when we get to it",
+      "variants": [
+        "cross that bridge when we get to it",
+        "cross that bridge when I get to it",
+        "I'll cross that bridge when I get to it",
+        "cross that bridge when we come to it",
+        "cross that bridge"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Let's not worry about a future problem before it happens. When we come to it is also correct.",
+        "ru": "«Будем решать проблемы по мере поступления». Можно и when we come to it."
+      },
+      "cues": [
+        {
+          "en": "You're planning a hike. Your wife worries: what if the hotel is full on the third day? You don't want to think about it now.",
+          "ru": "Вы планируете поход. Жена волнуется: а вдруг на третий день в отеле не будет мест? Сейчас ты не хочешь об этом думать.",
+          "answer": "We'll cross that bridge when we get to it. Let's pack first."
+        },
+        {
+          "en": "You're about to start a small project. A colleague asks what you'll do if you get a million users. You have ten so far.",
+          "ru": "Ты начинаешь маленький проект. Коллега спрашивает, что ты будешь делать с миллионом пользователей. Пока их десять.",
+          "answer": "I'll cross that bridge when I get to it. Right now, I have ten!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "“What if the baby doesn't like the new house?” “___.”",
+          "answer": "“What if the baby doesn't like the new house?” “We'll cross that bridge when we get to it.”",
+          "ru": "«А вдруг малышу не понравится новый дом?» — «Будем решать проблемы по мере поступления»."
+        },
+        {
+          "text": "What if they ask for my diploma? Well, I'll cross that ___ when I get to it.",
+          "answer": "What if they ask for my diploma? Well, I'll cross that bridge when I get to it.",
+          "ru": "А если попросят диплом? Ну, тогда и буду думать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The client keeps asking about version three, but version one isn't finished. Bring the talk back to the current work without being rude.",
+          "ru": "Клиент всё спрашивает о третьей версии, а первая ещё не готова. Верни разговор к текущей работе, но не груби.",
+          "model": "That's a good question, but let's cross that bridge when we get to it. Our focus now is to finish version one by May."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What future problem do you prefer not to think about yet?",
+        "ru": "О какой будущей проблеме ты предпочитаешь пока не думать?"
+      },
+      "examples": [
+        {
+          "en": "What if it rains? We'll cross that bridge when we get to it.",
+          "ru": "А если дождь? Вот пойдёт, тогда и подумаем."
+        },
+        {
+          "en": "We may need more people later, but we'll cross that bridge when we come to it.",
+          "ru": "Возможно, потом понадобятся ещё люди, но об этом подумаем, когда придёт время."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.read-between-the-lines",
+      "kind": "idiom",
+      "form": "read between the lines",
+      "variants": ["reading between the lines", "reads between the lines", "if you read between the lines"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Understand what a person means but doesn't say directly. The past is spelled the same: I read between the lines.",
+        "ru": "Читать между строк: понять то, чего прямо не сказали. Прошедшее пишется так же — read, но читается «рэд»."
+      },
+      "cues": [
+        {
+          "en": "Your friend writes: “I'm fine. Everything's fine.” Her messages are very short, and you feel she's sad. Explain to your wife why you're worried.",
+          "ru": "Подруга пишет: «Всё нормально. Всё хорошо». Сообщения очень короткие, и ты чувствуешь, что ей грустно. Объясни жене, почему беспокоишься.",
+          "answer": "She says she's fine, but if you read between the lines, she's sad."
+        },
+        {
+          "en": "After an interview, you got a polite letter with a lot of nice words but no clear answer. Your brother asks what it means. You think it's a no.",
+          "ru": "После собеседования пришло вежливое письмо: много приятных слов, но ясного ответа нет. Брат спрашивает, что это значит. Ты думаешь, что это отказ.",
+          "answer": "Reading between the lines, I think it's a no."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Diplomats never say things directly, so you have to ___.",
+          "answer": "Diplomats never say things directly, so you have to read between the lines.",
+          "ru": "Дипломаты никогда не говорят прямо, приходится читать между строк."
+        },
+        {
+          "text": "He didn't ask for help, but I read between the ___ and came over with some food.",
+          "answer": "He didn't ask for help, but I read between the lines and came over with some food.",
+          "ru": "О помощи он не попросил, но я всё понял и приехал с едой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A British colleague's review says: “Interesting solution. You might want to look at it again.” The junior is happy. Explain to her what it really means.",
+          "ru": "Британский коллега написал в ревью: «Интересное решение. Возможно, стоит взглянуть ещё раз». Джуниор довольна. Объясни ей, что это значит на самом деле.",
+          "model": "You need to read between the lines here. He's being polite, but he wants you to change it. Let's look at it together."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do people in your country speak directly? When do you have to guess what they really mean?",
+        "ru": "Люди в твоей стране говорят прямо? Когда приходится догадываться, что они имеют в виду?"
+      },
+      "examples": [
+        {
+          "en": "Read between the lines: they're out of money.",
+          "ru": "Читай между строк: у них кончились деньги."
+        },
+        {
+          "en": "I'm bad at reading between the lines. Just tell me.",
+          "ru": "Я плохо понимаю намёки. Просто скажи."
+        }
+      ]
+    },
+    {
+      "id": "idioms-at-work-and-in-talk.rome-wasnt-built-in-a-day",
+      "kind": "idiom",
+      "form": "Rome wasn't built in a day",
+      "variants": ["Rome was not built in a day"],
+      "cefr": "C1",
+      "group": "recognition",
+      "why": "rare",
+      "rule": {
+        "en": "Big things take time, so be patient. In real talk, people more often say It takes time.",
+        "ru": "Большие дела быстро не делаются: «Москва не сразу строилась». В живой речи чаще скажут It takes time."
+      },
+      "cues": [],
+      "clozes": [],
+      "situations": [],
+      "transforms": [],
+      "examples": [
+        {
+          "en": "You've only studied for a month. Rome wasn't built in a day.",
+          "ru": "Ты учишься всего месяц. Москва не сразу строилась."
+        },
+        {
+          "en": "Be patient with the new team. Rome wasn't built in a day.",
+          "ru": "Наберись терпения с новой командой. Не всё сразу."
+        }
+      ]
+    }
+  ]
+}

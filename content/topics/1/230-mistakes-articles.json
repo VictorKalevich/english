@@ -1,0 +1,1065 @@
+{
+  "id": "mistakes-articles",
+  "stage": 1,
+  "order": 230,
+  "title": {
+    "en": "Common mistakes: articles",
+    "ru": "Типичные ошибки: артикли"
+  },
+  "benefit": {
+    "en": "Stop losing a and the in everyday phrases — the mistake that gives away a Russian speaker first.",
+    "ru": "Перестать терять a и the в привычных фразах — по этой ошибке русскоговорящего узнают первой."
+  },
+  "items": [
+    {
+      "id": "mistakes-articles.im-a-developer",
+      "kind": "mistake",
+      "form": "I'm a developer",
+      "variants": ["I am a developer", "I'm an Android developer", "I'm a mobile developer", "I'm a software developer"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At a party, someone asks what you do for a living. Name your job.",
+          "ru": "На вечеринке тебя спрашивают, кем ты работаешь. Назови профессию.",
+          "answer": "I'm a developer. I build mobile apps."
+        },
+        {
+          "en": "An interviewer says: “Tell me a bit about yourself.” Start with your job title.",
+          "ru": "Интервьюер просит: «Расскажите немного о себе». Начни с того, кем ты работаешь.",
+          "answer": "Sure. I'm an Android developer with five years of experience."
+        },
+        {
+          "en": "Your neighbor thinks you work at a bank because you're always at the computer. Say what you really do.",
+          "ru": "Сосед думает, что ты работаешь в банке, раз вечно сидишь за компьютером. Скажи, чем ты занимаешься на самом деле.",
+          "answer": "No, I'm a software developer. I write code all day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hi, I'm Sam. I'm ___ developer at a small startup.",
+          "answer": "Hi, I'm Sam. I'm a developer at a small startup.",
+          "ru": "Привет, я Сэм. Я разработчик в небольшом стартапе."
+        },
+        {
+          "text": "— What do you do? — ___ I mostly work on Android apps.",
+          "answer": "— What do you do? — I'm a developer. I mostly work on Android apps.",
+          "ru": "— Чем занимаешься? — Я разработчик, в основном делаю приложения под Android."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a plane, the person next to you sees code on your laptop and asks if you're a programmer. Answer and add one detail.",
+          "ru": "В самолёте сосед видит код у тебя на ноутбуке и спрашивает, программист ли ты. Ответь и добавь одну деталь.",
+          "model": "Yeah, I'm a developer. I make apps for a delivery company."
+        },
+        {
+          "en": "A recruiter calls and asks about your current role. Say briefly what you are and what you work with.",
+          "ru": "Звонит рекрутер и спрашивает о твоей текущей роли. Коротко скажи, кто ты и с чем работаешь.",
+          "model": "I'm a mobile developer at a fintech company. I work mostly with Kotlin."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the sentence: both jobs need an article.",
+            "ru": "Исправь фразу: перед обеими профессиями нужен артикль."
+          },
+          "source": "My brother is engineer, and I'm developer.",
+          "model": "My brother is an engineer, and I'm a developer."
+        }
+      ],
+      "own": {
+        "en": "Say what you do for a living and add one detail about your work.",
+        "ru": "Скажи, кем ты работаешь, и добавь одну деталь о своей работе."
+      },
+      "examples": [
+        {
+          "en": "I'm a developer, and my wife is a teacher.",
+          "ru": "Я разработчик, а жена — учительница."
+        },
+        {
+          "en": "He's an engineer, not a manager.",
+          "ru": "Он инженер, а не менеджер."
+        },
+        {
+          "en": "I'm a backend developer, but I'm learning Android.",
+          "ru": "Я бэкенд-разработчик, но изучаю Android."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'm developer.",
+        "right": "I'm a developer.",
+        "note": {
+          "en": "Before a job or a role of one person, English needs a or an: I'm a developer, she's an engineer, he's a good manager. Russian has no word in this place, so the article is easy to lose.",
+          "ru": "Перед профессией или ролью одного человека нужен a или an: I'm a developer, she's an engineer, he's a good manager. В русском на этом месте ничего нет, поэтому артикль легко потерять."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.the-same",
+      "kind": "mistake",
+      "form": "the same",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You and a coworker came to the office in almost identical blue shirts. Point it out with a laugh.",
+          "ru": "Вы с коллегой пришли в офис в почти одинаковых синих рубашках. Со смехом отметь это.",
+          "answer": "Ha, we're wearing the same shirt today!"
+        },
+        {
+          "en": "A teammate's app crashes in a way you saw yesterday. Tell them you had exactly this problem.",
+          "ru": "У коллеги приложение падает так же, как у тебя вчера. Скажи, что у тебя была ровно эта проблема.",
+          "answer": "I had the same problem yesterday. It was the cache."
+        },
+        {
+          "en": "A friend asks if your new job is very different from the old one. Say the tasks are basically identical.",
+          "ru": "Друг спрашивает, сильно ли новая работа отличается от старой. Скажи, что задачи по сути те же.",
+          "answer": "Not really. The tasks are pretty much the same."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We went to ___ school, but we never talked.",
+          "answer": "We went to the same school, but we never talked.",
+          "ru": "Мы учились в одной школе, но ни разу не разговаривали."
+        },
+        {
+          "text": "My phone has the ___ bug as yours. It freezes on startup.",
+          "answer": "My phone has the same bug as yours. It freezes on startup.",
+          "ru": "У моего телефона тот же баг, что у твоего: зависает при запуске."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, you notice that two screens have almost identical code. Suggest moving it into one shared function.",
+          "ru": "На код-ревью ты замечаешь, что на двух экранах почти одинаковый код. Предложи вынести его в общую функцию.",
+          "model": "These two screens have the same logic. Maybe we can move it into one function?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell what you and a friend or a relative have in common: a hobby, a hometown or a job.",
+        "ru": "Расскажи, что у вас общего с другом или родственником: хобби, родной город или работа."
+      },
+      "examples": [
+        {
+          "en": "We have the same birthday!",
+          "ru": "У нас день рождения в один день!"
+        },
+        {
+          "en": "It's the same thing, just a different name.",
+          "ru": "Это то же самое, просто название другое."
+        },
+        {
+          "en": "Every sprint, the same tests fail.",
+          "ru": "Каждый спринт падают одни и те же тесты."
+        }
+      ],
+      "mistake": {
+        "wrong": "We have same problem.",
+        "right": "We have the same problem.",
+        "note": {
+          "en": "Same almost always comes with the: the same problem, at the same time, the same as yours. Without the, the phrase sounds broken.",
+          "ru": "Same почти всегда идёт с the: the same problem, at the same time, the same as yours. Без the фраза звучит неправильно."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.go-to-work",
+      "kind": "mistake",
+      "form": "go to work",
+      "variants": ["went to work", "going to work", "goes to work"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks what you usually do at eight in the morning on weekdays. You leave for your job.",
+          "ru": "Друг спрашивает, что ты обычно делаешь в восемь утра по будням. Ты отправляешься на работу.",
+          "answer": "I usually go to work at eight."
+        },
+        {
+          "en": "Someone asks how you get to the office. You ride a bike.",
+          "ru": "Тебя спрашивают, как ты добираешься до офиса. Ты ездишь на велосипеде.",
+          "answer": "I go to work by bike. It takes about twenty minutes."
+        },
+        {
+          "en": "You felt sick yesterday but still went to the office. Tell a coworker.",
+          "ru": "Вчера тебе было плохо, но ты всё равно поехал в офис. Расскажи коллеге.",
+          "answer": "I felt awful yesterday, but I still went to work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I go ___ work at nine and get home around six.",
+          "answer": "I go to work at nine and get home around six.",
+          "ru": "Я ухожу на работу в девять и возвращаюсь около шести."
+        },
+        {
+          "text": "On Fridays, I don't ___. I work from home.",
+          "answer": "On Fridays, I don't go to work. I work from home.",
+          "ru": "По пятницам я не езжу в офис — работаю из дома."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new coworker asks about your morning routine. Describe it in two or three short sentences.",
+          "ru": "Новый коллега спрашивает, как проходит твоё утро. Опиши его в двух-трёх коротких фразах.",
+          "model": "I get up at seven, have coffee, and go to work at about eight thirty."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell when and how your workday starts: do you leave home or work remotely?",
+        "ru": "Расскажи, когда и как начинается твой рабочий день: ты едешь в офис или работаешь из дома?"
+      },
+      "examples": [
+        {
+          "en": "I go to work by metro.",
+          "ru": "На работу я езжу на метро."
+        },
+        {
+          "en": "She didn't go to work today. She's sick.",
+          "ru": "Она сегодня не пошла на работу — заболела."
+        },
+        {
+          "en": "Most of the team goes to work only on Tuesdays.",
+          "ru": "Большая часть команды ездит в офис только по вторникам."
+        }
+      ],
+      "mistake": {
+        "wrong": "I go to the work at eight.",
+        "right": "I go to work at eight.",
+        "note": {
+          "en": "Work as the place where you work has no article in set phrases: go to work, at work, after work. The same with home, school and bed: go home, go to school, go to bed.",
+          "ru": "Work в значении «место работы» в устойчивых фразах идёт без артикля: go to work, at work, after work. Так же с home, school и bed: go home, go to school, go to bed."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.at-the-moment",
+      "kind": "mistake",
+      "form": "at the moment",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter asks about your current project. Say you're building a payment app these days.",
+          "ru": "Рекрутер спрашивает про текущий проект. Скажи, что сейчас делаешь приложение для платежей.",
+          "answer": "At the moment, I'm working on a payment app."
+        },
+        {
+          "en": "A friend calls and asks if you can talk. You're in a store with your hands full. Say you can't right now.",
+          "ru": "Друг звонит и спрашивает, можешь ли ты говорить. Ты в магазине, руки заняты. Скажи, что сейчас не можешь.",
+          "answer": "Sorry, I can't talk at the moment. I'll call you back."
+        },
+        {
+          "en": "Your manager asks if there are any open bugs. Right now there are none.",
+          "ru": "Менеджер спрашивает, есть ли открытые баги. Сейчас их нет.",
+          "answer": "No, we don't have any open bugs at the moment."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She's not here ___. Can I take a message?",
+          "answer": "She's not here at the moment. Can I take a message?",
+          "ru": "Её сейчас нет на месте. Ей что-нибудь передать?"
+        },
+        {
+          "text": "At ___ moment, I'm learning Jetpack Compose.",
+          "answer": "At the moment, I'm learning Jetpack Compose.",
+          "ru": "Сейчас я изучаю Jetpack Compose."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask: “Why are you looking for a new job?” Say you still work at your company but want a bigger product.",
+          "ru": "На собеседовании спрашивают: «Почему вы ищете новую работу?» Скажи, что пока работаешь в своей компании, но хочешь продукт покрупнее.",
+          "model": "At the moment, I'm still at my current company, but I want to work on a bigger product."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what keeps you busy these days, at work or outside of work.",
+        "ru": "Скажи, чем ты занят в последнее время — на работе или вне её."
+      },
+      "examples": [
+        {
+          "en": "At the moment, we're a team of five.",
+          "ru": "Сейчас нас в команде пятеро."
+        },
+        {
+          "en": "I'm a bit busy at the moment. Can we talk later?",
+          "ru": "Я сейчас немного занят. Давай попозже?"
+        }
+      ],
+      "mistake": {
+        "wrong": "At moment, I'm working on a new app.",
+        "right": "At the moment, I'm working on a new app.",
+        "note": {
+          "en": "At the moment is a fixed phrase, and the is always there. You can also say right now or currently.",
+          "ru": "At the moment — устойчивая фраза, the в ней есть всегда. Можно сказать и right now или currently."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.on-the-phone",
+      "kind": "mistake",
+      "form": "on the phone",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Someone comes to the door and wants to speak to your roommate, but he's in the middle of a call. Explain.",
+          "ru": "Кто-то пришёл и хочет поговорить с твоим соседом, но тот как раз разговаривает по телефону. Объясни.",
+          "answer": "Sorry, he's on the phone right now. Can you wait a minute?"
+        },
+        {
+          "en": "Your manager asks why you missed the stand-up. You were talking to a client for an hour.",
+          "ru": "Менеджер спрашивает, почему ты пропустил стендап. Ты час разговаривал с клиентом.",
+          "answer": "Sorry, I was on the phone with a client for an hour."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I can't talk now. I'm on ___ phone with my mom.",
+          "answer": "I can't talk now. I'm on the phone with my mom.",
+          "ru": "Не могу сейчас говорить: разговариваю с мамой по телефону."
+        },
+        {
+          "text": "We talked ___ for two hours last night.",
+          "answer": "We talked on the phone for two hours last night.",
+          "ru": "Вчера вечером мы два часа проговорили по телефону."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks why you didn't open the door when they came by. You were in a long call with the bank.",
+          "ru": "Друг спрашивает, почему ты не открыл, когда он заходил. Ты долго говорил с банком по телефону.",
+          "model": "Sorry, I was on the phone with the bank. It took forever."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say who you call most often and how long you usually talk.",
+        "ru": "Скажи, с кем чаще всего созваниваешься и сколько обычно длится разговор."
+      },
+      "examples": [
+        {
+          "en": "She's always on the phone.",
+          "ru": "Она вечно висит на телефоне."
+        },
+        {
+          "en": "I'll be on the phone with the client until two.",
+          "ru": "До двух я буду на созвоне с клиентом."
+        },
+        {
+          "en": "Can you explain it on the phone? It's faster.",
+          "ru": "Можешь объяснить по телефону? Так быстрее."
+        }
+      ],
+      "mistake": {
+        "wrong": "He's on phone right now.",
+        "right": "He's on the phone right now.",
+        "note": {
+          "en": "When you talk about a call, say on the phone, with the: I was on the phone, we talked on the phone.",
+          "ru": "Когда речь о телефонном разговоре, говорят on the phone, с the: I was on the phone, we talked on the phone."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.on-the-internet",
+      "kind": "mistake",
+      "form": "on the internet",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks how you learned to fix your bike. You watched some videos and read a couple of guides.",
+          "ru": "Друг спрашивает, как ты научился чинить велосипед. Ты посмотрел пару роликов и почитал инструкции.",
+          "answer": "I found everything on the internet. There are great videos."
+        },
+        {
+          "en": "Your aunt asks where you got the recipe for the cake. Answer.",
+          "ru": "Тётя спрашивает, где ты взял рецепт торта. Ответь.",
+          "answer": "I found it on the internet."
+        },
+        {
+          "en": "A coworker asks how you fixed a strange Gradle error. Someone had already described it in a forum post.",
+          "ru": "Коллега спрашивает, как ты справился со странной ошибкой Gradle. Кто-то уже описал её на форуме.",
+          "answer": "I found the answer on the internet. Someone had the same error."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I read about it ___. I'm not sure it's true.",
+          "answer": "I read about it on the internet. I'm not sure it's true.",
+          "ru": "Я прочитал об этом в интернете. Не уверен, что это правда."
+        },
+        {
+          "text": "You can find everything on ___ internet these days.",
+          "answer": "You can find everything on the internet these days.",
+          "ru": "Сейчас в интернете можно найти всё что угодно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how you keep your skills up to date. Mention blogs, conference talks and free courses.",
+          "ru": "На собеседовании спрашивают, как ты поддерживаешь навыки. Упомяни блоги, доклады с конференций и бесплатные курсы.",
+          "model": "I read a lot of blogs and watch conference talks on the internet. I also take free courses."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you search for online most often: news, recipes, answers to work questions?",
+        "ru": "Скажи, что ты чаще всего ищешь в сети: новости, рецепты, ответы на рабочие вопросы?"
+      },
+      "examples": [
+        {
+          "en": "Don't believe everything you read on the internet.",
+          "ru": "Не верь всему, что пишут в интернете."
+        },
+        {
+          "en": "I found this library on the internet. It saved me a week.",
+          "ru": "Эту библиотеку я нашёл в интернете. Она сэкономила мне неделю."
+        }
+      ],
+      "mistake": {
+        "wrong": "I read about it on internet.",
+        "right": "I read about it on the internet.",
+        "note": {
+          "en": "There's only one internet, so it takes the: on the internet. Note the preposition too: on, not in. Online needs no article: I read it online.",
+          "ru": "Интернет один, поэтому с the: on the internet. И предлог on, а не in. Online — без артикля: I read it online."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.have-a-meeting",
+      "kind": "mistake",
+      "form": "have a meeting",
+      "variants": ["had a meeting", "has a meeting", "having a meeting"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend wants to call you at three. You'll be busy with your team at that time. Explain.",
+          "ru": "Друг хочет позвонить в три. В это время ты будешь занят с командой. Объясни.",
+          "answer": "Sorry, I have a meeting at three. How about four?"
+        },
+        {
+          "en": "Your partner asks why you came home late. There was a long talk with your boss at the end of the day.",
+          "ru": "Партнёр спрашивает, почему ты поздно пришёл. В конце дня было долгое совещание с начальником.",
+          "answer": "I had a meeting with my boss at six. It took forever."
+        },
+        {
+          "en": "A coworker asks if the meeting room is free. The design team is using it right now.",
+          "ru": "Коллега спрашивает, свободна ли переговорка. Там сейчас сидят дизайнеры.",
+          "answer": "No, the design team is having a meeting there."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I have ___ meeting in five minutes. Let's talk after.",
+          "answer": "I have a meeting in five minutes. Let's talk after.",
+          "ru": "У меня через пять минут встреча. Поговорим после."
+        },
+        {
+          "text": "We ___ with the client every Monday.",
+          "answer": "We have a meeting with the client every Monday.",
+          "ru": "Каждый понедельник у нас встреча с клиентом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks if you can talk tomorrow at eleven. You're busy then, but free after lunch.",
+          "ru": "Рекрутер спрашивает, можно ли созвониться завтра в одиннадцать. Ты в это время занят, но свободен после обеда.",
+          "model": "I have a meeting at eleven, but I'm free after lunch. Does two o'clock work?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about your plans for tomorrow at work: what's in your calendar?",
+        "ru": "Расскажи о завтрашних рабочих планах: что у тебя в календаре?"
+      },
+      "examples": [
+        {
+          "en": "I have a meeting at ten, so I'll be offline for an hour.",
+          "ru": "В десять у меня встреча, так что час меня не будет на связи."
+        },
+        {
+          "en": "We had a meeting about the new design.",
+          "ru": "У нас была встреча по новому дизайну."
+        }
+      ],
+      "mistake": {
+        "wrong": "I have meeting at three.",
+        "right": "I have a meeting at three.",
+        "note": {
+          "en": "Meeting is countable, so one meeting needs a: I have a meeting, we had a long meeting. The same with call, interview and question: I have a call, I have a question.",
+          "ru": "Meeting — исчисляемое, поэтому одна встреча — с a: I have a meeting, we had a long meeting. Так же call, interview и question: I have a call, I have a question."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.its-a-good-idea",
+      "kind": "mistake",
+      "form": "It's a good idea",
+      "variants": ["It is a good idea", "It's not a good idea", "That's a good idea", "It's a great idea", "That's a great idea"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend suggests going to the beach on Saturday. You like the plan.",
+          "ru": "Друг предлагает в субботу поехать на пляж. Тебе нравится план.",
+          "answer": "Yeah, it's a good idea. Let's go early."
+        },
+        {
+          "en": "A teammate suggests adding tests before the refactoring. Support the plan.",
+          "ru": "Коллега предлагает добавить тесты до рефакторинга. Поддержи его.",
+          "answer": "I think it's a good idea. It'll save us time later."
+        },
+        {
+          "en": "Your friend wants to drive after two beers. Tell them the plan is bad.",
+          "ru": "Друг собирается сесть за руль после двух бокалов пива. Скажи, что это плохая затея.",
+          "answer": "It's not a good idea. Let's take a taxi."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Booking the tickets early? Yeah, it's ___ good idea.",
+          "answer": "Booking the tickets early? Yeah, it's a good idea.",
+          "ru": "Купить билеты заранее? Да, хорошая мысль."
+        },
+        {
+          "text": "I think ___ to update the library first.",
+          "answer": "I think it's a good idea to update the library first.",
+          "ru": "Думаю, библиотеку стоит сначала обновить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a planning meeting, your manager suggests releasing the app to 10% of users first. Agree and give a reason.",
+          "ru": "На планировании менеджер предлагает сначала выпустить приложение на 10% пользователей. Согласись и объясни почему.",
+          "model": "It's a good idea. If something breaks, only a few users will see it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a habit you'd like to start and say why it's worth it.",
+        "ru": "Вспомни привычку, которую хочешь завести, и скажи, почему она того стоит."
+      },
+      "examples": [
+        {
+          "en": "It's a good idea to back up your phone.",
+          "ru": "Резервную копию телефона делать стоит."
+        },
+        {
+          "en": "— Let's order pizza. — That's a great idea!",
+          "ru": "— Давай закажем пиццу. — Отличная идея!"
+        }
+      ],
+      "mistake": {
+        "wrong": "It's good idea.",
+        "right": "It's a good idea.",
+        "note": {
+          "en": "Idea is countable: a good idea, a bad idea, a great idea. An adjective before a singular countable noun doesn't remove the a: a nice place, a long day.",
+          "ru": "Idea — исчисляемое: a good idea, a bad idea, a great idea. Прилагательное перед исчисляемым существительным в единственном числе не отменяет a: a nice place, a long day."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.what-a",
+      "kind": "mistake",
+      "form": "What a …!",
+      "variants": [],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You step outside on a warm, sunny morning. Say how lovely the day is.",
+          "ru": "Ты выходишь на улицу тёплым солнечным утром. Скажи, какой прекрасный день.",
+          "answer": "Wow, what a nice day!"
+        },
+        {
+          "en": "Your teammate fixed a bug that blocked the release for a week. React with admiration.",
+          "ru": "Коллега починил баг, который неделю блокировал релиз. Восхитись.",
+          "answer": "What a great job! Thank you so much."
+        },
+        {
+          "en": "You come home and see your kitchen after a party. React.",
+          "ru": "Ты приходишь домой и видишь кухню после вечеринки. Отреагируй.",
+          "answer": "Oh no, what a mess!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ nice surprise! I didn't know you were in town.",
+          "answer": "What a nice surprise! I didn't know you were in town.",
+          "ru": "Какой приятный сюрприз! Я и не знал, что ты в городе."
+        },
+        {
+          "text": "What ___ long day. I just want to sleep.",
+          "answer": "What a long day. I just want to sleep.",
+          "ru": "Ну и длинный день. Хочу только спать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After ten hours on the road, you and a friend finally see the ocean. Share how you feel.",
+          "ru": "После десяти часов в дороге вы с другом наконец видите океан. Поделись впечатлением.",
+          "model": "What a view! It was worth the trip."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember the best or the worst day you had recently and react to it with one short exclamation.",
+        "ru": "Вспомни лучший или худший день за последнее время и отреагируй на него одним коротким восклицанием."
+      },
+      "examples": [
+        {
+          "en": "What a beautiful city!",
+          "ru": "Какой красивый город!"
+        },
+        {
+          "en": "What a week! Three releases and a demo.",
+          "ru": "Ну и неделька! Три релиза и демо."
+        }
+      ],
+      "mistake": {
+        "wrong": "What nice day!",
+        "right": "What a nice day!",
+        "note": {
+          "en": "With a singular countable noun, say what a: what a day, what a nice idea. There's no a with uncountable or plural nouns: what nice weather, what great people.",
+          "ru": "С исчисляемым существительным в единственном числе — what a: what a day, what a nice idea. Без a — с неисчисляемыми и множественным числом: what nice weather, what great people."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.one-of-the-best",
+      "kind": "mistake",
+      "form": "one of the best …",
+      "variants": ["one of the most …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A tourist asks about a café near your home. You think it's among the top places in town.",
+          "ru": "Турист спрашивает про кафе рядом с твоим домом. По-твоему, это одно из лучших мест в городе.",
+          "answer": "It's one of the best cafés in town. Try the cheesecake."
+        },
+        {
+          "en": "An interviewer asks about your previous team. Say it was among the strongest teams you've worked with.",
+          "ru": "Интервьюер спрашивает про твою прошлую команду. Скажи, что это была одна из самых сильных команд в твоей карьере.",
+          "answer": "It was one of the best teams I've worked with."
+        },
+        {
+          "en": "A friend asks about the book you just finished. You loved it.",
+          "ru": "Друг спрашивает про книгу, которую ты только что дочитал. Она тебе очень понравилась.",
+          "answer": "It's one of the best books I've ever read."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Kotlin is one of ___ best things that happened to Android.",
+          "answer": "Kotlin is one of the best things that happened to Android.",
+          "ru": "Kotlin — одно из лучшего, что случалось с Android."
+        },
+        {
+          "text": "That day was ___ days of my life.",
+          "answer": "That day was one of the best days of my life.",
+          "ru": "Тот день был одним из лучших в моей жизни."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks why you chose your current company. Mention that its app is among the most popular in the country.",
+          "ru": "Друг спрашивает, почему ты выбрал свою компанию. Упомяни, что её приложение — одно из самых популярных в стране.",
+          "model": "Well, their app is one of the most popular in the country. That's a big plus."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a place, a book or a movie you really love and say how it compares with others.",
+        "ru": "Назови место, книгу или фильм, которые очень любишь, и сравни их с другими."
+      },
+      "examples": [
+        {
+          "en": "This is one of the best pizzas I've ever had.",
+          "ru": "Это одна из лучших пицц, что я пробовал."
+        },
+        {
+          "en": "She's one of the most experienced developers on the team.",
+          "ru": "Она одна из самых опытных разработчиц в команде."
+        }
+      ],
+      "mistake": {
+        "wrong": "It's one of best cafés in town.",
+        "right": "It's one of the best cafés in town.",
+        "note": {
+          "en": "Superlatives come with the: the best, the most popular. So it's one of the best, not one of best.",
+          "ru": "Превосходная степень идёт с the: the best, the most popular. Поэтому one of the best, а не one of best."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.an-hour",
+      "kind": "mistake",
+      "form": "an hour",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks how long the drive to the lake is. It's sixty minutes.",
+          "ru": "Друг спрашивает, сколько ехать до озера. Ровно шестьдесят минут.",
+          "answer": "It takes about an hour."
+        },
+        {
+          "en": "Your manager asks when the fix will be ready. You need about sixty more minutes.",
+          "ru": "Менеджер спрашивает, когда будет готов фикс. Тебе нужно ещё минут шестьдесят.",
+          "answer": "I need about an hour. I'll send it after lunch."
+        },
+        {
+          "en": "You ordered food long ago, and it still hasn't arrived. Complain to your friend.",
+          "ru": "Ты давно заказал еду, а её всё нет. Пожалуйся другу.",
+          "answer": "I've been waiting for over an hour!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The meeting starts in ___ hour.",
+          "answer": "The meeting starts in an hour.",
+          "ru": "Встреча начнётся через час."
+        },
+        {
+          "text": "I'll be back in half ___.",
+          "answer": "I'll be back in half an hour.",
+          "ru": "Вернусь через полчаса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the airport, your friend asks if there's time for coffee before boarding. There are sixty minutes left.",
+          "ru": "В аэропорту друг спрашивает, успеете ли выпить кофе до посадки. Осталось шестьдесят минут.",
+          "model": "Sure, we have an hour. Let's find a place."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say how long your commute or your usual workout takes.",
+        "ru": "Скажи, сколько времени занимает твоя дорога на работу или обычная тренировка."
+      },
+      "examples": [
+        {
+          "en": "We spent an hour on one bug.",
+          "ru": "Мы целый час просидели над одним багом."
+        },
+        {
+          "en": "I have an interview in an hour.",
+          "ru": "Через час у меня собеседование."
+        }
+      ],
+      "mistake": {
+        "wrong": "I'll be back in a hour.",
+        "right": "I'll be back in an hour.",
+        "note": {
+          "en": "The h in hour is silent, so the word starts with a vowel sound and takes an: an hour, an honest answer. The sound matters, not the letter: a university, but an app, an interview.",
+          "ru": "В hour буква h не читается, слово начинается с гласного звука — поэтому an: an hour, an honest answer. Важен звук, а не буква: a university, но an app, an interview."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.most-people",
+      "kind": "mistake",
+      "form": "Most people …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend from abroad asks if people in your city usually own a car. Say that the majority do.",
+          "ru": "Друг из другой страны спрашивает, есть ли у жителей твоего города машины. Скажи, что у большинства есть.",
+          "answer": "Yeah, most people have a car here."
+        },
+        {
+          "en": "An interviewer asks what users want from a banking app. Say the majority just want speed.",
+          "ru": "Интервьюер спрашивает, чего пользователи ждут от банковского приложения. Скажи, что большинству нужна просто скорость.",
+          "answer": "I think most people just want it to be fast."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ people work from home on Fridays.",
+          "answer": "Most people work from home on Fridays.",
+          "ru": "По пятницам большинство работает из дома."
+        },
+        {
+          "text": "Most ___ don't read the terms and conditions.",
+          "answer": "Most people don't read the terms and conditions.",
+          "ru": "Большинство людей не читает пользовательское соглашение."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend from abroad asks how people in your country celebrate New Year's Eve. Describe what the majority do.",
+          "ru": "Друг из другой страны спрашивает, как у вас встречают Новый год. Расскажи, как это делает большинство.",
+          "model": "Most people stay home with family. They cook a lot and watch TV until midnight."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what the majority of people you know do, and whether you do it too.",
+        "ru": "Скажи, что делает большинство твоих знакомых и делаешь ли ты так же."
+      },
+      "examples": [
+        {
+          "en": "Most people don't like long meetings.",
+          "ru": "Большинство людей не любит долгие совещания."
+        },
+        {
+          "en": "Most people on our team use Macs.",
+          "ru": "У нас в команде почти все работают на маках."
+        }
+      ],
+      "mistake": {
+        "wrong": "The most people think it's too expensive.",
+        "right": "Most people think it's too expensive.",
+        "note": {
+          "en": "For the majority, say most people, or most of the people about a group you know. The most people is wrong: the most is only for superlatives, like the most popular app.",
+          "ru": "«Большинство людей» — most people, а про знакомую группу — most of the people. The most people — ошибка: the most бывает только в превосходной степени, как the most popular app."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.send-me-the-link",
+      "kind": "mistake",
+      "form": "send me the link",
+      "variants": ["sent me the link", "send you the link", "send the link"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker mentions an article during a call. You want to read it later. Ask them to share it in the chat.",
+          "ru": "Коллега на созвоне упоминает статью. Ты хочешь прочитать её позже. Попроси скинуть её в чат.",
+          "answer": "Sounds interesting. Can you send me the link?"
+        },
+        {
+          "en": "Your interview starts in five minutes, and you can't find the video call invitation. Call the recruiter and ask.",
+          "ru": "Собеседование через пять минут, а приглашение на видеозвонок не находится. Позвони рекрутеру и попроси.",
+          "answer": "Hi, I can't find the invitation. Could you send me the link again?"
+        },
+        {
+          "en": "A friend asks where to buy the sneakers you're wearing. Promise to share the store page.",
+          "ru": "Друг спрашивает, где купить твои кроссовки. Пообещай скинуть страницу магазина.",
+          "answer": "I'll send you the link tonight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Could you send me ___ link to the doc?",
+          "answer": "Could you send me the link to the doc?",
+          "ru": "Скинешь мне ссылку на документ?"
+        },
+        {
+          "text": "I didn't get the invite. Can you ___ again?",
+          "answer": "I didn't get the invite. Can you send me the link again?",
+          "ru": "Мне не пришло приглашение. Можешь ещё раз скинуть ссылку?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a call, a teammate says the new design is in Figma. You can't open it yet. Ask for what you need.",
+          "ru": "На созвоне коллега говорит, что новый дизайн лежит в Figma. Ты пока не можешь его открыть. Попроси то, что нужно.",
+          "model": "I don't have it yet. Can you send me the link to the Figma file?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something a friend or a coworker mentioned recently that you want to see. Ask them to share it.",
+        "ru": "Вспомни, что недавно упоминал друг или коллега и что ты хочешь посмотреть. Попроси поделиться."
+      },
+      "examples": [
+        {
+          "en": "Send me the link, and I'll take a look.",
+          "ru": "Скинь ссылку — я посмотрю."
+        },
+        {
+          "en": "He sent me the link to the wrong branch.",
+          "ru": "Он прислал мне ссылку не на ту ветку."
+        }
+      ],
+      "mistake": {
+        "wrong": "Can you send me link?",
+        "right": "Can you send me the link?",
+        "note": {
+          "en": "When you both know which thing you mean, use the: the link, the file, the doc from the call. A singular countable noun can't stand alone: it needs a, the or a word like my.",
+          "ru": "Если обоим понятно, о чём речь, нужен the: the link, the file, the doc. Исчисляемое существительное в единственном числе не стоит «голым»: перед ним a, the или слово вроде my."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.the-us",
+      "kind": "mistake",
+      "form": "the US",
+      "variants": ["the USA", "the States", "the UK"],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A new coworker asks if you've ever traveled to America. You haven't, but you'd like to.",
+          "ru": "Новый коллега спрашивает, был ли ты в Америке. Не был, но очень хочешь.",
+          "answer": "No, I've never been to the US, but I'd love to go."
+        },
+        {
+          "en": "An interviewer asks where the users of your current app live. Most of them are in America.",
+          "ru": "Интервьюер спрашивает, где живут пользователи твоего нынешнего приложения. Большинство — в Америке.",
+          "answer": "Most of our users are in the US."
+        },
+        {
+          "en": "A friend asks where your cousin moved. He lives in London now.",
+          "ru": "Друг спрашивает, куда переехал твой двоюродный брат. Теперь он живёт в Лондоне.",
+          "answer": "He moved to the UK. He lives in London now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My sister lives in ___ US now.",
+          "answer": "My sister lives in the US now.",
+          "ru": "Моя сестра теперь живёт в Штатах."
+        },
+        {
+          "text": "Our client is a startup from ___.",
+          "answer": "Our client is a startup from the US.",
+          "ru": "Наш клиент — стартап из США."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview with an American company, they ask if evening calls are OK for you because of the time difference. Answer.",
+          "ru": "На собеседовании в американскую компанию спрашивают, удобны ли тебе вечерние созвоны из-за разницы во времени. Ответь.",
+          "model": "Sure. I've worked with clients in the US before, so evening calls are fine."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say if you'd like to visit America or Britain one day, and why.",
+        "ru": "Скажи, хотел бы ты когда-нибудь побывать в Америке или Британии и почему."
+      },
+      "examples": [
+        {
+          "en": "She works remotely for a company in the US.",
+          "ru": "Она удалённо работает на компанию из США."
+        },
+        {
+          "en": "We have offices in the UK and the Netherlands.",
+          "ru": "У нас офисы в Великобритании и Нидерландах."
+        }
+      ],
+      "mistake": {
+        "wrong": "I've never been to USA.",
+        "right": "I've never been to the US.",
+        "note": {
+          "en": "Countries with words like states, kingdom or republic, or with a plural name, take the: the US, the UK, the Netherlands. Most other countries don't: Canada, Germany, Georgia.",
+          "ru": "Страны со словами states, kingdom, republic или с названием во множественном числе идут с the: the US, the UK, the Netherlands. Большинство остальных — без артикля: Canada, Germany, Georgia."
+        }
+      },
+      "errorKind": "article"
+    },
+    {
+      "id": "mistakes-articles.i-have-a-few-questions",
+      "kind": "mistake",
+      "form": "I have a few questions",
+      "variants": ["I've got a few questions", "I have a few more questions"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At the end of an interview, they ask: “Do you have any questions for us?” Say yes, there are some.",
+          "ru": "В конце собеседования спрашивают: «У вас есть к нам вопросы?» Скажи, что да, есть несколько.",
+          "answer": "Yes, I have a few questions about the team."
+        },
+        {
+          "en": "Before signing a lease, you want to check some details with the landlord. Start the conversation.",
+          "ru": "Перед подписанием договора аренды хочешь уточнить у хозяина пару деталей. Начни разговор.",
+          "answer": "Before I sign, I have a few questions about the contract."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Thanks for the demo. I have ___ few questions.",
+          "answer": "Thanks for the demo. I have a few questions.",
+          "ru": "Спасибо за демо. У меня есть несколько вопросов."
+        },
+        {
+          "text": "Before we start, ___ about the task.",
+          "answer": "Before we start, I have a few questions about the task.",
+          "ru": "Пока мы не начали — у меня пара вопросов по задаче."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your new manager gives you a big task and asks if everything is clear. Mostly yes, but some points aren't. Answer.",
+          "ru": "Новый менеджер даёт тебе большую задачу и спрашивает, всё ли понятно. В целом да, но кое-что неясно. Ответь.",
+          "model": "Mostly, yes. But I have a few questions about the deadlines."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine an interview is coming to an end. Say what you'd like to ask the company about.",
+        "ru": "Представь, что собеседование подходит к концу. Скажи, о чём хотел бы спросить компанию."
+      },
+      "examples": [
+        {
+          "en": "I have a few questions about the tech stack.",
+          "ru": "У меня есть пара вопросов про стек."
+        },
+        {
+          "en": "I've got a few questions, but they can wait.",
+          "ru": "У меня есть несколько вопросов, но они подождут."
+        }
+      ],
+      "mistake": {
+        "wrong": "I have few questions.",
+        "right": "I have a few questions.",
+        "note": {
+          "en": "A few means some, a small number. Few without a means almost none: I have few friends here sounds sad. When you want to ask something, it's a few questions.",
+          "ru": "A few — «несколько». Few без a — «почти нет»: I have few friends here звучит грустно. Если хочешь что-то спросить — a few questions."
+        }
+      },
+      "errorKind": "article"
+    }
+  ]
+}

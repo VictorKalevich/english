@@ -1,0 +1,27 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "english-coach",
+  "main": "./src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "upload_source_maps": true,
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "english-coach",
+      "database_id": "5d262065-5226-49c5-b1ef-aa5a094d7f17",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    // Адрес выкатки на workers.dev; локально его заменяет .dev.vars
+    "BETTER_AUTH_URL": "https://english-coach.cycle-push.workers.dev"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

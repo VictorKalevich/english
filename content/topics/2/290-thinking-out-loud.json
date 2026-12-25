@@ -1,0 +1,1364 @@
+{
+  "id": "thinking-out-loud",
+  "stage": 2,
+  "order": 290,
+  "title": {
+    "en": "Thinking out loud",
+    "ru": "Рассуждение вслух"
+  },
+  "benefit": {
+    "en": "Keep talking while you solve a problem: check the task, compare ideas, notice your own mistakes and ask for help without losing face.",
+    "ru": "Не замолкать, пока решаешь задачу: уточнять условие, сравнивать идеи, замечать свои ошибки и спокойно просить о помощи."
+  },
+  "items": [
+    {
+      "id": "thinking-out-loud.let-me-think-out-loud",
+      "kind": "formula",
+      "form": "Let me think out loud",
+      "variants": ["think out loud", "thinking out loud"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say it before you start talking through half-ready ideas. The listener understands that this isn't your final answer yet.",
+        "ru": "Скажи это, прежде чем проговаривать ещё сырые мысли. Слушатель поймёт, что это пока не окончательный ответ."
+      },
+      "cues": [
+        {
+          "en": "At a live coding interview, you need a minute to find a solution. Tell the interviewer that you'll say your ideas as they come, not sit in silence.",
+          "ru": "На собеседовании с живым кодом тебе нужна минута, чтобы найти решение. Скажи интервьюеру, что будешь проговаривать идеи по ходу, а не сидеть молча.",
+          "answer": "Let me think out loud for a minute."
+        },
+        {
+          "en": "Your sister asks where the family should go this summer. You have no answer yet. Warn her that you'll just share your raw thoughts, and start.",
+          "ru": "Сестра спрашивает, куда поехать всей семьёй летом. Ответа пока нет. Предупреди, что просто поделишься сырыми мыслями, и начни.",
+          "answer": "Let me think out loud: the beach is too hot for Grandma, and the mountains are far. Maybe a lake?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't have a clear answer yet, so ___: we need speed, and we need it cheap.",
+          "answer": "I don't have a clear answer yet, so let me think out loud: we need speed, and we need it cheap.",
+          "ru": "Чёткого ответа у меня пока нет, так что порассуждаю вслух: нужно быстро и недорого."
+        },
+        {
+          "text": "Don't write this down yet. I'm just thinking ___.",
+          "answer": "Don't write this down yet. I'm just thinking out loud.",
+          "ru": "Пока не записывай. Я просто рассуждаю вслух."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how you'd design a parking app. You've never thought about it. Win some time and start with the users.",
+          "ru": "Интервьюер спрашивает, как бы ты спроектировал приложение для парковок. Ты никогда об этом не думал. Выиграй время и начни с пользователей.",
+          "model": "Interesting. Let me think out loud. First of all, who uses it? Drivers who are in a hurry, so it has to be quick."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Choose a small decision you have to make this week. Say all your thoughts about it as they come, for thirty seconds.",
+        "ru": "Выбери небольшое решение, которое надо принять на этой неделе. Тридцать секунд проговаривай все мысли о нём по ходу."
+      },
+      "examples": [
+        {
+          "en": "Do you mind if I think out loud for a second?",
+          "ru": "Не против, если я немного порассуждаю вслух?"
+        },
+        {
+          "en": "My dad is always thinking out loud when he fixes things.",
+          "ru": "Папа вечно рассуждает вслух, когда что-то чинит."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.let-me-make-sure-i-understand-the-problem",
+      "kind": "formula",
+      "form": "Let me make sure I understand the problem",
+      "variants": ["make sure I understand the problem", "let me make sure I understand"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The best first sentence in a coding interview. After it, repeat the task in your own words and wait for a yes.",
+        "ru": "Лучшая первая фраза на задаче по коду. После неё перескажи условие своими словами и дождись подтверждения."
+      },
+      "cues": [
+        {
+          "en": "An interviewer has just read you a long coding task. Before you start, you want to repeat it in your own words: find two numbers that add up to ten.",
+          "ru": "Интервьюер только что прочитал тебе длинную задачу. Прежде чем начать, ты хочешь пересказать её своими словами: найти два числа, которые в сумме дают десять.",
+          "answer": "Let me make sure I understand the problem. I need to find two numbers that add up to ten, right?"
+        },
+        {
+          "en": "Your neighbor tells you a long story about her water pipes. Check what's really wrong: there's no hot water, but only at night?",
+          "ru": "Соседка долго рассказывает про свои трубы. Проверь, что именно не так: горячей воды нет, но только ночью?",
+          "answer": "Let me make sure I understand the problem: you have no hot water, but only at night?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before I write any code, let me ___ the problem. Can the same number appear twice?",
+          "answer": "Before I write any code, let me make sure I understand the problem. Can the same number appear twice?",
+          "ru": "Прежде чем писать код, хочу убедиться, что правильно понял задачу. Одно и то же число может встретиться дважды?"
+        },
+        {
+          "text": "Let me make sure I ___. The app works on Wi-Fi but not on mobile data?",
+          "answer": "Let me make sure I understand the problem. The app works on Wi-Fi but not on mobile data?",
+          "ru": "Давайте уточню, правильно ли я понял проблему. По Wi-Fi приложение работает, а через мобильный интернет — нет?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A user calls support: “Everything is broken, the photos are gone, and the button is gray!” Slow things down and check what happened.",
+          "ru": "Пользователь звонит в поддержку: «Всё сломалось, фото пропали, а кнопка серая!» Сбавь темп и уточни, что случилось.",
+          "model": "Okay, let me make sure I understand the problem. You opened the album, and it was empty, is that right?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem someone told you about recently. Repeat it in your own words, as if you were checking it with them.",
+        "ru": "Вспомни проблему, о которой тебе недавно рассказали. Перескажи её своими словами, будто уточняешь у этого человека."
+      },
+      "examples": [
+        {
+          "en": "Let me make sure I understand the problem before we discuss solutions.",
+          "ru": "Прежде чем обсуждать решения, хочу убедиться, что понимаю проблему."
+        },
+        {
+          "en": "Let me make sure I understand: you want the list sorted by date?",
+          "ru": "Уточню, правильно ли понял: список нужен отсортированный по дате?"
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.can-i-assume-that",
+      "kind": "pattern",
+      "form": "Can I assume that …?",
+      "variants": ["Can I assume …", "Can we assume that …?", "Can we assume …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Assume = take as true without proof. After it comes a normal sentence: Can I assume that the list is sorted? The noun is assumption.",
+        "ru": "Assume — исходить из того, что это так, без доказательств. Дальше обычное предложение: Can I assume that the list is sorted? Существительное — assumption."
+      },
+      "cues": [
+        {
+          "en": "Coding interview: nobody told you if the list can be empty. You'd like to work as if it never is. Check with the interviewer.",
+          "ru": "Собеседование с кодом: никто не сказал, может ли список быть пустым. Тебе хотелось бы исходить из того, что он не пустой. Уточни у интервьюера.",
+          "answer": "Can I assume that the list is never empty?"
+        },
+        {
+          "en": "You're planning a barbecue. Nobody has told you that they don't eat meat. Check if it's safe to buy only steaks.",
+          "ru": "Ты планируешь барбекю. Никто не говорил, что не ест мясо. Уточни, можно ли смело покупать одни стейки.",
+          "answer": "Can I assume that everyone eats meat?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You didn't mention iPhones. ___ that we only need Android for now?",
+          "answer": "You didn't mention iPhones. Can I assume that we only need Android for now?",
+          "ru": "Вы не упомянули айфоны. Могу я исходить из того, что пока нужен только Android?"
+        },
+        {
+          "text": "Can we ___ that the guests know the address, or should we send it again?",
+          "answer": "Can we assume that the guests know the address, or should we send it again?",
+          "ru": "Можно считать, что гости знают адрес, или прислать его ещё раз?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks you to find a name in a list. If the names are in alphabetical order, you know a very fast way. Ask about that.",
+          "ru": "Интервьюер просит найти имя в списке. Если имена идут по алфавиту, ты знаешь очень быстрый способ. Спроси об этом.",
+          "model": "Can I assume that the list is sorted? If so, binary search would be much faster."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of your next trip or meeting. What are you taking as true without checking? Ask someone about it.",
+        "ru": "Подумай о ближайшей поездке или встрече. Что ты принимаешь как данность, не проверив? Спроси кого-нибудь об этом."
+      },
+      "examples": [
+        {
+          "en": "Can I assume that all the numbers are positive?",
+          "ru": "Могу я считать, что все числа положительные?"
+        },
+        {
+          "en": "Can we assume that the shop is closed on Christmas?",
+          "ru": "Можно исходить из того, что на Рождество магазин закрыт?"
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.the-first-thing-that-comes-to-mind-is",
+      "kind": "pattern",
+      "form": "The first thing that comes to mind is …",
+      "variants": ["The first thing that came to mind was …", "the first thing that comes to mind"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "You share your quickest idea and show that there may be better ones. No “my” is needed: comes to mind.",
+        "ru": "Так называют самую быструю идею, намекая, что могут быть и лучше. Без my: comes to mind, а не «comes to my mind»."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how to find duplicates in a list. Share your very first idea: use a set.",
+          "ru": "Интервьюер спрашивает, как найти дубликаты в списке. Поделись самой первой идеей: использовать множество.",
+          "answer": "The first thing that comes to mind is using a set."
+        },
+        {
+          "en": "A friend asks for a birthday gift idea for her dad, who loves fishing. Name the idea you have right away: a good thermos.",
+          "ru": "Подруга просит идею подарка для папы, который любит рыбалку. Назови то, что придумалось сразу: хороший термос.",
+          "answer": "The first thing that comes to mind is a good thermos."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When I hear “Italy”, ___ is my grandmother's lasagna.",
+          "answer": "When I hear “Italy”, the first thing that comes to mind is my grandmother's lasagna.",
+          "ru": "Когда я слышу «Италия», первое, что приходит в голову, — бабушкина лазанья."
+        },
+        {
+          "text": "Why is it slow? The first thing that comes to ___ is the network. Let me check it.",
+          "answer": "Why is it slow? The first thing that comes to mind is the network. Let me check it.",
+          "ru": "Почему тормозит? Первое, что приходит на ум, — сеть. Сейчас проверю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “The app works on your phone but crashes on a user's phone. Why?” Give your quickest idea, but show that it's only a guess.",
+          "ru": "На собеседовании: «У вас приложение работает, а у пользователя падает. Почему?» Назови самую быструю идею, но покажи, что это лишь догадка.",
+          "model": "The first thing that comes to mind is a different Android version, but I'd look at the crash report before I say more."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "The first thing what comes to my mind is a timer.",
+          "model": "The first thing that comes to mind is a timer."
+        }
+      ],
+      "own": {
+        "en": "What do you think of right away when you hear “a perfect weekend”? And “a bad interview”?",
+        "ru": "О чём ты сразу думаешь, когда слышишь «идеальные выходные»? А «неудачное собеседование»?"
+      },
+      "examples": [
+        {
+          "en": "The first thing that comes to mind is a cache problem.",
+          "ru": "Первое, что приходит в голову, — проблема с кэшем."
+        },
+        {
+          "en": "The first thing that came to mind was to call my brother.",
+          "ru": "Первой мыслью было позвонить брату."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.my-first-instinct-would-be-to",
+      "kind": "pattern",
+      "form": "My first instinct would be to …",
+      "variants": ["My first instinct is to …", "My first instinct was to …"],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "What you'd naturally do before thinking it through. After to, use a plain verb. People often add but and a wiser second idea.",
+        "ru": "То, что ты сделал бы сразу, не раздумывая. После to — глагол в начальной форме. Часто дальше идёт but и более взвешенная мысль."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what you'd do if the app crashed right after the release. Before any analysis, you'd just stop the release. Say so.",
+          "ru": "Интервьюер спрашивает, что бы ты сделал, если бы приложение упало сразу после релиза. Ещё до анализа ты бы просто остановил релиз. Скажи это.",
+          "answer": "My first instinct would be to stop the release. Then I'd look at the crash reports."
+        },
+        {
+          "en": "A friend found a wallet full of cash on the street. She asks what you would do right away, without thinking. You'd look for a name inside.",
+          "ru": "Подруга нашла на улице кошелёк, набитый деньгами. Она спрашивает, что бы ты сделал сразу, не раздумывая. Ты бы поискал внутри имя.",
+          "answer": "My first instinct would be to look for a name inside."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The baby was crying, and my first ___ to pick him up.",
+          "answer": "The baby was crying, and my first instinct was to pick him up.",
+          "ru": "Малыш плакал, и моим первым порывом было взять его на руки."
+        },
+        {
+          "text": "My first ___ would be to say no, but let me hear the details.",
+          "answer": "My first instinct would be to say no, but let me hear the details.",
+          "ru": "Моя первая реакция — отказаться, но давай послушаю подробности."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Two services return different data about one user. What do you do?” Name your natural first move and a wiser second step.",
+          "ru": "На собеседовании: «Два сервиса возвращают разные данные об одном пользователе. Что вы сделаете?» Назови первый порыв и более взвешенный второй шаг.",
+          "model": "My first instinct would be to trust the newer data, but I'd ask the backend team which service is the main one."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Your internet stops working right before an important call. What do you do in the first ten seconds?",
+        "ru": "Прямо перед важным звонком пропадает интернет. Что ты делаешь в первые десять секунд?"
+      },
+      "examples": [
+        {
+          "en": "My first instinct is to restart everything.",
+          "ru": "Моя первая реакция — всё перезагрузить."
+        },
+        {
+          "en": "My first instinct was to run, but the dog just wanted to play.",
+          "ru": "Первым порывом было бежать, но собака просто хотела поиграть."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.let-me-start-with-a-simple-solution",
+      "kind": "formula",
+      "form": "Let me start with a simple solution",
+      "variants": [
+        "Let me start with the simplest solution",
+        "Let's start with a simple solution",
+        "start with a simple solution",
+        "start with the simplest solution"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Interviewers like this plan: a working version first, then improvements. The first version is often called a brute-force solution.",
+        "ru": "Интервьюерам нравится такой план: сначала рабочая версия, потом улучшения. Первую версию часто называют brute-force solution — решение «в лоб»."
+      },
+      "cues": [
+        {
+          "en": "Coding interview: you know a slow but easy way, and a fast but tricky one. Tell the interviewer that you'll take the easy one first.",
+          "ru": "Собеседование с кодом: ты знаешь медленный, но лёгкий способ и быстрый, но хитрый. Скажи интервьюеру, что сначала возьмёшь лёгкий.",
+          "answer": "Let me start with a simple solution. Then I'll make it faster."
+        },
+        {
+          "en": "Your parents' printer doesn't work, and Dad wants to take it apart. Suggest that you begin with the easiest thing: turn it off and on.",
+          "ru": "У родителей не работает принтер, и папа хочет его разобрать. Предложи начать с самого лёгкого: выключить и включить.",
+          "answer": "Let's start with the simplest solution: turn it off and on again."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___: two loops that compare every pair. It's slow, but it works.",
+          "answer": "Let me start with a simple solution: two loops that compare every pair. It's slow, but it works.",
+          "ru": "Начну с простого решения: два цикла, которые сравнивают каждую пару. Медленно, зато работает."
+        },
+        {
+          "text": "I have a clever idea, but let me start with a ___ first, so we have something that works.",
+          "answer": "I have a clever idea, but let me start with a simple solution first, so we have something that works.",
+          "ru": "У меня есть хитрая идея, но сначала начну с простого решения, чтобы было что-то рабочее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer gives you a hard task and says: “We only have twenty minutes.” Say how you'll use this time.",
+          "ru": "Интервьюер даёт сложную задачу и говорит: «У нас всего двадцать минут». Скажи, как ты распорядишься этим временем.",
+          "model": "Then let me start with a simple solution. Once it works, we can talk about making it faster."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a problem you have now, big or small. What's the easiest thing you could try first?",
+        "ru": "Подумай о какой-нибудь проблеме, большой или маленькой. Что проще всего попробовать первым делом?"
+      },
+      "examples": [
+        {
+          "en": "Let me start with a simple solution and see if it's fast enough.",
+          "ru": "Начну с простого решения и посмотрю, хватает ли скорости."
+        },
+        {
+          "en": "I always start with the simplest solution, and often it's enough.",
+          "ru": "Я всегда начинаю с самого простого решения, и часто его хватает."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.off-the-top-of-my-head",
+      "kind": "idiom",
+      "form": "Off the top of my head, …",
+      "variants": ["off the top of my head"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "From memory, without checking or preparing: the answer may not be exact. With a negative: I can't remember off the top of my head.",
+        "ru": "Навскидку, по памяти, без проверки — ответ может быть неточным. С отрицанием: I can't remember off the top of my head — «так сразу не вспомню»."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how many users your last app had. You don't remember exactly. Give a number without checking: fifty thousand.",
+          "ru": "Интервьюер спрашивает, сколько пользователей было у твоего последнего приложения. Точно ты не помнишь. Назови число без проверки: пятьдесят тысяч.",
+          "answer": "Off the top of my head, I'd say about fifty thousand."
+        },
+        {
+          "en": "A tourist asks for good cafés nearby. Without looking anything up, you can name two.",
+          "ru": "Турист спрашивает про хорошие кафе поблизости. Два ты можешь назвать, никуда не заглядывая.",
+          "answer": "Off the top of my head, I can think of two: one on the corner and one by the park."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't know her number ___, but it's in my phone. One second.",
+          "answer": "I don't know her number off the top of my head, but it's in my phone. One second.",
+          "ru": "Так сразу её номер не вспомню, но он есть в телефоне. Секунду."
+        },
+        {
+          "text": "Off the top of ___, there are about forty screens in the app. I can count them later.",
+          "answer": "Off the top of my head, there are about forty screens in the app. I can count them later.",
+          "ru": "Навскидку, в приложении экранов сорок. Потом могу посчитать точно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “How long would it take to add a chat to this app?” You haven't prepared an estimate. Give a rough one and be honest about it.",
+          "ru": "Интервьюер спрашивает: «Сколько займёт добавить чат в это приложение?» Оценку ты не готовил. Назови примерный срок и честно об этом скажи.",
+          "model": "Off the top of my head, two or three weeks. But I'd need to see the requirements to be sure."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Without checking: how many apps are on your phone? How many countries have you visited? Answer in one breath.",
+        "ru": "Не проверяя: сколько приложений у тебя в телефоне? В скольких странах ты был? Ответь на одном дыхании."
+      },
+      "examples": [
+        {
+          "en": "I can name three good jazz singers off the top of my head.",
+          "ru": "Могу сходу назвать трёх хороших джазовых певцов."
+        },
+        {
+          "en": "Off the top of my head, I don't see any problems with this plan.",
+          "ru": "Навскидку проблем в этом плане я не вижу."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.one-approach-would-be-to",
+      "kind": "pattern",
+      "form": "One approach would be to …",
+      "variants": ["One approach is to …", "One simple approach would be to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Offers one possible way without saying that it's the best. After to, use a plain verb. Would makes it softer than is.",
+        "ru": "Предлагает один из возможных путей, не утверждая, что он лучший. После to — глагол в начальной форме. С would мягче, чем с is."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how to find the biggest number in a list. Offer a possible way: sort the list and take the last number.",
+          "ru": "Интервьюер спрашивает, как найти самое большое число в списке. Предложи возможный путь: отсортировать и взять последнее.",
+          "answer": "One approach would be to sort the list and take the last number."
+        },
+        {
+          "en": "A friend wants to save money but doesn't know how. Offer a possible way: move ten percent to another account on payday.",
+          "ru": "Друг хочет откладывать деньги, но не знает как. Предложи возможный путь: в день зарплаты переводить десять процентов на другой счёт.",
+          "answer": "One approach would be to move ten percent to another account on payday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "How do we test this? One ___ to use a fake server.",
+          "answer": "How do we test this? One approach would be to use a fake server.",
+          "ru": "Как это тестировать? Один из способов — взять фейковый сервер."
+        },
+        {
+          "text": "One ___ is to teach kids to swim as early as possible. Another is to wait until they ask.",
+          "answer": "One approach is to teach kids to swim as early as possible. Another is to wait until they ask.",
+          "ru": "Один подход — учить детей плавать как можно раньше. Другой — подождать, пока сами попросят."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer says: “Users lose their text when they leave the screen by accident. Any ideas?” Suggest a possible solution without being too sure.",
+          "ru": "Интервьюер говорит: «Пользователи теряют текст, если случайно уходят с экрана. Есть идеи?» Предложи возможное решение без излишней уверенности.",
+          "model": "One approach would be to save a draft every few seconds. Then the text is there when they come back."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How can a busy person learn ten new words a day? Offer one possible way.",
+        "ru": "Как занятому человеку учить по десять новых слов в день? Предложи один возможный способ."
+      },
+      "examples": [
+        {
+          "en": "One approach would be to load only the text first.",
+          "ru": "Можно было бы сначала загружать только текст."
+        },
+        {
+          "en": "One approach is to ask each guest to bring a dish.",
+          "ru": "Один из вариантов — попросить каждого гостя принести блюдо."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.another-option-would-be",
+      "kind": "pattern",
+      "form": "Another option would be …",
+      "variants": ["Another option is …", "Another option would be to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Another = one more, always with a singular noun and without an article: another option. After it, use a noun or to + verb.",
+        "ru": "Another — «ещё один»: только с единственным числом и без артикля: another option. Дальше — существительное или to + глагол."
+      },
+      "cues": [
+        {
+          "en": "You've offered to sort the list. Now give the interviewer a second possible solution: go through it once and remember the maximum.",
+          "ru": "Ты предложил отсортировать список. Теперь дай интервьюеру второе возможное решение: пройти по нему один раз, запоминая максимум.",
+          "answer": "Another option would be to go through the list once and remember the maximum."
+        },
+        {
+          "en": "You and a friend are choosing dinner. He doesn't want pizza. Give him one more choice: the Thai place around the corner.",
+          "ru": "Вы с другом выбираете, где поужинать. Пиццу он не хочет. Дай ему ещё один вариант: тайское кафе за углом.",
+          "answer": "Another option would be the Thai place around the corner."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We can fly on Friday night. ___ would be the early train on Saturday.",
+          "answer": "We can fly on Friday night. Another option would be the early train on Saturday.",
+          "ru": "Можно улететь в пятницу вечером. Ещё вариант — утренний поезд в субботу."
+        },
+        {
+          "text": "We could write our own parser. Another ___ to use a library.",
+          "answer": "We could write our own parser. Another option is to use a library.",
+          "ru": "Можно написать свой парсер. Другой вариант — взять библиотеку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer doesn't look happy with your first idea, a server request on every key press. Offer a second one that needs fewer requests.",
+          "ru": "Интервьюер не в восторге от твоей первой идеи — запроса на каждое нажатие клавиши. Предложи вторую, где запросов меньше.",
+          "model": "Another option would be to wait until the user stops typing for half a second and only then send a request."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Another options would be to call the client.",
+          "model": "Another option would be to call the client."
+        }
+      ],
+      "own": {
+        "en": "What are you going to do this weekend? Name your main plan and one more, in case it rains.",
+        "ru": "Что ты собираешься делать в выходные? Назови основной план и ещё один — на случай дождя."
+      },
+      "examples": [
+        {
+          "en": "Another option would be to meet online.",
+          "ru": "Ещё вариант — встретиться онлайн."
+        },
+        {
+          "en": "Another option is a smaller image with less detail.",
+          "ru": "Другой вариант — картинка поменьше и с меньшей детализацией."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.what-im-wondering-is",
+      "kind": "pattern",
+      "form": "What I'm wondering is …",
+      "variants": ["What I was wondering is …", "I'm wondering if …", "I'm wondering how …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Shows a question you have in your head. After it, use if or a question word and normal word order: What I'm wondering is how it works.",
+        "ru": "Озвучивает вопрос, который крутится в голове. Дальше if или вопросительное слово и прямой порядок слов: What I'm wondering is how it works."
+      },
+      "cues": [
+        {
+          "en": "You're solving a task at an interview. One question bothers you: can the numbers be negative? Share this doubt as part of your thinking.",
+          "ru": "Ты решаешь задачу на собеседовании. Тебя беспокоит один вопрос: бывают ли числа отрицательными? Поделись этим сомнением по ходу рассуждений.",
+          "answer": "What I'm wondering is if the numbers can be negative. That changes the solution."
+        },
+        {
+          "en": "Your friends plan a surprise party at your place. The idea is great, but one question bothers you: how will you hide thirty people?",
+          "ru": "Друзья планируют вечеринку-сюрприз у тебя дома. Идея отличная, но тебя мучает один вопрос: как спрятать тридцать человек?",
+          "answer": "I love it. What I'm wondering is how we'll hide thirty people in my kitchen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The plan looks good. What I'm ___ is who will pay for all this.",
+          "answer": "The plan looks good. What I'm wondering is who will pay for all this.",
+          "ru": "План хороший. Мне вот что интересно: кто за всё это заплатит?"
+        },
+        {
+          "text": "___ is why it only crashes on Mondays. Is there a weekly job?",
+          "answer": "What I'm wondering is why it only crashes on Mondays. Is there a weekly job?",
+          "ru": "Мне вот что непонятно: почему оно падает только по понедельникам? Есть какая-то еженедельная задача?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate shows a design where all the data is loaded at launch. You're not against it, but you have a doubt about users with slow internet. Say it softly.",
+          "ru": "Коллега показывает решение, где все данные грузятся при запуске. Ты не против, но сомневаешься насчёт пользователей с медленным интернетом. Скажи мягко.",
+          "model": "It looks clean. What I'm wondering is how long the first launch will take on a slow connection."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What question about your work, your city or the future has been in your head lately?",
+        "ru": "Какой вопрос о работе, городе или будущем в последнее время крутится у тебя в голове?"
+      },
+      "examples": [
+        {
+          "en": "What I'm wondering is if we need this screen at all.",
+          "ru": "Я вот думаю: нужен ли нам вообще этот экран?"
+        },
+        {
+          "en": "What I'm wondering is where all my socks go.",
+          "ru": "Мне вот что интересно: куда деваются все мои носки?"
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.let-me-double-check-that",
+      "kind": "formula",
+      "form": "Let me double-check that",
+      "variants": ["let me double-check", "double-check that", "double-check"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Double-check = check one more time to be sure. No preposition: double-check the address.",
+        "ru": "Double-check — перепроверить, чтобы быть уверенным. Без предлога: double-check the address."
+      },
+      "cues": [
+        {
+          "en": "You've finished your code at an interview, but you're not sure about the last line. Tell the interviewer you'll look at it one more time.",
+          "ru": "Ты дописал код на собеседовании, но не уверен в последней строке. Скажи интервьюеру, что посмотришь на неё ещё раз.",
+          "answer": "I think it's right, but let me double-check that last line."
+        },
+        {
+          "en": "Your wife asks if the train really leaves at 6:40. You think so, but you'd better look at the tickets one more time.",
+          "ru": "Жена спрашивает, точно ли поезд в 6:40. Ты думаешь, что да, но лучше ещё раз посмотреть в билеты.",
+          "answer": "I think so. Let me double-check that."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Are we meeting on the 5th or the 6th? ___. I have the email here.",
+          "answer": "Are we meeting on the 5th or the 6th? Let me double-check that. I have the email here.",
+          "ru": "Мы встречаемся пятого или шестого? Сейчас перепроверю. Письмо у меня здесь."
+        },
+        {
+          "text": "I locked the door, but let me ___ before we drive away.",
+          "answer": "I locked the door, but let me double-check before we drive away.",
+          "ru": "Дверь я закрыл, но давай перепроверю, пока мы не уехали."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “Does your function work with an empty list?” You believe it does, but you want to go over the code again first.",
+          "ru": "Интервьюер спрашивает: «Ваша функция работает с пустым списком?» Ты думаешь, что да, но сначала хочешь ещё раз пройтись по коду.",
+          "model": "I believe so, but let me double-check that. The loop doesn't start, and we return zero. Yes, it works."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you always look at twice before a trip, a release or an important call?",
+        "ru": "Что ты всегда проверяешь дважды перед поездкой, релизом или важным звонком?"
+      },
+      "examples": [
+        {
+          "en": "Let me double-check that with the client.",
+          "ru": "Я уточню это у клиента ещё раз."
+        },
+        {
+          "en": "Double-check the address before you order the taxi.",
+          "ru": "Перепроверь адрес, прежде чем заказывать такси."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.that-wont-work-because",
+      "kind": "pattern",
+      "form": "Wait, that won't work because …",
+      "variants": ["that won't work because …", "this won't work because …", "it won't work because …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Noticing your own mistake out loud is a plus at an interview. Don't apologize: just say why and move on to the next idea.",
+        "ru": "Заметить вслух свою ошибку — плюс на собеседовании. Не извиняйся: просто назови причину и переходи к следующей идее."
+      },
+      "cues": [
+        {
+          "en": "In the middle of your solution, you notice a problem: your idea needs a sorted list, and this one isn't sorted. Stop yourself.",
+          "ru": "Посреди решения ты замечаешь проблему: твоей идее нужен отсортированный список, а этот не отсортирован. Останови себя.",
+          "answer": "Wait, that won't work because the list isn't sorted."
+        },
+        {
+          "en": "You suggest picking up the cake on Sunday morning. Then you remember that the bakery is closed on Sundays. Correct yourself.",
+          "ru": "Ты предлагаешь забрать торт в воскресенье утром. Потом вспоминаешь, что по воскресеньям пекарня закрыта. Поправь себя.",
+          "answer": "Wait, that won't work because the bakery is closed on Sundays."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's keep it in a variable. ___ the app can be closed at any moment.",
+          "answer": "Let's keep it in a variable. Wait, that won't work because the app can be closed at any moment.",
+          "ru": "Давайте хранить это в переменной. Стоп, не выйдет: приложение могут закрыть в любой момент."
+        },
+        {
+          "text": "We could take the bikes. Wait, that ___ because Leo has a broken arm.",
+          "answer": "We could take the bikes. Wait, that won't work because Leo has a broken arm.",
+          "ru": "Можно взять велосипеды. Стоп, не получится: у Лео сломана рука."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've told the interviewer that you'll compare users by name. Suddenly you realize that two people can have the same name. React and fix the idea.",
+          "ru": "Ты сказал интервьюеру, что будешь сравнивать пользователей по имени. И вдруг понимаешь, что у двух людей имя может совпасть. Отреагируй и исправь идею.",
+          "model": "Wait, that won't work because two users can have the same name. Let me use their IDs."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a plan that looked great until you noticed a problem. What was wrong with it?",
+        "ru": "Вспомни план, который казался отличным, пока ты не заметил проблему. Что с ним было не так?"
+      },
+      "examples": [
+        {
+          "en": "Wait, that won't work because we don't have the user's email yet.",
+          "ru": "Стоп, не выйдет: у нас ещё нет почты пользователя."
+        },
+        {
+          "en": "Meet at noon? Wait, that won't work because I have a dentist appointment.",
+          "ru": "Встретимся в полдень? Ой, не получится: у меня стоматолог."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.let-me-try-a-different-approach",
+      "kind": "formula",
+      "form": "Let me try a different approach",
+      "variants": [
+        "Let's try a different approach",
+        "try a different approach",
+        "tried a different approach",
+        "try another approach"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You've spent ten minutes on one idea at an interview, and it's leading nowhere. Tell the interviewer that you'll drop it and start another way.",
+          "ru": "Ты потратил на собеседовании десять минут на одну идею, и она никуда не ведёт. Скажи интервьюеру, что бросишь её и зайдёшь с другой стороны.",
+          "answer": "This is getting too complicated. Let me try a different approach."
+        },
+        {
+          "en": "You're teaching your daughter fractions with formulas, and she's lost. Say that you'll explain it another way: with a pizza.",
+          "ru": "Ты объясняешь дочке дроби по формулам, и она запуталась. Скажи, что объяснишь по-другому — на пицце.",
+          "answer": "Okay, let me try a different approach. Imagine a pizza."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Pushing the door doesn't help. ___: maybe it opens the other way.",
+          "answer": "Pushing the door doesn't help. Let me try a different approach: maybe it opens the other way.",
+          "ru": "Толкать дверь бесполезно. Попробую иначе: может, она открывается в другую сторону."
+        },
+        {
+          "text": "Strict diets never worked for me, so this year I tried a different ___: more walking and less sugar.",
+          "answer": "Strict diets never worked for me, so this year I tried a different approach: more walking and less sugar.",
+          "ru": "Строгие диеты мне никогда не помогали, так что в этом году я пошёл другим путём: больше ходьбы и меньше сахара."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've been looking for a bug in the UI for an hour and found nothing. A colleague is watching your screen. Tell her what you'll do now.",
+          "ru": "Ты час ищешь баг в интерфейсе и ничего не нашёл. Коллега смотрит на твой экран. Скажи ей, что будешь делать теперь.",
+          "model": "The UI looks fine. Let me try a different approach and check what the server really sends us."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember when your usual way of doing something didn't work. What did you do in a new way?",
+        "ru": "Вспомни, когда привычный способ не сработал. Что ты сделал по-новому?"
+      },
+      "examples": [
+        {
+          "en": "Nobody reads long emails, so let's try a different approach.",
+          "ru": "Длинные письма никто не читает, так что попробуем по-другому."
+        },
+        {
+          "en": "Recursion is too slow here. Let me try a different approach.",
+          "ru": "Рекурсия здесь слишком медленная. Попробую другой подход."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.im-trying-to-remember",
+      "kind": "pattern",
+      "form": "I'm trying to remember …",
+      "variants": ["trying to remember …", "I was trying to remember …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Fills a pause while you search your memory. After it: a noun, or a question word with normal word order: I'm trying to remember what it's called.",
+        "ru": "Заполняет паузу, пока ищешь в памяти. Дальше — существительное или вопросительное слово с прямым порядком слов: I'm trying to remember what it's called."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks which function you used for that. The name is somewhere in your head, but it's not coming. Explain your pause.",
+          "ru": "Интервьюер спрашивает, какой функцией ты это сделал. Название вертится в голове, но никак не вспоминается. Объясни паузу.",
+          "answer": "I'm trying to remember what it's called. It groups a list by a key."
+        },
+        {
+          "en": "At a party, you see a woman you know from somewhere. Your friend asks why you're staring at her.",
+          "ru": "На вечеринке ты видишь женщину, которую откуда-то знаешь. Друг спрашивает, почему ты на неё так смотришь.",
+          "answer": "I'm trying to remember where I know her from."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Give me a second, I'm ___ the name of that restaurant. It starts with a B.",
+          "answer": "Give me a second, I'm trying to remember the name of that restaurant. It starts with a B.",
+          "ru": "Секунду, пытаюсь вспомнить название того ресторана. Оно на букву B."
+        },
+        {
+          "text": "I'm trying to ___ if I turned off the iron.",
+          "answer": "I'm trying to remember if I turned off the iron.",
+          "ru": "Пытаюсь вспомнить, выключил ли я утюг."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “When did you last disagree with a manager?” You need a few seconds to find a good story. Say what's going on in your head.",
+          "ru": "На собеседовании: «Когда вы в последний раз не соглашались с руководителем?» Нужно несколько секунд, чтобы найти хорошую историю. Скажи, что происходит у тебя в голове.",
+          "model": "Good question. I'm trying to remember a recent case. Yes, there was one last spring, about a release date."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the word order.",
+            "ru": "Исправь порядок слов."
+          },
+          "source": "I'm trying to remember what is his name.",
+          "model": "I'm trying to remember what his name is."
+        }
+      ],
+      "own": {
+        "en": "Think of a movie or a song whose name you've forgotten. Describe it so that others can help you.",
+        "ru": "Вспомни фильм или песню, название которых ты забыл. Опиши так, чтобы тебе могли помочь."
+      },
+      "examples": [
+        {
+          "en": "I'm trying to remember which version fixed this bug.",
+          "ru": "Пытаюсь вспомнить, в какой версии исправили этот баг."
+        },
+        {
+          "en": "I'm trying to remember the last time I had a real vacation.",
+          "ru": "Пытаюсь вспомнить, когда у меня в последний раз был нормальный отпуск."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.now-i-need-to",
+      "kind": "pattern",
+      "form": "Now I need to …",
+      "variants": ["Now we need to …", "Now I just need to …", "Next, I need to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Announce each step before you do it, so the listener can follow. After need, use to + verb: I need to check, not “I need check”.",
+        "ru": "Объявляй каждый шаг, прежде чем его сделать, — так слушателю легче следить. После need — to + глагол: I need to check, а не «I need check»."
+      },
+      "cues": [
+        {
+          "en": "You're coding at an interview. The list is sorted. Announce your next step: remove the duplicates.",
+          "ru": "Ты пишешь код на собеседовании. Список отсортирован. Объяви следующий шаг: убрать дубликаты.",
+          "answer": "Okay, the list is sorted. Now I need to remove the duplicates."
+        },
+        {
+          "en": "You're cooking and explaining the recipe to a friend. The onions are ready. Announce the next step: add the tomatoes.",
+          "ru": "Ты готовишь и объясняешь другу рецепт. Лук готов. Объяви следующий шаг: добавить помидоры.",
+          "answer": "The onions are ready. Now I need to add the tomatoes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The app gets the photo. ___ make it smaller before I send it.",
+          "answer": "The app gets the photo. Now I need to make it smaller before I send it.",
+          "ru": "Приложение получает фото. Теперь нужно его уменьшить, прежде чем отправлять."
+        },
+        {
+          "text": "I've packed everything. Now I just ___ call a taxi.",
+          "answer": "I've packed everything. Now I just need to call a taxi.",
+          "ru": "Я всё собрал. Осталось только вызвать такси."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're sharing your screen at an interview and typing in silence. The interviewer says: “Tell me what you're doing.” Describe what's done and the next step.",
+          "ru": "На собеседовании ты делишься экраном и молча печатаешь. Интервьюер говорит: «Расскажите, что вы делаете». Опиши, что готово и что дальше.",
+          "model": "Sure. This function reads the file line by line. Now I need to count how many times each word appears."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you already done today, and what's the next step? Say it as if you were showing your screen to someone.",
+        "ru": "Что ты сегодня уже сделал и какой следующий шаг? Скажи так, будто показываешь кому-то свой экран."
+      },
+      "examples": [
+        {
+          "en": "I have the user's ID. Now I need to load the profile.",
+          "ru": "ID пользователя есть. Теперь нужно загрузить профиль."
+        },
+        {
+          "en": "I've found the hotel. Now I need to convince my husband.",
+          "ru": "Отель я нашла. Теперь надо уговорить мужа."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.at-this-point-i-would",
+      "kind": "pattern",
+      "form": "At this point, I would …",
+      "variants": ["At this point, I'd …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "At this point = at this stage of the process, now. Don't mix it up with at that point = at that moment in the past.",
+        "ru": "At this point — на этом этапе, сейчас. Не путай с at that point — в тот момент в прошлом."
+      },
+      "cues": [
+        {
+          "en": "You've written working code at an interview, and there are ten minutes left. In real life, tests would be your next step at this stage. Say so.",
+          "ru": "На собеседовании ты написал рабочий код, осталось десять минут. В реальной жизни на этом этапе ты бы взялся за тесты. Скажи это.",
+          "answer": "It works. At this point, I would write a few tests."
+        },
+        {
+          "en": "A friend has tried three times to repair his old washing machine. It's broken again. In his place, you would now just buy a new one.",
+          "ru": "Друг трижды пытался починить старую стиральную машину. Она снова сломалась. На его месте ты бы теперь просто купил новую.",
+          "answer": "At this point, I would just buy a new one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We've checked the code and the logs and found nothing. At ___, I would ask the backend team.",
+          "answer": "We've checked the code and the logs and found nothing. At this point, I would ask the backend team.",
+          "ru": "Мы проверили код и логи и ничего не нашли. На этом этапе я бы спросил бэкенд-команду."
+        },
+        {
+          "text": "She hasn't answered for two weeks. ___, I would stop writing to her.",
+          "answer": "She hasn't answered for two weeks. At this point, I would stop writing to her.",
+          "ru": "Она не отвечает уже две недели. На этом этапе я бы перестал ей писать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a system design interview, you've described the main parts of the app. Tell the interviewer what you'd normally do next in a real project.",
+          "ru": "На собеседовании по системному дизайну ты описал основные части приложения. Скажи интервьюеру, что бы ты делал дальше в реальном проекте.",
+          "model": "At this point, I would show the plan to the backend team, because we have to agree on the API first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you've been trying to finish for a long time. What would be the smartest move now?",
+        "ru": "Вспомни дело, которое давно пытаешься закончить. Что сейчас было бы самым разумным?"
+      },
+      "examples": [
+        {
+          "en": "At this point, I'd ask for a second opinion.",
+          "ru": "На этом этапе я бы спросил мнение ещё одного человека."
+        },
+        {
+          "en": "At this point, I would commit the changes and take a break.",
+          "ru": "Сейчас я бы закоммитил изменения и сделал перерыв."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.the-edge-case-here-is",
+      "kind": "pattern",
+      "form": "The edge case here is …",
+      "variants": ["One edge case here is …", "One edge case is …", "The edge cases here are …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "An edge case is a rare or extreme situation: an empty list, a zero, a very long name. Name them yourself before the interviewer asks.",
+        "ru": "Edge case — редкая или крайняя ситуация: пустой список, ноль, очень длинное имя. Называй их сам, не дожидаясь вопроса интервьюера."
+      },
+      "cues": [
+        {
+          "en": "Your function divides the total by the number of users. Point out the one unusual situation: there may be no users at all.",
+          "ru": "Твоя функция делит сумму на число пользователей. Укажи на одну необычную ситуацию: пользователей может не быть совсем.",
+          "answer": "The edge case here is zero users. We can't divide by zero."
+        },
+        {
+          "en": "A teammate has built a birthday reminder. Point out a rare but real situation: people born on February 29.",
+          "ru": "Коллега сделал напоминание о днях рождения. Укажи на редкую, но реальную ситуацию: люди, которые родились 29 февраля.",
+          "answer": "One edge case here is people born on February 29."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It works for normal names. The ___ is a name with only one letter.",
+          "answer": "It works for normal names. The edge case here is a name with only one letter.",
+          "ru": "Для обычных имён работает. Крайний случай здесь — имя из одной буквы."
+        },
+        {
+          "text": "We give kids a free ticket until they're six. The edge ___ a kid who turns six during the trip.",
+          "answer": "We give kids a free ticket until they're six. The edge case here is a kid who turns six during the trip.",
+          "ru": "До шести лет у нас детский билет бесплатный. Пограничный случай — ребёнок, которому шесть исполняется в поездке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've written a function that finds the longest word in a text. The interviewer asks: “When could it go wrong?” Name an unusual input and your solution.",
+          "ru": "Ты написал функцию, которая ищет самое длинное слово в тексте. Интервьюер спрашивает: «Когда она может дать сбой?» Назови необычный ввод и решение.",
+          "model": "The edge case here is an empty text. In that case, I'd return null and let the caller decide."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Take a simple rule from your life or work. In which rare situation doesn't it work?",
+        "ru": "Возьми простое правило из своей жизни или работы. В какой редкой ситуации оно не действует?"
+      },
+      "examples": [
+        {
+          "en": "The edge case here is two orders at the same second.",
+          "ru": "Крайний случай здесь — два заказа в одну секунду."
+        },
+        {
+          "en": "One edge case is a user with no profile photo.",
+          "ru": "Один из крайних случаев — пользователь без фото в профиле."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.am-i-on-the-right-track",
+      "kind": "formula",
+      "form": "Am I on the right track?",
+      "variants": ["on the right track"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Ask it when you've done part of the work and want to know if the direction is right. The answer can be: You're on the right track.",
+        "ru": "Спроси так, когда часть пути пройдена и хочется понять, верное ли направление. В ответ можно услышать: You're on the right track."
+      },
+      "cues": [
+        {
+          "en": "You've explained half of your solution, and the interviewer says nothing. Ask if your thoughts are going in a good direction.",
+          "ru": "Ты объяснил половину решения, а интервьюер молчит. Спроси, в верном ли направлении идут твои мысли.",
+          "answer": "So I'd use a map here. Am I on the right track?"
+        },
+        {
+          "en": "You're guessing your sister's surprise. You've said “It's an animal”, and she smiled. Ask if you're getting close.",
+          "ru": "Ты угадываешь, какой сюрприз приготовила сестра. Ты сказал: «Это животное», и она улыбнулась. Спроси, близок ли ты к ответу.",
+          "answer": "It's small, and it barks. Am I on the right track?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've started on the report. Could you look at the first page and tell me if I'm ___?",
+          "answer": "I've started on the report. Could you look at the first page and tell me if I'm on the right track?",
+          "ru": "Я начал отчёт. Можешь взглянуть на первую страницу и сказать, туда ли я двигаюсь?"
+        },
+        {
+          "text": "You haven't solved it yet, but you're on the right ___. Keep going!",
+          "answer": "You haven't solved it yet, but you're on the right track. Keep going!",
+          "ru": "Ты ещё не решил, но идёшь в верном направлении. Продолжай!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's your first week on a project, and you're halfway through your first task. Ask your mentor to check your direction before you do the rest.",
+          "ru": "Первая неделя на проекте, первая задача сделана наполовину. Попроси наставника проверить направление, прежде чем доделывать остальное.",
+          "model": "I've done the first screen. Could you take a quick look? I want to know if I'm on the right track."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a goal you're working on now. Do you feel that you're moving in a good direction? Why?",
+        "ru": "Вспомни цель, над которой сейчас работаешь. Чувствуешь, что движешься в верном направлении? Почему?"
+      },
+      "examples": [
+        {
+          "en": "Her questions told me I was on the right track.",
+          "ru": "По её вопросам я понял, что двигаюсь в верном направлении."
+        },
+        {
+          "en": "Am I on the right track, or should I start over?",
+          "ru": "Я на верном пути или лучше начать заново?"
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.could-you-give-me-a-hint",
+      "kind": "formula",
+      "form": "Could you give me a hint?",
+      "variants": ["Can you give me a hint?", "give me a hint", "give me a small hint"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "It's fine to ask for a hint at an interview, but first say what you've tried. Hint = a small tip, not the full answer.",
+        "ru": "На собеседовании можно попросить подсказку, но сначала скажи, что уже пробовал. Hint — намёк, а не готовый ответ."
+      },
+      "cues": [
+        {
+          "en": "You're stuck on a coding task. You don't want the whole answer from the interviewer, just a small push in the right direction.",
+          "ru": "Ты застрял на задаче. От интервьюера тебе нужен не весь ответ, а только небольшой толчок в нужную сторону.",
+          "answer": "I've tried sorting, but it's too slow. Could you give me a hint?"
+        },
+        {
+          "en": "Your son asks you to guess what he drew. You see only a green circle. You have no idea, so ask him to help you a little.",
+          "ru": "Сын просит угадать, что он нарисовал. Ты видишь только зелёный круг. Идей нет, так что попроси его немного помочь.",
+          "answer": "Hmm, it's green and round. Can you give me a hint?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I know there's a faster way, but I can't see it. Could you ___?",
+          "answer": "I know there's a faster way, but I can't see it. Could you give me a hint?",
+          "ru": "Я знаю, что есть способ быстрее, но не вижу его. Можете дать подсказку?"
+        },
+        {
+          "text": "Don't tell me the answer to the riddle! Just give me a ___.",
+          "answer": "Don't tell me the answer to the riddle! Just give me a hint.",
+          "ru": "Не говори мне ответ на загадку! Только намекни."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, your solution works but uses too much memory. You've thought about it for five minutes with no result. Say it and ask for a small push.",
+          "ru": "На собеседовании твоё решение работает, но ест слишком много памяти. Ты думал пять минут, и всё без толку. Скажи об этом и попроси направить.",
+          "model": "I see that I keep the whole file in memory, but I don't see how to avoid it. Could you give me a hint?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you find it easy to ask for help when you're stuck? How would you do it in English?",
+        "ru": "Тебе легко просить о помощи, когда ты застрял? Как бы ты сделал это по-английски?"
+      },
+      "examples": [
+        {
+          "en": "Could you give me a hint about the gift? Is it big?",
+          "ru": "Намекнёшь, что за подарок? Он большой?"
+        },
+        {
+          "en": "If I don't guess in a minute, give me a hint.",
+          "ru": "Если за минуту не угадаю, дай подсказку."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.let-me-walk-through-an-example",
+      "kind": "formula",
+      "form": "Let me walk through an example",
+      "variants": [
+        "walk through an example",
+        "walk through a small example",
+        "walk through a simple example"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Go step by step through one concrete case to check or explain your idea. Compare: walk you through = explain step by step to you.",
+        "ru": "Пройти по шагам один конкретный случай, чтобы проверить или объяснить идею. Сравни: walk you through — провести по шагам собеседника."
+      },
+      "cues": [
+        {
+          "en": "Your code checks if a word reads the same backward. Show the interviewer that it works: take the word “level” and go step by step.",
+          "ru": "Твой код проверяет, читается ли слово одинаково с конца. Покажи интервьюеру, что он работает: возьми слово «level» и пройди по шагам.",
+          "answer": "Let me walk through an example. Take the word “level”: the first and the last letters match, so we go on."
+        },
+        {
+          "en": "Your mother doesn't get how the new tax works. Offer to take one real salary and calculate it step by step.",
+          "ru": "Мама не понимает, как считается новый налог. Предложи взять одну реальную зарплату и посчитать по шагам.",
+          "answer": "Let me walk through an example: say, you earn a thousand dollars a month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The rules sound complicated, so let me ___: you have three cards, and I have two.",
+          "answer": "The rules sound complicated, so let me walk through an example: you have three cards, and I have two.",
+          "ru": "Правила звучат сложно, так что давай на примере: у тебя три карты, а у меня две."
+        },
+        {
+          "text": "I'm not sure my loop is right. Let me walk through a small ___ with three numbers.",
+          "answer": "I'm not sure my loop is right. Let me walk through a small example with three numbers.",
+          "ru": "Не уверен, что цикл правильный. Пройдусь по маленькому примеру с тремя числами."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer says: “I'm not sure this works when a number appears twice.” Offer to check it step by step on a short list.",
+          "ru": "Интервьюер говорит: «Не уверен, что это работает, если число повторяется». Предложи проверить по шагам на коротком списке.",
+          "model": "Good question. Let me walk through an example with two fives. The first five goes into the map, and the second one finds it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Explain a rule from a game or from your work step by step, with real numbers or names.",
+        "ru": "Объясни по шагам правило из игры или из своей работы — с настоящими числами или именами."
+      },
+      "examples": [
+        {
+          "en": "Before I write the code, let me walk through an example on paper.",
+          "ru": "Прежде чем писать код, разберу пример на бумаге."
+        },
+        {
+          "en": "Let's walk through an example together, and it'll be clear.",
+          "ru": "Давай вместе разберём пример, и всё станет понятно."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.if-i-had-more-time-id",
+      "kind": "pattern",
+      "form": "If I had more time, I'd …",
+      "variants": ["If I had more time, I would …", "If I'd had more time, I would have …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "About now: if I had, I'd + verb. No would after if. About a finished task: If I'd had more time, I would have added tests.",
+        "ru": "О настоящем: if I had, I'd + глагол. После if не ставь would. О законченном деле: If I'd had more time, I would have added tests."
+      },
+      "cues": [
+        {
+          "en": "The interview is almost over, and your code works. Say what you'd improve, but the clock doesn't let you: the error messages.",
+          "ru": "Собеседование почти закончилось, код работает. Скажи, что бы ты улучшил, но часы не позволяют: сообщения об ошибках.",
+          "answer": "If I had more time, I'd improve the error messages."
+        },
+        {
+          "en": "A friend asks why you don't play the guitar anymore. Work and kids take the whole day. Say that you'd love to play every evening.",
+          "ru": "Друг спрашивает, почему ты больше не играешь на гитаре. Работа и дети занимают весь день. Скажи, что с удовольствием играл бы каждый вечер.",
+          "answer": "If I had more time, I'd play every evening."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I'd learn to cook properly. For now, it's pasta again.",
+          "answer": "If I had more time, I'd learn to cook properly. For now, it's pasta again.",
+          "ru": "Будь у меня больше времени, я бы научился нормально готовить. А пока — опять макароны."
+        },
+        {
+          "text": "This is a quick demo. If I ___ time, I'd add an offline mode and nicer animations.",
+          "answer": "This is a quick demo. If I had more time, I'd add an offline mode and nicer animations.",
+          "ru": "Это быстрая демка. Было бы больше времени — добавил бы офлайн-режим и анимации покрасивее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're presenting your take-home task: a small weather app you made in one evening. The interviewer asks: “What's missing here?”",
+          "ru": "Ты показываешь тестовое задание: маленькое приложение погоды, сделанное за вечер. Интервьюер спрашивает: «Чего здесь не хватает?»",
+          "model": "Tests, first of all. If I had more time, I'd cover the ViewModel with tests and save the last forecast on the phone."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "If I would have more time, I would read more.",
+          "model": "If I had more time, I would read more."
+        }
+      ],
+      "own": {
+        "en": "What would you start doing with two free hours every day?",
+        "ru": "Чем бы ты занялся, будь у тебя каждый день два свободных часа?"
+      },
+      "examples": [
+        {
+          "en": "If I had more time, I'd compare three or four libraries.",
+          "ru": "Будь у меня больше времени, я бы сравнил три-четыре библиотеки."
+        },
+        {
+          "en": "If I had more time, I'd visit my parents every week.",
+          "ru": "Будь у меня больше времени, я бы ездил к родителям каждую неделю."
+        }
+      ]
+    },
+    {
+      "id": "thinking-out-loud.id-need-to-look-that-up",
+      "kind": "formula",
+      "form": "I'd need to look that up",
+      "variants": [
+        "I need to look that up",
+        "I'd have to look that up",
+        "I'd need to look it up",
+        "need to look … up"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "An honest answer when you don't remember a detail. Better than guessing. That or it goes inside: look that up, look it up.",
+        "ru": "Честный ответ, когда не помнишь деталь: лучше, чем гадать. That и it — внутри: look that up, look it up."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks for the exact name of a rare parameter. You don't remember it, and in real life you'd just check the docs. Be honest.",
+          "ru": "Интервьюер спрашивает точное название редкого параметра. Ты его не помнишь и в жизни просто заглянул бы в документацию. Скажи честно.",
+          "answer": "I don't remember the exact name. I'd need to look that up."
+        },
+        {
+          "en": "A friend asks what year your city was founded. You don't know, but it's easy to find online.",
+          "ru": "Друг спрашивает, в каком году основали твой город. Ты не знаешь, но это легко найти в интернете.",
+          "answer": "No idea, sorry. I'd have to look that up."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "How many calories are in an avocado? I'd ___. Give me my phone.",
+          "answer": "How many calories are in an avocado? I'd need to look that up. Give me my phone.",
+          "ru": "Сколько калорий в авокадо? Надо посмотреть. Дай мне телефон."
+        },
+        {
+          "text": "I know the idea of this algorithm, but for the details, I'd need to look it ___.",
+          "answer": "I know the idea of this algorithm, but for the details, I'd need to look it up.",
+          "ru": "Идею этого алгоритма я знаю, но детали мне пришлось бы посмотреть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What are the exact limits for background work in the latest Android version?” You know the general idea, but not the numbers.",
+          "ru": "На собеседовании: «Какие точные ограничения на фоновую работу в последней версии Android?» Общую идею ты знаешь, а цифры — нет.",
+          "model": "I know that the system limits it to save power, but I'd need to look that up to give you exact numbers."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you check online again and again because you can never remember it?",
+        "ru": "Что ты снова и снова ищешь в интернете, потому что никак не можешь запомнить?"
+      },
+      "examples": [
+        {
+          "en": "Is it legal to park here? I'd need to look that up.",
+          "ru": "Здесь можно парковаться? Надо бы посмотреть."
+        },
+        {
+          "en": "I'd need to look that up, but I think the default is ten seconds.",
+          "ru": "Надо проверить, но, кажется, по умолчанию десять секунд."
+        }
+      ]
+    }
+  ]
+}

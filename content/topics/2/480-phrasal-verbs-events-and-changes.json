@@ -1,0 +1,863 @@
+{
+  "id": "phrasal-verbs-events-and-changes",
+  "stage": 2,
+  "order": 480,
+  "title": {
+    "en": "Phrasal verbs for events and changes",
+    "ru": "Фразовые глаголы: события и перемены"
+  },
+  "benefit": {
+    "en": "Talk about news, releases, careers and surprises: what came out, how it played out, where you started out and why you moved on.",
+    "ru": "Говорить о новостях, релизах, карьере и неожиданностях: что вышло, чем обернулось, с чего ты начинал и почему пошёл дальше."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-events-and-changes.go-on",
+      "kind": "phrasal",
+      "form": "go on",
+      "variants": ["went on", "going on", "goes on", "gone on"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Go on = continue: The party went on until four. To a person who stopped talking: Go on, I'm listening. With a verb, use -ing: She went on talking. In the -ing form it also means “happen”: What's going on?",
+        "ru": "Go on — продолжаться, продолжать: The party went on until four. Собеседнику: Go on, I'm listening — «Продолжай». С глаголом — -ing: She went on talking. В форме going on — ещё «происходить»: What's going on?"
+      },
+      "cues": [
+        {
+          "en": "A friend stopped in the middle of a funny story because the waiter came. Now the waiter is gone, and you want to hear the rest.",
+          "ru": "Подруга прервала смешную историю на середине, потому что подошёл официант. Он ушёл, и ты хочешь услышать, что было дальше.",
+          "answer": "Go on, I'm listening! What did he say?"
+        },
+        {
+          "en": "Stand-up usually takes ten minutes, but today it took a whole hour. Complain to a coworker.",
+          "ru": "Стендап обычно занимает десять минут, но сегодня растянулся на целый час. Пожалуйся коллеге.",
+          "answer": "Today's stand-up went on for an hour! I almost fell asleep."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, I interrupted you. Please ___.",
+          "answer": "Sorry, I interrupted you. Please go on.",
+          "ru": "Извини, я тебя перебил. Продолжай, пожалуйста."
+        },
+        {
+          "text": "The noise upstairs went ___ until four in the morning.",
+          "answer": "The noise upstairs went on until four in the morning.",
+          "ru": "Шум наверху продолжался до четырёх утра."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you've given a short description of your project. You don't know if they want more details. Ask.",
+          "ru": "На собеседовании ты коротко описал свой проект. Ты не знаешь, нужны ли им подробности. Спроси.",
+          "model": "That's the short version. Should I go on, or do you have any questions so far?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a meeting, a class or a movie that was much too long.",
+        "ru": "Расскажи о встрече, занятии или фильме, которые тянулись слишком долго."
+      },
+      "examples": [
+        {
+          "en": "Something strange is going on with the server.",
+          "ru": "С сервером происходит что-то странное."
+        },
+        {
+          "en": "He went on working as if nothing had happened.",
+          "ru": "Он продолжал работать, как будто ничего не случилось."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.come-out",
+      "kind": "phrasal",
+      "form": "come out",
+      "variants": ["came out", "coming out", "comes out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Come out = become available, about a movie, a book, a game or a version: It came out in May. Nobody “comes it out”: a company releases it. About the truth or a secret: become known.",
+        "ru": "Come out — выйти: о фильме, книге, игре, версии: It came out in May. Дополнения не бывает: компания releases, а продукт comes out. О правде или секрете — «выйти наружу»."
+      },
+      "cues": [
+        {
+          "en": "You love a TV show, and its new season will be available this Friday. Share the news with a friend.",
+          "ru": "Ты обожаешь один сериал, и в эту пятницу станет доступен новый сезон. Поделись новостью с другом.",
+          "answer": "The new season comes out on Friday! I can't wait."
+        },
+        {
+          "en": "A teammate asks why you're not using the new version of a library. There's only a beta now, and the stable one will be ready next month.",
+          "ru": "Коллега спрашивает, почему ты не берёшь новую версию библиотеки. Сейчас есть только бета, а стабильная будет в следующем месяце.",
+          "answer": "The stable version hasn't come out yet. It should be ready next month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When did this game ___? The graphics look really old.",
+          "answer": "When did this game come out? The graphics look really old.",
+          "ru": "Когда вышла эта игра? Графика выглядит очень старой."
+        },
+        {
+          "text": "Everyone believed him, but a year later the truth came ___.",
+          "answer": "Everyone believed him, but a year later the truth came out.",
+          "ru": "Все ему верили, но через год правда выплыла наружу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A user complains that your app crashes on the newest Android version. That version is only a week old, and you're already working on a fix. Answer.",
+          "ru": "Пользователь жалуется, что приложение падает на самой новой версии Android. Ей всего неделя, и вы уже делаете исправление. Ответь.",
+          "model": "Sorry about that. The new Android version came out just a week ago, and we're already working on a fix."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask about the date.",
+            "ru": "Спроси о дате."
+          },
+          "source": "The movie comes out in June.",
+          "model": "When does the movie come out?"
+        }
+      ],
+      "own": {
+        "en": "What movie, game or gadget are you waiting for? When will it be available?",
+        "ru": "Какого фильма, игры или гаджета ты ждёшь? Когда они появятся?"
+      },
+      "examples": [
+        {
+          "en": "Her first book came out in March.",
+          "ru": "Её первая книга вышла в марте."
+        },
+        {
+          "en": "This coffee stain won't come out.",
+          "ru": "Это пятно от кофе не отстирывается."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.go-off",
+      "kind": "phrasal",
+      "form": "go off",
+      "variants": ["went off", "going off", "goes off", "gone off"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Go off = start ringing or making noise: My alarm went off at six. Bombs and fireworks also go off = explode. Compare: the alarm goes off by itself, but a person or smoke sets it off.",
+        "ru": "Go off — зазвонить, сработать: My alarm went off at six. О бомбах и салюте — взорваться. Сравни: the alarm goes off — срабатывает сама, а человек или дым sets it off — включает её."
+      },
+      "cues": [
+        {
+          "en": "You're an hour late for work because your phone didn't wake you up. Explain to your manager.",
+          "ru": "Ты на час опоздал на работу, потому что телефон тебя не разбудил. Объясни менеджеру.",
+          "answer": "I'm so sorry I'm late. My alarm didn't go off."
+        },
+        {
+          "en": "At three in the morning, a car on your street suddenly started making a terrible noise. Tell a neighbor why you didn't sleep.",
+          "ru": "В три часа ночи машина на твоей улице вдруг начала страшно выть. Расскажи соседке, почему ты не спал.",
+          "answer": "Somebody's car alarm went off at three, and I couldn't fall back asleep."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My phone ___ in the middle of the interview. I was so embarrassed!",
+          "answer": "My phone went off in the middle of the interview. I was so embarrassed!",
+          "ru": "Посреди собеседования у меня зазвонил телефон. Мне было так неловко!"
+        },
+        {
+          "text": "The smoke detector goes ___ every time I make toast.",
+          "answer": "The smoke detector goes off every time I make toast.",
+          "ru": "Датчик дыма срабатывает каждый раз, когда я жарю тосты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're on call this week. At two a.m., the monitoring system woke you up: the server was down. By three it was working. Report at stand-up.",
+          "ru": "На этой неделе ты дежуришь. В два часа ночи тебя разбудила система мониторинга: сервер упал. К трём он снова работал. Расскажи на стендапе.",
+          "model": "An alert went off at two a.m. The server was down, but I had it running again by three."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What time do you wake up on workdays? How many alarms do you need?",
+        "ru": "Во сколько ты просыпаешься в рабочие дни? Сколько будильников тебе нужно?"
+      },
+      "examples": [
+        {
+          "en": "Fireworks were going off all night.",
+          "ru": "Всю ночь гремел салют."
+        },
+        {
+          "en": "I set three alarms, and none of them went off.",
+          "ru": "Я поставил три будильника, и ни один не сработал."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.break-out",
+      "kind": "phrasal",
+      "form": "break out",
+      "variants": ["broke out", "breaking out", "breaks out", "broken out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Break out = start suddenly, about bad things: a fire, a war, a fight, a disease. It has no object: A fire broke out. Break out of jail = escape. Break out in a sweat = suddenly start to sweat.",
+        "ru": "Break out — внезапно начаться, вспыхнуть: о пожаре, войне, драке, болезни. Без дополнения: A fire broke out. Break out of jail — сбежать из тюрьмы. Break out in a sweat — покрыться потом."
+      },
+      "cues": [
+        {
+          "en": "Last night there was a sudden fire in an empty building on your street. Nobody was hurt. Tell a colleague the news.",
+          "ru": "Вчера ночью в пустом здании на твоей улице внезапно начался пожар. Никто не пострадал. Расскажи коллеге новость.",
+          "answer": "A fire broke out in that empty building last night. Luckily, nobody was hurt."
+        },
+        {
+          "en": "You were at a hockey game. Two players pushed each other, and a second later both teams were fighting. Tell a friend.",
+          "ru": "Ты был на хоккее. Два игрока толкнули друг друга, и через секунду дрались уже обе команды. Расскажи другу.",
+          "answer": "A huge fight broke out in the second period. Both teams were in it!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My grandmother was six when the war ___.",
+          "answer": "My grandmother was six when the war broke out.",
+          "ru": "Моей бабушке было шесть, когда началась война."
+        },
+        {
+          "text": "Three men broke ___ of jail last night, and the police are looking for them.",
+          "answer": "Three men broke out of jail last night, and the police are looking for them.",
+          "ru": "Прошлой ночью трое сбежали из тюрьмы, их ищет полиция."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You missed your flight: big protests suddenly started downtown, and all the roads were closed. Explain it to your manager.",
+          "ru": "Ты опоздал на самолёт: в центре внезапно начались массовые протесты, и все дороги перекрыли. Объясни это менеджеру.",
+          "model": "I missed my flight. Protests broke out downtown, and all the roads were closed."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a sudden event from the news or a movie: a fire, a fight or a war. How did it begin?",
+        "ru": "Расскажи о внезапном событии из новостей или фильма: о пожаре, драке или войне. С чего всё началось?"
+      },
+      "examples": [
+        {
+          "en": "An argument broke out over the last parking spot.",
+          "ru": "Из-за последнего места на парковке вспыхнула ссора."
+        },
+        {
+          "en": "I break out in a cold sweat before every interview.",
+          "ru": "Перед каждым собеседованием меня бросает в холодный пот."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.play-out",
+      "kind": "phrasal",
+      "form": "play out",
+      "variants": ["played out", "playing out", "plays out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Play out = develop and end in some way, about a situation: Let's see how it plays out. The situation is the subject. Compare turn out: it's only about the result, and play out is about the whole process.",
+        "ru": "Play out — развиваться, складываться, о ситуации: Let's see how it plays out — «Посмотрим, как всё сложится». Turn out — только о результате, а play out — о том, как всё идёт от начала до конца."
+      },
+      "cues": [
+        {
+          "en": "The company is changing its plans, and nobody knows what will happen. A coworker is in a panic. Suggest waiting and watching.",
+          "ru": "Компания меняет планы, и никто не знает, что будет. Коллега паникует. Предложи подождать и посмотреть.",
+          "answer": "Let's not panic. Let's wait and see how it plays out."
+        },
+        {
+          "en": "Your product manager asks what may happen if the app stops being free. You see two different scenarios. Describe them.",
+          "ru": "Продакт-менеджер спрашивает, что может случиться, если приложение перестанет быть бесплатным. Ты видишь два сценария. Опиши их.",
+          "answer": "I see two ways this could play out: users pay, or they leave."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The election is close, and nobody knows how it'll ___.",
+          "answer": "The election is close, and nobody knows how it'll play out.",
+          "ru": "На выборах почти равные шансы, и никто не знает, чем всё обернётся."
+        },
+        {
+          "text": "In my head, that conversation played ___ very differently.",
+          "answer": "In my head, that conversation played out very differently.",
+          "ru": "У меня в голове этот разговор проходил совсем иначе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Would you change anything about that project?” It went well in the end, but you took a big risk without tests on real users.",
+          "ru": "На собеседовании: «Вы бы что-то изменили в том проекте?» Всё закончилось хорошо, но вы сильно рисковали без проверки на реальных пользователях.",
+          "model": "It played out well in the end, but it was risky. Next time I'd test it with a small group of users first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a change that is happening now in your life or in the world. What do you expect next?",
+        "ru": "Подумай о перемене, которая сейчас происходит в твоей жизни или в мире. Чего ты ждёшь дальше?"
+      },
+      "examples": [
+        {
+          "en": "The same story plays out every winter: it snows, and the trains stop.",
+          "ru": "Каждую зиму одно и то же: выпадает снег, и поезда встают."
+        },
+        {
+          "en": "You can't control everything. Just let it play out.",
+          "ru": "Всё контролировать нельзя. Пусть идёт как идёт."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.start-out",
+      "kind": "phrasal",
+      "form": "start out",
+      "variants": ["started out", "starting out", "starts out"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Start out = begin a career, a business or a life story; usually things are different now. Use as before a job: I started out as a tester. Use -ing for an action: I started out fixing small bugs.",
+        "ru": "Start out — начинать карьеру, дело, путь; обычно с тех пор многое изменилось. Перед профессией — as: I started out as a tester. С действием — -ing: I started out fixing small bugs."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “How did your career begin?” Your first job was in testing, and a year later you moved to Android development.",
+          "ru": "На собеседовании: «Как началась ваша карьера?» Сначала ты работал в тестировании, а через год перешёл в Android-разработку.",
+          "answer": "I started out as a tester, and a year later I moved to Android development."
+        },
+        {
+          "en": "You have a popular podcast now, but in the first months only your mom listened to it. Tell a friend about those days.",
+          "ru": "Сейчас у тебя популярный подкаст, но в первые месяцы его слушала только мама. Расскажи другу о том времени.",
+          "answer": "When I started out, my mom was my only listener."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The app ___ as a weekend project, and now it has a million users.",
+          "answer": "The app started out as a weekend project, and now it has a million users.",
+          "ru": "Приложение начиналось как проект выходного дня, а теперь у него миллион пользователей."
+        },
+        {
+          "text": "The day started ___ fine, but then my car broke down.",
+          "answer": "The day started out fine, but then my car broke down.",
+          "ru": "День начался нормально, но потом у меня сломалась машина."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior developer is afraid that she'll never know as much as you do. In your first year, you searched for everything online. Encourage her.",
+          "ru": "Начинающая разработчица боится, что никогда не будет знать столько же, сколько ты. Ты сам в первый год всё искал в интернете. Подбодри её.",
+          "model": "When I was starting out, I searched for everything online. Give yourself time. You're doing great."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask about the beginning of her career.",
+            "ru": "Спроси о начале её карьеры."
+          },
+          "source": "She started out as a designer.",
+          "model": "How did she start out?"
+        }
+      ],
+      "own": {
+        "en": "How did your career or your main hobby begin? What was different then?",
+        "ru": "Как начиналась твоя карьера или главное хобби? Что тогда было по-другому?"
+      },
+      "examples": [
+        {
+          "en": "We started out with two people and one laptop.",
+          "ru": "Мы начинали вдвоём с одним ноутбуком."
+        },
+        {
+          "en": "What advice would you give to someone who's just starting out?",
+          "ru": "Что бы ты посоветовал тому, кто только начинает?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.wind-up",
+      "kind": "phrasal",
+      "form": "wind up",
+      "variants": ["wound up", "winding up", "winds up"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Wind up = end up: finally be somewhere or do something you didn't plan. Use -ing or a place after it: wound up staying, wound up in Texas. Wind rhymes with find, and the past wound rhymes with sound.",
+        "ru": "Wind up — то же, что end up: в итоге оказаться где-то или сделать что-то не по плану. Дальше — -ing или место: wound up staying, wound up in Texas. Wind рифмуется с find, прошедшее wound — с sound."
+      },
+      "cues": [
+        {
+          "en": "You went to the mall for socks and came home with a guitar. Your wife is surprised. Explain how the trip ended.",
+          "ru": "Ты пошёл в торговый центр за носками, а домой вернулся с гитарой. Жена удивлена. Объясни, чем закончился поход.",
+          "answer": "I went for socks and wound up buying a guitar."
+        },
+        {
+          "en": "You missed the last train home, and there were no hotels. You spent the night at the station. Tell a friend how the evening ended.",
+          "ru": "Ты опоздал на последний поезд, а гостиниц рядом не было. Ты провёл ночь на вокзале. Расскажи другу, чем закончился вечер.",
+          "answer": "I missed the last train and wound up sleeping at the station."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Slow down! If you drive like that, you'll ___ in the hospital.",
+          "answer": "Slow down! If you drive like that, you'll wind up in the hospital.",
+          "ru": "Помедленнее! Будешь так водить — окажешься в больнице."
+        },
+        {
+          "text": "We couldn't agree on a movie, so we wound ___ playing cards.",
+          "answer": "We couldn't agree on a movie, so we wound up playing cards.",
+          "ru": "Мы не смогли выбрать фильм и в итоге играли в карты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you become an Android developer?” You studied physics, took one programming course for fun, and now it's your job.",
+          "ru": "На собеседовании: «Как вы стали Android-разработчиком?» Ты учился на физика, ради интереса прошёл курс программирования, и теперь это твоя работа.",
+          "model": "I studied physics, took a programming course for fun and wound up building Android apps for a living."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a day when your plan was one thing, but the evening was completely different.",
+        "ru": "Расскажи о дне, когда планировал ты одно, а вечер получился совсем другим."
+      },
+      "examples": [
+        {
+          "en": "How did you wind up in Alaska?",
+          "ru": "Как тебя занесло на Аляску?"
+        },
+        {
+          "en": "That tiny bug wound up costing us a week.",
+          "ru": "Этот крошечный баг в итоге стоил нам недели."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.turn-up",
+      "kind": "phrasal",
+      "form": "turn up",
+      "variants": ["turned up", "turning up", "turns up", "turn … up", "turned … up", "turning … up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Turn up = be found or appear by chance: My keys turned up in the car. About people, it's like show up. With an object: make louder or stronger: turn the music up, turn it up. The opposite is turn down.",
+        "ru": "Turn up — найтись, объявиться: My keys turned up in the car. О людях — как show up. С дополнением — сделать громче или сильнее: turn the music up, turn it up. Наоборот — turn down."
+      },
+      "cues": [
+        {
+          "en": "Your friend can't find her favorite ring and is very upset. You believe she'll find it by chance in a day or two. Comfort her.",
+          "ru": "Подруга не может найти любимое кольцо и очень расстроена. Ты веришь, что через день-два оно само найдётся. Утешь её.",
+          "answer": "Don't worry. It'll turn up sooner or later."
+        },
+        {
+          "en": "You're in a friend's car. Your favorite song is on the radio, but it's too quiet. Ask him to change that.",
+          "ru": "Ты в машине у друга. По радио играет твоя любимая песня, но слишком тихо. Попроси его это исправить.",
+          "answer": "Could you turn it up? I love this song!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We looked for my wallet for two days, and it ___ in the fridge.",
+          "answer": "We looked for my wallet for two days, and it turned up in the fridge.",
+          "ru": "Мы два дня искали мой кошелёк, а он нашёлся в холодильнике."
+        },
+        {
+          "text": "Can you ___ the heat up? It's freezing in here.",
+          "answer": "Can you turn the heat up? It's freezing in here.",
+          "ru": "Можешь прибавить отопление? Здесь ужасно холодно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're looking for the cause of a rare crash. The logs show nothing, but tomorrow you'll test on older phones. Give your manager an update.",
+          "ru": "Ты ищешь причину редкого падения. В логах ничего нет, но завтра ты проверишь на старых телефонах. Расскажи менеджеру, как дела.",
+          "model": "There's nothing in the logs. I'm testing on older phones tomorrow, so maybe something will turn up."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something you lost and then found in a strange place.",
+        "ru": "Расскажи о вещи, которую ты потерял, а потом нашёл в неожиданном месте."
+      },
+      "examples": [
+        {
+          "en": "He turned up an hour late with no explanation.",
+          "ru": "Он объявился с опозданием на час и ничего не объяснил."
+        },
+        {
+          "en": "Turn the volume up a little. I can't hear them.",
+          "ru": "Сделай чуть погромче. Мне их не слышно."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.build-up",
+      "kind": "phrasal",
+      "form": "build up",
+      "variants": ["built up", "building up", "builds up", "build … up", "built … up"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Build up = grow little by little: Traffic is building up. With an object, make something bigger or stronger step by step: build up experience, build up your savings. The past is built.",
+        "ru": "Build up — постепенно накапливаться, нарастать: Traffic is building up. С дополнением — понемногу наращивать: build up experience, build up your savings. Прошедшее — built."
+      },
+      "cues": [
+        {
+          "en": "You didn't check your email during a two-week vacation. Every day there were more messages, and now there are four hundred. Tell a coworker.",
+          "ru": "Ты не проверял почту весь двухнедельный отпуск. Писем с каждым днём становилось больше, и теперь их четыреста. Расскажи коллеге.",
+          "answer": "My emails built up while I was away. I have four hundred now!"
+        },
+        {
+          "en": "A friend wants to run a marathon, but he can only run one kilometer now. Advise him to add distance slowly.",
+          "ru": "Друг хочет пробежать марафон, но пока может пробежать только километр. Посоветуй ему понемногу увеличивать дистанцию.",
+          "answer": "Start with short runs and build up slowly."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Ice ___ on the wings overnight, so our flight was delayed.",
+          "answer": "Ice built up on the wings overnight, so our flight was delayed.",
+          "ru": "За ночь на крыльях намёрз лёд, и наш рейс задержали."
+        },
+        {
+          "text": "It takes years to build ___ a good reputation.",
+          "answer": "It takes years to build up a good reputation.",
+          "ru": "Чтобы заработать хорошую репутацию, нужны годы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you deal with technical debt?” Your team fixes a few small things every sprint, so there's never too much of it.",
+          "ru": "На собеседовании: «Как вы боретесь с техническим долгом?» Ваша команда каждый спринт исправляет что-то мелкое, и долга никогда не бывает слишком много.",
+          "model": "We fix a few small things every sprint, so technical debt doesn't build up."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you always get more and more of: laundry, unread messages, photos? When will you deal with it?",
+        "ru": "Чего у тебя становится всё больше: стирки, непрочитанных сообщений, фотографий? Когда ты этим займёшься?"
+      },
+      "examples": [
+        {
+          "en": "Stress builds up when you never take a break.",
+          "ru": "Если никогда не отдыхать, стресс накапливается."
+        },
+        {
+          "en": "I built up a lot of experience with Bluetooth on that project.",
+          "ru": "На том проекте я накопил большой опыт работы с Bluetooth."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.move-on",
+      "kind": "phrasal",
+      "form": "move on",
+      "variants": ["moved on", "moving on", "moves on"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Move on = leave something in the past and start a new part of life: a job, a relationship, a mistake. Use from for the past and to for the new thing: move on from the divorce, move on to a new job.",
+        "ru": "Move on — оставить что-то в прошлом и идти дальше: работу, отношения, ошибку. О прошлом — from, о новом — to: move on from the divorce, move on to a new job."
+      },
+      "cues": [
+        {
+          "en": "A friend is still sad about his ex-girlfriend, two years later. Gently advise him to leave it in the past.",
+          "ru": "Друг до сих пор грустит о бывшей девушке, хотя прошло два года. Мягко посоветуй ему оставить это в прошлом.",
+          "answer": "It's been two years. Maybe it's time to move on."
+        },
+        {
+          "en": "At an interview: “Why are you leaving your job?” You've learned a lot there in five years, and now you want something new.",
+          "ru": "На собеседовании: «Почему вы уходите с работы?» За пять лет ты многому там научился, а теперь хочешь нового.",
+          "answer": "I've learned a lot there in five years, but I feel it's time to move on."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I was upset when I didn't get the job, but I've ___ since then.",
+          "answer": "I was upset when I didn't get the job, but I've moved on since then.",
+          "ru": "Я расстроился, когда меня не взяли, но с тех пор это уже в прошлом."
+        },
+        {
+          "text": "It took her a year to move ___ from the divorce.",
+          "answer": "It took her a year to move on from the divorce.",
+          "ru": "Ей понадобился год, чтобы прийти в себя после развода."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the retro, the team has been arguing for twenty minutes about who caused a bug. It's already fixed. Suggest a more useful topic.",
+          "ru": "На ретро команда двадцать минут спорит, кто виноват в баге. Он уже исправлен. Предложи тему полезнее.",
+          "model": "The bug's fixed, so let's move on and talk about how to prevent this next time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you leave in the past to start something new: a job, a city, a habit? Was it hard?",
+        "ru": "Что ты оставил в прошлом, чтобы начать новое: работу, город, привычку? Было трудно?"
+      },
+      "examples": [
+        {
+          "en": "Most people stay here for two or three years and then move on.",
+          "ru": "Большинство работает здесь года два-три, а потом идёт дальше."
+        },
+        {
+          "en": "We both said sorry and moved on.",
+          "ru": "Мы оба извинились и закрыли эту тему."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.come-through",
+      "kind": "phrasal",
+      "form": "come through",
+      "variants": ["came through", "coming through", "comes through"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Come through (for someone) = do what people need from you in a hard moment. About money, documents or a call: finally arrive: My visa came through.",
+        "ru": "Come through (for someone) — выручить, не подвести в трудный момент. О деньгах, документах, звонке — наконец прийти: My visa came through — «Мне дали визу»."
+      },
+      "cues": [
+        {
+          "en": "You urgently needed a babysitter, and your neighbor canceled her plans to help. Tell your wife how great the neighbor was.",
+          "ru": "Тебе срочно нужна была няня, и соседка отменила свои планы, чтобы помочь. Расскажи жене, какая она молодец.",
+          "answer": "Our neighbor really came through for us. She's watching the kids tonight."
+        },
+        {
+          "en": "You applied for a work visa two months ago and were very nervous. Today you finally got it. Share the news.",
+          "ru": "Два месяца назад ты подал на рабочую визу и очень волновался. Сегодня её наконец одобрили. Поделись новостью.",
+          "answer": "My visa finally came through! I can start in March."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I knew I could count on you. You always ___ for me.",
+          "answer": "I knew I could count on you. You always come through for me.",
+          "ru": "Я знал, что могу на тебя рассчитывать. Ты всегда меня выручаешь."
+        },
+        {
+          "text": "The bank says the payment hasn't come ___ yet.",
+          "answer": "The bank says the payment hasn't come through yet.",
+          "ru": "В банке говорят, что платёж ещё не поступил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about your team under pressure.” Two people got sick before the release, but the others did extra work, and you shipped on time.",
+          "ru": "На собеседовании: «Расскажите о своей команде в стрессовой ситуации». Перед релизом двое заболели, но остальные поднажали, и вы выпустили всё в срок.",
+          "model": "Two people got sick right before the release, but the rest of the team came through, and we shipped on time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who helped you at a difficult moment? What did this person do?",
+        "ru": "Кто помог тебе в трудный момент? Что сделал этот человек?"
+      },
+      "examples": [
+        {
+          "en": "If the loan comes through, we'll buy the house.",
+          "ru": "Если кредит одобрят, мы купим дом."
+        },
+        {
+          "en": "He promised to find tickets, and he came through.",
+          "ru": "Он обещал найти билеты — и нашёл."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.close-down",
+      "kind": "phrasal",
+      "form": "close down",
+      "variants": ["closed down", "closing down", "closes down", "close … down", "closed … down"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Close down = stop working forever, about a store, a factory or a company. Close can be just for the night: The store closes at nine. About apps, servers and services, say shut down.",
+        "ru": "Close down — закрыться навсегда: о магазине, заводе, компании. Просто close — и на ночь: The store closes at nine. О приложениях, серверах и сервисах — shut down."
+      },
+      "cues": [
+        {
+          "en": "Your favorite bookstore has no money left, and after thirty years this is its last week. Tell a friend the sad news.",
+          "ru": "У твоего любимого книжного кончились деньги, и после тридцати лет работы это его последняя неделя. Расскажи другу грустную новость.",
+          "answer": "Did you hear? My favorite bookstore is closing down."
+        },
+        {
+          "en": "An interviewer asks why you left your last job. The company ran out of money and doesn't exist anymore. Answer.",
+          "ru": "Интервьюер спрашивает, почему ты ушёл с последней работы. У компании кончились деньги, и её больше нет. Ответь.",
+          "answer": "The company closed down last year, so I had to look for something new."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Half the stores on our street ___ during the crisis.",
+          "answer": "Half the stores on our street closed down during the crisis.",
+          "ru": "Во время кризиса закрылась половина магазинов на нашей улице."
+        },
+        {
+          "text": "If they close ___ the factory, two hundred people will lose their jobs.",
+          "answer": "If they close down the factory, two hundred people will lose their jobs.",
+          "ru": "Если завод закроют, двести человек останутся без работы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You told a friend to try a small Thai restaurant. He calls you from the address: there's a bank there now. React.",
+          "ru": "Ты посоветовал другу маленький тайский ресторан. Он звонит тебе с того места: там теперь банк. Отреагируй.",
+          "model": "Oh no, they must have closed down. That's a shame! Their soup was the best in town."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say that it's happening now.",
+            "ru": "Скажи, что это происходит сейчас."
+          },
+          "source": "The café closed down.",
+          "model": "The café is closing down."
+        }
+      ],
+      "own": {
+        "en": "What store, café or movie theater from your past doesn't exist anymore? Do you miss it?",
+        "ru": "Какого магазина, кафе или кинотеатра из твоего прошлого больше нет? Ты по нему скучаешь?"
+      },
+      "examples": [
+        {
+          "en": "The city closed the café down because of mice.",
+          "ru": "Городские власти закрыли кафе из-за мышей."
+        },
+        {
+          "en": "The theater closed down because nobody bought tickets.",
+          "ru": "Театр закрылся, потому что никто не покупал билеты."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.die-down",
+      "kind": "phrasal",
+      "form": "die down",
+      "variants": ["died down", "dying down", "dies down"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Die down = slowly become weaker or quieter: wind, noise, anger, rumors, interest. It has no object. Die out is different: disappear completely, like dinosaurs.",
+        "ru": "Die down — постепенно стихнуть, ослабнуть: о ветре, шуме, злости, слухах, интересе. Без дополнения. Die out — другое: исчезнуть совсем, как динозавры."
+      },
+      "cues": [
+        {
+          "en": "There's a strong storm outside, and your friend wants to drive home right now. Suggest waiting until it's weaker.",
+          "ru": "На улице сильная буря, а подруга хочет ехать домой прямо сейчас. Предложи подождать, пока она ослабнет.",
+          "answer": "Wait until the storm dies down. It's too dangerous to drive now."
+        },
+        {
+          "en": "After the redesign, you got hundreds of angry reviews a day. Now there are fewer and fewer of them. Tell your manager.",
+          "ru": "После редизайна вы получали сотни злых отзывов в день. Теперь их всё меньше и меньше. Расскажи менеджеру.",
+          "answer": "The angry reviews are finally dying down. We only got five today."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When the laughter ___, he finished his story.",
+          "answer": "When the laughter died down, he finished his story.",
+          "ru": "Когда смех стих, он закончил рассказ."
+        },
+        {
+          "text": "Let's wait for the noise to die ___ before we start recording.",
+          "answer": "Let's wait for the noise to die down before we start recording.",
+          "ru": "Давай подождём, пока шум утихнет, и начнём записывать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Everyone at work is talking about possible layoffs, but nobody knows anything for sure. A colleague is nervous. Give him some advice.",
+          "ru": "На работе все говорят о возможных сокращениях, но никто ничего толком не знает. Коллега нервничает. Дай ему совет.",
+          "model": "I'd just focus on work for now. The rumors will probably die down in a week or two."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What was everyone talking about last year that people have almost forgotten now?",
+        "ru": "О чём все говорили в прошлом году, а теперь почти забыли?"
+      },
+      "examples": [
+        {
+          "en": "The wind died down by the evening.",
+          "ru": "К вечеру ветер стих."
+        },
+        {
+          "en": "Once the excitement died down, we got back to work.",
+          "ru": "Когда страсти улеглись, мы вернулись к работе."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.bring-about",
+      "kind": "phrasal",
+      "form": "bring … about",
+      "variants": ["brought … about", "bringing … about", "brings … about"],
+      "cefr": "C1",
+      "group": "recognition",
+      "why": "rare",
+      "rule": {
+        "en": "Bring about = cause something to happen, usually a change. You'll see it in articles and reports. In conversation, say cause, lead to or make something happen.",
+        "ru": "Bring about — вызвать, повлечь за собой, обычно перемены. Встречается в статьях и отчётах. В разговоре проще: cause, lead to, make something happen."
+      },
+      "cues": [],
+      "clozes": [],
+      "situations": [],
+      "transforms": [],
+      "examples": [
+        {
+          "en": "Smartphones brought about huge changes in how we work.",
+          "ru": "Смартфоны полностью изменили то, как мы работаем."
+        },
+        {
+          "en": "What brought this change about?",
+          "ru": "Что привело к этой перемене?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-events-and-changes.come-about",
+      "kind": "phrasal",
+      "form": "come about",
+      "variants": ["came about", "coming about", "comes about"],
+      "cefr": "C1",
+      "group": "recognition",
+      "why": "rare",
+      "rule": {
+        "en": "Come about = happen, often in a way that needs explaining: How did this come about? It has no object. In conversation, How did this happen? is more common.",
+        "ru": "Come about — произойти, возникнуть; часто в вопросе о том, как так вышло: How did this come about? Без дополнения. В разговоре чаще How did this happen?"
+      },
+      "cues": [],
+      "clozes": [],
+      "situations": [],
+      "transforms": [],
+      "examples": [
+        {
+          "en": "The idea for the app came about by accident.",
+          "ru": "Идея приложения возникла случайно."
+        },
+        {
+          "en": "How did your partnership come about?",
+          "ru": "Как возникло ваше партнёрство?"
+        }
+      ]
+    }
+  ]
+}

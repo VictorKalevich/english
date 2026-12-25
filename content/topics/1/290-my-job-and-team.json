@@ -1,0 +1,875 @@
+{
+  "id": "my-job-and-team",
+  "stage": 1,
+  "order": 290,
+  "title": {
+    "en": "My job and team",
+    "ru": "Моя работа и команда"
+  },
+  "benefit": {
+    "en": "Explain where you work, what you're responsible for and who you work with — clearly and in a few sentences.",
+    "ru": "Объяснить, где ты работаешь, за что отвечаешь и с кем работаешь, — понятно и в нескольких фразах."
+  },
+  "items": [
+    {
+      "id": "my-job-and-team.i-work-for-a-company",
+      "kind": "pattern",
+      "form": "I work for a … company",
+      "variants": ["I work for an … company", "I work at a … company", "I work for a company that …", "I worked for a … company"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A neighbor asks where you work. You make apps at a small firm that sells car insurance.",
+          "ru": "Сосед спрашивает, где ты работаешь. Ты делаешь приложения в небольшой фирме, которая продаёт автостраховки.",
+          "answer": "I work for a small insurance company. I build their mobile app."
+        },
+        {
+          "en": "A recruiter asks about your current job. Your employer makes software for hospitals.",
+          "ru": "Рекрутер спрашивает о твоей нынешней работе. Твой работодатель делает софт для больниц.",
+          "answer": "I work for a healthcare company. We make software for hospitals."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ a fintech company called Brightmoor.",
+          "answer": "I work for a fintech company called Brightmoor.",
+          "ru": "Я работаю в финтех-компании Brightmoor."
+        },
+        {
+          "text": "Right now I work for an e-commerce ___, but I'm open to new offers.",
+          "answer": "Right now I work for an e-commerce company, but I'm open to new offers.",
+          "ru": "Сейчас я работаю в компании из сферы электронной коммерции, но открыт к новым предложениям."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a wedding, a relative asks what exactly you do. He doesn't know much about IT. Explain simply what your employer does and what your part is.",
+          "ru": "На свадьбе родственник спрашивает, чем ты конкретно занимаешься. В IT он не разбирается. Объясни просто, чем занимается твой работодатель и что делаешь ты.",
+          "model": "I work for a travel company. I make the app you use to book hotels on your phone."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what kind of company you work for (or worked for) and what it does.",
+        "ru": "Скажи, в какой компании ты работаешь (или работал) и чем она занимается."
+      },
+      "examples": [
+        {
+          "en": "I work for a gaming company, so yes, playing games is part of my job.",
+          "ru": "Я работаю в игровой компании, так что да, играть в игры — часть моей работы."
+        },
+        {
+          "en": "I work at a small software company with only twelve people.",
+          "ru": "Я работаю в небольшой софтверной компании, где всего двенадцать человек."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.the-company-has-about-people",
+      "kind": "pattern",
+      "form": "The company has about … people",
+      "variants": [
+        "The company has around … people",
+        "The company has about … employees",
+        "We have about … people",
+        "It's a company of about … people"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter asks about the size of your current employer. There are roughly three hundred employees.",
+          "ru": "Рекрутер спрашивает, насколько большой твой нынешний работодатель. Сотрудников примерно триста.",
+          "answer": "The company has about three hundred people."
+        },
+        {
+          "en": "A friend asks if your startup is still tiny. It has grown to around fifty people.",
+          "ru": "Друг спрашивает, по-прежнему ли у вас крошечный стартап. Вас уже около пятидесяти.",
+          "answer": "Not anymore! We have about fifty people now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The company has ___ two thousand people, but the mobile team is small.",
+          "answer": "The company has about two thousand people, but the mobile team is small.",
+          "ru": "В компании около двух тысяч человек, но мобильная команда небольшая."
+        },
+        {
+          "text": "It's a small startup. ___ twenty people, and everyone knows everyone.",
+          "answer": "It's a small startup. We have about twenty people, and everyone knows everyone.",
+          "ru": "Это небольшой стартап. У нас человек двадцать, и все друг друга знают."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Why do you want to move from a big company to a startup?\" Your employer is huge: around ten thousand people. Explain.",
+          "ru": "Интервьюер спрашивает: «Почему вы хотите перейти из большой компании в стартап?» Твой работодатель огромный — около десяти тысяч сотрудников. Объясни.",
+          "model": "The company has about ten thousand people, so decisions take forever. I want to see the results of my work faster."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say how many people work at your company or study at your school, and if you like that size.",
+        "ru": "Скажи, сколько человек работает в твоей компании или учится там же, где ты, и нравится ли тебе такой размер."
+      },
+      "examples": [
+        {
+          "en": "The company has about eighty people, and half of them are engineers.",
+          "ru": "В компании около восьмидесяти человек, и половина из них — инженеры."
+        },
+        {
+          "en": "We have about a hundred people, but only four of us work on Android.",
+          "ru": "У нас около ста человек, но над Android работаем только мы вчетвером."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.i-joined-the-company-in",
+      "kind": "pattern",
+      "form": "I joined the company in …",
+      "variants": ["I joined the team in …", "I joined … in …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks when you started at your current company. It was in March 2022.",
+          "ru": "Интервьюер спрашивает, когда ты пришёл в нынешнюю компанию. Это было в марте 2022 года.",
+          "answer": "I joined the company in March 2022."
+        },
+        {
+          "en": "A new hire asks how long you've been on the team. You came in 2023, when the team was still small.",
+          "ru": "Новичок спрашивает, давно ли ты в команде. Ты пришёл в 2023 году, когда команда была ещё маленькой.",
+          "answer": "I joined the team in 2023, when there were only four of us."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I joined the ___ in 2021 as a junior developer.",
+          "answer": "I joined the company in 2021 as a junior developer.",
+          "ru": "Я пришёл в компанию в 2021 году джуниор-разработчиком."
+        },
+        {
+          "text": "___ the spring, right before our big redesign.",
+          "answer": "I joined the team in the spring, right before our big redesign.",
+          "ru": "Я пришёл в команду весной, прямо перед нашим большим редизайном."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer looks at your CV: \"So you've been at this company for four years?\" Say yes and add what position you started in.",
+          "ru": "Интервьюер смотрит в резюме: «Значит, вы в этой компании четыре года?» Подтверди и добавь, на какую позицию ты пришёл.",
+          "model": "Yes, I joined the company in 2022 as a middle developer."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say when you joined your current company or school, and what you did first.",
+        "ru": "Скажи, когда ты пришёл в нынешнюю компанию или учебное заведение и чем занимался сначала."
+      },
+      "examples": [
+        {
+          "en": "I joined the company in the middle of a big release, so my first week was crazy.",
+          "ru": "Я пришёл в компанию в разгар большого релиза, так что первая неделя была безумной."
+        },
+        {
+          "en": "I joined Tidewell in 2020, back when it was a tiny startup.",
+          "ru": "Я пришёл в Tidewell в 2020 году, когда это был ещё крошечный стартап."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.i-got-promoted-to",
+      "kind": "pattern",
+      "form": "I got promoted to …",
+      "variants": ["I was promoted to …", "I just got promoted to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer notices two job titles at one company on your CV. You started as a middle developer and became a senior last year. Explain.",
+          "ru": "Интервьюер замечает в резюме две должности в одной компании. Ты пришёл мидлом, а в прошлом году стал сеньором. Объясни.",
+          "answer": "I started as a middle developer, and I got promoted to senior last year."
+        },
+        {
+          "en": "You meet an old classmate. Share your good news: last month you became a team lead.",
+          "ru": "Ты встречаешь бывшего одноклассника. Поделись хорошей новостью: в прошлом месяце ты стал тимлидом.",
+          "answer": "Guess what? I got promoted to team lead last month!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I got ___ to senior developer after two years.",
+          "answer": "I got promoted to senior developer after two years.",
+          "ru": "Через два года меня повысили до старшего разработчика."
+        },
+        {
+          "text": "Last spring ___ tech lead, so now I do more reviews than coding.",
+          "answer": "Last spring I got promoted to tech lead, so now I do more reviews than coding.",
+          "ru": "Прошлой весной меня повысили до техлида, так что теперь я больше ревьюю, чем пишу код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The recruiter asks about your biggest success at your current job. You went from junior to middle developer in just one year. What do you say?",
+          "ru": "Рекрутер спрашивает о твоём главном успехе на нынешней работе. Всего за год ты вырос из джуна в мидла. Что скажешь?",
+          "model": "I got promoted to middle developer in just one year. My lead said it was a record for our team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say when you got promoted and to what role. If it hasn't happened yet, say what role you want next.",
+        "ru": "Скажи, когда тебя повышали и до какой должности. Если ещё не повышали — какую роль хочешь следующей."
+      },
+      "examples": [
+        {
+          "en": "I got promoted to senior, but honestly, my work didn't change much.",
+          "ru": "Меня повысили до сеньора, но, честно говоря, работа почти не изменилась."
+        },
+        {
+          "en": "I was promoted to team lead when our old lead left.",
+          "ru": "Меня повысили до тимлида, когда наш прежний лид ушёл."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.im-responsible-for",
+      "kind": "pattern",
+      "form": "I'm responsible for …",
+      "variants": ["I am responsible for …", "I was responsible for …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After \"for\" use a noun or an -ing verb: responsible for the app, responsible for testing.",
+        "ru": "После for — существительное или глагол с -ing: responsible for the app, responsible for testing."
+      },
+      "cues": [
+        {
+          "en": "The interviewer asks about your role on the team. The payment screen and everything connected to it are yours.",
+          "ru": "Интервьюер спрашивает о твоей роли в команде. Экран оплаты и всё, что с ним связано, — на тебе.",
+          "answer": "I'm responsible for the payment screen and everything connected to it."
+        },
+        {
+          "en": "A new teammate asks who handles releases to Google Play. It's you.",
+          "ru": "Новый коллега спрашивает, кто занимается релизами в Google Play. Это ты.",
+          "answer": "That's me. I'm responsible for releasing the app to Google Play."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm ___ the login and the user profile.",
+          "answer": "I'm responsible for the login and the user profile.",
+          "ru": "На мне вход в приложение и профиль пользователя."
+        },
+        {
+          "text": "On my last project, ___ code reviews and onboarding new people.",
+          "answer": "On my last project, I was responsible for code reviews and onboarding new people.",
+          "ru": "На прошлом проекте я отвечал за код-ревью и адаптацию новичков."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks, \"What do you do on your current project?\" The offline mode and the app's performance are yours. What do you say?",
+          "ru": "Рекрутер спрашивает: «Чем вы занимаетесь на текущем проекте?» Офлайн-режим и производительность приложения — на тебе. Что скажешь?",
+          "model": "I'm responsible for the offline mode and the app's performance. I also help with code reviews."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you're responsible for at work — or at home, if that's more fun.",
+        "ru": "Скажи, за что ты отвечаешь на работе — или дома, если так интереснее."
+      },
+      "examples": [
+        {
+          "en": "I'm responsible for the whole Android app, from design reviews to releases.",
+          "ru": "Я отвечаю за всё Android-приложение — от разбора макетов до релизов."
+        },
+        {
+          "en": "At home, I'm responsible for cooking, and my wife is responsible for everything else.",
+          "ru": "Дома я отвечаю за готовку, а жена — за всё остальное."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.my-main-task-is",
+      "kind": "pattern",
+      "form": "My main task is …",
+      "variants": ["My main tasks are …", "My main task was …", "My main job is …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks what takes most of your day. Mostly you build new screens in Jetpack Compose.",
+          "ru": "Интервьюер спрашивает, чем ты занят большую часть дня. Чаще всего ты делаешь новые экраны на Jetpack Compose.",
+          "answer": "My main task is building new screens in Jetpack Compose."
+        },
+        {
+          "en": "A friend asks what you do at your summer job at a café. Mostly you make coffee.",
+          "ru": "Друг спрашивает, что ты делаешь на летней подработке в кафе. В основном ты варишь кофе.",
+          "answer": "My main task is making coffee, but sometimes I help in the kitchen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My main ___ is to keep the app fast and stable.",
+          "answer": "My main task is to keep the app fast and stable.",
+          "ru": "Моя главная задача — чтобы приложение было быстрым и стабильным."
+        },
+        {
+          "text": "This sprint, ___ fixing crashes from the last release.",
+          "answer": "This sprint, my main task is fixing crashes from the last release.",
+          "ru": "В этом спринте моя основная задача — исправить падения после прошлого релиза."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your company is moving its old app to a new architecture, and you lead this work. The interviewer asks what you focus on now. What do you say?",
+          "ru": "Твоя компания переводит старое приложение на новую архитектуру, и ты ведёшь эту работу. Интервьюер спрашивает, на чём ты сейчас сосредоточен. Что скажешь?",
+          "model": "My main task is moving our old app to a new architecture. I'm leading that work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what your main task at work or in your studies is this week.",
+        "ru": "Скажи, какая у тебя главная задача на работе или в учёбе на этой неделе."
+      },
+      "examples": [
+        {
+          "en": "My main tasks are new features and code reviews.",
+          "ru": "Мои основные задачи — новые фичи и код-ревью."
+        },
+        {
+          "en": "At my first job, my main task was writing tests.",
+          "ru": "На первой работе моей главной задачей было писать тесты."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.day-to-day-i",
+      "kind": "pattern",
+      "form": "Day to day, I …",
+      "variants": ["On a day-to-day basis, I …", "Day to day, we …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks what your normal work looks like. You write code, review pull requests and join a few calls.",
+          "ru": "Интервьюер спрашивает, как выглядит твоя обычная работа. Ты пишешь код, смотришь пул-реквесты и бываешь на паре созвонов.",
+          "answer": "Day to day, I write code, review pull requests and join a few calls."
+        },
+        {
+          "en": "Your friend thinks developers just code all day. Explain what really fills your working hours.",
+          "ru": "Друг думает, что разработчики целый день только пишут код. Объясни, чем на самом деле заняты твои рабочие часы.",
+          "answer": "Not really. Day to day, I spend a lot of time talking to people and reading code."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Day to ___, I mostly work on new features.",
+          "answer": "Day to day, I mostly work on new features.",
+          "ru": "В обычные дни я в основном делаю новые фичи."
+        },
+        {
+          "text": "___ help the junior developers and fix urgent bugs.",
+          "answer": "Day to day, I help the junior developers and fix urgent bugs.",
+          "ru": "В повседневной работе я помогаю джунам и чиню срочные баги."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter asks what a normal week is like for you. You plan tasks on Monday, code most of the week and release on Friday. What do you say?",
+          "ru": "Рекрутер спрашивает, как проходит твоя обычная неделя. В понедельник вы планируете задачи, большую часть недели ты пишешь код, а в пятницу — релиз. Что скажешь?",
+          "model": "Day to day, I mostly code. We plan tasks on Monday and release on Friday."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe what you really do day to day, at work or in your studies.",
+        "ru": "Опиши, чем ты на самом деле занимаешься изо дня в день — на работе или в учёбе."
+      },
+      "examples": [
+        {
+          "en": "Day to day, I work with Kotlin, Compose and a lot of coffee.",
+          "ru": "Каждый день у меня Kotlin, Compose и много кофе."
+        },
+        {
+          "en": "On a day-to-day basis, I talk more to designers than to developers.",
+          "ru": "В повседневной работе я общаюсь с дизайнерами больше, чем с разработчиками."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.im-on-a-team-of",
+      "kind": "pattern",
+      "form": "I'm on a team of …",
+      "variants": ["I'm part of a team of …", "I was on a team of …", "I work on a team of …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In American English, you are on a team, not in a team.",
+        "ru": "В американском английском говорят on a team, а не in a team."
+      },
+      "cues": [
+        {
+          "en": "The interviewer asks how big your team is. There are six people: four developers, a designer and a QA engineer.",
+          "ru": "Интервьюер спрашивает, насколько большая у тебя команда. В ней шесть человек: четыре разработчика, дизайнер и тестировщик.",
+          "answer": "I'm on a team of six: four developers, a designer and a QA engineer."
+        },
+        {
+          "en": "A friend asks if you work alone. You don't: there are ten of you on your project.",
+          "ru": "Друг спрашивает, работаешь ли ты в одиночку. Нет: на твоём проекте вас десять человек.",
+          "answer": "No, I'm on a team of ten people."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm on a ___ of five Android developers.",
+          "answer": "I'm on a team of five Android developers.",
+          "ru": "Я в команде из пяти Android-разработчиков."
+        },
+        {
+          "text": "At my old job, ___ just three people, so I did a bit of everything.",
+          "answer": "At my old job, I was on a team of just three people, so I did a bit of everything.",
+          "ru": "На прошлой работе я был в команде всего из трёх человек, так что делал понемногу всё."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The hiring manager asks, \"Have you worked in big teams?\" Your current team is twelve people in three countries. What do you say?",
+          "ru": "Нанимающий менеджер спрашивает: «Вы работали в больших командах?» Сейчас в твоей команде двенадцать человек из трёх стран. Что скажешь?",
+          "model": "Yes, right now I'm on a team of twelve people in three different countries."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say how many people are on your team and who they are.",
+        "ru": "Скажи, сколько человек в твоей команде и кто они."
+      },
+      "examples": [
+        {
+          "en": "I'm on a team of eight, and we all work in different time zones.",
+          "ru": "Я в команде из восьми человек, и все мы в разных часовых поясах."
+        },
+        {
+          "en": "I'm part of a team of four, so everyone knows the whole app.",
+          "ru": "Нас в команде четверо, так что каждый знает приложение целиком."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.im-the-only-on-the-team",
+      "kind": "pattern",
+      "form": "I'm the only … on the team",
+      "variants": ["I was the only … on the team", "I'm the only … in the company", "I was the only … in the company"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks if you work with other Android developers. You don't: everyone else on your team does iOS or backend.",
+          "ru": "Интервьюер спрашивает, работаешь ли ты с другими Android-разработчиками. Нет: все остальные в команде занимаются iOS или бэкендом.",
+          "answer": "Actually, I'm the only Android developer on the team. The others work on iOS and the backend."
+        },
+        {
+          "en": "A friend asks why you're so busy before every release. Nobody else on your team tests the app.",
+          "ru": "Друг спрашивает, почему ты так занят перед каждым релизом. Кроме тебя, в команде никто не тестирует приложение.",
+          "answer": "I'm the only QA engineer on the team, so every release goes through me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm the ___ mobile developer on the team, so I do both Android and iOS.",
+          "answer": "I'm the only mobile developer on the team, so I do both Android and iOS.",
+          "ru": "Я единственный мобильный разработчик в команде, так что делаю и Android, и iOS."
+        },
+        {
+          "text": "At my first job, I was ___ designer in the company.",
+          "answer": "At my first job, I was the only designer in the company.",
+          "ru": "На первой работе я был единственным дизайнером в компании."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks why you want a bigger team. At your current job, nobody else does Android, and you miss code reviews from peers. What do you say?",
+          "ru": "Интервьюер спрашивает, почему ты хочешь в команду побольше. На нынешней работе Android больше никто не занимается, и тебе не хватает код-ревью от коллег. Что скажешь?",
+          "model": "Right now I'm the only Android developer on the team, and I really miss getting code reviews from other Android people."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a team you're on — at work, in sports or in a game. Say what only you do there.",
+        "ru": "Вспомни команду, в которой ты состоишь, — на работе, в спорте или в игре. Скажи, что там делаешь только ты."
+      },
+      "examples": [
+        {
+          "en": "I'm the only Kotlin person on the team, so I get all the Kotlin questions.",
+          "ru": "Я единственный в команде, кто пишет на Kotlin, так что все вопросы по нему — ко мне."
+        },
+        {
+          "en": "I was the only remote developer on the team, so I had to over-communicate.",
+          "ru": "Я был единственным удалённым разработчиком в команде, так что приходилось всё проговаривать с запасом."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.i-report-to",
+      "kind": "pattern",
+      "form": "I report to …",
+      "variants": ["I reported to …", "I report directly to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "\"Report to\" someone means this person is your manager. It has nothing to do with writing reports.",
+        "ru": "Report to someone значит «подчиняться кому-то»: этот человек — твой руководитель. К отчётам это не относится."
+      },
+      "cues": [
+        {
+          "en": "The interviewer asks who your manager is. It's the head of mobile development.",
+          "ru": "Интервьюер спрашивает, кто твой руководитель. Это руководитель мобильной разработки.",
+          "answer": "I report to the head of mobile development."
+        },
+        {
+          "en": "A friend asks who your boss is at the new job. It's the CTO himself.",
+          "ru": "Друг спрашивает, кто твой начальник на новой работе. Это сам технический директор.",
+          "answer": "I report directly to the CTO."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ the engineering manager, and we have a one-on-one every week.",
+          "answer": "I report to the engineering manager, and we have a one-on-one every week.",
+          "ru": "Мой руководитель — инженерный менеджер, и каждую неделю у нас встреча один на один."
+        },
+        {
+          "text": "In my last job, I ___ the product owner, not to a tech lead.",
+          "answer": "In my last job, I reported to the product owner, not to a tech lead.",
+          "ru": "На прошлой работе я подчинялся владельцу продукта, а не техлиду."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks how your team is organized. Your team lead is your manager, and she works with the product manager. What do you say?",
+          "ru": "Интервьюер спрашивает, как устроена ваша команда. Твой руководитель — тимлид, а она работает с продакт-менеджером. Что скажешь?",
+          "model": "I report to our team lead, and she works with the product manager on priorities."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say who you report to at work, or who you'd like to report to.",
+        "ru": "Скажи, кому ты подчиняешься на работе — или кому хотел бы подчиняться."
+      },
+      "examples": [
+        {
+          "en": "I report to the tech lead, but I can talk to the CTO anytime.",
+          "ru": "Я подчиняюсь техлиду, но с техническим директором могу поговорить когда угодно."
+        },
+        {
+          "en": "Who will I report to in this role?",
+          "ru": "Кому я буду подчиняться на этой позиции?"
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.i-work-closely-with",
+      "kind": "pattern",
+      "form": "I work closely with …",
+      "variants": ["I worked closely with …", "I work very closely with …", "We work closely with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks who you talk to every day. You spend a lot of time with the designers.",
+          "ru": "Интервьюер спрашивает, с кем ты общаешься каждый день. Ты много времени проводишь с дизайнерами.",
+          "answer": "I work closely with our designers. We talk every day."
+        },
+        {
+          "en": "Explain to a new teammate that you and the backend team are always in touch about the API.",
+          "ru": "Объясни новому коллеге, что вы с командой бэкенда постоянно на связи по поводу API.",
+          "answer": "I work closely with the backend team on the API."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I work ___ with the QA team before every release.",
+          "answer": "I work closely with the QA team before every release.",
+          "ru": "Перед каждым релизом я плотно работаю с командой тестирования."
+        },
+        {
+          "text": "On that project, ___ the iOS developers to keep both apps the same.",
+          "answer": "On that project, I worked closely with the iOS developers to keep both apps the same.",
+          "ru": "На том проекте я тесно работал с iOS-разработчиками, чтобы оба приложения были одинаковыми."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks, \"Do you work with people outside your team?\" You often meet the marketing team to plan app updates. What do you say?",
+          "ru": "Интервьюер спрашивает: «Вы работаете с людьми не из своей команды?» Ты часто встречаешься с маркетингом, чтобы планировать обновления приложения. Что скажешь?",
+          "model": "Yes, I work closely with the marketing team. We plan every big update together."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a person or team you work closely with and say what you do together.",
+        "ru": "Назови человека или команду, с которыми ты тесно работаешь, и скажи, что вы делаете вместе."
+      },
+      "examples": [
+        {
+          "en": "I work closely with our product manager, so I always know why we build something.",
+          "ru": "Я тесно работаю с нашим продакт-менеджером, поэтому всегда знаю, зачем мы что-то делаем."
+        },
+        {
+          "en": "We work closely with the support team. They hear about bugs first.",
+          "ru": "Мы плотно работаем с поддержкой: о багах они узнают первыми."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.we-use-for",
+      "kind": "pattern",
+      "form": "We use … for …",
+      "variants": ["We're using … for …", "We used … for …", "We use … to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about your tech stack. Your team works with Retrofit to talk to the server.",
+          "ru": "Интервьюер спрашивает о вашем стеке. Для обмена данными с сервером ваша команда работает с Retrofit.",
+          "answer": "We use Retrofit for network calls."
+        },
+        {
+          "en": "A new teammate asks where the team keeps track of tasks. It's Jira.",
+          "ru": "Новый коллега спрашивает, где команда ведёт задачи. В Jira.",
+          "answer": "We use Jira for all our tasks."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ Hilt for dependency injection.",
+          "answer": "We use Hilt for dependency injection.",
+          "ru": "Для внедрения зависимостей у нас Hilt."
+        },
+        {
+          "text": "___ Room for the local database and DataStore for settings.",
+          "answer": "We use Room for the local database and DataStore for settings.",
+          "ru": "Для локальной базы данных у нас Room, а для настроек — DataStore."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The hiring manager asks how your team tests the app. You have unit tests with JUnit and screenshot tests with Paparazzi. What do you say?",
+          "ru": "Нанимающий менеджер спрашивает, как ваша команда тестирует приложение. У вас unit-тесты на JUnit и скриншот-тесты на Paparazzi. Что скажешь?",
+          "model": "We use JUnit for unit tests and Paparazzi for screenshot tests."
+        },
+        {
+          "en": "A friend asks how your family shares photos. You all have one shared album in Google Photos.",
+          "ru": "Друг спрашивает, как ваша семья делится фотографиями. У вас один общий альбом в Google Фото.",
+          "model": "We use Google Photos for that. We have one big family album."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name two tools you use at work or at home, and say what you use them for.",
+        "ru": "Назови два инструмента, которыми пользуешься на работе или дома, и скажи, для чего они."
+      },
+      "examples": [
+        {
+          "en": "We use Firebase for crash reports and analytics.",
+          "ru": "Для отчётов о падениях и аналитики у нас Firebase."
+        },
+        {
+          "en": "We use GitHub Actions to build and test every pull request.",
+          "ru": "С помощью GitHub Actions мы собираем и тестируем каждый пул-реквест."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.our-app-lets",
+      "kind": "pattern",
+      "form": "Our app lets …",
+      "variants": ["The app lets …", "My app lets …", "This app lets …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "After \"lets\" use the verb without \"to\": lets users pay, not lets users to pay.",
+        "ru": "После lets глагол идёт без to: lets users pay, а не lets users to pay."
+      },
+      "cues": [
+        {
+          "en": "The interviewer asks what your product does. With it, people can order groceries and get them within an hour.",
+          "ru": "Интервьюер спрашивает, что делает ваш продукт. С ним можно заказать продукты и получить их в течение часа.",
+          "answer": "Our app lets users order groceries and get them within an hour."
+        },
+        {
+          "en": "Tell a friend about your side project. With it, people can split the bill at a restaurant.",
+          "ru": "Расскажи другу о своём проекте для себя. С ним можно поделить счёт в ресторане.",
+          "answer": "My app lets you split the bill at a restaurant in two taps."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our app ___ users track their spending and set a monthly budget.",
+          "answer": "Our app lets users track their spending and set a monthly budget.",
+          "ru": "Наше приложение помогает пользователям следить за расходами и задавать бюджет на месяц."
+        },
+        {
+          "text": "___ people book a table and pay without waiting for the waiter.",
+          "answer": "Our app lets people book a table and pay without waiting for the waiter.",
+          "ru": "В нашем приложении можно забронировать столик и оплатить, не дожидаясь официанта."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a meetup, someone asks what your company's app is about. With it, dog owners can find a dog walker nearby. Explain in one sentence.",
+          "ru": "На митапе тебя спрашивают, что за приложение у вашей компании. С ним владельцы собак находят выгульщика поблизости. Объясни одной фразой.",
+          "model": "Our app lets dog owners find a dog walker nearby."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Our app lets users to pay by phone.",
+          "model": "Our app lets users pay by phone."
+        }
+      ],
+      "own": {
+        "en": "Describe an app you build or use every day. Say what it lets people do.",
+        "ru": "Опиши приложение, которое ты делаешь или которым пользуешься каждый день. Скажи, что оно позволяет людям делать."
+      },
+      "examples": [
+        {
+          "en": "Our app lets drivers find free parking spots in real time.",
+          "ru": "Наше приложение показывает водителям свободные парковочные места в реальном времени."
+        },
+        {
+          "en": "The app lets you scan a receipt and split it with friends.",
+          "ru": "В приложении можно отсканировать чек и разделить его с друзьями."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.we-work-in-sprints",
+      "kind": "pattern",
+      "form": "We work in … sprints",
+      "variants": ["We work in sprints"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks about your team's process. You plan your work two weeks at a time.",
+          "ru": "Интервьюер спрашивает о процессе в вашей команде. Вы планируете работу на две недели вперёд.",
+          "answer": "We work in two-week sprints."
+        },
+        {
+          "en": "A friend from a bank asks how often your team releases. You plan in one-week cycles and release after each one.",
+          "ru": "Друг, который работает в банке, спрашивает, как часто ваша команда выпускает релизы. Вы планируете работу недельными циклами и после каждого выпускаете релиз.",
+          "answer": "We work in one-week sprints, so we release every week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ two-week sprints and release on Thursdays.",
+          "answer": "We work in two-week sprints and release on Thursdays.",
+          "ru": "Мы работаем двухнедельными спринтами и выпускаем релизы по четвергам."
+        },
+        {
+          "text": "Right now ___ sprints, but we're thinking about Kanban.",
+          "answer": "Right now we work in sprints, but we're thinking about Kanban.",
+          "ru": "Сейчас мы работаем спринтами, но подумываем о канбане."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The hiring manager asks if you know Scrum. Your team plans every two weeks, has a daily stand-up and a demo at the end. What do you say?",
+          "ru": "Нанимающий менеджер спрашивает, знаком ли ты со Scrum. Ваша команда планирует работу раз в две недели, у вас ежедневный стендап и демо в конце. Что скажешь?",
+          "model": "Yes. We work in two-week sprints with a daily stand-up and a demo at the end."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say how your team organizes its work: sprints, deadlines or something else.",
+        "ru": "Скажи, как ваша команда организует работу: спринты, дедлайны или что-то ещё."
+      },
+      "examples": [
+        {
+          "en": "We work in two-week sprints, and every sprint ends with a short demo.",
+          "ru": "Мы работаем двухнедельными спринтами, и каждый заканчивается коротким демо."
+        },
+        {
+          "en": "We work in sprints, but honestly, the plan changes all the time.",
+          "ru": "У нас спринты, но, честно говоря, план постоянно меняется."
+        }
+      ]
+    },
+    {
+      "id": "my-job-and-team.we-have-a-stand-up",
+      "kind": "pattern",
+      "form": "We have a stand-up …",
+      "variants": ["We have a daily stand-up …", "We have a quick stand-up …", "We have stand-ups …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The interviewer asks how your team stays in sync. Every morning at ten, you all meet for fifteen minutes.",
+          "ru": "Интервьюер спрашивает, как ваша команда держит друг друга в курсе. Каждое утро в десять вы все собираетесь на пятнадцать минут.",
+          "answer": "We have a stand-up every morning at ten. It takes about fifteen minutes."
+        },
+        {
+          "en": "A friend calls you at 9:55 a.m. Tell them you can't talk because of your short daily team meeting.",
+          "ru": "Друг звонит тебе в 9:55 утра. Скажи, что не можешь говорить из-за короткой ежедневной встречи с командой.",
+          "answer": "Sorry, I can't talk now. We have a daily stand-up in five minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have a ___ every morning, and then everyone goes back to their tasks.",
+          "answer": "We have a stand-up every morning, and then everyone goes back to their tasks.",
+          "ru": "Каждое утро у нас стендап, а потом все возвращаются к своим задачам."
+        },
+        {
+          "text": "___ only three times a week, because we're all in different time zones.",
+          "answer": "We have stand-ups only three times a week, because we're all in different time zones.",
+          "ru": "Стендапы у нас только три раза в неделю, потому что мы все в разных часовых поясах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The hiring manager asks how many meetings you have in a normal week. There's a short daily meeting and a planning session every two weeks. What do you say?",
+          "ru": "Нанимающий менеджер спрашивает, сколько у тебя встреч в обычную неделю. Есть короткая ежедневная встреча и планирование раз в две недели. Что скажешь?",
+          "model": "Not too many. We have a stand-up every day and a planning meeting every two weeks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what regular meetings you have at work or school and how long they take.",
+        "ru": "Скажи, какие регулярные встречи у тебя на работе или учёбе и сколько они длятся."
+      },
+      "examples": [
+        {
+          "en": "We have a stand-up at 9:30, so I try to finish my coffee before that.",
+          "ru": "Стендап у нас в 9:30, так что кофе я стараюсь допить до него."
+        },
+        {
+          "en": "We have a quick stand-up on Mondays and Thursdays, and that's it.",
+          "ru": "Короткий стендап у нас по понедельникам и четвергам — и всё."
+        }
+      ]
+    }
+  ]
+}

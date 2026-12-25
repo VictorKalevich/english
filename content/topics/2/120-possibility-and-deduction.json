@@ -1,0 +1,1202 @@
+{
+  "id": "possibility-and-deduction",
+  "stage": 2,
+  "order": 120,
+  "title": {
+    "en": "Possibility and deduction",
+    "ru": "Вероятность и догадки"
+  },
+  "benefit": {
+    "en": "Say how sure you are, guess the cause of a problem and talk about what probably happened — in debugging and in everyday life.",
+    "ru": "Говорить, насколько ты уверен, предполагать причину проблемы и рассуждать о том, что, вероятно, случилось, — при отладке и в жизни."
+  },
+  "items": [
+    {
+      "id": "possibility-and-deduction.it-must-be",
+      "kind": "pattern",
+      "form": "It must be …",
+      "variants": ["That must be …", "You must be …", "He must be …", "She must be …", "They must be …", "It must …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Must is not only “have to”. It also means “I'm almost sure”: You worked all night — you must be tired. The opposite is can't, not mustn't: It can't be true.",
+        "ru": "Must — не только «должен». Это ещё и «наверняка»: You worked all night — you must be tired. Противоположность — can't, а не mustn't: It can't be true."
+      },
+      "cues": [
+        {
+          "en": "Someone rings your doorbell at exactly seven. You ordered pizza for seven. Guess who it is.",
+          "ru": "Ровно в семь звонят в дверь. Ты заказывал пиццу к семи. Догадайся, кто это.",
+          "answer": "That must be the pizza."
+        },
+        {
+          "en": "A colleague didn't sleep because of a night release. Show you understand how they feel.",
+          "ru": "Коллега не спал из-за ночного релиза. Покажи, что понимаешь, каково ему.",
+          "answer": "You must be exhausted. Go get some coffee."
+        },
+        {
+          "en": "The app works on your phone but not on the tester's. Their phone has a very old Android version. Make a confident guess.",
+          "ru": "Приложение работает на твоём телефоне, но не на телефоне тестировщика. У него очень старая версия Android. Сделай уверенное предположение.",
+          "answer": "It must be the Android version. Theirs is really old."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Everyone's wearing coats. ___ cold outside.",
+          "answer": "Everyone's wearing coats. It must be cold outside.",
+          "ru": "Все в пальто. На улице, наверное, холодно."
+        },
+        {
+          "text": "You've been working here for ten years? That ___ a record!",
+          "answer": "You've been working here for ten years? That must be a record!",
+          "ru": "Ты работаешь здесь десять лет? Это, должно быть, рекорд!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "After an update, only users with dark mode see a white screen. Share your guess with the team.",
+          "ru": "После обновления белый экран видят только пользователи с тёмной темой. Поделись догадкой с командой.",
+          "model": "It must be something in the dark theme colors. Everyone else is fine."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it with more certainty.",
+            "ru": "Скажи это увереннее."
+          },
+          "source": "Maybe it's the wrong password.",
+          "model": "It must be the wrong password."
+        }
+      ],
+      "own": {
+        "en": "Look around you and make two confident guesses about people or things nearby.",
+        "ru": "Оглядись и сделай две уверенные догадки о людях или вещах вокруг."
+      },
+      "examples": [
+        {
+          "en": "Ten missed calls? It must be important.",
+          "ru": "Десять пропущенных? Наверняка что-то важное."
+        },
+        {
+          "en": "It must be hard to work night shifts.",
+          "ru": "Тяжело, наверное, работать в ночные смены."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.it-cant-be",
+      "kind": "pattern",
+      "form": "It can't be …",
+      "variants": ["That can't be …", "It cannot be …", "He can't be …", "She can't be …", "They can't be …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Can't be = I'm almost sure it's not true: It can't be him — he's in Spain. Russian speakers often say mustn't be, but in guesses the negative of must is can't.",
+        "ru": "Can't be — «не может быть», почти уверен, что неправда: It can't be him — he's in Spain. Часто говорят mustn't be, но в догадках отрицание к must — can't."
+      },
+      "cues": [
+        {
+          "en": "Your friend says the restaurant bill is 300 dollars for two coffees. React — that's impossible.",
+          "ru": "Друг говорит, что счёт в ресторане — 300 долларов за два кофе. Отреагируй: такого не может быть.",
+          "answer": "Three hundred? That can't be right. Let me see."
+        },
+        {
+          "en": "A teammate thinks the bug is in your new code, but you didn't touch that screen. Say it's impossible.",
+          "ru": "Коллега думает, что баг в твоём новом коде, но ты этот экран не трогал. Скажи, что это исключено.",
+          "answer": "It can't be my change. I didn't touch that screen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ Tom at the door. He's on vacation in Thailand.",
+          "answer": "It can't be Tom at the door. He's on vacation in Thailand.",
+          "ru": "Это не может быть Том. Он в отпуске в Таиланде."
+        },
+        {
+          "text": "She ___ thirty. She looks about twenty!",
+          "answer": "She can't be thirty. She looks about twenty!",
+          "ru": "Ей не может быть тридцать. Она выглядит лет на двадцать!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your tests show the app uses 2 GB of memory on a simple screen. Tell the team something is wrong with the measurement.",
+          "ru": "Тесты показывают, что приложение занимает 2 ГБ памяти на простом экране. Скажи команде, что с замером что-то не так.",
+          "model": "Two gigabytes on this screen? That can't be right. Let's check how we measured it."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "It mustn't be the server. It worked five minutes ago.",
+          "model": "It can't be the server. It worked five minutes ago."
+        }
+      ],
+      "own": {
+        "en": "Think of a surprising rumor and say why it's impossible.",
+        "ru": "Вспомни какой-нибудь удивительный слух и объясни, почему он не может быть правдой."
+      },
+      "examples": [
+        {
+          "en": "It can't be Monday already!",
+          "ru": "Не может быть, что уже понедельник!"
+        },
+        {
+          "en": "It can't be a network issue. The other requests work fine.",
+          "ru": "Это не может быть проблема с сетью: остальные запросы работают нормально."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.it-could-be",
+      "kind": "pattern",
+      "form": "It could be …",
+      "variants": ["It might be …", "It may be …", "That could be …", "It could also be …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your car makes a strange noise. A friend asks what it is. Give two possible reasons.",
+          "ru": "Машина издаёт странный звук. Друг спрашивает, что это. Назови две возможные причины.",
+          "answer": "It could be the brakes, or it might be something with the tires."
+        },
+        {
+          "en": "A teammate asks why the screen is blank. Suggest a possible cause: the API returns an empty list.",
+          "ru": "Коллега спрашивает, почему экран пустой. Предположи возможную причину: API возвращает пустой список.",
+          "answer": "It could be the API. Maybe it returns an empty list."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm not sure who called. ___ the bank.",
+          "answer": "I'm not sure who called. It could be the bank.",
+          "ru": "Не знаю, кто звонил. Может, из банка."
+        },
+        {
+          "text": "It ___ the cache. Try clearing it.",
+          "answer": "It might be the cache. Try clearing it.",
+          "ru": "Может, дело в кеше. Попробуй его очистить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Users say the app is slow on some phones. What could be the reason?” Give two possible causes.",
+          "ru": "На собеседовании: «Пользователи жалуются, что на некоторых телефонах приложение тормозит. В чём может быть причина?» Назови две возможные причины.",
+          "model": "It could be too much work on the main thread. It could also be large images that aren't resized."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Your neighbor hasn't left their apartment for three days. Give two possible explanations.",
+        "ru": "Сосед три дня не выходит из квартиры. Предложи два возможных объяснения."
+      },
+      "examples": [
+        {
+          "en": "— Whose phone is that? — It could be Mark's. He was here earlier.",
+          "ru": "— Чей это телефон? — Может, Марка. Он тут был недавно."
+        },
+        {
+          "en": "It might be a problem with the new library version.",
+          "ru": "Возможно, проблема в новой версии библиотеки."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.chances-are",
+      "kind": "pattern",
+      "form": "Chances are …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if they'll find a parking spot downtown on Saturday. You think it's very unlikely.",
+          "ru": "Друг спрашивает, найдёт ли он парковку в центре в субботу. Ты думаешь, что вряд ли.",
+          "answer": "Chances are you won't find anything. Take the subway."
+        },
+        {
+          "en": "Your manager asks if the bug will come back. You think it probably will if you only add a quick patch.",
+          "ru": "Менеджер спрашивает, вернётся ли баг. Ты думаешь, что, скорее всего, да, если ограничиться быстрой заплаткой.",
+          "answer": "If we only patch it, chances are it'll come back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ it'll rain on the day of the picnic. It always does.",
+          "answer": "Chances are it'll rain on the day of the picnic. It always does.",
+          "ru": "Скорее всего, в день пикника пойдёт дождь. Так всегда бывает."
+        },
+        {
+          "text": "If users can't find the button in five seconds, ___ they'll just leave.",
+          "answer": "If users can't find the button in five seconds, chances are they'll just leave.",
+          "ru": "Если пользователи не найдут кнопку за пять секунд, скорее всего, они просто уйдут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask why you care about app size. Explain what users with cheap phones probably do.",
+          "ru": "На собеседовании спрашивают, почему вас волнует размер приложения. Объясни, что, скорее всего, делают пользователи с недорогими телефонами.",
+          "model": "Many users have cheap phones with little storage. Chances are they'll delete a big app first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Make a prediction about your next week that you're fairly sure about.",
+        "ru": "Сделай прогноз на следующую неделю, в котором ты почти уверен."
+      },
+      "examples": [
+        {
+          "en": "Chances are he's still asleep.",
+          "ru": "Скорее всего, он ещё спит."
+        },
+        {
+          "en": "Chances are the client won't even notice.",
+          "ru": "Скорее всего, заказчик даже не заметит."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.theres-a-good-chance",
+      "kind": "pattern",
+      "form": "There's a good chance …",
+      "variants": ["There is a good chance …", "There's a small chance …", "There's a chance …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend asks if you'll be at the party on Friday. You probably will.",
+          "ru": "Друг спрашивает, будешь ли ты на вечеринке в пятницу. Скорее всего, будешь.",
+          "answer": "There's a good chance I'll be there, yeah."
+        },
+        {
+          "en": "Your team is choosing a release date. Warn them: the Google Play review may take longer during the holidays.",
+          "ru": "Команда выбирает дату релиза. Предупреди: в праздники проверка в Google Play может занять больше времени.",
+          "answer": "There's a good chance the review will take longer during the holidays."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the flight will be delayed. Look at all this snow.",
+          "answer": "There's a good chance the flight will be delayed. Look at all this snow.",
+          "ru": "Скорее всего, рейс задержат. Посмотри, сколько снега."
+        },
+        {
+          "text": "There's a ___ it's a hardware problem, but I don't think so.",
+          "answer": "There's a small chance it's a hardware problem, but I don't think so.",
+          "ru": "Есть небольшая вероятность, что проблема в железе, но вряд ли."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if the bug you described could happen again. Say it's quite likely if nobody adds a test.",
+          "ru": "На собеседовании спрашивают, может ли описанный вами баг повториться. Скажи, что вполне вероятно, если никто не добавит тест.",
+          "model": "There's a good chance it'll happen again if nobody adds a test for it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say one thing there's a good chance you'll do this weekend.",
+        "ru": "Скажи, что ты, весьма вероятно, сделаешь в эти выходные."
+      },
+      "examples": [
+        {
+          "en": "There's a good chance we'll move next year.",
+          "ru": "Вполне вероятно, что в следующем году мы переедем."
+        },
+        {
+          "en": "There's a chance the API will change before the release.",
+          "ru": "Есть вероятность, что API поменяется до релиза."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.i-doubt",
+      "kind": "pattern",
+      "form": "I doubt …",
+      "variants": ["I really doubt …", "I seriously doubt …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "I doubt + a positive sentence means “I think it's not true”: I doubt he'll come (= he probably won't). Don't add not: I doubt he'll come, not I doubt he won't come. I doubt it is a full short answer.",
+        "ru": "I doubt + утвердительное предложение значит «вряд ли»: I doubt he'll come (= скорее всего, не придёт). Отрицание не добавляют: I doubt he'll come, а не I doubt he won't come. I doubt it — готовый короткий ответ."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if the store is still open at 11 p.m. You think it's closed.",
+          "ru": "Друг спрашивает, работает ли магазин в одиннадцать вечера. Ты думаешь, что уже закрыт.",
+          "answer": "I doubt it. It usually closes at ten."
+        },
+        {
+          "en": "Your manager asks if the client will approve the new design today. You think it's unlikely.",
+          "ru": "Менеджер спрашивает, одобрит ли заказчик новый дизайн сегодня. Ты думаешь, что вряд ли.",
+          "answer": "I doubt they'll approve it today. They always take a few days."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we'll finish before midnight.",
+          "answer": "I doubt we'll finish before midnight.",
+          "ru": "Вряд ли мы закончим до полуночи."
+        },
+        {
+          "text": "— Will it be cheaper next year? — ___ it.",
+          "answer": "— Will it be cheaper next year? — I doubt it.",
+          "ru": "— В следующем году будет дешевле? — Сомневаюсь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate thinks a library update will fix the crash. You've seen the stack trace and think the problem is in your own code. Answer.",
+          "ru": "Коллега думает, что обновление библиотеки исправит падение. Ты видел стек-трейс и считаешь, что проблема в вашем собственном коде. Ответь.",
+          "model": "I doubt the update will fix it. The stack trace points to our own code."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I doubt that she won't come.",
+          "model": "I doubt that she'll come."
+        }
+      ],
+      "own": {
+        "en": "Name something people often expect that you doubt will happen.",
+        "ru": "Назови то, чего многие ждут, а ты сомневаешься, что это случится."
+      },
+      "examples": [
+        {
+          "en": "I doubt anyone will notice.",
+          "ru": "Вряд ли кто-то заметит."
+        },
+        {
+          "en": "I really doubt it's a hardware problem.",
+          "ru": "Очень сомневаюсь, что дело в железе."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.its-likely-that",
+      "kind": "pattern",
+      "form": "It's likely that …",
+      "variants": ["It's likely to …", "… is likely to …", "… are likely to …", "It's unlikely that …", "… is unlikely to …", "… are unlikely to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Likely is an adjective, so it needs be: It's likely to rain. He's likely to be late. In American English, you'll also hear it as an adverb: He'll likely be late. Don't say He likely to be late.",
+        "ru": "Likely — прилагательное, поэтому нужен be: It's likely to rain. He's likely to be late. В американском английском встречается и как наречие: He'll likely be late. Нельзя He likely to be late."
+      },
+      "cues": [
+        {
+          "en": "Your friend asks if plane tickets will get more expensive in summer. Say it's very probable.",
+          "ru": "Друг спрашивает, подорожают ли летом билеты на самолёт. Скажи, что весьма вероятно.",
+          "answer": "It's likely that they'll go up. They always do in summer."
+        },
+        {
+          "en": "At a planning meeting, someone asks if the feature will be ready by Friday. You think it probably won't.",
+          "ru": "На планировании спрашивают, будет ли фича готова к пятнице. Ты думаешь, что, скорее всего, нет.",
+          "answer": "Honestly, it's unlikely that we'll finish by Friday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the meeting will run late.",
+          "answer": "It's likely that the meeting will run late.",
+          "ru": "Скорее всего, встреча затянется."
+        },
+        {
+          "text": "Older phones are ___ have problems with this animation.",
+          "answer": "Older phones are likely to have problems with this animation.",
+          "ru": "На старых телефонах с этой анимацией, скорее всего, будут проблемы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a system design interview, explain which part of your design will most probably be the bottleneck.",
+          "ru": "На собеседовании по системному дизайну объясни, какая часть твоей схемы, вероятнее всего, станет узким местом.",
+          "model": "It's likely that the image upload will be the bottleneck, so I'd start by compressing images on the phone."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Make two predictions about technology in the next five years.",
+        "ru": "Сделай два прогноза о технологиях на ближайшие пять лет."
+      },
+      "examples": [
+        {
+          "en": "It's likely to snow tonight.",
+          "ru": "Сегодня ночью, вероятно, пойдёт снег."
+        },
+        {
+          "en": "Users are unlikely to read a long error message.",
+          "ru": "Вряд ли пользователи будут читать длинное сообщение об ошибке."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.i-bet",
+      "kind": "pattern",
+      "form": "I bet …",
+      "variants": ["I'll bet …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend just came back from two weeks in Italy. Guess how they feel about the food at home now.",
+          "ru": "Друг только что вернулся из двух недель в Италии. Предположи, что он теперь думает о еде дома.",
+          "answer": "I bet you miss the food already."
+        },
+        {
+          "en": "The client wants “just a small change” to the design. Predict, with a smile, that it won't be small.",
+          "ru": "Заказчик хочет «совсем небольшую правку» в дизайне. С улыбкой предскажи, что она не будет маленькой.",
+          "answer": "I bet it's not going to be small."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the kids loved the zoo.",
+          "answer": "I bet the kids loved the zoo.",
+          "ru": "Детям наверняка понравилось в зоопарке."
+        },
+        {
+          "text": "___ he forgot to update the version again.",
+          "answer": "I bet he forgot to update the version again.",
+          "ru": "Спорим, он опять забыл обновить версию."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague tells you they fixed a bug the team had been hunting for two weeks. React and guess how they feel.",
+          "ru": "Коллега рассказывает, что исправил баг, который команда искала две недели. Отреагируй и предположи, что он чувствует.",
+          "model": "Wow, two weeks! I bet you're really relieved."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Make a fun bet about what a friend or a colleague is doing right now.",
+        "ru": "Поспорь в шутку, чем сейчас занят друг или коллега."
+      },
+      "examples": [
+        {
+          "en": "I bet it's going to rain the moment we leave.",
+          "ru": "Спорим, дождь пойдёт ровно тогда, когда мы выйдем."
+        },
+        {
+          "en": "I bet nobody reads these logs.",
+          "ru": "Готов поспорить, эти логи никто не читает."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.it-must-have-been",
+      "kind": "pattern",
+      "form": "It must have been …",
+      "variants": ["It must've been …", "That must have been …", "You must have …", "Someone must have …", "He must have …", "She must have …", "They must have …", "I must have …", "… must have …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "To guess about the past, use must have + V3: The streets are wet — it must have rained. Must had or must was are mistakes. In speech, it sounds like must've.",
+        "ru": "Для догадок о прошлом — must have + третья форма: The streets are wet — it must have rained. Must had или must was — ошибки. В речи звучит как must've."
+      },
+      "cues": [
+        {
+          "en": "Your friend's flight was twelve hours long, with a baby crying nearby. Show sympathy.",
+          "ru": "Перелёт друга длился двенадцать часов, а рядом плакал ребёнок. Посочувствуй.",
+          "answer": "That must have been awful. Did you sleep at all?"
+        },
+        {
+          "en": "The app crashed for everyone at 3 a.m. and then started working again. Guess the cause: a server restart.",
+          "ru": "Приложение упало у всех в три ночи, а потом снова заработало. Предположи причину: перезапуск сервера.",
+          "answer": "It must have been a server restart. Nothing changed on our side."
+        },
+        {
+          "en": "You can't find your keys. You had them in the car. Guess where they are.",
+          "ru": "Ты не можешь найти ключи. В машине они у тебя были. Предположи, где они.",
+          "answer": "I must have left them in the car."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The door was open. ___ forgotten to lock it.",
+          "answer": "The door was open. Someone must have forgotten to lock it.",
+          "ru": "Дверь была открыта. Наверное, кто-то забыл её запереть."
+        },
+        {
+          "text": "The build is green now. ___ a flaky test.",
+          "answer": "The build is green now. It must have been a flaky test.",
+          "ru": "Сборка теперь зелёная. Видимо, это был нестабильный тест."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you describe a bug that appeared only after an update. Explain what probably happened: the database migration failed.",
+          "ru": "На собеседовании ты рассказываешь о баге, который появился только после обновления. Объясни, что, скорее всего, произошло: миграция базы не прошла.",
+          "model": "The data was there, but the app couldn't read it. The migration must have failed for some users."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "He must forgot about the meeting.",
+          "model": "He must have forgotten about the meeting."
+        }
+      ],
+      "own": {
+        "en": "Think of something strange that happened recently and guess what caused it.",
+        "ru": "Вспомни что-нибудь странное, что недавно произошло, и предположи причину."
+      },
+      "examples": [
+        {
+          "en": "It must have been hard to move with two kids.",
+          "ru": "Переезжать с двумя детьми, наверное, было тяжело."
+        },
+        {
+          "en": "Someone must have changed the config last night.",
+          "ru": "Наверное, кто-то вчера вечером поменял конфиг."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.it-cant-have-been",
+      "kind": "pattern",
+      "form": "It can't have been …",
+      "variants": ["That can't have been …", "It couldn't have been …", "… can't have …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend thinks you saw a famous actor at the café. You're sure it wasn't him — he lives in another country.",
+          "ru": "Друг думает, что вы видели в кафе известного актёра. Ты уверен, что это не он: он живёт в другой стране.",
+          "answer": "It can't have been him. He lives in Australia."
+        },
+        {
+          "en": "A teammate thinks the bug came from yesterday's release. But users reported it last week.",
+          "ru": "Коллега думает, что баг появился во вчерашнем релизе. Но пользователи сообщали о нём ещё на прошлой неделе.",
+          "answer": "It can't have been yesterday's release. Users reported it last week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She ___ finished the book already. She only started it yesterday.",
+          "answer": "She can't have finished the book already. She only started it yesterday.",
+          "ru": "Не может быть, что она уже дочитала книгу. Она начала её только вчера."
+        },
+        {
+          "text": "The test ___ passed. The server was down all morning.",
+          "answer": "The test can't have passed. The server was down all morning.",
+          "ru": "Тест не мог пройти: сервер всё утро лежал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you're telling a debugging story. Explain how you ruled out the network: the requests looked fine in the logs.",
+          "ru": "На собеседовании ты рассказываешь историю отладки. Объясни, как исключил сеть: в логах запросы выглядели нормально.",
+          "model": "At first, we blamed the network. But it can't have been the network — all the requests looked fine in the logs."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a rumor you've heard and explain why it can't have been true.",
+        "ru": "Вспомни слух, который ты слышал, и объясни, почему это не могло быть правдой."
+      },
+      "examples": [
+        {
+          "en": "You can't have seen me there. I was home all evening.",
+          "ru": "Ты не мог меня там видеть: я весь вечер был дома."
+        },
+        {
+          "en": "It can't have been easy to say no to that offer.",
+          "ru": "Отказаться от такого предложения было явно непросто."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.it-might-have",
+      "kind": "pattern",
+      "form": "It might have …",
+      "variants": ["It may have …", "It could have …", "… might have …", "… may have …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Might have, may have and could have + V3 are guesses about the past when you're not sure: The package might have gone to the wrong address. Compare: must have — almost sure it happened; can't have — almost sure it didn't.",
+        "ru": "Might have, may have и could have + третья форма — догадки о прошлом без уверенности: The package might have gone to the wrong address. Сравни: must have — почти уверен, что было; can't have — почти уверен, что не было."
+      },
+      "cues": [
+        {
+          "en": "Your package didn't arrive. Guess what happened: maybe it went to your old address.",
+          "ru": "Посылка не пришла. Предположи, что случилось: может, её отправили на старый адрес.",
+          "answer": "It might have gone to my old address."
+        },
+        {
+          "en": "Users lost their settings after the update. Suggest a possible cause: the migration skipped some fields.",
+          "ru": "После обновления у пользователей пропали настройки. Предположи возможную причину: миграция пропустила некоторые поля.",
+          "answer": "The migration might have skipped some fields."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I can't find my wallet. I ___ left it at the gym.",
+          "answer": "I can't find my wallet. I might have left it at the gym.",
+          "ru": "Не могу найти кошелёк. Может, оставил его в спортзале."
+        },
+        {
+          "text": "Tom isn't answering. He ___ gone to bed early.",
+          "answer": "Tom isn't answering. He may have gone to bed early.",
+          "ru": "Том не отвечает. Может, рано лёг спать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask why a payment went through twice in your last project. Give a possible explanation.",
+          "ru": "На собеседовании спрашивают, почему в вашем прошлом проекте платёж прошёл дважды. Дай возможное объяснение.",
+          "model": "The user might have tapped the button twice, and we didn't block the second request."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Your friend hasn't replied to your message all day. Give three possible explanations.",
+        "ru": "Друг весь день не отвечает на сообщение. Предложи три возможных объяснения."
+      },
+      "examples": [
+        {
+          "en": "It might have been a mistake, but it worked out well.",
+          "ru": "Может, это и было ошибкой, но всё вышло хорошо."
+        },
+        {
+          "en": "Someone might have pushed to the wrong branch.",
+          "ru": "Возможно, кто-то запушил не в ту ветку."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.most-likely",
+      "kind": "linker",
+      "form": "Most likely, …",
+      "variants": ["Most probably, …", "More than likely, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks where you'll go on vacation. You haven't decided, but Greece is the top option.",
+          "ru": "Друг спрашивает, куда ты поедешь в отпуск. Ты ещё не решил, но Греция — главный вариант.",
+          "answer": "Most likely, Greece. We still need to book it."
+        },
+        {
+          "en": "Your manager asks why the login screen is slow. Give your strongest guess: too many network calls.",
+          "ru": "Менеджер спрашивает, почему экран входа тормозит. Назови самую вероятную причину: слишком много сетевых запросов.",
+          "answer": "Most likely, it's too many network calls at startup."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the meeting will be moved to Monday.",
+          "answer": "Most likely, the meeting will be moved to Monday.",
+          "ru": "Скорее всего, встречу перенесут на понедельник."
+        },
+        {
+          "text": "The bug is ___ in the date parser.",
+          "answer": "The bug is most likely in the date parser.",
+          "ru": "Баг, скорее всего, в разборе дат."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Our app has a memory leak. Where would you look first?” Name your most likely suspect.",
+          "ru": "На собеседовании: «В нашем приложении утечка памяти. Где бы вы посмотрели в первую очередь?» Назови самого вероятного подозреваемого.",
+          "model": "Most likely, something is holding a reference to an Activity — a listener or a static field. I'd start there."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you'll most likely do tonight.",
+        "ru": "Скажи, чем ты, скорее всего, займёшься сегодня вечером."
+      },
+      "examples": [
+        {
+          "en": "Most likely, she just forgot.",
+          "ru": "Скорее всего, она просто забыла."
+        },
+        {
+          "en": "It's most likely a caching issue.",
+          "ru": "Скорее всего, это проблема с кешем."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.theres-no-way",
+      "kind": "pattern",
+      "form": "There's no way …",
+      "variants": ["There is no way …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend thinks you can drive to the coast in two hours. You know it takes at least five.",
+          "ru": "Друг думает, что до побережья можно доехать за два часа. Ты знаешь, что минимум пять.",
+          "answer": "There's no way we'll get there in two hours. It's five at least."
+        },
+        {
+          "en": "The client wants a full redesign by Monday. Tell your manager it's impossible.",
+          "ru": "Заказчик хочет полный редизайн к понедельнику. Скажи менеджеру, что это нереально.",
+          "answer": "There's no way we can do a full redesign by Monday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I'm eating that. It smells terrible.",
+          "answer": "There's no way I'm eating that. It smells terrible.",
+          "ru": "Ни за что не буду это есть. Пахнет ужасно."
+        },
+        {
+          "text": "There's no ___ he's forty. He looks twenty-five.",
+          "answer": "There's no way he's forty. He looks twenty-five.",
+          "ru": "Не может быть, чтобы ему было сорок. Выглядит на двадцать пять."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask how long it would take to rebuild their app from scratch. They hope for a month. Be honest.",
+          "ru": "На собеседовании спрашивают, сколько займёт переписать их приложение с нуля. Они надеются на месяц. Будь честен.",
+          "model": "Honestly, there's no way to do it in a month. For an app this size, I'd say six months at least."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you'd never do — or something you can't possibly finish this week.",
+        "ru": "Назови то, чего ты ни за что не сделаешь, — или что на этой неделе тебе точно не успеть."
+      },
+      "examples": [
+        {
+          "en": "There's no way she said that.",
+          "ru": "Не может быть, чтобы она такое сказала."
+        },
+        {
+          "en": "There's no way this passed code review.",
+          "ru": "Не может быть, что это прошло код-ревью."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.i-wouldnt-be-surprised-if",
+      "kind": "pattern",
+      "form": "I wouldn't be surprised if …",
+      "variants": ["I'd be surprised if …", "I would be surprised if …", "It wouldn't surprise me if …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The trains have been late all week. Predict they'll be late tomorrow too.",
+          "ru": "Поезда всю неделю опаздывают. Предскажи, что и завтра будет так же.",
+          "answer": "I wouldn't be surprised if it's late again tomorrow."
+        },
+        {
+          "en": "A teammate asks if the new junior can finish the task in a day. You think it will take longer.",
+          "ru": "Коллега спрашивает, справится ли новый джун с задачей за день. Ты думаешь, что выйдет дольше.",
+          "answer": "I'd be surprised if he finished it in a day. It's a tricky one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ they got married next year.",
+          "answer": "I wouldn't be surprised if they got married next year.",
+          "ru": "Не удивлюсь, если в следующем году они поженятся."
+        },
+        {
+          "text": "I'd be ___ the client noticed the difference.",
+          "answer": "I'd be surprised if the client noticed the difference.",
+          "ru": "Я бы удивился, если бы заказчик заметил разницу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you think their five-year-old codebase has technical debt. Answer with a polite guess.",
+          "ru": "На собеседовании спрашивают, есть ли, по-вашему, технический долг в их пятилетнем проекте. Ответь вежливым предположением.",
+          "model": "I'd be surprised if a five-year-old app didn't have some. That's normal — the question is how you manage it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Make a prediction about a friend or colleague that wouldn't surprise you.",
+        "ru": "Сделай прогноз о друге или коллеге, который бы тебя не удивил."
+      },
+      "examples": [
+        {
+          "en": "I wouldn't be surprised if the price went up again.",
+          "ru": "Не удивлюсь, если цена снова вырастет."
+        },
+        {
+          "en": "It wouldn't surprise me if they rewrote the whole thing in a year.",
+          "ru": "Меня не удивит, если через год они всё перепишут."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.i-cant-say-for-sure",
+      "kind": "formula",
+      "form": "I can't say for sure",
+      "variants": ["I don't know for sure", "I can't tell for sure"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks how much the repair will cost. You have an idea, but you're not certain.",
+          "ru": "Друг спрашивает, сколько будет стоить ремонт. У тебя есть представление, но точно ты не знаешь.",
+          "answer": "I can't say for sure, but probably around two hundred."
+        },
+        {
+          "en": "Your manager asks if the fix solves the problem for all users. You've tested it on only two phones.",
+          "ru": "Менеджер спрашивает, решает ли исправление проблему у всех пользователей. Ты проверил только на двух телефонах.",
+          "answer": "I can't say for sure yet. I've only tested it on two phones."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, but I think the shop opens at nine.",
+          "answer": "I can't say for sure, but I think the shop opens at nine.",
+          "ru": "Точно не скажу, но, по-моему, магазин открывается в девять."
+        },
+        {
+          "text": "I don't know ___, but it looks like a memory issue.",
+          "answer": "I don't know for sure, but it looks like a memory issue.",
+          "ru": "Точно не знаю, но похоже на проблему с памятью."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How long would this feature take?” You don't know their codebase. Give an honest answer with a rough range.",
+          "ru": "На собеседовании: «Сколько времени займёт эта фича?» Ты не знаешь их кодовой базы. Дай честный ответ с примерной оценкой.",
+          "model": "I can't say for sure without seeing the code, but I'd guess two to three weeks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Answer a question about your future that you can't answer with 100% certainty.",
+        "ru": "Ответь на вопрос о своём будущем, на который нельзя ответить со стопроцентной уверенностью."
+      },
+      "examples": [
+        {
+          "en": "I can't say for sure, but I think she's moving to London.",
+          "ru": "Точно не скажу, но, кажется, она переезжает в Лондон."
+        },
+        {
+          "en": "I don't know for sure, so let me check and get back to you.",
+          "ru": "Точно не знаю — давай я проверю и вернусь к тебе."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.apparently",
+      "kind": "linker",
+      "form": "apparently",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Apparently means “I heard it” or “it seems from what people say”: Apparently, the meeting is canceled. It's not the same as Russian «очевидно» — for that, say obviously.",
+        "ru": "Apparently — «говорят; судя по всему»: Apparently, the meeting is canceled. Это не «очевидно» — «очевидно» по-английски obviously."
+      },
+      "cues": [
+        {
+          "en": "You heard from a colleague that the office will be closed on Friday. Pass on the news.",
+          "ru": "Ты слышал от коллеги, что в пятницу офис будет закрыт. Передай новость.",
+          "answer": "Apparently, the office is closed on Friday."
+        },
+        {
+          "en": "A friend asks about the new café. You haven't been there, but people say the coffee is great.",
+          "ru": "Друг спрашивает про новое кафе. Ты там не был, но говорят, кофе отличный.",
+          "answer": "I haven't been there, but apparently the coffee is great."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, it's going to snow this weekend.",
+          "answer": "Apparently, it's going to snow this weekend.",
+          "ru": "Говорят, в выходные пойдёт снег."
+        },
+        {
+          "text": "The client ___ wants to change the colors again.",
+          "answer": "The client apparently wants to change the colors again.",
+          "ru": "Заказчик, судя по всему, опять хочет поменять цвета."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the stand-up, you share news you heard from the backend team: the new API will be a week late.",
+          "ru": "На дейли ты делишься новостью от команды бэкенда: новое API будет готово на неделю позже.",
+          "model": "Quick update: apparently, the new API will be a week late, so I'll start with the UI."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it as news you heard from someone else.",
+            "ru": "Скажи это как новость, которую ты от кого-то услышал."
+          },
+          "source": "The concert is canceled.",
+          "model": "Apparently, the concert is canceled."
+        }
+      ],
+      "own": {
+        "en": "Share a piece of news you heard recently but didn't see yourself.",
+        "ru": "Поделись новостью, которую недавно услышал, но сам не видел."
+      },
+      "examples": [
+        {
+          "en": "Apparently, he's leaving the company.",
+          "ru": "Говорят, он уходит из компании."
+        },
+        {
+          "en": "Apparently, nobody uses this screen anymore.",
+          "ru": "Похоже, этим экраном уже никто не пользуется."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.it-looks-like",
+      "kind": "pattern",
+      "form": "It looks like …",
+      "variants": ["Looks like …", "It looks as if …", "It seems like …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The sky is getting dark. Make a guess about the weather.",
+          "ru": "Небо темнеет. Предположи, какая будет погода.",
+          "answer": "It looks like it's going to rain."
+        },
+        {
+          "en": "You check the crash reports: all the crashes come from one phone model. Share what you see.",
+          "ru": "Ты смотришь отчёты о падениях: все падения — на одной модели телефона. Поделись наблюдением.",
+          "answer": "It looks like all the crashes come from one phone model."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ nobody's home.",
+          "answer": "It looks like nobody's home.",
+          "ru": "Похоже, никого нет дома."
+        },
+        {
+          "text": "___ we're the first ones here.",
+          "answer": "Looks like we're the first ones here.",
+          "ru": "Похоже, мы пришли первыми."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a live coding interview, your test fails. Think out loud about the reason: the list is empty.",
+          "ru": "На собеседовании с лайв-кодингом твой тест падает. Порассуждай вслух о причине: список пустой.",
+          "model": "Hmm, it looks like the list is empty here. Let me check how I fill it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Look out of the window or at your calendar and make two guesses about today.",
+        "ru": "Посмотри в окно или в календарь и сделай две догадки о сегодняшнем дне."
+      },
+      "examples": [
+        {
+          "en": "It looks like the train is late again.",
+          "ru": "Похоже, поезд опять опаздывает."
+        },
+        {
+          "en": "Looks like the fix worked.",
+          "ru": "Похоже, исправление сработало."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.my-guess-is",
+      "kind": "pattern",
+      "form": "My guess is …",
+      "variants": ["My best guess is …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks why their plant is dying. You're no expert, but you think it gets too much water.",
+          "ru": "Друг спрашивает, почему вянет его растение. Ты не эксперт, но думаешь, что его слишком часто поливают.",
+          "answer": "My guess is you're watering it too much."
+        },
+        {
+          "en": "The team doesn't know why the app drains the battery. Share your idea: location updates.",
+          "ru": "Команда не знает, почему приложение сажает батарею. Поделись своей версией: обновления геолокации.",
+          "answer": "My guess is it's the location updates. They run every few seconds."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ they'll choose the cheaper option.",
+          "answer": "My guess is they'll choose the cheaper option.",
+          "ru": "Думаю, они выберут вариант подешевле."
+        },
+        {
+          "text": "My best ___ is it'll take two weeks.",
+          "answer": "My best guess is it'll take two weeks.",
+          "ru": "По моей оценке, это займёт недели две."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they show you a crash log you've never seen. Share your first idea about the cause.",
+          "ru": "На собеседовании тебе показывают лог падения, который ты видишь впервые. Поделись первой догадкой о причине.",
+          "model": "My guess is it's a null value from the API. The crash happens right after the response is parsed."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Guess how a friend spent last weekend.",
+        "ru": "Предположи, как друг провёл прошлые выходные."
+      },
+      "examples": [
+        {
+          "en": "My guess is she's stuck in traffic.",
+          "ru": "Думаю, она застряла в пробке."
+        },
+        {
+          "en": "My guess is the old SDK doesn't support this.",
+          "ru": "Подозреваю, что старый SDK это не поддерживает."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.it-should-be",
+      "kind": "pattern",
+      "form": "It should be …",
+      "variants": ["It should …", "That should be …", "They should be …", "It shouldn't be …", "It shouldn't …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Should is also used for expectations, not only advice: The package should arrive tomorrow = I expect it to. It shouldn't take long = I don't expect it to. It's softer than will.",
+        "ru": "Should — не только совет, но и ожидание: The package should arrive tomorrow — «по идее, придёт завтра». It shouldn't take long — «не должно занять много времени». Это мягче, чем will."
+      },
+      "cues": [
+        {
+          "en": "A friend asks when the guests will arrive. They left an hour ago, and the drive takes an hour.",
+          "ru": "Друг спрашивает, когда приедут гости. Они выехали час назад, а ехать — час.",
+          "answer": "They should be here any minute."
+        },
+        {
+          "en": "Your manager asks how long the small fix will take. You expect about an hour.",
+          "ru": "Менеджер спрашивает, сколько займёт небольшое исправление. Ты рассчитываешь примерно на час.",
+          "answer": "It shouldn't take long. An hour, maybe."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ warmer tomorrow.",
+          "answer": "It should be warmer tomorrow.",
+          "ru": "Завтра, по идее, будет теплее."
+        },
+        {
+          "text": "___ enough for everyone.",
+          "answer": "That should be enough for everyone.",
+          "ru": "Этого должно хватить на всех."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if your app works offline. Say the main features are expected to work, but the new chat screen needs checking.",
+          "ru": "На собеседовании спрашивают, работает ли ваше приложение без сети. Скажи, что основные функции по идее работают, но новый экран чата нужно проверить.",
+          "model": "It should work offline for the main features. The new chat screen I'd need to double-check."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what should happen at work or at home this week if everything goes to plan.",
+        "ru": "Скажи, что по плану должно произойти на этой неделе на работе или дома, если всё пойдёт как надо."
+      },
+      "examples": [
+        {
+          "en": "It should be fine. Don't worry.",
+          "ru": "Всё должно быть нормально, не переживай."
+        },
+        {
+          "en": "The update should fix the battery problem.",
+          "ru": "Обновление должно решить проблему с батареей."
+        }
+      ]
+    },
+    {
+      "id": "possibility-and-deduction.its-bound-to",
+      "kind": "pattern",
+      "form": "It's bound to …",
+      "variants": ["… is bound to …", "… are bound to …", "You're bound to …", "We're bound to …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend left the window open during a storm. Predict what will happen to the floor.",
+          "ru": "Друг оставил окно открытым в грозу. Предскажи, что будет с полом.",
+          "answer": "It's bound to get wet. Close the window!"
+        },
+        {
+          "en": "The team keeps adding features without tests. Warn them that bugs will certainly appear.",
+          "ru": "Команда добавляет фичи без тестов. Предупреди, что баги обязательно появятся.",
+          "answer": "Without tests, bugs are bound to appear sooner or later."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ happen sooner or later.",
+          "answer": "It's bound to happen sooner or later.",
+          "ru": "Рано или поздно это обязательно случится."
+        },
+        {
+          "text": "With so many users, someone ___ find this bug.",
+          "answer": "With so many users, someone is bound to find this bug.",
+          "ru": "При таком числе пользователей кто-нибудь обязательно найдёт этот баг."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend is afraid of making mistakes in English at an interview. Calm them down: everyone makes a few.",
+          "ru": "Друг боится ошибок в английском на собеседовании. Успокой: ошибки бывают у всех.",
+          "model": "You're bound to make a few mistakes. Everyone does. Nobody expects perfect English."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something that's bound to happen in your life soon.",
+        "ru": "Назови то, что в твоей жизни скоро обязательно произойдёт."
+      },
+      "examples": [
+        {
+          "en": "It's bound to be crowded on a holiday.",
+          "ru": "В праздник там наверняка будет толпа."
+        },
+        {
+          "en": "Big rewrites are bound to take longer than planned.",
+          "ru": "Большие переписывания неизбежно занимают больше времени, чем планировалось."
+        }
+      ]
+    }
+  ]
+}

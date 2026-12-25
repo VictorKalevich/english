@@ -1,0 +1,934 @@
+{
+  "id": "phrasal-verbs-pressure-and-choices",
+  "stage": 2,
+  "order": 500,
+  "title": {
+    "en": "Phrasal verbs for pressure and choices",
+    "ru": "Фразовые глаголы: давление и выбор"
+  },
+  "benefit": {
+    "en": "Talk about hard times, delays, arguments and offers: what you went through, what you turned down and when you didn't back down.",
+    "ru": "Рассказывать о трудных временах, задержках, спорах и предложениях: через что ты прошёл, от чего отказался и где не уступил."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-pressure-and-choices.go-through",
+      "kind": "phrasal",
+      "form": "go through …",
+      "variants": ["went through …", "going through …", "goes through …", "gone through …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Go through = live through something difficult: go through a hard time. Also “look at everything carefully, one by one”: go through the list. The object always goes after through: go through it.",
+        "ru": "Go through — переживать что-то трудное: go through a hard time. Ещё — внимательно просмотреть всё по порядку: go through the list. Дополнение всегда после through: go through it."
+      },
+      "cues": [
+        {
+          "en": "Your friend lost his job and got divorced in the same month. Explain to others why he's so quiet these days.",
+          "ru": "Друг за один месяц потерял работу и развёлся. Объясни остальным, почему он сейчас такой тихий.",
+          "answer": "He's going through a hard time right now. Let's be nice to him."
+        },
+        {
+          "en": "You can't find your bank card. You checked every pocket and every drawer, one by one. Tell your partner.",
+          "ru": "Ты не можешь найти банковскую карту. Ты по очереди проверил все карманы и все ящики. Скажи партнёру.",
+          "answer": "I went through all my pockets and drawers, and it's not there."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The company is ___ big changes right now, so everyone's a bit nervous.",
+          "answer": "The company is going through big changes right now, so everyone's a bit nervous.",
+          "ru": "Компания сейчас переживает большие перемены, поэтому все немного нервничают."
+        },
+        {
+          "text": "Call me anytime. You don't have to go ___ this alone.",
+          "answer": "Call me anytime. You don't have to go through this alone.",
+          "ru": "Звони в любое время. Тебе не обязательно переживать это в одиночку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What do you do before you send code for review?” You look carefully at every line you changed.",
+          "ru": "На собеседовании: «Что вы делаете перед тем, как отправить код на ревью?» Ты внимательно просматриваешь каждую изменённую строку.",
+          "model": "I go through every change myself first, so my teammates don't waste time on small things."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a difficult period at work or in your studies. What helped you?",
+        "ru": "Расскажи о трудном периоде на работе или в учёбе. Что тебе помогло?"
+      },
+      "examples": [
+        {
+          "en": "She went through a lot before she opened her own café.",
+          "ru": "Ей многое пришлось пережить, прежде чем она открыла своё кафе."
+        },
+        {
+          "en": "We went through forty résumés in one day.",
+          "ru": "За один день мы просмотрели сорок резюме."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.get-through",
+      "kind": "phrasal",
+      "form": "get through …",
+      "variants": [
+        "got through …",
+        "getting through …",
+        "gets through …",
+        "gotten through …",
+        "get through",
+        "got through"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get through = reach the end of something hard or long: get through the week, get through an exam. On the phone, it means “reach someone”: I can't get through to the bank. Go through = live through it; get through = you made it to the end.",
+        "ru": "Get through — выдержать, справиться и дойти до конца: get through the week, get through an exam. О звонке — дозвониться: I can't get through to the bank. Go through — переживать что-то, get through — пережить и справиться."
+      },
+      "cues": [
+        {
+          "en": "Your coworker is exhausted after a terrible week. Cheer her up: there are only two days left before the weekend.",
+          "ru": "Коллега вымоталась за ужасную неделю. Подбодри её: до выходных осталось продержаться всего два дня.",
+          "answer": "You just have to get through two more days, and then it's the weekend!"
+        },
+        {
+          "en": "You've been calling your bank for an hour, but the line is always busy. Complain to a friend.",
+          "ru": "Ты уже час звонишь в банк, но там всё время занято. Пожалуйся другу.",
+          "answer": "I've been calling the bank for an hour, and I still can't get through."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I have no idea how I'd ___ the day without coffee.",
+          "answer": "I have no idea how I'd get through the day without coffee.",
+          "ru": "Понятия не имею, как бы я дожил до вечера без кофе."
+        },
+        {
+          "text": "It's a very long book, but I finally got ___ it.",
+          "answer": "It's a very long book, but I finally got through it.",
+          "ru": "Книга очень длинная, но я её наконец осилил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “Tell me about a hard time at work.” Two people left a month before launch. You dropped extra features, helped each other and survived.",
+          "ru": "На собеседовании: «Расскажите о трудном времени на работе». За месяц до запуска ушли два человека. Вы убрали лишние функции, помогали друг другу и справились.",
+          "model": "Two people left a month before launch. We dropped the extra features, helped each other and got through it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What helps you survive a really hard week?",
+        "ru": "Что помогает тебе продержаться в по-настоящему тяжёлую неделю?"
+      },
+      "examples": [
+        {
+          "en": "We got through the whole agenda in twenty minutes.",
+          "ru": "Мы прошли всю повестку за двадцать минут."
+        },
+        {
+          "en": "My brother helped me get through my first year in college.",
+          "ru": "Брат помог мне продержаться первый год в колледже."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.give-in",
+      "kind": "phrasal",
+      "form": "give in",
+      "variants": ["gave in", "giving in", "gives in", "given in"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Give in = finally say yes after saying no for a long time: give in to the kids, give in to pressure. Give up is different: it means “stop trying.”",
+        "ru": "Give in — уступить, сдаться после долгих отказов: give in to the kids, give in to pressure. Give up — другое: «бросить, перестать пытаться»."
+      },
+      "cues": [
+        {
+          "en": "Your kids asked for a dog every day for a year. You always said no, but last week you finally said yes. Tell a coworker.",
+          "ru": "Дети целый год каждый день просили собаку. Ты всегда отказывал, но на прошлой неделе наконец согласился. Расскажи коллеге.",
+          "answer": "They asked every day for a year, and I finally gave in. We're getting a dog!"
+        },
+        {
+          "en": "Your friend hasn't eaten sugar for a month. Now she's looking at a chocolate cake and says, “Maybe just one piece.” Tell her to stay strong.",
+          "ru": "Подруга месяц не ест сладкого. Сейчас она смотрит на шоколадный торт и говорит: «Может, всего кусочек». Скажи ей, чтобы держалась.",
+          "answer": "Don't give in! You've been doing so well."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He begged for that video game for weeks until his parents ___ and bought it.",
+          "answer": "He begged for that video game for weeks until his parents gave in and bought it.",
+          "ru": "Он неделями выпрашивал эту игру, пока родители не сдались и не купили её."
+        },
+        {
+          "text": "Don't give ___ to pressure if you know the app isn't ready.",
+          "answer": "Don't give in to pressure if you know the app isn't ready.",
+          "ru": "Не поддавайся давлению, если знаешь, что приложение не готово."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What if a client pushes for a risky feature?” You don't agree right away. You explain the risks and offer a simpler version.",
+          "ru": "На собеседовании: «Что, если клиент настаивает на рискованной функции?» Ты не соглашаешься сразу, а объясняешь риски и предлагаешь вариант попроще.",
+          "model": "I don't just give in. I explain the risks and offer a simpler version."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say that this didn't happen.",
+            "ru": "Скажи, что этого не случилось."
+          },
+          "source": "She gave in and signed the contract.",
+          "model": "She didn't give in, and she didn't sign the contract."
+        }
+      ],
+      "own": {
+        "en": "What did someone have to ask you many times before you finally agreed?",
+        "ru": "О чём тебя пришлось долго просить, прежде чем ты наконец согласился?"
+      },
+      "examples": [
+        {
+          "en": "They've been arguing for weeks, and neither side wants to give in.",
+          "ru": "Они спорят уже несколько недель, и ни одна сторона не хочет уступать."
+        },
+        {
+          "en": "I wasn't hungry, but I gave in and ordered dessert.",
+          "ru": "Я был не голоден, но не устоял и заказал десерт."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.turn-down",
+      "kind": "phrasal",
+      "form": "turn … down",
+      "variants": ["turned … down", "turning … down", "turns … down"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Turn down = say no to an offer, a request or a person: turn down a job. Also “make quieter”: turn the music down. A pronoun always goes in the middle: turn it down, They turned me down.",
+        "ru": "Turn down — отклонить предложение или просьбу, отказать человеку: turn down a job. Ещё — сделать тише: turn the music down. Местоимение всегда в середине: turn it down, They turned me down — «Мне отказали»."
+      },
+      "cues": [
+        {
+          "en": "A recruiter asks about an offer you got last year. They paid well, but you said no because you didn't want to go to the office every day.",
+          "ru": "Рекрутер спрашивает про оффер, который ты получил в прошлом году. Платили хорошо, но ты отказался, потому что не хотел каждый день ездить в офис.",
+          "answer": "I turned it down because they wanted everyone in the office. The money was good, though."
+        },
+        {
+          "en": "It's midnight, and your neighbor's music is very loud. Ask him nicely to make it quieter.",
+          "ru": "Полночь, а у соседа очень громко играет музыка. Вежливо попроси сделать потише.",
+          "answer": "Hey, could you turn the music down a little? It's midnight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She ___ a job in London because she didn't want to leave her family.",
+          "answer": "She turned down a job in London because she didn't want to leave her family.",
+          "ru": "Она отказалась от работы в Лондоне, потому что не хотела уезжать от семьи."
+        },
+        {
+          "text": "I asked for a loan, but the bank turned me ___.",
+          "answer": "I asked for a loan, but the bank turned me down.",
+          "ru": "Я просил кредит, но банк мне отказал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend invites you to join her startup. You love the idea, but you have a new baby and need a stable job. Say no kindly.",
+          "ru": "Подруга зовёт тебя в свой стартап. Идея тебе очень нравится, но у тебя недавно родился ребёнок и нужна стабильная работа. Мягко откажись.",
+          "model": "It's hard to turn down an idea like this, but with a new baby, I need something stable."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it without naming who said no.",
+            "ru": "Скажи это, не называя, кто отказал."
+          },
+          "source": "The city turned down our request.",
+          "model": "Our request was turned down."
+        }
+      ],
+      "own": {
+        "en": "Tell about an offer or an invitation you said no to. Why did you do it?",
+        "ru": "Расскажи о предложении или приглашении, от которого ты отказался. Почему?"
+      },
+      "examples": [
+        {
+          "en": "Who turns down free pizza?",
+          "ru": "Кто же отказывается от бесплатной пиццы?"
+        },
+        {
+          "en": "They turned down our first design but loved the second one.",
+          "ru": "Первый вариант дизайна они отклонили, а второй им очень понравился."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.hold-out",
+      "kind": "phrasal",
+      "form": "hold out",
+      "variants": ["held out", "holding out", "holds out"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Hold out = not give in, or last long enough: The battery won't hold out. Hold out for something = wait for a better offer and not accept less: hold out for more money. Don't mix it up with hold on = wait a second.",
+        "ru": "Hold out — продержаться, не сдаться; хватить: The battery won't hold out. Hold out for — ждать лучшего и не соглашаться на меньшее: hold out for more money. Не путай с hold on — «подожди секунду»."
+      },
+      "cues": [
+        {
+          "en": "You have two job offers, but both salaries are low. A friend asks why you haven't said yes. You want to wait for a better one.",
+          "ru": "У тебя два оффера, но оба с низкой зарплатой. Друг спрашивает, почему ты до сих пор не согласился. Ты хочешь дождаться предложения получше.",
+          "answer": "I'm holding out for something better. I'm not in a hurry."
+        },
+        {
+          "en": "Your phone is at five percent, and you still need the map for an hour. Say you hope the battery will be enough.",
+          "ru": "У телефона пять процентов заряда, а карта нужна ещё час. Скажи, что надеешься, что батареи хватит.",
+          "answer": "I hope my battery holds out until we get there."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The workers ___ for higher pay and finally got it after three weeks.",
+          "answer": "The workers held out for higher pay and finally got it after three weeks.",
+          "ru": "Рабочие стояли на своём, требуя повышения зарплаты, и через три недели его добились."
+        },
+        {
+          "text": "Our water won't hold ___ much longer, so we have to go back.",
+          "answer": "Our water won't hold out much longer, so we have to go back.",
+          "ru": "Воды нам надолго не хватит, так что надо возвращаться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your brother quit smoking ten days ago, and he's ready to buy cigarettes again. Ask him to be strong a little longer: the worst part is almost over.",
+          "ru": "Брат десять дней назад бросил курить и уже готов снова купить сигареты. Попроси его потерпеть ещё немного: самое трудное почти позади.",
+          "model": "The first two weeks are the hardest. If you can hold out for a few more days, it'll get easier."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you're looking for a new job or an apartment. What would you wait for and not accept less?",
+        "ru": "Представь, что ищешь новую работу или квартиру. Чего ты готов ждать, не соглашаясь на меньшее?"
+      },
+      "examples": [
+        {
+          "en": "The owners are holding out for a better price.",
+          "ru": "Хозяева ждут, что им предложат цену получше."
+        },
+        {
+          "en": "I held out for two days, and then I ate all the chocolate.",
+          "ru": "Я продержался два дня, а потом съел весь шоколад."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.hold-up",
+      "kind": "phrasal",
+      "form": "hold … up",
+      "variants": ["held … up", "holding … up", "holds … up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Hold up = make something or someone late: What's holding up the release? About yourself, say got held up: Sorry, I got held up at work. A pronoun goes in the middle: I don't want to hold you up.",
+        "ru": "Hold up — задерживать: What's holding up the release? О себе говорят got held up: Sorry, I got held up at work — «Извини, задержался на работе». Местоимение — в середине: I don't want to hold you up."
+      },
+      "cues": [
+        {
+          "en": "You're thirty minutes late for dinner because a work meeting was too long. Apologize and explain.",
+          "ru": "Ты на полчаса опоздал на ужин, потому что рабочая встреча затянулась. Извинись и объясни.",
+          "answer": "Sorry I'm late. I got held up at work."
+        },
+        {
+          "en": "The release was planned for Monday, and now it's Wednesday. Ask the team what is causing the delay.",
+          "ru": "Релиз был запланирован на понедельник, а сегодня уже среда. Спроси команду, из-за чего задержка.",
+          "answer": "What's holding up the release?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "An accident on the bridge ___ traffic for two hours.",
+          "answer": "An accident on the bridge held up traffic for two hours.",
+          "ru": "Из-за аварии на мосту движение стояло два часа."
+        },
+        {
+          "text": "I know you have a train to catch, so I won't hold you ___.",
+          "answer": "I know you have a train to catch, so I won't hold you up.",
+          "ru": "Я знаю, что у тебя поезд, так что не буду тебя задерживать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The team lead asks why your feature isn't merged yet. Your code is ready, but it needs a backend change that isn't done.",
+          "ru": "Тимлид спрашивает, почему твоя фича ещё не влита. Твой код готов, но нужна доработка на бэкенде, а её ещё не сделали.",
+          "model": "My part is done. The backend change is holding it up, but they promised it for tomorrow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about the last time you were late. What was the reason?",
+        "ru": "Расскажи, когда ты в последний раз опоздал. Что тебя задержало?"
+      },
+      "examples": [
+        {
+          "en": "Our flight was held up by fog.",
+          "ru": "Наш рейс задержали из-за тумана."
+        },
+        {
+          "en": "One missing signature held up the whole project for a week.",
+          "ru": "Из-за одной недостающей подписи весь проект встал на неделю."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.cut-off",
+      "kind": "phrasal",
+      "form": "cut … off",
+      "variants": ["cutting … off", "cuts … off"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Cut off = stop a connection or a supply: cut off the electricity; We got cut off = the call suddenly ended. Cut someone off = interrupt them, or drive right in front of their car. The past form is the same: cut.",
+        "ru": "Cut off — отключить, прервать связь: cut off the electricity; We got cut off — «Нас разъединили». Cut someone off — перебить человека или подрезать на дороге. Прошедшее время такое же: cut."
+      },
+      "cues": [
+        {
+          "en": "Your phone call with your mom suddenly ended in the middle of a sentence. You call her again. Explain what happened.",
+          "ru": "Телефонный разговор с мамой внезапно прервался на полуслове. Ты перезваниваешь. Объясни, что случилось.",
+          "answer": "Hi, it's me again. We got cut off."
+        },
+        {
+          "en": "Your neighbor didn't pay his bills for three months, and now he has no electricity. Tell your partner what the company did.",
+          "ru": "Сосед три месяца не платил по счетам, и теперь у него нет света. Расскажи партнёру, что сделала компания.",
+          "answer": "He didn't pay his bills, so they cut off his electricity."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The flood ___ the village from the rest of the world for three days.",
+          "answer": "The flood cut off the village from the rest of the world for three days.",
+          "ru": "Из-за наводнения деревня на три дня оказалась отрезана от мира."
+        },
+        {
+          "text": "Let her finish her sentence. You keep cutting her ___.",
+          "answer": "Let her finish her sentence. You keep cutting her off.",
+          "ru": "Дай ей договорить. Ты постоянно её перебиваешь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On the highway, a car suddenly moved right in front of yours, and you almost hit it. At home, tell why you're still angry.",
+          "ru": "На шоссе перед тобой резко перестроилась машина, и ты чуть в неё не врезался. Объясни дома, почему ты до сих пор злишься.",
+          "model": "Some guy cut me off on the highway, and I almost hit him!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you do when someone interrupts you all the time on a call?",
+        "ru": "Что ты делаешь, когда на созвоне тебя постоянно перебивают?"
+      },
+      "examples": [
+        {
+          "en": "She cut off all contact with her ex.",
+          "ru": "Она прекратила всякое общение с бывшим."
+        },
+        {
+          "en": "They cut off our access to the test server by mistake.",
+          "ru": "Нам по ошибке закрыли доступ к тестовому серверу."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.step-back",
+      "kind": "phrasal",
+      "form": "step back",
+      "variants": ["stepped back", "stepping back", "steps back"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Step back = stop for a moment and look at the whole situation calmly. Step back from a job or a role = do less and let others lead. It also has the direct meaning: move away from something.",
+        "ru": "Step back — остановиться и спокойно посмотреть на ситуацию целиком. Step back from — отойти от дел, уступить роль другим. Есть и прямое значение — отойти на шаг."
+      },
+      "cues": [
+        {
+          "en": "Your friend has been fixing the same line of code for three hours, and he's angry. Advise him to pause and look at the whole problem.",
+          "ru": "Друг три часа правит одну и ту же строку кода и злится. Посоветуй сделать паузу и взглянуть на проблему целиком.",
+          "answer": "Step back for a minute and look at the whole thing. Maybe the bug isn't even there."
+        },
+        {
+          "en": "Your aunt ran the local theater for ten years. Now she wants to do less there and let younger people lead. Tell a friend.",
+          "ru": "Твоя тётя десять лет руководила местным театром. Теперь она хочет меньше им заниматься и дать дорогу молодым. Расскажи другу.",
+          "answer": "She's stepping back from the theater this year. She wants to let younger people lead."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sometimes you need to ___ and ask why you're building this at all.",
+          "answer": "Sometimes you need to step back and ask why you're building this at all.",
+          "ru": "Иногда нужно остановиться и спросить, зачем вы вообще это делаете."
+        },
+        {
+          "text": "Up close, the painting is just dots. Step ___, and you'll see a face.",
+          "answer": "Up close, the painting is just dots. Step back, and you'll see a face.",
+          "ru": "Вблизи картина — просто точки. Отойди — и увидишь лицо."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What do you do when you're stuck on a bug?” You stop coding, draw the whole flow on paper and check your ideas.",
+          "ru": "На собеседовании: «Что вы делаете, если застряли на баге?» Ты перестаёшь писать код, рисуешь всю схему на бумаге и проверяешь свои идеи.",
+          "model": "I step back, draw the whole flow on paper and check my assumptions. I usually find the mistake there."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you needed to pause and look at a situation from the outside.",
+        "ru": "Расскажи, когда тебе нужно было остановиться и посмотреть на ситуацию со стороны."
+      },
+      "examples": [
+        {
+          "en": "Step back from the edge, please!",
+          "ru": "Отойдите от края, пожалуйста!"
+        },
+        {
+          "en": "For the last demo, she stepped back and let the juniors present.",
+          "ru": "На последнем демо она отошла в сторону и дала выступить джунам."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.back-down",
+      "kind": "phrasal",
+      "form": "back down",
+      "variants": ["backed down", "backing down", "backs down"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Back down = stop insisting in an argument or a conflict, usually because the other side is strong. No object after it: She didn't back down. With a noun, add from: back down from a fight.",
+        "ru": "Back down — отступить в споре или конфликте, перестать настаивать на своём. Дополнения после него нет: She didn't back down — «Она не отступила». С существительным нужен from: back down from a fight."
+      },
+      "cues": [
+        {
+          "en": "Two of your friends are arguing about who pays for dinner. Neither of them will let the other win. Describe the scene.",
+          "ru": "Двое твоих друзей спорят, кто заплатит за ужин. Ни один не хочет уступить. Опиши эту сцену.",
+          "answer": "They've been arguing for ten minutes, and neither of them will back down."
+        },
+        {
+          "en": "Your neighbor wanted to build a fence across your yard. You showed him the documents, and he stopped insisting. Tell a friend.",
+          "ru": "Сосед хотел поставить забор через твой двор. Ты показал ему документы, и он перестал настаивать. Расскажи другу.",
+          "answer": "I showed him the documents, and he backed down."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He knew he was wrong, but he was too proud to ___.",
+          "answer": "He knew he was wrong, but he was too proud to back down.",
+          "ru": "Он знал, что неправ, но был слишком горд, чтобы отступить."
+        },
+        {
+          "text": "She never backs ___ from an argument when she has the facts.",
+          "answer": "She never backs down from an argument when she has the facts.",
+          "ru": "Она никогда не отступает в споре, если на её стороне факты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “Tell me about a disagreement with your manager.” She wanted to skip testing. You stayed firm, showed her crash numbers, and she changed the date.",
+          "ru": "На собеседовании: «Расскажите о разногласии с менеджером». Она хотела пропустить тестирование. Ты стоял на своём, показал цифры по падениям, и она перенесла дату.",
+          "model": "My manager wanted to skip testing, but I didn't back down. I showed her the crash numbers, and she moved the release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about an argument when you were sure you were right. Did you stay firm or let it go?",
+        "ru": "Расскажи о споре, в котором ты был уверен в своей правоте. Ты настоял на своём или уступил?"
+      },
+      "examples": [
+        {
+          "en": "The mayor backed down after the protests.",
+          "ru": "После протестов мэр пошёл на попятную."
+        },
+        {
+          "en": "If you know you're right, don't back down.",
+          "ru": "Если знаешь, что прав, не отступай."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.stand-out",
+      "kind": "phrasal",
+      "form": "stand out",
+      "variants": ["stood out", "standing out", "stands out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Stand out = be easy to notice, or be clearly better than others: One résumé really stood out. To compare, use from: stand out from the crowd. No object after it.",
+        "ru": "Stand out — выделяться, бросаться в глаза или быть заметно лучше других: One résumé really stood out. Для сравнения нужен from: stand out from the crowd — «выделяться из толпы»."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how to make her résumé different from two hundred others. You think a link to her own app would help.",
+          "ru": "Подруга спрашивает, как сделать так, чтобы её резюме не затерялось среди двухсот других. По-твоему, поможет ссылка на собственное приложение.",
+          "answer": "Add a link to your own app. That will make your résumé stand out."
+        },
+        {
+          "en": "You saw five apartments today. Four were ordinary, but one was special because of its huge balcony. Tell your partner.",
+          "ru": "Сегодня ты посмотрел пять квартир. Четыре обычные, а одна особенная — с огромным балконом. Расскажи партнёру.",
+          "answer": "One of them really stood out. It has a huge balcony!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The red button ___ on the white background, so nobody misses it.",
+          "answer": "The red button stands out on the white background, so nobody misses it.",
+          "ru": "Красная кнопка выделяется на белом фоне, поэтому её все замечают."
+        },
+        {
+          "text": "Everyone was in black, so her yellow dress really stood ___.",
+          "answer": "Everyone was in black, so her yellow dress really stood out.",
+          "ru": "Все были в чёрном, поэтому её жёлтое платье очень выделялось."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “Why should we choose you?” Most candidates only write code, but you've also run your own app, from design to support.",
+          "ru": "На собеседовании: «Почему мы должны выбрать вас?» Большинство кандидатов только пишут код, а ты ещё и сам вёл своё приложение — от дизайна до поддержки.",
+          "model": "I think I stand out because I've run my own app, from design to support."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask your colleague if this happened.",
+            "ru": "Спроси коллегу, было ли так."
+          },
+          "source": "One of the candidates stood out.",
+          "model": "Did any of the candidates stand out?"
+        }
+      ],
+      "own": {
+        "en": "What makes you different from other people in your job?",
+        "ru": "Чем ты выделяешься среди других людей своей профессии?"
+      },
+      "examples": [
+        {
+          "en": "I'm very tall, so I stand out in every photo.",
+          "ru": "Я очень высокий, поэтому выделяюсь на любой фотографии."
+        },
+        {
+          "en": "One review stood out from the rest: it was three pages long.",
+          "ru": "Один отзыв выделялся среди остальных: он был на три страницы."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.sum-up",
+      "kind": "phrasal",
+      "form": "sum … up",
+      "variants": ["summed … up", "summing … up", "sums … up"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Sum up = say the main points in a few words. At the end of a talk, start with To sum up, … A pronoun goes in the middle: sum it up. That sums it up = that describes it exactly.",
+        "ru": "Sum up — подвести итог, коротко сказать главное. В конце рассказа можно начать с To sum up, … Местоимение — в середине: sum it up. That sums it up — «Этим всё сказано»."
+      },
+      "cues": [
+        {
+          "en": "You've talked about your project for ten minutes in an interview. Finish with the main result in one sentence: the app is twice as fast now.",
+          "ru": "На собеседовании ты десять минут рассказывал о своём проекте. Закончи главным итогом в одной фразе: приложение стало вдвое быстрее.",
+          "answer": "To sum up, we made the app twice as fast."
+        },
+        {
+          "en": "A friend starts telling you about a three-hour movie, but your bus is coming. Ask for the story in two sentences.",
+          "ru": "Подруга начинает рассказывать про трёхчасовой фильм, но подходит твой автобус. Попроси изложить сюжет в двух фразах.",
+          "answer": "My bus is coming. Can you sum it up in two sentences?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Cheap but slow: that ___ this laptop perfectly.",
+          "answer": "Cheap but slow: that sums up this laptop perfectly.",
+          "ru": "Дешёвый, но медленный — вот и всё, что нужно знать об этом ноутбуке."
+        },
+        {
+          "text": "At the end of each chapter, the author sums ___ the main ideas.",
+          "answer": "At the end of each chapter, the author sums up the main ideas.",
+          "ru": "В конце каждой главы автор коротко повторяет главные мысли."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A long call is ending. Remind everyone of the two main decisions: the release is on Monday, and there won't be any new features.",
+          "ru": "Долгий созвон подходит к концу. Напомни всем два главных решения: релиз в понедельник, новых функций не будет.",
+          "model": "Let me sum up: we release on Monday, and we're not adding any new features."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your last year in one or two sentences.",
+        "ru": "Подведи итог прошлого года в одной-двух фразах."
+      },
+      "examples": [
+        {
+          "en": "One word sums up my weekend: lazy.",
+          "ru": "Мои выходные можно описать одним словом: лень."
+        },
+        {
+          "en": "It's hard to sum up ten years in five minutes.",
+          "ru": "Трудно уместить десять лет в пятиминутный рассказ."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.get-down-to",
+      "kind": "phrasal",
+      "form": "get down to …",
+      "variants": ["got down to …", "getting down to …", "gets down to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Get down to = start doing something seriously, often after a delay: get down to work, get down to business. After to, use a noun or an -ing verb: get down to writing, not “get down to write.”",
+        "ru": "Get down to — всерьёз взяться за дело, часто после раскачки: get down to work, get down to business. После to — существительное или глагол на -ing: get down to writing, а не get down to write."
+      },
+      "cues": [
+        {
+          "en": "The meeting started ten minutes ago, but everyone's still talking about the weekend. Say it's time for the serious part.",
+          "ru": "Встреча началась десять минут назад, но все до сих пор обсуждают выходные. Скажи, что пора перейти к делу.",
+          "answer": "Okay, everyone, let's get down to business."
+        },
+        {
+          "en": "You wanted to clean the garage all spring. This weekend you finally started. Tell a friend.",
+          "ru": "Ты всю весну собирался разобрать гараж. В эти выходные ты наконец за это взялся. Расскажи другу.",
+          "answer": "I finally got down to cleaning the garage this weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Okay, the coffee break is over. Let's ___ work.",
+          "answer": "Okay, the coffee break is over. Let's get down to work.",
+          "ru": "Так, перерыв на кофе окончен. Давайте за работу."
+        },
+        {
+          "text": "I really should get down ___ writing that report.",
+          "answer": "I really should get down to writing that report.",
+          "ru": "Мне правда пора взяться за этот отчёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how your interview prep is going. You bought three books a month ago, but you only started reading yesterday.",
+          "ru": "Друг спрашивает, как идёт подготовка к собеседованиям. Ты месяц назад купил три книги, но читать начал только вчера.",
+          "model": "Slowly. I bought three books a month ago, but I only got down to reading them yesterday."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What task have you been delaying for a long time? When will you finally start it?",
+        "ru": "Какое дело ты давно откладываешь? Когда наконец за него возьмёшься?"
+      },
+      "examples": [
+        {
+          "en": "Once the kids are asleep, I can get down to work.",
+          "ru": "Когда дети засыпают, я могу взяться за работу."
+        },
+        {
+          "en": "We talked about soccer for a while and then got down to the details.",
+          "ru": "Мы немного поговорили о футболе, а потом перешли к деталям."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.keep-on",
+      "kind": "phrasal",
+      "form": "keep on …",
+      "variants": ["kept on …", "keeping on …", "keeps on …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Keep on + -ing = continue, or do something again and again: keep on trying. It's a bit stronger than keep trying. About other people, it often sounds annoyed: He keeps on calling me. Don't say “keep on to do.”",
+        "ru": "Keep on + глагол на -ing — продолжать или делать снова и снова: keep on trying. Звучит чуть сильнее, чем keep trying. О других часто с раздражением: He keeps on calling me — «Он всё звонит и звонит». Keep on to do — ошибка."
+      },
+      "cues": [
+        {
+          "en": "After a month of guitar lessons, your friend wants to stop. But she can already play three songs. Encourage her not to stop.",
+          "ru": "После месяца занятий гитарой подруга хочет бросить. Но она уже играет три песни. Подбодри её, чтобы не останавливалась.",
+          "answer": "You can already play three songs! Just keep on practicing."
+        },
+        {
+          "en": "The same unknown number has called you eight times today. Complain to a coworker.",
+          "ru": "Сегодня тебе восемь раз звонили с одного и того же незнакомого номера. Пожалуйся коллеге.",
+          "answer": "This number keeps on calling me. It's the eighth time today!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The teacher asked him to stop, but he ___ talking.",
+          "answer": "The teacher asked him to stop, but he kept on talking.",
+          "ru": "Учитель попросил его замолчать, но он всё продолжал болтать."
+        },
+        {
+          "text": "If you keep ___ skipping lunch, you'll get sick.",
+          "answer": "If you keep on skipping lunch, you'll get sick.",
+          "ru": "Если будешь и дальше пропускать обед, заболеешь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “How did you find such a rare bug?” You didn't stop: you added logs and tried different phones until you saw it.",
+          "ru": "На собеседовании: «Как вы нашли такой редкий баг?» Ты не останавливался: добавлял логи и пробовал разные телефоны, пока его не увидел.",
+          "model": "I kept on adding logs and testing on different phones until I finally caught it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you continue to do even when it's hard? Why don't you stop?",
+        "ru": "Что ты продолжаешь делать, даже когда трудно? Почему не бросаешь?"
+      },
+      "examples": [
+        {
+          "en": "It started to rain, but we kept on walking.",
+          "ru": "Пошёл дождь, но мы шли дальше."
+        },
+        {
+          "en": "Prices keep on rising, and nobody knows when they'll stop.",
+          "ru": "Цены всё растут и растут, и никто не знает, когда это кончится."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.go-along-with",
+      "kind": "phrasal",
+      "form": "go along with …",
+      "variants": ["went along with …", "going along with …", "goes along with …", "gone along with …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Go along with = accept an idea or a decision, often when you're not 100% sure about it: go along with the plan. All three words stay together: go along with it.",
+        "ru": "Go along with — согласиться с идеей или решением, часто без особой уверенности: go along with the plan. Все три слова всегда вместе: go along with it."
+      },
+      "cues": [
+        {
+          "en": "Your friends want to go camping. You'd prefer a hotel, but you don't want to argue. Tell your partner what you'll do.",
+          "ru": "Друзья хотят в поход с палатками. Ты предпочёл бы отель, но спорить не хочешь. Скажи партнёру, как поступишь.",
+          "answer": "I'd prefer a hotel, but I'll go along with the camping idea."
+        },
+        {
+          "en": "Your team agreed to a four-week deadline. You thought it was too short but didn't argue. Now a colleague asks why.",
+          "ru": "Команда согласилась на срок в четыре недели. Тебе он казался слишком коротким, но спорить ты не стал. Теперь коллега спрашивает почему.",
+          "answer": "I thought it was too short, but I went along with it because everyone else was happy."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't love the new schedule, but I'll ___ it for now.",
+          "answer": "I don't love the new schedule, but I'll go along with it for now.",
+          "ru": "Я не в восторге от нового графика, но пока соглашусь."
+        },
+        {
+          "text": "You don't have to go along ___ everything your boss says.",
+          "answer": "You don't have to go along with everything your boss says.",
+          "ru": "Ты не обязан соглашаться со всем, что говорит начальник."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What if the team chooses a solution you don't like?” You say what worries you once, and then you accept the decision.",
+          "ru": "На собеседовании: «Что, если команда выберет решение, которое вам не нравится?» Ты один раз говоришь, что тебя беспокоит, а потом принимаешь решение команды.",
+          "model": "I share my concerns once, and then I go along with the team's decision."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you agreed with a group plan although you wanted something else.",
+        "ru": "Расскажи, как ты согласился с общим планом, хотя сам хотел другого."
+      },
+      "examples": [
+        {
+          "en": "Dad will never go along with this.",
+          "ru": "Папа ни за что на это не согласится."
+        },
+        {
+          "en": "She went along with the joke and pretended to be my boss.",
+          "ru": "Она подыграла шутке и притворилась моей начальницей."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-pressure-and-choices.step-in",
+      "kind": "phrasal",
+      "form": "step in",
+      "variants": ["stepped in", "stepping in", "steps in"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Step in = get involved to help or to stop a problem: The manager had to step in. Step in for someone = do their job because they can't. No object right after it.",
+        "ru": "Step in — вмешаться, чтобы помочь или остановить проблему: The manager had to step in. Step in for someone — подменить того, кто не может. Дополнения сразу после in нет."
+      },
+      "cues": [
+        {
+          "en": "Two kids started fighting at the playground, and their parents weren't there. You had to stop them. Tell your partner.",
+          "ru": "На детской площадке подрались двое детей, а родителей рядом не было. Тебе пришлось их разнимать. Расскажи партнёру.",
+          "answer": "Two kids started fighting, and their parents weren't there, so I had to step in."
+        },
+        {
+          "en": "A teammate got sick an hour before her talk, and you gave it instead of her. Tell a friend.",
+          "ru": "Коллега заболела за час до своего доклада, и ты выступил вместо неё. Расскажи другу.",
+          "answer": "She got sick an hour before the talk, so I stepped in for her."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The argument was getting ugly, so the team lead ___ and stopped it.",
+          "answer": "The argument was getting ugly, so the team lead stepped in and stopped it.",
+          "ru": "Спор становился неприятным, поэтому тимлид вмешался и прекратил его."
+        },
+        {
+          "text": "If nobody steps ___ to help, the library will have to close.",
+          "answer": "If nobody steps in to help, the library will have to close.",
+          "ru": "Если никто не придёт на помощь, библиотеке придётся закрыться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “How do you support junior developers?” First, they try alone. You help only if they're stuck for more than an hour.",
+          "ru": "На собеседовании: «Как вы помогаете джунам?» Сначала они пробуют сами. Ты подключаешься, только если они застряли больше чем на час.",
+          "model": "I let them try on their own first and step in if they're stuck for more than an hour."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you saw a problem between other people. Did you do anything?",
+        "ru": "Расскажи, как ты стал свидетелем чужого конфликта. Ты вмешался?"
+      },
+      "examples": [
+        {
+          "en": "The government stepped in to save the airline.",
+          "ru": "Чтобы спасти авиакомпанию, вмешалось государство."
+        },
+        {
+          "en": "Grandma steps in when we can't pick up the kids.",
+          "ru": "Когда мы не можем забрать детей, выручает бабушка."
+        }
+      ]
+    }
+  ]
+}

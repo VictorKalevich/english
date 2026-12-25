@@ -1,0 +1,3176 @@
+{
+  "stage": 2,
+  "tasks": [
+    {
+      "id": "s2.monologue.a-project-im-proud-of",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A project I am proud of",
+        "ru": "Проект, которым я горжусь"
+      },
+      "prompt": {
+        "en": "Tell the story of a project you are proud of: the situation, your role, what you did and the result in numbers.",
+        "ru": "Расскажи о проекте, которым гордишься: ситуация, твоя роль, что ты сделал и результат в цифрах."
+      },
+      "seconds": [180, 120, 60],
+      "model": "A project I'm proud of is a search screen I rebuilt a couple of years ago. A little background: it was the most popular screen in the app, and also the slowest one. Users were complaining about it in almost every review. My role was to find out why and fix it. The first thing I did was measure everything, instead of guessing. It turned out that we were loading full-size photos for tiny pictures. I also cached the results locally. Thanks to that, the screen opened in under a second, and it went from two stars to four in the reviews. The biggest takeaway was simple: measure first, then code.",
+      "keyPhrases": [
+        "star-situation-and-task.a-little-background",
+        "star-situation-and-task.were-complaining-about",
+        "star-situation-and-task.my-role-was-to",
+        "star-action-and-result.the-first-thing-i-did-was",
+        "star-action-and-result.thanks-to-that",
+        "star-action-and-result.the-biggest-takeaway-was"
+      ],
+      "checklist": [
+        {
+          "en": "Situation, task, actions, result",
+          "ru": "Ситуация, задача, действия, результат"
+        },
+        {
+          "en": "At least one number",
+          "ru": "Хотя бы одна цифра"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.a-failure",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A failure and what it taught me",
+        "ru": "Неудача и чему она меня научила"
+      },
+      "prompt": {
+        "en": "Talk about something that went wrong because of you or your team. Take responsibility and say what changed after that.",
+        "ru": "Расскажи о том, что пошло не так по вине твоей или команды. Возьми ответственность и скажи, что после этого изменилось."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I'll never forget my first big release. At the time, I was new to the team, and I wanted to impress everyone. We had a tight deadline, and I cut corners: I merged a change on Friday evening without running all the tests. The next thing I knew, my phone was ringing. People couldn't log in. We had to roll the release back, and I spent the weekend fixing it. In hindsight, I should have asked for one more day. I told the team it was on me, and nobody shouted, which was almost worse. It taught me to slow down when I'm under pressure. Since then, I've never released anything on a Friday.",
+      "keyPhrases": [
+        "telling-a-story.ill-never-forget",
+        "work-collocations-tasks-and-time.a-tight-deadline",
+        "trade-offs-and-technical-choices.cut-corners",
+        "telling-a-story.the-next-thing-i-knew",
+        "past-regrets-and-alternatives.in-hindsight",
+        "past-regrets-and-alternatives.i-should-have",
+        "star-action-and-result.it-taught-me-to"
+      ],
+      "checklist": [
+        {
+          "en": "Took responsibility without excuses",
+          "ru": "Взял ответственность без оправданий"
+        },
+        {
+          "en": "What changed afterward",
+          "ru": "Что изменилось потом"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.architecture-of-my-app",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "The architecture of an app",
+        "ru": "Архитектура приложения"
+      },
+      "prompt": {
+        "en": "Explain how an app you know is built: the main parts, how data moves, and why it was done this way.",
+        "ru": "Объясни, как устроено знакомое тебе приложение: основные части, как движутся данные и почему сделано именно так."
+      },
+      "seconds": [180, 120, 60],
+      "model": "At a high level, it's a shopping app with one activity and about fifteen screens. The app is split into feature modules, plus a few shared ones for design and networking. Each feature has its own screens, ViewModels and tests. The database is our single source of truth. So the data flows from the server to the database, and then to the screen. The idea behind this is that the app can work offline, and users never see an empty page. Of course, it comes at a cost: there's more code, and new people need time to understand it. But the logic is easy to test, and that saves us a lot of time in the long run.",
+      "keyPhrases": [
+        "explaining-architecture.at-a-high-level",
+        "explaining-architecture.the-app-is-split-into",
+        "explaining-architecture.single-source-of-truth",
+        "explaining-architecture.the-data-flows-from-to",
+        "explaining-architecture.the-idea-behind-is",
+        "trade-offs-and-technical-choices.it-comes-at-a-cost",
+        "explaining-architecture.easy-to-test"
+      ],
+      "checklist": [
+        {
+          "en": "General picture first, details later",
+          "ru": "Сначала общая картина, потом детали"
+        },
+        {
+          "en": "Why it was done this way",
+          "ru": "Почему сделано именно так"
+        },
+        {
+          "en": "One downside",
+          "ru": "Один минус"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.a-technical-decision",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A difficult technical decision",
+        "ru": "Сложное техническое решение"
+      },
+      "prompt": {
+        "en": "Describe a technical decision with no perfect answer: the options, the trade-offs, what you chose and how it worked out.",
+        "ru": "Опиши техническое решение без идеального ответа: варианты, компромиссы, что выбрал и что вышло."
+      },
+      "seconds": [180, 120, 60],
+      "model": "A few years ago, we had to decide what to do with an old app written in Java. Our options were to rewrite everything from scratch or to migrate step by step. We went back and forth for weeks. The main advantage of a full rewrite is clean code. One drawback is that you can't ship anything new for months. The deciding factor was time: we only had three developers. So we went with the slow way, one screen at a time. It was a trade-off, because for two years we lived with two styles of code. But all things considered, it was worth the effort. We never stopped releasing, and users didn't notice anything.",
+      "keyPhrases": [
+        "trade-offs-and-technical-choices.our-options-were",
+        "explaining-architecture.from-scratch",
+        "making-decisions.go-back-and-forth",
+        "trade-offs-and-technical-choices.the-main-advantage-of-is",
+        "trade-offs-and-technical-choices.one-drawback-is",
+        "making-decisions.the-deciding-factor-was",
+        "making-decisions.go-with",
+        "trade-offs-and-technical-choices.its-worth-the-effort"
+      ],
+      "checklist": [
+        {
+          "en": "At least two options compared",
+          "ru": "Сравнил не меньше двух вариантов"
+        },
+        {
+          "en": "The deciding factor",
+          "ru": "Решающий фактор"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.a-conflict-at-work",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A disagreement at work",
+        "ru": "Разногласие на работе"
+      },
+      "prompt": {
+        "en": "Tell a story about a disagreement with a colleague: what each of you wanted, how you talked it through and what you agreed on.",
+        "ru": "Расскажи о разногласии с коллегой: чего хотел каждый, как вы это обсудили и на чём сошлись."
+      },
+      "seconds": [180, 120, 60],
+      "model": "There was a time when a designer and I didn't see eye to eye. He insisted on a very complex animation, and I thought it would drain the battery and make the app slow. At first, we got off on the wrong foot: I just said no in a comment, and he took it personally. So I suggested that we hop on a call and talk it through. I tried to put myself in his shoes. He wanted the app to feel alive, and that made sense. In the end, we found a middle ground: a shorter, simpler animation. The feedback was positive, and we've worked well together since then. What I'd do differently is call him first, before writing that comment.",
+      "keyPhrases": [
+        "tension-and-conflicts-at-work.see-eye-to-eye",
+        "star-situation-and-task.insisted-on",
+        "tension-and-conflicts-at-work.get-off-on-the-wrong-foot",
+        "receiving-feedback-and-criticism.take-personally",
+        "tension-and-conflicts-at-work.put-yourself-in-shoes",
+        "tension-and-conflicts-at-work.find-a-middle-ground",
+        "star-action-and-result.what-id-do-differently-is"
+      ],
+      "checklist": [
+        {
+          "en": "Both points of view, fairly",
+          "ru": "Обе точки зрения, честно"
+        },
+        {
+          "en": "How it ended",
+          "ru": "Чем закончилось"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.why-i-want-to-change-jobs",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Why I am looking for a new job",
+        "ru": "Почему я ищу новую работу"
+      },
+      "prompt": {
+        "en": "Explain to a recruiter why you want to change jobs: what is good now, what is missing and what you are looking for.",
+        "ru": "Объясни рекрутеру, почему хочешь сменить работу: что хорошо сейчас, чего не хватает и что ты ищешь."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I've been there for four years, and I've learned a lot. The people are great, and I'd like to leave on good terms. But the product is stable now, and there isn't much room for growth. I spend most of my time on small fixes. So I'm ready for a new challenge. I'm looking for a role where I can work on architecture and talk to users more. What motivates me is seeing that my work makes a difference. I also want to use English every day, because it helps me step out of my comfort zone. It's not that I'm running away from something, it's just that I want to see what's next.",
+      "keyPhrases": [
+        "hr-motivation-and-job-change.ive-been-there-for",
+        "hr-motivation-and-job-change.room-for-growth",
+        "hr-motivation-and-job-change.im-ready-for-a-new-challenge",
+        "hr-motivation-and-job-change.im-looking-for-a-role-where",
+        "hr-motivation-and-job-change.what-motivates-me-is",
+        "hr-motivation-and-job-change.step-out-of-my-comfort-zone"
+      ],
+      "checklist": [
+        {
+          "en": "No complaints about the current company",
+          "ru": "Никаких жалоб на нынешнюю компанию"
+        },
+        {
+          "en": "What exactly you are looking for",
+          "ru": "Что именно ты ищешь"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.my-teamwork-style",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "How I work in a team",
+        "ru": "Как я работаю в команде"
+      },
+      "prompt": {
+        "en": "Describe how you work with other people: communication, code reviews, feedback, helping others.",
+        "ru": "Расскажи, как ты работаешь с людьми: общение, код-ревью, обратная связь, помощь другим."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I work best when everyone is on the same page, so I try to keep people in the loop. If I'm stuck on something for more than an hour, I say so. In code reviews, I like asking questions instead of giving orders. For example, I might write, “Is there a reason why this is public?” That way nobody gets defensive. When it comes to feedback for me, I'm open to criticism, as long as it's specific. I've had to learn that, to be fair. I used to take everything personally. My colleagues would probably say I'm reliable and a good listener. And I always try to give people credit for their ideas.",
+      "keyPhrases": [
+        "hr-motivation-and-job-change.i-work-best-when",
+        "running-and-joining-meetings.on-the-same-page",
+        "status-updates-and-standups.keep-in-the-loop",
+        "status-updates-and-standups.im-stuck-on",
+        "comparing-and-contrasting.when-it-comes-to",
+        "receiving-feedback-and-criticism.im-open-to",
+        "people-and-relationships.reliable",
+        "giving-feedback.give-credit-for"
+      ],
+      "checklist": [
+        {
+          "en": "Specific habits, not only adjectives",
+          "ru": "Конкретные привычки, а не только прилагательные"
+        },
+        {
+          "en": "One example",
+          "ru": "Один пример"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.remote-work-pros-and-cons",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Remote work: pros and cons",
+        "ru": "Удалёнка: плюсы и минусы"
+      },
+      "prompt": {
+        "en": "Discuss the pros and cons of remote work and finish with your own position.",
+        "ru": "Обсуди плюсы и минусы удалённой работы и закончи своей позицией."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I have mixed feelings about remote work. The upside is obvious: there's no commute, and you can live wherever you like. For one thing, I save almost two hours a day. On top of that, it's easier to focus at home. The downside is that you miss out on small conversations, and it's harder to get to know people. New colleagues have it worst, because they need someone to show them the ropes. It also takes discipline to set boundaries, whereas in an office, you just leave. On balance, I'm in favor of a hybrid schedule: two days together and three at home. The bottom line is, a good team works anywhere, but it needs to meet once in a while.",
+      "keyPhrases": [
+        "strong-and-soft-opinions.i-have-mixed-feelings-about",
+        "arguments-and-reasons.the-upside-is",
+        "arguments-and-reasons.for-one-thing",
+        "agreeing-and-adding-points.on-top-of-that",
+        "arguments-and-reasons.the-downside-is",
+        "comparing-and-contrasting.whereas",
+        "arguments-and-reasons.on-balance",
+        "arguments-and-reasons.the-bottom-line-is"
+      ],
+      "checklist": [
+        {
+          "en": "Both sides of the question",
+          "ru": "Обе стороны вопроса"
+        },
+        {
+          "en": "Your position at the end",
+          "ru": "Своя позиция в конце"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.ai-and-our-jobs",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "AI and our jobs",
+        "ru": "ИИ и наша работа"
+      },
+      "prompt": {
+        "en": "Say how AI is changing your job and other professions. What should people worry about, and what not?",
+        "ru": "Расскажи, как ИИ меняет твою работу и другие профессии. О чём стоит беспокоиться, а о чём нет?"
+      },
+      "seconds": [180, 120, 60],
+      "model": "AI is changing the way we work, there's no doubt about that. Personally, I use it almost every day, mainly because it's great at boring tasks: tests, simple functions, long emails. That said, I don't rely on it completely. You still have to check everything, and sometimes that's more time-consuming than doing it yourself. Will it replace developers? I doubt it. It's likely that the job will change, though. The more routine work machines do, the more important it is to understand people and make decisions. I'd argue that it's a double-edged sword: it makes life easier, but it also makes it easy to stop thinking. The key is to use it as a tool, not as a brain.",
+      "keyPhrases": [
+        "technology-in-everyday-life.ai-is-changing",
+        "strong-and-soft-opinions.personally",
+        "arguments-and-reasons.mainly-because",
+        "technology-in-everyday-life.rely-on",
+        "possibility-and-deduction.i-doubt",
+        "comparing-and-contrasting.the-more-the-more",
+        "strong-and-soft-opinions.id-argue-that",
+        "society-and-news.double-edged-sword",
+        "advice-and-obligation.the-key-is-to"
+      ],
+      "checklist": [
+        {
+          "en": "Both sides of the question",
+          "ru": "Обе стороны вопроса"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.social-media",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Social media: friend or enemy?",
+        "ru": "Соцсети: друг или враг?"
+      },
+      "prompt": {
+        "en": "Give your opinion on social media: what it gives us, what it takes away and what rules you follow.",
+        "ru": "Выскажи мнение о соцсетях: что они нам дают, что отнимают и каких правил придерживаешься ты."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I'm torn between two opinions here. On the one hand, social media helps us keep in touch. I have friends in five countries, and without it, we would lose touch in a year. On the other hand, it's easy to get addicted to it. You scroll through photos for five minutes, and before you know it, an hour is gone. What's more, fake news travels really fast there. I read somewhere that people check their phones about a hundred times a day, and I wouldn't be surprised if it's true for me. So I've decided to set a few rules. No phone at dinner, no phone in bed. It's not easy, but it's worth it.",
+      "keyPhrases": [
+        "strong-and-soft-opinions.im-torn-between",
+        "people-and-relationships.keep-in-touch",
+        "people-and-relationships.lose-touch",
+        "technology-in-everyday-life.scroll-through",
+        "agreeing-and-adding-points.whats-more",
+        "society-and-news.fake-news",
+        "society-and-news.i-read-somewhere-that",
+        "possibility-and-deduction.i-wouldnt-be-surprised-if"
+      ],
+      "checklist": [
+        {
+          "en": "Both sides of the question",
+          "ru": "Обе стороны вопроса"
+        },
+        {
+          "en": "Your own rules",
+          "ru": "Твои собственные правила"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.work-life-balance",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Work and the rest of life",
+        "ru": "Работа и остальная жизнь"
+      },
+      "prompt": {
+        "en": "Talk about how you keep a balance between work and life: what helps, what gets in the way, a time when it went wrong.",
+        "ru": "Расскажи, как ты сохраняешь баланс между работой и жизнью: что помогает, что мешает, случай, когда не вышло."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I used to think that people who talk about work-life balance were just lazy. Then I burned out. At the time, I was working long hours on two projects, and I had way too much on my plate. It wasn't until my family stopped asking when I'd be home that I realized something was wrong. Eventually, I took two weeks off and slept for most of it. Now I set boundaries. I don't check work messages after seven, unless something is really broken. I make time for sport, and I try to unplug on weekends. It keeps me sane. If I could go back, I'd learn to say no much earlier. Work will always be there tomorrow.",
+      "keyPhrases": [
+        "talking-about-work-life.work-life-balance",
+        "talking-about-work-life.burn-out",
+        "talking-about-work-life.work-long-hours",
+        "telling-a-story.it-wasnt-until-that",
+        "telling-a-story.eventually",
+        "talking-about-work-life.set-boundaries",
+        "real-conditions.unless",
+        "talking-about-work-life.unplug",
+        "past-regrets-and-alternatives.if-i-could-go-back"
+      ],
+      "checklist": [
+        {
+          "en": "What helps and what gets in the way",
+          "ru": "Что помогает и что мешает"
+        },
+        {
+          "en": "One real story",
+          "ru": "Одна реальная история"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.money-habits",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "How I deal with money",
+        "ru": "Как я обращаюсь с деньгами"
+      },
+      "prompt": {
+        "en": "Talk about your money habits: what you save for, what you splurge on, your worst and your best purchase.",
+        "ru": "Расскажи, как ты обращаешься с деньгами: на что копишь, на что не жалеешь, худшая и лучшая покупка."
+      },
+      "seconds": [180, 120, 60],
+      "model": "When it comes to money, I'm pretty careful, with a few exceptions. I shop around before I buy anything expensive, and I hardly ever pay full price. At the moment I'm saving up for a trip to Japan. But I do splurge on good coffee and good chairs. My worst purchase was a drone. It was an impulse buy, it cost me a fortune, and I used it twice. What a waste of money! My best one was a bike. It wasn't cheap, but it was worth every penny, because I ride it every single day. As a rule of thumb, I wait a week before buying something big. If I still want it, I go ahead.",
+      "keyPhrases": [
+        "money-and-shopping.shop-around",
+        "money-and-shopping.save-up-for",
+        "money-and-shopping.splurge-on",
+        "money-and-shopping.impulse-buy",
+        "money-and-shopping.cost-a-fortune",
+        "money-and-shopping.a-waste-of-money",
+        "money-and-shopping.worth-every-penny",
+        "idioms-at-work-and-in-talk.a-rule-of-thumb"
+      ],
+      "checklist": [
+        {
+          "en": "Two purchases compared",
+          "ru": "Сравнил две покупки"
+        },
+        {
+          "en": "One personal rule",
+          "ru": "Одно своё правило"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.healthy-habits",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Staying healthy with a desk job",
+        "ru": "Здоровье при сидячей работе"
+      },
+      "prompt": {
+        "en": "Talk about health: how you take care of yourself with a desk job, what works, what does not and what you would like to change.",
+        "ru": "Расскажи о здоровье: как заботишься о себе при сидячей работе, что получается, что нет и что хочется изменить."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I sit for most of the day, so I have to think about my health. A year ago I was totally out of shape. My back hurt, and I got tired walking up the stairs. I didn't want to rush into anything, so I started small: a ten-minute walk after lunch. Then I started hitting the gym twice a week. I've also cut down on sugar, although I still have a sweet tooth. The hardest part is sleep. I know I should get enough sleep, but I always find one more episode to watch. It's easier said than done, right? My doctor says the key is to be patient. So I'm not trying to lose weight fast. I just want to feel good in ten years.",
+      "keyPhrases": [
+        "health-and-wellbeing.out-of-shape",
+        "making-decisions.rush-into",
+        "health-and-wellbeing.hit-the-gym",
+        "health-and-wellbeing.cut-down-on",
+        "food-and-eating-out.sweet-tooth",
+        "health-and-wellbeing.get-enough-sleep",
+        "everyday-idioms.easier-said-than-done",
+        "advice-and-obligation.the-key-is-to"
+      ],
+      "checklist": [
+        {
+          "en": "Before and now",
+          "ru": "Как было и как стало"
+        },
+        {
+          "en": "What still does not work",
+          "ru": "Что пока не получается"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.a-trip-that-went-wrong",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A trip that went wrong",
+        "ru": "Поездка, которая пошла не по плану"
+      },
+      "prompt": {
+        "en": "Tell a travel story where everything went wrong. Build it up step by step and finish with how it all ended.",
+        "ru": "Расскажи историю о поездке, где всё пошло не так. Развивай её шаг за шагом и закончи тем, чем всё обернулось."
+      },
+      "seconds": [180, 120, 60],
+      "model": "It all started when we booked the cheapest flight we could find. By the time we got to the airport, it had already been delayed by four hours. We had a layover in Istanbul, and of course, we missed our second flight. To make matters worse, my suitcase went to another country. So there I was, at two in the morning, in shorts, in a city where it was snowing. All of a sudden, an older man at the next table started laughing. The same thing had happened to him the day before. He told us about a tiny hotel nearby, and we ended up spending two amazing days there. Long story short, the trip was a disaster, and it's one of my favorite memories.",
+      "keyPhrases": [
+        "telling-a-story.it-all-started-when",
+        "travel-and-getting-around.a-layover",
+        "telling-a-story.to-make-matters-worse",
+        "telling-a-story.so-there-i-was",
+        "telling-a-story.all-of-a-sudden",
+        "telling-a-story.long-story-short"
+      ],
+      "checklist": [
+        {
+          "en": "Tension grows step by step",
+          "ru": "Напряжение растёт шаг за шагом"
+        },
+        {
+          "en": "Past perfect for what happened earlier",
+          "ru": "Past perfect для того, что случилось раньше"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.a-place-worth-visiting",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A place worth visiting",
+        "ru": "Место, куда стоит съездить"
+      },
+      "prompt": {
+        "en": "Recommend a place to a foreign friend: how to get there, what to do, what to avoid and when to go.",
+        "ru": "Посоветуй место другу-иностранцу: как добраться, чем заняться, чего избегать и когда ехать."
+      },
+      "seconds": [180, 120, 60],
+      "model": "If you get the chance, go to the mountains in the north of Scotland. It's a bit off the beaten path, but nothing beats that view. The best thing to do is rent a car, since public transportation is slow there. It's a three-hour drive from the capital. I'd recommend going in early fall, when it's still warm and there are fewer people. Travel light, because you'll walk a lot. I'd avoid the restaurants on the main square: they're tourist traps. Have dinner at a family guesthouse instead. It might not look like much, but the home-cooked food is by far the best in the country. And make sure you have cash with you.",
+      "keyPhrases": [
+        "travel-and-getting-around.off-the-beaten-path",
+        "comparing-and-contrasting.nothing-beats",
+        "advice-and-obligation.the-best-thing-to-do-is",
+        "travel-and-getting-around.public-transportation",
+        "travel-and-getting-around.its-a-drive",
+        "advice-and-obligation.id-recommend",
+        "travel-and-getting-around.travel-light",
+        "advice-and-obligation.id-avoid",
+        "comparing-and-contrasting.by-far-the",
+        "advice-and-obligation.make-sure"
+      ],
+      "checklist": [
+        {
+          "en": "How to get there, what to do, what to avoid",
+          "ru": "Как добраться, чем заняться, чего избегать"
+        },
+        {
+          "en": "At least three specific details",
+          "ru": "Не меньше трёх конкретных деталей"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.someone-i-look-up-to",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A person I look up to",
+        "ru": "Человек, на которого я равняюсь"
+      },
+      "prompt": {
+        "en": "Describe a person you look up to: what they are like, what they did and how they influenced you.",
+        "ru": "Опиши человека, на которого равняешься: какой он, что сделал и как на тебя повлиял."
+      },
+      "seconds": [180, 120, 60],
+      "model": "Someone I really look up to is my grandmother. She raised four kids, worked as a nurse, and still had time for everyone. She's down-to-earth and has a great sense of humor. She can be a bit stubborn, but in a good way. When she was sixty-five, she decided to learn to use a computer. Everyone told her not to bother. A year later, she was sending us photos every day. She always says it's better late than never. I take after her in some ways: I don't give up easily, and I love feeding people. Whenever I think that I'm too old or too busy to learn something new, I think of her.",
+      "keyPhrases": [
+        "people-and-relationships.look-up-to",
+        "people-and-relationships.raise-kids",
+        "people-and-relationships.down-to-earth",
+        "people-and-relationships.a-sense-of-humor",
+        "people-and-relationships.can-be-a-bit",
+        "everyday-idioms.better-late-than-never",
+        "people-and-relationships.take-after"
+      ],
+      "checklist": [
+        {
+          "en": "Character shown through actions",
+          "ru": "Характер через поступки"
+        },
+        {
+          "en": "How this person influenced you",
+          "ru": "Как человек на тебя повлиял"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.friendship-over-time",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "How friendships change",
+        "ru": "Как меняется дружба"
+      },
+      "prompt": {
+        "en": "Talk about how friendships change over the years: school friends, work friends, how to stay close.",
+        "ru": "Поговори о том, как дружба меняется с годами: школьные друзья, друзья с работы, как не потерять связь."
+      },
+      "seconds": [180, 120, 60],
+      "model": "When you're a kid, it's easy to make friends. You like the same game, and that's enough. As an adult, you have to make time for people, or you lose touch. My best friend and I go way back: we met when we were seven. We don't have a lot in common anymore, to be honest. He sells houses, and I write code. But when I had a hard year, he was there for me every week. I've made good friends at work too, although it's different. Some of them disappear as soon as you change jobs. I guess the point is, friendship isn't about how often you talk. It's about who picks up the phone at three in the morning.",
+      "keyPhrases": [
+        "people-and-relationships.make-friends",
+        "work-collocations-tasks-and-time.make-time-for",
+        "people-and-relationships.lose-touch",
+        "people-and-relationships.we-go-way-back",
+        "people-and-relationships.have-a-lot-in-common",
+        "people-and-relationships.be-there-for",
+        "arguments-and-reasons.the-point-is"
+      ],
+      "checklist": [
+        {
+          "en": "Then and now compared",
+          "ru": "Сравнил «тогда» и «сейчас»"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "A clear conclusion at the end",
+          "ru": "Ясный вывод в конце"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.changing-my-mind",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A time I changed my mind",
+        "ru": "Когда я изменил мнение"
+      },
+      "prompt": {
+        "en": "Talk about something you used to be sure of and then changed your mind about. What convinced you?",
+        "ru": "Расскажи о том, в чём ты был уверен, а потом изменил мнение. Что тебя убедило?"
+      },
+      "seconds": [180, 120, 60],
+      "model": "I'm a firm believer in pair programming now, but it wasn't always like that. I used to think that it was a waste of time and that real work happens alone. Then a colleague asked me to try it for a week. I doubted it would help, but I said yes just to be polite. On the second day, she found a mistake that I would have looked for until Friday. What's more, I learned three new shortcuts just by watching her. That's when I started to see it differently. I'm not saying it always works. For simple tasks, it's overkill. But for tricky ones, two heads are way better than one. Looking back, I was wrong, and I'm glad I was.",
+      "keyPhrases": [
+        "strong-and-soft-opinions.im-a-firm-believer-in",
+        "agreeing-and-adding-points.whats-more",
+        "telling-a-story.thats-when",
+        "trade-offs-and-technical-choices.its-overkill",
+        "comparing-and-contrasting.way-better-than"
+      ],
+      "checklist": [
+        {
+          "en": "Before, turning point, now",
+          "ru": "До, поворотный момент, теперь"
+        },
+        {
+          "en": "What convinced you",
+          "ru": "Что тебя убедило"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.if-i-had-a-year-off",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "If I had a year off",
+        "ru": "Если бы у меня был свободный год"
+      },
+      "prompt": {
+        "en": "Imagine you have a year off with enough money. What would you do, where would you live, what would you learn?",
+        "ru": "Представь, что у тебя свободный год и достаточно денег. Чем бы ты занялся, где бы жил, чему бы научился?"
+      },
+      "seconds": [180, 120, 60],
+      "model": "If I had a whole year off, I would start by sleeping for a month. Seriously. Then I'd travel, but slowly: I'd rather spend three months in one place than see ten cities in ten days. In an ideal world, I'd live in a small town by the sea and learn to sail. It would be great if my friends could join me for a few weeks. I'd also build something of my own, a small app that nobody asked for, just for fun. Would I get bored? Chances are I would, by the end of summer. I wouldn't quit programming completely. But if it were up to me, everyone would get a year like that once in their life.",
+      "keyPhrases": [
+        "hypotheticals-second-conditional.if-i-had-i-would",
+        "hypotheticals-second-conditional.in-an-ideal-world",
+        "hypotheticals-second-conditional.it-would-be-great-if",
+        "possibility-and-deduction.chances-are",
+        "hypotheticals-second-conditional.i-wouldnt",
+        "hypotheticals-second-conditional.if-it-were-up-to-me"
+      ],
+      "checklist": [
+        {
+          "en": "Would, not will",
+          "ru": "Would, а не will"
+        },
+        {
+          "en": "At least three specific details",
+          "ru": "Не меньше трёх конкретных деталей"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.a-regret",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Something I would do differently",
+        "ru": "Что я бы сделал иначе"
+      },
+      "prompt": {
+        "en": "Talk about a decision you regret a little. What happened, what should you have done and what is different now?",
+        "ru": "Расскажи о решении, о котором немного жалеешь. Что случилось, как надо было поступить и что изменилось?"
+      },
+      "seconds": [180, 120, 60],
+      "model": "I wish I had started speaking English earlier. At school I was good at grammar, so I thought I was fine. I could have joined a speaking club at university, but I was too shy. Then, at my first interview in English, I understood every question and couldn't answer any of them. I learned that lesson the hard way. If I had practiced speaking, I would have gotten that job. It's a shame, because the job was a perfect fit. But what's done is done. In hindsight, it was useful, because it pushed me to practice every day. If I were to give advice to my younger self, I'd say: make mistakes out loud, and make them early.",
+      "keyPhrases": [
+        "past-regrets-and-alternatives.i-wish-i-had",
+        "past-regrets-and-alternatives.i-could-have",
+        "past-regrets-and-alternatives.learn-the-hard-way",
+        "past-regrets-and-alternatives.its-a-shame",
+        "hr-motivation-and-job-change.its-a-good-fit",
+        "past-regrets-and-alternatives.whats-done-is-done",
+        "past-regrets-and-alternatives.in-hindsight"
+      ],
+      "checklist": [
+        {
+          "en": "Should have, could have, would have",
+          "ru": "Should have, could have, would have"
+        },
+        {
+          "en": "What is different now",
+          "ru": "Что изменилось теперь"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.city-problems",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Problems of a big city",
+        "ru": "Проблемы большого города"
+      },
+      "prompt": {
+        "en": "Talk about the main problems of a big city: traffic, prices, ecology. Suggest at least one solution.",
+        "ru": "Поговори о главных проблемах большого города: пробки, цены, экология. Предложи хотя бы одно решение."
+      },
+      "seconds": [180, 120, 60],
+      "model": "If you ask people in my city what's wrong with it, they'll all say the same thing: traffic. I get stuck in traffic almost every day. The root cause of the problem is that buses are slow, so everyone drives. The cost of living is another issue. A growing number of young people can't afford to rent an apartment near their work, which means they have to drive even more. I think the government should invest in public transportation first. One thing we could try is separate lanes for buses. It worked in other cities. It's not a quick fix, of course. But in the long run, people tend to choose whatever is faster and cheaper.",
+      "keyPhrases": [
+        "travel-and-getting-around.stuck-in-traffic",
+        "problems-and-solutions.the-root-cause-of",
+        "money-and-shopping.cost-of-living",
+        "society-and-news.a-growing-number-of",
+        "society-and-news.the-government-should",
+        "problems-and-solutions.one-thing-we-could-try-is",
+        "arguments-and-reasons.in-the-long-run",
+        "society-and-news.people-tend-to"
+      ],
+      "checklist": [
+        {
+          "en": "Problem, cause, solution",
+          "ru": "Проблема, причина, решение"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.climate-and-me",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "The environment and my habits",
+        "ru": "Экология и мои привычки"
+      },
+      "prompt": {
+        "en": "Give your opinion: can one person make a difference for the environment? Talk about your own habits honestly.",
+        "ru": "Выскажи мнение: может ли один человек что-то изменить для природы? Честно расскажи о своих привычках."
+      },
+      "seconds": [180, 120, 60],
+      "model": "Climate change is a controversial topic at our family dinners. My brother says that one person can't make a difference, and I see his point, but I don't fully agree. It's true to some extent: big companies affect the planet much more than I do. Even so, small habits add up when millions of people have them. In my case, it's simple things. I have a reusable cup, I take the train instead of flying, and I try not to let food go bad. I'm not perfect. I still order in too often, and it all comes in plastic. We take clean water and air for granted. I guess I'd rather do something small than nothing at all.",
+      "keyPhrases": [
+        "society-and-news.climate-change",
+        "society-and-news.a-controversial-topic",
+        "work-collocations-projects-and-results.make-a-difference",
+        "society-and-news.affect",
+        "explaining-architecture.reusable",
+        "food-and-eating-out.go-bad",
+        "food-and-eating-out.order-in",
+        "society-and-news.take-for-granted"
+      ],
+      "checklist": [
+        {
+          "en": "A clear opinion at the start",
+          "ru": "Ясное мнение в начале"
+        },
+        {
+          "en": "Honest about your own habits",
+          "ru": "Честно о своих привычках"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.generations",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Different generations",
+        "ru": "Разные поколения"
+      },
+      "prompt": {
+        "en": "Compare your generation with your parents or with younger people: work, money, technology, values.",
+        "ru": "Сравни своё поколение с родителями или с теми, кто моложе: работа, деньги, техника, ценности."
+      },
+      "seconds": [180, 120, 60],
+      "model": "Things have changed a lot since my parents were young. Compared to them, my generation changes jobs all the time. My father worked at one factory for thirty years, whereas I've already had four jobs. The main difference is what we expect. For them, a job was a way to make a living. We also want it to be interesting. The younger generation goes even further: they set boundaries from day one, and I kind of envy them. When it comes to technology, my mom is surprisingly tech-savvy. She video-calls me more than I call her. I don't think one generation is better than another. It's a bit like comparing apples and oranges.",
+      "keyPhrases": [
+        "society-and-news.things-have-changed-a-lot",
+        "comparing-and-contrasting.compared-to",
+        "comparing-and-contrasting.whereas",
+        "comparing-and-contrasting.the-main-difference-is",
+        "talking-about-work-life.make-a-living",
+        "society-and-news.the-younger-generation",
+        "technology-in-everyday-life.tech-savvy",
+        "comparing-and-contrasting.apples-and-oranges"
+      ],
+      "checklist": [
+        {
+          "en": "At least three points of comparison",
+          "ru": "Не меньше трёх пунктов сравнения"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.learning-new-tech",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "How I learn new technologies",
+        "ru": "Как я осваиваю новые технологии"
+      },
+      "prompt": {
+        "en": "Explain how you keep up with new technologies: sources, practice, how you choose what is worth learning.",
+        "ru": "Объясни, как ты следишь за новыми технологиями: источники, практика, как выбираешь, что стоит учить."
+      },
+      "seconds": [180, 120, 60],
+      "model": "It's hard to keep up with the latest tools, because there's something new every week. So I don't even try to learn everything. I read two newsletters, and I ask myself one question: does it solve a problem I actually have? If so, I build something small with it. I'm a hands-on person, and I can't learn just by reading. For instance, I learned Compose by rewriting one old screen of my side project. It took me a weekend, and the result was terrible, but I understood the main ideas. If it works out, I show it to the team and suggest trying it in a low-risk place. I don't put all my eggs in one basket. Tools change, but good basics stay.",
+      "keyPhrases": [
+        "technology-in-everyday-life.keep-up-with-the-latest",
+        "real-conditions.if-so",
+        "idioms-at-work-and-in-talk.hands-on",
+        "examples-and-clarifying.for-instance",
+        "talking-about-work-life.side-project",
+        "real-conditions.if-it-works-out",
+        "idioms-at-work-and-in-talk.all-your-eggs-in-one-basket"
+      ],
+      "checklist": [
+        {
+          "en": "Sources, practice, choice",
+          "ru": "Источники, практика, выбор"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.explain-something-complex",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Explain something complex simply",
+        "ru": "Объясни сложное просто"
+      },
+      "prompt": {
+        "en": "Choose a complex topic from your job and explain it to a person who knows nothing about it. Use a comparison from everyday life.",
+        "ru": "Выбери сложную тему из работы и объясни её человеку, который в ней не разбирается. Используй сравнение из жизни."
+      },
+      "seconds": [180, 120, 60],
+      "model": "Let's say you're in a restaurant. You don't go to the kitchen to cook, right? You tell the waiter what you want, and the waiter brings it. Now think of an API. It's a bit like that waiter. The app on your phone is the guest, and the server is the kitchen. The way it works is the app sends a request, for instance, “Give me the weather in Boston,” and the server sends back an answer. The app has no idea what's going on under the hood, and it doesn't need to. In other words, the two sides only agree on the menu. If something isn't on the menu, you can't order it. To put it simply, an API is a list of things you're allowed to ask for. Does that make sense?",
+      "keyPhrases": [
+        "examples-and-clarifying.lets-say",
+        "examples-and-clarifying.its-a-bit-like",
+        "explaining-architecture.the-way-it-works-is",
+        "explaining-architecture.under-the-hood",
+        "examples-and-clarifying.in-other-words",
+        "examples-and-clarifying.to-put-it-simply",
+        "examples-and-clarifying.does-that-make-sense"
+      ],
+      "checklist": [
+        {
+          "en": "No technical words without an explanation",
+          "ru": "Ни одного термина без объяснения"
+        },
+        {
+          "en": "A comparison from everyday life",
+          "ru": "Сравнение из жизни"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.a-funny-story",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A funny or embarrassing story",
+        "ru": "Смешная или неловкая история"
+      },
+      "prompt": {
+        "en": "Tell a funny or embarrassing story from your life. Make the listener wait for the ending.",
+        "ru": "Расскажи смешную или неловкую историю из жизни. Заставь слушателя ждать развязки."
+      },
+      "seconds": [180, 120, 60],
+      "model": "You'll never guess what happened to me on a video call. We were in the middle of a serious meeting when my cat jumped on the table. No big deal, right? At first, nobody noticed. Then she stepped on the keyboard, and all of a sudden, I was sharing my screen. And on my screen, there was a list called “Reasons to skip this meeting.” I wanted to disappear. There was silence for about ten seconds. The funny thing is, the first person to laugh was my boss. She said that reason number four was a really good point. Needless to say, I close everything before calls now. And that's how we got rid of our Thursday meeting.",
+      "keyPhrases": [
+        "telling-a-story.youll-never-guess",
+        "narrative-tenses-in-stories.we-were-in-the-middle-of-when",
+        "telling-a-story.at-first",
+        "telling-a-story.all-of-a-sudden",
+        "telling-a-story.the-funny-thing-is",
+        "telling-a-story.needless-to-say",
+        "telling-a-story.and-thats-how"
+      ],
+      "checklist": [
+        {
+          "en": "The ending is a surprise",
+          "ru": "Развязка — сюрприз"
+        },
+        {
+          "en": "Linkers of time in the story",
+          "ru": "Связки времени в рассказе"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.news-and-trust",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "News and trust",
+        "ru": "Новости и доверие"
+      },
+      "prompt": {
+        "en": "Talk about how you follow the news: which sources you trust, how you check facts, whether you ever take a break from the news.",
+        "ru": "Расскажи, как ты следишь за новостями: каким источникам доверяешь, как проверяешь факты, делаешь ли перерывы."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I follow the news, but not as closely as I used to. A few years ago, I checked it every hour, and it was really bad for my mental health. Now I read it once a day, in the morning. When some story is all over the news, I try not to jump to conclusions. I look at two or three sources that usually disagree with each other. If all of them say the same thing, it's likely that it's true. I take social media with a grain of salt, especially photos. Nowadays, anyone can make a fake picture in a minute. And once in a while, I take a week off from the news. Nothing terrible has happened because of that so far.",
+      "keyPhrases": [
+        "society-and-news.follow-the-news",
+        "comparing-and-contrasting.its-not-as-as",
+        "health-and-wellbeing.mental-health",
+        "society-and-news.all-over-the-news",
+        "everyday-idioms.jump-to-conclusions",
+        "possibility-and-deduction.its-likely-that",
+        "idioms-at-work-and-in-talk.take-it-with-a-grain-of-salt",
+        "society-and-news.nowadays"
+      ],
+      "checklist": [
+        {
+          "en": "Your sources and how you check facts",
+          "ru": "Твои источники и как проверяешь факты"
+        },
+        {
+          "en": "A clear opinion at the start",
+          "ru": "Ясное мнение в начале"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.persuade-your-team",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Persuade your team",
+        "ru": "Убеди свою команду"
+      },
+      "prompt": {
+        "en": "Your team does not want to spend time on tests or refactoring. Persuade them: reasons, objections, a small first step.",
+        "ru": "Команда не хочет тратить время на тесты или рефакторинг. Убеди её: доводы, ответы на возражения, маленький первый шаг."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I'd like to talk about the elephant in the room: our tests. We have almost none, and it takes us two days to check every release by hand. I know we're all swamped, and I hear you when you say there's no time. But when you think about it, we're already losing that time. Last month, we rolled back two releases. I'm not suggesting that we stop everything and write tests for a month. What if we cover only the payment screen first? It's low-hanging fruit: it's small, and it breaks the most often. If it helps, we go on. If it doesn't, we drop the idea, and there are no hard feelings. It's worth a shot, isn't it?",
+      "keyPhrases": [
+        "idioms-at-work-and-in-talk.the-elephant-in-the-room",
+        "talking-about-work-life.im-swamped",
+        "arguments-and-reasons.when-you-think-about-it",
+        "android-topics-in-conversation.roll-back",
+        "problems-and-solutions.what-if-we",
+        "idioms-at-work-and-in-talk.low-hanging-fruit",
+        "tension-and-conflicts-at-work.no-hard-feelings",
+        "problems-and-solutions.its-worth-a-shot"
+      ],
+      "checklist": [
+        {
+          "en": "Answered an objection",
+          "ru": "Ответил на возражение"
+        },
+        {
+          "en": "A small first step",
+          "ru": "Маленький первый шаг"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.project-status-report",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A project report to managers",
+        "ru": "Отчёт о проекте для руководства"
+      },
+      "prompt": {
+        "en": "Report on a project to managers: what is done, the numbers, the risks and what you need from them.",
+        "ru": "Отчитайся о проекте перед руководством: что сделано, цифры, риски и что тебе от них нужно."
+      },
+      "seconds": [180, 120, 60],
+      "model": "Let me start with the big picture: we're on track to launch in March. Three out of four features are done, and the last one is in progress. Now the numbers. Since the beta started, the crash rate has dropped to half a percent, and the number of active testers has doubled. The main risk is the payment provider. We're waiting on their approval, and it's taking longer than expected. Worst case, we'd have to launch without subscriptions and add them two weeks later. What we need from you is a decision by Friday: do we go live without them, or do we move the date? I'd suggest keeping the date. I'll keep you posted.",
+      "keyPhrases": [
+        "idioms-at-work-and-in-talk.the-big-picture",
+        "status-updates-and-standups.on-track",
+        "numbers-and-trends.out-of",
+        "status-updates-and-standups.in-progress",
+        "numbers-and-trends.drop-to",
+        "numbers-and-trends.double",
+        "status-updates-and-standups.im-waiting-on",
+        "status-updates-and-standups.its-taking-longer-than-expected",
+        "real-conditions.worst-case",
+        "status-updates-and-standups.go-live",
+        "status-updates-and-standups.ill-keep-you-posted"
+      ],
+      "checklist": [
+        {
+          "en": "Done, numbers, risk, request",
+          "ru": "Сделано, цифры, риск, просьба"
+        },
+        {
+          "en": "At least one number",
+          "ru": "Хотя бы одна цифра"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.monologue.ideal-weekend-food",
+      "stage": 2,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Food and memories",
+        "ru": "Еда и воспоминания"
+      },
+      "prompt": {
+        "en": "Talk about food from your childhood, your favorite place to eat out and a dish you will never love.",
+        "ru": "Расскажи о еде из детства, о любимом месте, где поесть, и о блюде, которое ты никогда не полюбишь."
+      },
+      "seconds": [180, 120, 60],
+      "model": "The smell of apple pie always reminds me of my grandparents' kitchen. We didn't eat out when I was a kid, so everything was home-cooked. I was a picky eater: I didn't eat onions, fish, or anything green. These days I eat almost everything, but I still can't stand olives. People say it's an acquired taste, and I've been trying to acquire it for ten years. When I'm too tired to make dinner, I go to a tiny noodle place near my house. There are only four tables, and you can't make a reservation. But a bowl of hot soup there really hits the spot, especially in winter. If I ever move away, I'll miss that soup more than the apartment.",
+      "keyPhrases": [
+        "people-and-relationships.reminds-me-of",
+        "food-and-eating-out.eat-out",
+        "food-and-eating-out.home-cooked",
+        "food-and-eating-out.picky-eater",
+        "food-and-eating-out.acquired-taste",
+        "food-and-eating-out.make-dinner",
+        "food-and-eating-out.make-a-reservation",
+        "food-and-eating-out.hits-the-spot"
+      ],
+      "checklist": [
+        {
+          "en": "Smells, tastes, places",
+          "ru": "Запахи, вкусы, места"
+        },
+        {
+          "en": "At least three specific details",
+          "ru": "Не меньше трёх конкретных деталей"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.viewmodel-and-rotation",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "What happens on rotation?",
+        "ru": "Что происходит при повороте экрана?"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"What happens when the user rotates the phone, and how do you keep the data?\" Explain simply.",
+        "ru": "Интервьюер спрашивает: «Что происходит, когда пользователь поворачивает телефон, и как вы сохраняете данные?» Объясни просто."
+      },
+      "seconds": [60],
+      "model": "By default, Android destroys the activity and creates it again with the new layout. So anything you keep only in the activity is gone. That's why I keep the screen state in a ViewModel, which survives configuration changes. But it doesn't survive if the system kills the app in the background. In that case, you need something else. For small things, such as the text in a search field, I use the saved state. For real data, I use the database. To put it simply: ViewModel for rotation, saved state for small things, database for everything important.",
+      "keyPhrases": [
+        "android-topics-in-conversation.survive-a-configuration-change",
+        "android-topics-in-conversation.in-the-background",
+        "real-conditions.in-that-case",
+        "examples-and-clarifying.such-as",
+        "examples-and-clarifying.to-put-it-simply"
+      ],
+      "checklist": [
+        {
+          "en": "Simple words, short sentences",
+          "ru": "Простые слова, короткие предложения"
+        },
+        {
+          "en": "Mentioned what a ViewModel does not cover",
+          "ru": "Сказал, чего ViewModel не решает"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.coroutines-and-threads",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Why coroutines?",
+        "ru": "Зачем нужны корутины?"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Why do you use coroutines instead of plain threads?\" Give two reasons and an example.",
+        "ru": "Интервьюер спрашивает: «Почему вы используете корутины, а не обычные потоки?» Назови две причины и приведи пример."
+      },
+      "seconds": [60],
+      "model": "For one thing, coroutines are light. You can start thousands of them, whereas a thousand threads would eat all the memory. Another reason is that the code is easy to read: it looks like normal step-by-step code, even though it doesn't block the main thread. For example, I can load a user and then their orders in two lines, without callbacks. What's more, when the user leaves the screen, the scope cancels everything automatically. One drawback is that it's easy to do something wrong with exceptions, so I handle errors in one place.",
+      "keyPhrases": [
+        "arguments-and-reasons.for-one-thing",
+        "comparing-and-contrasting.whereas",
+        "arguments-and-reasons.another-reason-is",
+        "android-topics-in-conversation.block-the-main-thread",
+        "trade-offs-and-technical-choices.one-drawback-is",
+        "android-topics-in-conversation.handle-errors"
+      ],
+      "checklist": [
+        {
+          "en": "Two reasons and one drawback",
+          "ru": "Две причины и один минус"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.slow-startup",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "The app starts slowly",
+        "ru": "Приложение долго запускается"
+      },
+      "prompt": {
+        "en": "An interviewer says: \"Our app takes five seconds to open. What would you do?\" Think out loud and explain your plan.",
+        "ru": "Интервьюер говорит: «Наше приложение открывается пять секунд. Что бы вы сделали?» Рассуждай вслух и объясни план."
+      },
+      "seconds": [90],
+      "model": "Let me think out loud for a second. First, I'd measure the app startup time on a cheap phone, because numbers from a new phone don't tell you much. My first instinct would be to check what runs before the first screen. Chances are there are five or six libraries starting at the same time, and most of them can wait. Then I'd look for anything that blocks the main thread, like reading files. Another option would be to show cached data first and update it later. I'd fix one thing at a time and measure again. And to make sure it doesn't get slow again, I'd add a startup test to our release checks.",
+      "keyPhrases": [
+        "thinking-out-loud.let-me-think-out-loud",
+        "android-topics-in-conversation.app-startup-time",
+        "thinking-out-loud.my-first-instinct-would-be-to",
+        "possibility-and-deduction.chances-are",
+        "android-topics-in-conversation.block-the-main-thread",
+        "thinking-out-loud.another-option-would-be"
+      ],
+      "checklist": [
+        {
+          "en": "Measure first",
+          "ru": "Сначала измерить"
+        },
+        {
+          "en": "A plan in steps",
+          "ru": "План по шагам"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.find-a-memory-leak",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Finding a memory leak",
+        "ru": "Поиск утечки памяти"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"How do you find and fix a memory leak?\" Describe your steps and one typical cause.",
+        "ru": "Интервьюер спрашивает: «Как вы находите и исправляете утечку памяти?» Опиши шаги и одну типичную причину."
+      },
+      "seconds": [60],
+      "model": "First, I try to reproduce the bug: I open and close the same screen ten times and watch the memory. If it keeps growing, there's a memory leak. Then I narrow it down with the profiler or a library like LeakCanary, which shows who's still holding the screen. A good example is a listener that somebody added and never removed. The object lives longer than the activity, so the activity can't be cleaned up. The fix is usually one line. The tricky part is finding it. After that, I check the similar screens, since the same mistake is often in more than one place.",
+      "keyPhrases": [
+        "android-topics-in-conversation.reproduce-a-bug",
+        "android-topics-in-conversation.memory-leak",
+        "problems-and-solutions.narrow-down",
+        "examples-and-clarifying.a-good-example-is",
+        "problems-and-solutions.the-tricky-part-is"
+      ],
+      "checklist": [
+        {
+          "en": "Steps in order",
+          "ru": "Шаги по порядку"
+        },
+        {
+          "en": "One typical cause",
+          "ru": "Одна типичная причина"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.design-offline-mode",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Design an offline mode",
+        "ru": "Спроектируй офлайн-режим"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"How would you make our notes app work without the internet?\" Clarify the task and suggest a design.",
+        "ru": "Интервьюер спрашивает: «Как бы вы сделали, чтобы наше приложение для заметок работало без интернета?» Уточни задачу и предложи решение."
+      },
+      "seconds": [90],
+      "model": "Let me make sure I understand the problem: users should be able to read and edit notes with no connection, right? Can I assume that one person can use two devices? Okay. I'd make the local database the single source of truth. The screen only reads from there. When the user changes a note, we save it locally and mark it as not synced. Then a background job sends the changes when the connection is back. The edge case here is a conflict: the same note edited on two devices. One approach would be to keep the latest version. It's simple, but you could lose text. So for notes, I'd keep both copies and let the user choose.",
+      "keyPhrases": [
+        "thinking-out-loud.let-me-make-sure-i-understand-the-problem",
+        "thinking-out-loud.can-i-assume-that",
+        "explaining-architecture.single-source-of-truth",
+        "thinking-out-loud.the-edge-case-here-is",
+        "thinking-out-loud.one-approach-would-be-to"
+      ],
+      "checklist": [
+        {
+          "en": "Asked questions before the solution",
+          "ru": "Задал вопросы до решения"
+        },
+        {
+          "en": "Named an edge case",
+          "ru": "Назвал крайний случай"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.compose-or-xml",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Compose or XML?",
+        "ru": "Compose или XML?"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Would you use Compose or XML layouts for a new project? And for an old one?\" Compare and give your opinion.",
+        "ru": "Интервьюер спрашивает: «Для нового проекта вы бы выбрали Compose или XML? А для старого?» Сравни и выскажи мнение."
+      },
+      "seconds": [60],
+      "model": "For a new project, it's a no-brainer: I'd go with Compose. There's less code, and it's much easier to make reusable components. Compared to XML, you also see the whole screen in one place. For an old project, it depends on the use case. If the screens work and nobody touches them, let's leave them as they are. It makes sense to write new screens in Compose and migrate from XML step by step. The downside is that for some time the team has to know both. But the two work together pretty well, so there's no need to rewrite everything at once.",
+      "keyPhrases": [
+        "idioms-at-work-and-in-talk.a-no-brainer",
+        "making-decisions.go-with",
+        "explaining-architecture.reusable",
+        "comparing-and-contrasting.compared-to",
+        "trade-offs-and-technical-choices.it-depends-on-the-use-case",
+        "arguments-and-reasons.the-downside-is",
+        "advice-and-obligation.theres-no-need-to"
+      ],
+      "checklist": [
+        {
+          "en": "A clear opinion at the start",
+          "ru": "Ясное мнение в начале"
+        },
+        {
+          "en": "Different answers for new and old projects",
+          "ru": "Разные ответы для нового и старого проекта"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.testing-strategy",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "What do you test?",
+        "ru": "Что ты тестируешь?"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"What do you cover with tests, and what don't you?\" Explain your priorities.",
+        "ru": "Интервьюер спрашивает: «Что вы покрываете тестами, а что нет?» Объясни свои приоритеты."
+      },
+      "seconds": [60],
+      "model": "I write unit tests for business logic first, because that's where mistakes cost the most. Prices, dates, permissions, things like that. I make sure we cover edge cases, like an empty list or no connection. For the UI, I have just a few tests for the main paths, for instance login and payment. They're slow, and they break easily, so having hundreds of them is overkill. I don't test simple code that only passes data from one place to another. It's a trade-off, really. As a rule of thumb, if a bug ever comes back, it gets a test.",
+      "keyPhrases": [
+        "android-topics-in-conversation.write-unit-tests",
+        "code-review-conversations.cover-edge-cases",
+        "examples-and-clarifying.for-instance",
+        "trade-offs-and-technical-choices.its-overkill",
+        "arguments-and-reasons.its-a-trade-off",
+        "idioms-at-work-and-in-talk.a-rule-of-thumb"
+      ],
+      "checklist": [
+        {
+          "en": "What you test and what you do not",
+          "ru": "Что тестируешь и что нет"
+        },
+        {
+          "en": "Explained why",
+          "ru": "Объяснил почему"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.legacy-code",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Working with legacy code",
+        "ru": "Работа со старым кодом"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"How do you feel about legacy code?\" Be honest and say how you work with it.",
+        "ru": "Интервьюер спрашивает: «Как вы относитесь к старому коду?» Ответь честно и расскажи, как ты с ним работаешь."
+      },
+      "seconds": [60],
+      "model": "I don't mind it, honestly. Legacy code usually means that the product has users and makes money. The key is to change it in small steps. Before I touch anything, I write a few tests, so I know if I break something. Then I tidy up only the part I'm working on. I'd avoid big rewrites, unless there's really no other way. And I try not to judge the authors. Whenever I see something strange, I ask the team, “Is there a reason why it was done this way?” Nine times out of ten, there is.",
+      "keyPhrases": [
+        "explaining-architecture.legacy-code",
+        "advice-and-obligation.the-key-is-to",
+        "code-review-conversations.tidy-up",
+        "advice-and-obligation.id-avoid",
+        "real-conditions.unless",
+        "code-review-conversations.is-there-a-reason-why"
+      ],
+      "checklist": [
+        {
+          "en": "A direct answer in the first sentence",
+          "ru": "Прямой ответ в первом предложении"
+        },
+        {
+          "en": "Your working method",
+          "ru": "Твой способ работы"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.crash-after-release",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "A crash after a release",
+        "ru": "Падение после релиза"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"You released a new version an hour ago, and crashes are going up. What do you do?\" Explain step by step.",
+        "ru": "Интервьюер спрашивает: «Час назад вы выпустили новую версию, и число падений растёт. Что вы делаете?» Объясни по шагам."
+      },
+      "seconds": [90],
+      "model": "The first thing I'd do is stop the rollout, so no more people get the new version. Then I'd check the numbers: how many users are affected, on which phones, on which screen. If the new code is behind a feature flag, I just turn it off, and we have time to think calmly. If not, we need to roll it back or send a quick fix. Meanwhile, I'd give the support team and my manager a heads-up, because users will start writing to them. Once things are stable, I'd look for the root cause of the crash. After that, we'd talk about how to catch it earlier next time, without looking for someone to blame.",
+      "keyPhrases": [
+        "society-and-news.affect",
+        "android-topics-in-conversation.behind-a-feature-flag",
+        "android-topics-in-conversation.roll-back",
+        "problems-and-solutions.a-quick-fix",
+        "telling-a-story.meanwhile",
+        "status-updates-and-standups.a-heads-up",
+        "problems-and-solutions.the-root-cause-of"
+      ],
+      "checklist": [
+        {
+          "en": "Users first, cause later",
+          "ru": "Сначала пользователи, потом причина"
+        },
+        {
+          "en": "Told other people",
+          "ru": "Предупредил других"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.estimate-a-task",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "How long will it take?",
+        "ru": "Сколько это займёт?"
+      },
+      "prompt": {
+        "en": "A manager asks: \"How long will the new profile screen take?\" You don't know all the details. Give an honest estimate.",
+        "ru": "Менеджер спрашивает: «Сколько займёт новый экран профиля?» Ты знаешь не все детали. Дай честную оценку."
+      },
+      "seconds": [60],
+      "model": "Off the top of my head, roughly two weeks. But I can't say for sure until I see the final design. It comes down to one thing: is the server part ready? If so, it could be done in a week. If not, we'll be waiting on the backend team, and it might take three. Give me a day to look into it. I'll split it into small tasks, and tomorrow by end of day you'll have a better number. Worst case, we can ship the basic version first and add photo editing later. Would that work for you?",
+      "keyPhrases": [
+        "thinking-out-loud.off-the-top-of-my-head",
+        "numbers-and-trends.roughly",
+        "possibility-and-deduction.i-cant-say-for-sure",
+        "making-decisions.it-comes-down-to",
+        "status-updates-and-standups.im-waiting-on",
+        "work-collocations-tasks-and-time.by-end-of-day",
+        "real-conditions.worst-case"
+      ],
+      "checklist": [
+        {
+          "en": "A range, not one number",
+          "ru": "Диапазон, а не одно число"
+        },
+        {
+          "en": "What it depends on",
+          "ru": "От чего это зависит"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.code-review-approach",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Your code review style",
+        "ru": "Твой стиль код-ревью"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"What do you pay attention to in a code review?\" Explain what matters to you and how you write comments.",
+        "ru": "Интервьюер спрашивает: «На что вы обращаете внимание на код-ревью?» Объясни, что для тебя важно и как ты пишешь комментарии."
+      },
+      "seconds": [60],
+      "model": "First I look at the big picture: does this change solve the problem, and is it in the right place? Then I check the edge cases and the tests. Style comes last, because a linter can do that. When I leave a comment, I try to be clear about how serious it is. If it's a matter of taste, I write “nit” or “not a blocker, but…” If something is hard to read, I suggest a better version instead of just complaining. I also say when I like something. And if we've exchanged more than three comments about one line, I just call the person. It saves time and nerves.",
+      "keyPhrases": [
+        "idioms-at-work-and-in-talk.the-big-picture",
+        "code-review-conversations.leave-a-comment",
+        "code-review-conversations.its-a-matter-of-taste",
+        "giving-feedback.nit",
+        "code-review-conversations.its-hard-to-read",
+        "work-collocations-projects-and-results.save-time"
+      ],
+      "checklist": [
+        {
+          "en": "What matters most",
+          "ru": "Что важнее всего"
+        },
+        {
+          "en": "How you phrase comments",
+          "ru": "Как формулируешь замечания"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.live-coding-aloud",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Live coding out loud",
+        "ru": "Задача вслух"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"How would you find the first repeated word in a long text?\" Solve it out loud, without code.",
+        "ru": "Интервьюер спрашивает: «Как найти первое повторяющееся слово в длинном тексте?» Реши вслух, без кода."
+      },
+      "seconds": [90],
+      "model": "Okay, let me make sure I understand the problem. I read the text from left to right, and I return the first word that I've already seen, correct? Can I assume that “The” and “the” are the same word? Good. Let me start with a simple solution: for each word, I check all the words before it. It works, but it's slow for a long text. Let me try a different approach. I keep a set of the words I've seen. For every new word, I check if it's in the set. If it is, that's the answer. If not, I add it. So we go through the text only once. The edge case here is a text without repeated words. In that case, I'd return null. Am I on the right track?",
+      "keyPhrases": [
+        "thinking-out-loud.let-me-make-sure-i-understand-the-problem",
+        "thinking-out-loud.can-i-assume-that",
+        "thinking-out-loud.let-me-start-with-a-simple-solution",
+        "thinking-out-loud.let-me-try-a-different-approach",
+        "thinking-out-loud.the-edge-case-here-is",
+        "thinking-out-loud.am-i-on-the-right-track"
+      ],
+      "checklist": [
+        {
+          "en": "Never silent for more than five seconds",
+          "ru": "Не молчал дольше пяти секунд"
+        },
+        {
+          "en": "A simple solution, then a better one",
+          "ru": "Простое решение, потом лучше"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.smooth-list",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "A list that is not smooth",
+        "ru": "Список, который тормозит"
+      },
+      "prompt": {
+        "en": "An interviewer says: \"Users complain that our photo feed is jumpy. Where would you start?\" Name possible causes and how you would check them.",
+        "ru": "Интервьюер говорит: «Пользователи жалуются, что лента с фото дёргается. С чего бы вы начали?» Назови возможные причины и как их проверить."
+      },
+      "seconds": [60],
+      "model": "The first thing that comes to mind is images. If we load huge photos into small boxes, that alone could be the problem. It could also be some heavy work in every list item, or, in Compose, too many recompositions. I wouldn't guess, though. I'd run the app on an old phone in a release build, because debug builds are always slower, and record what happens while I scroll. Then I'd fix the biggest problem first and compare the numbers. Smooth scrolling is one of those things nobody notices until it's gone, so it's worth the effort.",
+      "keyPhrases": [
+        "thinking-out-loud.the-first-thing-that-comes-to-mind-is",
+        "possibility-and-deduction.it-could-be",
+        "hypotheticals-second-conditional.i-wouldnt",
+        "android-topics-in-conversation.smooth-scrolling",
+        "trade-offs-and-technical-choices.its-worth-the-effort"
+      ],
+      "checklist": [
+        {
+          "en": "At least two possible causes",
+          "ru": "Не меньше двух возможных причин"
+        },
+        {
+          "en": "How you would check",
+          "ru": "Как бы ты проверил"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.technical-debt",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Technical debt",
+        "ru": "Технический долг"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"How do you deal with technical debt when the business only wants new features?\" Share your approach.",
+        "ru": "Интервьюер спрашивает: «Как вы справляетесь с техническим долгом, когда бизнес хочет только новые функции?» Поделись подходом."
+      },
+      "seconds": [60],
+      "model": "I don't think technical debt is always bad. Sometimes a solution that's good enough for now is the right choice, as long as everyone knows about it. The problem is when nobody keeps track of it. So we had a list, and every sprint we spent about a fifth of our time on it. What worked was explaining it in business terms. I didn't say, “This code is ugly.” I said, “Because of this module, every new payment method takes three weeks instead of one.” Thanks to that, managers started asking about the list themselves. You have to strike a balance between speed and quality.",
+      "keyPhrases": [
+        "trade-offs-and-technical-choices.technical-debt",
+        "trade-offs-and-technical-choices.good-enough-for-now",
+        "real-conditions.as-long-as",
+        "work-collocations-tasks-and-time.keep-track-of",
+        "star-action-and-result.what-worked-was",
+        "star-action-and-result.thanks-to-that",
+        "trade-offs-and-technical-choices.strike-a-balance-between"
+      ],
+      "checklist": [
+        {
+          "en": "Talked in business terms",
+          "ru": "Говорил на языке бизнеса"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.choose-a-library",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Choosing a library",
+        "ru": "Выбор библиотеки"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"How do you decide whether to add a new library to the project?\" List your criteria.",
+        "ru": "Интервьюер спрашивает: «Как вы решаете, добавлять ли в проект новую библиотеку?» Перечисли критерии."
+      },
+      "seconds": [60],
+      "model": "First, I ask if we need it at all. If it's fifty lines of code, I'd rather write it myself. On the other hand, I don't want to reinvent the wheel for things like networking or images. Then I look at who maintains it, how often it gets updated, and whether or not it's compatible with our Kotlin version. I also check the size, since users notice that. If I had to choose between a fancy new library and a proven solution, I'd pick the proven one for anything important. And I'd decouple it from the rest of the app with a small interface, just in case we need to replace it one day.",
+      "keyPhrases": [
+        "trade-offs-and-technical-choices.reinvent-the-wheel",
+        "real-conditions.whether-or-not",
+        "android-topics-in-conversation.be-compatible-with",
+        "hypotheticals-second-conditional.if-i-had-to-id",
+        "trade-offs-and-technical-choices.a-proven-solution",
+        "explaining-architecture.decouple-from",
+        "real-conditions.just-in-case"
+      ],
+      "checklist": [
+        {
+          "en": "At least three criteria",
+          "ru": "Не меньше трёх критериев"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.tight-deadline-story",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Working under pressure",
+        "ru": "Работа в условиях спешки"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Tell me about a time when you had a very tight deadline.\" Use the STAR structure.",
+        "ru": "Интервьюер просит: «Расскажите о случае, когда у вас были очень сжатые сроки». Используй структуру STAR."
+      },
+      "seconds": [90],
+      "model": "There was a time when a new law forced us to change the sign-up screen, and we only had ten days to do it. There was a lot at stake: without the change, the app could be removed from the store. I was asked to lead the Android part. I started by cutting the task down to the minimum. Instead of a new design, we used the old one with one extra step. I also asked a tester to join us on the first day, not the last. We were under pressure, but we managed to finish two days early. The biggest takeaway was that a short list of priorities beats working overtime.",
+      "keyPhrases": [
+        "star-situation-and-task.there-was-a-time-when",
+        "star-situation-and-task.we-only-had-to",
+        "star-situation-and-task.there-was-a-lot-at-stake",
+        "star-situation-and-task.i-was-asked-to",
+        "star-action-and-result.i-started-by",
+        "work-collocations-tasks-and-time.under-pressure",
+        "star-action-and-result.we-managed-to",
+        "star-action-and-result.the-biggest-takeaway-was"
+      ],
+      "checklist": [
+        {
+          "en": "Situation, task, actions, result",
+          "ru": "Ситуация, задача, действия, результат"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.disagree-with-a-manager",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Disagreeing with a manager",
+        "ru": "Несогласие с руководителем"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Have you ever disagreed with your manager? What did you do?\" Tell the story calmly and fairly.",
+        "ru": "Интервьюер спрашивает: «Бывало, что вы не соглашались с руководителем? Что вы сделали?» Расскажи спокойно и честно."
+      },
+      "seconds": [90],
+      "model": "Yes, this happened when we were planning a big release before the holidays. My manager wanted to launch the product on December 23rd. I thought it was too risky, because half of the team would be on vacation. I asked for a short call and said, “I see your point, but my only concern is that nobody will be there if something breaks.” I suggested that we release it to five percent of the users in December and to everyone in January. She thought it over and agreed. The result was good: we found one serious bug in those two weeks. I think it worked because I didn't just say no. I came with another option.",
+      "keyPhrases": [
+        "star-situation-and-task.this-happened-when",
+        "polite-disagreement.i-see-your-point-but",
+        "giving-feedback.my-only-concern-is",
+        "star-action-and-result.i-suggested-that-we",
+        "star-action-and-result.the-result-was"
+      ],
+      "checklist": [
+        {
+          "en": "Situation, task, actions, result",
+          "ru": "Ситуация, задача, действия, результат"
+        },
+        {
+          "en": "Respect for the other side",
+          "ru": "Уважение к другой стороне"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.criticism-you-received",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Criticism you received",
+        "ru": "Критика в твой адрес"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Tell me about some criticism you received. How did you react?\"",
+        "ru": "Интервьюер просит: «Расскажите о критике, которую вы получили. Как вы отреагировали?»"
+      },
+      "seconds": [60],
+      "model": "A colleague once told me that my pull requests were too big and hard to follow. At first, I got defensive. I thought, well, the feature is big, so what can I do? But then I looked at the numbers: my reviews were taking twice as long as everyone else's. Point taken. So I started splitting my work into small parts, no more than three hundred lines each. Now people review my code on the same day. I actually thanked him later. I've learned to wait a day before I answer criticism. Most of the time, there's something useful in it.",
+      "keyPhrases": [
+        "giving-feedback.hard-to-follow",
+        "receiving-feedback-and-criticism.get-defensive",
+        "comparing-and-contrasting.twice-as-as",
+        "receiving-feedback-and-criticism.point-taken"
+      ],
+      "checklist": [
+        {
+          "en": "Honest first reaction",
+          "ru": "Честная первая реакция"
+        },
+        {
+          "en": "What you changed",
+          "ru": "Что ты изменил"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.helping-a-junior",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Helping a junior",
+        "ru": "Помощь джуниору"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Have you ever helped a junior developer grow?\" Give a specific example.",
+        "ru": "Интервьюер спрашивает: «Вы когда-нибудь помогали расти начинающему разработчику?» Приведи конкретный пример."
+      },
+      "seconds": [60],
+      "model": "Yes, last year a junior joined our team, and I helped her learn the ropes. For the first two weeks, we had a short call every morning. I made sure that her first task was small but real, so she could ship a feature in her first week. When she got stuck, I tried not to give her the answer right away. I'd ask, “What have you tried so far?” In code reviews, I explained the reasons, not just the rules. Half a year later, she took the lead on a whole screen, and she needed almost no help. It was really rewarding. And to be honest, it taught me to explain things more simply.",
+      "keyPhrases": [
+        "idioms-at-work-and-in-talk.learn-the-ropes",
+        "star-action-and-result.i-made-sure-that",
+        "work-collocations-projects-and-results.ship-a-feature",
+        "star-situation-and-task.i-took-the-lead-on",
+        "talking-about-work-life.rewarding",
+        "star-action-and-result.it-taught-me-to"
+      ],
+      "checklist": [
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "The result for that person",
+          "ru": "Результат для этого человека"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.five-years",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Where do you see yourself in five years?",
+        "ru": "Кем ты видишь себя через пять лет?"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Where do you see yourself in five years?\" Be specific but flexible.",
+        "ru": "Интервьюер спрашивает: «Кем вы видите себя через пять лет?» Ответь конкретно, но гибко."
+      },
+      "seconds": [60],
+      "model": "It's hard to say exactly, because our industry changes so fast. But I see myself still close to the code. I want to grow as a technical expert, someone who helps the team make good decisions about architecture. I'm not sure management is for me, although I enjoy helping juniors. So the next step in my career would probably be a tech lead role on a small team. If I get the chance, I'd also like to speak at conferences. What I'm sure about is that I don't want to be doing the same things in the same way.",
+      "keyPhrases": [
+        "strong-and-soft-opinions.its-hard-to-say",
+        "hr-motivation-and-job-change.i-see-myself",
+        "hr-motivation-and-job-change.i-want-to-grow-as",
+        "hr-motivation-and-job-change.the-next-step-in-my-career",
+        "real-conditions.if-i-get-the-chance"
+      ],
+      "checklist": [
+        {
+          "en": "A direct answer in the first sentence",
+          "ru": "Прямой ответ в первом предложении"
+        },
+        {
+          "en": "Goals that fit the job",
+          "ru": "Цели, которые подходят к вакансии"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.why-our-company",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Why our company?",
+        "ru": "Почему именно мы?"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Why do you want to work for us?\" The company makes an app for learning music. Show that you prepared.",
+        "ru": "Интервьюер спрашивает: «Почему вы хотите работать у нас?» Компания делает приложение для обучения музыке. Покажи, что подготовился."
+      },
+      "seconds": [60],
+      "model": "What attracted me to your company is the product itself. I've been playing the guitar for a few years, so I know how hard it is to practice every day. I've done some reading about your team, and I like that you release small updates every week instead of one huge update a year. I also tried the app last night. The lessons are great, and I noticed that the sound has a small delay on my phone. That's exactly the kind of problem I'd love to work on. So I think it's a good fit: it matches my experience, and it's something I'd use myself.",
+      "keyPhrases": [
+        "hr-motivation-and-job-change.what-attracted-me-to-is",
+        "hr-motivation-and-job-change.ive-done-some-reading-about",
+        "giving-feedback.i-noticed-that",
+        "hr-motivation-and-job-change.its-a-good-fit",
+        "hr-motivation-and-job-change.it-matches-my-experience"
+      ],
+      "checklist": [
+        {
+          "en": "Specific facts about the company",
+          "ru": "Конкретные факты о компании"
+        },
+        {
+          "en": "What you can give them",
+          "ru": "Что ты можешь им дать"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.why-leaving",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Why are you leaving?",
+        "ru": "Почему ты уходишь?"
+      },
+      "prompt": {
+        "en": "A recruiter asks: \"Why are you leaving your current job?\" Stay positive and don't complain.",
+        "ru": "Рекрутер спрашивает: «Почему вы уходите с нынешней работы?» Говори позитивно и не жалуйся."
+      },
+      "seconds": [60],
+      "model": "Nothing dramatic, really. I've been there for three years, I like my team, and I want to leave on good terms. But the project is in its final phase, so there aren't many new things to build. I feel like I'm ready for a new challenge. I'm looking for a role where I can work on a growing product and make a bigger impact. I also miss working with people from different countries. When I saw your job post, it looked like a great next step.",
+      "keyPhrases": [
+        "hr-motivation-and-job-change.ive-been-there-for",
+        "hr-motivation-and-job-change.i-left-on-good-terms",
+        "hr-motivation-and-job-change.im-ready-for-a-new-challenge",
+        "hr-motivation-and-job-change.im-looking-for-a-role-where",
+        "hr-motivation-and-job-change.make-a-bigger-impact"
+      ],
+      "checklist": [
+        {
+          "en": "No complaints",
+          "ru": "Без жалоб"
+        },
+        {
+          "en": "What you want next",
+          "ru": "Чего ты хочешь дальше"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.salary-expectations",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Your salary expectations",
+        "ru": "Зарплатные ожидания"
+      },
+      "prompt": {
+        "en": "A recruiter asks: \"What are your salary expectations?\" Ask about the budget first, then give a range and stay flexible.",
+        "ru": "Рекрутер спрашивает: «Каковы ваши зарплатные ожидания?» Сначала спроси о бюджете, потом назови вилку и оставь место для гибкости."
+      },
+      "seconds": [60],
+      "model": "Before I give you a number, could I ask what's the budget for this role? Okay, I understand if you can't share it. I've looked at similar jobs, and I'm looking for something in the range of fifty to sixty thousand a year before taxes. It's negotiable, though, because money isn't the only thing that matters to me. I'd also look at the whole package: paid time off, a learning budget, how flexible the schedule is. What does the benefits package include, by the way? If the team and the tasks are right, I'm sure we can find a number that works for both sides.",
+      "keyPhrases": [
+        "hr-salary-and-offer.whats-the-budget-for-this-role",
+        "hr-salary-and-offer.something-in-the-range-of",
+        "hr-salary-and-offer.before-taxes",
+        "hr-salary-and-offer.its-negotiable",
+        "hr-salary-and-offer.paid-time-off",
+        "hr-salary-and-offer.what-does-the-benefits-package-include"
+      ],
+      "checklist": [
+        {
+          "en": "A range, said calmly",
+          "ru": "Вилка, названа спокойно"
+        },
+        {
+          "en": "Asked at least one question",
+          "ru": "Задал хотя бы один вопрос"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.respond-to-an-offer",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Answering an offer",
+        "ru": "Ответ на оффер"
+      },
+      "prompt": {
+        "en": "A recruiter calls with an offer. The salary is a bit lower than you wanted, and you are talking to another company. Thank them, negotiate and ask for time.",
+        "ru": "Рекрутер звонит с оффером. Зарплата чуть ниже, чем ты хотел, и ты общаешься с другой компанией. Поблагодари, поторгуйся и попроси время."
+      },
+      "seconds": [60],
+      "model": "Thank you so much, that's great news! I really liked the team. I'd like to be open with you, though. I'm in the final stages with another company, and their number is a little higher. Is there any flexibility on the salary? If it's not possible, maybe we could meet halfway, for example with a signing bonus or a few more vacation days. Either way, I'd like some time to think it over. When do you need an answer? Friday works for me. And just so you know, my notice period is one month, so I could start in early June.",
+      "keyPhrases": [
+        "hr-salary-and-offer.im-in-the-final-stages-with",
+        "hr-salary-and-offer.is-there-any-flexibility-on",
+        "tension-and-conflicts-at-work.meet-halfway",
+        "hr-salary-and-offer.id-like-some-time-to-think-it-over",
+        "hr-salary-and-offer.when-do-you-need-an-answer",
+        "hr-salary-and-offer.my-notice-period-is",
+        "hr-salary-and-offer.i-could-start-in"
+      ],
+      "checklist": [
+        {
+          "en": "Thanked them first",
+          "ru": "Сначала поблагодарил"
+        },
+        {
+          "en": "A specific request",
+          "ru": "Конкретная просьба"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.decline-an-offer",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Turning down an offer",
+        "ru": "Отказ от оффера"
+      },
+      "prompt": {
+        "en": "You have decided to take a different job. Call the recruiter, say no politely and keep the relationship warm.",
+        "ru": "Ты решил принять другое предложение. Позвони рекрутеру, вежливо откажись и сохрани хорошие отношения."
+      },
+      "seconds": [60],
+      "model": "Hi, do you have a minute? First of all, thank you for the offer and for all your time. It was a tough call, and I went back and forth for a few days. But I'm going to have to decline. I've decided to go with a company where I'll have a bit more responsibility. It's nothing to do with your team. I really enjoyed the interviews, especially the technical one. I hope there are no hard feelings, and I'd love to keep in touch. Who knows, maybe we'll work together one day.",
+      "keyPhrases": [
+        "making-decisions.its-a-tough-call",
+        "making-decisions.go-back-and-forth",
+        "hr-salary-and-offer.im-going-to-have-to-decline",
+        "making-decisions.ive-decided-to",
+        "tension-and-conflicts-at-work.no-hard-feelings",
+        "people-and-relationships.keep-in-touch"
+      ],
+      "checklist": [
+        {
+          "en": "Clear no, no long excuses",
+          "ru": "Ясный отказ без долгих оправданий"
+        },
+        {
+          "en": "A warm ending",
+          "ru": "Тёплое завершение"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.ask-the-interviewer",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Smart questions for the team",
+        "ru": "Толковые вопросы команде"
+      },
+      "prompt": {
+        "en": "A tech lead says: \"Now it's your turn. What would you like to know?\" Ask about the process, the code and the culture.",
+        "ru": "Тимлид говорит: «Теперь ваша очередь. Что бы вы хотели узнать?» Спроси о процессе, коде и культуре."
+      },
+      "seconds": [60],
+      "model": "Thanks, I do have a few questions. First, what does a normal week look like for the Android team? How much of the code is legacy code, and is there a plan for it? I'm also curious about code reviews: how long does a pull request usually wait? Then I'd love to hear about the company culture. For example, what happens when someone makes a mistake in production? And one more practical thing: would I be able to work remotely a couple of days a week? The last question is for you personally. If you could change one thing about the team, what would it be?",
+      "keyPhrases": [
+        "explaining-architecture.legacy-code",
+        "hr-motivation-and-job-change.company-culture",
+        "hr-salary-and-offer.would-i-be-able-to",
+        "remote-work-and-video-calls.work-remotely"
+      ],
+      "checklist": [
+        {
+          "en": "Process, code, culture",
+          "ru": "Процесс, код, культура"
+        },
+        {
+          "en": "Open questions, not yes-or-no only",
+          "ru": "Открытые вопросы, а не только «да или нет»"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.disagree-in-a-meeting",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Disagree politely",
+        "ru": "Вежливо возрази"
+      },
+      "prompt": {
+        "en": "In a meeting, a colleague suggests rewriting the whole app in a new framework. You think it is a bad idea. Object politely and offer another way.",
+        "ru": "На встрече коллега предлагает переписать всё приложение на новом фреймворке. Ты считаешь это плохой идеей. Вежливо возрази и предложи другой путь."
+      },
+      "seconds": [60],
+      "model": "Can I jump in here? I see your point, and I agree up to a point: our code does need work. But I'd push back on that a little. The problem with that is we'd spend a year and end up with the same features. Meanwhile, our competitors won't wait. Correct me if I'm wrong, but the main pain is the build time, right? If so, we could fix that in a couple of weeks. What if we try the new framework on one small screen first? Then we'll have real numbers, not just opinions. Would that be a fair test?",
+      "keyPhrases": [
+        "running-and-joining-meetings.can-i-jump-in-here",
+        "polite-disagreement.i-agree-up-to-a-point",
+        "polite-disagreement.id-push-back-on-that-a-little",
+        "polite-disagreement.the-problem-with-that-is",
+        "polite-disagreement.correct-me-if-im-wrong-but",
+        "problems-and-solutions.what-if-we"
+      ],
+      "checklist": [
+        {
+          "en": "Found something to agree with",
+          "ru": "Нашёл, с чем согласиться"
+        },
+        {
+          "en": "Offered another way",
+          "ru": "Предложил другой путь"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.give-feedback",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Give honest feedback",
+        "ru": "Дай честную обратную связь"
+      },
+      "prompt": {
+        "en": "A colleague did a presentation: great content, but too long and too much text on the slides. They ask for your opinion. Be honest and kind.",
+        "ru": "Коллега провёл презентацию: содержание отличное, но слишком длинно и много текста на слайдах. Он спрашивает твоё мнение. Будь честным и добрым."
+      },
+      "seconds": [60],
+      "model": "Overall, I thought it was really good. I really like how you explained the problem with that story about the bakery. Everyone was listening. Can I give you some feedback on the slides, though? One thing you could improve is the amount of text. I noticed that people were reading instead of listening to you. It might be clearer if each slide had one idea and one picture. And the last part was a bit long, so I'd cut it in half. But don't be too hard on yourself: it was only your second talk, and it's a big improvement since the first one.",
+      "keyPhrases": [
+        "giving-feedback.overall",
+        "giving-feedback.i-really-like-how-you",
+        "giving-feedback.can-i-give-you-some-feedback",
+        "giving-feedback.one-thing-you-could-improve-is",
+        "giving-feedback.it-might-be-clearer-if",
+        "giving-feedback.dont-be-too-hard-on-yourself",
+        "giving-feedback.a-big-improvement"
+      ],
+      "checklist": [
+        {
+          "en": "Good, then what to improve, then support",
+          "ru": "Хорошее, потом что улучшить, потом поддержка"
+        },
+        {
+          "en": "Specific, not general",
+          "ru": "Конкретно, а не в общем"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.apologize-after-an-argument",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "After an argument",
+        "ru": "После ссоры"
+      },
+      "prompt": {
+        "en": "Yesterday you were rude to a teammate in a stressful meeting. Talk to them today: apologize, explain and make peace.",
+        "ru": "Вчера ты был груб с коллегой на напряжённой встрече. Поговори с ним сегодня: извинись, объясни и помирись."
+      },
+      "seconds": [60],
+      "model": "Hey, do you have a minute? Can we talk about yesterday? I owe you an apology. I shouldn't have raised my voice, especially in front of everyone. I was under pressure because of the release, but that's no excuse. It was nothing personal, and I actually think your idea was good. I just didn't listen. I'd like to clear the air, because I enjoy working with you. How did you feel about it? I can imagine. Thank you for telling me. Next time, I'll take a breath before I say something. So, no hard feelings? Let me buy you a coffee.",
+      "keyPhrases": [
+        "tension-and-conflicts-at-work.can-we-talk-about",
+        "tension-and-conflicts-at-work.i-owe-you-an-apology",
+        "past-regrets-and-alternatives.i-shouldnt-have",
+        "tension-and-conflicts-at-work.its-nothing-personal",
+        "tension-and-conflicts-at-work.clear-the-air",
+        "reacting-to-stories.how-did-you-feel-about-it",
+        "tension-and-conflicts-at-work.no-hard-feelings"
+      ],
+      "checklist": [
+        {
+          "en": "Said exactly what you did wrong",
+          "ru": "Назвал, в чём именно неправ"
+        },
+        {
+          "en": "Listened to the other person",
+          "ru": "Выслушал собеседника"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.too-much-work",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "You have too much work",
+        "ru": "Слишком много работы"
+      },
+      "prompt": {
+        "en": "Your manager gives you one more urgent task, but you already have three. Explain the situation and ask them to choose the priority.",
+        "ru": "Менеджер даёт ещё одну срочную задачу, а у тебя их уже три. Объясни ситуацию и попроси выбрать приоритет."
+      },
+      "seconds": [60],
+      "model": "I'd be happy to help, but I already have a lot on my plate. I'm working on the search screen, the payment bug, and the report for the client. If I take this on, I'll miss a deadline on something else. Could you help me set priorities? Which one can wait? In my opinion, the payment bug is the top priority, because it affects real users. The report could move to next week. Or maybe Alex could give me a hand with the search screen. I don't want to drop the ball on any of these, so I'd rather tell you now than on Friday.",
+      "keyPhrases": [
+        "work-collocations-tasks-and-time.have-a-lot-on-my-plate",
+        "work-collocations-tasks-and-time.miss-a-deadline",
+        "work-collocations-tasks-and-time.set-priorities",
+        "work-collocations-projects-and-results.a-top-priority",
+        "society-and-news.affect",
+        "idioms-at-work-and-in-talk.drop-the-ball"
+      ],
+      "checklist": [
+        {
+          "en": "Facts, not complaints",
+          "ru": "Факты, а не жалобы"
+        },
+        {
+          "en": "Offered options",
+          "ru": "Предложил варианты"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.run-a-meeting",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Open and close a meeting",
+        "ru": "Открой и закрой встречу"
+      },
+      "prompt": {
+        "en": "You run a short meeting about moving to a new office. Open it, name the goal, stop a long side discussion and sum up with action items.",
+        "ru": "Ты ведёшь короткую встречу о переезде в новый офис. Открой её, назови цель, останови долгий спор не по теме и подведи итог с задачами."
+      },
+      "seconds": [60],
+      "model": "Okay, let's get started. The goal of today's meeting is to agree on the moving date. There are two things on the agenda: the date and who does what. So, first, does the 15th work for everyone? Sorry, guys, the coffee machine is important, but let's take this offline. We're almost out of time. Just to recap, we're moving on the 15th, and everyone packs their own desk. As for action items: Nina calls the moving company, and I send an email to the whole office. Does anyone have anything to add? No? Then let's wrap up. Thanks, everyone.",
+      "keyPhrases": [
+        "running-and-joining-meetings.lets-get-started",
+        "running-and-joining-meetings.the-goal-of-todays-meeting-is",
+        "running-and-joining-meetings.on-the-agenda",
+        "running-and-joining-meetings.lets-take-this-offline",
+        "running-and-joining-meetings.were-almost-out-of-time",
+        "running-and-joining-meetings.just-to-recap",
+        "running-and-joining-meetings.action-items",
+        "running-and-joining-meetings.does-anyone-have-anything-to-add"
+      ],
+      "checklist": [
+        {
+          "en": "Goal, discussion, summary",
+          "ru": "Цель, обсуждение, итог"
+        },
+        {
+          "en": "Who does what",
+          "ru": "Кто что делает"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.describe-the-numbers",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Describe the numbers",
+        "ru": "Опиши цифры"
+      },
+      "prompt": {
+        "en": "Tell your team about the app's downloads: 20,000 in January, 45,000 in March after an ad, 30,000 in April, stable since then. Explain the numbers.",
+        "ru": "Расскажи команде о скачиваниях приложения: 20 000 в январе, 45 000 в марте после рекламы, 30 000 в апреле, с тех пор стабильно. Объясни цифры."
+      },
+      "seconds": [60],
+      "model": "Let's look at the downloads. In January, we had twenty thousand. Then there was a spike in downloads in March, and they peaked at forty-five thousand. That's more than double the January number. The reason is simple: our ad was all over the internet that month. In April, we saw a sharp drop to thirty thousand, and since then, the numbers have leveled off. The good news is that thirty is still way better than twenty, so the ad had an impact on us even after it ended. My guess is that people are telling their friends. Now we need to find out if those new users stay.",
+      "keyPhrases": [
+        "numbers-and-trends.thousand",
+        "numbers-and-trends.a-spike-in",
+        "numbers-and-trends.peak-at",
+        "numbers-and-trends.a-sharp-drop",
+        "numbers-and-trends.level-off",
+        "problems-and-solutions.the-good-news-is",
+        "work-collocations-projects-and-results.have-an-impact-on",
+        "possibility-and-deduction.my-guess-is"
+      ],
+      "checklist": [
+        {
+          "en": "Numbers said correctly",
+          "ru": "Числа названы правильно"
+        },
+        {
+          "en": "What the numbers mean",
+          "ru": "Что цифры значат"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.daily-standup",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Your stand-up update",
+        "ru": "Твой апдейт на стендапе"
+      },
+      "prompt": {
+        "en": "Give a stand-up update: you finished the login bug, today you start on search, and you need the design from Maria. Keep it short and clear.",
+        "ru": "Расскажи на стендапе: ты закончил баг со входом, сегодня начинаешь поиск, и тебе нужен дизайн от Марии. Коротко и ясно."
+      },
+      "seconds": [60],
+      "model": "Good morning. Yesterday I worked on the login bug. It turned out to be a problem with old passwords. The fix is done, and it's ready for review, so I could use a hand with that. Ben, could you take a look at it today? Today I'll be focusing on the search screen. I'm blocked by one thing: I don't have the final design yet. Maria, what's the ETA on it? Tomorrow is fine. In that case, I'll start with the logic and add the UI later. And just a heads-up: I'm leaving at four today, because I have a dentist appointment. That's it from me.",
+      "keyPhrases": [
+        "status-updates-and-standups.yesterday-i-worked-on",
+        "status-updates-and-standups.ready-for-review",
+        "status-updates-and-standups.today-ill-be-focusing-on",
+        "status-updates-and-standups.im-blocked-by",
+        "status-updates-and-standups.whats-the-eta-on",
+        "status-updates-and-standups.a-heads-up"
+      ],
+      "checklist": [
+        {
+          "en": "Done, next, blocked",
+          "ru": "Сделано, дальше, что мешает"
+        },
+        {
+          "en": "No technical details nobody needs",
+          "ru": "Без лишних технических деталей"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.push-back-on-a-deadline",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "An unrealistic deadline",
+        "ru": "Нереальный срок"
+      },
+      "prompt": {
+        "en": "A client wants a new feature in one week. You need three. Explain why, without saying just \"no\", and offer a plan.",
+        "ru": "Заказчик хочет новую функцию за неделю. Тебе нужно три. Объясни почему, не ограничиваясь «нет», и предложи план."
+      },
+      "seconds": [60],
+      "model": "I understand why you want it by next Friday, and I'd like to help. But let me be honest: one week isn't realistic for the whole feature. The tricky part is payments, because the bank has to approve every change, and that alone takes ten days. If we cut corners there, your customers could lose money. One thing we could try is a small first step. In one week, we ship the first version without payments, so people can see it and give us feedback. Then we add payments two weeks later. That way, you have something to show, and we have time to test it properly. It's a win-win. Does that sound reasonable?",
+      "keyPhrases": [
+        "problems-and-solutions.the-tricky-part-is",
+        "trade-offs-and-technical-choices.cut-corners",
+        "problems-and-solutions.one-thing-we-could-try-is",
+        "idioms-at-work-and-in-talk.a-win-win"
+      ],
+      "checklist": [
+        {
+          "en": "The reason in simple words",
+          "ru": "Причина простыми словами"
+        },
+        {
+          "en": "A plan instead of a “no”",
+          "ru": "План вместо «нет»"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.notifications-permission",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Too many notifications",
+        "ru": "Слишком много уведомлений"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Half of our users turn off notifications. What would you do?\" Think about the reasons and suggest changes.",
+        "ru": "Интервьюер спрашивает: «Половина наших пользователей отключает уведомления. Что бы вы сделали?» Подумай о причинах и предложи изменения."
+      },
+      "seconds": [60],
+      "model": "First, I'd try to understand why. Most likely, we send too many, or we ask for permission too early. If an app asks on the first launch, people say no, because they don't know what they'll get. So I'd ask later, at a moment when it makes sense. For instance, after someone orders food, we could ask, “Do you want to know when your courier is near?” I'd also let users choose the types of messages they need. And we could cut the number of messages in half and see what happens. Personally, I turn off any app that writes to me more than once a day.",
+      "keyPhrases": [
+        "possibility-and-deduction.most-likely",
+        "android-topics-in-conversation.ask-for-permission",
+        "examples-and-clarifying.for-instance",
+        "numbers-and-trends.cut-in-half",
+        "strong-and-soft-opinions.personally"
+      ],
+      "checklist": [
+        {
+          "en": "Reasons first, then solutions",
+          "ru": "Сначала причины, потом решения"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.noisy-neighbors",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Noisy neighbors",
+        "ru": "Шумные соседи"
+      },
+      "prompt": {
+        "en": "Your neighbor plays loud music every night, and you have a small child. Talk to them politely and find a solution together.",
+        "ru": "Сосед каждый вечер громко включает музыку, а у тебя маленький ребёнок. Поговори с ним вежливо и найдите решение вместе."
+      },
+      "seconds": [60],
+      "model": "Hi, I'm from the apartment downstairs. Sorry to come by so late. Can we talk about the music? I'm sure you didn't mean it, but we can hear everything, and our baby wakes up every time. To be honest, nobody in our family has had a good night's sleep this week. I don't want to tell you how to live, I love music myself. Maybe we could find a middle ground. Would it help if you turned it down after nine? Or you could use headphones. On weekends, it's not a big deal. Really? Thank you so much. I appreciate it, and here's my number, in case we're the noisy ones.",
+      "keyPhrases": [
+        "tension-and-conflicts-at-work.can-we-talk-about",
+        "health-and-wellbeing.a-good-nights-sleep",
+        "tension-and-conflicts-at-work.find-a-middle-ground",
+        "hypotheticals-second-conditional.would-it-help-if",
+        "problems-and-solutions.its-not-a-big-deal"
+      ],
+      "checklist": [
+        {
+          "en": "The problem without blame",
+          "ru": "Проблема без обвинений"
+        },
+        {
+          "en": "A solution for both sides",
+          "ru": "Решение для обеих сторон"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.lost-in-the-city",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Lost in a new city",
+        "ru": "Заблудился в новом городе"
+      },
+      "prompt": {
+        "en": "You are in a new city, your phone is dead, and you are late for a meeting. Ask a stranger for directions and check that you understood.",
+        "ru": "Ты в чужом городе, телефон сел, и ты опаздываешь на встречу. Спроси дорогу у прохожего и убедись, что понял правильно."
+      },
+      "seconds": [60],
+      "model": "Excuse me, could you help me? My phone died, and I think I'm lost. How do I get to the central library? Is it within walking distance? Oh, twenty minutes. Hmm, I have a meeting there in fifteen. Is there any public transportation? The number 7 bus, okay. And where's the bus stop? So, just to clarify, I go straight, turn left at the pharmacy, and the stop is across the street. Great. Can I pay by card on the bus, or do I need cash? Thank you, you're a lifesaver. I'm here on business, and it's my first day in the city.",
+      "keyPhrases": [
+        "technology-in-everyday-life.my-phone-died",
+        "travel-and-getting-around.how-do-i-get-to",
+        "travel-and-getting-around.within-walking-distance",
+        "travel-and-getting-around.public-transportation",
+        "examples-and-clarifying.just-to-clarify",
+        "money-and-shopping.pay-by-card",
+        "travel-and-getting-around.here-on-business"
+      ],
+      "checklist": [
+        {
+          "en": "Repeated the directions",
+          "ru": "Повторил маршрут"
+        },
+        {
+          "en": "Thanked the person",
+          "ru": "Поблагодарил"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.advice-quit-job",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "A friend wants to quit",
+        "ru": "Друг хочет уволиться"
+      },
+      "prompt": {
+        "en": "A friend is tired and wants to quit their job tomorrow, with no plan. Give advice without lecturing.",
+        "ru": "Друг устал и хочет завтра уволиться, не имея плана. Дай совет, но без нравоучений."
+      },
+      "seconds": [60],
+      "model": "That sounds rough. I've been there, believe me. If I were you, I wouldn't quit tomorrow, though. It's easier to look for something new while you still have a job. Have you considered taking a week off first? You might just be burned out. It wouldn't hurt to talk to your boss, either. Maybe you can change projects. And if nothing changes, make sure you have some money saved up before you leave. You don't have to decide tonight. Sleep on it. Whatever you do, I'm on your side, and if you need help with your resume, just call me.",
+      "keyPhrases": [
+        "reacting-to-stories.thats-rough",
+        "reacting-to-stories.ive-been-there",
+        "hypotheticals-second-conditional.if-i-were-you-id",
+        "advice-and-obligation.have-you-considered",
+        "talking-about-work-life.burn-out",
+        "advice-and-obligation.it-wouldnt-hurt-to",
+        "advice-and-obligation.make-sure",
+        "advice-and-obligation.you-dont-have-to"
+      ],
+      "checklist": [
+        {
+          "en": "Support first, then advice",
+          "ru": "Сначала поддержка, потом совет"
+        },
+        {
+          "en": "At least three different ways to advise",
+          "ru": "Не меньше трёх разных способов посоветовать"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.react-to-a-story",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "React to a friend's story",
+        "ru": "Реагируй на рассказ друга"
+      },
+      "prompt": {
+        "en": "A friend tells you: they lost their passport abroad, a stranger found it, and it turned out they live on the same street. React and ask questions.",
+        "ru": "Друг рассказывает: он потерял за границей паспорт, его нашёл незнакомец, и оказалось, что они живут на одной улице. Реагируй и задавай вопросы."
+      },
+      "seconds": [60],
+      "model": "Oh no, what did you do? That must have been so scary, being in another country with no passport. Did you call the embassy? Wait, so this guy just found it on a bench? What a relief! And what happened next? You're kidding! On the same street? It's a small world, isn't it? No wonder you two became friends. The same thing happened to me once, but only with a wallet, and nobody lived next door. So have you had dinner together yet? You should. It's a great story to tell at a party.",
+      "keyPhrases": [
+        "reacting-to-stories.oh-no-what-did-you-do",
+        "reacting-to-stories.that-must-have-been",
+        "reacting-to-stories.wait-so",
+        "reacting-to-stories.what-a-relief",
+        "reacting-to-stories.what-happened-next",
+        "reacting-to-stories.youre-kidding",
+        "everyday-idioms.its-a-small-world",
+        "reacting-to-stories.no-wonder"
+      ],
+      "checklist": [
+        {
+          "en": "Reacted to every turn of the story",
+          "ru": "Отреагировал на каждый поворот"
+        },
+        {
+          "en": "At least three questions",
+          "ru": "Не меньше трёх вопросов"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.at-the-doctor",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "At the doctor's",
+        "ru": "У врача"
+      },
+      "prompt": {
+        "en": "You are traveling and feel sick. Explain your symptoms to a doctor, say what you are allergic to and ask what to do.",
+        "ru": "Ты в поездке и заболел. Объясни врачу симптомы, скажи, на что у тебя аллергия, и спроси, что делать."
+      },
+      "seconds": [60],
+      "model": "Hello, doctor. I'm not feeling well. It started two days ago, right after my flight. I have a sore throat and a headache, and it hurts when I swallow. I think I've come down with something. My temperature was a little over a hundred last night, that's about thirty-eight in Celsius. I took something for the pain, and it helped for a few hours. I should tell you that I'm allergic to penicillin. Is it serious? I'm flying home on Friday. Do I need to stay in bed? Okay. And are there any side effects? Thank you, I'll come back if it gets worse.",
+      "keyPhrases": [
+        "health-and-wellbeing.not-feeling-well",
+        "health-and-wellbeing.a-sore-throat",
+        "health-and-wellbeing.it-hurts-when",
+        "health-and-wellbeing.come-down-with",
+        "health-and-wellbeing.allergic-to",
+        "advice-and-obligation.do-i-need-to",
+        "health-and-wellbeing.side-effects"
+      ],
+      "checklist": [
+        {
+          "en": "Symptoms and since when",
+          "ru": "Симптомы и с какого времени"
+        },
+        {
+          "en": "Allergy and questions",
+          "ru": "Аллергия и вопросы"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.problem-at-the-hotel",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "A problem at the hotel",
+        "ru": "Проблема в отеле"
+      },
+      "prompt": {
+        "en": "Your flight was late, you arrive at the hotel at midnight, and they cannot find your reservation. Solve the problem politely but firmly.",
+        "ru": "Рейс задержали, ты приехал в отель в полночь, а твою бронь не могут найти. Реши проблему вежливо, но твёрдо."
+      },
+      "seconds": [60],
+      "model": "Good evening. I'd like to check in, please. I'm sorry it's so late, my flight got delayed. You can't find my name? That's strange. Could you double-check, please? I have the confirmation right here on my phone, and I've already paid by card. There must be a mistake. I understand it's not your fault, but I've been traveling for fourteen hours. If this room isn't free, could I get a different one for the same price? Otherwise, I'd need a refund and help with finding another hotel. Oh, you found it? Thank you, that's a relief. And what time is breakfast?",
+      "keyPhrases": [
+        "travel-and-getting-around.id-like-to-check-in",
+        "travel-and-getting-around.flight-got-delayed",
+        "money-and-shopping.pay-by-card",
+        "food-and-eating-out.could-i-get",
+        "money-and-shopping.get-a-refund"
+      ],
+      "checklist": [
+        {
+          "en": "Facts and proof",
+          "ru": "Факты и доказательства"
+        },
+        {
+          "en": "A specific solution",
+          "ru": "Конкретное решение"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.at-a-restaurant",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Dinner at a restaurant",
+        "ru": "Ужин в ресторане"
+      },
+      "prompt": {
+        "en": "You are at a restaurant with a friend. Ask for a table, order, tell the waiter what you don't eat, and pay at the end.",
+        "ru": "Ты с другом в ресторане. Попроси столик, сделай заказ, скажи официанту, чего не ешь, и в конце расплатись."
+      },
+      "seconds": [60],
+      "model": "Hi, a table for two, please. By the window, if possible. No, we don't have a reservation. Great, thank you. What do you recommend? The fish sounds good, but I don't eat garlic. Could you make it without garlic? Perfect. And could I get a glass of water with lemon? Everything was delicious, thank you. No dessert for me, I'm full. Could we get the check, please? No, no, put your wallet away. It's on me. You paid last time. Can I pay by card? And should we leave a tip, or is it included?",
+      "keyPhrases": [
+        "food-and-eating-out.a-table-for",
+        "food-and-eating-out.what-do-you-recommend",
+        "food-and-eating-out.i-dont-eat",
+        "food-and-eating-out.could-i-get",
+        "food-and-eating-out.im-full",
+        "food-and-eating-out.could-we-get-the-check",
+        "money-and-shopping.its-on-me",
+        "food-and-eating-out.leave-a-tip"
+      ],
+      "checklist": [
+        {
+          "en": "From the door to the check",
+          "ru": "От входа до счёта"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.rent-or-buy",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Rent or buy a home?",
+        "ru": "Снимать или покупать жильё?"
+      },
+      "prompt": {
+        "en": "A friend asks: \"Is it better to rent an apartment or to buy one?\" Compare both and give your opinion.",
+        "ru": "Друг спрашивает: «Что лучше — снимать квартиру или покупать?» Сравни и выскажи своё мнение."
+      },
+      "seconds": [60],
+      "model": "There's no right or wrong answer here. It depends on your plans. If you rent, you're free to move whenever you like, but it feels like a waste of money in the long run. If you buy, it's yours, but you might be in debt for twenty years. For me, it comes down to one question: do you want to stay in this city? If so, it makes sense to buy as soon as you can afford it. Personally, I'm leaning toward renting for now, because I might change jobs. And with the cost of living these days, I can't save up for a house that fast anyway.",
+      "keyPhrases": [
+        "making-decisions.theres-no-right-or-wrong-answer",
+        "money-and-shopping.a-waste-of-money",
+        "money-and-shopping.in-debt",
+        "making-decisions.it-comes-down-to",
+        "money-and-shopping.cant-afford",
+        "strong-and-soft-opinions.im-leaning-toward",
+        "money-and-shopping.cost-of-living",
+        "money-and-shopping.save-up-for"
+      ],
+      "checklist": [
+        {
+          "en": "Both sides of the question",
+          "ru": "Обе стороны вопроса"
+        },
+        {
+          "en": "A clear opinion at the start",
+          "ru": "Ясное мнение в начале"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.good-boss",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "What makes a good boss?",
+        "ru": "Каким должен быть хороший начальник?"
+      },
+      "prompt": {
+        "en": "Someone asks: \"What makes a good boss?\" Name two or three qualities and give an example from life.",
+        "ru": "Тебя спрашивают: «Каким должен быть хороший начальник?» Назови два-три качества и приведи пример из жизни."
+      },
+      "seconds": [60],
+      "model": "I'd argue that the most important thing is trust. A good boss tells you what the goal is and lets you find the way. It's also important to be a good listener, and not only when things go well. For instance, I once had a manager who asked everyone the same question every Friday: “What slowed you down this week?” And then she actually fixed it. She was easygoing, but she stood up for us when a client was unfair. Nobody wanted to let her down. On the flip side, the worst bosses I've seen took credit for other people's work. That's the last straw for me.",
+      "keyPhrases": [
+        "strong-and-soft-opinions.id-argue-that",
+        "people-and-relationships.a-good-listener",
+        "examples-and-clarifying.for-instance",
+        "people-and-relationships.easygoing",
+        "everyday-idioms.the-last-straw"
+      ],
+      "checklist": [
+        {
+          "en": "Two or three qualities",
+          "ru": "Два-три качества"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.lottery",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "If you won a million",
+        "ru": "Если бы ты выиграл миллион"
+      },
+      "prompt": {
+        "en": "Someone asks: \"What would you do if you won a million dollars?\" Dream a little, but be specific.",
+        "ru": "Тебя спрашивают: «Что бы ты сделал, если бы выиграл миллион долларов?» Помечтай, но конкретно."
+      },
+      "seconds": [60],
+      "model": "Oh, that's a fun one. If I had a million dollars, I would first tell nobody for a month. Seriously! Then I'd pay for my parents' house and send them on a trip. I wouldn't quit my job right away, but I'd probably work three days a week. I'd splurge on one silly thing, like a really good piano that I can't even play. And I'd put the rest in the bank, because I like to play it safe. Would I be happier? I suppose so, at least for a year. After that, you get used to everything, even a million. What about you? What would you do?",
+      "keyPhrases": [
+        "hypotheticals-second-conditional.if-i-had-i-would",
+        "hypotheticals-second-conditional.i-wouldnt",
+        "money-and-shopping.splurge-on",
+        "idioms-at-work-and-in-talk.play-it-safe",
+        "strong-and-soft-opinions.i-suppose",
+        "technology-in-everyday-life.get-used-to"
+      ],
+      "checklist": [
+        {
+          "en": "Would in every answer",
+          "ru": "Would в каждом ответе"
+        },
+        {
+          "en": "Asked a question back",
+          "ru": "Задал встречный вопрос"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.phone-for-parents",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Tech help for parents",
+        "ru": "Помощь родителям с техникой"
+      },
+      "prompt": {
+        "en": "Your mother calls: her phone is slow, and she got a strange message from \"the bank\". Help her calmly, in simple words.",
+        "ru": "Звонит мама: телефон тормозит, и ей пришло странное сообщение от «банка». Помоги ей спокойно и простыми словами."
+      },
+      "seconds": [60],
+      "model": "Hi, Mom. Okay, let's do it step by step. First, the message. Don't click on anything! It looks like a scam. Banks never ask for your password. A lot of people fall for it, so you did the right thing by calling me. Just delete it. Now, the phone. Have you tried turning it off and on again? Yes, really, it helps. While it's starting, tell me: when did you last install an update? Never? That explains a lot. Don't worry, it's a piece of cake. I'll come over on Saturday and do it for you. And I'll delete a few old apps, so it'll be faster.",
+      "keyPhrases": [
+        "star-action-and-result.step-by-step",
+        "possibility-and-deduction.it-looks-like",
+        "technology-in-everyday-life.fall-for-a-scam",
+        "reacting-to-stories.you-did-the-right-thing",
+        "technology-in-everyday-life.turn-it-off-and-on-again",
+        "technology-in-everyday-life.install-an-update",
+        "reacting-to-stories.that-explains-a-lot",
+        "everyday-idioms.a-piece-of-cake"
+      ],
+      "checklist": [
+        {
+          "en": "Simple words, no terms",
+          "ru": "Простые слова, без терминов"
+        },
+        {
+          "en": "Calm and kind",
+          "ru": "Спокойно и по-доброму"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.book-or-movie",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "The book or the movie?",
+        "ru": "Книга или фильм?"
+      },
+      "prompt": {
+        "en": "A friend asks: \"Which is better, the book or the movie?\" Give your opinion with an example and one exception.",
+        "ru": "Друг спрашивает: «Что лучше — книга или фильм?» Выскажи мнение с примером и одним исключением."
+      },
+      "seconds": [60],
+      "model": "From my point of view, the book is usually better, mainly because you make the movie in your own head. When I watch a film after reading the book, I always think, “Wait, that's not what he looks like!” That said, it's not always the case. Take cooking shows, for example. I'd much rather watch those than read a recipe. And some movies are way better than the book, because the book was too long and slow. It's a matter of taste, I guess. If you don't have time to read, a good movie is still a great way to spend an evening. Would you rather read or watch?",
+      "keyPhrases": [
+        "strong-and-soft-opinions.from-my-point-of-view",
+        "arguments-and-reasons.mainly-because",
+        "examples-and-clarifying.take-for-example",
+        "comparing-and-contrasting.way-better-than",
+        "code-review-conversations.its-a-matter-of-taste",
+        "hypotheticals-second-conditional.would-you-rather"
+      ],
+      "checklist": [
+        {
+          "en": "A clear opinion at the start",
+          "ru": "Ясное мнение в начале"
+        },
+        {
+          "en": "One exception",
+          "ru": "Одно исключение"
+        },
+        {
+          "en": "Asked a question back",
+          "ru": "Задал встречный вопрос"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.cant-live-without",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Technology you can't live without",
+        "ru": "Техника, без которой не обойтись"
+      },
+      "prompt": {
+        "en": "Someone asks: \"Which app or device could you not live without, and why?\" Explain how it changed your life.",
+        "ru": "Тебя спрашивают: «Без какого приложения или устройства ты бы не смог жить и почему?» Объясни, как оно изменило твою жизнь."
+      },
+      "seconds": [60],
+      "model": "I could say my phone, but let me be more specific: it's the calendar app. I rely on it for everything. If something isn't there, it doesn't exist. Before that, I'd forget birthdays and doctor's appointments all the time, and I'd always say it slipped my mind. It really was a game changer. Now I even put “call Dad” there. The downside is that when my phone died last month, I had no idea where I was supposed to be. I felt lost for a whole day. So lately, I've been getting used to writing the most important things on paper too, just in case.",
+      "keyPhrases": [
+        "technology-in-everyday-life.rely-on",
+        "everyday-idioms.it-slipped-my-mind",
+        "technology-in-everyday-life.game-changer",
+        "arguments-and-reasons.the-downside-is",
+        "technology-in-everyday-life.my-phone-died",
+        "technology-in-everyday-life.get-used-to",
+        "real-conditions.just-in-case"
+      ],
+      "checklist": [
+        {
+          "en": "Before and after",
+          "ru": "До и после"
+        },
+        {
+          "en": "A specific example",
+          "ru": "Конкретный пример"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.overtime",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Is overtime okay?",
+        "ru": "Нормально ли работать сверхурочно?"
+      },
+      "prompt": {
+        "en": "A colleague says: \"Good developers always work late.\" You disagree. Give reasons and stay friendly.",
+        "ru": "Коллега говорит: «Хорошие разработчики всегда работают допоздна». Ты не согласен. Приведи доводы и останься дружелюбным."
+      },
+      "seconds": [60],
+      "model": "Hmm, I'm not sure I agree. I hear you, but in my experience, people who work long hours make more mistakes. Then someone has to fix those mistakes, so nobody saves time. Don't get me wrong: I don't mind working overtime once in a while, for example before a launch. But if it happens every week, the problem isn't people, it's planning. I feel strongly about this because I burned out a few years ago, and it took me months to recover from it. I'd say a good developer is someone who gets things done and still has energy for tomorrow. But let's agree to disagree, and go grab a bite.",
+      "keyPhrases": [
+        "polite-disagreement.im-not-sure-i-agree",
+        "talking-about-work-life.work-long-hours",
+        "work-collocations-tasks-and-time.work-overtime",
+        "strong-and-soft-opinions.i-feel-strongly-about",
+        "talking-about-work-life.burn-out",
+        "health-and-wellbeing.recover-from",
+        "polite-disagreement.lets-agree-to-disagree",
+        "food-and-eating-out.grab-a-bite"
+      ],
+      "checklist": [
+        {
+          "en": "Disagreed without attacking",
+          "ru": "Возразил без нападок"
+        },
+        {
+          "en": "A personal reason",
+          "ru": "Личный довод"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.question.get-to-know-someone",
+      "stage": 2,
+      "format": "timed_question",
+      "topic": {
+        "en": "Getting to know someone",
+        "ru": "Знакомство на конференции"
+      },
+      "prompt": {
+        "en": "At a conference, you stand next to someone you don't know. Start a conversation, find something in common and exchange contacts.",
+        "ru": "На конференции ты стоишь рядом с незнакомым человеком. Начни разговор, найди общее и обменяйтесь контактами."
+      },
+      "seconds": [60],
+      "model": "Hi! Is it just me, or is the coffee here terrible? I'm an Android developer, by the way. What brings you here? Oh, you're speaking tomorrow? That's great, what's your talk about? No way, I'm working on exactly the same problem! It sounds like we have a lot in common. Did you hear about the workshop after lunch? I was thinking of going. Do you want to join me? I'd love to pick your brain about testing. Listen, I have to run to the next talk, but let's keep in touch. Can I add you on LinkedIn? Good luck tomorrow. Break a leg!",
+      "keyPhrases": [
+        "remote-work-and-video-calls.is-it-just-me-or",
+        "people-and-relationships.have-a-lot-in-common",
+        "society-and-news.did-you-hear-about",
+        "people-and-relationships.keep-in-touch",
+        "everyday-idioms.break-a-leg"
+      ],
+      "checklist": [
+        {
+          "en": "An easy opening line",
+          "ru": "Лёгкая первая фраза"
+        },
+        {
+          "en": "Asked about the other person",
+          "ru": "Спросил о собеседнике"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s2.control.mock-interview",
+      "stage": 2,
+      "format": "stage_control",
+      "topic": {
+        "en": "Mock interview",
+        "ru": "Пробное собеседование"
+      },
+      "prompt": {
+        "en": "Answer five interview questions, two minutes each: tell me about yourself; your current project; a hard bug you fixed; a disagreement with a teammate; why you want this job.",
+        "ru": "Ответь на пять вопросов собеседования, по две минуты на каждый: расскажи о себе; текущий проект; сложный баг, который ты исправил; несогласие с коллегой; почему ты хочешь эту работу."
+      },
+      "seconds": [120, 120, 120, 120, 120],
+      "model": "Sure. I'm an Android developer with several years of experience in product companies. Right now I'm working on a large consumer app, where I'm responsible for one of the core modules.",
+      "keyPhrases": [],
+      "checklist": [
+        {
+          "en": "Clear structure in every answer",
+          "ru": "Понятная структура в каждом ответе"
+        },
+        {
+          "en": "Specific details: numbers and results",
+          "ru": "Конкретика: цифры и результат"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        },
+        {
+          "en": "A clear conclusion at the end",
+          "ru": "Ясный вывод в конце"
+        }
+      ]
+    }
+  ]
+}

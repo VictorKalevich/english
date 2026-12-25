@@ -1,0 +1,664 @@
+{
+  "id": "phrasal-verbs-people-and-plans",
+  "stage": 1,
+  "order": 220,
+  "title": {
+    "en": "Phrasal verbs for people and plans",
+    "ru": "Фразовые глаголы: люди и планы"
+  },
+  "benefit": {
+    "en": "Make plans, invite people over, cancel or delay things and talk about the people around you.",
+    "ru": "Договариваться о встречах, звать в гости, отменять и откладывать планы и говорить о людях вокруг."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-people-and-plans.hang-out",
+      "kind": "phrasal",
+      "form": "hang out",
+      "variants": ["hung out", "hanging out", "hangs out"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Hang out = spend free time together with no special plan: hang out with friends, hang out at a café. It's casual and very common. Use with before the person: hang out with someone.",
+        "ru": "Hang out — проводить время вместе, без особого плана: hang out with friends — тусоваться с друзьями, hang out at a café — сидеть в кафе. Звучит непринуждённо и слышится постоянно. Перед человеком — with."
+      },
+      "cues": [
+        {
+          "en": "A coworker asks about your weekend. You just spent time with friends in the park, nothing special.",
+          "ru": "Коллега спрашивает о твоих выходных. Ты просто проводил время с друзьями в парке, ничего особенного.",
+          "answer": "Nothing special. I just hung out with some friends in the park."
+        },
+        {
+          "en": "You like a new coworker and want to know them better. Suggest spending time together after work.",
+          "ru": "Тебе нравится новый коллега, и хочется узнать его получше. Предложи как-нибудь провести время вместе после работы.",
+          "answer": "Do you want to hang out after work sometime?"
+        },
+        {
+          "en": "A friend asks where teenagers in your town usually spend their free time.",
+          "ru": "Друг спрашивает, где обычно проводят свободное время подростки в твоём городе.",
+          "answer": "They mostly hang out at the mall or in the park by the river."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We used to ___ at that café every Friday.",
+          "answer": "We used to hang out at that café every Friday.",
+          "ru": "Мы раньше каждую пятницу зависали в том кафе."
+        },
+        {
+          "text": "Who do you usually hang ___ with?",
+          "answer": "Who do you usually hang out with?",
+          "ru": "С кем ты обычно проводишь время?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"What's your relationship with your current team like?\" Say you're friends outside work too: you sometimes play board games together.",
+          "ru": "На собеседовании: «Какие у вас отношения с нынешней командой?» Скажи, что вы дружите и вне работы: иногда вместе играете в настолки.",
+          "model": "Really good. We even hang out after work sometimes and play board games."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell how and where you like to spend free time with friends.",
+        "ru": "Расскажи, как и где ты любишь проводить свободное время с друзьями."
+      },
+      "examples": [
+        {
+          "en": "We hung out at the beach all afternoon.",
+          "ru": "Мы весь день проторчали на пляже."
+        },
+        {
+          "en": "The team hangs out in the kitchen after the stand-up.",
+          "ru": "После стендапа команда зависает на кухне."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.go-out",
+      "kind": "phrasal",
+      "form": "go out",
+      "variants": ["went out", "going out", "goes out", "gone out"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Go out = leave home to have fun: go out for dinner, go out tonight. Go out with someone can also mean 'date someone': They've been going out for a year.",
+        "ru": "Go out — выбраться из дома развлечься: go out for dinner — сходить поужинать, go out tonight — куда-нибудь сходить вечером. Go out with someone — ещё и «встречаться с кем-то»: They've been going out for a year."
+      },
+      "cues": [
+        {
+          "en": "It's Friday night, and you don't feel like cooking. Suggest to your roommate having dinner somewhere.",
+          "ru": "Пятница, вечер, готовить не хочется. Предложи соседу где-нибудь поужинать.",
+          "answer": "I don't feel like cooking. Let's go out for dinner."
+        },
+        {
+          "en": "A friend invites you to a bar, but you're exhausted after a long week. Say no.",
+          "ru": "Друг зовёт в бар, но ты вымотан после тяжёлой недели. Откажись.",
+          "answer": "Not tonight. I'm too tired to go out."
+        },
+        {
+          "en": "Someone asks how you spent New Year's Eve. This time you stayed home.",
+          "ru": "Тебя спрашивают, как ты встретил Новый год. В этот раз ты остался дома.",
+          "answer": "We didn't go out this year. We just stayed home and watched movies."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Do you want to ___ tonight?",
+          "answer": "Do you want to go out tonight?",
+          "ru": "Хочешь куда-нибудь сходить сегодня вечером?"
+        },
+        {
+          "text": "We went ___ for pizza after the release.",
+          "answer": "We went out for pizza after the release.",
+          "ru": "После релиза мы сходили за пиццей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new colleague moved to your city last week and doesn't know anyone. Invite them to join the team somewhere on Friday.",
+          "ru": "Новый коллега на прошлой неделе переехал в твой город и никого не знает. Позови его в пятницу куда-нибудь с командой.",
+          "model": "A few of us are going out on Friday. Want to join? It's a good way to meet everyone."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell how often you go somewhere for fun in the evening, and where you like to go.",
+        "ru": "Расскажи, как часто ты выбираешься куда-нибудь вечером и куда любишь ходить."
+      },
+      "examples": [
+        {
+          "en": "We don't go out much since the baby was born.",
+          "ru": "С тех пор как родился ребёнок, мы почти никуда не выбираемся."
+        },
+        {
+          "en": "Let's go out to celebrate the launch!",
+          "ru": "Давайте сходим куда-нибудь отметить запуск!"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.show-up",
+      "kind": "phrasal",
+      "form": "show up",
+      "variants": ["showed up", "showing up", "shows up", "shown up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Show up = arrive or appear, often when people are waiting for you or when you're late: He showed up an hour late. Nobody showed up. It's more casual than arrive.",
+        "ru": "Show up — прийти, появиться, особенно когда тебя ждут или ты опаздываешь: He showed up an hour late — «Он явился на час позже». Nobody showed up — «Никто не пришёл». Разговорнее, чем arrive."
+      },
+      "cues": [
+        {
+          "en": "You organized a meetup, but only three people came. Tell a friend.",
+          "ru": "Ты организовал встречу, а пришли всего трое. Расскажи другу.",
+          "answer": "I invited twenty people, and only three showed up."
+        },
+        {
+          "en": "The plumber promised to come at ten, and it's noon now. Complain to your roommate.",
+          "ru": "Сантехник обещал прийти в десять, а уже полдень. Пожалуйся соседу.",
+          "answer": "The plumber still hasn't shown up. He said ten!"
+        },
+        {
+          "en": "Your teammate was late for the demo with the client. Tell your manager how it went.",
+          "ru": "Коллега опоздал на демо для клиента. Расскажи менеджеру, как всё прошло.",
+          "answer": "He showed up ten minutes late, but the demo went fine."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The candidate didn't ___ for the interview.",
+          "answer": "The candidate didn't show up for the interview.",
+          "ru": "Кандидат не пришёл на собеседование."
+        },
+        {
+          "text": "She always shows ___ with coffee for everyone.",
+          "answer": "She always shows up with coffee for everyone.",
+          "ru": "Она всегда приходит с кофе для всех."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks about a party you went to. The host's ex came without an invitation, and things got awkward.",
+          "ru": "Друг спрашивает о вечеринке, на которой ты был. Бывшая хозяина пришла без приглашения, и стало неловко.",
+          "model": "It was fine until his ex showed up without an invitation. Then it got really awkward."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time someone was very late or didn't come at all.",
+        "ru": "Расскажи, как кто-то сильно опоздал или вообще не пришёл."
+      },
+      "examples": [
+        {
+          "en": "Just show up at seven. I'll cook.",
+          "ru": "Просто приходи к семи. Я приготовлю ужин."
+        },
+        {
+          "en": "The bug only shows up on tablets.",
+          "ru": "Баг проявляется только на планшетах."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.get-along",
+      "kind": "phrasal",
+      "form": "get along",
+      "variants": ["got along", "getting along", "gets along", "gotten along"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Get along = have a friendly relationship: get along with your coworkers. Use with before the person. In British English people also say get on.",
+        "ru": "Get along — ладить, хорошо общаться: get along with your coworkers — ладить с коллегами. Перед человеком — with. В британском английском говорят и get on."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks about your relationship with your team. It's really good.",
+          "ru": "Интервьюер спрашивает о твоих отношениях с командой. Они отличные.",
+          "answer": "I get along really well with my team."
+        },
+        {
+          "en": "A friend asks about your new roommate. You're very different, but there are no problems.",
+          "ru": "Друг спрашивает про нового соседа по квартире. Вы очень разные, но проблем нет.",
+          "answer": "We're really different, but we get along fine."
+        },
+        {
+          "en": "Your two cats fight all the time. Tell a friend.",
+          "ru": "Твои две кошки постоянно дерутся. Расскажи другу.",
+          "answer": "My two cats don't get along at all. They fight every day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Do you ___ with your sister?",
+          "answer": "Do you get along with your sister?",
+          "ru": "Ты ладишь с сестрой?"
+        },
+        {
+          "text": "The designers and developers didn't get ___ at first.",
+          "answer": "The designers and developers didn't get along at first.",
+          "ru": "Поначалу дизайнеры и разработчики не ладили."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"Tell me about working with a difficult person.\" At first you and a QA engineer argued a lot, but now you're on good terms.",
+          "ru": "На собеседовании: «Расскажите о работе с трудным человеком». Сначала вы с тестировщиком много спорили, а теперь у вас хорошие отношения.",
+          "model": "At first a QA engineer and I argued a lot. Then we started talking more often, and now we get along great."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about someone you have a great relationship with, and someone it's harder with.",
+        "ru": "Расскажи о человеке, с которым у тебя отличные отношения, и о том, с кем сложнее."
+      },
+      "examples": [
+        {
+          "en": "It's easy to get along with him. He's always calm.",
+          "ru": "С ним легко поладить: он всегда спокоен."
+        },
+        {
+          "en": "Our teams get along well, so code reviews are fast.",
+          "ru": "Наши команды хорошо ладят, поэтому ревью проходят быстро."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.call-back",
+      "kind": "phrasal",
+      "form": "call … back",
+      "variants": ["called … back", "calling … back", "calls … back"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Call back = phone someone who called you, or phone again later: I'll call you back. The person goes in the middle: call me back, call her back.",
+        "ru": "Call back — перезвонить: I'll call you back — «Я тебе перезвоню». Человек — в середине: call me back, call her back."
+      },
+      "cues": [
+        {
+          "en": "Your phone rings while you're in a meeting. Answer quickly and say you'll phone later.",
+          "ru": "Телефон звонит, а ты на встрече. Быстро ответь и скажи, что позвонишь позже.",
+          "answer": "Sorry, I'm in a meeting. Can I call you back in an hour?"
+        },
+        {
+          "en": "You missed three calls from your mom. Tell your friend what you need to do now.",
+          "ru": "Ты пропустил три звонка от мамы. Скажи другу, что тебе сейчас нужно сделать.",
+          "answer": "My mom called three times. I need to call her back."
+        },
+        {
+          "en": "You left a message for the bank yesterday, and nobody has phoned you. Complain to a friend.",
+          "ru": "Вчера ты оставил сообщение в банке, и тебе так никто и не позвонил. Пожалуйся другу.",
+          "answer": "I left a message yesterday, and they still haven't called me back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm driving right now. I'll call you ___ later.",
+          "answer": "I'm driving right now. I'll call you back later.",
+          "ru": "Я сейчас за рулём. Перезвоню позже."
+        },
+        {
+          "text": "Could you ask him to ___ me back?",
+          "answer": "Could you ask him to call me back?",
+          "ru": "Можете попросить его мне перезвонить?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter calls while you're at work and can't talk freely. Answer politely and suggest a better time.",
+          "ru": "Рекрутер звонит, когда ты на работе и не можешь свободно говорить. Вежливо ответь и предложи время получше.",
+          "model": "Thanks for calling! I can't really talk right now. Can I call you back after six?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a polite request.",
+            "ru": "Преврати это в вежливую просьбу."
+          },
+          "source": "Call me back.",
+          "model": "Could you call me back, please?"
+        }
+      ],
+      "own": {
+        "en": "Tell who you need to phone this week because you missed their call, and why.",
+        "ru": "Расскажи, кому тебе нужно позвонить на этой неделе, потому что ты пропустил его звонок, и зачем."
+      },
+      "examples": [
+        {
+          "en": "Sorry I missed your call. I'll call you back tonight.",
+          "ru": "Извини, пропустил звонок. Перезвоню вечером."
+        },
+        {
+          "en": "The clinic called me back in five minutes.",
+          "ru": "Из клиники мне перезвонили через пять минут."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.put-off",
+      "kind": "phrasal",
+      "form": "put … off",
+      "variants": ["putting … off", "puts … off"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Put off = move something to a later time, often because you don't want to do it: put off a trip, put off going to the dentist. After put off, use -ing. With it, the small word goes in the middle: Stop putting it off!",
+        "ru": "Put off — отложить на потом, часто потому, что не хочется: put off a trip, put off going to the dentist — тянуть с походом к зубному. После put off — форма на -ing. С it — в середине: Stop putting it off! — «Хватит откладывать!»."
+      },
+      "cues": [
+        {
+          "en": "Your tooth has hurt for a month, and you still haven't seen a dentist. Admit it to a friend.",
+          "ru": "Зуб болит уже месяц, а к стоматологу ты так и не сходил. Признайся другу.",
+          "answer": "I know, I know. I keep putting off going to the dentist."
+        },
+        {
+          "en": "For six months, your team has planned to update an old library and never did. Admit it at the retro.",
+          "ru": "Полгода команда собирается обновить старую библиотеку, но так и не взялась. Признай это на ретро.",
+          "answer": "We've been putting it off for six months. Let's finally do it this sprint."
+        },
+        {
+          "en": "A friend asks if you've started your tax forms. The deadline is next week, and you haven't even opened them.",
+          "ru": "Друг спрашивает, начал ли ты заполнять налоговую декларацию. Срок на следующей неделе, а ты её даже не открывал.",
+          "answer": "Not yet. I've been putting it off all month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't ___ until tomorrow what you can do today.",
+          "answer": "Don't put off until tomorrow what you can do today.",
+          "ru": "Не откладывай на завтра то, что можно сделать сегодня."
+        },
+        {
+          "text": "We had to put ___ the trip because of the weather.",
+          "answer": "We had to put off the trip because of the weather.",
+          "ru": "Пришлось отложить поездку из-за погоды."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: \"How do you deal with tasks you don't like?\" Say you do them first thing in the morning so you don't delay them.",
+          "ru": "На собеседовании: «Как вы справляетесь с задачами, которые не нравятся?» Скажи, что делаешь их с самого утра, чтобы не тянуть.",
+          "model": "I do them first thing in the morning. If I put them off, they just get bigger in my head."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something you keep delaying, and why.",
+        "ru": "Расскажи о деле, которое ты всё время откладываешь, и почему."
+      },
+      "examples": [
+        {
+          "en": "I put off the call because I was nervous.",
+          "ru": "Я тянул со звонком, потому что нервничал."
+        },
+        {
+          "en": "They put the wedding off until next summer.",
+          "ru": "Свадьбу перенесли на следующее лето."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.call-off",
+      "kind": "phrasal",
+      "form": "call … off",
+      "variants": ["called … off", "calling … off", "calls … off"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Call off = cancel something that was planned: call off a meeting, call off the trip. With it, the small word goes in the middle: They called it off. Put off is different: it means 'move to later'.",
+        "ru": "Call off — отменить запланированное: call off a meeting — отменить встречу, call off the trip — отменить поездку. С it — в середине: They called it off. Put off — другое: «отложить на потом»."
+      },
+      "cues": [
+        {
+          "en": "The football game was supposed to be today, but it's pouring rain. Tell your friend the news.",
+          "ru": "Сегодня должен был быть футбольный матч, но льёт как из ведра. Сообщи другу новость.",
+          "answer": "They called off the game because of the rain."
+        },
+        {
+          "en": "Half the team is sick. Suggest not having tomorrow's planning meeting at all.",
+          "ru": "Половина команды болеет. Предложи вообще не проводить завтрашнее планирование.",
+          "answer": "Half the team is sick. Let's call off tomorrow's planning."
+        },
+        {
+          "en": "A friend asks if your cousin's wedding is still on. The couple broke up last month.",
+          "ru": "Друг спрашивает, в силе ли свадьба твоего двоюродного брата. Пара рассталась в прошлом месяце.",
+          "answer": "No, they called it off. They broke up last month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The concert was ___ at the last minute.",
+          "answer": "The concert was called off at the last minute.",
+          "ru": "Концерт отменили в последний момент."
+        },
+        {
+          "text": "We had to call ___ the team trip because of the budget.",
+          "answer": "We had to call off the team trip because of the budget.",
+          "ru": "Из-за бюджета пришлось отменить выезд всей командой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're the team lead. A big storm is coming, and the office party is planned for tomorrow evening. Tell the team your decision.",
+          "ru": "Ты тимлид. Надвигается сильная буря, а корпоратив назначен на завтрашний вечер. Сообщи команде своё решение.",
+          "model": "With this storm coming, I think we should call off the party. Let's do it next week instead."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a plan or an event that was canceled at the last minute.",
+        "ru": "Расскажи о планах или мероприятии, которые отменили в последний момент."
+      },
+      "examples": [
+        {
+          "en": "They called off the strike after the talks.",
+          "ru": "После переговоров забастовку отменили."
+        },
+        {
+          "en": "Let's not call it off. We can do the meeting online.",
+          "ru": "Давай не будем отменять: встречу можно провести онлайн."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.come-over",
+      "kind": "phrasal",
+      "form": "come over",
+      "variants": ["came over", "coming over", "comes over"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Come over = visit someone at their home, usually a short, easy visit: Come over for dinner! Why don't you come over?",
+        "ru": "Come over — зайти, прийти в гости, обычно ненадолго и без церемоний: Come over for dinner! — «Приходи на ужин!». Why don't you come over? — «Может, заглянешь?»."
+      },
+      "cues": [
+        {
+          "en": "You're cooking a big dinner on Saturday. Invite your neighbor to your place.",
+          "ru": "В субботу ты готовишь большой ужин. Пригласи соседа к себе.",
+          "answer": "I'm cooking a big dinner on Saturday. Do you want to come over?"
+        },
+        {
+          "en": "Your friend asks about your plans for tonight. Your sister and her kids are visiting you.",
+          "ru": "Друг спрашивает о твоих планах на вечер. К тебе в гости придёт сестра с детьми.",
+          "answer": "My sister is coming over with her kids."
+        },
+        {
+          "en": "Your friend's laptop won't connect to Wi-Fi. Offer to stop by their place and take a look.",
+          "ru": "У друга ноутбук не подключается к Wi-Fi. Предложи заехать к нему и посмотреть.",
+          "answer": "I can come over after work and take a look."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Why don't you ___ and watch the game with us?",
+          "answer": "Why don't you come over and watch the game with us?",
+          "ru": "Может, придёшь и посмотришь матч с нами?"
+        },
+        {
+          "text": "A few friends came ___ last night, and we played board games.",
+          "answer": "A few friends came over last night, and we played board games.",
+          "ru": "Вчера заходили друзья, и мы играли в настолки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A coworker just moved to your city and feels lonely. Invite them to your place for dinner this weekend.",
+          "ru": "Коллега только что переехал в твой город, и ему одиноко. Пригласи его к себе на ужин в эти выходные.",
+          "model": "Do you want to come over for dinner on Saturday? Nothing fancy, just pasta and good company."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell who visited your home last time and what you did together.",
+        "ru": "Расскажи, кто последним приходил к тебе в гости и чем вы занимались."
+      },
+      "examples": [
+        {
+          "en": "Can I come over for a bit? I need to talk.",
+          "ru": "Можно я к тебе заскочу ненадолго? Надо поговорить."
+        },
+        {
+          "en": "My parents came over to see the new apartment.",
+          "ru": "Родители заезжали посмотреть новую квартиру."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.meet-up",
+      "kind": "phrasal",
+      "form": "meet up",
+      "variants": ["met up", "meeting up", "meets up"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Meet up = meet someone by plan, usually in a casual way: Let's meet up for coffee. Use with before the person: meet up with someone. The noun meetup is often an event for people with the same interests: an Android meetup.",
+        "ru": "Meet up — встретиться по договорённости, обычно неформально: Let's meet up for coffee. Перед человеком — with. Существительное meetup — часто встреча по интересам: an Android meetup — Android-митап."
+      },
+      "cues": [
+        {
+          "en": "An old friend is in your city for two days. Suggest seeing each other.",
+          "ru": "Старый друг на два дня приехал в твой город. Предложи увидеться.",
+          "answer": "You're in town? Let's meet up for coffee!"
+        },
+        {
+          "en": "A colleague from another office asks when you'll see each other in person. You'll both be at the conference in May.",
+          "ru": "Коллега из другого офиса спрашивает, когда вы увидитесь вживую. В мае вы оба будете на конференции.",
+          "answer": "We can meet up at the conference in May."
+        },
+        {
+          "en": "Your friends are going downtown on Saturday, and you'll join them later. Tell them.",
+          "ru": "Друзья в субботу едут в центр, а ты присоединишься попозже. Скажи им.",
+          "answer": "Go ahead, I'll meet up with you guys later."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's ___ after work and grab a bite.",
+          "answer": "Let's meet up after work and grab a bite.",
+          "ru": "Давай встретимся после работы и перекусим."
+        },
+        {
+          "text": "We met ___ with the backend team in Berlin.",
+          "answer": "We met up with the backend team in Berlin.",
+          "ru": "В Берлине мы встретились с бэкенд-командой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A former coworker messages you: they'll be in your city next week. Reply and suggest a time and place.",
+          "ru": "Бывший коллега пишет, что на следующей неделе будет в твоём городе. Ответь и предложи время и место.",
+          "model": "Great to hear from you! Let's meet up on Thursday evening. There's a nice place near my office."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about the last time you saw an old friend: where you met and what you talked about.",
+        "ru": "Расскажи, когда ты в последний раз виделся со старым другом: где вы встретились и о чём говорили."
+      },
+      "examples": [
+        {
+          "en": "We meet up every few months to play poker.",
+          "ru": "Мы собираемся раз в несколько месяцев поиграть в покер."
+        },
+        {
+          "en": "Want to meet up before the conference starts?",
+          "ru": "Встретимся перед началом конференции?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-people-and-plans.check-out",
+      "kind": "phrasal",
+      "form": "check … out",
+      "variants": ["checked … out", "checking … out", "checks … out"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Check out = look at or visit something interesting: check out this video, check out a new restaurant. With it, the small word goes in the middle: Check it out! At a hotel, check out means 'leave and pay'.",
+        "ru": "Check out — взглянуть на что-то интересное или сходить посмотреть: check out this video, check out a new restaurant. С it — в середине: Check it out! — «Зацени!». В отеле check out — «выехать, освободить номер»."
+      },
+      "cues": [
+        {
+          "en": "A new Thai restaurant opened near your office. Suggest trying it with your coworker at lunch.",
+          "ru": "Возле офиса открылся новый тайский ресторан. Предложи коллеге сходить туда на обед.",
+          "answer": "A new Thai place opened nearby. Want to check it out at lunch?"
+        },
+        {
+          "en": "You found a funny video and want your friend to see it. Show it to them.",
+          "ru": "Ты нашёл смешное видео и хочешь, чтобы друг его увидел. Покажи ему.",
+          "answer": "Check out this video. It's hilarious!"
+        },
+        {
+          "en": "A teammate asks how to learn Compose fast. Recommend the official course.",
+          "ru": "Коллега спрашивает, как быстро разобраться в Compose. Посоветуй официальный курс.",
+          "answer": "Check out the official Compose course. It's free and really good."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You should ___ the old town when you're in Prague.",
+          "answer": "You should check out the old town when you're in Prague.",
+          "ru": "Когда будешь в Праге, обязательно загляни в Старый город."
+        },
+        {
+          "text": "I opened a pull request. Can you check it ___?",
+          "answer": "I opened a pull request. Can you check it out?",
+          "ru": "Я открыл пул-реквест. Посмотришь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend is visiting your city for the first time. Recommend two places to see.",
+          "ru": "Друг впервые приезжает в твой город. Посоветуй два места, которые стоит увидеть.",
+          "model": "You should definitely check out the old market and the river walk. Both are great in the evening."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Recommend a place, a show or an app that you think everyone should try.",
+        "ru": "Порекомендуй место, сериал или приложение, которое, по-твоему, стоит попробовать всем."
+      },
+      "examples": [
+        {
+          "en": "Check out the new design. What do you think?",
+          "ru": "Глянь новый дизайн. Как тебе?"
+        },
+        {
+          "en": "We checked out a few apartments, but nothing felt right.",
+          "ru": "Мы посмотрели несколько квартир, но ничего не подошло."
+        }
+      ]
+    }
+  ]
+}

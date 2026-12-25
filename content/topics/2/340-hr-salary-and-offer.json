@@ -1,0 +1,1467 @@
+{
+  "id": "hr-salary-and-offer",
+  "stage": 2,
+  "order": 340,
+  "title": {
+    "en": "HR round: salary and offer",
+    "ru": "HR-часть: зарплата и оффер"
+  },
+  "benefit": {
+    "en": "Talk about money, dates and conditions without embarrassment: name your number, ask for more, take time to think, and say yes or no politely.",
+    "ru": "Без неловкости говорить о деньгах, сроках и условиях: назвать свою сумму, попросить больше, взять время на раздумья и вежливо согласиться или отказаться."
+  },
+  "items": [
+    {
+      "id": "hr-salary-and-offer.my-salary-expectations-are",
+      "kind": "pattern",
+      "form": "My salary expectations are …",
+      "variants": ["my salary expectations"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Usually plural: expectations are. Give a range, not one number, and say the period: a month or a year. In the US, people name a yearly salary.",
+        "ru": "Обычно во множественном числе: expectations are. Называй вилку, а не одну сумму, и период: a month или a year. В США говорят о зарплате за год."
+      },
+      "cues": [
+        {
+          "en": "“How much would you like to earn?” HR asks. Your range is four to five thousand dollars a month. Give a formal answer.",
+          "ru": "«Сколько бы вы хотели зарабатывать?» — спрашивает HR. Твоя вилка — от четырёх до пяти тысяч долларов в месяц. Ответь официально.",
+          "answer": "My salary expectations are between four and five thousand dollars a month."
+        },
+        {
+          "en": "You want to work as a hotel manager. The owner asks about money, and you'd like around ninety thousand a year. Answer formally.",
+          "ru": "Ты хочешь работать управляющим отелем. Владелец спрашивает о деньгах, ты хотел бы около девяноста тысяч в год. Ответь официально.",
+          "answer": "My salary expectations are around ninety thousand a year."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a bit higher than your budget, but let's talk.",
+          "answer": "My salary expectations are a bit higher than your budget, but let's talk.",
+          "ru": "Мои зарплатные ожидания чуть выше вашего бюджета, но давайте обсудим."
+        },
+        {
+          "text": "They asked about my salary ___ in the first minute, and I didn't have a number ready.",
+          "answer": "They asked about my salary expectations in the first minute, and I didn't have a number ready.",
+          "ru": "О зарплатных ожиданиях меня спросили в первую же минуту, а цифры у меня не было."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter wants your number right away. You'd like to hear about the job first, but you can give a rough range: sixty to seventy thousand.",
+          "ru": "Рекрутер сразу хочет услышать твою цифру. Ты бы сначала узнал о самой работе, но можешь назвать примерную вилку: от шестидесяти до семидесяти тысяч.",
+          "model": "I'd like to hear more about the job first, but my salary expectations are between sixty and seventy thousand a year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a call with a recruiter. How much would you like to earn? Answer with a range.",
+        "ru": "Представь звонок рекрутера. Сколько ты хотел бы зарабатывать? Назови вилку."
+      },
+      "examples": [
+        {
+          "en": "My salary expectations are flexible if the project is interesting.",
+          "ru": "Если проект интересный, по зарплате я готов обсуждать варианты."
+        },
+        {
+          "en": "My salary expectations are based on the market and my experience.",
+          "ru": "Мои зарплатные ожидания основаны на рынке и моём опыте."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.something-in-the-range-of",
+      "kind": "pattern",
+      "form": "something in the range of …",
+      "variants": ["in the range of …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A soft way to name a price: not one number but from … to …. After of, say two numbers with to, or one number that means “about.”",
+        "ru": "Мягкий способ назвать цену: не точную цифру, а «где-то от… до…». После of — два числа через to или одно, тогда это «примерно столько»."
+      },
+      "cues": [
+        {
+          "en": "You need a used car. The dealer asks about your price. You can pay from eight to ten thousand. Don't give one exact number.",
+          "ru": "Тебе нужна подержанная машина. Продавец спрашивает о цене. Ты можешь заплатить от восьми до десяти тысяч. Не называй одну точную цифру.",
+          "answer": "I'm looking for something in the range of eight to ten thousand."
+        },
+        {
+          "en": "“What salary would make you happy?” From fifty-five to sixty-five thousand would be fine. Say it softly, without an exact figure.",
+          "ru": "«Какая зарплата вас устроит?» От пятидесяти пяти до шестидесяти пяти тысяч. Скажи это мягко, без точной цифры.",
+          "answer": "I'd be happy with something in the range of fifty-five to sixty-five thousand."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Good wedding photographers cost ___ one to three thousand dollars.",
+          "answer": "Good wedding photographers cost something in the range of one to three thousand dollars.",
+          "ru": "Хорошие свадебные фотографы стоят где-то от одной до трёх тысяч долларов."
+        },
+        {
+          "text": "We're expecting something in the ___ of two hundred guests.",
+          "answer": "We're expecting something in the range of two hundred guests.",
+          "ru": "Мы ждём примерно двести гостей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A client describes an app in two sentences and asks: “How much?” You can't be exact yet, but similar apps cost twenty to thirty thousand.",
+          "ru": "Клиент описывает приложение в двух предложениях и спрашивает: «Сколько?» Точно сказать пока нельзя, но похожие стоят от двадцати до тридцати тысяч.",
+          "model": "I need more details, but similar apps cost something in the range of twenty to thirty thousand."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How much does it cost to rent an apartment or buy a good bike where you live? Give a rough price.",
+        "ru": "Сколько у вас стоит снять квартиру или купить хороший велосипед? Назови примерную цену."
+      },
+      "examples": [
+        {
+          "en": "They offered me something in the range of forty dollars an hour.",
+          "ru": "Мне предложили примерно сорок долларов в час."
+        },
+        {
+          "en": "The repair will cost something in the range of two to three hundred.",
+          "ru": "Ремонт обойдётся где-то в двести-триста."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.its-negotiable",
+      "kind": "formula",
+      "form": "It's negotiable",
+      "variants": ["is negotiable", "isn't negotiable", "not negotiable", "negotiable"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The price or condition isn't final, so we can discuss it. The opposite, not negotiable, sounds firm: no discussion.",
+        "ru": "Цена или условие не окончательные: «можно обсудить, возможен торг». Противоположное, not negotiable, звучит твёрдо: «это не обсуждается»."
+      },
+      "cues": [
+        {
+          "en": "You named your salary, and the recruiter suddenly went quiet. Show her that your number isn't final.",
+          "ru": "Ты назвал зарплату, и рекрутер вдруг замолчала. Покажи ей, что твоя цифра не окончательная.",
+          "answer": "That's the number I have in mind, but it's negotiable."
+        },
+        {
+          "en": "You're selling your old bike online. A buyer asks if the price is final. No, you're ready to talk about it.",
+          "ru": "Ты продаёшь через интернет старый велосипед. Покупатель спрашивает, окончательная ли цена. Нет, ты готов её обсудить.",
+          "answer": "It's negotiable. How much would you pay?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The rent is nine hundred, but the owner says it's ___. Let's ask for eight.",
+          "answer": "The rent is nine hundred, but the owner says it's negotiable. Let's ask for eight.",
+          "ru": "Аренда — девятьсот, но хозяин говорит, что возможен торг. Давай предложим восемьсот."
+        },
+        {
+          "text": "Dinner with my kids is not ___. I never work after six.",
+          "answer": "Dinner with my kids is not negotiable. I never work after six.",
+          "ru": "Ужин с детьми не обсуждается. После шести я не работаю никогда."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You love the offer, but they want you in the office every day. For you, working from home is a must. Be polite but firm.",
+          "ru": "Предложение тебе очень нравится, но они хотят видеть тебя в офисе каждый день. Работа из дома для тебя обязательна. Ответь вежливо, но твёрдо.",
+          "model": "I like everything about this offer, but working from home isn't negotiable for me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one condition at work that you'd never give up, and one that you're ready to discuss.",
+        "ru": "Назови одно условие работы, от которого ты никогда не откажешься, и одно, которое готов обсудить."
+      },
+      "examples": [
+        {
+          "en": "The start date is negotiable, but the salary isn't.",
+          "ru": "Дату выхода можно обсудить, а зарплату — нет."
+        },
+        {
+          "en": "Safety is not negotiable here. Put on your helmet.",
+          "ru": "Безопасность здесь не обсуждается. Надень каску."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.whats-the-budget-for-this-role",
+      "kind": "formula",
+      "form": "What's the budget for this role?",
+      "variants": ["What's your budget for this role?", "What's the budget for …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A normal, polite question at the start. The company knows its limit, so let it name a number first. After for: role, project, event.",
+        "ru": "Нормальный и вежливый вопрос в самом начале: у компании уже есть потолок, пусть первой назовёт цифру. После for можно подставить project, event, party."
+      },
+      "cues": [
+        {
+          "en": "The recruiter asks how much you want. You'd like to hear their number first. Ask politely how much money they've planned for the position.",
+          "ru": "Рекрутер спрашивает, сколько ты хочешь. Тебе хотелось бы сначала услышать их цифру. Вежливо спроси, сколько денег заложено на эту должность.",
+          "answer": "What's the budget for this role, if I may ask?"
+        },
+        {
+          "en": "Your friends want you to organize a birthday party. Before you start, find out how much money you can spend.",
+          "ru": "Друзья просят тебя организовать день рождения. Прежде чем начать, выясни, сколько можно потратить.",
+          "answer": "Sure! What's the budget for the party?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'd rather hear your number first. ___?",
+          "answer": "I'd rather hear your number first. What's the budget for this role?",
+          "ru": "Я бы сначала хотел услышать вашу цифру. Какой бюджет заложен на эту должность?"
+        },
+        {
+          "text": "What's the ___ for the new kitchen? Are we talking about five thousand or fifteen?",
+          "answer": "What's the budget for the new kitchen? Are we talking about five thousand or fifteen?",
+          "ru": "Какой у нас бюджет на новую кухню? Речь о пяти тысячах или о пятнадцати?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter describes a dream job but says nothing about money. You don't want to go through five interviews and be disappointed. Ask now.",
+          "ru": "Рекрутер описывает работу мечты, но ни слова не говорит о деньгах. Ты не хочешь пройти пять интервью и разочароваться. Спроси сейчас.",
+          "model": "It sounds really interesting. What's the budget for this role? I'd like to know if we're close before we start."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You're planning a trip with friends. Ask them about the money, and say how much you're ready to spend.",
+        "ru": "Вы с друзьями планируете поездку. Спроси их о деньгах и скажи, сколько готов потратить ты."
+      },
+      "examples": [
+        {
+          "en": "Before we talk about features, what's the budget for the project?",
+          "ru": "Прежде чем говорить о функциях: какой у проекта бюджет?"
+        },
+        {
+          "en": "What's the budget for this role? I don't want to waste your time.",
+          "ru": "Какая вилка на эту должность? Не хочу тратить ваше время впустую."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.before-taxes",
+      "kind": "collocation",
+      "form": "before taxes",
+      "variants": ["after taxes"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Before taxes = the full amount, or gross. After taxes = what you really get, or net. US salaries are usually named before taxes.",
+        "ru": "Before taxes — «грязными» (gross), after taxes — «на руки» (net). В США зарплату обычно называют до вычета налогов."
+      },
+      "cues": [
+        {
+          "en": "You want five thousand a month. HR asks if you mean the money in your pocket. No, you mean the full amount. Make it clear.",
+          "ru": "Ты хочешь пять тысяч в месяц. HR уточняет, на руки ли это. Нет, ты имеешь в виду полную сумму. Поясни.",
+          "answer": "I mean five thousand before taxes."
+        },
+        {
+          "en": "A friend is proud of his new salary: a hundred thousand a year. You wonder how much he really gets when the government has taken its part.",
+          "ru": "Друг гордится новой зарплатой: сто тысяч в год. Тебе интересно, сколько он получает на самом деле, когда государство заберёт своё.",
+          "answer": "Wow! And how much is that after taxes?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The prize is a million dollars, but that's ___. The winner will get about six hundred thousand.",
+          "answer": "The prize is a million dollars, but that's before taxes. The winner will get about six hundred thousand.",
+          "ru": "Приз — миллион долларов, но это до вычета налогов. Победитель получит около шестисот тысяч."
+        },
+        {
+          "text": "She makes four thousand a month before ___, so she takes home about three.",
+          "answer": "She makes four thousand a month before taxes, so she takes home about three.",
+          "ru": "Она зарабатывает четыре тысячи до налогов, то есть на руки выходит около трёх."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The recruiter calls with great news: “They're offering you seventy thousand!” You're not sure which amount she means. Thank her and check.",
+          "ru": "Рекрутер звонит с отличной новостью: «Вам предлагают семьдесят тысяч!» Непонятно, какую сумму она имеет в виду. Поблагодари и уточни.",
+          "model": "That's great, thank you! Just to check: is that before taxes or after taxes?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do people in your country name a salary: the full amount or the money in your pocket? Explain it to a foreigner.",
+        "ru": "Как у вас принято называть зарплату: полную сумму или «на руки»? Объясни иностранцу."
+      },
+      "examples": [
+        {
+          "en": "It sounds like a lot, but it's before taxes.",
+          "ru": "Звучит солидно, но это до вычета налогов."
+        },
+        {
+          "en": "After taxes and rent, I have about a thousand left.",
+          "ru": "После налогов и аренды у меня остаётся около тысячи."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.is-there-any-flexibility-on",
+      "kind": "pattern",
+      "form": "Is there any flexibility on …?",
+      "variants": ["some flexibility on …", "any flexibility on …"],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A gentle way to ask for better conditions. First say something nice about the offer, then ask. After on: the salary, the price, the date.",
+        "ru": "Деликатный способ попросить условия получше: «можно ли что-то сделать с…». Сначала похвали предложение, потом спрашивай. После on — the salary, the price, the date."
+      },
+      "cues": [
+        {
+          "en": "The offer is good, but the salary is a little low. Ask gently if they could change the number.",
+          "ru": "Предложение хорошее, но зарплата чуть низковата. Деликатно спроси, могут ли они изменить цифру.",
+          "answer": "I really like the offer. Is there any flexibility on the salary?"
+        },
+        {
+          "en": "Your new landlord wants you to move in on the first. The tenth would be easier for you. Ask gently if the date can change.",
+          "ru": "Новый хозяин квартиры хочет, чтобы ты заехал первого числа. Тебе было бы удобнее десятого. Деликатно спроси, можно ли сдвинуть дату.",
+          "answer": "Is there any flexibility on the date? The tenth would be easier for me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We love this restaurant for the wedding, but it's a bit expensive. ___ the price?",
+          "answer": "We love this restaurant for the wedding, but it's a bit expensive. Is there any flexibility on the price?",
+          "ru": "Нам очень нравится этот ресторан для свадьбы, но он дороговат. Можно ли что-то сделать с ценой?"
+        },
+        {
+          "text": "There's some ___ on the deadline, but not much: two or three days.",
+          "answer": "There's some flexibility on the deadline, but not much: two or three days.",
+          "ru": "Срок можно немного сдвинуть, но ненамного: на два-три дня."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Everything in the offer suits you, except the vacation: just ten days a year. Thank them and ask softly for more.",
+          "ru": "В предложении тебя устраивает всё, кроме отпуска: всего десять дней в году. Поблагодари и мягко попроси больше.",
+          "model": "Thank you, it's a great offer. Is there any flexibility on the vacation days? Ten is a bit low for me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a good offer with one thing you don't like. Ask politely if it can change.",
+        "ru": "Представь хорошее предложение, в котором тебе не нравится что-то одно. Вежливо спроси, можно ли это изменить."
+      },
+      "examples": [
+        {
+          "en": "Is there any flexibility on the office days?",
+          "ru": "А с днями в офисе возможны варианты?"
+        },
+        {
+          "en": "There's some flexibility on the price if you pay today.",
+          "ru": "Если заплатите сегодня, цену можно немного снизить."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.id-like-some-time-to-think-it-over",
+      "kind": "formula",
+      "form": "I'd like some time to think it over",
+      "variants": ["time to think it over", "think it over"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "It goes in the middle: think it over, never think over it. Add a date, so that people know when to expect your answer.",
+        "ru": "It стоит в середине: think it over, а не think over it. Добавь дату, чтобы люди знали, когда ждать ответа."
+      },
+      "cues": [
+        {
+          "en": "HR calls with an offer and wants a yes right now. You need two days for a calm decision. Ask for them politely.",
+          "ru": "HR звонит с предложением и хочет услышать «да» прямо сейчас. Тебе нужно два дня, чтобы спокойно решить. Вежливо попроси их.",
+          "answer": "Thank you! I'd like some time to think it over. Can I call you on Thursday?"
+        },
+        {
+          "en": "A salesman is pushing you to buy an expensive gym membership today. Don't say yes or no. You want to decide at home.",
+          "ru": "Продавец уговаривает тебя сегодня же купить дорогой абонемент в спортзал. Не говори ни «да», ни «нет»: ты хочешь решить дома.",
+          "answer": "I'd like some time to think it over. I'll come back tomorrow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's a big step for our family, so we need some time to think ___.",
+          "answer": "It's a big step for our family, so we need some time to think it over.",
+          "ru": "Для нашей семьи это большой шаг, поэтому нам нужно время подумать."
+        },
+        {
+          "text": "Don't say no right away. Take a week and ___.",
+          "answer": "Don't say no right away. Take a week and think it over.",
+          "ru": "Не отказывайся сразу. Возьми неделю и всё обдумай."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your boss suddenly offers you the position of team lead. It's an honor, but you're not sure you want it. React.",
+          "ru": "Начальница вдруг предлагает тебе стать тимлидом. Это честь, но ты не уверен, что хочешь этого. Как отреагируешь?",
+          "model": "Wow, thank you, that means a lot. I'd like some time to think it over. Could we talk again on Friday?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I need a day to think over it.",
+          "model": "I need a day to think it over."
+        }
+      ],
+      "own": {
+        "en": "Someone offers you a job in another city. Don't answer now: ask for a few days.",
+        "ru": "Тебе предлагают работу в другом городе. Не отвечай сразу: попроси несколько дней."
+      },
+      "examples": [
+        {
+          "en": "I'd like some time to think it over and talk to my family.",
+          "ru": "Мне бы хотелось подумать и посоветоваться с семьёй."
+        },
+        {
+          "en": "I thought about the house all night. Let's think it over once more.",
+          "ru": "Я всю ночь думал об этом доме. Давай ещё раз всё взвесим."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.when-do-you-need-an-answer",
+      "kind": "formula",
+      "form": "When do you need an answer?",
+      "variants": ["when they need an answer", "When do you need my answer?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Shows that you're serious and lets you plan. For a latest date, add by: When do you need an answer by?",
+        "ru": "Показывает, что ты настроен серьёзно, и даёт время всё спланировать. Крайний срок — с by: When do you need an answer by?"
+      },
+      "cues": [
+        {
+          "en": "You've just received a job offer. Before you hang up, find out how long you can take to decide.",
+          "ru": "Ты только что получил предложение о работе. Прежде чем положить трубку, узнай, сколько времени у тебя есть на решение.",
+          "answer": "Thank you so much! When do you need an answer?"
+        },
+        {
+          "en": "Friends invite you on a boat trip. You have to talk to your wife first. Find out their deadline for your yes or no.",
+          "ru": "Друзья зовут тебя в поездку на яхте. Сначала тебе надо поговорить с женой. Узнай, до какого времени можно сказать «да» или «нет».",
+          "answer": "Sounds amazing! When do you need an answer?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll ask my boss about vacation days first. ___?",
+          "answer": "I'll ask my boss about vacation days first. When do you need an answer?",
+          "ru": "Сначала я спрошу начальника про отпуск. Когда вам нужен ответ?"
+        },
+        {
+          "text": "The hotel is holding two rooms for us. Did you ask when they need an ___?",
+          "answer": "The hotel is holding two rooms for us. Did you ask when they need an answer?",
+          "ru": "Отель держит для нас два номера. Ты спросил, когда им нужен ответ?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You got an offer today, but next Tuesday you have a last interview somewhere else. Thank them, be honest and ask about the deadline.",
+          "ru": "Сегодня тебе сделали предложение, но в следующий вторник у тебя последнее интервью в другом месте. Поблагодари, скажи честно и спроси о сроке.",
+          "model": "Thank you, I'm really glad to hear that. When do you need an answer? I have one more interview next Tuesday."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "A friend offers you a ticket to a concert next month. You're not sure about your plans. What do you ask?",
+        "ru": "Друг предлагает билет на концерт в следующем месяце. Ты не уверен в своих планах. Что спросишь?"
+      },
+      "examples": [
+        {
+          "en": "When do you need an answer? I'll talk to my team tonight.",
+          "ru": "Когда нужен ответ? Вечером я поговорю с командой."
+        },
+        {
+          "en": "It's a tempting idea. When do you need my answer?",
+          "ru": "Заманчивая идея. Когда тебе нужен мой ответ?"
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.i-have-another-offer",
+      "kind": "formula",
+      "form": "I have another offer",
+      "variants": ["had another offer", "have another offer", "I've got another offer"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say it calmly, as information and not as a threat, and only if it's true. A job offer is never a proposal or a suggestion.",
+        "ru": "Говори спокойно, как о факте, а не как угрозу, и только если это правда. Предложение о работе — именно offer, не proposal и не suggestion."
+      },
+      "cues": [
+        {
+          "en": "You're waiting for this company's answer. Meanwhile, a different company wants to hire you and is waiting until Friday. Tell the recruiter.",
+          "ru": "Ты ждёшь ответа от этой компании. Тем временем тебя хочет взять другая и ждёт до пятницы. Скажи об этом рекрутеру.",
+          "answer": "I should tell you that I have another offer, and they're waiting until Friday."
+        },
+        {
+          "en": "You're selling your apartment. A man wants a big discount, but yesterday a woman agreed to pay the full price. Tell him.",
+          "ru": "Ты продаёшь квартиру. Мужчина хочет большую скидку, но вчера одна женщина согласилась на полную цену. Скажи ему об этом.",
+          "answer": "I'm sorry, but I have another offer at the full price."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My boss raised my salary as soon as I told her that I ___ from a competitor.",
+          "answer": "My boss raised my salary as soon as I told her that I had another offer from a competitor.",
+          "ru": "Начальница подняла мне зарплату, как только я сказал, что меня зовут конкуренты."
+        },
+        {
+          "text": "We have to decide on the house today. The owners have ___ offer.",
+          "answer": "We have to decide on the house today. The owners have another offer.",
+          "ru": "Насчёт дома надо решать сегодня. У хозяев есть другое предложение."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your favorite company is slow, and a second one already wants to hire you. Tell your favorite honestly and ask them to go faster.",
+          "ru": "Компания твоей мечты не торопится, а вторая уже хочет тебя взять. Честно скажи об этом первой и попроси ускориться.",
+          "model": "I want to be honest with you: I have another offer. But you're my first choice. Could we move a little faster?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine that two companies want you. Tell the one you like more about the situation.",
+        "ru": "Представь, что тебя хотят взять две компании. Расскажи об этом той, что нравится тебе больше."
+      },
+      "examples": [
+        {
+          "en": "I have another offer, but I like your team more.",
+          "ru": "У меня есть другое предложение, но ваша команда мне нравится больше."
+        },
+        {
+          "en": "I've got another offer, and I don't know what to do.",
+          "ru": "Мне сделали ещё одно предложение, и я не знаю, как быть."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.my-notice-period-is",
+      "kind": "pattern",
+      "form": "My notice period is …",
+      "variants": ["notice period"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "The time you still have to work after you say that you're leaving. In the US, people often say: I have to give two weeks' notice.",
+        "ru": "Срок, который нужно отработать после заявления об уходе. В США чаще говорят: I have to give two weeks' notice — «я должен предупредить за две недели»."
+      },
+      "cues": [
+        {
+          "en": "“How long do you have to stay at your old job after you quit?” One month, by contract. Answer.",
+          "ru": "«Сколько вы должны отработать на старом месте после заявления?» По договору — месяц. Ответь.",
+          "answer": "My notice period is one month."
+        },
+        {
+          "en": "You're renting a room, and you want to leave. By contract, you must tell the owner two months before. Explain to a friend why you can't go now.",
+          "ru": "Ты снимаешь комнату и хочешь съехать. По договору хозяина надо предупредить за два месяца. Объясни другу, почему ты не можешь уехать сейчас.",
+          "answer": "I can't leave yet. The notice period is two months."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I can't start on Monday. ___ four weeks, and my boss won't let me go earlier.",
+          "answer": "I can't start on Monday. My notice period is four weeks, and my boss won't let me go earlier.",
+          "ru": "Я не могу выйти в понедельник. Мне надо отработать четыре недели, и раньше начальник не отпустит."
+        },
+        {
+          "text": "I quit yesterday, but I still have to work for two weeks. That's our notice ___.",
+          "answer": "I quit yesterday, but I still have to work for two weeks. That's our notice period.",
+          "ru": "Я вчера уволился, но ещё две недели обязан ходить на работу. Такой у нас срок отработки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The new company hopes to see you next week. By contract, you have to stay at your old job for a month, but maybe your manager will be kind. Answer.",
+          "ru": "Новая компания надеется увидеть тебя на следующей неделе. По договору ты должен отработать на старом месте месяц, но, может, начальник пойдёт навстречу. Ответь.",
+          "model": "My notice period is one month, so next week isn't possible. But I can ask my manager to let me go a bit earlier."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine that you're quitting today. How long would you have to stay, and what would you do in that time?",
+        "ru": "Представь, что сегодня ты увольняешься. Сколько тебе пришлось бы отработать и что бы ты успел сделать?"
+      },
+      "examples": [
+        {
+          "en": "My notice period is two weeks, so I can finish the feature.",
+          "ru": "Мне отрабатывать две недели, так что фичу я доделать успею."
+        },
+        {
+          "en": "His notice period is three months. That's really long!",
+          "ru": "Ему отрабатывать три месяца. Это же очень долго!"
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.i-could-start-in",
+      "kind": "pattern",
+      "form": "I could start in …",
+      "variants": ["I can start in …", "could start in …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "In two weeks = two weeks from now, not after two weeks. In also goes with months: in May. With an exact date, use on.",
+        "ru": "«Через две недели» — in two weeks, а не after two weeks. С месяцами тоже in: in May. С точной датой — on."
+      },
+      "cues": [
+        {
+          "en": "“How soon can you join us?” Two weeks from now is realistic. Answer politely.",
+          "ru": "«Как скоро вы сможете к нам выйти?» Реально — через две недели. Ответь вежливо.",
+          "answer": "I could start in two weeks."
+        },
+        {
+          "en": "A friend needs help with a website for her café. You're busy now but free from March. Offer your help.",
+          "ru": "Подруге нужна помощь с сайтом для кафе. Сейчас ты занят, но с марта свободен. Предложи помощь.",
+          "answer": "I'd love to help. I could start in March, if you can wait."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm on vacation until Sunday, so ___ a week.",
+          "answer": "I'm on vacation until Sunday, so I could start in a week.",
+          "ru": "Я в отпуске до воскресенья, так что мог бы выйти через неделю."
+        },
+        {
+          "text": "She finishes school in June, so she could start ___ July.",
+          "answer": "She finishes school in June, so she could start in July.",
+          "ru": "Она заканчивает школу в июне, так что могла бы начать в июле."
+        }
+      ],
+      "situations": [
+        {
+          "en": "They want to see you at work on June 1, but you have a trip with your family until June 10. Tell them and suggest the middle of the month.",
+          "ru": "Тебя ждут на работе 1 июня, но до 10 июня у тебя поездка с семьёй. Скажи об этом и предложи середину месяца.",
+          "model": "We have a family trip until June tenth. I could start in the middle of June, if that works for you."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake: you mean two weeks from now.",
+            "ru": "Исправь ошибку: ты имеешь в виду «через две недели»."
+          },
+          "source": "I could start after two weeks.",
+          "model": "I could start in two weeks."
+        }
+      ],
+      "own": {
+        "en": "If you got a new job today, how soon would you be ready to begin? Why?",
+        "ru": "Если бы ты сегодня нашёл новую работу, как скоро ты был бы готов выйти? Почему?"
+      },
+      "examples": [
+        {
+          "en": "I could start in a month, right after my vacation.",
+          "ru": "Я мог бы выйти через месяц, сразу после отпуска."
+        },
+        {
+          "en": "The painters could start in April.",
+          "ru": "Маляры могли бы начать в апреле."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.what-does-the-benefits-package-include",
+      "kind": "formula",
+      "form": "What does the benefits package include?",
+      "variants": ["the benefits package", "benefits package"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Benefits are everything you get besides the salary: insurance, vacation, courses. Always plural here: benefits package.",
+        "ru": "Benefits — всё, что дают помимо зарплаты: страховка, отпуск, курсы. По-русски — «соцпакет». Здесь всегда во множественном числе: benefits package."
+      },
+      "cues": [
+        {
+          "en": "You know the salary. Now ask what else the company gives its people: insurance, vacation, courses.",
+          "ru": "Зарплату ты знаешь. Теперь спроси, что ещё компания даёт сотрудникам: страховку, отпуск, курсы.",
+          "answer": "What does the benefits package include?"
+        },
+        {
+          "en": "Your brother took a job with a lower salary. But they give him insurance for the whole family, a gym and free lunches. Explain his choice.",
+          "ru": "Брат согласился на работу с меньшей зарплатой. Зато ему дают страховку на всю семью, спортзал и бесплатные обеды. Объясни его выбор.",
+          "answer": "The salary is lower, but the benefits package is amazing."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Health insurance, twenty vacation days and language courses: that's our standard ___.",
+          "answer": "Health insurance, twenty vacation days and language courses: that's our standard benefits package.",
+          "ru": "Медицинская страховка, двадцать дней отпуска и языковые курсы — это наш стандартный соцпакет."
+        },
+        {
+          "text": "What does the benefits package ___? Is dental care part of it?",
+          "answer": "What does the benefits package include? Is dental care part of it?",
+          "ru": "Что входит в соцпакет? Стоматология есть?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You have two offers with the same salary and want to compare them. Call one of the companies and find out what else they give.",
+          "ru": "У тебя два предложения с одинаковой зарплатой, и ты хочешь их сравнить. Позвони в одну из компаний и узнай, что ещё там дают.",
+          "model": "The salary looks good. What does the benefits package include? I'm comparing two offers, so the details matter."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What does your company give you besides the salary? What would you like to add?",
+        "ru": "Что твоя компания даёт тебе помимо зарплаты? Что бы ты добавил?"
+      },
+      "examples": [
+        {
+          "en": "The benefits package includes a gym, but I've never been there.",
+          "ru": "В соцпакет входит спортзал, но я там ни разу не был."
+        },
+        {
+          "en": "Ask about the benefits package before you say yes.",
+          "ru": "Прежде чем соглашаться, спроси про соцпакет."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.paid-time-off",
+      "kind": "collocation",
+      "form": "paid time off",
+      "variants": ["PTO"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Days when you don't work but still get your salary. In US companies, it's often one number for vacation and personal days. Short form: PTO.",
+        "ru": "Дни, когда ты не работаешь, а зарплата идёт. В американских компаниях это часто общий лимит на отпуск и личные дела. Коротко — PTO."
+      },
+      "cues": [
+        {
+          "en": "You'd like to know how many days a year you can rest and still get your salary. Ask HR.",
+          "ru": "Ты хочешь узнать, сколько дней в году можно отдыхать с сохранением зарплаты. Спроси у HR.",
+          "answer": "How much paid time off do you offer?"
+        },
+        {
+          "en": "A friend in the US stayed home for three weeks with his new baby and still got his salary. Your mom asks how. He'd saved his free days.",
+          "ru": "Друг в США три недели сидел дома с новорождённым и получал зарплату. Мама спрашивает, как это возможно. Он накопил свободные дни.",
+          "answer": "He used all his paid time off."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I get twenty days of ___ a year, and I always use every one of them.",
+          "answer": "I get twenty days of paid time off a year, and I always use every one of them.",
+          "ru": "У меня двадцать оплачиваемых выходных в год, и я всегда использую их все."
+        },
+        {
+          "text": "There's no paid time ___ in my job. If I don't drive, I don't earn.",
+          "answer": "There's no paid time off in my job. If I don't drive, I don't earn.",
+          "ru": "Оплачиваемых выходных у меня на работе нет. Не вожу — не зарабатываю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The offer says ten vacation days, and you're used to twenty-five. You'd choose more rest over more money. Start this conversation.",
+          "ru": "В оффере десять дней отпуска, а ты привык к двадцати пяти. Лишние дни отдыха тебе важнее лишних денег. Начни этот разговор.",
+          "model": "The salary is fine. Could we talk about paid time off, though? Five more days would make me happier than more money."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How many days a year can you rest at the company's expense? How did you spend the last ones?",
+        "ru": "Сколько дней в году ты можешь отдыхать за счёт компании? Как ты провёл последние?"
+      },
+      "examples": [
+        {
+          "en": "I still have three days of paid time off, so I'm going hiking.",
+          "ru": "У меня осталось три оплачиваемых выходных, и я иду в поход."
+        },
+        {
+          "en": "Unlimited PTO sounds great, but people often take less.",
+          "ru": "Безлимитный отпуск звучит здорово, но люди часто отдыхают меньше."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.sign-a-contract",
+      "kind": "collocation",
+      "form": "sign a contract",
+      "variants": ["signed a contract", "sign the contract", "signed the contract"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Sign a contract with a company, for a year. No preposition after sign: sign the contract.",
+        "ru": "Sign a contract with a company, for a year — «подписать договор с компанией на год». После sign предлог не нужен: sign the contract."
+      },
+      "cues": [
+        {
+          "en": "“Start tomorrow, and we'll do the papers later,” the manager says. You want the papers first. Say no politely.",
+          "ru": "«Выходите завтра, а бумаги оформим потом», — говорит менеджер. Ты хочешь сначала бумаги. Вежливо возрази.",
+          "answer": "I'm sorry, but I'd like to sign a contract first."
+        },
+        {
+          "en": "Your band played for free for years. Yesterday, a record label officially agreed to work with you for two years. Share the news!",
+          "ru": "Ваша группа годами играла бесплатно. Вчера звукозаписывающая компания официально согласилась работать с вами два года. Поделись новостью!",
+          "answer": "We signed a contract with a record label for two years!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Read every page before you ___, even the small print.",
+          "answer": "Read every page before you sign the contract, even the small print.",
+          "ru": "Прочитай каждую страницу, прежде чем подписать договор, даже мелкий шрифт."
+        },
+        {
+          "text": "The builders won't start work until we sign a ___ with them.",
+          "answer": "The builders won't start work until we sign a contract with them.",
+          "ru": "Строители не начнут работать, пока мы не подпишем с ними договор."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've said yes to a new company. A friend thinks you should quit your old job today. The new papers aren't ready yet. Explain your plan.",
+          "ru": "Ты согласился на предложение новой компании. Друг считает, что надо сегодня же уволиться. Но новые бумаги ещё не готовы. Объясни свой план.",
+          "model": "Not yet. First, I want to sign the contract with the new company. Then I'll talk to my boss."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What was the last important paper you put your name on? Did you read it to the end?",
+        "ru": "Какой последний важный документ ты подписывал? Ты дочитал его до конца?"
+      },
+      "examples": [
+        {
+          "en": "She signed a contract for three seasons.",
+          "ru": "Она подписала контракт на три сезона."
+        },
+        {
+          "en": "Never sign a contract that you don't understand.",
+          "ru": "Никогда не подписывай договор, которого не понимаешь."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.full-time",
+      "kind": "collocation",
+      "form": "full-time",
+      "variants": ["full time"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "It works before a noun (a full-time job) and after a verb (I work full-time). No preposition. The opposite is part-time.",
+        "ru": "Ставится перед существительным (a full-time job) или после глагола (I work full-time), без предлога. Противоположное — part-time."
+      },
+      "cues": [
+        {
+          "en": "“How many hours a week would you like to work?” Forty, five days a week. Say what kind of job you want.",
+          "ru": "«Сколько часов в неделю вы хотите работать?» Сорок, пять дней в неделю. Скажи, какая работа тебе нужна.",
+          "answer": "I'm looking for a full-time job."
+        },
+        {
+          "en": "Your wife worked half days when your son was small. Since September, it's been forty hours a week again. Tell a friend.",
+          "ru": "Пока сын был маленьким, твоя жена работала полдня. С сентября она снова работает сорок часов в неделю. Расскажи другу.",
+          "answer": "She's working full-time again."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I study in the evenings because I work ___, nine to six.",
+          "answer": "I study in the evenings because I work full-time, nine to six.",
+          "ru": "Я учусь по вечерам, потому что работаю полный день, с девяти до шести."
+        },
+        {
+          "text": "Pottery was her weekend hobby. Now she does it every day: it's her ___ job.",
+          "answer": "Pottery was her weekend hobby. Now she does it every day: it's her full-time job.",
+          "ru": "Гончарное дело было её хобби на выходные. Теперь она занимается им каждый день: это её основная работа."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You make a small app for a client in the evenings. He wants you five days a week, but you have your main job. Offer five hours.",
+          "ru": "По вечерам ты делаешь маленькое приложение для клиента. Он хочет тебя на пять дней в неделю, но у тебя есть основная работа. Предложи пять часов.",
+          "model": "I already have a full-time job, so I can only give you about five hours a week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How many hours a week do you work now? Would you like to work more or less?",
+        "ru": "Сколько часов в неделю ты сейчас работаешь? Хотел бы больше или меньше?"
+      },
+      "examples": [
+        {
+          "en": "Taking care of twins is a full-time job.",
+          "ru": "Сидеть с двойняшками — это работа на полный день."
+        },
+        {
+          "en": "I want to do Android full-time, not after work.",
+          "ru": "Я хочу заниматься Android полный день, а не после работы."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.as-a-contractor",
+      "kind": "collocation",
+      "form": "as a contractor",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A contractor works for a company but isn't its employee: sends invoices, pays taxes and usually gets no benefits. Don't forget a.",
+        "ru": "Contractor работает на компанию, но не в штате: выставляет счета, сам платит налоги, соцпакета обычно нет. Не забывай артикль a."
+      },
+      "cues": [
+        {
+          "en": "“Were you an employee there?” No: you sent them invoices, paid your own taxes and had no paid vacation. Explain your status.",
+          "ru": "«Вы были там в штате?» Нет: ты выставлял счета, сам платил налоги, и оплачиваемого отпуска у тебя не было. Объясни свой статус.",
+          "answer": "No, I worked there as a contractor."
+        },
+        {
+          "en": "Your friend takes photos for a big magazine, but she isn't on its staff. She works under a separate agreement. Tell how she works.",
+          "ru": "Подруга снимает для большого журнала, но она не в штате, а работает по отдельному договору. Расскажи, как она работает.",
+          "answer": "She works for the magazine as a contractor."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We can't hire you as an employee in your country, but you could work with us ___.",
+          "answer": "We can't hire you as an employee in your country, but you could work with us as a contractor.",
+          "ru": "Мы не можем взять вас в штат в вашей стране, но вы могли бы работать с нами по контракту."
+        },
+        {
+          "text": "As a ___, I send an invoice every month and pay my own taxes.",
+          "answer": "As a contractor, I send an invoice every month and pay my own taxes.",
+          "ru": "Я работаю по контракту, поэтому каждый месяц выставляю счёт и сам плачу налоги."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A foreign company likes you but has no office in your country, so it can't make you an employee. Suggest a different way to work together.",
+          "ru": "Ты понравился иностранной компании, но у неё нет офиса в твоей стране, и взять тебя в штат она не может. Предложи другой вариант.",
+          "model": "I could work as a contractor. I'd send you an invoice every month and take care of the taxes myself."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Would you like to be on staff or to work independently and send invoices? Why?",
+        "ru": "Ты бы хотел быть в штате или работать самостоятельно и выставлять счета? Почему?"
+      },
+      "examples": [
+        {
+          "en": "He spent a year there as a contractor, and then they hired him.",
+          "ru": "Год он проработал там по контракту, а потом его взяли в штат."
+        },
+        {
+          "en": "You earn more as a contractor, but nobody pays for your vacation.",
+          "ru": "По контракту зарабатываешь больше, но отпуск никто не оплачивает."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.relocate",
+      "kind": "collocation",
+      "form": "relocate",
+      "variants": ["relocating", "relocated", "relocation"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Move to another place for work: relocate to Berlin. It's a business word; about a new apartment, just say move. The noun is relocation.",
+        "ru": "Переехать по работе: relocate to Berlin. Слово деловое; о новой квартире говори просто move. Существительное — relocation."
+      },
+      "cues": [
+        {
+          "en": "“The job is in Lisbon. Would you live there?” Yes, you're ready to move for this job. Use a business word.",
+          "ru": "«Работа в Лиссабоне. Вы готовы там жить?» Да, ради этой работы ты готов переехать. Используй деловое слово.",
+          "answer": "Yes, I'm ready to relocate."
+        },
+        {
+          "en": "The local factory is moving to a different state with all its people. Tell a neighbor the news. Use a business word.",
+          "ru": "Местный завод переезжает в другой штат вместе со всеми сотрудниками. Расскажи новость соседу. Используй деловое слово.",
+          "answer": "The factory is relocating to Ohio."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When I ___ to Berlin for work, the company paid for my flight.",
+          "answer": "When I relocated to Berlin for work, the company paid for my flight.",
+          "ru": "Когда я переехал в Берлин по работе, компания оплатила мне перелёт."
+        },
+        {
+          "text": "I love my city, so I'm not ready to ___. Can I work from here?",
+          "answer": "I love my city, so I'm not ready to relocate. Can I work from here?",
+          "ru": "Я люблю свой город и к переезду не готов. Можно работать отсюда?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "The team is in Toronto and wants you there. You like the idea, but your family needs a few months. Ask to begin from home.",
+          "ru": "Команда находится в Торонто и хочет видеть тебя там. Идея тебе нравится, но семье нужно несколько месяцев. Попроси разрешения начать из дома.",
+          "model": "I'm ready to relocate, but my family needs a few months. Could I start from home and move in the fall?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Would you move to another country for a job? What would be important for you?",
+        "ru": "Ты бы переехал в другую страну ради работы? Что было бы для тебя важно?"
+      },
+      "examples": [
+        {
+          "en": "Do you help new employees with relocation?",
+          "ru": "Вы помогаете новым сотрудникам с переездом?"
+        },
+        {
+          "en": "She relocated three times in five years.",
+          "ru": "За пять лет она трижды переезжала по работе."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.visa-sponsorship",
+      "kind": "collocation",
+      "form": "visa sponsorship",
+      "variants": ["sponsor my visa", "sponsor a visa"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "The company officially supports your work visa: it does the paperwork and often pays for it. The verb: Can you sponsor my visa?",
+        "ru": "Компания официально оформляет тебе рабочую визу: готовит документы и часто платит за них. С глаголом: Can you sponsor my visa?"
+      },
+      "cues": [
+        {
+          "en": "You'd like to work in another country, but you need a permit. Ask the recruiter if the company helps people with this.",
+          "ru": "Ты хочешь работать в другой стране, но тебе нужно разрешение. Спроси рекрутера, помогает ли с этим компания.",
+          "answer": "Do you offer visa sponsorship?"
+        },
+        {
+          "en": "A nurse you know dreams of working in London. Some hospitals there do the immigration papers for foreigners. Tell her what to look for in job ads.",
+          "ru": "Знакомая медсестра мечтает работать в Лондоне. Некоторые больницы сами оформляют документы иностранцам. Подскажи, что искать в вакансиях.",
+          "answer": "Look for hospitals that offer visa sponsorship."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm not a citizen, so I'll need ___ to work there legally.",
+          "answer": "I'm not a citizen, so I'll need visa sponsorship to work there legally.",
+          "ru": "Я не гражданин, поэтому для легальной работы там мне понадобится, чтобы компания оформила визу."
+        },
+        {
+          "text": "Small companies rarely offer visa ___: it's expensive and takes months.",
+          "answer": "Small companies rarely offer visa sponsorship: it's expensive and takes months.",
+          "ru": "Маленькие компании редко помогают с рабочей визой: это дорого и занимает месяцы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You found a perfect job in the EU, but you don't have the right to work there. Tell the recruiter honestly and ask if they can help.",
+          "ru": "Ты нашёл идеальную вакансию в ЕС, но права работать там у тебя нет. Честно скажи об этом рекрутеру и спроси, могут ли они помочь.",
+          "model": "I'd need visa sponsorship to work in the EU. Is that something you could offer for this role?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which country would you like to work in? What documents would you need, and who could help?",
+        "ru": "В какой стране ты хотел бы поработать? Какие документы понадобились бы и кто мог бы помочь?"
+      },
+      "examples": [
+        {
+          "en": "The ad says “no visa sponsorship,” so it's not for me.",
+          "ru": "В вакансии написано, что с визой не помогают, так что это не для меня."
+        },
+        {
+          "en": "They agreed to sponsor my visa!",
+          "ru": "Они согласились оформить мне визу!"
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.a-probation-period",
+      "kind": "collocation",
+      "form": "a probation period",
+      "variants": ["probation period", "probationary period"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "The first months of a job, when both sides check each other. You're in your probation period, and then you pass it.",
+        "ru": "Испытательный срок: первые месяцы, когда обе стороны присматриваются. «Быть на нём» — be in your probation period, «пройти» — pass it."
+      },
+      "cues": [
+        {
+          "en": "In some companies, the first three months are a test for a new person. Ask HR if they do this and how long it is.",
+          "ru": "В некоторых компаниях первые три месяца — проверка для новичка. Спроси у HR, есть ли такое у них и сколько длится.",
+          "answer": "Is there a probation period? How long is it?"
+        },
+        {
+          "en": "Your brother got a new job in April. Until June, they can easily let him go, so he's afraid to be late. Explain his situation.",
+          "ru": "Брат устроился на работу в апреле. До июня его могут легко уволить, поэтому он боится опаздывать. Объясни его положение.",
+          "answer": "He's still in his probation period, so he's very careful."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The first three months are ___. After that, you get a permanent contract.",
+          "answer": "The first three months are a probation period. After that, you get a permanent contract.",
+          "ru": "Первые три месяца — испытательный срок. После него вы получите постоянный контракт."
+        },
+        {
+          "text": "I passed my probation ___! Now they can't get rid of me so easily.",
+          "answer": "I passed my probation period! Now they can't get rid of me so easily.",
+          "ru": "Я прошёл испытательный срок! Теперь от меня не так-то просто избавиться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's your second month in a new job. A friend asks why you don't take a week off for his wedding trip. You're still being tested. Explain.",
+          "ru": "Ты второй месяц на новой работе. Друг спрашивает, почему ты не возьмёшь неделю ради поездки на его свадьбу. К тебе ещё присматриваются. Объясни.",
+          "model": "I'm still in my probation period, so a whole week is too much. I'll come for the weekend!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember your first months at a job. Was it a test? What were you afraid of?",
+        "ru": "Вспомни свои первые месяцы на какой-нибудь работе. Был ли это испытательный срок? Чего ты боялся?"
+      },
+      "examples": [
+        {
+          "en": "She got a raise right after her probation period.",
+          "ru": "Сразу после испытательного срока ей подняли зарплату."
+        },
+        {
+          "en": "A probation period works both ways: you can leave too.",
+          "ru": "Испытательный срок работает в обе стороны: ты тоже можешь уйти."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.im-happy-to-accept",
+      "kind": "formula",
+      "form": "I'm happy to accept",
+      "variants": ["I'd be happy to accept", "happy to accept"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Accept takes a noun: accept the offer. For an action, use agree: I agreed to start in May, not accepted to start.",
+        "ru": "После accept — существительное: accept the offer. Согласиться что-то сделать — agree: I agreed to start in May, а не accepted to start."
+      },
+      "cues": [
+        {
+          "en": "A company offered you a job, and you've decided: yes! Call HR and say it in a warm, official way.",
+          "ru": "Компания предложила тебе работу, и ты решил: да! Позвони в HR и скажи это тепло, но официально.",
+          "answer": "Thank you for the offer. I'm happy to accept."
+        },
+        {
+          "en": "A school invites you to be a judge at its science fair. You like the idea. Answer the principal with a polite, official yes.",
+          "ru": "Школа приглашает тебя в жюри научной ярмарки. Тебе нравится эта идея. Ответь директору вежливым официальным «да».",
+          "answer": "Thank you for the invitation. I'm happy to accept."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've read the contract, and everything looks great. ___ your offer.",
+          "answer": "I've read the contract, and everything looks great. I'm happy to accept your offer.",
+          "ru": "Я прочитал договор, всё отлично. С радостью принимаю ваше предложение."
+        },
+        {
+          "text": "If you could add five vacation days, I'd be happy to ___.",
+          "answer": "If you could add five vacation days, I'd be happy to accept.",
+          "ru": "Если бы вы добавили пять дней отпуска, я бы с радостью согласился."
+        }
+      ],
+      "situations": [
+        {
+          "en": "HR calls: they've agreed to your salary and to two days a week from home. You're delighted. Say yes and ask what's next.",
+          "ru": "Звонят из HR: они согласны на твою зарплату и на два дня в неделю из дома. Ты в восторге. Скажи «да» и спроси, что дальше.",
+          "model": "That's wonderful news! I'm happy to accept. What do I need to sign?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine the best offer of your life, not only about work. Say yes to it in two sentences.",
+        "ru": "Представь лучшее предложение в своей жизни, необязательно о работе. Ответь на него «да» в двух предложениях."
+      },
+      "examples": [
+        {
+          "en": "I'm happy to accept, and I can't wait to meet the team.",
+          "ru": "С радостью соглашаюсь и жду не дождусь знакомства с командой."
+        },
+        {
+          "en": "I'd be happy to accept if we could move the date.",
+          "ru": "Я бы с радостью согласился, если бы мы сдвинули дату."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.im-going-to-have-to-decline",
+      "kind": "formula",
+      "form": "I'm going to have to decline",
+      "variants": ["I'll have to decline", "have to decline", "had to decline"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A soft, polite no. Going to have to means that you don't really have a choice. Say thank you first, then give a short reason.",
+        "ru": "Мягкий вежливый отказ. Going to have to намекает: выбора у тебя, к сожалению, нет. Сначала поблагодари, потом коротко назови причину."
+      },
+      "cues": [
+        {
+          "en": "A company offered you a job, but you've chosen a different one. Call them and say a polite, official no.",
+          "ru": "Компания предложила тебе работу, но ты выбрал другую. Позвони и вежливо, официально откажись.",
+          "answer": "Thank you so much for the offer, but I'm going to have to decline."
+        },
+        {
+          "en": "Your neighbors ask you to be the head of the building committee. It's an honor, but you have no time. Say no very politely.",
+          "ru": "Соседи просят тебя возглавить домовой комитет. Это честь, но времени у тебя нет. Очень вежливо откажись.",
+          "answer": "I'm honored, but I'm going to have to decline. I just don't have the time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's a generous offer, but my family can't move right now, so I'm going to have to ___.",
+          "answer": "It's a generous offer, but my family can't move right now, so I'm going to have to decline.",
+          "ru": "Предложение щедрое, но моя семья сейчас не может переехать, поэтому вынужден отказаться."
+        },
+        {
+          "text": "They invited the singer to the festival, but she ___ because she'd lost her voice.",
+          "answer": "They invited the singer to the festival, but she had to decline because she'd lost her voice.",
+          "ru": "Певицу пригласили на фестиваль, но ей пришлось отказаться: она потеряла голос."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter sends you a test task that takes twenty hours, without pay. You won't do it. Say a polite no and offer to show your code.",
+          "ru": "Рекрутер присылает тестовое задание на двадцать часов, без оплаты. Делать его ты не будешь. Вежливо откажись и предложи показать свой код.",
+          "model": "Thank you, but I'm going to have to decline. I don't have twenty hours for a test. I can show you my own code instead."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you say no to lately? Say it again, but in a very polite way.",
+        "ru": "От чего ты недавно отказался? Скажи это ещё раз, но очень вежливо."
+      },
+      "examples": [
+        {
+          "en": "I'm going to have to decline, but please keep my number.",
+          "ru": "Вынужден отказаться, но сохраните, пожалуйста, мой номер."
+        },
+        {
+          "en": "I'll have to decline the cake. I'm allergic to nuts.",
+          "ru": "От торта вынужден отказаться. У меня аллергия на орехи."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.what-does-the-interview-process-look-like",
+      "kind": "formula",
+      "form": "What does the interview process look like?",
+      "variants": ["What does the process look like?", "what the interview process looks like"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Asks about all the stages, from the first call to the decision. After Could you tell me, the word order changes: what the process looks like.",
+        "ru": "Вопрос обо всех этапах, от первого звонка до решения. После Could you tell me порядок слов прямой: what the process looks like."
+      },
+      "cues": [
+        {
+          "en": "It's your first call with a recruiter. You'd like to know how many conversations you'll have, with whom and in what order. Ask one question.",
+          "ru": "Первый звонок с рекрутером. Ты хочешь узнать, сколько будет встреч, с кем и в каком порядке. Задай один вопрос.",
+          "answer": "What does the interview process look like?"
+        },
+        {
+          "en": "Your cousin wants to be a flight attendant and has already had her first interview. You're curious how airlines choose people, step after step.",
+          "ru": "Двоюродная сестра хочет стать стюардессой и уже прошла первое интервью. Тебе любопытно, как авиакомпании отбирают людей, этап за этапом.",
+          "answer": "What does the interview process look like for flight attendants?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___? Will there be any live coding?",
+          "answer": "What does the interview process look like? Will there be any live coding?",
+          "ru": "Как проходит процесс отбора? Будет ли лайв-кодинг?"
+        },
+        {
+          "text": "Could you tell me what the interview process ___ like?",
+          "answer": "Could you tell me what the interview process looks like?",
+          "ru": "Не могли бы вы рассказать, как у вас проходит отбор?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "“We'd love to talk to you!” a company writes. You have a very busy month and need to plan your time. Answer and ask about all the stages.",
+          "ru": "«Мы бы очень хотели с вами пообщаться!» — пишет компания. Месяц у тебя очень загружен, и время надо планировать. Ответь и спроси обо всех этапах.",
+          "model": "I'd be glad to talk. What does the interview process look like? I have a busy month, so I'd like to plan ahead."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it more polite. Start with “Could you tell me.”",
+            "ru": "Скажи вежливее. Начни с Could you tell me."
+          },
+          "source": "What does the interview process look like?",
+          "model": "Could you tell me what the interview process looks like?"
+        }
+      ],
+      "own": {
+        "en": "You're talking to a recruiter about your dream job. Ask what will happen from today until their decision.",
+        "ru": "Ты говоришь с рекрутером о работе мечты. Спроси, что будет происходить с сегодняшнего дня до их решения."
+      },
+      "examples": [
+        {
+          "en": "What does the interview process look like after this call?",
+          "ru": "Какие этапы отбора будут после этого звонка?"
+        },
+        {
+          "en": "I like companies that explain what the interview process looks like.",
+          "ru": "Мне нравятся компании, которые объясняют, как проходит отбор."
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.would-i-be-able-to",
+      "kind": "pattern",
+      "form": "Would I be able to …?",
+      "variants": ["would we be able to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A very polite way to ask if something is possible, softer than Can I…? After to, use the base verb.",
+        "ru": "Очень вежливый вопрос, возможно ли что-то: мягче, чем Can I…? После to — глагол в начальной форме."
+      },
+      "cues": [
+        {
+          "en": "You like the offer, but the office is far. Ask very politely if two days a week from home would be possible.",
+          "ru": "Предложение тебе нравится, но офис далеко. Очень вежливо спроси, можно ли будет два дня в неделю работать из дома.",
+          "answer": "Would I be able to work from home two days a week?"
+        },
+        {
+          "en": "Your train arrives at nine in the morning, and the hotel opens rooms at two. Call and ask very politely about leaving your bags there.",
+          "ru": "Твой поезд приходит в девять утра, а в номер пускают с двух. Позвони в отель и очень вежливо спроси, можно ли оставить у них сумки.",
+          "answer": "Would I be able to leave my bags with you in the morning?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I have a big monitor at home. ___ bring it to the office?",
+          "answer": "I have a big monitor at home. Would I be able to bring it to the office?",
+          "ru": "У меня дома большой монитор. Можно мне будет принести его в офис?"
+        },
+        {
+          "text": "Would I be ___ to speak to the doctor today? It's about my test results.",
+          "answer": "Would I be able to speak to the doctor today? It's about my test results.",
+          "ru": "Могу ли я сегодня поговорить с врачом? Это по поводу моих анализов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're starting a new job on the first. On the fourteenth, you have a language exam and need a free day. Ask HR about it now.",
+          "ru": "Первого числа ты выходишь на новую работу. Четырнадцатого у тебя экзамен по языку, и нужен свободный день. Спроси об этом HR уже сейчас.",
+          "model": "I have an exam on the fourteenth. Would I be able to take that day off, even though I'll be new?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it more polite.",
+            "ru": "Скажи вежливее."
+          },
+          "source": "Can I pay in two parts?",
+          "model": "Would I be able to pay in two parts?"
+        }
+      ],
+      "own": {
+        "en": "Think of a good job offer. What special condition would you like to ask for? Ask politely.",
+        "ru": "Представь хорошее предложение о работе. О каком особом условии ты хотел бы попросить? Спроси вежливо."
+      },
+      "examples": [
+        {
+          "en": "Would I be able to choose my own laptop?",
+          "ru": "Смогу ли я сам выбрать ноутбук?"
+        },
+        {
+          "en": "Would we be able to see the apartment tomorrow?",
+          "ru": "Можно нам будет посмотреть квартиру завтра?"
+        }
+      ]
+    },
+    {
+      "id": "hr-salary-and-offer.im-in-the-final-stages-with",
+      "kind": "pattern",
+      "form": "I'm in the final stages with …",
+      "variants": ["in the final stages with …", "in the final stages of …"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "With a company, of a process: in the final stages with a bank, in the final stages of the project. It politely shows that time is short.",
+        "ru": "Про компанию — with, про процесс — of: in the final stages with a bank, in the final stages of the project. Вежливо намекает, что времени мало."
+      },
+      "cues": [
+        {
+          "en": "“Are you talking to any other companies?” Yes, to two. With both, you have just the last interview left. Tell the recruiter.",
+          "ru": "«Вы общаетесь с другими компаниями?» Да, с двумя. В обеих осталось только последнее интервью. Скажи рекрутеру.",
+          "answer": "Yes, I'm in the final stages with two other companies."
+        },
+        {
+          "en": "A friend asks about the work on your new apartment. It's almost finished: you're just painting the doors. Say how far along you are.",
+          "ru": "Друг спрашивает, как ремонт в твоей новой квартире. Он почти закончен: осталось докрасить двери. Скажи, на каком вы этапе.",
+          "answer": "We're in the final stages of the renovation. We're just painting the doors."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I can't wait another month, because I'm ___ another company.",
+          "answer": "I can't wait another month, because I'm in the final stages with another company.",
+          "ru": "Я не могу ждать ещё месяц: в другой компании я уже на последних этапах отбора."
+        },
+        {
+          "text": "The scientists are in the final ___ of testing the vaccine.",
+          "answer": "The scientists are in the final stages of testing the vaccine.",
+          "ru": "Учёные заканчивают испытания вакцины."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your favorite company has been silent for two weeks, and a different one will probably make an offer on Friday. Write to your favorite politely.",
+          "ru": "Компания твоей мечты молчит две недели, а другая, скорее всего, сделает предложение в пятницу. Вежливо напиши первой.",
+          "model": "I'm in the final stages with another company, and they'll decide by Friday. Do you have any news for me?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What work or personal project of yours is almost finished? What's left to do?",
+        "ru": "Какое твоё дело, рабочее или личное, почти закончено? Что осталось сделать?"
+      },
+      "examples": [
+        {
+          "en": "I'm in the final stages with a small startup, and I'm nervous.",
+          "ru": "Я на последних этапах отбора в маленький стартап и нервничаю."
+        },
+        {
+          "en": "The movie is in the final stages of editing.",
+          "ru": "Монтаж фильма почти завершён."
+        }
+      ]
+    }
+  ]
+}

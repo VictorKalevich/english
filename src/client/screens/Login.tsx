@@ -1,0 +1,43 @@
+import { useState } from 'preact/hooks';
+import { useLocation } from 'preact-iso';
+import { signInWithGoogle } from '../api/auth.ts';
+
+const ERRORS: Record<string, string> = {
+  registration_closed: 'Регистрация сейчас закрыта. Если вы уже занимались, войдите тем же аккаунтом Google.',
+};
+
+export function Login() {
+  const { query } = useLocation();
+  const [busy, setBusy] = useState(false);
+  const error = query.error ? (ERRORS[query.error] ?? 'Не получилось войти. Попробуйте ещё раз.') : null;
+
+  const onSignIn = async () => {
+    setBusy(true);
+    try {
+      await signInWithGoogle();
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <main class="ds-page ds-stack ds-stack--lg">
+      <div class="ds-stack">
+        <p class="ds-eyebrow">English Coach</p>
+        <h1 class="ds-title">Говорите по-английски каждый день</h1>
+        <p class="ds-text-muted">
+          Короткие устные занятия: подсказка, ваш ответ вслух, эталон с озвучкой. Повторы приходят тогда, когда выражение
+          вот-вот забудется.
+        </p>
+      </div>
+      {error && (
+        <div class="ds-card ds-card--accent" role="alert">
+          {error}
+        </div>
+      )}
+      <button class="ds-btn ds-btn--google ds-btn--block" type="button" onClick={onSignIn} disabled={busy}>
+        Войти через Google
+      </button>
+    </main>
+  );
+}

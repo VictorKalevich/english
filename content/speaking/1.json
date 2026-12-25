@@ -1,0 +1,1913 @@
+{
+  "stage": 1,
+  "tasks": [
+    {
+      "id": "s1.monologue.my-typical-workday",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My typical workday",
+        "ru": "Мой обычный рабочий день"
+      },
+      "prompt": {
+        "en": "Describe a typical workday: how you start, what you work on, who you talk to and how the day ends. Tell the same story three times, faster each time.",
+        "ru": "Опиши обычный рабочий день: как он начинается, над чем работаешь, с кем общаешься и чем день заканчивается. Расскажи одно и то же три раза, каждый раз быстрее."
+      },
+      "seconds": [180, 120, 60],
+      "model": "So, my day usually starts at around nine. First I grab a coffee and check Slack. At ten we have a stand-up, basically fifteen minutes where everyone says what they're working on. Then I work on my tasks. Right now it's mostly a new payments screen in Compose. Actually, a big part of my day is code review, I mean reading other people's pull requests. After lunch I usually have a call or two. Anyway, I try to finish at six and not open my laptop in the evening.",
+      "keyPhrases": [
+        "spoken-linkers.so",
+        "spoken-linkers.basically",
+        "spoken-linkers.actually",
+        "spoken-linkers.i-mean",
+        "spoken-linkers.anyway"
+      ],
+      "checklist": [
+        {
+          "en": "Morning, work, people, evening — all four parts",
+          "ru": "Утро, работа, люди, вечер — все четыре части"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "At least three linkers: so, actually, anyway…",
+          "ru": "Не меньше трёх связок: so, actually, anyway…"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.my-last-weekend",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My last weekend",
+        "ru": "Мои прошлые выходные"
+      },
+      "prompt": {
+        "en": "Tell a friend about your last weekend: what you did, who you saw and how you felt about it.",
+        "ru": "Расскажи другу о прошлых выходных: что ты делал, с кем виделся и как тебе это понравилось."
+      },
+      "seconds": [180, 120, 60],
+      "model": "Well, it was a pretty quiet weekend. On Saturday I slept in, and then I met some old friends in the city center. We hadn't seen each other for months, so we talked for hours. By the way, we found a really nice new café near the river. On Sunday I wanted to go hiking, but it was raining all day. In the end I just stayed home and watched a series. To be honest, I feel like I needed that rest.",
+      "keyPhrases": [
+        "spoken-linkers.well",
+        "spoken-linkers.by-the-way",
+        "spoken-linkers.in-the-end",
+        "spoken-linkers.to-be-honest",
+        "opinions-basics.i-feel-like"
+      ],
+      "checklist": [
+        {
+          "en": "Past tense in every sentence about the weekend",
+          "ru": "Прошедшее время во всех фразах о выходных"
+        },
+        {
+          "en": "What, who and how you felt",
+          "ru": "Что, с кем и как тебе было"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.remote-or-office",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Remote work or the office?",
+        "ru": "Удалёнка или офис?"
+      },
+      "prompt": {
+        "en": "Say what you prefer — working from home or from the office — and explain why. Mention at least one downside of your choice.",
+        "ru": "Скажи, что тебе ближе — работа из дома или из офиса, — и объясни почему. Назови хотя бы один минус своего выбора."
+      },
+      "seconds": [180, 120, 60],
+      "model": "In my opinion, it depends on the team. For me, a mix works best. I prefer working from home to commuting every day, and the main reason is focus: at home nobody interrupts me. On the other hand, I really miss people sometimes. I think a few days a week in the office is great for meetings and lunch with colleagues. So if you ask me, the ideal is two days in the office and three at home.",
+      "keyPhrases": [
+        "opinions-basics.in-my-opinion",
+        "opinions-basics.it-depends-on",
+        "opinions-basics.i-prefer-to",
+        "opinions-basics.the-main-reason-is",
+        "spoken-linkers.on-the-other-hand"
+      ],
+      "checklist": [
+        {
+          "en": "A clear opinion in the first sentence",
+          "ru": "Ясное мнение в первой фразе"
+        },
+        {
+          "en": "At least one reason and one downside",
+          "ru": "Хотя бы одна причина и один минус"
+        },
+        {
+          "en": "A short conclusion at the end",
+          "ru": "Короткий вывод в конце"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.where-i-live",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "The place where I live",
+        "ru": "Место, где я живу"
+      },
+      "prompt": {
+        "en": "Describe the place where you live: the city, your neighborhood, what you like and what you would change.",
+        "ru": "Опиши место, где живёшь: город, район, что нравится и что бы ты изменил."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I live in a quiet neighborhood, about twenty minutes from the city center. I moved to this area three years ago, and to be honest, I didn't like it at first. But now I really do. There's a big park nearby, and I usually walk there in the evening. In general, everything I need is close: a gym, a couple of cafés, a grocery store. The only thing is, parking is terrible. If you ask me, the city needs better buses. Anyway, I'm not planning to move any time soon.",
+      "keyPhrases": [
+        "about-me.i-live-in",
+        "about-me.i-moved-to",
+        "spoken-linkers.to-be-honest",
+        "spoken-linkers.in-general",
+        "opinions-basics.if-you-ask-me"
+      ],
+      "checklist": [
+        {
+          "en": "City, neighborhood, likes, one thing to change",
+          "ru": "Город, район, что нравится, что изменить"
+        },
+        {
+          "en": "Linkers between ideas: so, actually, anyway",
+          "ru": "Связки между мыслями: so, actually, anyway"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.how-i-got-into-my-job",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "How I got into my profession",
+        "ru": "Как я пришёл в профессию"
+      },
+      "prompt": {
+        "en": "Tell the story of how you got into your profession: what you wanted to be as a kid, how you started and your first job.",
+        "ru": "Расскажи, как ты пришёл в профессию: кем хотел быть в детстве, как начал и какой была первая работа."
+      },
+      "seconds": [180, 120, 60],
+      "model": "When I was a kid, I wanted to be a pilot. I got into programming when I was about sixteen, because a friend showed me a simple game he made. I remember when I changed one line of his code and the whole game broke. I loved it. After that, I started learning on my own, and then I studied computer science. I got my first job at a small company. It was harder than I expected, but I learned a lot from the people around me. So basically, it all started with a broken game.",
+      "keyPhrases": [
+        "past-simple-stories.when-i-was-a-kid",
+        "about-me.i-got-into-when",
+        "past-simple-stories.i-remember-when",
+        "past-simple-stories.after-that",
+        "past-simple-stories.i-got-my-first-job"
+      ],
+      "checklist": [
+        {
+          "en": "Past tense for everything that happened",
+          "ru": "Прошедшее время во всём, что уже произошло"
+        },
+        {
+          "en": "Childhood, start, first job — in order",
+          "ru": "Детство, начало, первая работа — по порядку"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.a-trip-i-remember",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A trip I remember",
+        "ru": "Поездка, которую я помню"
+      },
+      "prompt": {
+        "en": "Talk about a trip you remember well: where you went, who with, what happened and why you still remember it.",
+        "ru": "Расскажи о поездке, которая запомнилась: куда ездил, с кем, что произошло и почему ты её помнишь."
+      },
+      "seconds": [180, 120, 60],
+      "model": "A few years ago I went to the mountains with two friends. We were going to stay for three days, but we ended up staying for a week. So what happened was, on the second day we got lost. While we were looking for the path, we met an older couple who lived nearby. They invited us for dinner, and it was one of the best evenings of my life. In the end, we didn't see half of the places on our list. But you know, I don't regret it at all. I've been to bigger and more famous places, but I still think about that trip.",
+      "keyPhrases": [
+        "phrasal-verbs-talking-and-ideas.end-up",
+        "past-simple-stories.so-what-happened-was",
+        "past-simple-stories.while-i-was",
+        "spoken-linkers.in-the-end",
+        "present-perfect-experience.ive-been-to"
+      ],
+      "checklist": [
+        {
+          "en": "Past tense for everything that happened",
+          "ru": "Прошедшее время во всём, что уже произошло"
+        },
+        {
+          "en": "One event told in detail",
+          "ru": "Одно событие рассказано подробно"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.my-plans-for-this-year",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My plans for this year",
+        "ru": "Мои планы на год"
+      },
+      "prompt": {
+        "en": "Talk about your plans for this year: work, learning, trips. Say what is certain and what is only an idea.",
+        "ru": "Расскажи о планах на год: работа, учёба, поездки. Скажи, что уже решено, а что пока только идея."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I have a few plans for this year. First of all, I'm going to improve my English, because I'm planning to look for a new job. And I'm thinking of learning more about backend development, but I haven't decided yet. In the summer, I'll probably take two weeks off. I might go to the sea, or maybe I'll just stay at home and rest. And I hope to finally run ten kilometers without stopping. Long term, I'd like to work in an international team. We'll see how it goes.",
+      "keyPhrases": [
+        "future-plans.im-going-to",
+        "future-plans.im-planning-to",
+        "future-plans.im-thinking-of",
+        "future-plans.ill-probably",
+        "future-plans.long-term-id-like-to"
+      ],
+      "checklist": [
+        {
+          "en": "Different forms for plans: going to, probably, might",
+          "ru": "Разные формы для планов: going to, probably, might"
+        },
+        {
+          "en": "Certain plans and ideas sound different",
+          "ru": "Твёрдые планы и идеи звучат по-разному"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.my-hobby",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Something I love doing",
+        "ru": "Моё любимое занятие"
+      },
+      "prompt": {
+        "en": "Talk about a hobby: what it is, how you started, how often you do it and why you like it.",
+        "ru": "Расскажи об увлечении: что это, как начал, как часто занимаешься и почему нравится."
+      },
+      "seconds": [180, 120, 60],
+      "model": "In my free time, I play the guitar. I'm not very good at it, to be honest, but I'm really into it. I started about five years ago when a colleague sold me his old guitar for almost nothing. I try to play for twenty minutes every evening, and once a week I have a lesson online. It helps me relax after work. I mean, I look at a screen all day, so it's nice to do something with my hands. These days I'm learning a blues song, and it's harder than it looks.",
+      "keyPhrases": [
+        "about-me.in-my-free-time",
+        "about-me.im-really-into",
+        "present-simple-routines.i-try-to",
+        "present-simple-routines.once-a-week",
+        "present-continuous-now-and-plans.these-days-im"
+      ],
+      "checklist": [
+        {
+          "en": "What, since when, how often and why",
+          "ru": "Что, с каких пор, как часто и почему"
+        },
+        {
+          "en": "At least two specific details",
+          "ru": "Не меньше двух конкретных деталей"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.a-person-i-admire",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A person who taught me a lot",
+        "ru": "Человек, который многому меня научил"
+      },
+      "prompt": {
+        "en": "Talk about a person who taught you a lot: who they are, how you met, what you learned from them.",
+        "ru": "Расскажи о человеке, который многому тебя научил: кто это, как вы познакомились, чему ты научился."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I want to tell you about my first team lead. I met her when I was a junior developer and nervous about everything. She was the kind of person who never got angry. When I broke something, she just said, okay, let's figure it out together. I've learned a lot from her, but the main thing is, she taught me to ask questions. I used to sit with a problem for two days because I was afraid to look stupid. Now I ask after an hour. We don't work together anymore, but we still talk once in a while.",
+      "keyPhrases": [
+        "phrasal-verbs-problems-and-solutions.figure-out",
+        "present-perfect-experience.ive-learned-a-lot",
+        "past-simple-stories.i-used-to",
+        "present-simple-routines.once-in-a-while"
+      ],
+      "checklist": [
+        {
+          "en": "Who, how you met, what you learned",
+          "ru": "Кто, как познакомились, чему научился"
+        },
+        {
+          "en": "One short story as an example",
+          "ru": "Одна короткая история как пример"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.my-team",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My team",
+        "ru": "Моя команда"
+      },
+      "prompt": {
+        "en": "Describe your team: how many people, who does what, how you work together and what you like about it.",
+        "ru": "Опиши свою команду: сколько человек, кто чем занимается, как вы работаете и что тебе нравится."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I'm on a team of eight people. There are four developers, two on Android and two on iOS, plus a designer, a tester, a backend developer and a product manager. We work in two-week sprints, and we have a stand-up every morning. I work closely with the designer, because I'm responsible for most of the UI. What I like is that people really help each other. For example, last month I got stuck, and two people dropped everything to give me a hand. The thing is, we're in three time zones, so sometimes it's hard to find time for a call.",
+      "keyPhrases": [
+        "my-job-and-team.im-on-a-team-of",
+        "my-job-and-team.we-work-in-sprints",
+        "my-job-and-team.i-work-closely-with",
+        "my-job-and-team.im-responsible-for",
+        "spoken-linkers.the-thing-is"
+      ],
+      "checklist": [
+        {
+          "en": "People, roles, process, one plus",
+          "ru": "Люди, роли, процесс, один плюс"
+        },
+        {
+          "en": "At least two specific details",
+          "ru": "Не меньше двух конкретных деталей"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.the-app-i-work-on",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "The app I work on",
+        "ru": "Приложение, над которым я работаю"
+      },
+      "prompt": {
+        "en": "Explain an app you work on (or use every day) to someone who has never seen it: what it does, who uses it, what you do in it.",
+        "ru": "Объясни человеку, который не видел приложение, над чем ты работаешь (или чем пользуешься каждый день): что оно делает, кто им пользуется, что делаешь ты."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I work for a company that makes a food delivery app. Basically, our app lets people order from local restaurants and follow the courier on a map. Most of our users are in big cities, and they usually order in the evening. My main task is the checkout, so everything between the cart and the payment. We use Kotlin and Compose for all the new screens. Right now I'm working on a feature that lets you split the bill with friends. It's getting close to release, and I'm excited about it.",
+      "keyPhrases": [
+        "my-job-and-team.i-work-for-a-company",
+        "my-job-and-team.our-app-lets",
+        "my-job-and-team.my-main-task-is",
+        "my-job-and-team.we-use-for",
+        "present-continuous-now-and-plans.its-getting"
+      ],
+      "checklist": [
+        {
+          "en": "Clear even for a non-technical person",
+          "ru": "Понятно даже далёкому от техники человеку"
+        },
+        {
+          "en": "What it does, who uses it, your part",
+          "ru": "Что делает, для кого, твоя часть"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.a-problem-i-solved",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A problem I solved",
+        "ru": "Проблема, которую я решил"
+      },
+      "prompt": {
+        "en": "Talk about a problem you solved at work or at home: what went wrong, what you did and how it ended.",
+        "ru": "Расскажи о проблеме, которую ты решил на работе или дома: что пошло не так, что ты сделал и чем закончилось."
+      },
+      "seconds": [180, 120, 60],
+      "model": "Let me give you an example. Last week I got a message that our app was crashing for some users. The problem was that it happened only on old phones, and I didn't have one. So first I looked into the crash reports. It turned out that one image was too big for them. What I did was make a smaller version of the image and add a test. We released the fix the next day, and as a result, the crashes stopped. What I learned is that you should always test on a cheap phone.",
+      "keyPhrases": [
+        "answering-interview-questions.the-problem-was-that",
+        "phrasal-verbs-problems-and-solutions.look-into",
+        "phrasal-verbs-talking-and-ideas.turn-out",
+        "answering-interview-questions.what-i-did-was",
+        "answering-interview-questions.as-a-result"
+      ],
+      "checklist": [
+        {
+          "en": "Problem, action, result — in this order",
+          "ru": "Проблема, действия, результат — в этом порядке"
+        },
+        {
+          "en": "Past tense for everything that happened",
+          "ru": "Прошедшее время во всём, что уже произошло"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.learning-english",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "How I learn English",
+        "ru": "Как я учу английский"
+      },
+      "prompt": {
+        "en": "Talk about learning English: when you started, what helps, what is hard and what you want to be able to do.",
+        "ru": "Расскажи, как ты учишь английский: когда начал, что помогает, что трудно и чего хочешь добиться."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I've been learning English for years, on and off. At school it was mostly grammar, and I hardly ever spoke. Now I'm trying to change that. I practice speaking a little every day, and I listen to podcasts on my way to work. For me, the hardest part is finding words quickly. I understand almost everything, but when I have to answer, I need a second to think. So far, short daily practice works best. I hope to have a job interview in English this year and feel relaxed about it.",
+      "keyPhrases": [
+        "present-simple-routines.i-hardly-ever",
+        "present-continuous-now-and-plans.im-trying-to",
+        "opinions-basics.for-me",
+        "time-and-frequency.so-far",
+        "future-plans.i-hope-to"
+      ],
+      "checklist": [
+        {
+          "en": "Past, present and future in one story",
+          "ru": "Прошлое, настоящее и будущее в одном рассказе"
+        },
+        {
+          "en": "At least two specific details",
+          "ru": "Не меньше двух конкретных деталей"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.my-morning",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My perfect morning and my real one",
+        "ru": "Идеальное утро и настоящее"
+      },
+      "prompt": {
+        "en": "Compare your perfect morning with a real one: what time you get up, what you do, what you would like to change.",
+        "ru": "Сравни идеальное утро с настоящим: во сколько встаёшь, что делаешь, что хотел бы поменять."
+      },
+      "seconds": [180, 120, 60],
+      "model": "In my perfect morning, I wake up at six, do some exercise and have a slow breakfast. In real life, well, I get up at eight and I'm already running late. On weekdays I drink my coffee in front of the laptop. It takes me about ten minutes to get ready, because I work from home. On the weekend it's different: I turn off my alarm and make pancakes. I tend to go to bed too late, and that's the main reason my mornings are like this. From now on, I'm going to put my phone in another room at night. We'll see.",
+      "keyPhrases": [
+        "phrasal-verbs-everyday.wake-up",
+        "phrasal-verbs-everyday.get-up",
+        "present-simple-routines.on-weekdays-i",
+        "present-simple-routines.i-tend-to",
+        "time-and-frequency.from-now-on"
+      ],
+      "checklist": [
+        {
+          "en": "Two mornings clearly compared",
+          "ru": "Два утра ясно сравнены"
+        },
+        {
+          "en": "Linkers between ideas: so, actually, anyway",
+          "ru": "Связки между мыслями: so, actually, anyway"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.food-i-cook",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Food in my life",
+        "ru": "Еда в моей жизни"
+      },
+      "prompt": {
+        "en": "Talk about food: what you usually eat, whether you cook, a dish you make well and food you do not like.",
+        "ru": "Расскажи о еде: что обычно ешь, готовишь ли сам, какое блюдо у тебя выходит хорошо и что ты не любишь."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I usually cook at home, because it's cheaper and, to be honest, better. On weekdays I make something simple, like pasta or chicken with rice. Once in a while I try something new. The other day I made a Thai soup, and it was actually really good. I'm not a big fan of sweet things, but I love bread, so I started baking it myself. The first time, it was as hard as a brick. In general, cooking is a kind of rest for me. My friends come over on Fridays, and they never leave hungry.",
+      "keyPhrases": [
+        "present-simple-routines.i-usually",
+        "time-and-frequency.the-other-day",
+        "feelings-and-preferences.im-not-a-big-fan-of",
+        "spoken-linkers.kind-of",
+        "phrasal-verbs-people-and-plans.come-over"
+      ],
+      "checklist": [
+        {
+          "en": "Usual food, one dish, one dislike",
+          "ru": "Обычная еда, одно блюдо, что не любишь"
+        },
+        {
+          "en": "Linkers between ideas: so, actually, anyway",
+          "ru": "Связки между мыслями: so, actually, anyway"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.a-film-or-series",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A movie or series I liked",
+        "ru": "Фильм или сериал, который понравился"
+      },
+      "prompt": {
+        "en": "Talk about a movie, series or book you liked: what it's about, why you liked it and who should try it.",
+        "ru": "Расскажи о фильме, сериале или книге, которые понравились: о чём, чем понравились и кому подойдут."
+      },
+      "seconds": [180, 120, 60],
+      "model": "Lately I've been watching a series about a small restaurant and the people who work there. I'm usually more into science fiction, so I was surprised that I liked it. Basically, a young chef takes over his family's restaurant, and everything goes wrong. It's funny, but it's also kind of sad. What I like most is that the people feel real. They shout at each other, then they apologize and carry on. I'd say it's one of the best series I've seen this year. If you like stories about teams, check it out.",
+      "keyPhrases": [
+        "time-and-frequency.lately",
+        "phrasal-verbs-work-and-projects.take-over",
+        "phrasal-verbs-talking-and-ideas.carry-on",
+        "opinions-basics.i-would-say",
+        "phrasal-verbs-people-and-plans.check-out"
+      ],
+      "checklist": [
+        {
+          "en": "What it's about without the ending",
+          "ru": "О чём, но без концовки"
+        },
+        {
+          "en": "Why you liked it",
+          "ru": "Почему понравилось"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.friends",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "Friends and how we spend time",
+        "ru": "Друзья и как мы проводим время"
+      },
+      "prompt": {
+        "en": "Talk about your friends: how you met, how often you see each other, what you do together.",
+        "ru": "Расскажи о друзьях: как познакомились, как часто видитесь, чем занимаетесь вместе."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I have three close friends, and I've known two of them for almost fifteen years. We met at university. We used to hang out every day, but now everyone has work and family, so we meet up once or twice a month. We usually go out for pizza or play board games at my place. Sometimes someone calls it off at the last minute, but nobody gets angry. We get along really well, even though we're very different. By the way, we're going camping next month, and I can't wait.",
+      "keyPhrases": [
+        "present-perfect-experience.ive-known-for",
+        "phrasal-verbs-people-and-plans.hang-out",
+        "phrasal-verbs-people-and-plans.meet-up",
+        "phrasal-verbs-people-and-plans.get-along",
+        "feelings-and-preferences.i-cant-wait"
+      ],
+      "checklist": [
+        {
+          "en": "How you met, how often, what you do",
+          "ru": "Как познакомились, как часто, чем занимаетесь"
+        },
+        {
+          "en": "At least two specific details",
+          "ru": "Не меньше двух конкретных деталей"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.phone-and-me",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My phone and me",
+        "ru": "Мой телефон и я"
+      },
+      "prompt": {
+        "en": "Talk about how you use your phone: which apps, how much time, what annoys you and whether you want to use it less.",
+        "ru": "Расскажи, как пользуешься телефоном: какие приложения, сколько времени, что раздражает и хочешь ли сократить."
+      },
+      "seconds": [180, 120, 60],
+      "model": "I spend most of my time at a computer, but I still look at my phone too often. I use it for messages, maps, music and the news. The thing is, I open it to check the weather, and twenty minutes later I'm watching a video about cats. I'm fed up with notifications, so I've turned most of them off. Last week I tried to put my phone away after nine in the evening, and I slept better than usual. In my opinion, the phone isn't the problem. The problem is that it's always in your hand. So I'm trying to leave it in another room.",
+      "keyPhrases": [
+        "present-simple-routines.i-spend-most-of-my-time",
+        "spoken-linkers.the-thing-is",
+        "feelings-and-preferences.im-fed-up-with",
+        "phrasal-verbs-everyday.turn-off",
+        "opinions-basics.in-my-opinion"
+      ],
+      "checklist": [
+        {
+          "en": "At least two specific details",
+          "ru": "Не меньше двух конкретных деталей"
+        },
+        {
+          "en": "Your opinion and one change you want",
+          "ru": "Твоё мнение и одно изменение, которого хочешь"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.a-day-that-went-wrong",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "A day when everything went wrong",
+        "ru": "День, когда всё пошло не так"
+      },
+      "prompt": {
+        "en": "Tell a story about a day when everything went wrong. Start with the morning and keep the best part for the end.",
+        "ru": "Расскажи о дне, когда всё пошло не так. Начни с утра и прибереги самое интересное на конец."
+      },
+      "seconds": [180, 120, 60],
+      "model": "So, last month I had an important meeting at ten. I woke up at nine thirty, because my phone was dead. I put on the first shirt I saw and ran out. While I was waiting for a taxi, it started raining. I had to run to the metro without an umbrella. When I finally showed up, I was completely wet, and the room was empty. It turned out they had put the meeting off until the next day. The message was on my dead phone. I was angry for about a minute, and then I just laughed.",
+      "keyPhrases": [
+        "phrasal-verbs-everyday.wake-up",
+        "past-simple-stories.while-i-was",
+        "past-simple-stories.i-had-to",
+        "phrasal-verbs-people-and-plans.show-up",
+        "phrasal-verbs-talking-and-ideas.turn-out"
+      ],
+      "checklist": [
+        {
+          "en": "Past tense for everything that happened",
+          "ru": "Прошедшее время во всём, что уже произошло"
+        },
+        {
+          "en": "Events in order, the best part last",
+          "ru": "События по порядку, лучшее в конце"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.monologue.ideal-job",
+      "stage": 1,
+      "format": "monologue_321",
+      "topic": {
+        "en": "My ideal job",
+        "ru": "Моя идеальная работа"
+      },
+      "prompt": {
+        "en": "Describe your ideal job: the team, the tasks, the schedule. Say what matters most to you and why.",
+        "ru": "Опиши идеальную работу: команда, задачи, график. Скажи, что для тебя важнее всего и почему."
+      },
+      "seconds": [180, 120, 60],
+      "model": "For me, the most important thing is people. I'd rather work on a boring app with a great team than the other way around. The main reason is that you learn faster when you can ask questions. I'd say the ideal team is about ten people, so everyone knows each other. As for the schedule, I'm fine with an office two days a week, but I prefer working from home when I need to focus. And I'd like to see real users. It seems to me that a job makes sense when you know who you're helping.",
+      "keyPhrases": [
+        "opinions-basics.for-me",
+        "feelings-and-preferences.id-rather",
+        "opinions-basics.the-main-reason-is",
+        "feelings-and-preferences.im-fine-with",
+        "opinions-basics.it-seems-to-me-that"
+      ],
+      "checklist": [
+        {
+          "en": "What matters most, with a reason",
+          "ru": "Что важнее всего и почему"
+        },
+        {
+          "en": "Team, tasks and schedule covered",
+          "ru": "Есть команда, задачи и график"
+        },
+        {
+          "en": "Each retelling is faster and smoother",
+          "ru": "Каждый пересказ быстрее и ровнее"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.tell-me-about-yourself",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Tell me about yourself",
+        "ru": "Расскажи о себе"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Can you tell me a little about yourself?\" Answer in about 90 seconds: who you are, your experience, what you work on now and what you're looking for.",
+        "ru": "Интервьюер спрашивает: «Расскажите немного о себе». Ответь примерно за 90 секунд: кто ты, опыт, над чем работаешь сейчас и что ищешь."
+      },
+      "seconds": [90],
+      "model": "Sure. I'm an Android developer, and I've been building mobile apps for several years. Basically, I've worked on e-commerce and banking apps, and some of them had millions of users. Right now I'm working on a big redesign, and I'm responsible for a set of shared Compose components. I mean, I really enjoy clean UI and good architecture. So now I'm looking for a team where I can grow and work on a product people use every day.",
+      "keyPhrases": ["spoken-linkers.basically", "spoken-linkers.i-mean", "spoken-linkers.so"],
+      "checklist": [
+        {
+          "en": "Who you are, experience, now, what you're looking for",
+          "ru": "Кто ты, опыт, сейчас, что ищешь"
+        },
+        {
+          "en": "Numbers or results: years, users, scale",
+          "ru": "Цифры и результат: годы, пользователи, масштаб"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        },
+        {
+          "en": "No long pauses",
+          "ru": "Без долгих пауз"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.favorite-language",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Your favorite programming language",
+        "ru": "Любимый язык программирования"
+      },
+      "prompt": {
+        "en": "A colleague asks: \"What's your favorite programming language, and why?\" Answer in about 60 seconds.",
+        "ru": "Коллега спрашивает: «Какой твой любимый язык программирования и почему?» Ответь примерно за 60 секунд."
+      },
+      "seconds": [60],
+      "model": "I'd say Kotlin. To be honest, I started with Java, but the main reason I switched is that Kotlin is much shorter and safer. Null safety alone saves me a lot of bugs. I also like coroutines, I think they make async code really readable. On the other hand, compile times can be slow on big projects. But in general, I'm very happy with it.",
+      "keyPhrases": [
+        "opinions-basics.i-would-say",
+        "spoken-linkers.to-be-honest",
+        "opinions-basics.the-main-reason-is",
+        "spoken-linkers.on-the-other-hand"
+      ],
+      "checklist": [
+        {
+          "en": "A clear answer in the first sentence",
+          "ru": "Ясный ответ в первой фразе"
+        },
+        {
+          "en": "Two reasons and one minus",
+          "ru": "Две причины и один минус"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.explain-unknown-topic",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "A question you can't fully answer",
+        "ru": "Вопрос, на который нет полного ответа"
+      },
+      "prompt": {
+        "en": "An interviewer asks about a library you've never used in production: \"Have you worked with Ktor on the client side?\" Buy a little time, admit what you don't know, and reason about it anyway. About 60 seconds.",
+        "ru": "Интервьюер спрашивает о библиотеке, с которой ты не работал в продакшене: «Вы работали с Ktor на клиенте?» Возьми паузу, честно скажи, чего не знаешь, и всё равно порассуждай. Примерно 60 секунд."
+      },
+      "seconds": [60],
+      "model": "That's a good question. Let me think for a second. I haven't worked with Ktor on the client, but I've used Retrofit with OkHttp for years. As far as I know, Ktor is also built around coroutines, so I'd expect the main ideas to be similar: a client, request builders, serialization. I'm not sure about the details of its plugins, but I'd start with the official docs and a small prototype.",
+      "keyPhrases": [
+        "asking-to-repeat-and-clarify.thats-a-good-question",
+        "asking-to-repeat-and-clarify.let-me-think-for-a-second",
+        "asking-to-repeat-and-clarify.i-havent-worked-with",
+        "spoken-linkers.as-far-as-i-know",
+        "asking-to-repeat-and-clarify.im-not-sure-but"
+      ],
+      "checklist": [
+        {
+          "en": "Took a pause with a phrase, not silence",
+          "ru": "Взял паузу фразой, а не молчанием"
+        },
+        {
+          "en": "Honestly said what you don't know",
+          "ru": "Честно сказал, чего не знаешь"
+        },
+        {
+          "en": "Connected it to what you do know",
+          "ru": "Связал с тем, что знаешь"
+        },
+        {
+          "en": "Ended with a plan",
+          "ru": "Закончил планом действий"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.clarify-the-task",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Clarify a vague task",
+        "ru": "Уточнить расплывчатую задачу"
+      },
+      "prompt": {
+        "en": "In a technical interview you hear: \"Design an offline mode for our app.\" Don't solve it yet — ask clarifying questions and repeat the task in your own words. About 60 seconds.",
+        "ru": "На техническом собеседовании звучит: «Спроектируйте офлайн-режим для нашего приложения». Пока не решай — задай уточняющие вопросы и перескажи задачу своими словами. Примерно 60 секунд."
+      },
+      "seconds": [60],
+      "model": "Okay, just to make sure I got it right: users should be able to use the app without a connection, and the data should sync later? What do you mean by offline mode exactly — only reading, or also creating and editing data? Do you mean all screens or just the main ones? And if I understand correctly, conflicts between devices are possible, right?",
+      "keyPhrases": [
+        "asking-to-repeat-and-clarify.just-to-make-sure-i-got-it-right",
+        "asking-to-repeat-and-clarify.what-do-you-mean-by",
+        "asking-to-repeat-and-clarify.do-you-mean",
+        "asking-to-repeat-and-clarify.if-i-understand-correctly"
+      ],
+      "checklist": [
+        {
+          "en": "Repeated the task in your own words",
+          "ru": "Пересказал задачу своими словами"
+        },
+        {
+          "en": "At least three clarifying questions",
+          "ru": "Не меньше трёх уточняющих вопросов"
+        },
+        {
+          "en": "Did not start solving too early",
+          "ru": "Не начал решать раньше времени"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.weekend-small-talk",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Small talk before a meeting",
+        "ru": "Small talk перед встречей"
+      },
+      "prompt": {
+        "en": "A colleague joins the call early and asks: \"Hey, how was your weekend?\" Answer, react to their story about a concert, and ask about their plans. About 60 seconds.",
+        "ru": "Коллега подключился к звонку раньше и спрашивает: «Привет, как выходные?» Ответь, отреагируй на его рассказ о концерте и спроси о его планах. Примерно 60 секунд."
+      },
+      "seconds": [60],
+      "model": "Hey! Pretty good, thanks. Pretty quiet, actually — I just stayed home and relaxed. How about you? Oh, you went to a concert? No way! That sounds great. Who was playing? Good for you, I haven't been to a concert in ages. Any plans for the next weekend?",
+      "keyPhrases": [
+        "small-talk-basics.pretty-good-thanks",
+        "reactions-and-agreement.no-way",
+        "reactions-and-agreement.that-sounds-great",
+        "reactions-and-agreement.good-for-you",
+        "small-talk-basics.any-plans-for-the-weekend"
+      ],
+      "checklist": [
+        {
+          "en": "Answered and asked back",
+          "ru": "Ответил и спросил в ответ"
+        },
+        {
+          "en": "Reacted with interest",
+          "ru": "Отреагировал с интересом"
+        },
+        {
+          "en": "Sounded relaxed, not like an exam",
+          "ru": "Звучал непринуждённо, а не как на экзамене"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.introduce-yourself-to-a-new-team",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Meeting a new team",
+        "ru": "Знакомство с новой командой"
+      },
+      "prompt": {
+        "en": "It's your first day. The team lead says: \"Can you introduce yourself to everyone?\" Say who you are, what you'll do and one fun fact.",
+        "ru": "Твой первый день. Тимлид говорит: «Представишься всем?» Скажи, кто ты, чем будешь заниматься, и один забавный факт."
+      },
+      "seconds": [60],
+      "model": "Hi everyone, nice to meet you. I'm joining as an Android developer, and I'll be working on the profile and settings screens. Before this, I worked on a banking app for three years. I live with my family and a very loud parrot. A fun fact about me is that I've never learned to ride a bike, so please don't invite me on a bike trip. I'm really excited about working with you, and I'm sure I'll have a lot of questions.",
+      "keyPhrases": [
+        "small-talk-basics.nice-to-meet-you",
+        "about-me.i-live-with",
+        "about-me.a-fun-fact-about-me-is",
+        "feelings-and-preferences.im-excited-about"
+      ],
+      "checklist": [
+        {
+          "en": "Name or role, task, fun fact",
+          "ru": "Роль, задача, забавный факт"
+        },
+        {
+          "en": "Sounded friendly",
+          "ru": "Прозвучал дружелюбно"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.what-do-you-do",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "What do you do?",
+        "ru": "Чем ты занимаешься?"
+      },
+      "prompt": {
+        "en": "At a party someone asks: \"So, what do you do?\" They don't work in IT. Explain your job simply and ask about theirs.",
+        "ru": "На вечеринке тебя спрашивают: «А чем ты занимаешься?» Человек не из IT. Объясни просто и спроси о его работе."
+      },
+      "seconds": [60],
+      "model": "I'm a developer. Basically, I make apps for Android phones. You know the app you use to pay for parking? I work on something like that. Most of the time I write code, but I also spend a lot of time talking to designers and fixing things that don't work. It's kind of like solving puzzles all day. What about you? What do you do?",
+      "keyPhrases": [
+        "spoken-linkers.basically",
+        "spoken-linkers.you-know",
+        "time-and-frequency.most-of-the-time",
+        "questions-word-order.what-do-you-do"
+      ],
+      "checklist": [
+        {
+          "en": "No technical words",
+          "ru": "Без технических слов"
+        },
+        {
+          "en": "Asked a question back",
+          "ru": "Задал встречный вопрос"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.why-android",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Why Android?",
+        "ru": "Почему Android?"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Why did you decide to become an Android developer?\" Give two reasons and a short story.",
+        "ru": "Интервьюер спрашивает: «Почему вы решили стать Android-разработчиком?» Назови две причины и расскажи короткую историю."
+      },
+      "seconds": [60],
+      "model": "There are two reasons, I think. First of all, I like seeing the result of my work. I write some code, and a minute later it's on my phone. And second, Android is open, so I could start with a cheap laptop and an old phone. My first app was a timer for boiling eggs. It was really simple, but my family used it every day. So I was hooked, and now I've been working as a mobile developer for six years.",
+      "keyPhrases": [
+        "answering-interview-questions.there-are-two-reasons",
+        "spoken-linkers.first-of-all",
+        "spoken-linkers.so",
+        "about-me.ive-been-working-as-for"
+      ],
+      "checklist": [
+        {
+          "en": "Two clear reasons",
+          "ru": "Две ясные причины"
+        },
+        {
+          "en": "A short personal story",
+          "ru": "Короткая личная история"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.biggest-strength",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Your biggest strength",
+        "ru": "Твоя сильная сторона"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"What is your biggest strength?\" Name one and prove it with an example.",
+        "ru": "Интервьюер спрашивает: «Какая ваша самая сильная сторона?» Назови одну и подтверди примером."
+      },
+      "seconds": [60],
+      "model": "I'd say my biggest strength is that I finish things. Let me give you an example. In my last job, we had an old settings screen that everyone hated, and nobody wanted to touch it. I decided to break down the work into small tasks and do one or two every week, next to my normal work. After two months, the whole screen was new, and nobody noticed any problems. So I'm the kind of person who doesn't give up on boring work.",
+      "keyPhrases": [
+        "answering-interview-questions.my-biggest-strength-is",
+        "answering-interview-questions.let-me-give-you-an-example",
+        "answering-interview-questions.in-my-last-job",
+        "phrasal-verbs-problems-and-solutions.break-down",
+        "phrasal-verbs-problems-and-solutions.give-up"
+      ],
+      "checklist": [
+        {
+          "en": "A direct answer in the first sentence",
+          "ru": "Прямой ответ в первом предложении"
+        },
+        {
+          "en": "A real example, not only adjectives",
+          "ru": "Настоящий пример, а не только прилагательные"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.something-to-improve",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Something to improve",
+        "ru": "Что хочешь улучшить"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"What is your biggest weakness?\" Be honest and say what you are doing about it.",
+        "ru": "Интервьюер спрашивает: «Какая у вас слабая сторона?» Ответь честно и скажи, что ты с этим делаешь."
+      },
+      "seconds": [60],
+      "model": "That's a good question. One area I'd like to improve is public speaking. I'm fine with small meetings, but I get nervous in front of a big group. So I'm trying to practice more. Last month I gave a short talk to my team, and it went better than I expected. I'm planning to do another one in the spring. To be honest, I still don't love it, but it's getting easier.",
+      "keyPhrases": [
+        "asking-to-repeat-and-clarify.thats-a-good-question",
+        "answering-interview-questions.one-area-id-like-to-improve-is",
+        "present-continuous-now-and-plans.im-trying-to",
+        "past-simple-stories.than-i-expected",
+        "present-continuous-now-and-plans.its-getting"
+      ],
+      "checklist": [
+        {
+          "en": "An honest weakness, not a hidden strength",
+          "ru": "Честная слабость, а не скрытая похвала"
+        },
+        {
+          "en": "What you are already doing about it",
+          "ru": "Что ты уже делаешь"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.current-project",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Your current project",
+        "ru": "Текущий проект"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"What are you working on right now?\" Explain the product, your role and one interesting task. About 90 seconds.",
+        "ru": "Интервьюер спрашивает: «Над чем вы сейчас работаете?» Объясни продукт, свою роль и одну интересную задачу. Около 90 секунд."
+      },
+      "seconds": [90],
+      "model": "Right now I'm working on an app for booking doctor appointments. It has about half a million users. I'm on a team of six, and I'm responsible for the calendar and reminders. The most interesting task at the moment is time zones. To give you some context, some doctors work online with patients from other countries, and people were missing their calls. What I did was store all times in one format and show them in the user's local time. It sounds simple, but there were a lot of small problems. As a result, missed calls went down by a third. I'm happy to go into more detail if you like.",
+      "keyPhrases": [
+        "present-continuous-now-and-plans.right-now-im",
+        "my-job-and-team.im-responsible-for",
+        "answering-interview-questions.to-give-you-some-context",
+        "answering-interview-questions.what-i-did-was",
+        "interview-openers-and-closers.im-happy-to-go-into-more-detail"
+      ],
+      "checklist": [
+        {
+          "en": "Product, role, one task",
+          "ru": "Продукт, роль, одна задача"
+        },
+        {
+          "en": "A number or a result",
+          "ru": "Цифра или результат"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.hard-bug",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "A difficult bug",
+        "ru": "Сложный баг"
+      },
+      "prompt": {
+        "en": "An interviewer asks: \"Tell me about a difficult bug you fixed.\" About 90 seconds: what users saw, how you found it, how you fixed it.",
+        "ru": "Интервьюер спрашивает: «Расскажите о сложном баге, который вы исправили». Около 90 секунд: что видели пользователи, как нашёл, как исправил."
+      },
+      "seconds": [90],
+      "model": "Sure. In my last job, some users said that their cart was empty after they came back to the app. We couldn't see it on our phones. First I looked into the logs, and I noticed that it happened after a long break. Then I figured out that Android was closing the app in the background, and we kept the cart only in memory. I turned on a developer option that does the same thing, and I saw the bug right away. The fix was easy: I saved the cart to a database. It took me two days to find the problem and one hour to fix it.",
+      "keyPhrases": [
+        "answering-interview-questions.in-my-last-job",
+        "phrasal-verbs-problems-and-solutions.look-into",
+        "phrasal-verbs-problems-and-solutions.figure-out",
+        "time-and-frequency.right-away",
+        "present-simple-routines.it-takes-me"
+      ],
+      "checklist": [
+        {
+          "en": "What users saw, cause, fix",
+          "ru": "Что видели пользователи, причина, исправление"
+        },
+        {
+          "en": "Past tense for everything that happened",
+          "ru": "Прошедшее время во всём, что уже произошло"
+        },
+        {
+          "en": "Fits into 90 seconds",
+          "ru": "Уложился в 90 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.questions-for-us",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Do you have any questions for us?",
+        "ru": "Есть ли у вас вопросы к нам?"
+      },
+      "prompt": {
+        "en": "At the end of an interview they ask: \"Do you have any questions for us?\" Ask at least three and thank them.",
+        "ru": "В конце собеседования спрашивают: «Есть ли у вас вопросы к нам?» Задай не меньше трёх и поблагодари."
+      },
+      "seconds": [60],
+      "model": "Yes, I have a few questions. First, how big is the team, and who would I work with every day? Second, what's the biggest challenge for the team right now? And what do you like most about working here? Great, thanks, that makes sense. One last thing: what are the next steps, and when can I expect to hear back? Perfect. Thanks for taking the time to talk to me. It was great to learn more about the product.",
+      "keyPhrases": [
+        "interview-openers-and-closers.how-big-is-the-team",
+        "interview-openers-and-closers.whats-the-biggest-challenge",
+        "interview-openers-and-closers.what-do-you-like-most-about-working-here",
+        "interview-openers-and-closers.what-are-the-next-steps",
+        "interview-openers-and-closers.it-was-great-to-learn-more-about"
+      ],
+      "checklist": [
+        {
+          "en": "At least three questions",
+          "ru": "Не меньше трёх вопросов"
+        },
+        {
+          "en": "Thanked them at the end",
+          "ru": "Поблагодарил в конце"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.bad-connection",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "A bad connection",
+        "ru": "Плохая связь"
+      },
+      "prompt": {
+        "en": "You are on an interview call and the sound keeps disappearing. Say what is wrong, ask them to repeat and suggest a solution.",
+        "ru": "Ты на собеседовании по видеосвязи, звук постоянно пропадает. Скажи, что не так, попроси повторить и предложи решение."
+      },
+      "seconds": [60],
+      "model": "I'm sorry, you're breaking up. I didn't catch that. Could you repeat that, please? Hmm, it's still not great. Can you hear me okay? Let me turn off my video, maybe that will help. Okay, that's better. Just to make sure I got it right, you asked about my last project, right? If it happens again, I can call you back from my phone. Sorry about that.",
+      "keyPhrases": [
+        "asking-to-repeat-and-clarify.youre-breaking-up",
+        "asking-to-repeat-and-clarify.i-didnt-catch-that",
+        "asking-to-repeat-and-clarify.could-you-repeat-that",
+        "small-talk-basics.can-you-hear-me-okay",
+        "phrasal-verbs-people-and-plans.call-back"
+      ],
+      "checklist": [
+        {
+          "en": "Said clearly what the problem is",
+          "ru": "Ясно сказал, в чём проблема"
+        },
+        {
+          "en": "Suggested a solution",
+          "ru": "Предложил решение"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.late-to-a-call",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Late for a call",
+        "ru": "Опоздал на созвон"
+      },
+      "prompt": {
+        "en": "You join a team call ten minutes late. Apologize, explain briefly and ask what you missed.",
+        "ru": "Ты подключился к созвону с опозданием на десять минут. Извинись, коротко объясни и спроси, что пропустил."
+      },
+      "seconds": [60],
+      "model": "Hi everyone, sorry I'm late. My previous meeting took longer than I expected, and then my laptop decided to update. It won't happen again. What did I miss? Okay, so if I understand correctly, we're moving the release to Thursday. That makes sense. Do you want me to change the date in the calendar? No problem, I'll handle it.",
+      "keyPhrases": [
+        "thanks-and-apologies.sorry-im-late",
+        "thanks-and-apologies.it-wont-happen-again",
+        "asking-to-repeat-and-clarify.if-i-understand-correctly",
+        "requests-and-offers.do-you-want-me-to",
+        "requests-and-offers.ill-handle-it"
+      ],
+      "checklist": [
+        {
+          "en": "A short apology without long excuses",
+          "ru": "Короткое извинение без долгих оправданий"
+        },
+        {
+          "en": "Checked what you missed",
+          "ru": "Уточнил, что пропустил"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.ask-for-help",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Asking a colleague for help",
+        "ru": "Просьба о помощи"
+      },
+      "prompt": {
+        "en": "You have been stuck on a task since the morning. Message a busy colleague by voice: explain the problem and politely ask for fifteen minutes.",
+        "ru": "Ты с утра не можешь сдвинуться с задачей. Запиши занятому коллеге голосовое: объясни проблему и вежливо попроси пятнадцать минут."
+      },
+      "seconds": [60],
+      "model": "Hey, sorry to bother you. I know you're busy, but could you do me a favor? I've been trying to connect the app to the test server since this morning, and I can't figure out why it doesn't work. I've already checked the address and the password. I was wondering if you could take a look with me. It'll probably take fifteen minutes. What time works for you? It doesn't have to be right away. Thanks a lot, I owe you one.",
+      "keyPhrases": [
+        "thanks-and-apologies.sorry-to-bother-you",
+        "requests-and-offers.could-you-do-me-a-favor",
+        "requests-and-offers.i-was-wondering-if-you-could",
+        "suggestions-and-making-plans.what-time-works-for-you",
+        "thanks-and-apologies.i-owe-you-one"
+      ],
+      "checklist": [
+        {
+          "en": "The problem and what you already tried",
+          "ru": "Проблема и что уже попробовал"
+        },
+        {
+          "en": "A specific request with time",
+          "ru": "Конкретная просьба со временем"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.move-a-meeting",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Moving a meeting",
+        "ru": "Перенос встречи"
+      },
+      "prompt": {
+        "en": "You cannot come to a meeting tomorrow at eleven. Call your colleague, explain and agree on a new time.",
+        "ru": "Ты не сможешь прийти на встречу завтра в одиннадцать. Позвони коллеге, объясни и договорись о новом времени."
+      },
+      "seconds": [60],
+      "model": "Hi, it's about our meeting tomorrow. I'm afraid I can't make it at eleven, I have a doctor's appointment. Can we move it to the afternoon? Are you free after two? Hmm, okay. Does Friday morning work for you? Let me check my calendar. Yes, Friday at ten is fine with me. Sounds like a plan. I'll send you a new invite in a minute. Sorry about that, and thanks for understanding.",
+      "keyPhrases": [
+        "invitations-accepting-declining.i-cant-make-it",
+        "suggestions-and-making-plans.can-we-move-to",
+        "suggestions-and-making-plans.are-you-free",
+        "suggestions-and-making-plans.does-work-for-you",
+        "suggestions-and-making-plans.sounds-like-a-plan"
+      ],
+      "checklist": [
+        {
+          "en": "Reason, suggestion, new time",
+          "ru": "Причина, предложение, новое время"
+        },
+        {
+          "en": "Repeated the final time",
+          "ru": "Повторил итоговое время"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.invite-a-friend",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Inviting someone",
+        "ru": "Приглашение"
+      },
+      "prompt": {
+        "en": "Invite a new colleague to dinner with your friends on Saturday. Say where, when and who is coming, and answer their question about what to bring.",
+        "ru": "Пригласи нового коллегу на ужин с друзьями в субботу. Скажи где, когда и кто будет, и ответь на вопрос, что принести."
+      },
+      "seconds": [60],
+      "model": "Hey, are you doing anything on Saturday evening? A few friends are coming over for dinner, and I'm making pizza. Why don't you join us? It's nothing fancy, just five or six people, around seven, at my place. What should you bring? Nothing, just yourself. Well, maybe something to drink if you want. Great! Feel free to bring your partner too. I'll send you the address.",
+      "keyPhrases": [
+        "present-continuous-now-and-plans.are-you-doing-anything",
+        "phrasal-verbs-people-and-plans.come-over",
+        "invitations-accepting-declining.why-dont-you-join-us",
+        "invitations-accepting-declining.feel-free-to"
+      ],
+      "checklist": [
+        {
+          "en": "Where, when and who",
+          "ru": "Где, когда и кто"
+        },
+        {
+          "en": "Sounded relaxed",
+          "ru": "Прозвучал непринуждённо"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.say-no-politely",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Saying no politely",
+        "ru": "Вежливый отказ"
+      },
+      "prompt": {
+        "en": "A friend invites you to a loud concert tonight, but you are exhausted. Say no politely, explain and suggest something else.",
+        "ru": "Друг зовёт тебя сегодня на громкий концерт, а ты вымотан. Вежливо откажись, объясни и предложи что-то другое."
+      },
+      "seconds": [60],
+      "model": "Oh, thanks for the invite! I'd love to, but I'm exhausted. I've had a really long week, and I'm not in the mood for a big crowd tonight. Can I take a rain check? How about lunch on Sunday instead? There's a new Mexican place near my house, and I'd like to try it. My treat. Great! Have fun tonight, and tell me how it was.",
+      "keyPhrases": [
+        "invitations-accepting-declining.id-love-to-but",
+        "feelings-and-preferences.im-exhausted",
+        "feelings-and-preferences.im-not-in-the-mood-for",
+        "invitations-accepting-declining.can-i-take-a-rain-check",
+        "invitations-accepting-declining.my-treat"
+      ],
+      "checklist": [
+        {
+          "en": "Thanks, no, reason, another idea",
+          "ru": "Спасибо, отказ, причина, другая идея"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.react-to-bad-news",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Reacting to bad news",
+        "ru": "Реакция на плохие новости"
+      },
+      "prompt": {
+        "en": "A colleague says they did not get the promotion they wanted. React, show support, ask a question and offer help.",
+        "ru": "Коллега говорит, что не получил повышение, на которое рассчитывал. Отреагируй, поддержи, задай вопрос и предложи помощь."
+      },
+      "seconds": [60],
+      "model": "Oh no, I'm sorry to hear that. I know how hard you worked for it. How do you feel about it now? Yeah, I see what you mean. I'd be angry too. Did they explain why? Hmm. To be honest, I think you should ask for clear goals for next time. I can go over your projects with you before that talk, if you want. And why don't we go out for coffee later? I'm free after four.",
+      "keyPhrases": [
+        "reactions-and-agreement.sorry-to-hear-that",
+        "opinions-basics.how-do-you-feel-about",
+        "reactions-and-agreement.i-see-what-you-mean",
+        "requests-and-offers.i-can-if-you-want",
+        "phrasal-verbs-talking-and-ideas.go-over"
+      ],
+      "checklist": [
+        {
+          "en": "Support first, advice later",
+          "ru": "Сначала поддержка, потом совет"
+        },
+        {
+          "en": "Asked at least one question",
+          "ru": "Задал хотя бы один вопрос"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.calls-or-messages",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Calls or messages?",
+        "ru": "Звонки или сообщения?"
+      },
+      "prompt": {
+        "en": "A friend asks: \"Do you prefer calls or messages?\" Give your opinion, a reason and one exception.",
+        "ru": "Друг спрашивает: «Ты больше любишь звонки или сообщения?» Выскажи мнение, причину и одно исключение."
+      },
+      "seconds": [60],
+      "model": "I prefer messages to calls, most of the time. The main reason is that I can answer when I have time. When someone calls me out of nowhere, I think something bad has happened. But it depends on the situation. If we need to discuss something difficult, I'd rather talk, because it's easy to understand a message the wrong way. So, for me, messages are for facts, and calls are for feelings. What about you?",
+      "keyPhrases": [
+        "opinions-basics.i-prefer-to",
+        "opinions-basics.the-main-reason-is",
+        "opinions-basics.it-depends-on",
+        "feelings-and-preferences.id-rather",
+        "opinions-basics.for-me"
+      ],
+      "checklist": [
+        {
+          "en": "A clear opinion in the first sentence",
+          "ru": "Ясное мнение в первом предложении"
+        },
+        {
+          "en": "One exception",
+          "ru": "Одно исключение"
+        },
+        {
+          "en": "Asked a question back",
+          "ru": "Задал встречный вопрос"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.city-or-country",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "City or countryside?",
+        "ru": "Город или деревня?"
+      },
+      "prompt": {
+        "en": "Someone asks: \"Would you rather live in a big city or in the countryside?\" Choose one, give two reasons and one minus.",
+        "ru": "Тебя спрашивают: «Где бы ты предпочёл жить — в большом городе или за городом?» Выбери, назови две причины и один минус."
+      },
+      "seconds": [60],
+      "model": "I think I'd rather live in a big city. First of all, all my friends are here, and I like going out in the evening. And second, if something breaks, there's always a store or a doctor nearby. On the other hand, it's noisy, and it's getting more expensive every year. So once in a while I go to the countryside for a weekend, and that's enough for me. In the end, I always want to come back.",
+      "keyPhrases": [
+        "feelings-and-preferences.id-rather",
+        "spoken-linkers.first-of-all",
+        "spoken-linkers.on-the-other-hand",
+        "spoken-linkers.in-the-end",
+        "phrasal-verbs-everyday.come-back"
+      ],
+      "checklist": [
+        {
+          "en": "A clear opinion in the first sentence",
+          "ru": "Ясное мнение в первом предложении"
+        },
+        {
+          "en": "Two reasons and one minus",
+          "ru": "Две причины и один минус"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.recommend-a-place",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Recommending a place",
+        "ru": "Посоветуй место"
+      },
+      "prompt": {
+        "en": "A colleague from abroad is coming to your city for one day. Tell them what to see, where to eat and how to get around.",
+        "ru": "Коллега из другой страны приезжает в твой город на один день. Посоветуй, что посмотреть, где поесть и как передвигаться."
+      },
+      "seconds": [60],
+      "model": "Oh, that's great! If you have only one day, I'd say start in the old town. Go early, because it's getting really crowded by noon. The best way to see it is on foot. For lunch, check out the market: the food is good and it's not expensive. If it's raining, there's a small museum of old computers, and it's one of the best places in the city, if you ask me. I can meet up with you after work and show you around. Just let me know when you arrive.",
+      "keyPhrases": [
+        "opinions-basics.i-would-say",
+        "phrasal-verbs-people-and-plans.check-out",
+        "opinions-basics.if-you-ask-me",
+        "phrasal-verbs-people-and-plans.meet-up"
+      ],
+      "checklist": [
+        {
+          "en": "What to see, where to eat, how to get around",
+          "ru": "Что посмотреть, где поесть, как добраться"
+        },
+        {
+          "en": "At least two specific details",
+          "ru": "Не меньше двух конкретных деталей"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.what-have-you-been-up-to",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Catching up",
+        "ru": "Давно не виделись"
+      },
+      "prompt": {
+        "en": "You meet an old colleague on the street. They ask: \"What have you been up to?\" Share two pieces of news and ask about theirs.",
+        "ru": "Ты встретил на улице бывшего коллегу. Он спрашивает: «Как жизнь, чем занимаешься?» Поделись двумя новостями и спроси о его делах."
+      },
+      "seconds": [60],
+      "model": "Hey, long time no see! I've been busy, but good. I've just started a new project at work, so I'm learning a lot. And we got a dog last month, so I get up at six every day now. Can you believe it? How about you? What have you been up to? No way, congratulations! That sounds great. Listen, I should get going, but let's meet up soon. It was so good to see you.",
+      "keyPhrases": [
+        "small-talk-basics.long-time-no-see",
+        "small-talk-basics.busy-but-good",
+        "present-perfect-experience.ive-just",
+        "small-talk-basics.what-have-you-been-up-to",
+        "small-talk-basics.i-should-get-going"
+      ],
+      "checklist": [
+        {
+          "en": "Two pieces of news",
+          "ru": "Две новости"
+        },
+        {
+          "en": "Asked a question back",
+          "ru": "Задал встречный вопрос"
+        },
+        {
+          "en": "Ended the conversation politely",
+          "ru": "Вежливо закончил разговор"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.explain-a-delay",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Explaining a delay",
+        "ru": "Объяснить задержку"
+      },
+      "prompt": {
+        "en": "Your manager asks why the task isn't ready yet. Say what is done, what the problem is and when it will be ready.",
+        "ru": "Менеджер спрашивает, почему задача ещё не готова. Скажи, что сделано, в чём проблема и когда всё будет готово."
+      },
+      "seconds": [60],
+      "model": "Sorry for the delay. I've already finished the main part, and it works fine. The thing is, I ran into a problem with the payment library: it breaks on the newest Android version. I'm still looking into it. For now, I've found a simple way around it, and I'm testing it today. I'll probably finish by tomorrow evening. As soon as I know more, I'll let you know.",
+      "keyPhrases": [
+        "thanks-and-apologies.sorry-for-the-delay",
+        "present-perfect-experience.ive-already",
+        "phrasal-verbs-problems-and-solutions.run-into",
+        "time-and-frequency.for-now",
+        "future-plans.ill-let-you-know"
+      ],
+      "checklist": [
+        {
+          "en": "Done, problem, date",
+          "ru": "Что сделано, проблема, срок"
+        },
+        {
+          "en": "No excuses and no blame",
+          "ru": "Без оправданий и обвинений"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.suggest-an-idea",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Suggesting an idea",
+        "ru": "Предложи идею"
+      },
+      "prompt": {
+        "en": "Your team spends too much time in meetings. Suggest a change on a call, explain why and ask what the others think.",
+        "ru": "Твоя команда тратит слишком много времени на встречи. Предложи на созвоне изменение, объясни зачем и спроси мнение остальных."
+      },
+      "seconds": [60],
+      "model": "Can I bring something up? I feel like we have too many meetings lately. Last week I counted nine hours. I have an idea: why don't we keep Wednesdays free? No calls at all, just work. If something is urgent, we could write in the chat. It seems to me that everyone needs a few quiet hours. Maybe we should try it for two weeks and then go over the results. What do you think about that?",
+      "keyPhrases": [
+        "phrasal-verbs-talking-and-ideas.bring-up",
+        "opinions-basics.i-feel-like",
+        "suggestions-and-making-plans.why-dont-we",
+        "suggestions-and-making-plans.maybe-we-should",
+        "opinions-basics.what-do-you-think-about"
+      ],
+      "checklist": [
+        {
+          "en": "Problem, idea, trial period",
+          "ru": "Проблема, идея, пробный срок"
+        },
+        {
+          "en": "Asked for opinions",
+          "ru": "Спросил мнение других"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.return-an-item",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "In the store",
+        "ru": "В магазине"
+      },
+      "prompt": {
+        "en": "You bought headphones two days ago and one side doesn't work. Go back to the store, explain the problem and ask for a new pair.",
+        "ru": "Ты купил наушники два дня назад, и одна сторона не работает. Вернись в магазин, объясни проблему и попроси заменить."
+      },
+      "seconds": [60],
+      "model": "Hi, could you help me with something? I bought these headphones two days ago, and the left side doesn't work. I've tried them with two different phones, and it's the same. I have the receipt right here. Would you mind checking them? Okay, thanks. Is it okay if I take a new pair, or do I need to fill out a form? No, I don't need my money back, I just want headphones that work. Great, I really appreciate it.",
+      "keyPhrases": [
+        "past-simple-stories.ago",
+        "requests-and-offers.would-you-mind",
+        "requests-and-offers.is-it-okay-if-i",
+        "phrasal-verbs-work-and-projects.fill-out",
+        "thanks-and-apologies.i-really-appreciate-it"
+      ],
+      "checklist": [
+        {
+          "en": "When you bought it and what is wrong",
+          "ru": "Когда купил и что не так"
+        },
+        {
+          "en": "A clear request",
+          "ru": "Ясная просьба"
+        },
+        {
+          "en": "Sounded polite and calm",
+          "ru": "Прозвучал вежливо и спокойно"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.best-advice",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Advice for a beginner",
+        "ru": "Совет новичку"
+      },
+      "prompt": {
+        "en": "A student asks: \"What is the best way to become a developer?\" Give three simple tips from your experience.",
+        "ru": "Студент спрашивает: «Как лучше всего стать разработчиком?» Дай три простых совета из своего опыта."
+      },
+      "seconds": [60],
+      "model": "Well, it depends on you, but I can tell you what worked for me. First of all, make something small and real. My first apps were terrible, but I learned more from them than from any course. Second, don't give up when you're stuck. Everyone gets stuck, even after ten years. Take a break, then come back to it. And third, find people to talk to, because it's hard to learn alone. I can look at your first project if you want.",
+      "keyPhrases": [
+        "opinions-basics.it-depends-on",
+        "spoken-linkers.first-of-all",
+        "phrasal-verbs-problems-and-solutions.give-up",
+        "phrasal-verbs-everyday.come-back",
+        "requests-and-offers.i-can-if-you-want"
+      ],
+      "checklist": [
+        {
+          "en": "Three clear tips",
+          "ru": "Три ясных совета"
+        },
+        {
+          "en": "An example from your experience",
+          "ru": "Пример из своего опыта"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.stress",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Dealing with stress",
+        "ru": "Как справляться со стрессом"
+      },
+      "prompt": {
+        "en": "A colleague asks: \"How do you deal with stress before a release?\" Say what stresses you out and what helps.",
+        "ru": "Коллега спрашивает: «Как ты справляешься со стрессом перед релизом?» Скажи, что тебя напрягает и что помогает."
+      },
+      "seconds": [60],
+      "model": "To be honest, I used to be really bad at it. Before every release, I checked everything ten times and slept badly. Now I try to do things in advance. I write a short list of what can go wrong, and I go over it with the tester. That helps a lot, because the list isn't in my head anymore. And in the evening I turn off notifications and go for a walk. So now, if I'm stressed out before a release, I know what to do.",
+      "keyPhrases": [
+        "spoken-linkers.to-be-honest",
+        "past-simple-stories.i-used-to",
+        "time-and-frequency.in-advance",
+        "phrasal-verbs-talking-and-ideas.go-over",
+        "feelings-and-preferences.im-stressed-out"
+      ],
+      "checklist": [
+        {
+          "en": "Then and now",
+          "ru": "Как было и как стало"
+        },
+        {
+          "en": "Two things that help",
+          "ru": "Две вещи, которые помогают"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.question.something-new-you-learned",
+      "stage": 1,
+      "format": "timed_question",
+      "topic": {
+        "en": "Something new",
+        "ru": "Что-то новое"
+      },
+      "prompt": {
+        "en": "Someone asks: \"Have you learned anything new lately?\" Talk about one thing: what, why and how it is going.",
+        "ru": "Тебя спрашивают: «Ты в последнее время научился чему-нибудь новому?» Расскажи об одном: что, зачем и как идёт."
+      },
+      "seconds": [60],
+      "model": "Yes, actually! I've been learning to swim. I know, it's a bit late, but I didn't get a chance to learn when I was a kid. I signed up for a class two months ago. At first I was afraid to put my face in the water. It's getting better: last week I swam fifty meters without stopping, and I'm really proud of it. It's the first time I've looked forward to Mondays, because that's when the class is.",
+      "keyPhrases": [
+        "spoken-linkers.actually",
+        "past-simple-stories.i-didnt-get-a-chance-to",
+        "present-continuous-now-and-plans.its-getting",
+        "feelings-and-preferences.im-proud-of",
+        "present-perfect-experience.its-the-first-time-ive"
+      ],
+      "checklist": [
+        {
+          "en": "What, why and how it is going",
+          "ru": "Что, зачем и как идёт"
+        },
+        {
+          "en": "At least two specific details",
+          "ru": "Не меньше двух конкретных деталей"
+        },
+        {
+          "en": "Fits into 60 seconds",
+          "ru": "Уложился в 60 секунд"
+        }
+      ]
+    },
+    {
+      "id": "s1.control.everyday-topics",
+      "stage": 1,
+      "format": "stage_control",
+      "topic": {
+        "en": "Five everyday topics",
+        "ru": "Пять бытовых тем"
+      },
+      "prompt": {
+        "en": "Talk for two minutes on each topic: your typical day; your last weekend; your job; your plans for next month; something you like doing in your free time.",
+        "ru": "Говори по две минуты на каждую тему: твой обычный день; прошлые выходные; твоя работа; планы на следующий месяц; чем ты любишь заниматься в свободное время."
+      },
+      "seconds": [120, 120, 120, 120, 120],
+      "model": "On a typical day I get up at around seven, grab a coffee and check my messages. I usually start work at nine. The first thing I do is look at the tasks for the day.",
+      "keyPhrases": [],
+      "checklist": [
+        {
+          "en": "Two minutes on each topic",
+          "ru": "По две минуты на каждую тему"
+        },
+        {
+          "en": "Past, present and future forms without long pauses",
+          "ru": "Прошедшее, настоящее и будущее без долгих пауз"
+        },
+        {
+          "en": "At least three phrases from the course in each answer",
+          "ru": "Не меньше трёх выражений из курса в каждом ответе"
+        },
+        {
+          "en": "Linkers between ideas: actually, so, anyway",
+          "ru": "Связки между мыслями: actually, so, anyway"
+        }
+      ]
+    }
+  ]
+}

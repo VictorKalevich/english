@@ -1,0 +1,1292 @@
+{
+  "id": "telling-a-story",
+  "stage": 2,
+  "order": 60,
+  "title": {
+    "en": "Telling a story",
+    "ru": "Как рассказать историю"
+  },
+  "benefit": {
+    "en": "Tell a story people enjoy: hook the listener, build up to the key moment and wrap it up — with friends or in an interview.",
+    "ru": "Рассказывать так, чтобы было интересно слушать: зацепить, подвести к главному и красиво закончить — с друзьями или на собеседовании."
+  },
+  "items": [
+    {
+      "id": "telling-a-story.it-all-started-when",
+      "kind": "formula",
+      "form": "It all started when …",
+      "variants": ["It all started with …", "It all began when …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks how you got into cooking. Go back to the very beginning: your roommate taught you to make one simple dish.",
+          "ru": "Друг спрашивает, как ты увлёкся готовкой. Вернись к самому началу: сосед по квартире научил тебя одному простому блюду.",
+          "answer": "It all started when my roommate taught me to make one simple pasta dish."
+        },
+        {
+          "en": "At a retro, you explain where the big delay came from. Go back to the starting point: one small change to the login screen.",
+          "ru": "На ретро ты объясняешь, откуда взялась большая задержка. Вернись к исходной точке: одна маленькая правка экрана входа.",
+          "answer": "It all started when we made one small change to the login screen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ my neighbor asked me to fix his laptop. Now half the street calls me.",
+          "answer": "It all started when my neighbor asked me to fix his laptop. Now half the street calls me.",
+          "ru": "Всё началось с того, что сосед попросил меня починить ему ноутбук. Теперь мне звонит пол-улицы."
+        },
+        {
+          "text": "It all ___ when a user sent us a strange screenshot.",
+          "answer": "It all started when a user sent us a strange screenshot.",
+          "ru": "Всё началось с того, что пользователь прислал нам странный скриншот."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a difficult bug you fixed.” Begin with the very first sign of the problem: support got a few angry emails.",
+          "ru": "На собеседовании: «Расскажите о сложном баге, который вы исправили». Начни с самого первого признака проблемы: в поддержку пришло несколько гневных писем.",
+          "model": "It all started when our support team got a few angry emails. Users said the app logged them out every morning."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a hobby or a habit you have now. Tell how it began.",
+        "ru": "Вспомни своё нынешнее хобби или привычку. Расскажи, с чего всё началось."
+      },
+      "examples": [
+        {
+          "en": "It all started when I bought a cheap guitar at a garage sale.",
+          "ru": "Всё началось с того, что я купил дешёвую гитару на гаражной распродаже."
+        },
+        {
+          "en": "It all started with one failing test, and it took us two days to find the cause.",
+          "ru": "Всё началось с одного упавшего теста, а на поиск причины ушло два дня."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.youll-never-guess",
+      "kind": "formula",
+      "form": "You'll never guess …",
+      "variants": ["You will never guess …", "You won't believe …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You just saw a famous actor at the airport. Call a friend and build some excitement before you share the news.",
+          "ru": "Ты только что увидел в аэропорту известного актёра. Позвони другу и подогрей интерес, прежде чем рассказать новость.",
+          "answer": "You'll never guess who I just saw at the airport!"
+        },
+        {
+          "en": "Your team's tiny side project got a thousand downloads in one night. Tell a colleague, but make them curious first.",
+          "ru": "Маленький побочный проект вашей команды за одну ночь скачали тысячу раз. Расскажи коллеге, но сначала заинтригуй.",
+          "answer": "You won't believe what happened with our side project last night."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ who called me today. My old teacher from school!",
+          "answer": "You'll never guess who called me today. My old teacher from school!",
+          "ru": "Ни за что не угадаешь, кто мне сегодня позвонил. Моя старая учительница из школы!"
+        },
+        {
+          "text": "You'll never ___ what the bug was. A single missing comma!",
+          "answer": "You'll never guess what the bug was. A single missing comma!",
+          "ru": "Ни за что не догадаешься, в чём был баг. Одна пропущенная запятая!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a Monday call, a coworker asks about your weekend. Your car got stuck in a muddy field on Saturday night. Make them curious, then start the story.",
+          "ru": "На созвоне в понедельник коллега спрашивает про выходные. В субботу вечером твоя машина застряла в грязном поле. Заинтригуй, а потом начни рассказ.",
+          "model": "You'll never guess where I spent Saturday night. In a field, with my car stuck in the mud!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember something surprising that happened to you recently. Start telling it so that people want to hear more.",
+        "ru": "Вспомни что-то неожиданное, что недавно с тобой случилось. Начни рассказ так, чтобы захотелось слушать дальше."
+      },
+      "examples": [
+        {
+          "en": "You'll never guess who's moving into the apartment next door.",
+          "ru": "Ни за что не угадаешь, кто въезжает в соседнюю квартиру."
+        },
+        {
+          "en": "You won't believe how long the review took. Three weeks!",
+          "ru": "Ты не поверишь, сколько длилось ревью. Три недели!"
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.ill-never-forget",
+      "kind": "formula",
+      "form": "I'll never forget …",
+      "variants": ["I will never forget …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After I'll never forget, use a noun (the day, the time), a how/what clause or an -ing verb: I'll never forget meeting her. Forget + to means something else: Don't forget to call = remember to do it.",
+        "ru": "После I'll never forget идёт существительное (the day, the time), придаточное с how/what или глагол с -ing: I'll never forget meeting her. Forget + to — про другое: Don't forget to call = не забудь позвонить."
+      },
+      "cues": [
+        {
+          "en": "A friend asks about your first trip abroad. One moment is still very clear in your mind: the smell of the sea when you walked out of the airport.",
+          "ru": "Друг спрашивает про твою первую поездку за границу. Один момент ты до сих пор помнишь отчётливо: запах моря, когда вышел из аэропорта.",
+          "answer": "I'll never forget the smell of the sea when I walked out of the airport."
+        },
+        {
+          "en": "A new colleague asks about your first production release. You still remember your hands shaking when you pressed the button.",
+          "ru": "Новый коллега спрашивает о твоём первом релизе в прод. Ты до сих пор помнишь, как у тебя дрожали руки, когда ты нажимал кнопку.",
+          "answer": "I'll never forget my first release. My hands were shaking when I pressed the button."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the look on her face when she opened the present.",
+          "answer": "I'll never forget the look on her face when she opened the present.",
+          "ru": "Никогда не забуду выражение её лица, когда она открыла подарок."
+        },
+        {
+          "text": "I'll never ___ the day our app crashed during a live demo.",
+          "answer": "I'll never forget the day our app crashed during a live demo.",
+          "ru": "Никогда не забуду тот день, когда наше приложение упало во время живого демо."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's the most useful feedback you've ever received?” Start with a moment that stayed with you: a senior developer reviewed your first pull request.",
+          "ru": "На собеседовании: «Какой отзыв о вашей работе был самым полезным?» Начни с момента, который тебе запомнился: сеньор проверял твой первый пул-реквест.",
+          "model": "I'll never forget my first code review. A senior developer left forty comments and then spent an hour explaining every one of them."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a moment from your childhood or your career that you still remember very clearly.",
+        "ru": "Расскажи о моменте из детства или карьеры, который ты до сих пор помнишь очень ярко."
+      },
+      "examples": [
+        {
+          "en": "I'll never forget meeting my best friend. We were both lost at the same train station.",
+          "ru": "Никогда не забуду, как познакомился с лучшим другом: мы оба заблудились на одном вокзале."
+        },
+        {
+          "en": "I'll never forget how calm she was when the whole system went down.",
+          "ru": "Никогда не забуду, какой спокойной она была, когда упала вся система."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.so-there-i-was",
+      "kind": "formula",
+      "form": "So there I was, …",
+      "variants": ["There I was, …", "So there we were, …", "There we were, …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "A playful way to put the listener right into the scene, usually at the most awkward or exciting moment. People often slow down here and add a bit of drama.",
+        "ru": "Шутливый способ перенести слушателя прямо в сцену — обычно в самый неловкий или напряжённый момент. Тут часто замедляют речь и добавляют драматизма."
+      },
+      "cues": [
+        {
+          "en": "You're telling friends a funny story: at seven in the morning you locked yourself out of your apartment in your pajamas. Put them right into that moment.",
+          "ru": "Ты рассказываешь друзьям смешную историю: в семь утра ты захлопнул дверь и остался в пижаме на лестнице. Перенеси их прямо в этот момент.",
+          "answer": "So there I was, at seven in the morning, standing outside my door in my pajamas."
+        },
+        {
+          "en": "Tell a colleague a funny story: you were showing a demo to the client, and the Wi-Fi died. Bring them into the scene.",
+          "ru": "Расскажи коллеге забавную историю: ты показывал клиенту демо, и пропал Wi-Fi. Перенеси его в ту сцену.",
+          "answer": "So there I was, in front of the client, and the Wi-Fi just died."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ in a tiny village, with no phone signal and no idea where the hotel was.",
+          "answer": "So there I was, in a tiny village, with no phone signal and no idea where the hotel was.",
+          "ru": "И вот стою я в крошечной деревне: связи нет, где отель — непонятно."
+        },
+        {
+          "text": "So there I ___, the only person in a suit at a beach party.",
+          "answer": "So there I was, the only person in a suit at a beach party.",
+          "ru": "И вот я — единственный человек в костюме на пляжной вечеринке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're telling friends about your first day of skiing: you're at the top of a steep slope, everyone else is gone, and your legs are shaking. Paint that scene.",
+          "ru": "Ты рассказываешь друзьям о первом дне на лыжах: ты на вершине крутого склона, все уже уехали, а у тебя трясутся ноги. Опиши эту сцену.",
+          "model": "So there I was, at the top of the steepest slope, all alone, and my legs were shaking."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember an awkward or crazy moment from a trip. Put the listener right into that scene.",
+        "ru": "Вспомни неловкий или безумный момент из поездки. Перенеси слушателя прямо в ту сцену."
+      },
+      "examples": [
+        {
+          "en": "So there I was, holding a cake, and the party was on the other side of town.",
+          "ru": "И вот я стою с тортом, а вечеринка — на другом конце города."
+        },
+        {
+          "en": "So there we were, five developers trying to fix one printer.",
+          "ru": "И вот мы, пятеро разработчиков, пытаемся починить один принтер."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.at-first",
+      "kind": "linker",
+      "form": "At first, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "At first means “in the beginning, before things changed”, so a contrast usually follows: At first I hated it, but now I love it. To list points or steps, use first or first of all, not at first.",
+        "ru": "At first значит «поначалу, пока всё не изменилось», поэтому дальше обычно идёт контраст: At first I hated it, but now I love it. Для перечисления пунктов или шагов — first или first of all, а не at first."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how you like living in a new city. In the beginning you felt lonely, but now you have lots of friends.",
+          "ru": "Друг спрашивает, как тебе в новом городе. Поначалу тебе было одиноко, а теперь у тебя куча друзей.",
+          "answer": "At first, I felt pretty lonely, but now I have lots of friends here."
+        },
+        {
+          "en": "A teammate asks what you think of Kotlin coroutines. In the beginning they confused you, but now you use them everywhere.",
+          "ru": "Коллега спрашивает, как тебе корутины в Kotlin. Поначалу они тебя путали, а теперь ты используешь их везде.",
+          "answer": "At first, they really confused me. Now I use them everywhere."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I thought it was a network problem, but the server was fine.",
+          "answer": "At first I thought it was a network problem, but the server was fine.",
+          "ru": "Сначала я подумал, что проблема в сети, но с сервером всё было в порядке."
+        },
+        {
+          "text": "At ___, the kids hated the new school. Now they don't want to leave.",
+          "answer": "At first, the kids hated the new school. Now they don't want to leave.",
+          "ru": "Поначалу детям новая школа не нравилась. А теперь их оттуда не вытащишь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you feel about moving from Java to Kotlin?” Describe how your opinion changed over time.",
+          "ru": "На собеседовании: «Как вы восприняли переход с Java на Kotlin?» Опиши, как со временем менялось твоё мнение.",
+          "model": "At first, I wasn't sure it was worth it. But after a month, I didn't want to write Java anymore."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it as one sentence about how things changed.",
+            "ru": "Скажи одним предложением о том, как всё изменилось."
+          },
+          "source": "I didn't like my job in the beginning. Now I love it.",
+          "model": "At first, I didn't like my job, but now I love it."
+        }
+      ],
+      "own": {
+        "en": "Think of something you disliked in the beginning but enjoy now — a food, a sport or a tool. Tell how your feelings changed.",
+        "ru": "Вспомни что-то, что поначалу тебе не нравилось, а теперь нравится: еду, спорт или инструмент. Расскажи, как изменилось отношение."
+      },
+      "examples": [
+        {
+          "en": "At first, I couldn't understand a word of their accent.",
+          "ru": "Сначала я не понимал ни слова с их акцентом."
+        },
+        {
+          "en": "At first, the new process felt slow, but it saved us from a lot of bugs.",
+          "ru": "Поначалу новый процесс казался медленным, но он избавил нас от кучи багов."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.all-of-a-sudden",
+      "kind": "linker",
+      "form": "All of a sudden, …",
+      "variants": ["Suddenly, …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Tell a friend about your hike: the weather was perfect, and then, with no warning, a huge storm started.",
+          "ru": "Расскажи другу о походе: погода была отличная, а потом без всякого предупреждения разразилась сильная гроза.",
+          "answer": "The weather was perfect, and then all of a sudden, a huge storm started."
+        },
+        {
+          "en": "Describe to your team what happened during testing: everything worked fine, and then, for no clear reason, the app froze.",
+          "ru": "Опиши команде, что случилось при тестировании: всё работало, а потом без видимой причины приложение зависло.",
+          "answer": "Everything worked fine, and all of a sudden, the app froze."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We were just talking, and ___ the lights went out.",
+          "answer": "We were just talking, and all of a sudden the lights went out.",
+          "ru": "Мы просто разговаривали, и вдруг погас свет."
+        },
+        {
+          "text": "All of a ___, everyone's phones started ringing at the same time.",
+          "answer": "All of a sudden, everyone's phones started ringing at the same time.",
+          "ru": "Внезапно у всех одновременно зазвонили телефоны."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Tell friends about your picnic: everything was perfect, and then a huge dog jumped out of the bushes and grabbed your sandwiches.",
+          "ru": "Расскажи друзьям о пикнике: всё было идеально, а потом из кустов выскочила огромная собака и схватила ваши бутерброды.",
+          "model": "We were having a perfect picnic, and all of a sudden, a huge dog jumped out of the bushes and grabbed our sandwiches."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a moment when something unexpected interrupted a calm day. Tell what happened.",
+        "ru": "Вспомни момент, когда что-то неожиданное нарушило спокойный день. Расскажи, что случилось."
+      },
+      "examples": [
+        {
+          "en": "All of a sudden, a dog ran onto the field and stole the ball.",
+          "ru": "Вдруг на поле выбежала собака и утащила мяч."
+        },
+        {
+          "en": "The build was green all week, and then all of a sudden, nothing compiled.",
+          "ru": "Сборка всю неделю была зелёной, а потом вдруг перестало компилироваться вообще всё."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.the-next-thing-i-knew",
+      "kind": "linker",
+      "form": "The next thing I knew, …",
+      "variants": ["Next thing I knew, …", "The next thing we knew, …", "Next thing you know, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Like Before I knew it, it's about things happening fast. The next thing I knew usually jumps to a surprising new scene, as if you missed what happened in between: I closed my eyes, and the next thing I knew, we were landing.",
+        "ru": "Как и Before I knew it, фраза о том, что всё случилось быстро. The next thing I knew обычно перескакивает к неожиданной новой сцене, будто ты пропустил, что было между: I closed my eyes, and the next thing I knew, we were landing."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend about your flight: you closed your eyes for a second, and suddenly the plane was landing.",
+          "ru": "Расскажи другу о перелёте: ты на секунду закрыл глаза — а самолёт уже садится.",
+          "answer": "I closed my eyes for a second, and the next thing I knew, we were landing."
+        },
+        {
+          "en": "Tell a colleague how a small task grew: you offered to fix one small bug, and soon you were rewriting the whole module.",
+          "ru": "Расскажи коллеге, как разрослась маленькая задача: ты вызвался починить мелкий баг, а вскоре уже переписывал весь модуль.",
+          "answer": "I offered to fix one small bug, and the next thing I knew, I was rewriting the whole module."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I said yes to one drink, and ___ it was two in the morning.",
+          "answer": "I said yes to one drink, and the next thing I knew, it was two in the morning.",
+          "ru": "Я согласился на один бокал — и очнулся, когда было уже два часа ночи."
+        },
+        {
+          "text": "I slipped on the ice, and the next thing I ___, I was lying on my back.",
+          "answer": "I slipped on the ice, and the next thing I knew, I was lying on my back.",
+          "ru": "Я поскользнулся на льду — и вот я уже лежу на спине."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Tell friends how you got a cat: you went to the animal shelter “just to look”, a kitten climbed onto your lap, and soon you were driving home with her.",
+          "ru": "Расскажи друзьям, как у тебя появилась кошка: ты пошёл в приют «просто посмотреть», котёнок забрался к тебе на колени, и вскоре ты уже вёз его домой.",
+          "model": "I went to the shelter just to look. A kitten climbed onto my lap, and the next thing I knew, I was driving home with her."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when one small decision quickly led to something big. Tell the story.",
+        "ru": "Вспомни, как одно маленькое решение быстро привело к чему-то большому. Расскажи эту историю."
+      },
+      "examples": [
+        {
+          "en": "I clicked one link, and the next thing I knew, I'd spent three hours reading about sharks.",
+          "ru": "Я кликнул по одной ссылке — и очнулся через три часа за чтением про акул."
+        },
+        {
+          "en": "We pushed a quick fix, and next thing you know, the whole checkout was down.",
+          "ru": "Мы выкатили быстрый фикс — и вот уже не работает всё оформление заказа."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.before-i-knew-it",
+      "kind": "linker",
+      "form": "Before I knew it, …",
+      "variants": ["Before we knew it, …", "Before you know it, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks about your vacation. The two weeks went by incredibly fast, and you were back at work.",
+          "ru": "Друг спрашивает про отпуск. Две недели пролетели невероятно быстро, и ты уже снова на работе.",
+          "answer": "It went by so fast. Before I knew it, I was back at work."
+        },
+        {
+          "en": "Tell a teammate about your first year at the company. You were so busy that the year was over very quickly.",
+          "ru": "Расскажи коллеге о своём первом годе в компании. Ты был так занят, что год пролетел очень быстро.",
+          "answer": "I was so busy that before I knew it, a whole year had passed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We started talking about old times, and ___ the café was closing.",
+          "answer": "We started talking about old times, and before we knew it, the café was closing.",
+          "ru": "Мы начали вспоминать старые времена — и не заметили, как кафе стало закрываться."
+        },
+        {
+          "text": "Before I ___ it, the sprint was over and the feature wasn't done.",
+          "answer": "Before I knew it, the sprint was over and the feature wasn't done.",
+          "ru": "Не успел я оглянуться, как спринт закончился, а фича так и не была готова."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how you started running marathons. You joined a 5K race for fun, then a 10K, and soon you were training for a marathon.",
+          "ru": "Друг спрашивает, как ты начал бегать марафоны. Ты пробежал пять километров ради интереса, потом десять, а вскоре уже готовился к марафону.",
+          "model": "I signed up for a 5K just for fun. Then a 10K. Before I knew it, I was training for a marathon."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a period that went by very fast — a trip, a project or a school year. Tell about it.",
+        "ru": "Вспомни период, который пролетел очень быстро: поездку, проект или учебный год. Расскажи о нём."
+      },
+      "examples": [
+        {
+          "en": "Before I knew it, the kids were asking for dinner.",
+          "ru": "Не успел оглянуться — а дети уже просят ужинать."
+        },
+        {
+          "en": "I started reading the code at nine, and before I knew it, it was lunchtime.",
+          "ru": "Я начал читать код в девять, а не успел оглянуться — уже обед."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.meanwhile",
+      "kind": "linker",
+      "form": "Meanwhile, …",
+      "variants": ["In the meantime, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Meanwhile moves the story to something happening at the same time, often in another place: I was stuck in traffic. Meanwhile, my team was waiting for me. In the meantime usually means “while waiting for something”.",
+        "ru": "Meanwhile переносит рассказ к тому, что происходило в это же время, часто в другом месте: I was stuck in traffic. Meanwhile, my team was waiting for me. In the meantime обычно значит «а пока, в ожидании чего-то»."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend about your evening: you were cooking dinner for guests in the kitchen, and your dog was in the living room, eating the cake.",
+          "ru": "Расскажи другу про вечер: ты готовил ужин для гостей на кухне, а собака в гостиной ела торт.",
+          "answer": "I was busy cooking dinner. Meanwhile, the dog was eating the cake in the living room."
+        },
+        {
+          "en": "At a retro, describe the release day: you were fixing a crash on Android, and the iOS team had their own problem with payments.",
+          "ru": "На ретро опиши день релиза: ты чинил краш на Android, а у iOS-команды была своя проблема с оплатой.",
+          "answer": "I was fixing a crash on Android. Meanwhile, the iOS team had their own problem with payments."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I waited at the wrong gate for an hour. ___, my friends were looking for me at the right one.",
+          "answer": "I waited at the wrong gate for an hour. Meanwhile, my friends were looking for me at the right one.",
+          "ru": "Я час прождал не у того выхода. А мои друзья тем временем искали меня у нужного."
+        },
+        {
+          "text": "We'll fix it tomorrow. In the ___, please use the web version.",
+          "answer": "We'll fix it tomorrow. In the meantime, please use the web version.",
+          "ru": "Мы починим это завтра. А пока, пожалуйста, пользуйтесь веб-версией."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Tell how your surprise party almost failed: you and your friends were hanging balloons, and the birthday girl was already coming up the stairs, two hours early.",
+          "ru": "Расскажи, как чуть не сорвалась вечеринка-сюрприз: вы с друзьями развешивали шарики, а именинница уже поднималась по лестнице на два часа раньше.",
+          "model": "We were hanging balloons in the living room. Meanwhile, she was already coming up the stairs, two hours early!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a day when two things were going on in different places at once — at home, at work or on a trip.",
+        "ru": "Расскажи о дне, когда в разных местах одновременно происходило два события — дома, на работе или в поездке."
+      },
+      "examples": [
+        {
+          "en": "I was at the store buying milk. Meanwhile, my roommate had already bought two bottles.",
+          "ru": "Я был в магазине и покупал молоко. А сосед тем временем уже купил две бутылки."
+        },
+        {
+          "en": "The fix will take a week. In the meantime, we've turned the feature off.",
+          "ru": "Исправление займёт неделю. А пока мы отключили эту функцию."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.at-that-point",
+      "kind": "linker",
+      "form": "At that point, …",
+      "variants": ["At this point, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Tell how your road trip went wrong: you'd been lost for two hours and the gas tank was almost empty, so you decided to call for help.",
+          "ru": "Расскажи, как не задалась поездка на машине: вы два часа плутали, бензин почти кончился, и вы решили вызвать помощь.",
+          "answer": "We'd been lost for two hours, and the tank was almost empty. At that point, we decided to call for help."
+        },
+        {
+          "en": "Explain a decision during an incident: you tried three fixes, none of them worked, so you rolled back the release.",
+          "ru": "Объясни решение во время инцидента: вы попробовали три исправления, ни одно не помогло, и вы откатили релиз.",
+          "answer": "We tried three fixes, and none of them worked. At that point, we rolled back the release."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The baby had been crying for an hour. ___, we decided to go home.",
+          "answer": "The baby had been crying for an hour. At that point, we decided to go home.",
+          "ru": "Малыш плакал уже час. Тут мы и решили поехать домой."
+        },
+        {
+          "text": "At that ___, I realized I'd booked the wrong date.",
+          "answer": "At that point, I realized I'd booked the wrong date.",
+          "ru": "И в этот момент я понял, что забронировал не ту дату."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time you had to change your plan.” Two weeks before the release, you found out the library didn't support offline mode. Explain your decision.",
+          "ru": "На собеседовании: «Расскажите, как вам пришлось менять план». За две недели до релиза выяснилось, что библиотека не поддерживает офлайн-режим. Объясни своё решение.",
+          "model": "Two weeks before the release, we found out the library didn't support offline mode. At that point, I suggested writing that part ourselves."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when you had to stop and make a decision — on a trip, at work or at home. Explain the moment you decided.",
+        "ru": "Вспомни случай, когда пришлось остановиться и принять решение — в поездке, на работе или дома. Объясни, в какой момент ты решился."
+      },
+      "examples": [
+        {
+          "en": "At that point, I just wanted to go to bed.",
+          "ru": "В тот момент мне хотелось только одного — лечь спать."
+        },
+        {
+          "en": "At that point, we had no logs and no idea what was wrong.",
+          "ru": "На тот момент у нас не было ни логов, ни понимания, что сломалось."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.thats-when",
+      "kind": "pattern",
+      "form": "That's when …",
+      "variants": ["That was when …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Tell a friend how you decided to quit sugar: your doctor showed you your blood test, and you realized something had to change.",
+          "ru": "Расскажи другу, как ты решил отказаться от сахара: врач показал тебе анализ крови, и ты понял, что пора что-то менять.",
+          "answer": "My doctor showed me my blood test. That's when I realized something had to change."
+        },
+        {
+          "en": "Explain to a colleague how you found the bug: you turned on detailed logging and finally saw the real error.",
+          "ru": "Объясни коллеге, как ты нашёл баг: ты включил подробное логирование и наконец увидел настоящую ошибку.",
+          "answer": "I turned on detailed logging, and that's when I finally saw the real error."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I saw the bill. ___ I understood why the place was always empty.",
+          "answer": "I saw the bill. That's when I understood why the place was always empty.",
+          "ru": "Я увидел счёт. Тут-то я и понял, почему там всегда пусто."
+        },
+        {
+          "text": "We looked at the analytics, and that's ___ we noticed most users never finished sign-up.",
+          "answer": "We looked at the analytics, and that's when we noticed most users never finished sign-up.",
+          "ru": "Мы посмотрели аналитику — и тут заметили, что большинство пользователей так и не заканчивают регистрацию."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you decide to focus on mobile?” Explain the turning point: at university you built a small app for your sports club, and people used it every day.",
+          "ru": "На собеседовании: «Почему вы решили заниматься мобильной разработкой?» Объясни поворотный момент: в университете ты сделал приложение для спортклуба, и им пользовались каждый день.",
+          "model": "At university, I built a small app for our sports club. People used it every day, and that's when I knew I wanted to do mobile."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a moment that changed your mind about something — a job, a place or a person. Tell what happened and what you realized.",
+        "ru": "Вспомни момент, который изменил твоё мнение о чём-то — о работе, месте или человеке. Расскажи, что произошло и что ты понял."
+      },
+      "examples": [
+        {
+          "en": "The power went out, and that's when we found out nobody had a flashlight.",
+          "ru": "Отключили свет — и тут выяснилось, что фонарика ни у кого нет."
+        },
+        {
+          "en": "That was when I decided to learn English properly.",
+          "ru": "Именно тогда я решил всерьёз выучить английский."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.luckily",
+      "kind": "linker",
+      "form": "Luckily, …",
+      "variants": ["Fortunately, …", "Thankfully, …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Tell a friend about your trip: you lost your wallet on the train, but a kind stranger gave it to the conductor.",
+          "ru": "Расскажи другу о поездке: ты потерял кошелёк в поезде, но добрый незнакомец отдал его проводнику.",
+          "answer": "I lost my wallet on the train. Luckily, a kind stranger gave it to the conductor."
+        },
+        {
+          "en": "Explain to your manager what happened last night: the server went down, but you had a fresh backup.",
+          "ru": "Объясни менеджеру, что произошло ночью: сервер упал, но у вас была свежая резервная копия.",
+          "answer": "The server went down last night. Luckily, we had a fresh backup."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It started raining really hard. ___, we were already in the car.",
+          "answer": "It started raining really hard. Luckily, we were already in the car.",
+          "ru": "Пошёл сильнейший дождь. К счастью, мы уже сидели в машине."
+        },
+        {
+          "text": "The demo crashed, but ___ the client didn't notice.",
+          "answer": "The demo crashed, but luckily the client didn't notice.",
+          "ru": "Демо упало, но, к счастью, клиент этого не заметил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Tell a friend about your trip home: you missed your connecting flight in Chicago, but the airline put you on another one an hour later.",
+          "ru": "Расскажи другу, как ты летел домой: ты опоздал на стыковочный рейс в Чикаго, но авиакомпания посадила тебя на другой через час.",
+          "model": "We missed our connection in Chicago. Luckily, they put us on another flight an hour later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when something went wrong, but you were lucky in the end. Tell what saved you.",
+        "ru": "Вспомни случай, когда что-то пошло не так, но тебе повезло. Расскажи, что тебя спасло."
+      },
+      "examples": [
+        {
+          "en": "Luckily, nobody was hurt.",
+          "ru": "К счастью, никто не пострадал."
+        },
+        {
+          "en": "Thankfully, the bug was only on the test server.",
+          "ru": "Слава богу, баг был только на тестовом сервере."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.to-make-matters-worse",
+      "kind": "linker",
+      "form": "To make matters worse, …",
+      "variants": ["To make things worse, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Tell a friend about your bad morning: you missed the bus, and then it started to rain.",
+          "ru": "Расскажи другу о неудачном утре: ты опоздал на автобус, а потом пошёл дождь.",
+          "answer": "I missed the bus, and to make matters worse, it started to rain."
+        },
+        {
+          "en": "Describe a bad release day to a colleague: the app kept crashing, and your lead, who knew that code best, was on vacation.",
+          "ru": "Опиши коллеге неудачный день релиза: приложение постоянно падало, а лид, который лучше всех знал этот код, был в отпуске.",
+          "answer": "The app kept crashing, and to make matters worse, our lead was on vacation."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our flight was canceled. ___, they lost our luggage.",
+          "answer": "Our flight was canceled. To make matters worse, they lost our luggage.",
+          "ru": "Наш рейс отменили. Мало того, ещё и багаж потеряли."
+        },
+        {
+          "text": "The tests were failing, and to make ___ worse, the CI server was down.",
+          "answer": "The tests were failing, and to make matters worse, the CI server was down.",
+          "ru": "Тесты падали, а в довершение всего лёг сервер CI."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a stressful project.” The client moved the deadline two weeks earlier, and then two developers got sick. Tell it.",
+          "ru": "На собеседовании: «Расскажите о напряжённом проекте». Клиент сдвинул срок на две недели раньше, а потом заболели два разработчика. Расскажи.",
+          "model": "The client moved the deadline two weeks earlier. To make matters worse, two of our developers got sick that same week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a day when one problem came after another. Tell about it.",
+        "ru": "Вспомни день, когда одна неприятность следовала за другой. Расскажи о нём."
+      },
+      "examples": [
+        {
+          "en": "To make matters worse, my phone was at five percent.",
+          "ru": "А в довершение всего у меня оставалось пять процентов зарядки."
+        },
+        {
+          "en": "To make things worse, the documentation was out of date.",
+          "ru": "Хуже того, документация устарела."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.the-funny-thing-is",
+      "kind": "formula",
+      "form": "The funny thing is …",
+      "variants": ["The funny thing was …", "The funny part is …", "The funny part was …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Funny here can mean “strange, surprising”, not only “amusing”: The funny thing is, I'd never even met him. In speech, people often pause after is: The funny thing is… nobody noticed.",
+        "ru": "Funny здесь может значить не только «смешной», но и «странный, удивительный»: The funny thing is, I'd never even met him. В речи после is часто делают паузу: The funny thing is… nobody noticed."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend about your job interview: you were very nervous, but the interviewer was your old classmate.",
+          "ru": "Расскажи другу о собеседовании: ты очень нервничал, а интервьюером оказался твой бывший одноклассник.",
+          "answer": "I was so nervous. The funny thing is, the interviewer was my old classmate."
+        },
+        {
+          "en": "Tell your team about the bug hunt: you spent two days looking for the problem, and it was in your own code.",
+          "ru": "Расскажи команде о поисках бага: ты два дня искал проблему, а она была в твоём собственном коде.",
+          "answer": "I spent two days looking for it. The funny thing is, the bug was in my own code."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We drove for hours to find a good restaurant. ___ the best one was next to our hotel.",
+          "answer": "We drove for hours to find a good restaurant. The funny thing is, the best one was next to our hotel.",
+          "ru": "Мы несколько часов ездили в поисках хорошего ресторана. Самое забавное, что лучший оказался рядом с нашим отелем."
+        },
+        {
+          "text": "The funny ___ was, nobody even noticed the typo for a year.",
+          "answer": "The funny thing was, nobody even noticed the typo for a year.",
+          "ru": "Самое смешное — целый год никто даже не замечал опечатку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're telling friends about your trip to Italy: you studied Italian for six months before it, but everyone answered you in English.",
+          "ru": "Ты рассказываешь друзьям о поездке в Италию: ты полгода учил итальянский перед ней, а все отвечали тебе по-английски.",
+          "model": "I studied Italian for six months before the trip. The funny thing is, everyone answered me in English."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a situation that ended in a surprising or ironic way.",
+        "ru": "Расскажи о ситуации, которая закончилась неожиданно или иронично."
+      },
+      "examples": [
+        {
+          "en": "The funny thing is, I don't even like coffee.",
+          "ru": "Забавно то, что я даже не люблю кофе."
+        },
+        {
+          "en": "The funny part was, the old version worked better.",
+          "ru": "Самое смешное — старая версия работала лучше."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.the-worst-part-was",
+      "kind": "pattern",
+      "form": "The worst part was …",
+      "variants": ["The worst part is …", "The best part was …", "The best part is …", "The hardest part was …", "The worst thing was …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Tell a friend about your long flight. It was delayed and the food was bad, but what really bothered you was a baby crying behind you for nine hours.",
+          "ru": "Расскажи другу о долгом перелёте. Рейс задержали, еда была плохой, но больше всего тебя достал ребёнок, который девять часов плакал позади.",
+          "answer": "The flight was delayed and the food was terrible, but the worst part was the baby crying behind me for nine hours."
+        },
+        {
+          "en": "A colleague asks about the team trip. Tell what you enjoyed most: the evening hike with everyone.",
+          "ru": "Коллега спрашивает про выезд с командой. Скажи, что понравилось больше всего: вечерний поход всей командой.",
+          "answer": "The best part was the evening hike with the whole team."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The move took a whole week. ___ packing all the books.",
+          "answer": "The move took a whole week. The worst part was packing all the books.",
+          "ru": "Переезд занял целую неделю. Хуже всего было упаковывать все книги."
+        },
+        {
+          "text": "The hardest ___ was explaining the delay to the client.",
+          "answer": "The hardest part was explaining the delay to the client.",
+          "ru": "Труднее всего было объяснить клиенту задержку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how your move to a new apartment went. Carrying the boxes was fine, but putting the furniture together took three days.",
+          "ru": "Друг спрашивает, как прошёл переезд в новую квартиру. Таскать коробки было нормально, а вот собирать мебель пришлось три дня.",
+          "model": "Carrying the boxes was fine. The worst part was putting the furniture together. It took three days!"
+        },
+        {
+          "en": "At an interview: “What was the most difficult part of that migration?” Answer: it wasn't the code, it was keeping the old and new versions working at the same time.",
+          "ru": "На собеседовании: «Что было самым трудным в той миграции?» Ответь: не сам код, а то, что старая и новая версии должны были работать одновременно.",
+          "model": "Honestly, the code was fine. The hardest part was keeping the old and the new versions working at the same time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a trip or a project. Say what the best part and the worst part were.",
+        "ru": "Расскажи о поездке или проекте. Скажи, что было лучше всего, а что хуже всего."
+      },
+      "examples": [
+        {
+          "en": "The worst part was, I couldn't tell anyone.",
+          "ru": "Хуже всего было то, что я никому не мог рассказать."
+        },
+        {
+          "en": "The best part is, the new build takes two minutes instead of ten.",
+          "ru": "А лучшее — новая сборка занимает две минуты вместо десяти."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.sure-enough",
+      "kind": "linker",
+      "form": "Sure enough, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Sure enough means “just as I expected (or feared)”: I had a feeling it would rain, and sure enough, it did. It's very common in American speech.",
+        "ru": "Sure enough значит «как я и ожидал (или опасался)»: I had a feeling it would rain, and sure enough, it did. Очень частое выражение в американской речи."
+      },
+      "cues": [
+        {
+          "en": "You warned your brother that a cheap phone from an unknown website would break soon. It broke after a week. Tell a friend.",
+          "ru": "Ты предупреждал брата, что дешёвый телефон с непонятного сайта быстро сломается. Через неделю он сломался. Расскажи другу.",
+          "answer": "I told him not to buy it, and sure enough, it broke after a week."
+        },
+        {
+          "en": "You had a feeling the bug was in the date formatting. You checked, and it was right there. Tell your team.",
+          "ru": "У тебя было предчувствие, что баг в форматировании дат. Ты проверил — он оказался именно там. Расскажи команде.",
+          "answer": "I had a feeling it was the date formatting, and sure enough, that's where the bug was."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I said the shop would be closed on Sunday, and ___ it was.",
+          "answer": "I said the shop would be closed on Sunday, and sure enough, it was.",
+          "ru": "Я же говорил, что в воскресенье магазин будет закрыт, — так и вышло."
+        },
+        {
+          "text": "We released on Friday evening, and sure ___, something broke at midnight.",
+          "answer": "We released on Friday evening, and sure enough, something broke at midnight.",
+          "ru": "Мы выпустились в пятницу вечером — и, конечно же, в полночь что-то сломалось."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how your camping trip went. The forecast said rain, so you packed extra covers for the tent. It rained all night.",
+          "ru": "Друг спрашивает, как прошёл ваш поход с палатками. Прогноз обещал дождь, поэтому ты взял запасные тенты. Дождь лил всю ночь.",
+          "model": "The forecast said rain, so I packed extra covers. And sure enough, it rained all night."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time when you predicted something and it really happened. Tell the story.",
+        "ru": "Вспомни, как ты что-то предсказал, и это действительно случилось. Расскажи эту историю."
+      },
+      "examples": [
+        {
+          "en": "Sure enough, the train was late again.",
+          "ru": "Ну конечно, поезд опять опоздал."
+        },
+        {
+          "en": "I checked the logs, and sure enough, the token had expired.",
+          "ru": "Я проверил логи — так и есть, токен истёк."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.it-wasnt-until-that",
+      "kind": "pattern",
+      "form": "It wasn't until … that …",
+      "variants": ["It was not until … that …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "It wasn't until X that Y = Y happened only at X, later than you'd expect: It wasn't until I got home that I noticed the scratch. It puts the key moment of the story in focus.",
+        "ru": "It wasn't until X that Y = Y случилось только тогда, когда X, — позже, чем можно было ожидать: It wasn't until I got home that I noticed the scratch. Так выделяют ключевой момент рассказа."
+      },
+      "cues": [
+        {
+          "en": "You left home at eight wearing two different shoes. You noticed it at ten, in the office. Tell a friend.",
+          "ru": "Ты вышел из дома в восемь в разных ботинках. Заметил это только в десять, уже в офисе. Расскажи другу.",
+          "answer": "It wasn't until I got to the office that I noticed my shoes didn't match."
+        },
+        {
+          "en": "The crash kept happening for weeks, but your team understood the cause only after a user sent a video. Tell a colleague.",
+          "ru": "Краш повторялся неделями, но причину команда поняла, только когда пользователь прислал видео. Расскажи коллеге.",
+          "answer": "It wasn't until a user sent us a video that we understood what was going on."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the next morning that I saw her message.",
+          "answer": "It wasn't until the next morning that I saw her message.",
+          "ru": "Её сообщение я увидел только на следующее утро."
+        },
+        {
+          "text": "It wasn't until we checked the logs ___ we found the real cause.",
+          "answer": "It wasn't until we checked the logs that we found the real cause.",
+          "ru": "Настоящую причину мы нашли, только когда проверили логи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What did you learn from your first big project?” Say that you understood why tests matter only after a bad release broke payments.",
+          "ru": "На собеседовании: «Чему вас научил первый крупный проект?» Скажи, что ценность тестов ты понял только после неудачного релиза, который сломал оплату.",
+          "model": "It wasn't until a bad release broke our payments that I really understood why tests matter."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it with more focus on the moment.",
+            "ru": "Скажи, выделив момент, когда это случилось."
+          },
+          "source": "I only realized my mistake when I got home.",
+          "model": "It wasn't until I got home that I realized my mistake."
+        }
+      ],
+      "own": {
+        "en": "Think of something you understood or noticed much later than you should have. Tell when it finally happened.",
+        "ru": "Вспомни что-то, что ты понял или заметил намного позже, чем следовало. Расскажи, когда это наконец произошло."
+      },
+      "examples": [
+        {
+          "en": "It wasn't until I moved out that I started to appreciate my mom's cooking.",
+          "ru": "Мамину стряпню я начал ценить, только когда съехал от родителей."
+        },
+        {
+          "en": "It wasn't until the third interview that they mentioned the salary.",
+          "ru": "О зарплате заговорили только на третьем собеседовании."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.eventually",
+      "kind": "linker",
+      "form": "Eventually, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Eventually means “in the end, after a long time or a lot of effort”: Eventually, we found the cause. It doesn't mean “possibly”. Finally is close, but it often sounds like relief after waiting.",
+        "ru": "Eventually значит «в конце концов, спустя долгое время или много усилий»: Eventually, we found the cause. Это не «возможно» и не «эвентуально». Finally близко по смыслу, но чаще звучит с облегчением после ожидания."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend how you found your apartment: you looked for three months and saw twenty places. Then you found the right one.",
+          "ru": "Расскажи другу, как ты искал квартиру: три месяца поисков и двадцать просмотров. Потом нашлась подходящая.",
+          "answer": "I looked for three months and saw twenty places. Eventually, I found the right one."
+        },
+        {
+          "en": "A teammate asks how the long argument about the new architecture ended. After many meetings, the team chose the simpler option.",
+          "ru": "Коллега спрашивает, чем закончился долгий спор о новой архитектуре. После множества встреч команда выбрала вариант попроще.",
+          "answer": "We had a lot of meetings about it. Eventually, we chose the simpler option."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The baby cried for an hour, but ___ she fell asleep.",
+          "answer": "The baby cried for an hour, but eventually she fell asleep.",
+          "ru": "Малышка плакала час, но в конце концов уснула."
+        },
+        {
+          "text": "We tried five different libraries and ___ wrote our own.",
+          "answer": "We tried five different libraries and eventually wrote our own.",
+          "ru": "Мы перепробовали пять библиотек и в итоге написали свою."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did that conflict with the designer end?” Explain that you talked it through several times and agreed on a simpler version of the screen.",
+          "ru": "На собеседовании: «Чем закончился тот конфликт с дизайнером?» Объясни, что вы несколько раз всё обсудили и сошлись на упрощённой версии экрана.",
+          "model": "We talked it through a few times. Eventually, we agreed on a simpler version of the screen that worked for both of us."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a goal that took you a long time to reach. How did it end?",
+        "ru": "Расскажи о цели, к которой ты долго шёл. Чем всё закончилось?"
+      },
+      "examples": [
+        {
+          "en": "Eventually, the client agreed to move the deadline.",
+          "ru": "В конце концов клиент согласился перенести срок."
+        },
+        {
+          "en": "I didn't like the city at first, but eventually it started to feel like home.",
+          "ru": "Поначалу город мне не нравился, но со временем я почувствовал себя здесь как дома."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.fast-forward",
+      "kind": "formula",
+      "form": "Fast forward …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Fast forward (to) lets you skip time in a story, like with a video: Fast forward two years, and I was leading the team. It's informal but very common, even in interviews when you tell your career story.",
+        "ru": "Fast forward (to) позволяет перескочить во времени, как при перемотке видео: Fast forward two years, and I was leading the team. Звучит неформально, но очень распространено — даже на собеседовании, когда рассказываешь о карьере."
+      },
+      "cues": [
+        {
+          "en": "Tell how your friendship started: you met at a really boring party ten years ago, and now you travel together every summer.",
+          "ru": "Расскажи, как началась ваша дружба: вы познакомились на очень скучной вечеринке десять лет назад, а теперь каждое лето путешествуете вместе.",
+          "answer": "We met at a really boring party. Fast forward ten years, and we travel together every summer."
+        },
+        {
+          "en": "Tell a new colleague about your career: you joined as a junior tester, and three years later you were writing Android code on the same team.",
+          "ru": "Расскажи новому коллеге о своей карьере: ты пришёл джуном-тестировщиком, а через три года уже писал Android-код в той же команде.",
+          "answer": "I joined as a junior tester. Fast forward three years, and I was writing Android code on the same team."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I planted one small tree. ___ five years, and we have a whole garden.",
+          "answer": "I planted one small tree. Fast forward five years, and we have a whole garden.",
+          "ru": "Я посадил одно маленькое деревце. Прошло пять лет — и у нас целый сад."
+        },
+        {
+          "text": "Fast ___ to today, and the app has two million users.",
+          "answer": "Fast forward to today, and the app has two million users.",
+          "ru": "А сегодня у приложения два миллиона пользователей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about yourself.” Start with your first job in a small studio, then skip ahead to now: you lead the mobile team at a much bigger company.",
+          "ru": "На собеседовании: «Расскажите о себе». Начни с первой работы в небольшой студии, а потом перескочи к настоящему: сейчас ты руководишь мобильной командой в компании покрупнее.",
+          "model": "I started in a small studio, building simple apps for local shops. Fast forward six years, and now I lead the mobile team at a much bigger company."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a small beginning in your life — a first job, a hobby or a move — and then skip to how things are now.",
+        "ru": "Расскажи о скромном начале чего-то в твоей жизни — первой работы, хобби или переезда, — а потом перескочи к тому, как всё сейчас."
+      },
+      "examples": [
+        {
+          "en": "Fast forward a few months, and she was running the whole project.",
+          "ru": "Прошло несколько месяцев — и она уже руководила всем проектом."
+        },
+        {
+          "en": "Fast forward to the wedding day, and it was pouring rain.",
+          "ru": "И вот настал день свадьбы — а на улице ливень."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.long-story-short",
+      "kind": "formula",
+      "form": "Long story short, …",
+      "variants": ["To make a long story short, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use it to skip the details and jump to the result: Long story short, we missed the flight. Americans say to make a long story short; to cut a long story short is more British.",
+        "ru": "Так пропускают подробности и сразу переходят к итогу: Long story short, we missed the flight. Американцы говорят to make a long story short, а to cut a long story short — скорее британский вариант."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you're not driving your car. There's a long story with a mechanic and a missing part. Skip to the result: the car is still in the shop.",
+          "ru": "Друг спрашивает, почему ты не на машине. Там длинная история с механиком и потерянной деталью. Перейди сразу к итогу: машина всё ещё в сервисе.",
+          "answer": "It's a long story with the mechanic and a missing part. Long story short, the car is still in the shop."
+        },
+        {
+          "en": "Your manager asks what happened with the release. Skip the technical details and give the result: it's moving to Monday.",
+          "ru": "Менеджер спрашивает, что случилось с релизом. Опусти технические подробности и назови итог: он переносится на понедельник.",
+          "answer": "There were a few problems with the build. Long story short, the release is moving to Monday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We got lost, the GPS died, and the hotel lost our booking. ___ we slept in the car.",
+          "answer": "We got lost, the GPS died, and the hotel lost our booking. Long story short, we slept in the car.",
+          "ru": "Мы заблудились, навигатор сдох, а отель потерял нашу бронь. Короче говоря, ночевали в машине."
+        },
+        {
+          "text": "To make a long story ___, we're not using that library anymore.",
+          "answer": "To make a long story short, we're not using that library anymore.",
+          "ru": "Если коротко — мы больше не используем эту библиотеку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you've been talking about a complicated project for a while, and the interviewer looks at the clock. Skip the rest and give the result: the app's rating went from 3.2 to 4.6.",
+          "ru": "На собеседовании ты уже долго рассказываешь о сложном проекте, и интервьюер смотрит на часы. Опусти остальное и назови результат: рейтинг приложения вырос с 3,2 до 4,6.",
+          "model": "Long story short, after all these changes, the app's rating went from 3.2 to 4.6."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a complicated story from your life. Give the short version: one or two sentences, then the result.",
+        "ru": "Вспомни запутанную историю из своей жизни. Расскажи её в двух словах: одно-два предложения, а затем итог."
+      },
+      "examples": [
+        {
+          "en": "Long story short, I'm moving to Denver.",
+          "ru": "Короче говоря, я переезжаю в Денвер."
+        },
+        {
+          "en": "Long story short, the bug was in a library, not in our code.",
+          "ru": "Если коротко — баг был в библиотеке, а не в нашем коде."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.needless-to-say",
+      "kind": "linker",
+      "form": "Needless to say, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Tell a friend about a terrible hotel: the room was dirty and the staff was rude. Add the obvious result: you never went back.",
+          "ru": "Расскажи другу об ужасном отеле: номер был грязным, персонал грубым. Добавь очевидный итог: больше вы туда не ездили.",
+          "answer": "The room was dirty and the staff was rude. Needless to say, we never went back."
+        },
+        {
+          "en": "Tell a teammate about a Friday release at 6 p.m. that broke the login for the whole weekend. Add the obvious lesson: the team doesn't release on Fridays anymore.",
+          "ru": "Расскажи коллеге, как релиз в пятницу в шесть вечера сломал вход на все выходные. Добавь очевидный вывод: по пятницам команда больше не релизится.",
+          "answer": "That release broke the login for the whole weekend. Needless to say, we don't release on Fridays anymore."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I forgot our anniversary. ___, she wasn't happy.",
+          "answer": "I forgot our anniversary. Needless to say, she wasn't happy.",
+          "ru": "Я забыл про нашу годовщину. Стоит ли говорить, что она была не в восторге."
+        },
+        {
+          "text": "The demo crashed three times. Needless to ___, we didn't get the contract.",
+          "answer": "The demo crashed three times. Needless to say, we didn't get the contract.",
+          "ru": "Демо упало три раза. Само собой, контракт мы не получили."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks if you'll fly with a certain airline again. Last time they lost your bag and then canceled your flight home. Answer.",
+          "ru": "Друг спрашивает, полетишь ли ты ещё одной авиакомпанией. В прошлый раз они потеряли твой багаж, а потом отменили обратный рейс. Ответь.",
+          "model": "They lost my bag and then canceled my flight home. Needless to say, I'm not flying with them again."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a bad experience with a shop, a restaurant or a service. End with the obvious result.",
+        "ru": "Расскажи о неудачном опыте с магазином, рестораном или сервисом. Закончи очевидным итогом."
+      },
+      "examples": [
+        {
+          "en": "Needless to say, I didn't sleep much that night.",
+          "ru": "Стоит ли говорить, что спал я в ту ночь мало."
+        },
+        {
+          "en": "Needless to say, the meeting ran over.",
+          "ru": "Само собой, встреча затянулась."
+        }
+      ]
+    },
+    {
+      "id": "telling-a-story.and-thats-how",
+      "kind": "formula",
+      "form": "And that's how …",
+      "variants": ["That's how …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Finish the story of how you met your best friend: you both missed the same train and spent six hours talking at the station.",
+          "ru": "Закончи историю о том, как ты познакомился с лучшим другом: вы оба опоздали на один поезд и шесть часов проговорили на вокзале.",
+          "answer": "We spent six hours at that station, talking. And that's how we became friends."
+        },
+        {
+          "en": "Finish your story to a colleague: the team was tired of manual releases, so you wrote a small script. That script grew into your CI pipeline.",
+          "ru": "Закончи рассказ коллеге: команда устала от ручных релизов, и ты написал небольшой скрипт. Из него и вырос ваш CI-пайплайн.",
+          "answer": "I wrote a small script to save time. And that's how our CI pipeline started."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My sister needed help with her shop's website. ___ I started freelancing.",
+          "answer": "My sister needed help with her shop's website. And that's how I started freelancing.",
+          "ru": "Сестре нужна была помощь с сайтом её магазина. Так я и начал фрилансить."
+        },
+        {
+          "text": "Nobody wanted to fix the old tests, so I did. And that's ___ I became the testing person on the team.",
+          "answer": "Nobody wanted to fix the old tests, so I did. And that's how I became the testing person on the team.",
+          "ru": "Никто не хотел чинить старые тесты, и я взялся сам. Так я и стал в команде главным по тестам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you start with Android?” End your short story: you wanted an app for your running club, built it yourself, and that was the start of your career.",
+          "ru": "На собеседовании: «С чего вы начали в Android?» Закончи короткую историю: тебе нужно было приложение для клуба бегунов, ты сделал его сам, и с этого началась твоя карьера.",
+          "model": "I wanted a simple app for my running club, so I built one myself. And that's how I got into Android development."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a short story about how something important in your life began. Finish it with the phrase.",
+        "ru": "Коротко расскажи, как началось что-то важное в твоей жизни. Закончи рассказ этой фразой."
+      },
+      "examples": [
+        {
+          "en": "And that's how I ended up living in a small town by the sea.",
+          "ru": "Вот так я и оказался в маленьком городке у моря."
+        },
+        {
+          "en": "That's how we found out the backups weren't working.",
+          "ru": "Так мы и узнали, что резервные копии не работали."
+        }
+      ]
+    }
+  ]
+}

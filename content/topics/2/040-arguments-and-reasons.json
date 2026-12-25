@@ -1,0 +1,1194 @@
+{
+  "id": "arguments-and-reasons",
+  "stage": 2,
+  "order": 40,
+  "title": {
+    "en": "Arguments and reasons",
+    "ru": "Доводы и причины"
+  },
+  "benefit": {
+    "en": "Back up your view with clear reasons, weigh the pros and cons and reach a conclusion — in a discussion or when you explain a technical decision.",
+    "ru": "Подкреплять мнение понятными причинами, взвешивать плюсы и минусы и делать вывод — в споре или когда объясняешь техническое решение."
+  },
+  "items": [
+    {
+      "id": "arguments-and-reasons.for-one-thing",
+      "kind": "linker",
+      "form": "For one thing, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "For one thing gives the first of several reasons, and you can add the next one with for another: I'm not buying it. For one thing, it's too expensive. For another, I don't need it.",
+        "ru": "For one thing вводит первую из нескольких причин, а следующую можно добавить с for another: I'm not buying it. For one thing, it's too expensive. For another, I don't need it."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you don't want to move to the suburbs. Start with your first reason: the long commute.",
+          "ru": "Друг спрашивает, почему ты не хочешь переезжать в пригород. Начни с первой причины — долгой дороги на работу.",
+          "answer": "For one thing, the commute would take over an hour each way."
+        },
+        {
+          "en": "Your lead asks why you're against adding another analytics library. Start listing your reasons with the first one: app size.",
+          "ru": "Лид спрашивает, почему ты против ещё одной библиотеки аналитики. Начни перечислять причины с первой — размера приложения.",
+          "answer": "For one thing, it adds almost five megabytes to the app."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't think it's a good time to switch jobs. ___, the market is slow right now.",
+          "answer": "I don't think it's a good time to switch jobs. For one thing, the market is slow right now.",
+          "ru": "По-моему, сейчас не лучшее время менять работу. Во-первых, рынок сейчас вялый."
+        },
+        {
+          "text": "For one ___, the hotel is too far from the beach. For another, it's overpriced.",
+          "answer": "For one thing, the hotel is too far from the beach. For another, it's overpriced.",
+          "ru": "Во-первых, отель слишком далеко от пляжа. А во-вторых, он переоценён."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why not use one huge ViewModel for the whole app?” Give at least two reasons, starting with the first.",
+          "ru": "На собеседовании: «Почему бы не использовать одну огромную ViewModel на всё приложение?» Назови хотя бы две причины, начиная с первой.",
+          "model": "For one thing, it would be impossible to test. For another, every screen would depend on everything else."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Explain why you'd never go back to a past job, school or city. Start with your first reason.",
+        "ru": "Объясни, почему ты бы не вернулся на прошлую работу, в школу или город. Начни с первой причины."
+      },
+      "examples": [
+        {
+          "en": "For one thing, it's cheaper. For another, it's much closer.",
+          "ru": "Во-первых, дешевле. А во-вторых, гораздо ближе."
+        },
+        {
+          "en": "I'd skip that conference. For one thing, the talks will be online anyway.",
+          "ru": "Я бы пропустил эту конференцию. Хотя бы потому, что доклады всё равно выложат онлайн."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.the-main-reason-why",
+      "kind": "pattern",
+      "form": "The main reason why …",
+      "variants": ["The main reason I …", "The main reason we …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After why, use normal word order, not question order: The main reason why I left was the commute — not why did I leave. In speech, why is often dropped: The main reason I left was…",
+        "ru": "После why — обычный порядок слов, а не вопросительный: The main reason why I left was the commute, а не why did I leave. В речи why часто опускают: The main reason I left was…"
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you're looking for a new job. Explain your biggest reason: you want to work on a product used by millions.",
+          "ru": "Интервьюер спрашивает, почему ты ищешь новую работу. Объясни главную причину: ты хочешь работать над продуктом, которым пользуются миллионы.",
+          "answer": "The main reason why I'm looking is that I want to work on a product used by millions of people."
+        },
+        {
+          "en": "A friend asks why you sold your car. Explain the main reason: you hardly ever drove it.",
+          "ru": "Друг спрашивает, почему ты продал машину. Объясни главную причину: ты почти на ней не ездил.",
+          "answer": "The main reason why I sold it was that I hardly ever drove it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we chose Compose was speed. Building screens is much faster.",
+          "answer": "The main reason why we chose Compose was speed. Building screens is much faster.",
+          "ru": "Главная причина, по которой мы выбрали Compose, — скорость: экраны собираются намного быстрее."
+        },
+        {
+          "text": "The main reason ___ I love this city is the people.",
+          "answer": "The main reason why I love this city is the people.",
+          "ru": "Главное, за что я люблю этот город, — люди."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did your team move from RxJava to coroutines?” Explain the main reason.",
+          "ru": "На собеседовании: «Почему ваша команда перешла с RxJava на корутины?» Объясни главную причину.",
+          "model": "The main reason why we moved was readability. New developers understood coroutines much faster than RxJava chains."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the word order.",
+            "ru": "Исправь порядок слов."
+          },
+          "source": "The main reason why did I leave was the salary.",
+          "model": "The main reason why I left was the salary."
+        }
+      ],
+      "own": {
+        "en": "Explain the main reason why you started learning English.",
+        "ru": "Объясни главную причину, по которой ты начал учить английский."
+      },
+      "examples": [
+        {
+          "en": "The main reason why people leave the app is the long sign-up form.",
+          "ru": "Главная причина, по которой люди уходят из приложения, — длинная форма регистрации."
+        },
+        {
+          "en": "The main reason we moved was the schools.",
+          "ru": "Переехали мы прежде всего из-за школ."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.thats-why",
+      "kind": "pattern",
+      "form": "That's why …",
+      "variants": ["That is why …", "Which is why …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "That's why introduces a result: It was raining. That's why we stayed home. That's because introduces a cause: We stayed home. That's because it was raining. Don't mix them up.",
+        "ru": "That's why вводит следствие: It was raining. That's why we stayed home. That's because вводит причину: We stayed home. That's because it was raining. Не путай их."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend that you work out every morning, and the result: you have more energy during the day. Link the two ideas.",
+          "ru": "Расскажи другу, что ты каждое утро тренируешься, и о результате: днём у тебя больше энергии. Свяжи две мысли.",
+          "answer": "I work out every morning. That's why I have so much energy during the day."
+        },
+        {
+          "en": "Explain to a new teammate: the old API was very slow, and as a result the team added a cache. Link the cause and the result.",
+          "ru": "Объясни новому коллеге: старый API был очень медленным, и в итоге команда добавила кеш. Свяжи причину и следствие.",
+          "answer": "The old API was really slow. That's why we added a cache."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The tests were flaky. ___ nobody trusted them.",
+          "answer": "The tests were flaky. That's why nobody trusted them.",
+          "ru": "Тесты были нестабильными. Поэтому им никто не доверял."
+        },
+        {
+          "text": "She grew up in Spain. That's ___ her Spanish is so good.",
+          "answer": "She grew up in Spain. That's why her Spanish is so good.",
+          "ru": "Она выросла в Испании. Вот почему у неё такой хороший испанский."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do you always write a test before fixing a bug?” Mention a bad experience in the past and the lesson you took from it.",
+          "ru": "На собеседовании: «Почему вы всегда пишете тест, прежде чем исправить баг?» Расскажи о неудачном опыте в прошлом и выводе, который ты из него сделал.",
+          "model": "Once I fixed a bug, and it came back a month later. That's why I always write a test first now."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Join the two sentences with a result linker.",
+            "ru": "Соедини два предложения связкой следствия."
+          },
+          "source": "I missed the bus. I was late.",
+          "model": "I missed the bus. That's why I was late."
+        }
+      ],
+      "own": {
+        "en": "Name a habit you have and the reason behind it. Link them with the phrase.",
+        "ru": "Назови свою привычку и причину, которая за ней стоит. Свяжи их этой фразой."
+      },
+      "examples": [
+        {
+          "en": "The app was getting slower. That's why we rewrote the list screen.",
+          "ru": "Приложение становилось всё медленнее. Поэтому мы переписали экран со списком."
+        },
+        {
+          "en": "I'm not a morning person. That's why I never book early flights.",
+          "ru": "Я не жаворонок. Поэтому никогда не беру ранние рейсы."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.thats-because",
+      "kind": "pattern",
+      "form": "That's because …",
+      "variants": ["That is because …", "It's because …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague asks why the build is so slow today. You know the cause: someone added a big new module. Explain.",
+          "ru": "Коллега спрашивает, почему сборка сегодня такая медленная. Ты знаешь причину: кто-то добавил большой новый модуль. Объясни.",
+          "answer": "That's because someone added a huge new module this morning."
+        },
+        {
+          "en": "A friend notices you're in a great mood. Explain the cause: you finally finished a big project.",
+          "ru": "Друг замечает, что у тебя отличное настроение. Объясни причину: ты наконец закончил большой проект.",
+          "answer": "That's because I finally finished my big project!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The app crashes on old phones. ___ they don't have enough memory.",
+          "answer": "The app crashes on old phones. That's because they don't have enough memory.",
+          "ru": "Приложение падает на старых телефонах. Это потому, что им не хватает памяти."
+        },
+        {
+          "text": "— Why is the street so quiet? — That's ___ everyone is at the game.",
+          "answer": "— Why is the street so quiet? — That's because everyone is at the game.",
+          "ru": "— Почему на улице так тихо? — Потому что все на матче."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they notice you changed jobs after only one year. Explain the real cause calmly.",
+          "ru": "На собеседовании замечают, что ты сменил работу всего через год. Спокойно объясни настоящую причину.",
+          "model": "That's because the company closed the mobile team. I wanted to keep working on Android, so I moved on."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe something unusual about your day or week, then explain the cause with the phrase.",
+        "ru": "Опиши что-то необычное в своём дне или неделе, а затем объясни причину с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "— Why is it so cheap? — That's because it's last year's model.",
+          "ru": "— Почему так дёшево? — Потому что это прошлогодняя модель."
+        },
+        {
+          "en": "The screen flickers. That's because it redraws on every scroll.",
+          "ru": "Экран мерцает, потому что перерисовывается при каждой прокрутке."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.another-reason-is",
+      "kind": "pattern",
+      "form": "Another reason is …",
+      "variants": ["One more reason is …", "Another reason was …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks why you want to work remotely. You've already said you focus better at home. Add a second reason: no commute.",
+          "ru": "Интервьюер спрашивает, почему ты хочешь работать удалённо. Ты уже сказал, что дома лучше концентрируешься. Добавь вторую причину: не нужно ездить в офис.",
+          "answer": "Another reason is the commute. I save almost two hours a day."
+        },
+        {
+          "en": "A friend asks why you chose this neighborhood. You've already mentioned the park. Add one more reason: good schools.",
+          "ru": "Друг спрашивает, почему ты выбрал этот район. Про парк ты уже сказал. Добавь ещё одну причину: хорошие школы.",
+          "answer": "Another reason is the schools. They're some of the best in the city."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We picked this framework because it's popular. ___ that it has great documentation.",
+          "answer": "We picked this framework because it's popular. Another reason is that it has great documentation.",
+          "ru": "Мы выбрали этот фреймворк, потому что он популярен. Ещё одна причина — у него отличная документация."
+        },
+        {
+          "text": "I love traveling by train. Another ___ is that I can read on the way.",
+          "answer": "I love traveling by train. Another reason is that I can read on the way.",
+          "ru": "Я люблю ездить поездом. Ещё и потому, что в дороге можно читать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a meeting, you've explained that the new library is faster. Now add another reason to switch: it's actively maintained, unlike the old one.",
+          "ru": "На встрече ты объяснил, что новая библиотека быстрее. Теперь добавь ещё один довод в пользу перехода: её активно поддерживают, в отличие от старой.",
+          "model": "Another reason is that it's actively maintained. The old one hasn't had an update in three years."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say why you like your job or your studies. Give one reason, then add another with the phrase.",
+        "ru": "Скажи, чем тебе нравится твоя работа или учёба. Назови одну причину, а затем добавь ещё одну с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Another reason is cost. The cloud version is cheaper for small teams.",
+          "ru": "Ещё одна причина — стоимость: облачная версия дешевле для небольших команд."
+        },
+        {
+          "en": "Another reason was the weather. I just couldn't take another dark winter.",
+          "ru": "Была и ещё причина — погода: ещё одну тёмную зиму я бы просто не выдержал."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.the-upside-is",
+      "kind": "pattern",
+      "form": "The upside is …",
+      "variants": ["The big upside is …", "On the upside, …", "The good thing is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend complains that your new apartment is small. Point out its main advantage: it's right in the center.",
+          "ru": "Друг сетует, что твоя новая квартира маленькая. Укажи её главное преимущество: она в самом центре.",
+          "answer": "It's small, but the upside is it's right in the center."
+        },
+        {
+          "en": "Your team had to rewrite the login flow from scratch. Point out the positive side: the code is now much simpler.",
+          "ru": "Команде пришлось переписать вход с нуля. Укажи положительную сторону: код теперь гораздо проще.",
+          "answer": "It took a lot of time. The upside is that the code is much simpler now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The job pays less. ___ I'll have weekends free.",
+          "answer": "The job pays less. The upside is I'll have weekends free.",
+          "ru": "На этой работе платят меньше. Зато выходные будут свободны."
+        },
+        {
+          "text": "Our flight was canceled. The ___ is that we got an extra day in Rome.",
+          "answer": "Our flight was canceled. The upside is that we got an extra day in Rome.",
+          "ru": "Наш рейс отменили. Плюс в том, что у нас появился лишний день в Риме."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about the downside of working at a small startup. Admit it was chaotic, then give the upside.",
+          "ru": "На собеседовании спрашивают о минусах работы в маленьком стартапе. Признай, что там был хаос, а затем назови плюс.",
+          "model": "It was pretty chaotic. The upside is that I learned to work on everything, from the backend to the release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something annoying in your life right now. Find its upside and say it.",
+        "ru": "Вспомни что-то, что сейчас раздражает тебя в жизни. Найди в этом плюс и назови его."
+      },
+      "examples": [
+        {
+          "en": "Waking up early is hard. The upside is the quiet office.",
+          "ru": "Рано вставать тяжело. Зато в офисе тихо."
+        },
+        {
+          "en": "The big upside is that it works offline.",
+          "ru": "Огромный плюс в том, что это работает без интернета."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.the-downside-is",
+      "kind": "pattern",
+      "form": "The downside is …",
+      "variants": ["The only downside is …", "The big downside is …", "On the downside, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks about your new electric car. You love it, but there's a problem: charging takes a long time. Mention it.",
+          "ru": "Друг спрашивает про твой новый электромобиль. Он тебе нравится, но есть минус: зарядка долгая. Упомяни это.",
+          "answer": "I love it. The downside is that charging takes forever."
+        },
+        {
+          "en": "Your lead asks for your view on a new UI library. It looks great, but the documentation is weak. Name the drawback.",
+          "ru": "Лид спрашивает, что ты думаешь о новой UI-библиотеке. Выглядит отлично, но документация слабая. Назови недостаток.",
+          "answer": "It looks great. The downside is the documentation. It's pretty thin."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new office is beautiful. ___ it's an hour from my place.",
+          "answer": "The new office is beautiful. The downside is it's an hour from my place.",
+          "ru": "Новый офис красивый. Минус в том, что до него час от моего дома."
+        },
+        {
+          "text": "Caching makes the app fast. The ___ is that users might see old data.",
+          "answer": "Caching makes the app fast. The downside is that users might see old data.",
+          "ru": "Кеш делает приложение быстрым. Обратная сторона — пользователи могут видеть старые данные."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you think about using a single activity for the whole app?” Mention a benefit, then the main drawback.",
+          "ru": "На собеседовании: «Что вы думаете об одной Activity на всё приложение?» Назови плюс, а затем главный недостаток.",
+          "model": "Navigation becomes simpler. The downside is that the main activity can get too big if you're not careful."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you love — a city, a job or a gadget — and admit its biggest downside.",
+        "ru": "Назови то, что ты любишь, — город, работу или гаджет — и признай его главный минус."
+      },
+      "examples": [
+        {
+          "en": "The only downside is the price.",
+          "ru": "Единственный минус — цена."
+        },
+        {
+          "en": "Freelancing gives you freedom. The downside is there's no paid vacation.",
+          "ru": "Фриланс даёт свободу. Обратная сторона — нет оплачиваемого отпуска."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.the-pros-and-cons-of",
+      "kind": "collocation",
+      "form": "the pros and cons of …",
+      "variants": ["the pros and cons", "pros and cons"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Pros are the arguments for, cons are the arguments against. Typical verbs: weigh the pros and cons, think about the pros and cons, discuss the pros and cons of something.",
+        "ru": "Pros — доводы «за», cons — доводы «против». Типичные глаголы: weigh the pros and cons (взвесить), think about the pros and cons, discuss the pros and cons of something."
+      },
+      "cues": [
+        {
+          "en": "A friend can't decide whether to buy or rent an apartment. Suggest thinking carefully about the arguments for and against.",
+          "ru": "Друг не может решить, покупать квартиру или снимать. Предложи хорошенько взвесить доводы «за» и «против».",
+          "answer": "Let's sit down and weigh the pros and cons of buying first."
+        },
+        {
+          "en": "Your lead asks you to prepare a short comparison of two databases for the next meeting. Confirm what you'll do.",
+          "ru": "Лид просит подготовить к следующей встрече краткое сравнение двух баз данных. Подтверди, что сделаешь.",
+          "answer": "Sure. I'll put together the pros and cons of each one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before we decide, let's discuss ___ moving to microservices.",
+          "answer": "Before we decide, let's discuss the pros and cons of moving to microservices.",
+          "ru": "Прежде чем решать, давайте обсудим плюсы и минусы перехода на микросервисы."
+        },
+        {
+          "text": "We spent an hour weighing the pros and ___, and we still couldn't decide.",
+          "answer": "We spent an hour weighing the pros and cons, and we still couldn't decide.",
+          "ru": "Мы час взвешивали все за и против и так и не смогли решить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Should we use Kotlin Multiplatform for our next app?” Show that you'd look at both sides before deciding.",
+          "ru": "На собеседовании: «Стоит ли нам делать следующее приложение на Kotlin Multiplatform?» Покажи, что ты рассмотрел бы обе стороны, прежде чем решать.",
+          "model": "I'd look at the pros and cons of it for your team. Shared logic saves time, but the team needs to know both platforms."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a big decision you made — a move, a job or a purchase. Say how you weighed the pros and cons.",
+        "ru": "Вспомни крупное решение, которое ты принимал, — переезд, работу или покупку. Расскажи, как ты взвешивал плюсы и минусы."
+      },
+      "examples": [
+        {
+          "en": "We talked about the pros and cons of working from home.",
+          "ru": "Мы обсудили плюсы и минусы удалёнки."
+        },
+        {
+          "en": "Every approach has its pros and cons.",
+          "ru": "У каждого подхода есть свои плюсы и минусы."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.it-makes-sense-to",
+      "kind": "pattern",
+      "form": "It makes sense to …",
+      "variants": ["It doesn't make sense to …", "It makes more sense to …", "Does it make sense to …?"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "It makes sense to do something means it's a reasonable, logical thing to do: It makes sense to test on real devices. Don't confuse it with That makes sense, which means “I understand”.",
+        "ru": "It makes sense to do something — это разумно, логично: It makes sense to test on real devices. Не путай с That makes sense — «понятно»."
+      },
+      "cues": [
+        {
+          "en": "You and a friend are going to the same concert. Suggest going together in one car, because it's logical.",
+          "ru": "Вы с другом идёте на один и тот же концерт. Предложи поехать вместе на одной машине — это логично.",
+          "answer": "It makes sense to go together. We can save on parking."
+        },
+        {
+          "en": "Your team is about to build a big feature. Suggest that it's reasonable to start with a small prototype.",
+          "ru": "Команда собирается делать большую фичу. Предложи разумное решение: начать с маленького прототипа.",
+          "answer": "It makes sense to build a small prototype first and show it to users."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're all in the office on Tuesdays, so ___ have the planning meeting then.",
+          "answer": "We're all in the office on Tuesdays, so it makes sense to have the planning meeting then.",
+          "ru": "По вторникам мы все в офисе, так что логично проводить планирование в этот день."
+        },
+        {
+          "text": "It doesn't make ___ to buy a car if you live downtown.",
+          "answer": "It doesn't make sense to buy a car if you live downtown.",
+          "ru": "Если живёшь в центре, покупать машину нет смысла."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Would you write your own networking layer or use a library?” Explain what's reasonable for most projects.",
+          "ru": "На собеседовании: «Вы бы написали свой сетевой слой или взяли библиотеку?» Объясни, что разумно для большинства проектов.",
+          "model": "For most projects, it makes sense to use a well-known library like Retrofit. It's been tested by thousands of apps."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you plan to do soon. Explain why it makes sense to do it that way.",
+        "ru": "Вспомни, что ты планируешь сделать в ближайшее время. Объясни, почему разумно сделать это именно так."
+      },
+      "examples": [
+        {
+          "en": "It makes sense to book now. Prices will go up in summer.",
+          "ru": "Есть смысл забронировать сейчас: летом цены вырастут."
+        },
+        {
+          "en": "Does it make sense to keep both APIs?",
+          "ru": "Есть ли смысл держать оба API?"
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.on-balance",
+      "kind": "linker",
+      "form": "On balance, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "On balance means “after thinking about all the arguments for and against”. It sounds a bit formal; in everyday American speech, overall or all in all are more common.",
+        "ru": "On balance — «взвесив все за и против». Звучит немного официально; в повседневной американской речи чаще говорят overall или all in all."
+      },
+      "cues": [
+        {
+          "en": "Your team compared two cloud providers. Each has good and bad sides. Give your final conclusion: the first one is better.",
+          "ru": "Команда сравнила двух облачных провайдеров. У каждого есть плюсы и минусы. Дай итоговый вывод: первый лучше.",
+          "answer": "On balance, I think the first provider is the better choice. It's a bit more expensive, but much more reliable."
+        },
+        {
+          "en": "A friend asks if your trip to New York was worth the money. It was expensive, but you loved it. Sum it up.",
+          "ru": "Друг спрашивает, стоила ли поездка в Нью-Йорк своих денег. Было дорого, но тебе очень понравилось. Подведи итог.",
+          "answer": "On balance, yes. It was expensive, but I'd go again tomorrow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There are risks, but ___, I think we should go ahead with the release.",
+          "answer": "There are risks, but on balance, I think we should go ahead with the release.",
+          "ru": "Риски есть, но в целом, думаю, релиз стоит выпускать."
+        },
+        {
+          "text": "On ___, the new process works better than the old one.",
+          "answer": "On balance, the new process works better than the old one.",
+          "ru": "В целом новый процесс работает лучше старого."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Looking at your last project, was choosing a cross-platform framework the right decision?” Weigh it up and give a final answer.",
+          "ru": "На собеседовании: «Если оглянуться на ваш последний проект, правильно ли было выбрать кросс-платформенный фреймворк?» Взвесь всё и дай итоговый ответ.",
+          "model": "On balance, yes. We had some problems with animations, but we released on both platforms three months earlier."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a big change in your life with good and bad sides. Give your final verdict with the phrase.",
+        "ru": "Вспомни крупную перемену в жизни, у которой были и плюсы, и минусы. Дай итоговую оценку с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "On balance, working remotely has been good for me.",
+          "ru": "В целом удалёнка пошла мне на пользу."
+        },
+        {
+          "en": "On balance, I'd say the meeting was useful.",
+          "ru": "В общем и целом, я бы сказал, встреча была полезной."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.mainly-because",
+      "kind": "pattern",
+      "form": "mainly because …",
+      "variants": ["mostly because …", "partly because …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Mainly because gives the most important reason, partly because gives one of several. Both work as short answers too: — Why did you leave? — Mainly because of the commute.",
+        "ru": "Mainly because называет главную причину, partly because — одну из нескольких. Оба подходят и для коротких ответов: — Why did you leave? — Mainly because of the commute."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you stopped going to the gym. The biggest reason is your new work schedule. Answer briefly.",
+          "ru": "Друг спрашивает, почему ты перестал ходить в спортзал. Главная причина — новый рабочий график. Ответь коротко.",
+          "answer": "Mainly because of my new schedule. I just don't have time in the evenings."
+        },
+        {
+          "en": "An interviewer asks why you prefer smaller teams. Give the most important reason.",
+          "ru": "Интервьюер спрашивает, почему ты предпочитаешь небольшие команды. Назови самую важную причину.",
+          "answer": "Mainly because decisions are faster. You don't need five meetings to change one button."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We chose this hotel ___ it's close to the conference center.",
+          "answer": "We chose this hotel mainly because it's close to the conference center.",
+          "ru": "Мы выбрали этот отель в основном потому, что он рядом с конференц-центром."
+        },
+        {
+          "text": "The release was late, partly ___ of the holidays.",
+          "answer": "The release was late, partly because of the holidays.",
+          "ru": "Релиз задержался отчасти из-за праздников."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you choose Android over iOS?” Give the main reason and maybe one small extra one.",
+          "ru": "На собеседовании: «Почему вы выбрали Android, а не iOS?» Назови главную причину и, может быть, ещё одну небольшую.",
+          "model": "Mainly because I've always used Android myself. And partly because I really like Kotlin."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say why you live where you live now. Give the main reason with the phrase.",
+        "ru": "Скажи, почему ты живёшь там, где живёшь сейчас. Назови главную причину с этой фразой."
+      },
+      "examples": [
+        {
+          "en": "I work from cafés, mainly because I need people around me.",
+          "ru": "Я работаю из кафе в основном потому, что мне нужно, чтобы вокруг были люди."
+        },
+        {
+          "en": "We dropped the feature, partly because nobody used it.",
+          "ru": "Мы убрали эту функцию отчасти потому, что ею никто не пользовался."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.which-means",
+      "kind": "linker",
+      "form": "which means …",
+      "variants": ["That means …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In speech, which means… adds a result to the whole previous idea: The server is down, which means nobody can log in. You can also start a new sentence: That means…",
+        "ru": "В речи which means… добавляет следствие ко всей предыдущей мысли: The server is down, which means nobody can log in. Можно начать и новое предложение: That means…"
+      },
+      "cues": [
+        {
+          "en": "Tell your team that the designer is on vacation next week, and explain the consequence: the new screens will be late.",
+          "ru": "Скажи команде, что дизайнер на следующей неделе в отпуске, и объясни последствие: новые экраны задержатся.",
+          "answer": "The designer is on vacation next week, which means the new screens will be late."
+        },
+        {
+          "en": "Tell a friend the store closes at eight, and explain what follows: you need to leave now.",
+          "ru": "Скажи другу, что магазин закрывается в восемь, и объясни, что из этого следует: выходить надо сейчас.",
+          "answer": "The store closes at eight, which means we need to leave right now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The API limit is a hundred calls per minute, ___ we have to cache the results.",
+          "answer": "The API limit is a hundred calls per minute, which means we have to cache the results.",
+          "ru": "Лимит API — сто запросов в минуту, а значит, результаты придётся кешировать."
+        },
+        {
+          "text": "My flight lands at six, which ___ I'll be at the hotel by eight.",
+          "answer": "My flight lands at six, which means I'll be at the hotel by eight.",
+          "ru": "Мой рейс садится в шесть, значит, к восьми я буду в отеле."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What happens if the user rotates the screen during a download?” Explain the cause and the consequence.",
+          "ru": "На собеседовании: «Что будет, если пользователь повернёт экран во время загрузки?» Объясни причину и следствие.",
+          "model": "The activity is recreated, which means the download restarts unless we keep it in a ViewModel."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Join the two sentences into one.",
+            "ru": "Объедини два предложения в одно."
+          },
+          "source": "The bridge is closed. We have to take the long way.",
+          "model": "The bridge is closed, which means we have to take the long way."
+        }
+      ],
+      "own": {
+        "en": "Describe one change in your life this year and what it means for you.",
+        "ru": "Опиши одну перемену в своей жизни в этом году и то, что она для тебя означает."
+      },
+      "examples": [
+        {
+          "en": "The tests run in parallel now, which means the build takes half the time.",
+          "ru": "Тесты теперь идут параллельно, а значит, сборка занимает вдвое меньше времени."
+        },
+        {
+          "en": "She's moving to Denver, which means we'll see her less.",
+          "ru": "Она переезжает в Денвер, а значит, мы будем реже видеться."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.its-not-that-its-just-that",
+      "kind": "pattern",
+      "form": "It's not that …, it's just that …",
+      "variants": ["It's not that …, it's that …", "It isn't that …, it's just that …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use it to correct a wrong idea about your reasons: It's not that I don't like the job, it's just that the commute is too long. The first part says what isn't the reason, the second gives the real one.",
+        "ru": "Так поправляют неверное представление о твоих причинах: It's not that I don't like the job, it's just that the commute is too long. Первая часть — что причиной не является, вторая — настоящая причина."
+      },
+      "cues": [
+        {
+          "en": "A friend thinks you don't want to come to his party because you don't like his friends. The real reason: you're exhausted. Explain.",
+          "ru": "Друг думает, что ты не хочешь идти на его вечеринку, потому что тебе не нравятся его друзья. Настоящая причина — ты без сил. Объясни.",
+          "answer": "It's not that I don't like your friends, it's just that I'm completely exhausted."
+        },
+        {
+          "en": "Your lead thinks you're against the new framework because you don't want to learn it. The real reason is the deadline. Explain.",
+          "ru": "Лид думает, что ты против нового фреймворка, потому что не хочешь его изучать. Настоящая причина — сроки. Объясни.",
+          "answer": "It's not that I don't want to learn it, it's just that we have a release in two weeks."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the idea is bad, it's just that we don't have time for it now.",
+          "answer": "It's not that the idea is bad, it's just that we don't have time for it now.",
+          "ru": "Не то чтобы идея плохая, просто сейчас на неё нет времени."
+        },
+        {
+          "text": "It's not that I don't trust you, it's ___ that I want to check it myself.",
+          "answer": "It's not that I don't trust you, it's just that I want to check it myself.",
+          "ru": "Дело не в том, что я тебе не доверяю, просто хочу сам проверить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why are you leaving your current company? Don't you like it there?” Explain that you do, but you want bigger challenges.",
+          "ru": "На собеседовании: «Почему вы уходите из нынешней компании? Вам там не нравится?» Объясни, что нравится, но тебе хочется задач посложнее.",
+          "model": "It's not that I don't like it there, it's just that I've stopped growing. I want to work on bigger challenges."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you said no to recently. Explain what wasn't the reason and what the real one was.",
+        "ru": "Вспомни, от чего ты недавно отказался. Объясни, что не было причиной и какой была настоящая."
+      },
+      "examples": [
+        {
+          "en": "It's not that the app is slow, it's just that the server is far away.",
+          "ru": "Дело не в том, что приложение медленное, просто сервер далеко."
+        },
+        {
+          "en": "It's not that I hate cooking, it's just that I never have time.",
+          "ru": "Не то чтобы я не любил готовить, просто вечно нет времени."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.the-point-is",
+      "kind": "linker",
+      "form": "The point is, …",
+      "variants": ["My point is …", "The whole point is …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The point is brings the listener back to the most important idea, often after details or an argument: The point is, we need to decide today.",
+        "ru": "The point is возвращает собеседника к главной мысли, часто после подробностей или спора: The point is, we need to decide today."
+      },
+      "cues": [
+        {
+          "en": "Your team has been discussing colors and fonts for twenty minutes. Bring everyone back to what matters: the screen must be ready by Friday.",
+          "ru": "Команда двадцать минут обсуждает цвета и шрифты. Верни всех к главному: экран должен быть готов к пятнице.",
+          "answer": "The point is, the screen has to be ready by Friday. We can polish the colors later."
+        },
+        {
+          "en": "A friend is arguing about which restaurant is cheaper. Remind him what's important: you just want to spend time together.",
+          "ru": "Друг спорит, какой ресторан дешевле. Напомни ему о главном: вы просто хотите провести время вместе.",
+          "answer": "The point is that we finally see each other. The place doesn't matter."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I know the old code is ugly. ___, it works, and users are happy.",
+          "answer": "I know the old code is ugly. The point is, it works, and users are happy.",
+          "ru": "Я знаю, что старый код некрасивый. Главное — он работает, и пользователи довольны."
+        },
+        {
+          "text": "My ___ is that we need more testers, not more developers.",
+          "answer": "My point is that we need more testers, not more developers.",
+          "ru": "Я к тому, что нам нужны ещё тестировщики, а не разработчики."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you've given a lot of technical details about a project. Sum up the most important message: you raised the app's rating from 3.5 to 4.6.",
+          "ru": "На собеседовании ты долго рассказывал технические подробности проекта. Сформулируй главное: ты поднял рейтинг приложения с 3,5 до 4,6.",
+          "model": "The point is, after these changes our rating went up from 3.5 to 4.6."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an argument you had about small details. Say what the real point was.",
+        "ru": "Вспомни спор о мелочах. Скажи, в чём на самом деле была суть."
+      },
+      "examples": [
+        {
+          "en": "The point is, nobody told us about the change.",
+          "ru": "Суть в том, что нам никто не сказал об изменении."
+        },
+        {
+          "en": "The whole point is to rest, not to see ten cities in a week.",
+          "ru": "Весь смысл в том, чтобы отдохнуть, а не объехать десять городов за неделю."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.in-the-long-run",
+      "kind": "collocation",
+      "form": "in the long run",
+      "variants": ["in the short run"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your manager doesn't want to spend time on tests. Argue that they save time over months and years.",
+          "ru": "Менеджер не хочет тратить время на тесты. Возрази, что за месяцы и годы они экономят время.",
+          "answer": "Tests take time now, but in the long run they save us a lot more."
+        },
+        {
+          "en": "A friend is choosing between cheap shoes and good ones. Explain that good shoes cost less over time.",
+          "ru": "Друг выбирает между дешёвой обувью и хорошей. Объясни, что хорошая обувь со временем обходится дешевле.",
+          "answer": "Buy the good ones. In the long run, they're actually cheaper."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Learning the basics properly will help you ___.",
+          "answer": "Learning the basics properly will help you in the long run.",
+          "ru": "Если хорошо разобраться в основах, в перспективе это очень поможет."
+        },
+        {
+          "text": "It's a quick fix now, but in the long ___ it'll cause problems.",
+          "answer": "It's a quick fix now, but in the long run it'll cause problems.",
+          "ru": "Сейчас это быстрое решение, но в долгосрочной перспективе оно создаст проблемы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you spend time on refactoring when the business wanted new features?” Explain the long-term benefit.",
+          "ru": "На собеседовании: «Почему вы тратили время на рефакторинг, когда бизнесу нужны были новые фичи?» Объясни выгоду в долгосрочной перспективе.",
+          "model": "In the long run, clean code let us ship features faster. After the refactoring, a typical task took two days instead of five."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a habit that's hard now but pays off over time.",
+        "ru": "Назови привычку, которая даётся тяжело сейчас, но окупается со временем."
+      },
+      "examples": [
+        {
+          "en": "In the long run, a good team matters more than a good salary.",
+          "ru": "В долгосрочной перспективе хорошая команда важнее хорошей зарплаты."
+        },
+        {
+          "en": "It's cheaper in the short run, but not in the long run.",
+          "ru": "В краткосрочной перспективе это дешевле, но не в долгосрочной."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.its-a-trade-off",
+      "kind": "formula",
+      "form": "It's a trade-off",
+      "variants": ["It was a trade-off", "It's always a trade-off", "There's a trade-off", "There's always a trade-off", "It is a trade-off"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A trade-off is a balance between two good things you can't fully have at the same time: speed and quality, price and comfort. Engineers say it all the time: It's a trade-off between memory and speed.",
+        "ru": "Trade-off — компромисс между двумя хорошими вещами, которые нельзя получить в полной мере одновременно: скорость и качество, цена и комфорт. Инженеры говорят так постоянно: It's a trade-off between memory and speed."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks whether it's better to cache everything in memory. Explain that you gain speed but lose memory.",
+          "ru": "Интервьюер спрашивает, лучше ли кешировать всё в памяти. Объясни, что выигрываешь в скорости, но теряешь память.",
+          "answer": "It's a trade-off. The app gets faster, but it uses more memory."
+        },
+        {
+          "en": "A friend asks if he should take the cheaper flight with a long layover. Explain that he saves money but loses time.",
+          "ru": "Друг спрашивает, брать ли дешёвый рейс с долгой пересадкой. Объясни, что он сэкономит деньги, но потеряет время.",
+          "answer": "It's a trade-off. You save two hundred dollars, but you lose half a day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "More tests mean slower builds. ___ between safety and speed.",
+          "answer": "More tests mean slower builds. It's a trade-off between safety and speed.",
+          "ru": "Больше тестов — медленнее сборка. Это компромисс между надёжностью и скоростью."
+        },
+        {
+          "text": "Living downtown is fun but expensive. It's a ___, really.",
+          "answer": "Living downtown is fun but expensive. It's a trade-off, really.",
+          "ru": "Жить в центре весело, но дорого. Тут, по сути, приходится чем-то жертвовать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why didn't you make the app fully offline?” Explain the balance you had to find between features and complexity.",
+          "ru": "На собеседовании: «Почему вы не сделали приложение полностью офлайн?» Объясни, какой баланс между функциями и сложностью вам пришлось искать.",
+          "model": "It was a trade-off. Full offline mode would double the complexity, so we only cached the most important screens."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a choice you made where you gained one thing but lost another. Explain it with the phrase.",
+        "ru": "Вспомни выбор, где ты что-то выиграл, но что-то и потерял. Объясни его с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "It's a trade-off between a higher salary and more free time.",
+          "ru": "Это выбор между зарплатой повыше и большим количеством свободного времени."
+        },
+        {
+          "en": "There's always a trade-off between speed and quality.",
+          "ru": "Между скоростью и качеством всегда приходится искать баланс."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.its-not-just-about",
+      "kind": "pattern",
+      "form": "It's not just about …",
+      "variants": ["It's not only about …", "It isn't just about …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks why you care about code quality. Explain that it matters for more than bugs: it also affects the team's speed.",
+          "ru": "Интервьюер спрашивает, почему тебе важно качество кода. Объясни, что дело не только в багах: от него зависит и скорость команды.",
+          "answer": "It's not just about bugs. Clean code helps the whole team move faster."
+        },
+        {
+          "en": "A friend says you changed jobs only for the money. Explain there was more to it: the new team and the projects.",
+          "ru": "Друг говорит, что ты сменил работу только ради денег. Объясни, что дело было не только в этом: ещё и новая команда, и проекты.",
+          "answer": "It's not just about the money. The team is great, and the projects are much more interesting."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ speed. A good app also has to be easy to use.",
+          "answer": "It's not just about speed. A good app also has to be easy to use.",
+          "ru": "Дело не только в скорости: хорошим приложением ещё и должно быть удобно пользоваться."
+        },
+        {
+          "text": "It's not just ___ the money. I also want to learn something new.",
+          "answer": "It's not just about the money. I also want to learn something new.",
+          "ru": "Дело не только в деньгах. Я ещё хочу научиться чему-то новому."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What makes a good code review?” Explain that it's more than finding mistakes.",
+          "ru": "На собеседовании: «Каким должно быть хорошее код-ревью?» Объясни, что это больше, чем поиск ошибок.",
+          "model": "It's not just about finding mistakes. It's also a way to share knowledge and keep the code consistent."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something people often explain with one simple reason, like happiness or success. Show that it's more complex.",
+        "ru": "Вспомни то, что люди часто объясняют одной простой причиной, например счастье или успех. Покажи, что всё сложнее."
+      },
+      "examples": [
+        {
+          "en": "It's not just about the salary. It's about growth.",
+          "ru": "Дело не только в зарплате, но и в развитии."
+        },
+        {
+          "en": "It's not only about the gym. Sleep and food matter too.",
+          "ru": "Дело не только в спортзале: сон и еда тоже важны."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.the-bottom-line-is",
+      "kind": "formula",
+      "form": "The bottom line is …",
+      "variants": ["Bottom line, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "The bottom line is the most important fact or the final result after all the details: The bottom line is, we can't afford it. It comes from business: the bottom line of a report shows profit or loss.",
+        "ru": "The bottom line — самый важный факт или итог после всех подробностей: The bottom line is, we can't afford it. Выражение пришло из бизнеса: в нижней строке отчёта — прибыль или убыток."
+      },
+      "cues": [
+        {
+          "en": "Your team has been discussing release options for an hour. Sum up with the key fact: you need two more weeks.",
+          "ru": "Команда час обсуждает варианты релиза. Подведи итог главным фактом: нужно ещё две недели.",
+          "answer": "The bottom line is, we need two more weeks to do this properly."
+        },
+        {
+          "en": "A friend lists all the reasons he likes an expensive apartment. Bring him to the main fact: he can't afford it.",
+          "ru": "Друг перечисляет все причины, почему ему нравится дорогая квартира. Подведи его к главному: он не может её себе позволить.",
+          "answer": "It's a great place, but the bottom line is, you can't afford it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We can argue all day, but ___ the client wants it by Monday.",
+          "answer": "We can argue all day, but the bottom line is the client wants it by Monday.",
+          "ru": "Можно спорить весь день, но итог такой: клиенту это нужно к понедельнику."
+        },
+        {
+          "text": "The bottom ___ is that users are happy with the new version.",
+          "answer": "The bottom line is that users are happy with the new version.",
+          "ru": "Главное — пользователи довольны новой версией."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you've described a long and difficult project. Finish with the key result: the app's crash rate dropped by half.",
+          "ru": "На собеседовании ты рассказал о долгом и трудном проекте. Закончи главным результатом: количество вылетов сократилось вдвое.",
+          "model": "The bottom line is, the crash rate dropped by half in three months."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a complicated situation in your life. Sum it up in one key fact with the phrase.",
+        "ru": "Вспомни запутанную ситуацию в своей жизни. Подведи итог одним главным фактом с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "The bottom line is, it works, and it's fast.",
+          "ru": "Главное — оно работает, и работает быстро."
+        },
+        {
+          "en": "Bottom line, we're over budget.",
+          "ru": "Итог: мы вышли за бюджет."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.all-things-considered",
+      "kind": "linker",
+      "form": "All things considered, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks how your first year as a team lead went. There were hard moments, but overall it was good. Sum it up.",
+          "ru": "Друг спрашивает, как прошёл твой первый год в роли тимлида. Были тяжёлые моменты, но в целом хорошо. Подведи итог.",
+          "answer": "All things considered, it was a good year. I learned a lot."
+        },
+        {
+          "en": "Your team compared three payment providers. Give your final choice after looking at everything.",
+          "ru": "Команда сравнила трёх платёжных провайдеров. Назови итоговый выбор, учтя всё.",
+          "answer": "All things considered, I'd go with the second provider. It has the best documentation and fair prices."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The weather was bad, but ___, it was a great trip.",
+          "answer": "The weather was bad, but all things considered, it was a great trip.",
+          "ru": "Погода подвела, но в целом поездка была отличной."
+        },
+        {
+          "text": "All things ___, the release went pretty smoothly.",
+          "answer": "All things considered, the release went pretty smoothly.",
+          "ru": "Учитывая всё, релиз прошёл довольно гладко."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How would you rate your last project?” It had delays and stress, but users loved the result. Give a balanced final answer.",
+          "ru": "На собеседовании: «Как бы вы оценили свой последний проект?» Были задержки и стресс, но пользователям результат очень понравился. Дай взвешенный итоговый ответ.",
+          "model": "All things considered, it was a success. We were two weeks late, but the app got great reviews."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give your overall verdict on the last year of your life, taking the good and the bad into account.",
+        "ru": "Дай общую оценку последнему году своей жизни, учитывая хорошее и плохое."
+      },
+      "examples": [
+        {
+          "en": "All things considered, we made the right choice.",
+          "ru": "Учитывая всё, мы сделали правильный выбор."
+        },
+        {
+          "en": "All things considered, the old laptop still does the job.",
+          "ru": "В общем и целом старый ноутбук ещё справляется."
+        }
+      ]
+    },
+    {
+      "id": "arguments-and-reasons.when-you-think-about-it",
+      "kind": "linker",
+      "form": "When you think about it, …",
+      "variants": ["If you think about it, …", "When you really think about it, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Use it to lead the listener to a less obvious conclusion: When you think about it, a cheap phone costs more in the end. It sounds friendly, not pushy.",
+        "ru": "Так подводят собеседника к неочевидному выводу: When you think about it, a cheap phone costs more in the end. Звучит дружелюбно, без нажима."
+      },
+      "cues": [
+        {
+          "en": "A friend thinks renting a car for your trip is too expensive. Lead him to a less obvious conclusion: split four ways, it's cheaper than the train.",
+          "ru": "Друг считает, что брать машину напрокат для поездки слишком дорого. Подведи его к неочевидному выводу: если разделить на четверых, выйдет дешевле поезда.",
+          "answer": "When you think about it, it's actually cheaper than the train if we split it four ways."
+        },
+        {
+          "en": "Your manager thinks code reviews slow the team down. Lead him to the less obvious side: they save time on fixing bugs later.",
+          "ru": "Менеджер считает, что код-ревью тормозят команду. Подведи его к неочевидной стороне: позже они экономят время на исправлении багов.",
+          "answer": "When you think about it, reviews save time. Every bug we catch now is a bug we don't fix in production."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, we spend more time in meetings than writing code.",
+          "answer": "When you think about it, we spend more time in meetings than writing code.",
+          "ru": "Если задуматься, на встречи у нас уходит больше времени, чем на написание кода."
+        },
+        {
+          "text": "If you think ___ it, the expensive coffee machine pays for itself in a year.",
+          "answer": "If you think about it, the expensive coffee machine pays for itself in a year.",
+          "ru": "Если подумать, дорогая кофемашина окупается за год."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Isn't writing documentation a waste of a developer's time?” Lead the interviewer to a less obvious conclusion.",
+          "ru": "На собеседовании: «Разве писать документацию — не пустая трата времени разработчика?» Подведи интервьюера к неочевидному выводу.",
+          "model": "When you think about it, good docs save the most expensive time of all: the time of every new person who joins the team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that seems expensive or slow but actually saves money or time. Explain it with the phrase.",
+        "ru": "Вспомни что-то, что кажется дорогим или медленным, но на деле экономит деньги или время. Объясни это с помощью этой фразы."
+      },
+      "examples": [
+        {
+          "en": "When you think about it, the old version wasn't that bad.",
+          "ru": "Если задуматься, старая версия была не такой уж плохой."
+        },
+        {
+          "en": "If you think about it, a long flight is just a good time to read.",
+          "ru": "Если подумать, долгий перелёт — просто хорошее время, чтобы почитать."
+        }
+      ]
+    }
+  ]
+}

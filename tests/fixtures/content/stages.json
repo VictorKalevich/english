@@ -1,0 +1,20 @@
+{
+  "stages": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Solid B1",
+        "ru": "Крепкий B1"
+      },
+      "summary": {
+        "en": "Basics.",
+        "ru": "Основа."
+      },
+      "gate": {
+        "coreShare": 0.8,
+        "minIntervalDays": 21,
+        "controlTaskId": "s1.control.everyday-topics"
+      }
+    }
+  ]
+}

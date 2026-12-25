@@ -1,0 +1,1043 @@
+{
+  "id": "past-simple-stories",
+  "stage": 1,
+  "order": 80,
+  "title": {
+    "en": "Telling what happened",
+    "ru": "Рассказ о том, что было"
+  },
+  "benefit": {
+    "en": "Tell short stories about your past, your career and recent events, and ask others how things went.",
+    "ru": "Рассказывать короткие истории о прошлом, карьере и недавних событиях и расспрашивать, как всё прошло у других."
+  },
+  "items": [
+    {
+      "id": "past-simple-stories.last-week-i",
+      "kind": "pattern",
+      "form": "Last week I …",
+      "variants": ["Last month I …", "Last year I …", "Last weekend I …", "Last night I …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "No preposition and no the before last: last week, last year, last Friday. Not on last Friday and not in last year. The last week means the past seven days.",
+        "ru": "Перед last не ставят ни предлог, ни the: last week, last year, last Friday. Не on last Friday и не in last year. The last week значит «последние семь дней»."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks about your days off. You went to the mountains with friends.",
+          "ru": "Коллега спрашивает, как ты провёл выходные. Ты ездил с друзьями в горы.",
+          "answer": "Last weekend I went to the mountains with some friends."
+        },
+        {
+          "en": "At the Monday stand-up, report the main things you finished the week before.",
+          "ru": "На дейли в понедельник расскажи, что главное ты закончил на прошлой неделе.",
+          "answer": "Last week I finished the search screen and fixed two crashes."
+        },
+        {
+          "en": "A friend asks why you look so tired. You slept only four hours.",
+          "ru": "Друг спрашивает, почему ты такой уставший. Ты спал всего четыре часа.",
+          "answer": "Last night I slept only four hours. The neighbors had a party."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ had my first interview in English. It went better than I thought.",
+          "answer": "Last week I had my first interview in English. It went better than I thought.",
+          "ru": "На прошлой неделе у меня было первое собеседование на английском. Прошло лучше, чем я думал."
+        },
+        {
+          "text": "Last ___ I finally bought a new phone. The old one was so slow.",
+          "answer": "Last month I finally bought a new phone. The old one was so slow.",
+          "ru": "В прошлом месяце я наконец купил новый телефон: старый жутко тормозил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a recent problem you solved.” Start with when it happened and what went wrong.",
+          "ru": "На собеседовании: «Расскажите о недавней проблеме, которую вы решили». Начни с того, когда это было и что сломалось.",
+          "model": "Last month I found a memory leak in our image loading. The app crashed on older phones, so I fixed it and added a test."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "In last year I changed jobs.",
+          "model": "Last year I changed jobs."
+        }
+      ],
+      "own": {
+        "en": "Say three things you did last week — one at work and two in your free time.",
+        "ru": "Назови три вещи, которые ты сделал на прошлой неделе: одну на работе и две в свободное время."
+      },
+      "examples": [
+        {
+          "en": "Last year I switched from Java to Kotlin, and I never looked back.",
+          "ru": "В прошлом году я перешёл с Java на Kotlin и ни разу не пожалел."
+        },
+        {
+          "en": "Last night I watched a great documentary about space.",
+          "ru": "Вчера вечером посмотрел классный документальный фильм про космос."
+        },
+        {
+          "en": "Last week I was sick, so I missed the planning.",
+          "ru": "На прошлой неделе я болел, поэтому пропустил планирование."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.when-i-was-a-kid",
+      "kind": "pattern",
+      "form": "When I was a kid, I …",
+      "variants": ["When I was little, I …", "When I was a child, I …", "When I was younger, I …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you always liked computers. At age ten, you spent hours with an old family computer.",
+          "ru": "Друг спрашивает, всегда ли ты любил компьютеры. В десять лет ты часами сидел за старым домашним компьютером.",
+          "answer": "When I was a kid, I spent hours on our old family computer."
+        },
+        {
+          "en": "Someone asks if you've always lived in a city. You spent your childhood in a small village.",
+          "ru": "Тебя спрашивают, всегда ли ты жил в городе. Детство ты провёл в маленькой деревне.",
+          "answer": "No, when I was a kid, I lived in a small village."
+        },
+        {
+          "en": "A colleague asks about your favorite food as a child.",
+          "ru": "Коллега спрашивает, какая еда была у тебя любимой в детстве.",
+          "answer": "When I was little, I ate pancakes every Sunday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ wanted to be a pilot. Now I just fly to conferences.",
+          "answer": "When I was a kid, I wanted to be a pilot. Now I just fly to conferences.",
+          "ru": "В детстве я хотел стать пилотом. Теперь я просто летаю на конференции."
+        },
+        {
+          "text": "When I was a ___, I was afraid of dogs.",
+          "answer": "When I was a kid, I was afraid of dogs.",
+          "ru": "В детстве я боялся собак."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you become interested in programming?” Start from your childhood.",
+          "ru": "На собеседовании: «Как вы заинтересовались программированием?» Начни с детства.",
+          "model": "When I was a kid, I loved video games, and at fourteen I tried to make my own. That's how it started."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a short story about something you loved or hated as a child.",
+        "ru": "Коротко расскажи о том, что ты любил или терпеть не мог в детстве."
+      },
+      "examples": [
+        {
+          "en": "When I was a kid, I read everything I could find.",
+          "ru": "В детстве я читал всё, что попадалось под руку."
+        },
+        {
+          "en": "When I was younger, I couldn't stand vegetables.",
+          "ru": "Когда я был помладше, я терпеть не мог овощи."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.ago",
+      "kind": "pattern",
+      "form": "… ago",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Ago goes after the time and works with the simple past: I started three years ago. Not before three years, not ago three years, and not I have started three years ago.",
+        "ru": "Ago ставят после срока, и с ним нужно простое прошедшее: I started three years ago. Не before three years, не ago three years и не I have started three years ago."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks when you started working as a developer. In your answer, count the years from then to now.",
+          "ru": "Интервьюер спрашивает, когда ты начал работать разработчиком. Ответь, сколько лет прошло с тех пор.",
+          "answer": "I started about five years ago."
+        },
+        {
+          "en": "A colleague asks when the build broke. It happened twenty minutes before your conversation.",
+          "ru": "Коллега спрашивает, когда сломалась сборка. Это случилось минут за двадцать до вашего разговора.",
+          "answer": "About twenty minutes ago, right after the last merge."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I changed jobs two years ___, and it was the best decision.",
+          "answer": "I changed jobs two years ago, and it was the best decision.",
+          "ru": "Два года назад я сменил работу, и это было лучшее решение."
+        },
+        {
+          "text": "— When did you send the link? — Just five minutes ___.",
+          "answer": "— When did you send the link? — Just five minutes ago.",
+          "ru": "— Когда ты отправил ссылку? — Да пять минут назад."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about your experience with Jetpack Compose. You first used it on a real project at your previous job — about two years before today.",
+          "ru": "На собеседовании спрашивают про опыт с Jetpack Compose. Впервые ты применил его в реальном проекте на прошлой работе — с тех пор прошло около двух лет.",
+          "model": "I started using Compose about two years ago, on a real project at my previous job."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I started this job before two years.",
+          "model": "I started this job two years ago."
+        }
+      ],
+      "own": {
+        "en": "Say when you started your current job or hobby, and one thing that has changed since then.",
+        "ru": "Скажи, когда ты начал работать на нынешней работе или увлёкся своим хобби и что с тех пор изменилось."
+      },
+      "examples": [
+        {
+          "en": "I learned to drive only a year ago.",
+          "ru": "Водить я научился всего год назад."
+        },
+        {
+          "en": "We released the first version six months ago, and now we have ten thousand users.",
+          "ru": "Первую версию мы выпустили полгода назад, а теперь у нас десять тысяч пользователей."
+        },
+        {
+          "en": "— Is Anna here? — She left a minute ago.",
+          "ru": "— Анна здесь? — Она ушла минуту назад."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.did-you",
+      "kind": "pattern",
+      "form": "Did you …?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After did, use the base form of the verb: Did you see it? — not Did you saw it? The same in negatives: I didn't see it.",
+        "ru": "После did глагол стоит в начальной форме: Did you see it?, а не Did you saw it? Так же в отрицании: I didn't see it."
+      },
+      "cues": [
+        {
+          "en": "It's Monday. Ask a colleague if their weekend trip to the lake was good.",
+          "ru": "Понедельник. Спроси коллегу, удалась ли его поездка на озеро в выходные.",
+          "answer": "Did you have a good time at the lake?"
+        },
+        {
+          "en": "You sent a teammate a link an hour ago. Check if they got it.",
+          "ru": "Час назад ты отправил коллеге ссылку. Уточни, получил ли он её.",
+          "answer": "Did you get the link I sent?"
+        },
+        {
+          "en": "Your friend had a job interview last week. Ask if the company answered.",
+          "ru": "На прошлой неделе у друга было собеседование. Спроси, ответила ли ему компания.",
+          "answer": "Did you hear back from them?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ see the new design? What do you think?",
+          "answer": "Did you see the new design? What do you think?",
+          "ru": "Ты видел новый дизайн? Как тебе?"
+        },
+        {
+          "text": "___ you run the tests before you merged?",
+          "answer": "Did you run the tests before you merged?",
+          "ru": "Ты прогнал тесты перед мержем?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A tester says the app crashed on her phone. Ask two quick questions: did she update the app, and did she restart the phone?",
+          "ru": "Тестировщица говорит, что приложение упало у неё на телефоне. Задай два быстрых вопроса: обновила ли она приложение и перезагружала ли телефон.",
+          "model": "Did you update the app to the latest version? And did you try restarting the phone?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a question.",
+            "ru": "Преврати это в вопрос."
+          },
+          "source": "You finished the report.",
+          "model": "Did you finish the report?"
+        },
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Did you saw my message?",
+          "model": "Did you see my message?"
+        }
+      ],
+      "own": {
+        "en": "Ask a friend three questions about their last weekend or vacation.",
+        "ru": "Задай другу три вопроса о его прошлых выходных или отпуске."
+      },
+      "examples": [
+        {
+          "en": "Did you sleep well? You look great.",
+          "ru": "Хорошо выспался? Отлично выглядишь."
+        },
+        {
+          "en": "— Did you push the fix? — Yeah, ten minutes ago.",
+          "ru": "— Ты запушил фикс? — Ага, минут десять назад."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.how-did-go",
+      "kind": "pattern",
+      "form": "How did … go?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend had a job interview yesterday. Ask about it.",
+          "ru": "Вчера у друга было собеседование. Спроси о нём.",
+          "answer": "How did the interview go?"
+        },
+        {
+          "en": "A colleague showed the demo to the client this morning. Ask about the result.",
+          "ru": "Утром коллега показывал демо заказчику. Спроси, чем всё закончилось.",
+          "answer": "Hey, how did the demo go? Did they like it?"
+        },
+        {
+          "en": "Your sister took her driving test today. Call her.",
+          "ru": "Сестра сегодня сдавала экзамен по вождению. Позвони ей.",
+          "answer": "So how did it go? Did you pass?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ your first week at the new job go?",
+          "answer": "How did your first week at the new job go?",
+          "ru": "Как прошла твоя первая неделя на новой работе?"
+        },
+        {
+          "text": "How did the release ___? Any crashes?",
+          "answer": "How did the release go? Any crashes?",
+          "ru": "Как прошёл релиз? Крэши были?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team lead had a hard meeting with management about deadlines. Ask about it carefully.",
+          "ru": "У тимлида была тяжёлая встреча с руководством по срокам. Аккуратно спроси о ней.",
+          "model": "How did the meeting go? Did they agree to move the deadline?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend about a recent event in their life, then answer the same question about one of yours.",
+        "ru": "Спроси друга о недавнем событии в его жизни, а потом ответь на такой же вопрос о своём."
+      },
+      "examples": [
+        {
+          "en": "— How did it go? — Better than I expected!",
+          "ru": "— Ну как прошло? — Лучше, чем я ожидал!"
+        },
+        {
+          "en": "How did the move go? Is everything unpacked?",
+          "ru": "Как прошёл переезд? Всё распаковали?"
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.i-had-to",
+      "kind": "pattern",
+      "form": "I had to …",
+      "variants": ["We had to …", "I didn't have to …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Must has no past form, so for the past use had to: I had to stay late yesterday. Not I must stay late yesterday.",
+        "ru": "У must нет прошедшего времени, поэтому о прошлом говорят had to: I had to stay late yesterday. Не I must stay late yesterday."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you missed the party on Friday. You worked until midnight because of a release.",
+          "ru": "Друг спрашивает, почему ты пропустил вечеринку в пятницу. Ты до полуночи работал из-за релиза.",
+          "answer": "Sorry, I had to work until midnight. We had a release."
+        },
+        {
+          "en": "A colleague asks why you were offline this morning. Your daughter was sick and you took her to the doctor.",
+          "ru": "Коллега спрашивает, почему тебя утром не было на связи. Дочка заболела, и ты возил её к врачу.",
+          "answer": "I had to take my daughter to the doctor. She's okay now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ restart my laptop three times before the call. Sorry I'm late!",
+          "answer": "I had to restart my laptop three times before the call. Sorry I'm late!",
+          "ru": "Перед созвоном пришлось трижды перезагружать ноутбук. Извините за опоздание!"
+        },
+        {
+          "text": "We had ___ rewrite the whole module because of the new API.",
+          "answer": "We had to rewrite the whole module because of the new API.",
+          "ru": "Из-за нового API пришлось переписать весь модуль."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a difficult situation at work.” Start with what you were forced to do.",
+          "ru": "На собеседовании: «Расскажите о сложной ситуации на работе». Начни с того, что тебе пришлось сделать.",
+          "model": "Our lead left in the middle of a project, so I had to plan the sprints and talk to the client myself."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in the past.",
+            "ru": "Скажи это в прошедшем времени."
+          },
+          "source": "I have to fix this today.",
+          "model": "I had to fix this yesterday."
+        }
+      ],
+      "own": {
+        "en": "Name something difficult you had to do last month.",
+        "ru": "Назови что-то трудное, что тебе пришлось сделать в прошлом месяце."
+      },
+      "examples": [
+        {
+          "en": "I didn't have to wait long — the doctor saw me right away.",
+          "ru": "Ждать почти не пришлось: врач сразу меня принял."
+        },
+        {
+          "en": "We had to cancel the trip because of the weather.",
+          "ru": "Из-за погоды пришлось отменить поездку."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.i-used-to",
+      "kind": "pattern",
+      "form": "I used to …",
+      "variants": ["I didn't use to …", "Did you use to …?", "We used to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "I used to … is about a past habit or state that's over now: I used to smoke. In questions and negatives, it's use to, without d: Did you use to …? Don't mix it up with I'm used to …, which means you're accustomed to something.",
+        "ru": "I used to … — про прошлую привычку или состояние, которых больше нет: I used to smoke. В вопросах и отрицаниях — use to, без d: Did you use to …? Не путай с I'm used to … — «я привык»."
+      },
+      "cues": [
+        {
+          "en": "A colleague is surprised that you know Java so well. Explain that it was your main language before Kotlin.",
+          "ru": "Коллега удивлён, что ты так хорошо знаешь Java. Объясни, что до Kotlin это был твой основной язык.",
+          "answer": "I used to write everything in Java before we switched to Kotlin."
+        },
+        {
+          "en": "A friend sees you jogging and is surprised. In the past, you hated running.",
+          "ru": "Друг видит тебя на пробежке и удивляется. Раньше ты терпеть не мог бегать.",
+          "answer": "I know! I used to hate running, but now I love it."
+        },
+        {
+          "en": "Someone laughs at your hair in an old photo. Years ago it was long.",
+          "ru": "Кто-то смеётся над твоей причёской на старом фото. Много лет назад у тебя были длинные волосы.",
+          "answer": "Yeah, I used to have long hair. Don't laugh."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ live in a tiny apartment near the station.",
+          "answer": "I used to live in a tiny apartment near the station.",
+          "ru": "Раньше я жил в крошечной квартире у вокзала."
+        },
+        {
+          "text": "Did you use ___ play any sports at school?",
+          "answer": "Did you use to play any sports at school?",
+          "ru": "Ты в школе занимался каким-нибудь спортом?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Did you always work on mobile?” Explain that you did web development before.",
+          "ru": "На собеседовании: «Вы всегда занимались мобильной разработкой?» Объясни, что раньше ты делал веб.",
+          "model": "Not always. I used to do web development, but I moved to Android about four years ago."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it as a past habit that's over now.",
+            "ru": "Скажи это как привычку из прошлого, которой больше нет."
+          },
+          "source": "I drank three coffees a day, but I stopped.",
+          "model": "I used to drink three coffees a day."
+        },
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Did you used to work in an office?",
+          "model": "Did you use to work in an office?"
+        }
+      ],
+      "own": {
+        "en": "Name something you used to do but don't do anymore, and say why you stopped.",
+        "ru": "Назови то, что ты раньше делал, а теперь нет, и скажи, почему перестал."
+      },
+      "examples": [
+        {
+          "en": "I used to work in an office five days a week. Now it's just one.",
+          "ru": "Раньше я ходил в офис пять дней в неделю. Теперь — только один."
+        },
+        {
+          "en": "We used to deploy by hand. Now everything goes through CI.",
+          "ru": "Раньше мы выкладывали руками. Теперь всё идёт через CI."
+        },
+        {
+          "en": "I didn't use to like coffee, but now I can't live without it.",
+          "ru": "Раньше я не любил кофе, а теперь без него не могу."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.i-was-when",
+      "kind": "pattern",
+      "form": "I was … when …",
+      "variants": ["We were … when …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use was/were + -ing for the longer background action and the simple past for the short event that interrupts it: I was driving to work when my phone rang.",
+        "ru": "Was/were + -ing — для длинного фонового действия, простое прошедшее — для короткого события, которое его прерывает: I was driving to work when my phone rang."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend how you broke your phone: you were running for the bus, and it fell out of your pocket.",
+          "ru": "Расскажи другу, как ты разбил телефон: ты бежал за автобусом, и он выпал из кармана.",
+          "answer": "I was running for the bus when it fell out of my pocket."
+        },
+        {
+          "en": "Explain to your team why you dropped off the call: the power went out in the middle of your work.",
+          "ru": "Объясни команде, почему ты пропал со созвона: посреди работы отключили электричество.",
+          "answer": "Sorry, I was working on the fix when the power went out."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ having lunch when my manager called about the crash.",
+          "answer": "I was having lunch when my manager called about the crash.",
+          "ru": "Я обедал, когда менеджер позвонил насчёт краша."
+        },
+        {
+          "text": "We were watching a movie ___ the lights went out.",
+          "answer": "We were watching a movie when the lights went out.",
+          "ru": "Мы смотрели фильм, когда погас свет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you find that bug?” Explain that you found it by accident while you tested a different feature.",
+          "ru": "На собеседовании: «Как вы нашли этот баг?» Объясни, что наткнулся на него случайно, когда тестировал другую фичу.",
+          "model": "Actually, by accident. I was testing a different feature when the app suddenly froze."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Join the two sentences into one.",
+            "ru": "Соедини два предложения в одно."
+          },
+          "source": "I walked home. I saw an old friend.",
+          "model": "I was walking home when I saw an old friend."
+        }
+      ],
+      "own": {
+        "en": "Tell about a surprise that interrupted something you were doing.",
+        "ru": "Расскажи о неожиданности, которая прервала какое-то твоё занятие."
+      },
+      "examples": [
+        {
+          "en": "I was in the middle of a demo when the Wi-Fi died.",
+          "ru": "Я был посреди демо, когда отвалился Wi-Fi."
+        },
+        {
+          "en": "We were sitting at dinner when he told us the big news.",
+          "ru": "Мы сидели за ужином, когда он рассказал нам большую новость."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.after-that",
+      "kind": "linker",
+      "form": "After that, …",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks about your trip. You walked around the old town first and then went to the beach.",
+          "ru": "Друг спрашивает о твоей поездке. Сначала вы погуляли по старому городу, а потом поехали на пляж.",
+          "answer": "First we walked around the old town. After that, we went to the beach."
+        },
+        {
+          "en": "At the stand-up, describe yesterday in order: first a code review, then a bug.",
+          "ru": "На дейли расскажи о вчерашнем дне по порядку: сначала код-ревью, потом баг.",
+          "answer": "Yesterday I reviewed Anna's PR. After that, I worked on the crash in the profile screen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We had dinner at a small Italian place. ___, we took a walk by the river.",
+          "answer": "We had dinner at a small Italian place. After that, we took a walk by the river.",
+          "ru": "Мы поужинали в маленьком итальянском ресторанчике, а потом прогулялись вдоль реки."
+        },
+        {
+          "text": "I fixed the bug and wrote a test. After ___, I asked Tom for a review.",
+          "answer": "I fixed the bug and wrote a test. After that, I asked Tom for a review.",
+          "ru": "Я исправил баг и написал тест, а потом попросил Тома посмотреть код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you start your career?” Tell about your first two steps in order.",
+          "ru": "На собеседовании: «С чего началась ваша карьера?» Расскажи о двух первых шагах по порядку.",
+          "model": "I finished an online course in Android development. After that, I got an internship at a small studio."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe yesterday evening in order, step by step.",
+        "ru": "Опиши свой вчерашний вечер по порядку, шаг за шагом."
+      },
+      "examples": [
+        {
+          "en": "I worked until six. After that, I was too tired to cook.",
+          "ru": "Я работал до шести, а после этого уже не было сил готовить."
+        },
+        {
+          "en": "We released on Monday. After that, things got much calmer.",
+          "ru": "В понедельник мы выпустили релиз, и после этого стало гораздо спокойнее."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.i-got-my-first-job",
+      "kind": "pattern",
+      "form": "I got my first job …",
+      "variants": ["My first job was …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks how your career in IT began. Say when and where you started working.",
+          "ru": "Интервьюер спрашивает, с чего началась твоя карьера в IT. Скажи, когда и где ты начал работать.",
+          "answer": "I got my first job as a developer in 2019, at a small web studio."
+        },
+        {
+          "en": "A friend asks about the very first place you ever worked, as a teenager.",
+          "ru": "Друг спрашивает, где ты работал в самый первый раз, ещё подростком.",
+          "answer": "I got my first job at sixteen, in a pizza place."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ right after university, at a small startup.",
+          "answer": "I got my first job right after university, at a small startup.",
+          "ru": "Первую работу я нашёл сразу после университета, в маленьком стартапе."
+        },
+        {
+          "text": "I got my first ___ as a tester and moved to development a year later.",
+          "answer": "I got my first job as a tester and moved to development a year later.",
+          "ru": "Сначала я устроился тестировщиком, а через год перешёл в разработку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Walk me through your career.” Start from the very beginning.",
+          "ru": "На собеседовании: «Расскажите о своём карьерном пути». Начни с самого начала.",
+          "model": "I got my first job as a junior Android developer six years ago. After that, I worked at two product companies."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say when and how you got your first job, or what your first job was.",
+        "ru": "Скажи, когда и как ты нашёл первую работу или кем ты работал в первый раз."
+      },
+      "examples": [
+        {
+          "en": "I got my first job through a friend. He recommended me to his boss.",
+          "ru": "Первую работу я нашёл через друга: он порекомендовал меня своему начальнику."
+        },
+        {
+          "en": "My first job was in a call center. It taught me patience.",
+          "ru": "Первая моя работа была в колл-центре. Там я научился терпению."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.i-didnt-get-a-chance-to",
+      "kind": "pattern",
+      "form": "I didn't get a chance to …",
+      "variants": ["I didn't get the chance to …", "I didn't have a chance to …", "We didn't get a chance to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your teammate asks about the pull request they sent yesterday. You were busy and didn't look at it.",
+          "ru": "Коллега спрашивает про пул-реквест, который он прислал вчера. Ты был занят и не посмотрел его.",
+          "answer": "Sorry, I didn't get a chance to look at it yesterday. I'll do it this morning."
+        },
+        {
+          "en": "A friend asks if you saw the movie they recommended. You were too busy last week.",
+          "ru": "Друг спрашивает, посмотрел ли ты фильм, который он советовал. На прошлой неделе было не до того.",
+          "answer": "Not yet. I didn't get a chance to watch it last week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___ reply to your email yesterday. It was a crazy day.",
+          "answer": "Sorry, I didn't get a chance to reply to your email yesterday. It was a crazy day.",
+          "ru": "Извини, вчера не успел ответить на твоё письмо. Был сумасшедший день."
+        },
+        {
+          "text": "I didn't get a ___ to test it on a tablet, so let's not release it yet.",
+          "answer": "I didn't get a chance to test it on a tablet, so let's not release it yet.",
+          "ru": "Я не успел проверить это на планшете, так что давай пока не будем выпускать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the stand-up, you need to say that you didn't do the code review you promised, because a production bug took the whole day.",
+          "ru": "На дейли нужно сказать, что ты не сделал обещанное код-ревью: весь день ушёл на баг в продакшене.",
+          "model": "I didn't get a chance to do the review yesterday — the production bug took the whole day. I'll finish it today."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you wanted to do last week but didn't have time for.",
+        "ru": "Назови то, что ты хотел сделать на прошлой неделе, но не успел."
+      },
+      "examples": [
+        {
+          "en": "I didn't get a chance to say goodbye to her before she left.",
+          "ru": "Я так и не успел с ней попрощаться перед её отъездом."
+        },
+        {
+          "en": "We didn't get a chance to discuss it at the meeting.",
+          "ru": "На встрече мы так и не успели это обсудить."
+        },
+        {
+          "en": "I didn't have a chance to read the docs, so I have a few questions.",
+          "ru": "Я не успел прочитать документацию, так что у меня пара вопросов."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.while-i-was",
+      "kind": "pattern",
+      "form": "While I was …",
+      "variants": ["While we were …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks where you learned some Spanish. You picked it up during a month of work in Madrid.",
+          "ru": "Друг спрашивает, где ты нахватался испанского. Ты выучил немного за месяц работы в Мадриде.",
+          "answer": "While I was working in Madrid for a month, I learned a bit of Spanish."
+        },
+        {
+          "en": "Tell your team that you noticed a strange log message during testing.",
+          "ru": "Скажи команде, что во время тестирования заметил странное сообщение в логах.",
+          "answer": "While I was testing the update, I noticed a strange error in the logs."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ waiting for the build, I answered all my emails.",
+          "answer": "While I was waiting for the build, I answered all my emails.",
+          "ru": "Пока ждал сборку, ответил на все письма."
+        },
+        {
+          "text": "While I ___ cooking, someone rang the doorbell.",
+          "answer": "While I was cooking, someone rang the doorbell.",
+          "ru": "Пока я готовил, кто-то позвонил в дверь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Did you learn anything new on your last project?” Say what you learned during your work on it.",
+          "ru": "На собеседовании: «Узнали ли вы что-то новое на последнем проекте?» Расскажи, чему научился за время работы над ним.",
+          "model": "Yes. While I was working on that project, I learned a lot about Bluetooth and background services."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something interesting that happened while you were traveling or studying.",
+        "ru": "Расскажи о чём-нибудь интересном, что случилось, пока ты путешествовал или учился."
+      },
+      "examples": [
+        {
+          "en": "While I was living abroad, I learned to cook for myself.",
+          "ru": "Пока жил за границей, научился сам себе готовить."
+        },
+        {
+          "en": "While we were talking, the client sent a new list of changes.",
+          "ru": "Пока мы разговаривали, заказчик прислал новый список правок."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.so-what-happened-was",
+      "kind": "formula",
+      "form": "So what happened was …",
+      "variants": ["What happened was …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your manager asks why the release was late. Start explaining the story behind it.",
+          "ru": "Менеджер спрашивает, почему задержался релиз. Начни объяснять, как всё было.",
+          "answer": "So what happened was, the build failed on the last day, and we needed a few hours to fix it."
+        },
+        {
+          "en": "A friend asks why you came home without your bag. Start the story.",
+          "ru": "Друг спрашивает, почему ты вернулся домой без сумки. Начни рассказ.",
+          "answer": "So what happened was, I left it on the train and didn't notice."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Why did you miss the flight? — ___ the taxi got stuck in traffic for an hour.",
+          "answer": "— Why did you miss the flight? — So what happened was the taxi got stuck in traffic for an hour.",
+          "ru": "— Почему ты опоздал на самолёт? — В общем, дело было так: такси на час застряло в пробке."
+        },
+        {
+          "text": "What happened ___, nobody told the designer about the change.",
+          "answer": "What happened was, nobody told the designer about the change.",
+          "ru": "А вышло вот что: дизайнеру никто не сказал об изменении."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time something went wrong in production.” Begin the story in a natural, spoken way.",
+          "ru": "На собеседовании: «Расскажите о случае, когда что-то сломалось в продакшене». Начни историю естественно, по-разговорному.",
+          "model": "Sure. So what happened was, we released an update, and the login stopped working for some users."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a short story about a small disaster in your life and start it with this phrase.",
+        "ru": "Расскажи короткую историю о маленькой катастрофе в своей жизни и начни её с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "So what happened was, my phone died, and I couldn't call anyone.",
+          "ru": "В общем, телефон у меня сел, и я никому не мог позвонить."
+        },
+        {
+          "en": "What happened was, two people fixed the same bug at the same time.",
+          "ru": "А вышло так, что один и тот же баг одновременно чинили два человека."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.i-remember-when",
+      "kind": "pattern",
+      "form": "I remember when …",
+      "variants": ["I still remember when …", "I remember the day …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Friends are talking about their first phones. Share a memory about yours.",
+          "ru": "Друзья вспоминают свои первые телефоны. Поделись своим воспоминанием.",
+          "answer": "I remember when I got my first phone. I was so proud of it."
+        },
+        {
+          "en": "A new teammate complains that the build takes five minutes. Tell them about the old days, when it took half an hour.",
+          "ru": "Новый коллега жалуется, что сборка идёт пять минут. Расскажи ему о временах, когда она шла полчаса.",
+          "answer": "Five minutes is nothing. I remember when it took half an hour."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ we had only one test phone for the whole team.",
+          "answer": "I remember when we had only one test phone for the whole team.",
+          "ru": "Помню времена, когда у нас был один тестовый телефон на всю команду."
+        },
+        {
+          "text": "I still remember ___ I first spoke English with a client. My hands were shaking.",
+          "answer": "I still remember when I first spoke English with a client. My hands were shaking.",
+          "ru": "До сих пор помню, как впервые говорил по-английски с заказчиком. Руки тряслись."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What moment at work are you most proud of?” Start with a memory.",
+          "ru": "На собеседовании: «Каким моментом в работе вы больше всего гордитесь?» Начни с воспоминания.",
+          "model": "I remember when our app reached a million downloads. The whole team was so happy."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share a memory from your school years or your first job.",
+        "ru": "Поделись воспоминанием о школьных годах или о первой работе."
+      },
+      "examples": [
+        {
+          "en": "I remember when this street had no cafés at all.",
+          "ru": "Помню, когда на этой улице вообще не было кафе."
+        },
+        {
+          "en": "I remember the day I got my first salary. I spent it all in a week.",
+          "ru": "Помню день, когда получил первую зарплату. Потратил её всю за неделю."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.than-i-expected",
+      "kind": "pattern",
+      "form": "… than I expected",
+      "variants": ["… than I thought", "… than expected"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks about your exam. You were nervous for weeks, but it was easy.",
+          "ru": "Друг спрашивает о твоём экзамене. Ты неделями нервничал, а он оказался лёгким.",
+          "answer": "It was much easier than I expected."
+        },
+        {
+          "en": "Your manager asks why the task took five days instead of two.",
+          "ru": "Менеджер спрашивает, почему задача заняла пять дней вместо двух.",
+          "answer": "Sorry, it was more complicated than I expected."
+        },
+        {
+          "en": "A friend asks about the new restaurant. You were sure it would be expensive, but it wasn't.",
+          "ru": "Друг спрашивает о новом ресторане. Ты был уверен, что там дорого, но нет.",
+          "answer": "It was cheaper than I expected, and the food was great."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The migration took longer ___. We found a lot of old code.",
+          "answer": "The migration took longer than I expected. We found a lot of old code.",
+          "ru": "Миграция заняла больше времени, чем я рассчитывал: всплыло много старого кода."
+        },
+        {
+          "text": "The city was much bigger than I ___.",
+          "answer": "The city was much bigger than I expected.",
+          "ru": "Город оказался гораздо больше, чем я думал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What was hard on your last project?” Talk about a part that was harder than your estimate.",
+          "ru": "На собеседовании: «Что было сложным на последнем проекте?» Расскажи о части, которая далась тяжелее, чем ты прикидывал.",
+          "model": "The offline sync was harder than I expected. We had to handle a lot of conflicts between devices."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a trip, a movie or a task that was better or worse than you expected.",
+        "ru": "Расскажи о поездке, фильме или задаче, которые оказались лучше или хуже, чем ты ожидал."
+      },
+      "examples": [
+        {
+          "en": "The interview was shorter than I expected — just thirty minutes.",
+          "ru": "Собеседование оказалось короче, чем я думал, — всего полчаса."
+        },
+        {
+          "en": "Kotlin was easier to learn than I thought.",
+          "ru": "Kotlin оказался проще в изучении, чем я думал."
+        },
+        {
+          "en": "The update was ready earlier than expected.",
+          "ru": "Обновление было готово раньше, чем ожидалось."
+        }
+      ]
+    },
+    {
+      "id": "past-simple-stories.i-was-going-to-but",
+      "kind": "pattern",
+      "form": "I was going to …, but …",
+      "variants": ["I was gonna …, but …", "We were going to …, but …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "I was going to … is a plan from the past that didn't happen: I was going to call you, but I forgot. It helps to explain a change of plans or to say sorry softly.",
+        "ru": "I was going to … — план из прошлого, который не случился: I was going to call you, but I forgot. Удобно, чтобы объяснить перемену планов или мягко извиниться."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you didn't call yesterday. You planned to, but you fell asleep.",
+          "ru": "Друг спрашивает, почему ты вчера не позвонил. Ты собирался, но уснул.",
+          "answer": "I was going to call you, but I fell asleep on the couch."
+        },
+        {
+          "en": "Your teammate asks why the refactoring isn't in this release. You planned it, but there wasn't enough time.",
+          "ru": "Коллега спрашивает, почему рефакторинга нет в этом релизе. Ты его планировал, но не хватило времени.",
+          "answer": "I was going to finish it this week, but we ran out of time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ go for a run this morning, but it was raining.",
+          "answer": "I was going to go for a run this morning, but it was raining.",
+          "ru": "Я собирался утром на пробежку, но шёл дождь."
+        },
+        {
+          "text": "We were going to release on Friday, ___ QA found a serious bug.",
+          "answer": "We were going to release on Friday, but QA found a serious bug.",
+          "ru": "Мы хотели выпустить релиз в пятницу, но тестировщики нашли серьёзный баг."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask why you haven't tried Flutter. You planned to last year, but you decided to go deeper into Kotlin.",
+          "ru": "На собеседовании спрашивают, почему вы не пробовали Flutter. Ты собирался в прошлом году, но решил углубиться в Kotlin.",
+          "model": "I was going to try it last year, but I decided to go deeper into Kotlin and Compose instead."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you planned to do recently but didn't, and explain why.",
+        "ru": "Назови то, что ты недавно собирался сделать, но не сделал, и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "I was going to buy that jacket, but it was sold out.",
+          "ru": "Я хотел купить ту куртку, но её уже раскупили."
+        },
+        {
+          "en": "I was gonna say the same thing, but you were faster.",
+          "ru": "Я как раз хотел сказать то же самое, но ты опередил."
+        }
+      ]
+    }
+  ]
+}

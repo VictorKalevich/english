@@ -1,0 +1,1365 @@
+{
+  "id": "star-situation-and-task",
+  "stage": 2,
+  "order": 310,
+  "title": {
+    "en": "STAR: situation and task",
+    "ru": "STAR: ситуация и задача"
+  },
+  "benefit": {
+    "en": "Open a story about your experience: when it was, what was going wrong, why it was hard and what exactly you had to do. It works at interviews and with friends.",
+    "ru": "Начинать рассказ о своём опыте: когда это было, что шло не так, почему было трудно и что именно требовалось от тебя. Пригодится и на собеседовании, и с друзьями."
+  },
+  "items": [
+    {
+      "id": "star-situation-and-task.there-was-a-time-when",
+      "kind": "pattern",
+      "form": "There was a time when …",
+      "variants": ["there was a time"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Opens a story about one case from the past. It can also mean “years ago, things were different.” After when, use a past tense.",
+        "ru": "Открывает рассказ о случае из прошлого: «был случай, когда…». Ещё значит «было время, когда…» — раньше всё было иначе. После when — прошедшее время."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks if you've ever had to learn something very fast. Your only designer left, and you learned a design tool in three days. Begin the story.",
+          "ru": "Интервьюер спрашивает, приходилось ли тебе быстро чему-то учиться. Ваш единственный дизайнер ушёл, и ты за три дня освоил программу для дизайна. Начни рассказ.",
+          "answer": "There was a time when our only designer left, and I had to learn a design tool in three days."
+        },
+        {
+          "en": "Your nephew complains that a movie is downloading too slowly. Tell him about the past: one song took a whole night.",
+          "ru": "Племянник жалуется, что фильм качается слишком медленно. Расскажи ему, как было раньше: одна песня качалась всю ночь.",
+          "answer": "There was a time when it took a whole night to download one song."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ nobody on the team wanted to touch the payment code. Then I sat down and read all of it.",
+          "answer": "There was a time when nobody on the team wanted to touch the payment code. Then I sat down and read all of it.",
+          "ru": "Было время, когда никто в команде не хотел трогать код платежей. Потом я сел и прочитал его целиком."
+        },
+        {
+          "text": "There was a ___ when I had two jobs and slept on the bus.",
+          "answer": "There was a time when I had two jobs and slept on the bus.",
+          "ru": "Было время, когда я работал на двух работах и спал в автобусе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Have you ever said no to your manager?” You have: she wanted to skip testing before a big sale. Open the story.",
+          "ru": "«Вам случалось говорить начальнику „нет“?» Случалось: она хотела пропустить тестирование перед большой распродажей. Начни рассказ.",
+          "model": "Yes. There was a time when my manager wanted to skip testing before a big sale, and I had to say no."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Begin a true story about a day when you had to learn something very quickly.",
+        "ru": "Начни правдивую историю о том, как тебе пришлось чему-то очень быстро научиться."
+      },
+      "examples": [
+        {
+          "en": "There was a time when I knew everyone in this building.",
+          "ru": "Было время, когда я знал в этом доме всех."
+        },
+        {
+          "en": "There was a time when a customer called me at three in the morning.",
+          "ru": "Был случай, когда клиент позвонил мне в три часа ночи."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.a-good-example-of-that-would-be",
+      "kind": "pattern",
+      "form": "A good example of that would be …",
+      "variants": ["A great example of that would be …", "A good example of this would be …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "First say something general, then use this phrase to move to a real case. That points back to what you've just said. After be, use a noun.",
+        "ru": "Сначала скажи что-то общее, а этой фразой перейди к конкретному случаю. That указывает на то, что ты только что сказал. После be — существительное."
+      },
+      "cues": [
+        {
+          "en": "At an interview, you've just said that you like helping new people. Connect it to a real case: your work with two interns last summer.",
+          "ru": "На собеседовании ты только что сказал, что любишь помогать новичкам. Свяжи это с реальным случаем: прошлым летом ты работал с двумя стажёрами.",
+          "answer": "A good example of that would be my work with two interns last summer."
+        },
+        {
+          "en": "You tell a friend that small restaurants are often better than famous ones. Support it with the noodle place near your office.",
+          "ru": "Ты говоришь другу, что маленькие рестораны часто лучше знаменитых. Подкрепи это: назови лапшичную рядом с твоим офисом.",
+          "answer": "A good example of that would be the noodle place near my office."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm careful with money. ___ my car: I've been driving it for fifteen years.",
+          "answer": "I'm careful with money. A good example of that would be my car: I've been driving it for fifteen years.",
+          "ru": "Я аккуратен с деньгами. Хороший тому пример — моя машина: я езжу на ней пятнадцать лет."
+        },
+        {
+          "text": "Old buildings can get a second life. A good ___ of that would be the train station: now it's a library.",
+          "answer": "Old buildings can get a second life. A good example of that would be the train station: now it's a library.",
+          "ru": "Старые здания могут получить вторую жизнь. Хороший пример — вокзал: теперь там библиотека."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've said in an interview: “I don't panic when things break.” Now they're waiting for proof. Mention the night when the server went down.",
+          "ru": "На собеседовании ты сказал: «Я не паникую, когда что-то ломается». Теперь от тебя ждут доказательств. Расскажи про ночь, когда упал сервер.",
+          "model": "A good example of that would be the night our server went down. I called two people, and we had it back in an hour."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say one general thing about your character, and then prove it with a real case.",
+        "ru": "Скажи что-нибудь общее о своём характере, а потом подтверди это реальным случаем."
+      },
+      "examples": [
+        {
+          "en": "We make simple things complicated. A good example of that would be our login screen.",
+          "ru": "Мы усложняем простые вещи. Хороший тому пример — наш экран входа."
+        },
+        {
+          "en": "She always thinks of other people. A great example of that would be the soup she brought us.",
+          "ru": "Она всегда думает о других. Лучший тому пример — суп, который она нам принесла."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.this-happened-when",
+      "kind": "pattern",
+      "form": "This happened when …",
+      "variants": ["it happened when …", "happened when …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Places the story in time. After when, the past simple gives a point or a period (I was a student), and the past continuous shows what was going on (we were moving).",
+        "ru": "Привязывает историю ко времени. После when past simple называет момент или период (I was a student), а past continuous — что тогда происходило (we were moving)."
+      },
+      "cues": [
+        {
+          "en": "You've just told a colleague about a strange bug. Add the setting: your team was moving the app to a new server.",
+          "ru": "Ты только что рассказал коллеге о странном баге. Добавь, в какой момент он появился: ваша команда переносила приложение на новый сервер.",
+          "answer": "This happened when we were moving the app to a new server."
+        },
+        {
+          "en": "A friend asks about the scar on your arm. You were ten and fell off your bike. Explain.",
+          "ru": "Друг спрашивает, откуда у тебя шрам на руке. Тебе было десять, и ты упал с велосипеда. Объясни.",
+          "answer": "This happened when I was ten. I fell off my bike."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I was still a junior, so I was really scared to tell anyone.",
+          "answer": "This happened when I was still a junior, so I was really scared to tell anyone.",
+          "ru": "Это случилось, когда я ещё был джуниором, и мне было очень страшно кому-то сказать."
+        },
+        {
+          "text": "The lights went out twice. Both times it ___ when the neighbors turned on their oven.",
+          "answer": "The lights went out twice. Both times it happened when the neighbors turned on their oven.",
+          "ru": "Свет гас дважды. Оба раза это случалось, когда соседи включали духовку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Over lunch, people share their worst mistakes at work. Yours: you deleted a client's files. Give the setting: your second week, late on a Friday.",
+          "ru": "За обедом все вспоминают свои худшие ошибки на работе. Твоя: ты удалил файлы клиента. Опиши обстановку: вторая рабочая неделя, поздний вечер пятницы.",
+          "model": "This happened when I was in my second week. It was late on a Friday, and I deleted a client's files."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a small accident or a funny mistake. When was it, and what were you doing?",
+        "ru": "Вспомни небольшое происшествие или смешную ошибку. Когда это было и что ты в тот момент делал?"
+      },
+      "examples": [
+        {
+          "en": "This happened when we were on vacation in Portugal.",
+          "ru": "Это случилось, когда мы были в отпуске в Португалии."
+        },
+        {
+          "en": "It happened when two people edited the same file.",
+          "ru": "Это произошло, когда двое редактировали один и тот же файл."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.at-the-time",
+      "kind": "linker",
+      "form": "At the time, …",
+      "variants": ["at the time"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Means “then, in that period of the past.” It often hints that things are different now. Don't mix it up with at the moment, which means “now.”",
+        "ru": "«Тогда, в тот период». Часто намекает, что сейчас всё иначе. Не путай с at the moment — «сейчас»."
+      },
+      "cues": [
+        {
+          "en": "A new developer is shocked that your old app had no tests. Explain: back then, you were a two-person startup.",
+          "ru": "Новый разработчик в шоке, что в вашем старом приложении не было тестов. Объясни: тогда вы были стартапом из двух человек.",
+          "answer": "At the time, we were a two-person startup, and we just didn't write tests."
+        },
+        {
+          "en": "Your daughter laughs at your haircut in an old photo. Say that back then, it looked cool.",
+          "ru": "Дочь смеётся над твоей причёской на старом фото. Скажи, что тогда это выглядело круто.",
+          "answer": "Hey, at the time, it looked really cool."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I said yes to everything they asked for. ___, it seemed like a good idea.",
+          "answer": "I said yes to everything they asked for. At the time, it seemed like a good idea.",
+          "ru": "Я соглашался на всё, о чём они просили. Тогда это казалось хорошей идеей."
+        },
+        {
+          "text": "I met my wife at a gym in 2012. I was working there at the ___.",
+          "answer": "I met my wife at a gym in 2012. I was working there at the time.",
+          "ru": "Я познакомился с женой в спортзале в 2012 году. Я тогда там работал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks why your first app was written in Java and not in Kotlin. It was 2015, and Kotlin wasn't officially supported on Android yet.",
+          "ru": "Интервьюер спрашивает, почему твоё первое приложение написано на Java, а не на Kotlin. Был 2015 год, и официальной поддержки Kotlin на Android ещё не было.",
+          "model": "It was 2015. At the time, Kotlin wasn't officially supported on Android, so Java was the safe choice."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We met in 2010. At the moment, she was a student.",
+          "model": "We met in 2010. At the time, she was a student."
+        }
+      ],
+      "own": {
+        "en": "Tell about a decision that seemed right then but looks strange to you now.",
+        "ru": "Расскажи о решении, которое тогда казалось правильным, а теперь выглядит странным."
+      },
+      "examples": [
+        {
+          "en": "I didn't know it at the time, but she was my future boss.",
+          "ru": "Тогда я этого не знал, но это была моя будущая начальница."
+        },
+        {
+          "en": "At the time, the whole street had one phone.",
+          "ru": "В то время на всю улицу был один телефон."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.a-little-background",
+      "kind": "formula",
+      "form": "A little background: …",
+      "variants": ["a little background", "a bit of background"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Use it before a story, when the listener needs a fact or two to understand it. Keep it short: one or two sentences, and then the story.",
+        "ru": "Говорят перед рассказом, когда слушателю нужны один-два факта, чтобы всё понять: «немного предыстории». Не затягивай: пара предложений — и к делу."
+      },
+      "cues": [
+        {
+          "en": "You're about to tell the story of a failed release. First, two facts the listener needs: the team was new, and the app was ten years old.",
+          "ru": "Ты собираешься рассказать о неудачном релизе. Сначала два факта, без которых не понять: команда была новая, а приложению было десять лет.",
+          "answer": "A little background: the team was new, and the app was ten years old."
+        },
+        {
+          "en": "You're asking a lawyer friend for advice about your landlord. Before the question, give her the history: you've rented the place for six years.",
+          "ru": "Ты просишь у подруги-юриста совета насчёт хозяина квартиры. Перед вопросом введи её в курс дела: ты снимаешь это жильё шесть лет.",
+          "answer": "A little background: I've been renting this place for six years."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___: the bakery had three owners, and they hardly talked to each other.",
+          "answer": "A little background: the bakery had three owners, and they hardly talked to each other.",
+          "ru": "Немного предыстории: у пекарни было три хозяина, и они почти не разговаривали друг с другом."
+        },
+        {
+          "text": "Let me give you a little ___ first. This was a family business with no IT people at all.",
+          "answer": "Let me give you a little background first. This was a family business with no IT people at all.",
+          "ru": "Сначала немного предыстории. Это был семейный бизнес, и айтишников там не было вообще."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Tell me about a project you're proud of.” It's an app for farmers who share cold storage. Explain first why anyone needed it.",
+          "ru": "«Расскажите о проекте, которым вы гордитесь». Это приложение для фермеров, которые вместе пользуются холодильным складом. Сначала объясни, зачем оно понадобилось.",
+          "model": "Sure. A little background: small farms were losing fruit because they had no cold storage. Our app helped them share it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a story from your work or family that a stranger wouldn't understand. What should they know first?",
+        "ru": "Вспомни рабочую или семейную историю, которую посторонний не поймёт. Что ему нужно знать сначала?"
+      },
+      "examples": [
+        {
+          "en": "A little background: we'd changed managers three times that year.",
+          "ru": "Немного предыстории: за тот год у нас сменилось три начальника."
+        },
+        {
+          "en": "Before I show you the numbers, here's a bit of background.",
+          "ru": "Прежде чем я покажу цифры, коротко расскажу, с чего всё началось."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.we-were-facing",
+      "kind": "pattern",
+      "form": "We were facing …",
+      "variants": ["was facing …", "were facing …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Face takes a noun with no preposition: we were facing a problem. Typical words after it: a delay, a shortage, a choice. It sounds a bit serious.",
+        "ru": "После face существительное идёт сразу, без предлога: we were facing a problem — «перед нами встала проблема». Часто с delay, shortage, choice. Звучит немного серьёзно."
+      },
+      "cues": [
+        {
+          "en": "You give a talk about a bank app you worked on. Describe the serious position before the project: angry customers and a new law.",
+          "ru": "Ты выступаешь с докладом о банковском приложении. Опиши, в каком серьёзном положении вы были до проекта: злые клиенты и новый закон.",
+          "answer": "We were facing two serious problems: angry customers and a new law."
+        },
+        {
+          "en": "You used to work at a hospital. One winter, there weren't nearly enough nurses. Describe the hospital's problem in a serious tone.",
+          "ru": "Раньше ты работал в больнице. Однажды зимой медсестёр катастрофически не хватало. Опиши эту проблему серьёзным тоном.",
+          "answer": "We were facing a serious shortage of nurses."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The factory closed in October, and the whole town ___ a very hard winter.",
+          "answer": "The factory closed in October, and the whole town was facing a very hard winter.",
+          "ru": "В октябре завод закрылся, и весь город ждала очень тяжёлая зима."
+        },
+        {
+          "text": "The tiles were stuck at the border, so we were ___ a three-month delay.",
+          "answer": "The tiles were stuck at the border, so we were facing a three-month delay.",
+          "ru": "Плитка застряла на границе, и нам грозила задержка на три месяца."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're telling an interviewer about the year your travel app lost half its users. Describe the position the company was in.",
+          "ru": "Ты рассказываешь интервьюеру о годе, когда ваше приложение для путешествий потеряло половину пользователей. Опиши, в каком положении оказалась компания.",
+          "model": "We were facing the worst year in our history. Half of our users were gone, and we had money for six months."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We were facing with a big delay.",
+          "model": "We were facing a big delay."
+        }
+      ],
+      "own": {
+        "en": "What was the most serious problem your team, your city or your family had in the last few years?",
+        "ru": "Какая самая серьёзная проблема была у твоей команды, города или семьи за последние годы?"
+      },
+      "examples": [
+        {
+          "en": "The city was facing a water shortage that summer.",
+          "ru": "Тем летом городу грозила нехватка воды."
+        },
+        {
+          "en": "We were facing a choice: fix the old app or start over.",
+          "ru": "Перед нами стоял выбор: чинить старое приложение или начать заново."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.we-were-struggling-with",
+      "kind": "pattern",
+      "form": "We were struggling with …",
+      "variants": ["was struggling with …", "were struggling with …", "struggled with …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "You try hard, but it goes badly. After with, use a noun or a verb with -ing. It's an honest but calm way to name a problem.",
+        "ru": "Стараешься изо всех сил, а получается плохо: «с трудом справлялись, мучились с». После with — существительное или глагол с -ing. Честно, но без драмы."
+      },
+      "cues": [
+        {
+          "en": "What was the mobile team's problem before you joined? They worked hard, but crashes on old phones kept winning. Tell it.",
+          "ru": "Какая проблема была у мобильной команды до твоего прихода? Они старались, но падения на старых телефонах побеждали. Расскажи.",
+          "answer": "They were struggling with crashes on old phones."
+        },
+        {
+          "en": "A friend asks why you found a math tutor for your son. He tried and tried, but fractions were too hard for him.",
+          "ru": "Друг спрашивает, почему ты нашёл сыну репетитора по математике. Он очень старался, но дроби ему не давались.",
+          "answer": "He was struggling with fractions, and I'm not a great teacher."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ the coffee machine for ten minutes before someone showed me the button.",
+          "answer": "I was struggling with the coffee machine for ten minutes before someone showed me the button.",
+          "ru": "Я десять минут мучился с кофемашиной, пока мне не показали кнопку."
+        },
+        {
+          "text": "The bakery was ___ with late deliveries, so they changed suppliers.",
+          "answer": "The bakery was struggling with late deliveries, so they changed suppliers.",
+          "ru": "Пекарня мучилась из-за задержек поставок, поэтому сменила поставщика."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“What was the team's biggest pain when you became team lead?” New people needed months to understand the project.",
+          "ru": "«Что было главной болью команды, когда вы стали тимлидом?» Новичкам требовались месяцы, чтобы разобраться в проекте.",
+          "model": "We were struggling with onboarding. New people needed months to understand the project, and some just gave up."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What was really hard for you at school or at your first job, even though you tried?",
+        "ru": "Что тебе по-настоящему тяжело давалось в школе или на первой работе, хотя ты старался?"
+      },
+      "examples": [
+        {
+          "en": "She was struggling with a heavy suitcase, so I helped her.",
+          "ru": "Она еле тащила тяжёлый чемодан, и я ей помог."
+        },
+        {
+          "en": "For the first few months, I struggled with phone calls in English.",
+          "ru": "Первые несколько месяцев мне тяжело давались телефонные разговоры на английском."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.the-challenge-was-to",
+      "kind": "pattern",
+      "form": "The challenge was to …",
+      "variants": ["The main challenge was to …", "The biggest challenge was to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Names a difficult but interesting task. It sounds more positive than the problem was. After it: to + verb.",
+        "ru": "Называет трудную, но интересную задачу. Звучит позитивнее, чем the problem was. Дальше — to + глагол."
+      },
+      "cues": [
+        {
+          "en": "You made an audio guide for a museum with thick walls and no signal. It still had to play everywhere. Name the difficult task.",
+          "ru": "Ты делал аудиогид для музея с толстыми стенами, где нет связи. А играть он должен был везде. Назови трудную задачу.",
+          "answer": "The challenge was to make the audio guide work without any signal."
+        },
+        {
+          "en": "You organized a wedding for two hundred people with very little money. Name the hard but interesting part of the job.",
+          "ru": "Ты организовал свадьбу на двести человек почти без денег. Назови трудную, но интересную часть этой работы.",
+          "answer": "The challenge was to feed two hundred people with almost no money."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The park is right next to a highway. ___ keep the noise out.",
+          "answer": "The park is right next to a highway. The challenge was to keep the noise out.",
+          "ru": "Парк прямо у шоссе. Трудность была в том, чтобы не пускать туда шум."
+        },
+        {
+          "text": "The app had eighty screens. The biggest ___ was to redesign them without confusing people.",
+          "answer": "The app had eighty screens. The biggest challenge was to redesign them without confusing people.",
+          "ru": "В приложении было восемьдесят экранов. Самым сложным было переделать их и не запутать людей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“What was so hard about your taxi app?” The map had hundreds of moving cars, and it had to stay smooth even on cheap phones.",
+          "ru": "«Что было такого сложного в вашем приложении для такси?» На карте двигались сотни машин, и она не должна была тормозить даже на дешёвых телефонах.",
+          "model": "The challenge was to show hundreds of moving cars and still keep the map smooth on cheap phones."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a project, a trip or a party you organized. What was the hardest thing to do?",
+        "ru": "Вспомни проект, поездку или праздник, который ты организовывал. Что было сложнее всего сделать?"
+      },
+      "examples": [
+        {
+          "en": "The challenge was to say everything in one minute.",
+          "ru": "Сложность была в том, чтобы уложиться в одну минуту."
+        },
+        {
+          "en": "After the data leak, the main challenge was to win back people's trust.",
+          "ru": "После утечки данных самым трудным было вернуть доверие людей."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.my-role-was-to",
+      "kind": "pattern",
+      "form": "My role was to …",
+      "variants": ["His role was to …", "Her role was to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Shows your personal part in a team story. Interviewers want to hear I, not only we. After it: to + verb.",
+        "ru": "Показывает твою личную часть в общей истории: на собеседовании хотят слышать I, а не только we. Дальше — to + глагол."
+      },
+      "cues": [
+        {
+          "en": "Five people built a food delivery app together. Explain which part was yours: talking to the restaurants and testing.",
+          "ru": "Впятером вы сделали приложение для доставки еды. Объясни, какая часть была твоей: общаться с ресторанами и тестировать.",
+          "answer": "My role was to talk to the restaurants and test the app."
+        },
+        {
+          "en": "You were at a charity run, but not as a runner: you gave out water at the finish line. Explain what you did there.",
+          "ru": "Ты был на благотворительном забеге, но не бегуном: раздавал воду на финише. Объясни, чем ты там занимался.",
+          "answer": "I didn't run. My role was to give out water at the finish line."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Anna wrote the texts, Ben took the photos, and ___ keep everybody organized.",
+          "answer": "Anna wrote the texts, Ben took the photos, and my role was to keep everybody organized.",
+          "ru": "Анна писала тексты, Бен фотографировал, а я следил, чтобы все работали слаженно."
+        },
+        {
+          "text": "In the school play, my ___ was to stand in the corner and be a tree.",
+          "answer": "In the school play, my role was to stand in the corner and be a tree.",
+          "ru": "В школьном спектакле мне досталось стоять в углу и изображать дерево."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer hears a lot of “we” in your story about the new payment system. What did you do yourself? You planned the work and checked everyone's code.",
+          "ru": "В твоём рассказе о новой платёжной системе интервьюер слышит сплошное «мы». А что делал лично ты? Планировал работу и проверял код всех остальных.",
+          "model": "Good point. My role was to plan the work and review everyone's code."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Choose something you did with other people: a project, a move, a holiday dinner. What was your part?",
+        "ru": "Выбери что-то, что ты делал вместе с другими: проект, переезд, праздничный ужин. Какая часть была твоей?"
+      },
+      "examples": [
+        {
+          "en": "My role was to listen and write everything down.",
+          "ru": "От меня требовалось слушать и всё записывать."
+        },
+        {
+          "en": "Her role was to translate for the doctors.",
+          "ru": "Она переводила для врачей."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.it-was-up-to-me-to",
+      "kind": "pattern",
+      "form": "It was up to me to …",
+      "variants": ["it was up to us to …", "it was up to him to …", "it was up to her to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "There's nobody else: I have to do it or decide it. Don't mix it up with It's up to you, which means “you choose.”",
+        "ru": "Больше некому: сделать или решить должен именно я. Сравни с короткой фразой It's up to you — «как хочешь, решай сам»."
+      },
+      "cues": [
+        {
+          "en": "The app went down during a sale, and your manager was on a plane. You, and nobody else, had to decide whether to stop orders. Say it.",
+          "ru": "Во время распродажи приложение упало, а твой начальник летел в самолёте. Решать, останавливать ли заказы, пришлось именно тебе. Скажи об этом.",
+          "answer": "My manager was on a plane, so it was up to me to decide whether to stop orders."
+        },
+        {
+          "en": "Both your parents got sick before New Year's Eve. You were the one who had to cook for twelve people. Tell a friend.",
+          "ru": "Перед Новым годом оба родителя заболели. Готовить на двенадцать человек пришлось тебе. Расскажи другу.",
+          "answer": "Mom and Dad were both sick, so it was up to me to cook for twelve people."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our guide hurt his leg, so ___ find the way back to the village.",
+          "answer": "Our guide hurt his leg, so it was up to me to find the way back to the village.",
+          "ru": "Наш проводник повредил ногу, так что искать дорогу обратно в деревню пришлось мне."
+        },
+        {
+          "text": "Both lawyers were on vacation. It was ___ us to read the contract.",
+          "answer": "Both lawyers were on vacation. It was up to us to read the contract.",
+          "ru": "Оба юриста были в отпуске. Читать договор пришлось нам самим."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate quit three days before an important demo. No one else knew his part, so everything landed on you. Tell the interviewer what you had to do.",
+          "ru": "Коллега уволился за три дня до важного демо. Его часть, кроме тебя, никто не знал, и всё свалилось на тебя. Расскажи интервьюеру, что тебе предстояло.",
+          "model": "Nobody else knew his part, so it was up to me to finish the demo in three days."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a day when nobody else could do something and you had to. What was it?",
+        "ru": "Вспомни день, когда, кроме тебя, сделать что-то было некому. Что это было?"
+      },
+      "examples": [
+        {
+          "en": "Mom worked late, so it was up to me to feed my little brother.",
+          "ru": "Мама работала допоздна, так что кормить младшего брата приходилось мне."
+        },
+        {
+          "en": "The doctors did their part. Now it was up to him to get better.",
+          "ru": "Врачи сделали своё дело. Теперь выздоровление зависело от него самого."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.i-was-asked-to",
+      "kind": "pattern",
+      "form": "I was asked to …",
+      "variants": ["was asked to …", "were asked to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Use it when it doesn't matter who asked. The person who gets the request comes first: I was asked to help, she was asked to wait.",
+        "ru": "«Меня попросили» — когда неважно кто. Тот, кого попросили, — подлежащее: I was asked to help, she was asked to wait. Не говори me asked или it was asked me."
+      },
+      "cues": [
+        {
+          "en": "How did you start interviewing candidates? It wasn't your idea: the company needed one more interviewer and came to you.",
+          "ru": "Как ты начал собеседовать кандидатов? Идея была не твоя: компании понадобился ещё один интервьюер, и обратились к тебе.",
+          "answer": "I was asked to help with interviews because the company needed one more person."
+        },
+        {
+          "en": "A neighbor is surprised that you, a very shy person, gave a speech at a wedding. It wasn't your idea. Explain.",
+          "ru": "Сосед удивлён, что ты, такой застенчивый, говорил речь на свадьбе. Идея была не твоя. Объясни.",
+          "answer": "I was asked to say a few words, and I couldn't refuse."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "At the airport, I ___ open my bag and take everything out.",
+          "answer": "At the airport, I was asked to open my bag and take everything out.",
+          "ru": "В аэропорту меня попросили открыть сумку и всё вынуть."
+        },
+        {
+          "text": "We were ___ to leave the library because we were laughing too loudly.",
+          "answer": "We were asked to leave the library because we were laughing too loudly.",
+          "ru": "Нас попросили выйти из библиотеки, потому что мы слишком громко смеялись."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Why did you change teams in the middle of the year?” Two people had left the payments team, and your director wanted you there.",
+          "ru": "«Почему вы сменили команду посреди года?» Из команды платежей ушли двое, и директор захотел видеть там тебя.",
+          "model": "Two people had left the payments team, and I was asked to join it for six months. I liked it and stayed."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it without your manager: start with “I.”",
+            "ru": "Скажи, не упоминая начальника: начни с I."
+          },
+          "source": "My manager asked me to train two new developers.",
+          "model": "I was asked to train two new developers."
+        }
+      ],
+      "own": {
+        "en": "What did someone at work or at home want you to do this month?",
+        "ru": "О чём тебя просили в этом месяце на работе или дома?"
+      },
+      "examples": [
+        {
+          "en": "I was asked to keep it a secret, so please don't ask.",
+          "ru": "Меня просили держать это в секрете, так что не спрашивай."
+        },
+        {
+          "en": "She was asked to lead the project after only three months.",
+          "ru": "Уже через три месяца ей предложили вести проект."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.the-goal-was-to",
+      "kind": "pattern",
+      "form": "The goal was to …",
+      "variants": ["Our goal was to …", "The main goal was to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You're telling a new colleague why the team changed the checkout. What did you want to achieve? Fewer people leaving without paying.",
+          "ru": "Ты рассказываешь новому коллеге, зачем команда переделала оформление заказа. Чего вы хотели добиться? Чтобы меньше людей уходило, не заплатив.",
+          "answer": "The goal was to stop people from leaving without paying."
+        },
+        {
+          "en": "You didn't eat sugar for a month. A friend thinks you wanted to lose weight. No, you wanted better sleep. Explain.",
+          "ru": "Ты месяц не ел сахар. Друг думает, что ты хотел похудеть. Нет, ты хотел лучше спать. Объясни.",
+          "answer": "The goal was to sleep better, not to lose weight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "They closed the street to cars on Sundays. ___ get people walking again.",
+          "answer": "They closed the street to cars on Sundays. The goal was to get people walking again.",
+          "ru": "По воскресеньям улицу закрыли для машин. Цель была в том, чтобы люди снова ходили пешком."
+        },
+        {
+          "text": "We didn't want to win. Our ___ was to finish the race together.",
+          "answer": "We didn't want to win. Our goal was to finish the race together.",
+          "ru": "Мы не хотели победить. Наша цель была добежать до финиша вместе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks why your team spent a whole month on the size of the app. Many users had cheap phones, and you wanted it under twenty megabytes.",
+          "ru": "Интервьюер спрашивает, почему вы целый месяц занимались размером приложения. У многих были дешёвые телефоны, и вы хотели уложиться в двадцать мегабайт.",
+          "model": "A lot of our users had cheap phones with little storage. The goal was to get the app under twenty megabytes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something you started or changed this year. What did you want to achieve?",
+        "ru": "Расскажи о том, что ты начал или поменял в этом году. Чего ты хотел добиться?"
+      },
+      "examples": [
+        {
+          "en": "The goal was to raise money for a new playground.",
+          "ru": "Целью было собрать деньги на новую детскую площадку."
+        },
+        {
+          "en": "Our goal was to reply to every customer within a day.",
+          "ru": "Мы хотели отвечать каждому клиенту в течение дня."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.what-made-it-difficult-was",
+      "kind": "pattern",
+      "form": "What made it difficult was …",
+      "variants": [
+        "What made it so difficult was …",
+        "What made it hard was …",
+        "What made it even harder was …"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "After was, use a noun (the wind) or that + a sentence (that nobody spoke English). The whole start, What made it difficult, works as one block.",
+        "ru": "После was — существительное (the wind) или that + предложение (that nobody spoke English). «Трудно было из-за того, что…» Начало What made it difficult учи целиком, как один блок."
+      },
+      "cues": [
+        {
+          "en": "You put a new computer system into a hospital. Normal work, except for one thing: hospitals never close. Name the thing that caused the trouble.",
+          "ru": "Ты внедрял в больнице новую компьютерную систему. Обычная работа, если бы не одно: больницы никогда не закрываются. Назови, из-за чего было трудно.",
+          "answer": "What made it difficult was that the hospital never closes."
+        },
+        {
+          "en": "A friend asks why you didn't get to the top of an easy mountain. The path was fine, but the wind was terrible.",
+          "ru": "Друг спрашивает, почему ты не поднялся на простую гору. Тропа была нормальная, но дул страшный ветер.",
+          "answer": "The path was easy. What made it difficult was the wind."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The recipe has only four ingredients. ___ difficult was the timing.",
+          "answer": "The recipe has only four ingredients. What made it difficult was the timing.",
+          "ru": "В рецепте всего четыре ингредиента. Трудность была в том, чтобы всё сделать вовремя."
+        },
+        {
+          "text": "It was a tiny bug. ___ was that it only showed up on one phone.",
+          "answer": "It was a tiny bug. What made it difficult was that it only showed up on one phone.",
+          "ru": "Баг был крошечный. Трудно было потому, что он проявлялся только на одном телефоне."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Five new languages took you two months? Why?” One of them was Arabic: people read it from right to left, so every screen had to change.",
+          "ru": "«Пять новых языков — и два месяца? Почему?» Один из них был арабский: на нём читают справа налево, и пришлось менять каждый экран.",
+          "model": "What made it difficult was Arabic. People read it from right to left, so we had to mirror every screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember something that looked easy but wasn't. Explain why.",
+        "ru": "Вспомни что-то, что казалось лёгким, но таким не было. Объясни почему."
+      },
+      "examples": [
+        {
+          "en": "What made it difficult was the silence. Nobody told us anything.",
+          "ru": "Тяжелее всего было молчание. Нам никто ничего не говорил."
+        },
+        {
+          "en": "What made it even harder was that we'd never met in person.",
+          "ru": "Ещё труднее было оттого, что мы ни разу не виделись вживую."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.there-was-a-lot-at-stake",
+      "kind": "idiom",
+      "form": "There was a lot at stake",
+      "variants": ["There's a lot at stake", "a lot at stake", "at stake"],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "At stake = something important can be lost or won. You can also name it: Our reputation was at stake.",
+        "ru": "At stake — «на кону»: можно потерять или выиграть что-то важное. Можно назвать, что именно: Our reputation was at stake."
+      },
+      "cues": [
+        {
+          "en": "Why were you so nervous about one release? A mistake could cost you your biggest client and people's jobs. Explain.",
+          "ru": "Почему ты так нервничал из-за одного релиза? Ошибка могла стоить вам главного клиента и чьих-то рабочих мест. Объясни.",
+          "answer": "There was a lot at stake: our biggest client and people's jobs."
+        },
+        {
+          "en": "You're watching the last soccer game of the season. The losers will drop to a lower league. Explain why the players look so tense.",
+          "ru": "Ты смотришь последний матч сезона по футболу. Проигравшие вылетят в низшую лигу. Объясни, почему игроки так напряжены.",
+          "answer": "There's a lot at stake. The losers drop to a lower league."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The surgery took nine hours, and nobody talked. There was a lot at ___.",
+          "answer": "The surgery took nine hours, and nobody talked. There was a lot at stake.",
+          "ru": "Операция шла девять часов, и все молчали. На кону было слишком многое."
+        },
+        {
+          "text": "Don't rush this contract. ___: your money, your house and your name.",
+          "answer": "Don't rush this contract. There's a lot at stake: your money, your house and your name.",
+          "ru": "Не торопись с этим договором. На кону многое: твои деньги, дом и имя."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Why didn't you just send out the fix on Friday evening?” It was a bank app, and thousands of people were getting their salaries that weekend.",
+          "ru": "«Почему вы просто не выпустили исправление в пятницу вечером?» Это было банковское приложение, а в те выходные тысячи людей получали зарплату.",
+          "model": "There was a lot at stake. Thousands of people were getting their salaries that weekend, so we tested everything twice first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe an exam, a game or a decision where you could lose something important.",
+        "ru": "Опиши экзамен, матч или решение, когда ты мог потерять что-то важное."
+      },
+      "examples": [
+        {
+          "en": "He gets very quiet when there's a lot at stake.",
+          "ru": "Когда на кону многое, он становится очень тихим."
+        },
+        {
+          "en": "Our reputation was at stake, so we called every customer.",
+          "ru": "На кону была наша репутация, и мы обзвонили всех клиентов."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.we-only-had-to",
+      "kind": "pattern",
+      "form": "We only had … to …",
+      "variants": ["I only had … to …", "only had … to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Only goes before had. Then name what you had (two days, one person) and add to + verb.",
+        "ru": "Only ставь перед had. Потом назови, сколько было (two days, one person), и добавь to + глагол: «у нас было всего два дня, чтобы…»."
+      },
+      "cues": [
+        {
+          "en": "On Tuesday, you learned that you had a demo on Thursday. Tell how little time there was to prepare.",
+          "ru": "Во вторник ты узнал, что в четверг у вас демо. Скажи, как мало времени было на подготовку.",
+          "answer": "We only had two days to prepare the demo."
+        },
+        {
+          "en": "You and your wife had to change trains in Prague and run to another platform. There were seven minutes. Tell a friend about it.",
+          "ru": "Вам с женой надо было пересесть на другой поезд в Праге и добежать до другой платформы. Было семь минут. Расскажи другу.",
+          "answer": "We only had seven minutes to change trains."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The sale ended at nine, so we ___ an hour to choose a washing machine.",
+          "answer": "The sale ended at nine, so we only had an hour to choose a washing machine.",
+          "ru": "Распродажа заканчивалась в девять, и на выбор стиральной машины у нас был всего час."
+        },
+        {
+          "text": "The café opened on Monday. We ___ one weekend to paint the walls.",
+          "answer": "The café opened on Monday. We only had one weekend to paint the walls.",
+          "ru": "Кафе открывалось в понедельник. На покраску стен у нас были одни выходные."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend plays your little game and says the graphics are ugly. You made it at a 48-hour hackathon. Explain.",
+          "ru": "Друг играет в твою маленькую игру и говорит, что графика страшная. Ты сделал её на 48-часовом хакатоне. Объясни.",
+          "model": "I made it at a hackathon! We only had forty-eight hours to build it, and nobody on the team could draw."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you have very little time for something important? How did it go?",
+        "ru": "Когда у тебя было очень мало времени на что-то важное? Как всё прошло?"
+      },
+      "examples": [
+        {
+          "en": "I only had ten dollars to buy a present.",
+          "ru": "На подарок у меня было всего десять долларов."
+        },
+        {
+          "en": "We only had three people to serve a hundred guests.",
+          "ru": "Нас было всего трое на сотню гостей."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.i-was-new-to",
+      "kind": "pattern",
+      "form": "I was new to …",
+      "variants": ["was new to …", "were new to …", "I'm new to …", "he's new to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Here to is a preposition, so use a noun or a verb with -ing: new to the city, new to managing people.",
+        "ru": "To здесь — предлог, поэтому дальше существительное или глагол с -ing: new to the city, new to managing people. Не new in."
+      },
+      "cues": [
+        {
+          "en": "“Why did you ask so many questions on that project?” It was an insurance company, and you had no experience in that field.",
+          "ru": "«Почему вы задавали столько вопросов на том проекте?» Это была страховая компания, а опыта в этой области у тебя не было.",
+          "answer": "I was new to insurance, so I asked about everything."
+        },
+        {
+          "en": "A stranger on the street asks you the way to the museum. You moved here a week ago and don't know the streets yet.",
+          "ru": "Прохожий на улице спрашивает у тебя дорогу к музею. Ты переехал сюда неделю назад и ещё не знаешь улиц.",
+          "answer": "Sorry, I'm new to the city. I don't know the streets yet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She ___ skiing, so we chose the easiest slope.",
+          "answer": "She was new to skiing, so we chose the easiest slope.",
+          "ru": "Она только начинала кататься на лыжах, поэтому мы выбрали самый простой склон."
+        },
+        {
+          "text": "I'm ___ this app. Where do I find the settings?",
+          "answer": "I'm new to this app. Where do I find the settings?",
+          "ru": "Я первый раз в этом приложении. Где тут настройки?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're telling a mentor about your first month as a team lead. Before that, you'd just written code. Explain why giving feedback felt so hard.",
+          "ru": "Ты рассказываешь наставнику о своём первом месяце в роли тимлида. До этого ты только писал код. Объясни, почему давать обратную связь было так трудно.",
+          "model": "I was new to managing people. Code never gets upset, but people do, and I had no idea what to say."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you started doing recently that you don't know well yet?",
+        "ru": "Что ты недавно начал делать и пока плохо в этом разбираешься?"
+      },
+      "examples": [
+        {
+          "en": "Half the team was new to Kotlin, so we wrote a lot of code together.",
+          "ru": "Половина команды раньше не писала на Kotlin, поэтому мы много кода писали вместе."
+        },
+        {
+          "en": "Be patient with him. He's new to all this.",
+          "ru": "Будь с ним терпеливее. Ему всё это в новинку."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.were-complaining-about",
+      "kind": "pattern",
+      "form": "… were complaining about …",
+      "variants": [
+        "was complaining about …",
+        "is complaining about …",
+        "complaining about …",
+        "complained about …"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Complain about something, complain to someone: Users were complaining to support about the ads.",
+        "ru": "Жаловаться на что-то — complain about, а кому-то — complain to: Users were complaining to support about the ads."
+      },
+      "cues": [
+        {
+          "en": "How did you know that the new keyboard in your app was bad? From angry reviews: people hated the tiny buttons.",
+          "ru": "Как ты узнал, что новая клавиатура в приложении неудачная? Из злых отзывов: люди ненавидели крошечные кнопки.",
+          "answer": "Users were complaining about the tiny buttons in their reviews."
+        },
+        {
+          "en": "The hotel is next to a nightclub. You go to the front desk and see ten unhappy guests there. Tell your wife what it's about.",
+          "ru": "Отель рядом с ночным клубом. Ты подходишь к стойке, а там десять недовольных гостей. Расскажи жене, в чём дело.",
+          "answer": "Everyone is complaining about the noise from the club."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Parents ___ the school lunches, so the principal tried them herself.",
+          "answer": "Parents were complaining about the school lunches, so the principal tried them herself.",
+          "ru": "Родители жаловались на школьные обеды, и директриса попробовала их сама."
+        },
+        {
+          "text": "My uncle never stops ___ his neighbors.",
+          "answer": "My uncle never stops complaining about his neighbors.",
+          "ru": "Мой дядя без конца жалуется на соседей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Why did you decide to redo the search?” The support team got dozens of angry messages: people typed a product name and found nothing.",
+          "ru": "«Почему вы решили переделать поиск?» В поддержку приходили десятки злых сообщений: люди вводили название товара и ничего не находили.",
+          "model": "Users were complaining about the search. They typed the exact name of a product and got nothing."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What are people around you unhappy about these days: at work, at home, in your city?",
+        "ru": "Чем недовольны люди вокруг тебя в последнее время: на работе, дома, в городе?"
+      },
+      "examples": [
+        {
+          "en": "Drivers were complaining about the battery, so we checked the location less often.",
+          "ru": "Водители жаловались на батарею, поэтому мы стали реже запрашивать геолокацию."
+        },
+        {
+          "en": "He complained about the food and then ate two plates of it.",
+          "ru": "Он пожаловался на еду, а потом съел две тарелки."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.i-took-the-lead-on",
+      "kind": "collocation",
+      "form": "I took the lead on …",
+      "variants": ["took the lead on …", "take the lead on …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "You start organizing other people's work on something. You don't have to be the boss. After on, name the task.",
+        "ru": "«Взял на себя руководство»: начал организовывать работу других. Начальником для этого быть не нужно. После on — задача."
+      },
+      "cues": [
+        {
+          "en": "Everyone wanted a new design, but nobody was organizing the work. You began to do it yourself. Tell the interviewer.",
+          "ru": "Все хотели новый дизайн, но никто не организовывал работу. Ты сам начал это делать. Расскажи интервьюеру.",
+          "answer": "Nobody was organizing the redesign, so I took the lead on it."
+        },
+        {
+          "en": "Your apartment building needs a new elevator. Someone has to organize the neighbors and call companies. Offer yourself.",
+          "ru": "Вашему дому нужен новый лифт. Кто-то должен организовать соседей и обзвонить компании. Предложи себя.",
+          "answer": "I can take the lead on this. I'll start calling companies tomorrow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When our manager got sick, Priya ___ the festival and told everyone what to do.",
+          "answer": "When our manager got sick, Priya took the lead on the festival and told everyone what to do.",
+          "ru": "Когда наш руководитель заболел, Прия взяла фестиваль на себя и говорила всем, что делать."
+        },
+        {
+          "text": "I'd like to take the ___ on the next release, if that's okay with everyone.",
+          "answer": "I'd like to take the lead on the next release, if that's okay with everyone.",
+          "ru": "Я хотел бы вести следующий релиз, если никто не против."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Do you have any leadership experience?” You've never been a manager, but you planned the accessibility work in your app and trained the others.",
+          "ru": "«У вас есть опыт руководства?» Менеджером ты не был, но спланировал работу над доступностью приложения и обучил остальных.",
+          "model": "I've never been a manager, but I took the lead on accessibility. I planned the work and trained the other developers."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you organize other people, even though you weren't the boss?",
+        "ru": "Когда ты организовывал других, хотя и не был начальником?"
+      },
+      "examples": [
+        {
+          "en": "My sister took the lead on the wedding, and we just followed orders.",
+          "ru": "Свадьбой командовала сестра, а мы просто выполняли указания."
+        },
+        {
+          "en": "Who wants to take the lead on this?",
+          "ru": "Кто хочет за это взяться и всех организовать?"
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.insisted-on",
+      "kind": "pattern",
+      "form": "… insisted on …",
+      "variants": ["insists on …", "insist on …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "After on, use a noun or a verb with -ing: she insisted on paying. Not insisted to pay.",
+        "ru": "После on — существительное или глагол с -ing: she insisted on paying. Нельзя сказать insisted to pay."
+      },
+      "cues": [
+        {
+          "en": "A new colleague asks why the app is brown. Your team was against it, but the client demanded this color and didn't want to listen.",
+          "ru": "Новый коллега спрашивает, почему приложение коричневое. Ваша команда была против, но заказчик требовал этот цвет и не желал ничего слушать.",
+          "answer": "We were all against it, but the client insisted on brown."
+        },
+        {
+          "en": "You took out your card at the restaurant, but your grandpa wouldn't hear of it. He had to pay himself. Tell your wife.",
+          "ru": "В ресторане ты достал карту, но дедушка и слышать не хотел: платить должен он. Расскажи жене.",
+          "answer": "I took out my card, but Grandpa insisted on paying."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I said I could take a taxi, but she ___ driving me to the station.",
+          "answer": "I said I could take a taxi, but she insisted on driving me to the station.",
+          "ru": "Я сказал, что могу взять такси, но она настояла на том, чтобы отвезти меня на вокзал."
+        },
+        {
+          "text": "I felt fine, but the doctor insisted ___ one more test.",
+          "answer": "I felt fine, but the doctor insisted on one more test.",
+          "ru": "Чувствовал я себя хорошо, но врач настоял ещё на одном анализе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“Why did your app support such old phones?” A bus company ordered it. Its drivers had ten-year-old phones, and the company refused to buy new ones.",
+          "ru": "«Почему ваше приложение поддерживало такие старые телефоны?» Его заказала автобусная компания. У водителей были телефоны десятилетней давности, а покупать новые она отказалась.",
+          "model": "The client insisted on it. Their drivers had ten-year-old phones, and nobody was going to buy new ones."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "She insisted to pay for the tickets.",
+          "model": "She insisted on paying for the tickets."
+        }
+      ],
+      "own": {
+        "en": "Tell about someone who really wanted to do things their way and didn't listen to you.",
+        "ru": "Расскажи о ком-то, кто непременно хотел сделать по-своему и тебя не слушал."
+      },
+      "examples": [
+        {
+          "en": "He insisted on carrying all the bags himself.",
+          "ru": "Он настоял на том, что все сумки понесёт сам."
+        },
+        {
+          "en": "The bank insists on a security check before every release.",
+          "ru": "Банк требует проверку безопасности перед каждым релизом."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.we-were-short-on",
+      "kind": "pattern",
+      "form": "We were short on …",
+      "variants": [
+        "We're short on …",
+        "was short on …",
+        "were short on …",
+        "I'm short on …",
+        "he's short on …"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Short on = you have some, but not enough: short on time, money, people. You can also say short of. Not about a person's height.",
+        "ru": "«Не хватает»: что-то есть, но мало — short on time, money, people. Можно и short of. К росту отношения не имеет."
+      },
+      "cues": [
+        {
+          "en": "“Why is there no documentation for this project?” You had very little time then. Answer honestly.",
+          "ru": "«Почему к этому проекту нет документации?» Времени тогда было совсем мало. Ответь честно.",
+          "answer": "We were short on time, so we skipped it."
+        },
+        {
+          "en": "You're making pancakes for six people, but there's just one egg and a little milk. Tell your wife about the problem.",
+          "ru": "Ты делаешь блины на шестерых, а в холодильнике одно яйцо и капля молока. Скажи жене, в чём проблема.",
+          "answer": "We're short on eggs and milk. Can you run to the store?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The hotel ___ staff that summer, so the owner made the beds herself.",
+          "answer": "The hotel was short on staff that summer, so the owner made the beds herself.",
+          "ru": "Тем летом в отеле не хватало персонала, и хозяйка сама заправляла кровати."
+        },
+        {
+          "text": "I'm ___ cash this week. Can I pay you back on Monday?",
+          "answer": "I'm short on cash this week. Can I pay you back on Monday?",
+          "ru": "На этой неделе у меня туго с деньгами. Можно я верну в понедельник?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A small charity wanted a big mobile app, but it had almost no money. Tell a friend why you made them a simple website.",
+          "ru": "Небольшой благотворительный фонд хотел большое мобильное приложение, но денег у него почти не было. Расскажи другу, почему ты сделал им простой сайт.",
+          "model": "They were short on money, so I built them a simple website. It does almost everything they need."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What don't you have enough of these days: time, sleep, space, money? Why?",
+        "ru": "Чего тебе сейчас недостаёт: времени, сна, места, денег? Почему?"
+      },
+      "examples": [
+        {
+          "en": "He's short on patience before his first coffee.",
+          "ru": "До первой чашки кофе терпения у него маловато."
+        },
+        {
+          "en": "We were short on testers, so everyone tested.",
+          "ru": "Тестировщиков не хватало, поэтому тестировали все."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.nobody-knew-why",
+      "kind": "pattern",
+      "form": "Nobody knew why …",
+      "variants": ["nobody knew why", "no one knew why"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "One negative is enough: nobody knew. After why, use normal word order without did: nobody knew why it crashed.",
+        "ru": "Одного отрицания достаточно: nobody knew, а не nobody didn't know. После why — прямой порядок слов без did: nobody knew why it crashed."
+      },
+      "cues": [
+        {
+          "en": "Every night at three, your server stopped working. The whole company looked for the reason, but it was a mystery. Tell the story.",
+          "ru": "Каждую ночь в три ваш сервер переставал работать. Вся компания искала причину, но это оставалось загадкой. Расскажи.",
+          "answer": "Every night at three, the server went down, and nobody knew why."
+        },
+        {
+          "en": "Your flight was late. You asked the crew and the information desk for the reason, but they had no idea. Tell a friend.",
+          "ru": "Твой рейс задержали. Ты спрашивал о причине экипаж и справочную, но они понятия не имели. Расскажи другу.",
+          "answer": "Nobody knew why the flight was late, not even the crew."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "One morning, the lake was pink, and ___.",
+          "answer": "One morning, the lake was pink, and nobody knew why.",
+          "ru": "Однажды утром озеро стало розовым, и никто не знал почему."
+        },
+        {
+          "text": "___ the old man always wore two hats, and nobody asked him.",
+          "answer": "Nobody knew why the old man always wore two hats, and nobody asked him.",
+          "ru": "Никто не знал, почему старик всегда носит две шляпы, но и спросить не решались."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're telling your most interesting bug story. Orders from one small town never arrived, and for weeks it was a mystery to the whole team.",
+          "ru": "Ты рассказываешь о самом интересном баге. Заказы из одного маленького городка не доходили, и несколько недель это было загадкой для всей команды.",
+          "model": "Orders from one small town never reached us, and nobody knew why. The town had an apostrophe in its name!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix two mistakes.",
+            "ru": "Исправь две ошибки."
+          },
+          "source": "Nobody didn't know why did the app crash.",
+          "model": "Nobody knew why the app crashed."
+        }
+      ],
+      "own": {
+        "en": "Tell about something strange that happened and that people couldn't explain.",
+        "ru": "Расскажи о чём-то странном, чему люди не могли найти объяснения."
+      },
+      "examples": [
+        {
+          "en": "Nobody knew why the dog was afraid of the blue chair.",
+          "ru": "Никто не знал, почему собака боится синего стула."
+        },
+        {
+          "en": "Sales dropped in May, and no one knew why.",
+          "ru": "В мае продажи упали, и никто не понимал почему."
+        }
+      ]
+    },
+    {
+      "id": "star-situation-and-task.a-high-pressure-situation",
+      "kind": "collocation",
+      "form": "It was a high-pressure situation",
+      "variants": ["a high-pressure situation", "high-pressure situations", "high-pressure"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "The site was down during a live TV show, and the director was standing behind you. Describe in one phrase how tense and stressful that moment was.",
+          "ru": "Сайт упал во время прямого эфира, а за спиной у тебя стоял директор. Опиши одной фразой, насколько напряжённым был этот момент.",
+          "answer": "It was a high-pressure situation. The site was down, and the director was standing right behind me."
+        },
+        {
+          "en": "Your friend is an emergency doctor. Every second counts, everyone is stressed, but she never panics. Tell her you admire that.",
+          "ru": "Твоя подруга — врач скорой помощи. Важна каждая секунда, все на нервах, но она никогда не паникует. Скажи, что ты этим восхищаешься.",
+          "answer": "I don't know how you stay so calm in high-pressure situations."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The pilot had ninety seconds to decide. It was a ___ situation, but his voice never changed.",
+          "answer": "The pilot had ninety seconds to decide. It was a high-pressure situation, but his voice never changed.",
+          "ru": "У пилота было девяносто секунд на решение. Напряжение было огромное, но голос у него не дрогнул."
+        },
+        {
+          "text": "I waited tables for five years, so I'm used to high-___ situations.",
+          "answer": "I waited tables for five years, so I'm used to high-pressure situations.",
+          "ru": "Я пять лет проработал официантом, так что к стрессовым ситуациям привык."
+        }
+      ],
+      "situations": [
+        {
+          "en": "“How do you act when everything goes wrong?” You once fixed a live concert stream while ten thousand people were watching. Describe it.",
+          "ru": "«Как вы действуете, когда всё идёт не так?» Однажды ты чинил трансляцию концерта, пока её смотрели десять тысяч человек. Опиши это.",
+          "model": "Once I had to fix a live concert stream with ten thousand people watching. It was a high-pressure situation, but I wrote a short list and followed it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a moment when everyone was looking at you and you had to act fast. What did you do?",
+        "ru": "Вспомни момент, когда все смотрели на тебя и действовать надо было быстро. Что ты сделал?"
+      },
+      "examples": [
+        {
+          "en": "Some people do their best work in high-pressure situations.",
+          "ru": "Некоторые лучше всего работают именно в стрессовых ситуациях."
+        },
+        {
+          "en": "It was a high-pressure situation, but nobody shouted.",
+          "ru": "Обстановка была напряжённая, но никто не кричал."
+        }
+      ]
+    }
+  ]
+}

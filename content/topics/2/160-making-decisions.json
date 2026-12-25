@@ -1,0 +1,1212 @@
+{
+  "id": "making-decisions",
+  "stage": 2,
+  "order": 160,
+  "title": {
+    "en": "Making decisions",
+    "ru": "Принятие решений"
+  },
+  "benefit": {
+    "en": "Talk through options, make up your mind and explain past choices — in daily life and when interviewers ask “Why did you choose…?”.",
+    "ru": "Обсуждать варианты, принимать решения и объяснять прошлый выбор — в жизни и когда на собеседовании спрашивают «Почему вы выбрали…?»."
+  },
+  "items": [
+    {
+      "id": "making-decisions.make-a-decision",
+      "kind": "collocation",
+      "form": "make a decision",
+      "variants": ["made a decision", "making a decision", "makes a decision", "make the decision", "made the decision", "make decisions", "making decisions"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In American English, you make a decision. Accept a decision means agreeing with someone else's, and take a decision is British. Make up your mind is the casual version.",
+        "ru": "В американском английском решение «делают»: make a decision. Accept a decision — согласиться с чужим решением, а take a decision — британский вариант. Разговорный аналог — make up your mind."
+      },
+      "cues": [
+        {
+          "en": "Your friend has been choosing a sofa for a month. Tell them it's time to choose.",
+          "ru": "Друг уже месяц выбирает диван. Скажи, что пора определиться.",
+          "answer": "Come on, it's been a month. You need to make a decision."
+        },
+        {
+          "en": "At an interview: “Tell me about a time you had to decide quickly.” Start your answer.",
+          "ru": "На собеседовании: «Расскажите о случае, когда пришлось решать быстро». Начни ответ.",
+          "answer": "During one release, I had to make a decision in ten minutes: roll back or fix forward."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need to ___ by Friday.",
+          "answer": "We need to make a decision by Friday.",
+          "ru": "Нам нужно принять решение до пятницы."
+        },
+        {
+          "text": "I ___ the decision to leave, and I don't regret it.",
+          "answer": "I made the decision to leave, and I don't regret it.",
+          "ru": "Я принял решение уйти и не жалею об этом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team has discussed two designs for an hour. You're the lead. Close the discussion.",
+          "ru": "Команда час обсуждает два варианта дизайна. Ты тимлид. Заверши обсуждение.",
+          "model": "Okay, we've heard everyone. Let's make a decision now and move on."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I need to accept a decision about the job offer.",
+          "model": "I need to make a decision about the job offer."
+        }
+      ],
+      "own": {
+        "en": "Talk about a big choice you made in the last year.",
+        "ru": "Расскажи о важном выборе, который ты сделал за последний год."
+      },
+      "examples": [
+        {
+          "en": "Don't make a decision when you're angry.",
+          "ru": "Не принимай решений, когда злишься."
+        },
+        {
+          "en": "Who makes the final decision on the tech stack?",
+          "ru": "Кто принимает окончательное решение по стеку технологий?"
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.weigh-the-options",
+      "kind": "collocation",
+      "form": "weigh the options",
+      "variants": ["weighed the options", "weighing the options", "weigh … options", "weighed … options", "weighing … options"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks if you'll accept the job offer. You need a few days to compare everything carefully.",
+          "ru": "Друг спрашивает, примешь ли ты предложение о работе. Тебе нужно несколько дней, чтобы всё обдумать и сравнить.",
+          "answer": "I'm not sure yet. I'm still weighing my options."
+        },
+        {
+          "en": "At an interview, explain how you chose a database: you compared several carefully before deciding.",
+          "ru": "На собеседовании объясни, как вы выбирали базу данных: вы тщательно сравнили несколько вариантов, прежде чем решить.",
+          "answer": "We weighed the options carefully and went with the one our team knew best."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Take your time and ___ before you sign anything.",
+          "answer": "Take your time and weigh your options before you sign anything.",
+          "ru": "Не торопись и всё взвесь, прежде чем что-то подписывать."
+        },
+        {
+          "text": "After ___ the options, we decided to stay.",
+          "answer": "After weighing the options, we decided to stay.",
+          "ru": "Взвесив все варианты, мы решили остаться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks why you haven't chosen an analytics tool yet. Explain that you're comparing three and need two more days.",
+          "ru": "Менеджер спрашивает, почему ты ещё не выбрал инструмент аналитики. Объясни, что сравниваешь три варианта и нужно ещё два дня.",
+          "model": "I'm still weighing the options. There are three good ones, and I'll have a recommendation by Wednesday."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a choice you're facing now. Say what you're comparing.",
+        "ru": "Вспомни выбор, который стоит перед тобой сейчас. Скажи, что с чем ты сравниваешь."
+      },
+      "examples": [
+        {
+          "en": "She weighed her options and decided to stay.",
+          "ru": "Она всё взвесила и решила остаться."
+        },
+        {
+          "en": "We weighed the options: build it ourselves or buy a ready-made SDK.",
+          "ru": "Мы взвесили варианты: написать самим или купить готовый SDK."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.make-up-mind",
+      "kind": "idiom",
+      "form": "make up … mind",
+      "variants": ["made up … mind", "making up … mind", "makes up … mind", "make … mind up", "made … mind up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A waiter is waiting while you're staring at the menu. Say you still can't choose.",
+          "ru": "Официант ждёт, а ты всё смотришь в меню. Скажи, что никак не можешь выбрать.",
+          "answer": "Sorry, I can't make up my mind. Two more minutes?"
+        },
+        {
+          "en": "A friend asks if you've decided where to go on vacation. You have: Portugal.",
+          "ru": "Друг спрашивает, решил ли ты, куда поехать в отпуск. Решил: в Португалию.",
+          "answer": "Yes, I've made up my mind. Portugal."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Have you ___ about the job offer yet?",
+          "answer": "Have you made up your mind about the job offer yet?",
+          "ru": "Ты уже решил насчёт предложения о работе?"
+        },
+        {
+          "text": "The client can't ___ about the colors.",
+          "answer": "The client can't make up their mind about the colors.",
+          "ru": "Заказчик никак не определится с цветами."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team asks if you'll take the tech lead role. You've thought about it all week and finally decided: yes.",
+          "ru": "Команда спрашивает, возьмёшь ли ты роль техлида. Ты думал всю неделю и наконец решил: да.",
+          "model": "I've made up my mind. I'll take it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a kind of choice you always find hard, like food or clothes.",
+        "ru": "Назови тип выбора, который тебе всегда даётся с трудом, — например, еда или одежда."
+      },
+      "examples": [
+        {
+          "en": "Make up your mind! Pizza or sushi?",
+          "ru": "Решай уже! Пицца или суши?"
+        },
+        {
+          "en": "I made up my mind to learn Kotlin properly this year.",
+          "ru": "Я твёрдо решил в этом году как следует выучить Kotlin."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.ill-sleep-on-it",
+      "kind": "formula",
+      "form": "I'll sleep on it",
+      "variants": ["I will sleep on it", "sleep on it", "slept on it"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A car seller pushes you to buy today. Say you want to think until tomorrow.",
+          "ru": "Продавец машин торопит купить сегодня. Скажи, что хочешь подумать до завтра.",
+          "answer": "Thanks, but I'll sleep on it and call you tomorrow."
+        },
+        {
+          "en": "Your manager offers you a new project at the end of the day. You'd like to think overnight.",
+          "ru": "Под конец дня менеджер предлагает тебе новый проект. Ты хочешь подумать до утра.",
+          "answer": "Sounds interesting. Can I sleep on it and let you know tomorrow?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's a big decision. ___ and decide in the morning.",
+          "answer": "It's a big decision. I'll sleep on it and decide in the morning.",
+          "ru": "Это серьёзное решение. Утро вечера мудренее — решу завтра."
+        },
+        {
+          "text": "Don't answer now. ___ on it.",
+          "answer": "Don't answer now. Sleep on it.",
+          "ru": "Не отвечай сейчас. Подумай до утра."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter makes you an offer on the phone and asks for an answer right now. Politely ask for a day.",
+          "ru": "Рекрутер по телефону делает тебе предложение и просит ответить сразу. Вежливо попроси день.",
+          "model": "Thank you, I'm really happy to hear that. I'd like to sleep on it. Can I get back to you tomorrow?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a decision you made after thinking about it overnight. Was it a good idea?",
+        "ru": "Вспомни решение, которое ты принял, подумав до утра. Хорошо ли получилось?"
+      },
+      "examples": [
+        {
+          "en": "I slept on it, and I still want to do it.",
+          "ru": "Я подумал ночь — и всё равно хочу это сделать."
+        },
+        {
+          "en": "Let's sleep on it and decide at stand-up.",
+          "ru": "Давай подумаем до утра и решим на стендапе."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.im-having-second-thoughts",
+      "kind": "idiom",
+      "form": "I'm having second thoughts",
+      "variants": ["I am having second thoughts", "having second thoughts", "had second thoughts", "have second thoughts"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You booked a trip to a very hot country in August. Now you're not sure it was a good idea.",
+          "ru": "Ты забронировал поездку в очень жаркую страну на август. Теперь сомневаешься, что это была хорошая идея.",
+          "answer": "I'm having second thoughts about this trip. August will be too hot."
+        },
+        {
+          "en": "Your team agreed to a big rewrite last week. Now you doubt it. Say so honestly.",
+          "ru": "На прошлой неделе команда согласилась на большую переделку. Теперь ты сомневаешься. Скажи об этом честно.",
+          "answer": "To be honest, I'm having second thoughts about the rewrite."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She was going to sell the house, but now she's ___.",
+          "answer": "She was going to sell the house, but now she's having second thoughts.",
+          "ru": "Она собиралась продать дом, но теперь засомневалась."
+        },
+        {
+          "text": "I'm having second ___ about the new framework. It's still in beta.",
+          "answer": "I'm having second thoughts about the new framework. It's still in beta.",
+          "ru": "Что-то я засомневался насчёт нового фреймворка: он ещё в бете."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You agreed to a friend's five-day hike. Now you're worried you're not fit enough. Call them.",
+          "ru": "Ты согласился на пятидневный поход с другом. Теперь переживаешь, что не потянешь. Позвони ему.",
+          "model": "Hey, I'm having second thoughts. Five days is a lot for me. Could we do three?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a decision you were sure about at first and then started to doubt.",
+        "ru": "Назови решение, в котором ты сначала был уверен, а потом засомневался."
+      },
+      "examples": [
+        {
+          "en": "Are you having second thoughts?",
+          "ru": "Ты что, засомневался?"
+        },
+        {
+          "en": "We had second thoughts and kept the old login screen.",
+          "ru": "Мы засомневались и оставили старый экран входа."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.go-back-and-forth",
+      "kind": "idiom",
+      "form": "go back and forth",
+      "variants": ["went back and forth", "going back and forth", "goes back and forth", "back and forth"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks how long it took to choose your apartment. You kept changing your mind for weeks.",
+          "ru": "Друг спрашивает, сколько ты выбирал квартиру. Несколько недель ты постоянно менял мнение.",
+          "answer": "Weeks! I went back and forth between two places."
+        },
+        {
+          "en": "At an interview, describe how hard it was to choose between two architectures.",
+          "ru": "На собеседовании опиши, как непросто было выбрать между двумя архитектурами.",
+          "answer": "We went back and forth for a while, but in the end we picked the simpler one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've been ___ on this for days. I just can't decide.",
+          "answer": "I've been going back and forth on this for days. I just can't decide.",
+          "ru": "Я который день мечусь. Никак не могу решить."
+        },
+        {
+          "text": "The team went ___ and forth about the name of the app.",
+          "answer": "The team went back and forth about the name of the app.",
+          "ru": "Команда долго спорила о названии приложения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your partner asks why you haven't bought the new phone yet. You keep switching between two models.",
+          "ru": "Партнёр спрашивает, почему ты до сих пор не купил новый телефон. Ты всё мечешься между двумя моделями.",
+          "model": "I keep going back and forth between the two. Each one has something the other doesn't."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a choice you kept changing your mind about.",
+        "ru": "Расскажи о выборе, в котором ты постоянно менял мнение."
+      },
+      "examples": [
+        {
+          "en": "After a lot of back and forth, we agreed on a date.",
+          "ru": "После долгих обсуждений мы договорились о дате."
+        },
+        {
+          "en": "We went back and forth on the API design for a week.",
+          "ru": "Мы неделю спорили о дизайне API."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.its-still-up-in-the-air",
+      "kind": "idiom",
+      "form": "It's still up in the air",
+      "variants": ["It is still up in the air", "It's up in the air", "up in the air"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if your family is going abroad for New Year. Nothing is decided yet.",
+          "ru": "Друг спрашивает, поедете ли вы всей семьёй за границу на Новый год. Ещё ничего не решено.",
+          "answer": "It's still up in the air. We'll know next week."
+        },
+        {
+          "en": "At stand-up, someone asks about the release date. It depends on the client and isn't fixed yet.",
+          "ru": "На стендапе спрашивают о дате релиза. Она зависит от заказчика и пока не определена.",
+          "answer": "The release date is still up in the air. We're waiting for the client."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our summer plans are still ___.",
+          "answer": "Our summer plans are still up in the air.",
+          "ru": "Наши планы на лето пока под вопросом."
+        },
+        {
+          "text": "___. Nobody knows if the project will get funding.",
+          "answer": "It's still up in the air. Nobody knows if the project will get funding.",
+          "ru": "Пока ничего не ясно: никто не знает, дадут ли проекту деньги."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, they ask when you could start. You're waiting for an answer from your current company. Explain honestly.",
+          "ru": "В конце собеседования спрашивают, когда вы сможете выйти. Ты ждёшь ответа от текущей компании. Объясни честно.",
+          "model": "My start date is still up in the air. I'm waiting to hear how long my notice period will be."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something in your life that isn't decided yet.",
+        "ru": "Назови то, что в твоей жизни ещё не решено."
+      },
+      "examples": [
+        {
+          "en": "Everything's up in the air until we get the visa.",
+          "ru": "Пока не получим визу, всё под вопросом."
+        },
+        {
+          "en": "The new design is still up in the air.",
+          "ru": "Новый дизайн пока не утверждён."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.its-a-tough-call",
+      "kind": "formula",
+      "form": "It's a tough call",
+      "variants": ["a tough call", "a hard call"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks if they should take a higher salary or a shorter commute. Say it's not an easy choice.",
+          "ru": "Друг спрашивает, выбрать ли зарплату побольше или дорогу покороче. Скажи, что выбор непростой.",
+          "answer": "Hmm, it's a tough call. What matters more to you?"
+        },
+        {
+          "en": "Your manager asks: delay the release or ship with a known minor bug. Say it's hard, then choose.",
+          "ru": "Менеджер спрашивает: отложить релиз или выпустить с известным мелким багом. Скажи, что решить трудно, и выбери.",
+          "answer": "It's a tough call, but I'd ship it and fix the bug next week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Both candidates are great. ___.",
+          "answer": "Both candidates are great. It's a tough call.",
+          "ru": "Оба кандидата отличные. Выбрать будет трудно."
+        },
+        {
+          "text": "It was a ___ call, but we decided to cancel the trip.",
+          "answer": "It was a tough call, but we decided to cancel the trip.",
+          "ru": "Решение далось нелегко, но мы отменили поездку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Have you ever had to cut a feature before a deadline?” Start by saying the decision wasn't easy.",
+          "ru": "На собеседовании: «Вам приходилось убирать фичу перед дедлайном?» Начни с того, что решение было непростым.",
+          "model": "Yes, and it was a tough call. We cut offline mode to make the launch date."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a hard choice you had to make recently.",
+        "ru": "Расскажи о трудном выборе, который тебе недавно пришлось сделать."
+      },
+      "examples": [
+        {
+          "en": "Beach or mountains? That's a tough call.",
+          "ru": "Море или горы? Сложный выбор."
+        },
+        {
+          "en": "It was a tough call, but rolling back was the right thing to do.",
+          "ru": "Решение было трудным, но откатиться было правильно."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.make-the-call",
+      "kind": "collocation",
+      "form": "make the call",
+      "variants": ["made the call", "making the call", "makes the call"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Make the call means make the final decision, often a hard one: The manager made the call to delay the launch. The context shows it's not about phoning. A judgment call is a decision based on your own opinion, not on clear rules.",
+        "ru": "Make the call — принять окончательное, часто трудное решение: The manager made the call to delay the launch. По контексту понятно, что речь не о звонке. A judgment call — решение на своё усмотрение, без чётких правил."
+      },
+      "cues": [
+        {
+          "en": "Your team can't agree on which bug to fix first. You're the lead. Say you'll decide.",
+          "ru": "Команда не может договориться, какой баг чинить первым. Ты лид. Скажи, что решишь сам.",
+          "answer": "Okay, I'll make the call. We fix the payment bug first."
+        },
+        {
+          "en": "Friends argue about where to eat. Ask the friend whose birthday it is to decide.",
+          "ru": "Друзья спорят, где поесть. Попроси решить того, у кого день рождения.",
+          "answer": "It's your birthday, so you make the call."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Someone has to ___, and it looks like it's me.",
+          "answer": "Someone has to make the call, and it looks like it's me.",
+          "ru": "Кто-то должен принять решение, и, похоже, это буду я."
+        },
+        {
+          "text": "In the end, the manager ___ the call to delay the launch.",
+          "answer": "In the end, the manager made the call to delay the launch.",
+          "ru": "В итоге менеджер принял решение перенести запуск."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time you took responsibility.” Describe deciding to roll back a release at night.",
+          "ru": "На собеседовании: «Расскажите, когда вы взяли на себя ответственность». Опиши, как ночью решил откатить релиз.",
+          "model": "One night, crashes jumped after a release, and nobody senior was online. I made the call to roll back and wrote up why the next morning."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a time when you had to make the final choice for a group.",
+        "ru": "Расскажи, как тебе пришлось сделать окончательный выбор за всю группу."
+      },
+      "examples": [
+        {
+          "en": "I can't make the call alone. Let me ask the team.",
+          "ru": "Я не могу решить это один. Дай посоветуюсь с командой."
+        },
+        {
+          "en": "Who's making the call on the new design?",
+          "ru": "Кто принимает решение по новому дизайну?"
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.it-comes-down-to",
+      "kind": "pattern",
+      "form": "It comes down to …",
+      "variants": ["It all comes down to …", "comes down to …", "came down to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks why you chose your apartment. In the end, the only thing that mattered was the location.",
+          "ru": "Друг спрашивает, почему ты выбрал эту квартиру. В итоге значение имело только расположение.",
+          "answer": "In the end, it came down to location."
+        },
+        {
+          "en": "At an interview: “How do you choose a library?” Say the most important thing for you is how well it's supported.",
+          "ru": "На собеседовании: «Как вы выбираете библиотеку?» Скажи, что главное для тебя — насколько она поддерживается.",
+          "answer": "For me, it comes down to support. Is it updated? Do people answer issues?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ money. We just can't afford it right now.",
+          "answer": "It comes down to money. We just can't afford it right now.",
+          "ru": "Всё упирается в деньги: сейчас мы просто не можем себе это позволить."
+        },
+        {
+          "text": "It all ___ to what the users actually need.",
+          "answer": "It all comes down to what the users actually need.",
+          "ru": "Всё сводится к тому, что на самом деле нужно пользователям."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how you and your partner chose between two cities to live in. Say what it finally depended on.",
+          "ru": "Друг спрашивает, как вы с партнёром выбирали между двумя городами для жизни. Скажи, от чего всё в итоге зависело.",
+          "model": "It came down to jobs. There were simply more good jobs in the second city."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a recent decision. Say what it really depended on in the end.",
+        "ru": "Вспомни недавнее решение. Скажи, от чего оно на самом деле зависело в итоге."
+      },
+      "examples": [
+        {
+          "en": "Success often comes down to consistency.",
+          "ru": "Успех часто зависит прежде всего от постоянства."
+        },
+        {
+          "en": "Choosing between the two frameworks came down to team experience.",
+          "ru": "Выбор между двумя фреймворками в итоге определил опыт команды."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.the-deciding-factor-was",
+      "kind": "collocation",
+      "form": "The deciding factor was …",
+      "variants": ["The deciding factor is …", "the deciding factor", "a deciding factor"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks why you bought this car and not the other one. The safety rating decided it.",
+          "ru": "Друг спрашивает, почему ты купил эту машину, а не другую. Решили оценки безопасности.",
+          "answer": "The deciding factor was safety. It got the best rating."
+        },
+        {
+          "en": "At an interview, they ask why you accepted your last job offer. The team decided it for you.",
+          "ru": "На собеседовании спрашивают, почему вы приняли прошлое предложение. Всё решила команда.",
+          "answer": "The deciding factor was the team. I really liked the people I met."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the price. Everything else was about the same.",
+          "answer": "The deciding factor was the price. Everything else was about the same.",
+          "ru": "Решающим фактором стала цена: всё остальное было примерно одинаковым."
+        },
+        {
+          "text": "For us, the ___ factor is offline support.",
+          "answer": "For us, the deciding factor is offline support.",
+          "ru": "Для нас решающий фактор — работа без интернета."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you choose Kotlin Multiplatform?” Name the one thing that tipped the decision.",
+          "ru": "На собеседовании: «Почему вы выбрали Kotlin Multiplatform?» Назови то, что решило дело.",
+          "model": "The deciding factor was sharing business logic with iOS. We could keep native UI on both platforms."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a recent choice and the one thing that tipped it.",
+        "ru": "Назови недавний выбор и то, что в итоге его решило."
+      },
+      "examples": [
+        {
+          "en": "The deciding factor was the school nearby.",
+          "ru": "Решающим стала школа рядом."
+        },
+        {
+          "en": "Battery life is often a deciding factor for users.",
+          "ru": "Время работы батареи часто решает для пользователей."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.rule-out",
+      "kind": "phrasal",
+      "form": "rule … out",
+      "variants": ["ruled … out", "ruling … out", "rules … out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You're choosing a vacation spot. One country needs a visa that takes months. Say it's no longer an option.",
+          "ru": "Вы выбираете, где отдохнуть. Для одной страны нужна виза, которую ждать месяцами. Скажи, что этот вариант отпадает.",
+          "answer": "The visa takes months, so we can rule that out."
+        },
+        {
+          "en": "You're debugging. You've checked the network, and it's fine. Tell the team.",
+          "ru": "Ты отлаживаешь. Сеть проверил, с ней всё в порядке. Скажи команде.",
+          "answer": "I've ruled out the network. The requests are fine."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We can ___ the cheapest plan. It has no support at all.",
+          "answer": "We can rule out the cheapest plan. It has no support at all.",
+          "ru": "Самый дешёвый тариф отпадает: поддержки там нет вообще."
+        },
+        {
+          "text": "The doctor ___ anything serious.",
+          "answer": "The doctor ruled out anything serious.",
+          "ru": "Врач исключил что-либо серьёзное."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you explain how you found a memory leak. Say which causes you excluded first.",
+          "ru": "На собеседовании ты рассказываешь, как искал утечку памяти. Скажи, какие причины исключил сначала.",
+          "model": "First, I ruled out the images. Then I checked the listeners and found one that was never removed."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a choice you're making. Name one option you've already crossed off and why.",
+        "ru": "Вспомни выбор, который ты сейчас делаешь. Назови вариант, который уже отпал, и почему."
+      },
+      "examples": [
+        {
+          "en": "I wouldn't rule it out.",
+          "ru": "Я бы не исключал такой вариант."
+        },
+        {
+          "en": "Let's rule out the simple causes first.",
+          "ru": "Давайте сначала исключим простые причины."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.decide-against",
+      "kind": "pattern",
+      "form": "decide against …",
+      "variants": ["decided against …", "deciding against …", "decides against …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Decide against + noun or -ing means choose not to do it: We decided against moving. It means the same as decided not to move and is very common when explaining choices.",
+        "ru": "Decide against + существительное или -ing — решить этого не делать: We decided against moving. То же, что decided not to move; очень часто звучит, когда объясняют свой выбор."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you bought the expensive watch you liked. You thought about it and didn't.",
+          "ru": "Друг спрашивает, купил ли ты дорогие часы, которые тебе понравились. Ты подумал и не стал.",
+          "answer": "I decided against it. It was way too much money."
+        },
+        {
+          "en": "At an interview: “Did you consider a full rewrite?” Say you considered it but chose not to.",
+          "ru": "На собеседовании: «Вы рассматривали полное переписывание?» Скажи, что рассматривали, но отказались.",
+          "answer": "We did, but we decided against a full rewrite. It was too risky."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ a big wedding and just had dinner with family.",
+          "answer": "We decided against a big wedding and just had dinner with family.",
+          "ru": "Мы отказались от пышной свадьбы и просто поужинали с семьёй."
+        },
+        {
+          "text": "In the end, they decided ___ using that library.",
+          "answer": "In the end, they decided against using that library.",
+          "ru": "В итоге они решили не использовать эту библиотеку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague asks why the app still has no tablet layout. Your team discussed it and chose not to do it this quarter.",
+          "ru": "Коллега спрашивает, почему у приложения до сих пор нет версии для планшетов. Команда обсуждала это и решила в этом квартале не делать.",
+          "model": "We talked about it, but we decided against it this quarter. Payments were a bigger priority."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about something you almost did, but then chose not to.",
+        "ru": "Расскажи о том, что ты почти сделал, но потом передумал."
+      },
+      "examples": [
+        {
+          "en": "I decided against taking the car. Parking there is a nightmare.",
+          "ru": "Я решил не брать машину: с парковкой там кошмар."
+        },
+        {
+          "en": "We decided against push notifications for now.",
+          "ru": "От push-уведомлений мы пока отказались."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.rush-into",
+      "kind": "phrasal",
+      "form": "rush into …",
+      "variants": ["rushed into …", "rushing into …", "rushes into …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend wants to quit their job tomorrow after one bad day. Advise them to wait.",
+          "ru": "Друг хочет уволиться завтра после одного плохого дня. Посоветуй подождать.",
+          "answer": "Don't rush into anything. Wait a week and see how you feel."
+        },
+        {
+          "en": "Your team wants to switch to a brand-new framework right away. Suggest testing it first.",
+          "ru": "Команда хочет сразу перейти на совсем новый фреймворк. Предложи сначала его проверить.",
+          "answer": "Let's not rush into it. We could try it on one small screen first."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't want to ___ buying a house.",
+          "answer": "I don't want to rush into buying a house.",
+          "ru": "Не хочу спешить с покупкой дома."
+        },
+        {
+          "text": "We ___ the migration, and now we're paying for it.",
+          "answer": "We rushed into the migration, and now we're paying for it.",
+          "ru": "Мы поспешили с миграцией и теперь расплачиваемся."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you'd accept an offer on the spot. Say you prefer to think big decisions through.",
+          "ru": "На собеседовании спрашивают, приняли бы вы предложение сразу. Скажи, что серьёзные решения предпочитаешь обдумывать.",
+          "model": "Probably not on the spot. I don't like to rush into big decisions, but I'd answer within a day or two."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a time you decided something too fast.",
+        "ru": "Расскажи, как ты однажды решил что-то слишком быстро."
+      },
+      "examples": [
+        {
+          "en": "They rushed into marriage after three months.",
+          "ru": "Они поспешили со свадьбой — через три месяца знакомства."
+        },
+        {
+          "en": "Let's not rush into a rewrite.",
+          "ru": "Давайте не будем спешить с переписыванием."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.ive-decided-to",
+      "kind": "pattern",
+      "form": "I've decided to …",
+      "variants": ["I have decided to …", "I decided to …", "We've decided to …", "We decided to …", "I've decided not to …", "We've decided not to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Decide + to + verb: I've decided to move. Not decided moving. Use I've decided for fresh news that matters now, and I decided when telling a story about the past.",
+        "ru": "Decide + to + глагол: I've decided to move. Не decided moving. I've decided — свежая новость, важная сейчас; I decided — рассказ о прошлом."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend some news: after a lot of thinking, you're going to learn to drive.",
+          "ru": "Сообщи другу новость: после долгих раздумий ты будешь учиться водить.",
+          "answer": "Guess what? I've decided to learn to drive."
+        },
+        {
+          "en": "At stand-up, announce that the team is moving the release to Thursday.",
+          "ru": "На стендапе объяви, что команда переносит релиз на четверг.",
+          "answer": "We've decided to move the release to Thursday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ take a year off and travel.",
+          "answer": "I've decided to take a year off and travel.",
+          "ru": "Я решил взять год отпуска и попутешествовать."
+        },
+        {
+          "text": "We've ___ not to hire anyone until spring.",
+          "answer": "We've decided not to hire anyone until spring.",
+          "ru": "Мы решили никого не нанимать до весны."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why are you looking for a new job?” Give a positive answer about your choice.",
+          "ru": "На собеседовании: «Почему вы ищете новую работу?» Дай позитивный ответ о своём выборе.",
+          "model": "I've learned a lot at my current company, but I've decided to look for a bigger product and a stronger team."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I decided moving to a smaller apartment.",
+          "model": "I decided to move to a smaller apartment."
+        }
+      ],
+      "own": {
+        "en": "Share a choice you've made recently.",
+        "ru": "Поделись выбором, который ты недавно сделал."
+      },
+      "examples": [
+        {
+          "en": "I've decided to stop eating sugar. Wish me luck.",
+          "ru": "Я решил отказаться от сахара. Пожелай удачи."
+        },
+        {
+          "en": "We decided to write the new screen in Compose.",
+          "ru": "Мы решили написать новый экран на Compose."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.go-with",
+      "kind": "phrasal",
+      "form": "go with …",
+      "variants": ["went with …", "going with …", "goes with …", "gone with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "The waiter asks what you'd like. You choose the chicken.",
+          "ru": "Официант спрашивает, что ты будешь. Ты выбираешь курицу.",
+          "answer": "I'll go with the chicken, please."
+        },
+        {
+          "en": "At a planning meeting, there are two designs on the table. Say which one you think the team should choose.",
+          "ru": "На планировании обсуждают два варианта дизайна. Скажи, какой, по-твоему, стоит выбрать команде.",
+          "answer": "I'd go with the second one. It's simpler for users."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We looked at three hotels and ___ the one by the lake.",
+          "answer": "We looked at three hotels and went with the one by the lake.",
+          "ru": "Мы посмотрели три отеля и выбрали тот, что у озера."
+        },
+        {
+          "text": "If I were you, I'd ___ the blue one.",
+          "answer": "If I were you, I'd go with the blue one.",
+          "ru": "На твоём месте я бы выбрал синий."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Which image library did you use and why?” Name it and give one reason.",
+          "ru": "На собеседовании: «Какую библиотеку для изображений вы использовали и почему?» Назови её и одну причину.",
+          "model": "We went with Coil because it's written in Kotlin and works well with Compose."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a recent choice between two things and say what you picked.",
+        "ru": "Расскажи о недавнем выборе между двумя вещами и что ты выбрал."
+      },
+      "examples": [
+        {
+          "en": "Let's go with plan B.",
+          "ru": "Давайте остановимся на плане Б."
+        },
+        {
+          "en": "In the end, we went with a simple REST API.",
+          "ru": "В итоге мы выбрали простой REST API."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.settle-on",
+      "kind": "phrasal",
+      "form": "settle on …",
+      "variants": ["settled on …", "settling on …", "settles on …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you've chosen a name for your new puppy. After a long debate, it's Max.",
+          "ru": "Друг спрашивает, выбрали ли вы имя для нового щенка. После долгих споров — Макс.",
+          "answer": "Yes! We finally settled on Max."
+        },
+        {
+          "en": "At an interview, they ask how your team chose a code style. You tried several and agreed on one.",
+          "ru": "На собеседовании спрашивают, как команда выбирала стиль кода. Вы попробовали несколько и договорились об одном.",
+          "answer": "We tried a few and settled on the official Kotlin style guide."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After a month of searching, they ___ a small house near the sea.",
+          "answer": "After a month of searching, they settled on a small house near the sea.",
+          "ru": "После месяца поисков они остановились на небольшом доме у моря."
+        },
+        {
+          "text": "We haven't ___ on a date for the party yet.",
+          "answer": "We haven't settled on a date for the party yet.",
+          "ru": "Мы пока не определились с датой вечеринки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team argued for weeks about naming rules for files. Tell a new teammate what you finally agreed on.",
+          "ru": "Команда неделями спорила о правилах именования файлов. Расскажи новому коллеге, на чём в итоге остановились.",
+          "model": "It took a while, but we settled on one simple rule: name the file after the main class."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about something you chose after a long search.",
+        "ru": "Расскажи о том, что ты выбрал после долгих поисков."
+      },
+      "examples": [
+        {
+          "en": "We couldn't agree, so we settled on pizza.",
+          "ru": "Договориться не вышло, так что остановились на пицце."
+        },
+        {
+          "en": "They settled on a weekly release cycle.",
+          "ru": "Они остановились на еженедельном цикле релизов."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.stick-with",
+      "kind": "phrasal",
+      "form": "stick with …",
+      "variants": ["stuck with …", "sticking with …", "sticks with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend wants to switch gyms again. You think the current one is fine. Give advice.",
+          "ru": "Друг снова хочет сменить спортзал. Ты считаешь, что нынешний вполне хорош. Посоветуй.",
+          "answer": "I'd stick with your gym. It's close and cheap."
+        },
+        {
+          "en": "Someone suggests a new state management library in the middle of a project. Say you should keep the current one.",
+          "ru": "Кто-то предлагает посреди проекта новую библиотеку для управления состоянием. Скажи, что лучше оставить текущую.",
+          "answer": "Let's stick with what we have until the release."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's not perfect, but I'm going to ___ it.",
+          "answer": "It's not perfect, but I'm going to stick with it.",
+          "ru": "Не идеально, но я на этом и останусь."
+        },
+        {
+          "text": "We ___ the old design because users liked it.",
+          "answer": "We stuck with the old design because users liked it.",
+          "ru": "Мы оставили старый дизайн, потому что он нравился пользователям."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why didn't you move to the newest architecture trend?” Explain that your team kept the current approach, and why.",
+          "ru": "На собеседовании: «Почему вы не перешли на самую модную архитектуру?» Объясни, что команда сохранила нынешний подход, и почему.",
+          "model": "We decided to stick with MVVM. It worked well, and the whole team knew it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you've kept using for years because it just works.",
+        "ru": "Назови то, чем ты пользуешься годами, потому что оно просто работает."
+      },
+      "examples": [
+        {
+          "en": "I'll stick with water, thanks.",
+          "ru": "Я, пожалуй, останусь на воде, спасибо."
+        },
+        {
+          "en": "If it works, stick with it.",
+          "ru": "Работает — не трогай."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.lets-go-ahead-with",
+      "kind": "pattern",
+      "form": "Let's go ahead with …",
+      "variants": ["Let's go ahead and …", "go ahead with …", "went ahead with …", "going ahead with …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Go ahead with + noun means start doing what was planned: Let's go ahead with the launch. Go ahead and + verb is a friendly “do it”: Go ahead and book the tickets.",
+        "ru": "Go ahead with + существительное — приступить к запланированному: Let's go ahead with the launch. Go ahead and + глагол — дружелюбное «давай, делай»: Go ahead and book the tickets."
+      },
+      "cues": [
+        {
+          "en": "The team has discussed the new onboarding screens, and everyone agrees. Give the green light.",
+          "ru": "Команда обсудила новые экраны онбординга, все согласны. Дай зелёный свет.",
+          "answer": "Great, let's go ahead with the new onboarding."
+        },
+        {
+          "en": "Your partner found good flights for your vacation. Tell them to book them.",
+          "ru": "Партнёр нашёл хорошие билеты в отпуск. Скажи, чтобы бронировал.",
+          "answer": "Looks good. Let's go ahead and book them."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If there are no objections, ___ the plan.",
+          "answer": "If there are no objections, let's go ahead with the plan.",
+          "ru": "Если возражений нет, давайте действовать по плану."
+        },
+        {
+          "text": "Despite the rain, they went ___ with the wedding outside.",
+          "answer": "Despite the rain, they went ahead with the wedding outside.",
+          "ru": "Несмотря на дождь, они всё-таки провели свадьбу на улице."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of a design review, nobody has serious concerns. Close the meeting and approve the plan.",
+          "ru": "В конце обсуждения архитектуры серьёзных возражений нет. Заверши встречу и утверди план.",
+          "model": "Okay, no blockers. Let's go ahead with option B and check it again in two weeks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a plan you carried out even though someone had doubts.",
+        "ru": "Расскажи о плане, который ты всё-таки осуществил, хотя кто-то сомневался."
+      },
+      "examples": [
+        {
+          "en": "We went ahead with the launch on Friday.",
+          "ru": "Мы всё-таки запустились в пятницу."
+        },
+        {
+          "en": "Let's go ahead and order. They're running late.",
+          "ru": "Давай закажем, они опаздывают."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.on-second-thought",
+      "kind": "linker",
+      "form": "On second thought, …",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Americans say On second thought, without s (British: On second thoughts). Use it to change your mind right in the middle of talking: Let's walk. On second thought, let's take a taxi.",
+        "ru": "Американцы говорят On second thought, без s (британцы — On second thoughts). Так меняют решение прямо по ходу разговора: Let's walk. On second thought, let's take a taxi."
+      },
+      "cues": [
+        {
+          "en": "You ordered a coffee, but then you realize it's 9 p.m. Change your order.",
+          "ru": "Ты заказал кофе, но вспомнил, что уже девять вечера. Поменяй заказ.",
+          "answer": "On second thought, can I get a tea instead?"
+        },
+        {
+          "en": "You said you'd fix a bug today, but it's bigger than you thought. Change your plan in the meeting.",
+          "ru": "Ты сказал, что починишь баг сегодня, но он оказался серьёзнее. Поменяй план прямо на встрече.",
+          "answer": "On second thought, let's give it until tomorrow. It's bigger than I thought."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's walk. ___, it's starting to rain. Let's take a cab.",
+          "answer": "Let's walk. On second thought, it's starting to rain. Let's take a cab.",
+          "ru": "Пойдём пешком. Хотя нет, начинается дождь — давай возьмём такси."
+        },
+        {
+          "text": "On second ___, let's not merge it before the weekend.",
+          "answer": "On second thought, let's not merge it before the weekend.",
+          "ru": "Хотя, пожалуй, не будем мержить это перед выходными."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You agreed to a friend's plan to drive ten hours to the coast. Now you think flying is smarter. Tell them.",
+          "ru": "Ты согласился на план друга ехать десять часов до побережья. Теперь думаешь, что лететь разумнее. Скажи ему.",
+          "model": "On second thought, ten hours is a lot. What if we just fly?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you changed your mind in the middle of a conversation. Say what you said.",
+        "ru": "Вспомни, как ты передумал прямо посреди разговора. Скажи, что тогда сказал."
+      },
+      "examples": [
+        {
+          "en": "On second thought, I'll stay home tonight.",
+          "ru": "Хотя нет, сегодня останусь дома."
+        },
+        {
+          "en": "On second thought, let's keep the old API for one more release.",
+          "ru": "Хотя, пожалуй, оставим старое API ещё на один релиз."
+        }
+      ]
+    },
+    {
+      "id": "making-decisions.theres-no-right-or-wrong-answer",
+      "kind": "formula",
+      "form": "There's no right or wrong answer",
+      "variants": ["There is no right or wrong answer", "There's no right answer", "no right or wrong answer"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks whether to rent or buy an apartment. Say both can be fine; it depends on the person.",
+          "ru": "Друг спрашивает, снимать квартиру или покупать. Скажи, что оба варианта нормальные, всё зависит от человека.",
+          "answer": "There's no right or wrong answer. It depends on your plans."
+        },
+        {
+          "en": "At an interview, they ask whether a small app should have one module or many. Show that it depends on the context.",
+          "ru": "На собеседовании спрашивают, делать ли небольшое приложение в одном модуле или в нескольких. Покажи, что всё зависит от контекста.",
+          "answer": "There's no right or wrong answer here. For a small app, I'd start with one module."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ — just pick the one you like.",
+          "answer": "There's no right or wrong answer — just pick the one you like.",
+          "ru": "Тут нет правильного или неправильного ответа — просто выбери, что нравится."
+        },
+        {
+          "text": "There's no right ___ wrong answer when it comes to naming.",
+          "answer": "There's no right or wrong answer when it comes to naming.",
+          "ru": "В вопросах именования нет единственно верного ответа."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior asks you which is better: tabs or spaces. Answer with humor and a bit of wisdom.",
+          "ru": "Джун спрашивает, что лучше: табы или пробелы. Ответь с юмором и долей мудрости.",
+          "model": "There's no right or wrong answer. Just do what the rest of the team does."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a question people argue about that, in your opinion, has no single correct answer.",
+        "ru": "Назови вопрос, о котором спорят, хотя, по-твоему, единственного верного ответа у него нет."
+      },
+      "examples": [
+        {
+          "en": "With parenting, there's no right or wrong answer.",
+          "ru": "В воспитании детей нет единственно правильного ответа."
+        },
+        {
+          "en": "There's no right answer, only trade-offs.",
+          "ru": "Правильного ответа нет — есть только компромиссы."
+        }
+      ]
+    }
+  ]
+}

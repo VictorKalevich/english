@@ -1,0 +1,941 @@
+{
+  "id": "future-plans",
+  "stage": 1,
+  "order": 100,
+  "title": {
+    "en": "Future plans",
+    "ru": "Планы на будущее"
+  },
+  "benefit": {
+    "en": "Talk about plans, decisions and predictions, and answer the interview question about your goals.",
+    "ru": "Рассказать о планах, решениях и прогнозах и ответить на вопрос собеседования о своих целях."
+  },
+  "items": [
+    {
+      "id": "future-plans.im-going-to",
+      "kind": "pattern",
+      "form": "I'm going to …",
+      "variants": ["I am going to …", "I'm gonna …", "We're going to …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use going to for plans you made before: I'm going to visit my parents this weekend. Use will for decisions you make right now: Oh, it's raining — I'll take an umbrella.",
+        "ru": "Going to — для планов, принятых заранее: I'm going to visit my parents this weekend. Will — для решений, принятых прямо сейчас: Oh, it's raining — I'll take an umbrella."
+      },
+      "cues": [
+        {
+          "en": "A friend asks about your vacation. A month ago you decided to spend two weeks by the sea.",
+          "ru": "Друг спрашивает про твой отпуск. Ещё месяц назад ты решил провести две недели на море.",
+          "answer": "I'm going to spend two weeks by the sea in August."
+        },
+        {
+          "en": "At the stand-up, say what you plan to do today: finish the tests and open a PR.",
+          "ru": "На дейли скажи, что ты планируешь сегодня: дописать тесты и открыть PR.",
+          "answer": "Today I'm going to finish the tests and open a PR."
+        },
+        {
+          "en": "Someone asks about your goals for the new year. You've decided to learn to swim.",
+          "ru": "Тебя спрашивают о целях на новый год. Ты решил научиться плавать.",
+          "answer": "This year I'm going to learn to swim. Finally."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ buy a new laptop next month. This one is too slow.",
+          "answer": "I'm going to buy a new laptop next month. This one is too slow.",
+          "ru": "В следующем месяце куплю новый ноутбук. Этот слишком медленный."
+        },
+        {
+          "text": "We're going ___ rewrite the whole onboarding next quarter.",
+          "answer": "We're going to rewrite the whole onboarding next quarter.",
+          "ru": "В следующем квартале мы будем переписывать весь онбординг."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you want to learn next?” Name one skill and how you plan to learn it.",
+          "ru": "На собеседовании: «Что вы хотите изучить дальше?» Назови один навык и как собираешься его осваивать.",
+          "model": "I'm going to learn Kotlin Multiplatform. I'm going to build a small app for Android and iOS."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it as a plan you made before.",
+            "ru": "Скажи это как план, принятый заранее."
+          },
+          "source": "I'll visit my parents on Saturday.",
+          "model": "I'm going to visit my parents on Saturday."
+        }
+      ],
+      "own": {
+        "en": "Say three things you're going to do this week.",
+        "ru": "Назови три дела, которые собираешься сделать на этой неделе."
+      },
+      "examples": [
+        {
+          "en": "I'm going to take a few days off after the release.",
+          "ru": "После релиза возьму несколько выходных."
+        },
+        {
+          "en": "I'm gonna grab a coffee. Want one?",
+          "ru": "Пойду возьму кофе. Тебе взять?"
+        }
+      ]
+    },
+    {
+      "id": "future-plans.ill",
+      "kind": "pattern",
+      "form": "I'll …",
+      "variants": ["I will …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use I'll for a decision you make while you speak, an offer or a promise: I'll call you back. The full I will sounds very strong, like a serious promise.",
+        "ru": "I'll — для решения, принятого прямо во время разговора, предложения или обещания: I'll call you back. Полное I will звучит очень твёрдо, как серьёзное обещание."
+      },
+      "cues": [
+        {
+          "en": "The phone rings while your roommate is busy. Offer to answer it.",
+          "ru": "Звонит телефон, а сосед по квартире занят. Предложи ответить.",
+          "answer": "Don't worry, I'll get it."
+        },
+        {
+          "en": "A teammate says the build is broken. You decide on the spot to check it.",
+          "ru": "Коллега говорит, что сборка сломалась. Ты сразу решаешь посмотреть.",
+          "answer": "Okay, I'll take a look right now."
+        },
+        {
+          "en": "In a café, the waiter asks what you want. You decide right then: a latte.",
+          "ru": "В кафе официант спрашивает, что ты будешь. Ты решаешь прямо на ходу: латте.",
+          "answer": "I'll have a latte, please."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's late. ___ take a taxi home.",
+          "answer": "It's late. I'll take a taxi home.",
+          "ru": "Уже поздно. Возьму такси до дома."
+        },
+        {
+          "text": "Sorry, I can't talk right now. ___ call you back in ten minutes.",
+          "answer": "Sorry, I can't talk right now. I'll call you back in ten minutes.",
+          "ru": "Извини, сейчас не могу говорить. Перезвоню через десять минут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, the client asks for a short summary of today's decisions. Nobody volunteers. Offer to do it.",
+          "ru": "На созвоне заказчик просит короткое резюме сегодняшних решений. Никто не вызывается. Предложи сделать это сам.",
+          "model": "I'll write a short summary and send it to everyone after the call."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a friend says they're hungry and there's no food at home. Decide on the spot what you'll do.",
+        "ru": "Представь: друг говорит, что голоден, а дома нет еды. Реши на ходу, что ты сделаешь."
+      },
+      "examples": [
+        {
+          "en": "— The printer isn't working again. — I'll fix it.",
+          "ru": "— Принтер опять не работает. — Сейчас починю."
+        },
+        {
+          "en": "I'll send you the link after the meeting.",
+          "ru": "Скину тебе ссылку после встречи."
+        },
+        {
+          "en": "Fine, I'll do it. But you owe me.",
+          "ru": "Ладно, сделаю. Но ты мне должен."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.are-you-going-to",
+      "kind": "pattern",
+      "form": "Are you going to …?",
+      "variants": ["Are you gonna …?", "Is … going to …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend got a job offer in another city. Ask if they'll accept it.",
+          "ru": "Друг получил предложение о работе в другом городе. Спроси, примет ли он его.",
+          "answer": "Are you going to take it?"
+        },
+        {
+          "en": "Your teammate found a bug in an open-source library. Ask if they plan to report it.",
+          "ru": "Коллега нашёл баг в опенсорсной библиотеке. Спроси, собирается ли он сообщить о нём.",
+          "answer": "Are you going to report it to the library authors?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ watch the game tonight?",
+          "answer": "Are you going to watch the game tonight?",
+          "ru": "Будешь смотреть матч сегодня вечером?"
+        },
+        {
+          "text": "Are you going ___ apply for that position?",
+          "answer": "Are you going to apply for that position?",
+          "ru": "Будешь подаваться на ту вакансию?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, ask about the next steps: will there be a technical round?",
+          "ru": "В конце собеседования спроси о следующих шагах: будет ли технический этап?",
+          "model": "What are the next steps? Is there going to be a technical round?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend two questions about their plans for this year.",
+        "ru": "Задай другу два вопроса о его планах на этот год."
+      },
+      "examples": [
+        {
+          "en": "Are you gonna eat that?",
+          "ru": "Ты это будешь есть?"
+        },
+        {
+          "en": "Is it going to rain tomorrow?",
+          "ru": "Завтра будет дождь?"
+        }
+      ]
+    },
+    {
+      "id": "future-plans.what-are-your-plans-for",
+      "kind": "pattern",
+      "form": "What are your plans for …?",
+      "variants": ["Do you have any plans for …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "It's December. Ask a colleague about the winter holidays.",
+          "ru": "Декабрь. Спроси коллегу о зимних праздниках.",
+          "answer": "What are your plans for the holidays?"
+        },
+        {
+          "en": "A friend just quit their job. Ask what's next for them.",
+          "ru": "Друг только что уволился. Спроси, что у него дальше.",
+          "answer": "Wow. So what are your plans for the next few months?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the summer? Are you traveling anywhere?",
+          "answer": "What are your plans for the summer? Are you traveling anywhere?",
+          "ru": "Какие планы на лето? Куда-нибудь едешь?"
+        },
+        {
+          "text": "What are your ___ for this app after the first release?",
+          "answer": "What are your plans for this app after the first release?",
+          "ru": "Какие у вас планы на это приложение после первого релиза?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you want to know where the product is going. Ask about the company's plans for next year.",
+          "ru": "На собеседовании ты хочешь понять, куда движется продукт. Спроси о планах компании на следующий год.",
+          "model": "What are your plans for the app next year? Any big new features?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask someone about their plans for next weekend, then share yours.",
+        "ru": "Спроси кого-нибудь о планах на следующие выходные, а потом расскажи о своих."
+      },
+      "examples": [
+        {
+          "en": "— What are your plans for tonight? — Nothing much. Maybe a movie.",
+          "ru": "— Какие планы на вечер? — Да никаких особо. Может, кино."
+        },
+        {
+          "en": "Do you have any plans for your birthday?",
+          "ru": "Есть планы на день рождения?"
+        }
+      ]
+    },
+    {
+      "id": "future-plans.im-planning-to",
+      "kind": "pattern",
+      "form": "I'm planning to …",
+      "variants": ["I am planning to …", "I'm planning on …", "I plan to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter asks if you want to relocate. You want to stay in your city and work remotely.",
+          "ru": "Рекрутер спрашивает, хотите ли вы переехать. Ты хочешь остаться в своём городе и работать удалённо.",
+          "answer": "I'm planning to stay here and work remotely."
+        },
+        {
+          "en": "A friend asks about your summer. You want to rent a car and drive along the coast.",
+          "ru": "Друг спрашивает про твоё лето. Ты хочешь арендовать машину и проехать вдоль побережья.",
+          "answer": "I'm planning to rent a car and drive along the coast."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ take an English exam in the spring, so I study every day.",
+          "answer": "I'm planning to take an English exam in the spring, so I study every day.",
+          "ru": "Весной собираюсь сдавать экзамен по английскому, поэтому занимаюсь каждый день."
+        },
+        {
+          "text": "I'm planning ___ finishing the migration by the end of the month.",
+          "answer": "I'm planning on finishing the migration by the end of the month.",
+          "ru": "Планирую закончить миграцию к концу месяца."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What are your plans for professional growth?” Describe one concrete step.",
+          "ru": "На собеседовании: «Какие у вас планы по профессиональному росту?» Опиши один конкретный шаг.",
+          "model": "I'm planning to get more experience with architecture, and maybe lead a small team in a year or two."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about something you're planning to do this year.",
+        "ru": "Расскажи, что ты планируешь сделать в этом году."
+      },
+      "examples": [
+        {
+          "en": "I'm planning to move to a bigger apartment next year.",
+          "ru": "В следующем году собираюсь переехать в квартиру побольше."
+        },
+        {
+          "en": "I plan to finish the course by May.",
+          "ru": "Курс планирую закончить к маю."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.ill-probably",
+      "kind": "pattern",
+      "form": "I'll probably …",
+      "variants": ["I will probably …", "I probably won't …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Probably usually goes after will: I'll probably be late. With won't, it goes before: I probably won't come.",
+        "ru": "Probably обычно ставят после will: I'll probably be late. А с won't — перед ним: I probably won't come."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you're coming to the party. You're almost sure you'll come, but a bit late.",
+          "ru": "Друг спрашивает, придёшь ли ты на вечеринку. Ты почти уверен, что придёшь, но чуть позже.",
+          "answer": "I'll probably come, but a bit late."
+        },
+        {
+          "en": "Your manager asks when the feature will be ready. You're not 100% sure, but Thursday looks realistic.",
+          "ru": "Менеджер спрашивает, когда будет готова фича. Ты не уверен на сто процентов, но четверг выглядит реальным.",
+          "answer": "I'll probably finish it on Thursday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ stay home tonight. I'm really tired.",
+          "answer": "I'll probably stay home tonight. I'm really tired.",
+          "ru": "Сегодня я, наверное, останусь дома. Очень устал."
+        },
+        {
+          "text": "I ___ won't have time for lunch today.",
+          "answer": "I probably won't have time for lunch today.",
+          "ru": "Сегодня, похоже, не успею пообедать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask when you could start. You need to give two weeks' notice, so the start of next month looks likely.",
+          "ru": "На собеседовании спрашивают, когда вы сможете выйти. Тебе нужно отработать две недели, так что реально — с начала следующего месяца.",
+          "model": "I need to give two weeks' notice, so I'll probably be able to start at the beginning of next month."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Put probably in the right place.",
+            "ru": "Поставь probably на правильное место."
+          },
+          "source": "I will be probably late.",
+          "model": "I'll probably be late."
+        }
+      ],
+      "own": {
+        "en": "Say what you'll probably do this weekend and what you probably won't.",
+        "ru": "Скажи, что ты, скорее всего, будешь делать на выходных, а чего — вряд ли."
+      },
+      "examples": [
+        {
+          "en": "I'll probably work from home tomorrow.",
+          "ru": "Завтра я, наверное, буду работать из дома."
+        },
+        {
+          "en": "We probably won't make it by Friday.",
+          "ru": "К пятнице мы, скорее всего, не успеем."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.i-might",
+      "kind": "pattern",
+      "form": "I might …",
+      "variants": ["I may …", "We might …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Might means maybe, about 50/50: I might work from home tomorrow. It's shorter and more natural than Maybe I will. After might, use the verb without to: I might go — not I might to go.",
+        "ru": "Might значит «может быть», примерно пятьдесят на пятьдесят: I might work from home tomorrow. Это короче и естественнее, чем Maybe I will. После might — глагол без to: I might go, а не I might to go."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks if you'll be in the office tomorrow. You're not sure — maybe you'll stay home.",
+          "ru": "Коллега спрашивает, будешь ли ты завтра в офисе. Ты не уверен — возможно, останешься дома.",
+          "answer": "I might work from home tomorrow. I'm not sure yet."
+        },
+        {
+          "en": "A friend asks if you'll join their trip. It depends on your work schedule.",
+          "ru": "Друг спрашивает, поедешь ли ты с ними. Зависит от рабочего графика.",
+          "answer": "I might join you, but it depends on work."
+        },
+        {
+          "en": "Warn the team that the release could be delayed because of a bug.",
+          "ru": "Предупреди команду, что релиз может задержаться из-за бага.",
+          "answer": "We might need to delay the release because of this bug."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ be a few minutes late. The traffic is bad.",
+          "answer": "I might be a few minutes late. The traffic is bad.",
+          "ru": "Я могу опоздать на пару минут: пробки."
+        },
+        {
+          "text": "I ___ not have time to review it today, so ask Tom too.",
+          "answer": "I might not have time to review it today, so ask Tom too.",
+          "ru": "Сегодня я могу не успеть посмотреть, так что попроси и Тома."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you're talking to other companies. Answer honestly and calmly: there's one more, and an offer may come soon.",
+          "ru": "На собеседовании спрашивают, общаетесь ли вы с другими компаниями. Ответь честно и спокойно: есть ещё одна, и скоро может прийти предложение.",
+          "model": "Yes, I'm talking to one more company, and I might get an offer next week. But this role is my first choice."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a shorter, more natural way.",
+            "ru": "Скажи короче и естественнее."
+          },
+          "source": "Maybe I will go to the gym after work.",
+          "model": "I might go to the gym after work."
+        }
+      ],
+      "own": {
+        "en": "Name two things you might do next month — you're not sure yet.",
+        "ru": "Назови две вещи, которые, возможно, сделаешь в следующем месяце, — ты пока не уверен."
+      },
+      "examples": [
+        {
+          "en": "I might get a new phone this year. The battery is dying.",
+          "ru": "В этом году, может, поменяю телефон: батарея умирает."
+        },
+        {
+          "en": "I may be wrong, but I think it's a caching problem.",
+          "ru": "Могу ошибаться, но, по-моему, это проблема с кешем."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.its-going-to-be",
+      "kind": "pattern",
+      "form": "It's going to be …",
+      "variants": ["It is going to be …", "It's gonna be …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use going to for predictions based on what you see or know now: Look at the sky — it's going to rain. The traffic is terrible — it's going to be a long drive.",
+        "ru": "Going to используют для прогнозов по тому, что видно или известно уже сейчас: Look at the sky — it's going to rain. The traffic is terrible — it's going to be a long drive."
+      },
+      "cues": [
+        {
+          "en": "You look at your calendar for tomorrow: six meetings and a release. Comment on it.",
+          "ru": "Ты смотришь в календарь на завтра: шесть созвонов и релиз. Прокомментируй.",
+          "answer": "Six meetings and a release. It's going to be a long day."
+        },
+        {
+          "en": "A friend shows you the forecast for the weekend: sunny every day. React.",
+          "ru": "Друг показывает прогноз на выходные: все дни солнце. Отреагируй.",
+          "answer": "Nice! It's going to be a great weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have a new client and only two developers. ___ a busy month.",
+          "answer": "We have a new client and only two developers. It's going to be a busy month.",
+          "ru": "Новый заказчик, а разработчиков всего двое. Месяц будет загруженный."
+        },
+        {
+          "text": "Don't worry, it's going to ___ fine.",
+          "answer": "Don't worry, it's going to be fine.",
+          "ru": "Не переживай, всё будет хорошо."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend has their first interview in English tomorrow and is very nervous. Calm them down.",
+          "ru": "У друга завтра первое собеседование на английском, и он очень нервничает. Успокой его.",
+          "model": "Hey, you've prepared a lot. It's going to be okay, I promise."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Look at your plans for next week and predict what kind of week it's going to be.",
+        "ru": "Посмотри на свои планы на следующую неделю и предскажи, какой она будет."
+      },
+      "examples": [
+        {
+          "en": "It's going to be hard, but I think we can do it.",
+          "ru": "Будет непросто, но, думаю, мы справимся."
+        },
+        {
+          "en": "It's gonna be a long night. Let's order some pizza.",
+          "ru": "Ночь будет длинной. Давай закажем пиццу."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.when-i-ill",
+      "kind": "pattern",
+      "form": "When I …, I'll …",
+      "variants": ["As soon as I …, I'll …", "Once I …, I'll …", "I'll … when I …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After when, as soon as, before, after and if, use the present to talk about the future: When I get home, I'll call you. Not When I will get home.",
+        "ru": "После when, as soon as, before, after и if о будущем говорят в настоящем времени: When I get home, I'll call you. Не When I will get home."
+      },
+      "cues": [
+        {
+          "en": "A friend asks you to call them tonight. Promise to call once you're home.",
+          "ru": "Друг просит позвонить ему вечером. Пообещай позвонить, как только доберёшься домой.",
+          "answer": "Sure. When I get home, I'll call you."
+        },
+        {
+          "en": "Your manager asks when you'll send the build to QA. You'll do it right after you finish the tests.",
+          "ru": "Менеджер спрашивает, когда ты отправишь сборку тестировщикам. Сразу после того, как допишешь тесты.",
+          "answer": "When I finish the tests, I'll send it to QA."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ finish this ticket, I'll help you with the bug.",
+          "answer": "When I finish this ticket, I'll help you with the bug.",
+          "ru": "Как закончу эту задачу, помогу тебе с багом."
+        },
+        {
+          "text": "When I get to the hotel, ___ send you a photo.",
+          "answer": "When I get to the hotel, I'll send you a photo.",
+          "ru": "Как доберусь до отеля, пришлю тебе фото."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of the stand-up, a teammate asks for help with a merge conflict. You need to finish another call first.",
+          "ru": "В конце дейли коллега просит помочь с конфликтом при мерже. Тебе сначала нужно закончить другой созвон.",
+          "model": "Sure. When I finish my next call, I'll ping you."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "When I will have time, I'll read your document.",
+          "model": "When I have time, I'll read your document."
+        }
+      ],
+      "own": {
+        "en": "Say two things you'll do when you finish today's work.",
+        "ru": "Скажи, какие два дела ты сделаешь, когда закончишь сегодняшнюю работу."
+      },
+      "examples": [
+        {
+          "en": "As soon as I hear from them, I'll let you know.",
+          "ru": "Как только получу от них ответ, сразу тебе скажу."
+        },
+        {
+          "en": "I'll buy a car when I find a job closer to home.",
+          "ru": "Куплю машину, когда найду работу поближе к дому."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.ill-let-you-know",
+      "kind": "formula",
+      "form": "I'll let you know",
+      "variants": ["I will let you know", "Let me know"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend invites you to a party on Saturday. You're not sure yet, so you promise to answer later.",
+          "ru": "Друг зовёт тебя на вечеринку в субботу. Ты пока не уверен, поэтому обещаешь ответить позже.",
+          "answer": "Thanks! I'm not sure yet, but I'll let you know tomorrow."
+        },
+        {
+          "en": "Your teammate needs the new build to test. Promise to tell them when it's there.",
+          "ru": "Коллеге нужна свежая сборка для тестов. Пообещай сообщить, когда она появится.",
+          "answer": "Sure, I'll let you know when it's ready."
+        },
+        {
+          "en": "You shared an idea with a colleague. Ask them to tell you their opinion later.",
+          "ru": "Ты поделился идеей с коллегой. Попроси его потом сказать, что он думает.",
+          "answer": "Have a look, and let me know what you think."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I need to check my calendar. ___ by Friday.",
+          "answer": "I need to check my calendar. I'll let you know by Friday.",
+          "ru": "Мне нужно посмотреть календарь. Сообщу до пятницы."
+        },
+        {
+          "text": "If anything changes, I'll let you ___.",
+          "answer": "If anything changes, I'll let you know.",
+          "ru": "Если что-то изменится, дам знать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the recruiter asks if you have more questions. Not right now, but you might have some later.",
+          "ru": "В конце собеседования рекрутер спрашивает, остались ли у вас вопросы. Сейчас нет, но они могут появиться позже.",
+          "model": "Not right now, thank you. If I have more questions, I'll let you know."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a decision you still need to make, and tell someone you'll answer later.",
+        "ru": "Вспомни решение, которое тебе ещё предстоит принять, и скажи человеку, что ответишь позже."
+      },
+      "examples": [
+        {
+          "en": "— Are you free on Thursday? — Not sure. I'll let you know.",
+          "ru": "— Ты свободен в четверг? — Не уверен. Дам знать."
+        },
+        {
+          "en": "Let me know if you need anything.",
+          "ru": "Если что-то понадобится — скажи."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.im-thinking-of",
+      "kind": "pattern",
+      "form": "I'm thinking of …",
+      "variants": ["I am thinking of …", "I'm thinking about …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "After thinking of or thinking about, use -ing: I'm thinking of changing jobs. Not I'm thinking to change. People say it when they haven't decided yet.",
+        "ru": "После thinking of или thinking about нужен -ing: I'm thinking of changing jobs. Не I'm thinking to change. Так говорят, когда ещё не решили окончательно."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you'll stay at your company. You're not sure — maybe you'll try something new.",
+          "ru": "Друг спрашивает, останешься ли ты в своей компании. Ты не уверен — возможно, попробуешь что-то новое.",
+          "answer": "I'm thinking of changing jobs, but I haven't decided yet."
+        },
+        {
+          "en": "A colleague asks about your weekend. You have a vague idea to go to the countryside.",
+          "ru": "Коллега спрашивает про твои выходные. У тебя есть смутная идея съездить за город.",
+          "answer": "I'm thinking of going to the countryside, if the weather is good."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ getting a dog. Do you think it's a good idea?",
+          "answer": "I'm thinking of getting a dog. Do you think it's a good idea?",
+          "ru": "Подумываю завести собаку. Как думаешь, хорошая идея?"
+        },
+        {
+          "text": "I'm thinking ___ moving our app to Compose step by step.",
+          "answer": "I'm thinking about moving our app to Compose step by step.",
+          "ru": "Я подумываю постепенно перевести наше приложение на Compose."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a planning meeting, you have an idea, but you're not sure yet: split the big settings screen into three smaller ones. Share it carefully.",
+          "ru": "На планировании у тебя есть идея, но ты в ней пока не уверен: разбить большой экран настроек на три маленьких. Осторожно поделись ею.",
+          "model": "I'm thinking of splitting the settings screen into three smaller ones. What do you think?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I'm thinking to learn Spanish.",
+          "model": "I'm thinking of learning Spanish."
+        }
+      ],
+      "own": {
+        "en": "Share an idea you're thinking about but haven't decided on yet.",
+        "ru": "Поделись идеей, которую обдумываешь, но пока не решился."
+      },
+      "examples": [
+        {
+          "en": "I'm thinking of taking a week off in March.",
+          "ru": "Подумываю взять неделю отпуска в марте."
+        },
+        {
+          "en": "I'm thinking about giving a talk at the next meetup.",
+          "ru": "Думаю выступить на следующем митапе."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.i-hope-to",
+      "kind": "pattern",
+      "form": "I hope to …",
+      "variants": ["I'm hoping to …", "I am hoping to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "I hope to + verb is about your own plans: I hope to finish by Friday. About other people or events, use I hope + a full sentence: I hope you like it. I hope it works.",
+        "ru": "I hope to + глагол — о своих планах: I hope to finish by Friday. О других людях и событиях — I hope + целое предложение: I hope you like it. I hope it works."
+      },
+      "cues": [
+        {
+          "en": "At an interview, they ask what you want from your next job. You'd like to work on a product with millions of users.",
+          "ru": "На собеседовании спрашивают, чего ты ждёшь от следующей работы. Ты хотел бы работать над продуктом с миллионами пользователей.",
+          "answer": "I hope to work on a product with millions of users."
+        },
+        {
+          "en": "A friend asks about your English goals. You dream of speaking freely by the end of the year.",
+          "ru": "Друг спрашивает о твоих целях в английском. Ты мечтаешь к концу года говорить свободно.",
+          "answer": "I hope to speak freely by the end of the year."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ visit Japan one day. It's my dream.",
+          "answer": "I hope to visit Japan one day. It's my dream.",
+          "ru": "Надеюсь когда-нибудь побывать в Японии. Это моя мечта."
+        },
+        {
+          "text": "I'm hoping ___ finish the feature before the holidays.",
+          "answer": "I'm hoping to finish the feature before the holidays.",
+          "ru": "Надеюсь закончить фичу до праздников."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, they ask: “Why do you want to join our team?” Say what you hope to get from this job.",
+          "ru": "В конце собеседования спрашивают: «Почему вы хотите к нам в команду?» Скажи, что ты надеешься получить от этой работы.",
+          "model": "I hope to learn from a strong team and grow into a senior role here."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one thing you hope to do in the next five years.",
+        "ru": "Назови одну вещь, которую надеешься сделать в ближайшие пять лет."
+      },
+      "examples": [
+        {
+          "en": "I hope to see you again soon!",
+          "ru": "Надеюсь, скоро увидимся снова!"
+        },
+        {
+          "en": "We're hoping to release the beta next month.",
+          "ru": "Надеемся выпустить бету в следующем месяце."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.im-about-to",
+      "kind": "pattern",
+      "form": "I'm about to …",
+      "variants": ["I am about to …", "I was about to …", "We're about to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend calls you just as you're leaving the house.",
+          "ru": "Друг звонит ровно в тот момент, когда ты выходишь из дома.",
+          "answer": "Can I call you later? I'm about to leave."
+        },
+        {
+          "en": "A colleague wants to chat, but your interview call starts in a minute.",
+          "ru": "Коллега хочет поболтать, но через минуту у тебя начинается собеседование.",
+          "answer": "Sorry, I'm about to jump on a call. Talk later?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ start the release. Any last changes?",
+          "answer": "I'm about to start the release. Any last changes?",
+          "ru": "Сейчас запускаю релиз. Есть какие-то последние правки?"
+        },
+        {
+          "text": "I was about ___ call you! What a coincidence.",
+          "answer": "I was about to call you! What a coincidence.",
+          "ru": "Я как раз собирался тебе звонить! Вот совпадение."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're one click away from merging a big change into the main branch. Warn the team first.",
+          "ru": "Ты в одном клике от мержа большого изменения в main. Сначала предупреди команду.",
+          "model": "Heads up, everyone: I'm about to merge the new navigation. Please pull after that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you're about to do right after this lesson.",
+        "ru": "Скажи, что ты собираешься сделать сразу после этого занятия."
+      },
+      "examples": [
+        {
+          "en": "The movie is about to start. Turn off your phone.",
+          "ru": "Фильм вот-вот начнётся. Выключи телефон."
+        },
+        {
+          "en": "I'm about to lose my mind with this bug.",
+          "ru": "Я скоро сойду с ума с этим багом."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.long-term-id-like-to",
+      "kind": "pattern",
+      "form": "Long term, I'd like to …",
+      "variants": ["In the long term, I'd like to …", "Long term, I want to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks: “Where do you see yourself in five years?” Say you want to grow into a tech lead.",
+          "ru": "Интервьюер спрашивает: «Кем вы видите себя через пять лет?» Скажи, что хочешь вырасти до техлида.",
+          "answer": "Long term, I'd like to grow into a tech lead role."
+        },
+        {
+          "en": "A friend asks if you'll always live in the city. One day you'd like a house near the sea.",
+          "ru": "Друг спрашивает, всегда ли ты будешь жить в городе. Когда-нибудь ты хотел бы дом у моря.",
+          "answer": "Long term, I'd like to live in a house near the sea."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Right now I'm focused on Android, but ___ work on the backend too.",
+          "answer": "Right now I'm focused on Android, but long term, I'd like to work on the backend too.",
+          "ru": "Сейчас я сосредоточен на Android, но в перспективе хотел бы заниматься и бэкендом."
+        },
+        {
+          "text": "Long term, I'd like ___ start my own small company.",
+          "answer": "Long term, I'd like to start my own small company.",
+          "ru": "В перспективе я бы хотел открыть свою небольшую компанию."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an HR interview: “What are your career goals?” Give one short-term and one long-term goal.",
+          "ru": "На HR-собеседовании: «Какие у вас карьерные цели?» Назови одну краткосрочную и одну долгосрочную цель.",
+          "model": "Short term, I want to get really good at Compose and testing. Long term, I'd like to lead a mobile team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one long-term goal — at work or in life.",
+        "ru": "Назови одну долгосрочную цель — в работе или в жизни."
+      },
+      "examples": [
+        {
+          "en": "Long term, I'd like to mentor junior developers.",
+          "ru": "В перспективе хотел бы наставлять джунов."
+        },
+        {
+          "en": "Long term, I want to speak English as easily as Russian.",
+          "ru": "В перспективе хочу говорить по-английски так же легко, как по-русски."
+        }
+      ]
+    },
+    {
+      "id": "future-plans.ill-see-what-i-can-do",
+      "kind": "formula",
+      "form": "I'll see what I can do",
+      "variants": ["I will see what I can do", "Let me see what I can do", "We'll see what we can do"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague asks you to look at an urgent bug today, but your day is full. Promise to try.",
+          "ru": "Коллега просит сегодня посмотреть срочный баг, но у тебя весь день расписан. Пообещай постараться.",
+          "answer": "My day is pretty full, but I'll see what I can do."
+        },
+        {
+          "en": "A friend asks if you can get them a discount at your gym.",
+          "ru": "Друг спрашивает, не сможешь ли ты достать ему скидку в своём спортзале.",
+          "answer": "I'm not sure, but I'll see what I can do."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Can we have it by Friday? — It's tight, but ___.",
+          "answer": "— Can we have it by Friday? — It's tight, but I'll see what I can do.",
+          "ru": "— Сможем получить это к пятнице? — Сроки сжатые, но я постараюсь."
+        },
+        {
+          "text": "Let me see what I ___ do. I'll call you in an hour.",
+          "answer": "Let me see what I can do. I'll call you in an hour.",
+          "ru": "Посмотрю, что можно сделать. Перезвоню через час."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The client asks to add one more small feature to this release. You can't promise, but you're willing to try.",
+          "ru": "Заказчик просит добавить в этот релиз ещё одну небольшую фичу. Обещать ты не можешь, но готов попробовать.",
+          "model": "I can't promise it'll be in this release, but I'll see what I can do."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Someone asks you for a favor, and you're not sure you can do it. Answer politely.",
+        "ru": "Тебя просят об услуге, а ты не уверен, что сможешь. Ответь вежливо."
+      },
+      "examples": [
+        {
+          "en": "I'll see what I can do, but no promises.",
+          "ru": "Посмотрю, что можно сделать, но ничего не обещаю."
+        },
+        {
+          "en": "Leave it with me — I'll see what I can do.",
+          "ru": "Оставь это мне — посмотрю, что получится."
+        }
+      ]
+    }
+  ]
+}

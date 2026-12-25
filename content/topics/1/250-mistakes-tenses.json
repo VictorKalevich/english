@@ -1,0 +1,818 @@
+{
+  "id": "mistakes-tenses",
+  "stage": 1,
+  "order": 250,
+  "title": {
+    "en": "Common mistakes: verb tenses and forms",
+    "ru": "Типичные ошибки: времена и формы глагола"
+  },
+  "benefit": {
+    "en": "Fix the verb mistakes that come from Russian grammar: how long, if and when, did, does and will.",
+    "ru": "Исправить ошибки в глаголах, которые приходят из русской грамматики: «сколько уже», if и when, did, does и will."
+  },
+  "items": [
+    {
+      "id": "mistakes-tenses.ive-lived-here-since",
+      "kind": "mistake",
+      "form": "I've lived here since …",
+      "variants": ["I have lived here since …", "We've lived here since …", "I've lived in … since …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A new neighbor asks if you're new in the building. You moved in back in 2019.",
+          "ru": "Новый сосед спрашивает, недавно ли ты в этом доме. Ты въехал сюда ещё в 2019 году.",
+          "answer": "No, I've lived here since 2019."
+        },
+        {
+          "en": "A tourist asks if you know the city well. You moved here as a student and never left.",
+          "ru": "Турист спрашивает, хорошо ли ты знаешь город. Ты переехал сюда студентом и так и остался.",
+          "answer": "Pretty well. I've lived here since college."
+        },
+        {
+          "en": "A coworker asks how long you've been in your current city. You came there in 2021.",
+          "ru": "Коллега спрашивает, давно ли ты в своём городе. Ты приехал туда в 2021 году.",
+          "answer": "I've lived in Austin since 2021. I really like it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've lived here ___ I was five.",
+          "answer": "I've lived here since I was five.",
+          "ru": "Я живу здесь с пяти лет."
+        },
+        {
+          "text": "— How long have you lived in this apartment? — ___ last March.",
+          "answer": "— How long have you lived in this apartment? — I've lived here since last March.",
+          "ru": "— Давно ты в этой квартире? — С прошлого марта."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview with a company abroad, they ask if you're ready to relocate. Say you've been in your city for many years, but you're open to moving.",
+          "ru": "На собеседовании в зарубежную компанию спрашивают, готов ли ты к переезду. Скажи, что давно живёшь в своём городе, но переехать готов.",
+          "model": "I've lived here since 2015, but I'm open to moving for the right job."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say how long you've been in your current city or home, and since when.",
+        "ru": "Скажи, сколько ты уже в своём городе или квартире и с какого времени."
+      },
+      "examples": [
+        {
+          "en": "We've lived here since the kids were born.",
+          "ru": "Мы живём здесь с тех пор, как родились дети."
+        },
+        {
+          "en": "I've lived here since 2018, and the rent has doubled.",
+          "ru": "Я живу здесь с 2018 года, и аренда за это время выросла вдвое."
+        }
+      ],
+      "mistake": {
+        "wrong": "I live here since 2019.",
+        "right": "I've lived here since 2019.",
+        "note": {
+          "en": "Russian uses the present (живу здесь с 2019 года), but English needs the present perfect for something that started in the past and is still true: I've lived here since 2019. Since + a starting point, for + a period.",
+          "ru": "По-русски — настоящее время («живу здесь с 2019 года»), а по-английски для того, что началось в прошлом и продолжается, нужен Present Perfect: I've lived here since 2019. Since + точка отсчёта, for + отрезок."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.ive-had-for",
+      "kind": "mistake",
+      "form": "I've had … for …",
+      "variants": ["I have had … for …", "I've had … since …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if your phone is new. You bought it three years ago and still use it.",
+          "ru": "Друг спрашивает, новый ли у тебя телефон. Ты купил его три года назад и до сих пор им пользуешься.",
+          "answer": "No, I've had it for three years."
+        },
+        {
+          "en": "A doctor asks how long your back has been hurting. It started two weeks ago.",
+          "ru": "Врач спрашивает, давно ли болит спина. Началось две недели назад.",
+          "answer": "I've had this pain for about two weeks."
+        },
+        {
+          "en": "Someone admires your dog and asks if he's a puppy. You got him five years ago.",
+          "ru": "Кто-то любуется твоей собакой и спрашивает, щенок ли это. Ты взял его пять лет назад.",
+          "answer": "No, he's five. I've had him for five years."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've had this laptop ___ six years, and it still works fine.",
+          "answer": "I've had this laptop for six years, and it still works fine.",
+          "ru": "Этот ноутбук у меня уже шесть лет, и он до сих пор нормально работает."
+        },
+        {
+          "text": "___ my driver's license for ten years, but I hardly ever drive.",
+          "answer": "I've had my driver's license for ten years, but I hardly ever drive.",
+          "ru": "Права у меня уже десять лет, но вожу я очень редко."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A coworker asks why your laptop is so slow. Explain that it's very old and you're getting a new one soon.",
+          "ru": "Коллега спрашивает, почему у тебя такой медленный ноутбук. Объясни, что он очень старый и скоро будет новый.",
+          "model": "I've had it for almost seven years. I'm getting a new one next month."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you own and have kept for a long time. Say how long it's been with you.",
+        "ru": "Назови вещь, которая у тебя давно. Скажи, сколько она уже с тобой."
+      },
+      "examples": [
+        {
+          "en": "I've had this cough for a week.",
+          "ru": "Этот кашель у меня уже неделю."
+        },
+        {
+          "en": "She's had the same email address since school.",
+          "ru": "У неё один и тот же адрес почты со школы."
+        }
+      ],
+      "mistake": {
+        "wrong": "I have this phone for three years.",
+        "right": "I've had this phone for three years.",
+        "note": {
+          "en": "With for or since, have becomes have had: I've had this phone for three years. I have this phone for three years is a mistake: the present simple can't say how long.",
+          "ru": "С for или since have превращается в have had: I've had this phone for three years. I have this phone for three years — ошибка: настоящее простое не говорит, «сколько уже»."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.ive-been-learning-for",
+      "kind": "mistake",
+      "form": "I've been learning … for …",
+      "variants": ["I have been learning … for …", "I've been learning … since …", "I've been studying … for …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks about your English. You started two years ago and still take classes.",
+          "ru": "Интервьюер спрашивает про твой английский. Ты начал два года назад и до сих пор занимаешься.",
+          "answer": "I've been learning English for about two years."
+        },
+        {
+          "en": "A friend sees you practicing chords and asks if you're new to the guitar. You started six months ago.",
+          "ru": "Друг видит, как ты разучиваешь аккорды, и спрашивает, давно ли ты взялся за гитару. Ты начал полгода назад.",
+          "answer": "I've been learning the guitar for six months."
+        },
+        {
+          "en": "A coworker asks about your experience with Compose. You started a year ago and keep discovering new things.",
+          "ru": "Коллега спрашивает про твой опыт с Compose. Ты начал год назад и до сих пор открываешь новое.",
+          "answer": "I've been learning Compose for a year, and I use it every day now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've been learning Spanish ___ three months.",
+          "answer": "I've been learning Spanish for three months.",
+          "ru": "Я учу испанский уже три месяца."
+        },
+        {
+          "text": "___ to swim for a year, and I can finally swim a full lap.",
+          "answer": "I've been learning to swim for a year, and I can finally swim a full lap.",
+          "ru": "Я учусь плавать уже год и наконец могу проплыть целую дорожку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they say: “Your English is good. How did you learn it?” Say how long and how you practice.",
+          "ru": "На собеседовании говорят: «У вас хороший английский. Как вы его учили?» Расскажи, как долго и как ты занимаешься.",
+          "model": "Thank you! I've been learning English for two years. I practice speaking every day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a skill you're working on now and say how long you've been at it.",
+        "ru": "Назови навык, над которым сейчас работаешь, и скажи, сколько уже им занимаешься."
+      },
+      "examples": [
+        {
+          "en": "I've been learning to cook for a few months.",
+          "ru": "Я уже несколько месяцев учусь готовить."
+        },
+        {
+          "en": "He's been learning Kotlin since spring.",
+          "ru": "Он учит Kotlin с весны."
+        }
+      ],
+      "mistake": {
+        "wrong": "I learn English for two years.",
+        "right": "I've been learning English for two years.",
+        "note": {
+          "en": "For an activity that started in the past and is still going on, use have been + -ing: I've been learning English for two years. The present simple (I learn) only talks about habits.",
+          "ru": "Для занятия, которое началось в прошлом и продолжается, нужно have been + -ing: I've been learning English for two years. Настоящее простое (I learn) говорит только о привычках."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.if-i-have-time-ill",
+      "kind": "mistake",
+      "form": "If I have time, I'll …",
+      "variants": ["If I have time …, I'll …", "If I have time, I will …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you can help them move on Saturday. You're not sure about your schedule, but you'd like to.",
+          "ru": "Друг спрашивает, поможешь ли ты ему с переездом в субботу. Ты не уверен в своих планах, но хочешь помочь.",
+          "answer": "If I have time, I'll come and help."
+        },
+        {
+          "en": "A teammate asks you to review their pull request today. You're busy, but you might manage it after lunch.",
+          "ru": "Коллега просит посмотреть его пул-реквест сегодня. Ты занят, но, может, получится после обеда.",
+          "answer": "If I have time after lunch, I'll take a look."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If I ___ time, I'll call you tonight.",
+          "answer": "If I have time, I'll call you tonight.",
+          "ru": "Если будет время, позвоню тебе вечером."
+        },
+        {
+          "text": "___ stop by the store on the way home.",
+          "answer": "If I have time, I'll stop by the store on the way home.",
+          "ru": "Если успею, заскочу по дороге домой в магазин."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks if you can also update the documentation this sprint. Your main task comes first, but you'll try.",
+          "ru": "Менеджер спрашивает, обновишь ли ты в этом спринте ещё и документацию. Сначала основная задача, но ты постараешься.",
+          "model": "My main task comes first, but if I have time, I'll update the docs too."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you'd like to do this weekend if your plans allow.",
+        "ru": "Скажи, что хотел бы сделать на выходных, если получится."
+      },
+      "examples": [
+        {
+          "en": "If I have time, I'll write some tests for it.",
+          "ru": "Если будет время, напишу к этому тесты."
+        },
+        {
+          "en": "If I have time tomorrow, I'll fix the old bug too.",
+          "ru": "Если завтра будет время, заодно починю старый баг."
+        }
+      ],
+      "mistake": {
+        "wrong": "If I will have time, I will call you.",
+        "right": "If I have time, I'll call you.",
+        "note": {
+          "en": "After if and when, English uses the present for the future: If I have time, I'll call you. When I get home, I'll text you. Will goes only in the other half of the sentence.",
+          "ru": "После if и when будущее передаётся настоящим временем: If I have time, I'll call you. When I get home, I'll text you. Will — только во второй части фразы."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.i-was-born-in",
+      "kind": "mistake",
+      "form": "I was born in …",
+      "variants": ["was born in …", "was born on …", "were you born"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "At an office, a clerk checks your form and asks you to say your place of birth out loud.",
+          "ru": "В учреждении сотрудник проверяет анкету и просит вслух назвать место рождения.",
+          "answer": "I was born in a small town in the north."
+        },
+        {
+          "en": "A coworker asks how old you are. Instead of your age, say the year your life started.",
+          "ru": "Коллега спрашивает, сколько тебе лет. Вместо возраста назови год, когда ты появился на свет.",
+          "answer": "I was born in 1994, so you can do the math."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ born in May, so I'm a spring person.",
+          "answer": "I was born in May, so I'm a spring person.",
+          "ru": "Я родился в мае, так что я весенний человек."
+        },
+        {
+          "text": "— Where were you born? — ___ a small village, but I grew up in the city.",
+          "answer": "— Where were you born? — I was born in a small village, but I grew up in the city.",
+          "ru": "— Где ты родился? — В маленькой деревне, но вырос в городе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "During small talk before an interview, the interviewer says he's from Chicago and asks about you. Answer and add one detail.",
+          "ru": "Во время small talk перед собеседованием интервьюер говорит, что он из Чикаго, и спрашивает о тебе. Ответь и добавь одну деталь.",
+          "model": "I was born in a small town by the sea, but I've lived in the capital for ten years."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say where and in what year your life started, and one thing you remember about that place.",
+        "ru": "Скажи, где и в каком году ты появился на свет, и вспомни одну деталь о том месте."
+      },
+      "examples": [
+        {
+          "en": "My daughter was born on a Sunday morning.",
+          "ru": "Дочь родилась в воскресенье утром."
+        },
+        {
+          "en": "I was born in the nineties, before smartphones.",
+          "ru": "Я родился в девяностых, ещё до смартфонов."
+        }
+      ],
+      "mistake": {
+        "wrong": "I am born in 1994.",
+        "right": "I was born in 1994.",
+        "note": {
+          "en": "Born is always in the past: I was born, she was born. I am born and I born are mistakes. The question is Where were you born?",
+          "ru": "Born всегда в прошедшем: I was born, she was born. I am born и I born — ошибки. Вопрос: Where were you born?"
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.i-didnt-go",
+      "kind": "mistake",
+      "form": "I didn't go …",
+      "variants": ["didn't go …", "I did not go …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker asks how the party was last Friday. You stayed home because you were tired.",
+          "ru": "Коллега спрашивает, как прошла вечеринка в прошлую пятницу. Ты остался дома — устал.",
+          "answer": "I don't know. I didn't go. I was too tired."
+        },
+        {
+          "en": "A friend asks if you went to the gym yesterday. You skipped it.",
+          "ru": "Друг спрашивает, ходил ли ты вчера в спортзал. Ты пропустил.",
+          "answer": "No, I didn't go yesterday. Too much work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I didn't ___ to the meeting because I was sick.",
+          "answer": "I didn't go to the meeting because I was sick.",
+          "ru": "Я не пошёл на встречу, потому что заболел."
+        },
+        {
+          "text": "We ___ anywhere last summer.",
+          "answer": "We didn't go anywhere last summer.",
+          "ru": "Прошлым летом мы никуда не ездили."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about your education. You didn't study computer science and learned to code yourself.",
+          "ru": "На собеседовании спрашивают об образовании. Ты не учился на программиста и освоил код сам.",
+          "model": "I didn't go to university for computer science. I learned to code on my own."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name an event or a place you planned to visit recently but skipped, and say why.",
+        "ru": "Назови событие или место, куда недавно собирался, но так и не сходил, и скажи почему."
+      },
+      "examples": [
+        {
+          "en": "I didn't go out last night. I just watched a movie.",
+          "ru": "Вчера вечером я никуда не ходил — просто посмотрел фильм."
+        },
+        {
+          "en": "She didn't go to the stand-up, so she missed the news.",
+          "ru": "Она не пошла на стендап и пропустила новости."
+        }
+      ],
+      "mistake": {
+        "wrong": "I didn't went to the party.",
+        "right": "I didn't go to the party.",
+        "note": {
+          "en": "Did already shows the past, so the verb after didn't stays in the base form: I didn't go, I didn't see, I didn't know. The same in questions: Did you go?",
+          "ru": "Did уже показывает прошедшее время, поэтому после didn't глагол в начальной форме: I didn't go, I didn't see, I didn't know. В вопросах так же: Did you go?"
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.i-agree",
+      "kind": "mistake",
+      "form": "I agree",
+      "variants": ["I totally agree", "I completely agree", "I don't agree"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A teammate says the app needs a dark theme. You think the same.",
+          "ru": "Коллега говорит, что приложению нужна тёмная тема. Ты думаешь так же.",
+          "answer": "I agree. Users ask for it all the time."
+        },
+        {
+          "en": "A friend says the new parking rules are unfair. You don't share this opinion.",
+          "ru": "Друг говорит, что новые правила парковки несправедливы. Ты так не считаешь.",
+          "answer": "Hmm, I don't agree. I think they're fair."
+        },
+        {
+          "en": "Your manager says the meetings are too long. You think so too, one hundred percent.",
+          "ru": "Менеджер говорит, что встречи слишком длинные. Ты согласен на все сто.",
+          "answer": "I totally agree. Thirty minutes is enough."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ with you. Let's do it.",
+          "answer": "I agree with you. Let's do it.",
+          "ru": "Согласен с тобой. Давай так и сделаем."
+        },
+        {
+          "text": "Sorry, but I don't ___. I think it's too risky.",
+          "answer": "Sorry, but I don't agree. I think it's too risky.",
+          "ru": "Извини, но я не согласен. По-моему, это слишком рискованно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a design discussion, a colleague says the login has too many steps. You think so too and suggest removing one.",
+          "ru": "На обсуждении дизайна коллега говорит, что во входе слишком много шагов. Ты тоже так считаешь и предлагаешь убрать один.",
+          "model": "I agree. We could remove the second screen and ask for the code right away."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a popular opinion about work or life. Say whether you share it and why.",
+        "ru": "Вспомни популярное мнение о работе или жизни. Скажи, разделяешь ли ты его и почему."
+      },
+      "examples": [
+        {
+          "en": "I agree with most of what she said.",
+          "ru": "Я согласен почти со всем, что она сказала."
+        },
+        {
+          "en": "We don't agree on everything, but we work well together.",
+          "ru": "Мы не во всём согласны, но работаем вместе хорошо."
+        }
+      ],
+      "mistake": {
+        "wrong": "I am agree with you.",
+        "right": "I agree with you.",
+        "note": {
+          "en": "Agree is a verb, not an adjective, so there's no am: I agree, I don't agree. The same with like and understand: Do you like it? — not Are you like it?",
+          "ru": "Agree — глагол, а не прилагательное, поэтому am не нужен: I agree, I don't agree. Так же с like и understand: Do you like it?, а не Are you like it?"
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.it-doesnt-work",
+      "kind": "mistake",
+      "form": "It doesn't work",
+      "variants": ["It does not work", "It didn't work", "doesn't work"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You try to pay by card in a café, but the terminal keeps showing an error. Tell the cashier.",
+          "ru": "Ты пытаешься расплатиться картой в кафе, а терминал всё время выдаёт ошибку. Скажи кассиру.",
+          "answer": "Sorry, it doesn't work. Can I pay in cash?"
+        },
+        {
+          "en": "A tester asks about the new login button. It still does nothing on older phones.",
+          "ru": "Тестировщик спрашивает про новую кнопку входа. На старых телефонах она по-прежнему ничего не делает.",
+          "answer": "It doesn't work on Android 9 yet. I'm on it."
+        },
+        {
+          "en": "You tried a home remedy for a cold, but you still feel bad. Tell a friend.",
+          "ru": "Ты попробовал домашнее средство от простуды, но тебе всё ещё плохо. Скажи другу.",
+          "answer": "I tried the ginger tea, but it didn't work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The Wi-Fi ___ in the meeting room.",
+          "answer": "The Wi-Fi doesn't work in the meeting room.",
+          "ru": "В переговорке не работает вайфай."
+        },
+        {
+          "text": "I restarted it twice, but it still ___.",
+          "answer": "I restarted it twice, but it still doesn't work.",
+          "ru": "Я дважды перезагрузил, но всё равно не работает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the stand-up, report that the new push notifications fail on some phones. Say what's broken and what you'll do.",
+          "ru": "На стендапе сообщи, что новые пуш-уведомления на некоторых телефонах не приходят. Скажи, что сломано и что будешь делать.",
+          "model": "The notifications feature doesn't work on some Xiaomi phones. I'm looking into it today."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about a device or an app that gives you trouble and describe the problem.",
+        "ru": "Расскажи о технике или приложении, с которыми у тебя проблемы, и опиши, что не так."
+      },
+      "examples": [
+        {
+          "en": "The elevator doesn't work again.",
+          "ru": "Лифт опять не работает."
+        },
+        {
+          "en": "It works on my phone, but it doesn't work on the emulator.",
+          "ru": "На моём телефоне работает, а на эмуляторе — нет."
+        }
+      ],
+      "mistake": {
+        "wrong": "It don't work.",
+        "right": "It doesn't work.",
+        "note": {
+          "en": "With he, she and it, the present takes does: it doesn't work, it works. It don't work and it not working are common mistakes. For a broken thing, Americans also say it's not working.",
+          "ru": "С he, she и it в настоящем времени нужен does: it doesn't work, it works. It don't work и it not working — частые ошибки. Про сломанную вещь американцы говорят и it's not working."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.she-works",
+      "kind": "mistake",
+      "form": "She works …",
+      "variants": ["He works …", "works as …", "works at …", "works in …", "works on …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A new friend asks about your sister's job. She's a nurse at a children's hospital.",
+          "ru": "Новый знакомый спрашивает, кем работает твоя сестра. Она медсестра в детской больнице.",
+          "answer": "She works at a children's hospital. She's a nurse."
+        },
+        {
+          "en": "An interviewer asks what your current team lead does. Mostly code reviews and sprint planning.",
+          "ru": "Интервьюер спрашивает, чем занимается твой нынешний тимлид. В основном ревью кода и планирование спринтов.",
+          "answer": "He works mostly on code reviews and sprint planning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My dad ___ as a taxi driver.",
+          "answer": "My dad works as a taxi driver.",
+          "ru": "Папа работает таксистом."
+        },
+        {
+          "text": "She ___ from home on Mondays.",
+          "answer": "She works from home on Mondays.",
+          "ru": "По понедельникам она работает из дома."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a dinner, someone asks what your wife does. She's in marketing at a game studio and travels a lot.",
+          "ru": "На ужине тебя спрашивают, чем занимается твоя жена. Она в маркетинге игровой студии и много ездит.",
+          "model": "She works in marketing at a game studio, so she travels a lot."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell what a friend or a family member does for a living.",
+        "ru": "Расскажи, кем работает кто-то из друзей или родных."
+      },
+      "examples": [
+        {
+          "en": "He works nights, so he sleeps during the day.",
+          "ru": "Он работает по ночам, поэтому днём спит."
+        },
+        {
+          "en": "She works on the iOS version of our app.",
+          "ru": "Она занимается iOS-версией нашего приложения."
+        }
+      ],
+      "mistake": {
+        "wrong": "My sister work in a hospital.",
+        "right": "My sister works in a hospital.",
+        "note": {
+          "en": "In the present simple, he, she, it and one person's name take -s: she works, my brother lives, it takes. Russian speakers often drop it, but native speakers notice it at once.",
+          "ru": "В настоящем простом с he, she, it и одним человеком глагол получает -s: she works, my brother lives, it takes. Русскоговорящие часто его теряют, а носители сразу это замечают."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.its-raining",
+      "kind": "mistake",
+      "form": "It's raining",
+      "variants": ["It is raining", "It's snowing", "It was raining", "It was snowing"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend is about to leave your place without an umbrella. You look out the window: water is pouring down. Warn them.",
+          "ru": "Друг собирается уходить от тебя без зонта. Ты смотришь в окно — там льёт. Предупреди его.",
+          "answer": "Wait, it's raining. Take my umbrella."
+        },
+        {
+          "en": "On a video call, a coworker from another country asks about the weather where you are. Right now everything outside is turning white.",
+          "ru": "На видеозвонке коллега из другой страны спрашивает, какая у тебя погода. Прямо сейчас за окном всё становится белым.",
+          "answer": "It's snowing here right now. Everything is white."
+        },
+        {
+          "en": "A friend asks why you were late this morning. The weather was terrible when you left home.",
+          "ru": "Друг спрашивает, почему ты утром опоздал. Когда ты выходил из дома, погода была ужасная.",
+          "answer": "It was raining really hard, and the traffic was awful."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't forget your jacket. It's ___ outside.",
+          "answer": "Don't forget your jacket. It's raining outside.",
+          "ru": "Не забудь куртку: на улице дождь."
+        },
+        {
+          "text": "Look, ___! The kids will love it.",
+          "answer": "Look, it's snowing! The kids will love it.",
+          "ru": "Смотри, снег пошёл! Дети будут в восторге."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're starting a video interview, and a storm outside your window is very loud. Explain the noise to the interviewer.",
+          "ru": "Ты начинаешь видеособеседование, а за окном громко шумит гроза. Объясни интервьюеру, откуда шум.",
+          "model": "Sorry about the noise. It's raining really hard here. Let me know if you can't hear me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe the weather outside your window right now.",
+        "ru": "Опиши, какая погода за окном прямо сейчас."
+      },
+      "examples": [
+        {
+          "en": "It's raining again. So much for the barbecue.",
+          "ru": "Опять дождь. Вот тебе и шашлыки."
+        },
+        {
+          "en": "It was snowing all night, so the roads are bad.",
+          "ru": "Всю ночь шёл снег, так что на дорогах плохо."
+        }
+      ],
+      "mistake": {
+        "wrong": "Look, it rains! Take an umbrella.",
+        "right": "Look, it's raining! Take an umbrella.",
+        "note": {
+          "en": "For something happening right now, use am, is or are + -ing: it's raining, the kids are sleeping. It rains is only for what usually happens: It rains a lot here in the fall.",
+          "ru": "Для того, что происходит прямо сейчас, нужно am/is/are + -ing: it's raining, the kids are sleeping. It rains — только про обычное положение дел: It rains a lot here in the fall."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.ill-check",
+      "kind": "mistake",
+      "form": "I'll check …",
+      "variants": ["I will check …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your manager asks if the crash is fixed in the latest build. You don't know yet but can look right now.",
+          "ru": "Менеджер спрашивает, исправлено ли падение в последней сборке. Ты пока не знаешь, но можешь посмотреть прямо сейчас.",
+          "answer": "Good question. I'll check and get back to you."
+        },
+        {
+          "en": "A friend asks if the museum is open on Mondays. You can look it up now.",
+          "ru": "Друг спрашивает, работает ли музей по понедельникам. Ты можешь посмотреть прямо сейчас.",
+          "answer": "Hmm, not sure. I'll check online."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Is the meeting room free at two? — I'll ___.",
+          "answer": "— Is the meeting room free at two? — I'll check.",
+          "ru": "— Переговорка свободна в два? — Сейчас посмотрю."
+        },
+        {
+          "text": "___ the logs and tell you what went wrong.",
+          "answer": "I'll check the logs and tell you what went wrong.",
+          "ru": "Сейчас посмотрю логи и скажу, что пошло не так."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about a detail of your last project that you don't remember exactly. Promise to look it up and send it later.",
+          "ru": "На собеседовании спрашивают про деталь прошлого проекта, которую ты точно не помнишь. Пообещай уточнить и прислать позже.",
+          "model": "I don't remember the exact number. I'll check and send it to you after the call."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Someone asks about your plans for next month, and you can't answer right away. Reply.",
+        "ru": "Тебя спрашивают о планах на следующий месяц, а сразу ответить ты не можешь. Ответь."
+      },
+      "examples": [
+        {
+          "en": "I'll check with the designer and get back to you.",
+          "ru": "Уточню у дизайнера и вернусь к тебе."
+        },
+        {
+          "en": "Wait, I'll check the bus schedule.",
+          "ru": "Погоди, сейчас гляну расписание автобусов."
+        }
+      ],
+      "mistake": {
+        "wrong": "I check it now and tell you.",
+        "right": "I'll check it now and tell you.",
+        "note": {
+          "en": "For a decision you make while speaking, English uses will, not the present: I'll check, I'll call him, I'll send it. The Russian сейчас проверю looks like the present, but in English it's I'll check.",
+          "ru": "Для решения, принятого прямо во время разговора, нужен will, а не настоящее время: I'll check, I'll call him, I'll send it. «Сейчас проверю» похоже на настоящее, но по-английски это I'll check."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "mistakes-tenses.ill-have",
+      "kind": "mistake",
+      "form": "I'll have …",
+      "variants": ["I will have …", "We'll have …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A waiter in a café asks what you'd like. You want a cappuccino.",
+          "ru": "Официант в кафе спрашивает, что ты будешь. Ты хочешь капучино.",
+          "answer": "I'll have a cappuccino, please."
+        },
+        {
+          "en": "At a restaurant, your friend ordered the pasta. You want the same dish.",
+          "ru": "В ресторане друг заказал пасту. Ты хочешь то же самое.",
+          "answer": "I'll have the same, please."
+        },
+        {
+          "en": "At a team lunch, the waiter asks about drinks. You just want some water.",
+          "ru": "На командном обеде официант спрашивает про напитки. Тебе просто воды.",
+          "answer": "I'll have some water, please."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll ___ the chicken salad, please.",
+          "answer": "I'll have the chicken salad, please.",
+          "ru": "Мне, пожалуйста, салат с курицей."
+        },
+        {
+          "text": "— Anything to drink? — Yes, ___ a lemonade.",
+          "answer": "— Anything to drink? — Yes, I'll have a lemonade.",
+          "ru": "— Что-нибудь выпить? — Да, лимонад, пожалуйста."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're at a coffee shop near the office with a new colleague. Order for yourself and offer to pay for them too.",
+          "ru": "Ты с новым коллегой в кофейне у офиса. Закажи себе и предложи заплатить за него.",
+          "model": "I'll have a large latte, please. And whatever he wants — it's on me."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you're in your favorite café. Order what you usually get.",
+        "ru": "Представь, что ты в любимом кафе. Закажи то, что обычно берёшь."
+      },
+      "examples": [
+        {
+          "en": "I'll have the soup of the day.",
+          "ru": "Мне суп дня."
+        },
+        {
+          "en": "We'll have two coffees and a cheesecake, please.",
+          "ru": "Нам, пожалуйста, два кофе и чизкейк."
+        }
+      ],
+      "mistake": {
+        "wrong": "I take a cappuccino.",
+        "right": "I'll have a cappuccino.",
+        "note": {
+          "en": "When you order food or drinks, say I'll have … or Can I get …? The Russian я возьму turns into I take, which sounds strange in a café.",
+          "ru": "Когда заказываешь еду или напитки, говори I'll have … или Can I get …? Русское «я возьму» превращается в I take, а в кафе это звучит странно."
+        }
+      },
+      "errorKind": "tense"
+    }
+  ]
+}

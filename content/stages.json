@@ -1,0 +1,22 @@
+{
+  "stages": [
+    {
+      "id": 1,
+      "title": { "en": "Solid B1", "ru": "Крепкий B1" },
+      "summary": {
+        "en": "Core conversational phrases, everyday tenses and questions in speech, common mistakes, the most frequent phrasal verbs, talking about yourself and surviving an interview.",
+        "ru": "Разговорные формулы ядра, базовые времена и вопросы в устной речи, типичные ошибки, самые частые фразовые глаголы, рассказ о себе и язык выживания на собеседовании."
+      },
+      "gate": { "coreShare": 0.8, "minIntervalDays": 21, "controlTaskId": "s1.control.everyday-topics" }
+    },
+    {
+      "id": 2,
+      "title": { "en": "B2, interview-ready", "ru": "B2, готов к собеседованию" },
+      "summary": {
+        "en": "Opinions and arguments, storytelling, conditionals and modals, workplace collocations, technical conversation and the HR part of an interview.",
+        "ru": "Мнение и аргументы, рассказ историй, условные предложения и модальные глаголы, рабочие коллокации, техническая беседа и HR-часть собеседования."
+      },
+      "gate": { "coreShare": 0.8, "minIntervalDays": 21, "controlTaskId": "s2.control.mock-interview" }
+    }
+  ]
+}

@@ -1,0 +1,1196 @@
+{
+  "id": "remote-work-and-video-calls",
+  "stage": 2,
+  "order": 200,
+  "title": {
+    "en": "Remote work and video calls",
+    "ru": "Удалённая работа и видеозвонки"
+  },
+  "benefit": {
+    "en": "Handle screen sharing, glitches and quick calls with ease, and talk about remote, hybrid and cross-time-zone work at interviews.",
+    "ru": "Уверенно показывать экран, справляться со сбоями связи и быстро созваниваться, а на собеседовании — говорить об удалённой, гибридной работе и разнице во времени."
+  },
+  "items": [
+    {
+      "id": "remote-work-and-video-calls.let-me-share-my-screen",
+      "kind": "formula",
+      "form": "Let me share my screen",
+      "variants": ["I'll share my screen", "Can I share my screen?", "Let me just share my screen"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "On a call, you want to show your teammates a bug in the app instead of describing it. Offer to show it.",
+          "ru": "На созвоне ты хочешь показать коллегам баг в приложении, а не описывать его. Предложи показать.",
+          "answer": "It's easier to show you. Let me share my screen."
+        },
+        {
+          "en": "On a video call, your parents ask how to book train tickets online. Offer to show them on your computer.",
+          "ru": "Родители по видеосвязи спрашивают, как купить билеты на поезд онлайн. Предложи показать на своём компьютере.",
+          "answer": "Wait, I'll share my screen and show you step by step."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ so you can see the new design.",
+          "answer": "Let me share my screen so you can see the new design.",
+          "ru": "Сейчас покажу экран, чтобы вы увидели новый дизайн."
+        },
+        {
+          "text": "Let me share my ___. Okay, you should see the dashboard now.",
+          "answer": "Let me share my screen. Okay, you should see the dashboard now.",
+          "ru": "Сейчас покажу экран. Так, теперь вы должны видеть дашборд."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a technical interview, they ask you to walk them through the code of your pet project. Offer to show it.",
+          "ru": "На техническом собеседовании просят показать код твоего пет-проекта. Предложи показать его.",
+          "model": "Sure. Let me share my screen, and I'll show you the main module."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you'd like to show a friend on your computer — photos, a game, a website. Offer to show it on a call.",
+        "ru": "Вспомни, что ты хотел бы показать другу на компьютере, — фото, игру, сайт. Предложи показать это на созвоне."
+      },
+      "examples": [
+        {
+          "en": "Let me share my screen. Tell me when you can see it.",
+          "ru": "Сейчас покажу экран. Скажите, когда увидите."
+        },
+        {
+          "en": "Sorry, it stopped. I'll share my screen again.",
+          "ru": "Извините, трансляция прервалась. Сейчас снова покажу экран."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.could-you-zoom-in-a-bit",
+      "kind": "survival",
+      "form": "Could you zoom in a bit?",
+      "variants": ["Can you zoom in a bit?", "Could you zoom in a little?", "Could you zoom in?", "Can you zoom in?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Zoom in = make the picture or text bigger; zoom out = make it smaller. You can also ask: Could you make the font bigger?",
+        "ru": "Zoom in — увеличить изображение или текст; zoom out — уменьшить. Можно попросить и так: Could you make the font bigger?"
+      },
+      "cues": [
+        {
+          "en": "A colleague is showing code on a call, but the text is too small to read. Ask politely.",
+          "ru": "Коллега показывает код на созвоне, но текст слишком мелкий, не прочитать. Вежливо попроси.",
+          "answer": "Sorry, could you zoom in a bit? The text is really small on my side."
+        },
+        {
+          "en": "On a video call, your friend is showing a photo of a sign, but you can't read it. Ask.",
+          "ru": "Друг по видеосвязи показывает фото вывески, но ты не можешь её прочитать. Попроси.",
+          "answer": "Can you zoom in? I can't read what it says."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I can't read the numbers. ___",
+          "answer": "I can't read the numbers. Could you zoom in a bit?",
+          "ru": "Не вижу цифры. Можешь чуть увеличить?"
+        },
+        {
+          "text": "Could you zoom ___ on the bottom part of the screen?",
+          "answer": "Could you zoom in on the bottom part of the screen?",
+          "ru": "Можешь увеличить нижнюю часть экрана?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "During a design review, the designer shows a big screen with many small icons. You want to discuss one icon in the corner. Ask.",
+          "ru": "На ревью дизайна дизайнер показывает большой экран с кучей мелких иконок. Ты хочешь обсудить одну иконку в углу. Попроси.",
+          "model": "Could you zoom in a bit on the top right corner? I want to look at that icon."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a colleague is showing you a document on a call, and you can't see the details. Ask for help.",
+        "ru": "Представь, что коллега показывает тебе документ на созвоне, а ты не видишь деталей. Попроси помочь."
+      },
+      "examples": [
+        {
+          "en": "Could you zoom in a bit? I'm on a small laptop.",
+          "ru": "Можешь чуть увеличить? У меня маленький ноутбук."
+        },
+        {
+          "en": "Can you zoom in on the error message?",
+          "ru": "Можешь увеличить сообщение об ошибке?"
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.i-think-youre-frozen",
+      "kind": "survival",
+      "form": "I think you're frozen",
+      "variants": ["You're frozen", "I think you froze", "You froze", "Your video is frozen", "I think I froze", "I froze"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "On calls, frozen means the picture stopped moving. You can say You're frozen or You froze. About yourself: Sorry, I think I froze.",
+        "ru": "На созвонах frozen — изображение замерло. Можно сказать You're frozen или You froze. О себе: Sorry, I think I froze."
+      },
+      "cues": [
+        {
+          "en": "On a video call, your colleague's face suddenly stops moving, and you can't hear her. Tell her.",
+          "ru": "На видеозвонке лицо коллеги вдруг замирает, и ты её не слышишь. Скажи ей.",
+          "answer": "Sorry, I think you're frozen. Can you hear me?"
+        },
+        {
+          "en": "Your internet stopped for a few seconds during a call. When it's back, check what people missed.",
+          "ru": "Во время созвона твой интернет пропал на несколько секунд. Когда связь вернулась, уточни, что все пропустили.",
+          "answer": "Sorry, I think I froze. What was the last thing you heard?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hello? ___. Maybe try turning off your camera.",
+          "answer": "Hello? I think you're frozen. Maybe try turning off your camera.",
+          "ru": "Алло? Кажется, ты завис. Может, попробуешь выключить камеру?"
+        },
+        {
+          "text": "Your video is ___, but we can hear you fine.",
+          "answer": "Your video is frozen, but we can hear you fine.",
+          "ru": "Видео у тебя зависло, но слышно нормально."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an online interview, the interviewer's video stops in the middle of a question. You aren't sure what she asked. Tell her politely.",
+          "ru": "На онлайн-собеседовании видео интервьюера застывает посреди вопроса. Ты не уверен, что она спросила. Вежливо скажи об этом.",
+          "model": "Sorry, I think you're frozen. I missed the end of the question. Could you repeat it?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember an online meeting or a family video call with bad internet. What happened, and what did you say?",
+        "ru": "Вспомни онлайн-встречу или семейный видеозвонок с плохим интернетом. Что произошло и что ты сказал?"
+      },
+      "examples": [
+        {
+          "en": "You're frozen again. Let's switch to audio only.",
+          "ru": "Ты снова завис. Давай перейдём только на звук."
+        },
+        {
+          "en": "Sorry, I think I froze for a moment.",
+          "ru": "Извините, кажется, у меня на секунду всё зависло."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.you-cut-out-for-a-second",
+      "kind": "survival",
+      "form": "You cut out for a second",
+      "variants": ["You cut out", "You're cutting out", "You keep cutting out"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Cut out = the sound stops for a moment. You cut out for a second means I missed part of what you said. Compare: You're breaking up — the sound comes in pieces.",
+        "ru": "Cut out — звук на мгновение пропадает. You cut out for a second — я пропустил часть фразы. Сравни: You're breaking up — звук приходит обрывками."
+      },
+      "cues": [
+        {
+          "en": "On a call, a colleague's voice disappears in the middle of a sentence and then comes back. Tell him what happened.",
+          "ru": "На созвоне голос коллеги пропадает посреди фразы, а потом возвращается. Скажи ему, что произошло.",
+          "answer": "Sorry, you cut out for a second. Could you say the last part again?"
+        },
+        {
+          "en": "Your friend is calling from a train, and her voice keeps disappearing. Tell her.",
+          "ru": "Подруга звонит из поезда, и её голос всё время пропадает. Скажи ей.",
+          "answer": "You're cutting out. Call me back when you're off the train?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. What did you say about Friday?",
+          "answer": "You cut out for a second. What did you say about Friday?",
+          "ru": "Ты на секунду пропал. Что ты сказал про пятницу?"
+        },
+        {
+          "text": "You cut out for a ___ there. Can you repeat the number?",
+          "answer": "You cut out for a second there. Can you repeat the number?",
+          "ru": "Тут ты на секунду пропал. Можешь повторить число?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an online interview, the interviewer's sound disappears just as she says the salary range. Ask her to repeat it.",
+          "ru": "На онлайн-собеседовании звук у интервьюера пропадает ровно в тот момент, когда она называет вилку зарплаты. Попроси повторить.",
+          "model": "Sorry, you cut out for a second. Could you repeat the salary range?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a call where you missed something because of bad sound. Ask the person to repeat it.",
+        "ru": "Вспомни звонок, на котором ты что-то пропустил из-за плохого звука. Попроси собеседника повторить."
+      },
+      "examples": [
+        {
+          "en": "You cut out for a second, but I got the main point.",
+          "ru": "Ты на секунду пропал, но суть я уловил."
+        },
+        {
+          "en": "You keep cutting out. Let's try again in five minutes.",
+          "ru": "Ты всё время пропадаешь. Давай попробуем через пять минут."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.theres-a-lag",
+      "kind": "survival",
+      "form": "There's a lag",
+      "variants": ["There's a bit of a lag", "There's some lag", "There's a delay", "There's a bit of a delay", "There's a slight delay"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A lag or a delay on a call means the sound or video arrives late, so people talk over each other. Lag is very common in tech and gaming.",
+        "ru": "Lag или delay на созвоне — звук или видео приходят с опозданием, и все перебивают друг друга. Слово lag очень частое в IT и играх."
+      },
+      "cues": [
+        {
+          "en": "On a call, you and your colleague keep talking at the same time because your words arrive late. Explain the problem.",
+          "ru": "На созвоне вы с коллегой постоянно говорите одновременно, потому что ваши слова доходят с опозданием. Объясни проблему.",
+          "answer": "Sorry, there's a lag on my side. Let's take turns: you go first."
+        },
+        {
+          "en": "Your friend is watching a soccer game online and learns about a goal from her phone before she sees it. Explain why.",
+          "ru": "Подруга смотрит футбольный матч онлайн и узнаёт о голе из телефона раньше, чем видит его. Объясни, в чём дело.",
+          "answer": "The stream isn't live. There's a lag of about thirty seconds."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, so I'll wait a second before I answer.",
+          "answer": "There's a lag, so I'll wait a second before I answer.",
+          "ru": "Связь с задержкой, так что я буду отвечать с паузой."
+        },
+        {
+          "text": "There's a bit of a ___ on the video, but the sound is fine.",
+          "answer": "There's a bit of a lag on the video, but the sound is fine.",
+          "ru": "Видео немного запаздывает, но звук в порядке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an online interview, the interviewer hears your answers a few seconds late, and you keep interrupting each other. Mention it calmly.",
+          "ru": "На онлайн-собеседовании интервьюер слышит твои ответы на несколько секунд позже, и вы постоянно перебиваете друг друга. Спокойно скажи об этом.",
+          "model": "I think there's a bit of a lag on the line. I'll pause after my answers so we don't talk over each other."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a video call or an online game where everything arrived late. What did you say?",
+        "ru": "Вспомни видеозвонок или онлайн-игру, где всё доходило с опозданием. Что ты сказал?"
+      },
+      "examples": [
+        {
+          "en": "There's a lag, so we keep talking over each other.",
+          "ru": "Связь с задержкой, поэтому мы постоянно перебиваем друг друга."
+        },
+        {
+          "en": "There's a slight delay on the stream.",
+          "ru": "Трансляция идёт с небольшой задержкой."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.background-noise",
+      "kind": "collocation",
+      "form": "background noise",
+      "variants": ["noise in the background"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "On a call, you hear loud music and voices from your colleague's side. Tell him politely.",
+          "ru": "На созвоне ты слышишь у коллеги громкую музыку и голоса. Вежливо скажи ему об этом.",
+          "answer": "Sorry, there's a lot of background noise on your side. Could you mute when you're not talking?"
+        },
+        {
+          "en": "You're joining a call from a café. Warn the others before you speak.",
+          "ru": "Ты подключаешься к созвону из кафе. Предупреди остальных, прежде чем говорить.",
+          "answer": "Sorry for the background noise. I'm in a café, so I'll stay on mute when I'm not talking."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can you hear me okay? There's some ___ here.",
+          "answer": "Can you hear me okay? There's some background noise here.",
+          "ru": "Хорошо меня слышно? Тут немного шумно."
+        },
+        {
+          "text": "These headphones block most of the background ___.",
+          "answer": "These headphones block most of the background noise.",
+          "ru": "Эти наушники глушат почти весь посторонний шум."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Construction work starts outside your window just before an online interview. Warn the interviewer at the start.",
+          "ru": "Прямо перед онлайн-собеседованием за окном начинается стройка. Предупреди интервьюера в самом начале.",
+          "model": "Before we start, sorry if there's background noise. They're doing construction outside, but I'll do my best."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Where do you usually take calls? Is it quiet, or is there noise around you?",
+        "ru": "Откуда ты обычно созваниваешься? Там тихо или вокруг шумно?"
+      },
+      "examples": [
+        {
+          "en": "This app removes background noise, even barking dogs.",
+          "ru": "Это приложение убирает посторонний шум — даже лай собак."
+        },
+        {
+          "en": "Sorry for the background noise. My kids are home today.",
+          "ru": "Простите за шум — дети сегодня дома."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.is-it-just-me-or",
+      "kind": "formula",
+      "form": "Is it just me, or …?",
+      "variants": ["Is it only me, or …?"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Is it just me, or…? is a casual way to check if others notice the same thing: Is it just me, or is it cold in here? It sounds friendly, not like a complaint.",
+        "ru": "Is it just me, or…? — непринуждённый способ проверить, замечают ли другие то же самое: Is it just me, or is it cold in here? Звучит дружелюбно, а не как жалоба."
+      },
+      "cues": [
+        {
+          "en": "On a call, the sound is choppy, and you're not sure if the problem is your internet or everyone's. Ask.",
+          "ru": "На созвоне звук рвётся, и ты не уверен, проблема в твоём интернете или у всех. Спроси.",
+          "answer": "Is it just me, or is the sound really bad today?"
+        },
+        {
+          "en": "At the office, the AC seems far too strong. Check if your coworkers feel the same.",
+          "ru": "В офисе кондиционер, кажется, работает слишком сильно. Проверь, чувствуют ли коллеги то же самое.",
+          "answer": "Is it just me, or is it freezing in here?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ is the app slower after the update?",
+          "answer": "Is it just me, or is the app slower after the update?",
+          "ru": "Мне кажется или приложение после обновления стало медленнее?"
+        },
+        {
+          "text": "Is it just ___, or are meetings getting longer every week?",
+          "answer": "Is it just me, or are meetings getting longer every week?",
+          "ru": "Мне одному кажется или встречи с каждой неделей всё длиннее?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a team call, you mention that the build has been failing more often this month. You want to check if others noticed too, without blaming anyone.",
+          "ru": "На созвоне команды ты хочешь сказать, что в этом месяце сборка падает чаще. Хочешь проверить, заметили ли это другие, никого не обвиняя.",
+          "model": "Is it just me, or has the build been failing a lot more this month?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something you've noticed lately — the weather, prices, traffic. Check if others feel the same.",
+        "ru": "Вспомни, что ты заметил в последнее время, — погода, цены, пробки. Проверь, чувствуют ли другие то же самое."
+      },
+      "examples": [
+        {
+          "en": "Is it just me, or is this movie really long?",
+          "ru": "Мне кажется или этот фильм очень длинный?"
+        },
+        {
+          "en": "Is it just me, or did the screen just go black?",
+          "ru": "Это у меня одного экран почернел?"
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.hop-on-a-call",
+      "kind": "collocation",
+      "form": "hop on a call",
+      "variants": ["hop on a … call", "hopped on a … call", "hopping on a … call", "jump on a … call", "jumped on a … call"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Hop on a call or jump on a call = start a quick, informal call, usually to solve something faster than in a chat.",
+        "ru": "Hop on a call или jump on a call — быстро и неформально созвониться, обычно чтобы решить вопрос быстрее, чем в переписке."
+      },
+      "cues": [
+        {
+          "en": "You and a colleague have been writing long messages about a bug for an hour. Suggest talking instead.",
+          "ru": "Вы с коллегой уже час пишете друг другу длинные сообщения о баге. Предложи поговорить голосом.",
+          "answer": "This is taking forever in the chat. Can we hop on a quick call?"
+        },
+        {
+          "en": "A designer messages you a question that's hard to explain in text. Offer to talk for five minutes.",
+          "ru": "Дизайнер пишет тебе вопрос, который сложно объяснить текстом. Предложи поговорить пять минут.",
+          "answer": "It's easier to explain by voice. Want to jump on a call for five minutes?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Do you have a minute to ___?",
+          "answer": "Do you have a minute to hop on a call?",
+          "ru": "У тебя есть минутка созвониться?"
+        },
+        {
+          "text": "We hopped on a quick ___ and fixed it in ten minutes.",
+          "answer": "We hopped on a quick call and fixed it in ten minutes.",
+          "ru": "Мы быстро созвонились и починили всё за десять минут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new junior has been stuck on a task all morning and is too shy to ask. You can see it from his messages. Offer to help by talking.",
+          "ru": "Новый джун всё утро застрял на задаче и стесняется спросить. Ты видишь это по его сообщениям. Предложи помочь голосом.",
+          "model": "Hey, looks like that task is tricky. Want to hop on a call? We can look at it together."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When do you prefer a quick call to writing messages? Give an example.",
+        "ru": "Когда ты предпочитаешь быстро созвониться, а не переписываться? Приведи пример."
+      },
+      "examples": [
+        {
+          "en": "Let's hop on a call after lunch and sort this out.",
+          "ru": "Давай созвонимся после обеда и разберёмся."
+        },
+        {
+          "en": "Can you jump on a call? The client has a question.",
+          "ru": "Можешь подключиться к звонку? У клиента вопрос."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.send-an-invite",
+      "kind": "collocation",
+      "form": "send … an invite",
+      "variants": ["sent … an invite", "send … a calendar invite", "sent … a calendar invite"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "At work, an invite is a calendar invitation to a meeting: I'll send you an invite. It's informal but completely normal in American offices.",
+        "ru": "На работе invite — приглашение на встречу в календаре: I'll send you an invite. Слово разговорное, но в американских офисах совершенно обычное."
+      },
+      "cues": [
+        {
+          "en": "You and a colleague agreed to meet on Thursday at 3 to discuss the API. Say you'll put it in the calendar.",
+          "ru": "Вы с коллегой договорились встретиться в четверг в три, чтобы обсудить API. Скажи, что поставишь встречу в календарь.",
+          "answer": "Thursday at 3 works. I'll send you an invite."
+        },
+        {
+          "en": "A colleague says she can't find the meeting in her calendar. You forgot to add her. Apologize.",
+          "ru": "Коллега говорит, что не может найти встречу в своём календаре. Ты забыл её добавить. Извинись.",
+          "answer": "Oh, sorry! I'll send you a calendar invite right now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll ___ for tomorrow's demo.",
+          "answer": "I'll send everyone an invite for tomorrow's demo.",
+          "ru": "Разошлю всем приглашение на завтрашнее демо."
+        },
+        {
+          "text": "I sent you an ___ for Monday. Did you get it?",
+          "answer": "I sent you an invite for Monday. Did you get it?",
+          "ru": "Я отправил тебе приглашение на понедельник. Получил?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the recruiter says the next step is a call with the team lead and asks which day suits you. Answer and ask for the details.",
+          "ru": "В конце собеседования рекрутер говорит, что следующий шаг — созвон с тимлидом, и спрашивает, какой день тебе удобен. Ответь и попроси прислать детали.",
+          "model": "Wednesday afternoon works for me. Could you send me an invite with the link?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a meeting or an event you need to plan this week. Say who you'll invite and how.",
+        "ru": "Вспомни встречу или событие, которые тебе нужно запланировать на этой неделе. Скажи, кого и как пригласишь."
+      },
+      "examples": [
+        {
+          "en": "Can you send me an invite? I'll forget otherwise.",
+          "ru": "Можешь прислать приглашение? А то я забуду."
+        },
+        {
+          "en": "I sent the whole team an invite for Friday's retro.",
+          "ru": "Я разослал всей команде приглашение на пятничное ретро."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.ill-drop-in-the-chat",
+      "kind": "formula",
+      "form": "I'll drop … in the chat",
+      "variants": ["drop … in the chat", "dropped … in the chat", "I'll put … in the chat"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Drop something in the chat = post it in the chat during a call: a link, a file, a number. It's casual and very common.",
+        "ru": "Drop something in the chat — скинуть в чат во время созвона: ссылку, файл, число. Разговорно и очень распространено."
+      },
+      "cues": [
+        {
+          "en": "During a call, you mention a useful article. Offer to share the link so everyone can open it.",
+          "ru": "Во время созвона ты упоминаешь полезную статью. Предложи поделиться ссылкой, чтобы все могли её открыть.",
+          "answer": "I'll drop the link in the chat."
+        },
+        {
+          "en": "A colleague on the call asks for the name of the library you mentioned. It's hard to spell. Say you'll type it.",
+          "ru": "Коллега на созвоне спрашивает название библиотеки, которую ты упомянул. Его сложно продиктовать. Скажи, что напишешь его.",
+          "answer": "It's a weird name. I'll drop it in the chat."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ so you don't have to write them down.",
+          "answer": "I'll drop the steps in the chat so you don't have to write them down.",
+          "ru": "Скину шаги в чат, чтобы вам не пришлось записывать."
+        },
+        {
+          "text": "I just dropped the file in the ___. Can everyone open it?",
+          "answer": "I just dropped the file in the chat. Can everyone open it?",
+          "ru": "Я только что скинул файл в чат. Все могут открыть?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an online interview, the interviewer asks for a link to your portfolio. Say you'll share it right now.",
+          "ru": "На онлайн-собеседовании интервьюер просит ссылку на твоё портфолио. Скажи, что сейчас поделишься.",
+          "model": "Sure, I'll drop the link in the chat right now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "During a call with friends, you want to share a restaurant you found online. What do you say?",
+        "ru": "Во время созвона с друзьями ты хочешь поделиться рестораном, который нашёл в интернете. Что ты скажешь?"
+      },
+      "examples": [
+        {
+          "en": "I'll drop the meeting notes in the chat afterwards.",
+          "ru": "После встречи скину заметки в чат."
+        },
+        {
+          "en": "Someone dropped a funny video in the chat, and everyone stopped listening.",
+          "ru": "Кто-то скинул в чат смешное видео, и все перестали слушать."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.ping-me",
+      "kind": "formula",
+      "form": "ping me",
+      "variants": ["ping …", "pinged …", "pinging …", "give … a ping"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Ping someone = send them a short message, usually in a work chat: Ping me if you need anything. I'll ping you when it's ready.",
+        "ru": "Ping someone — написать короткое сообщение, обычно в рабочем чате: Ping me if you need anything. I'll ping you when it's ready."
+      },
+      "cues": [
+        {
+          "en": "A new teammate is starting today. Tell him he can message you anytime with questions.",
+          "ru": "Новый коллега сегодня выходит на работу. Скажи ему, что он может писать тебе с вопросами в любое время.",
+          "answer": "If you have any questions, just ping me."
+        },
+        {
+          "en": "Your colleague asks you to tell her when the build is ready. Promise to message her.",
+          "ru": "Коллега просит сообщить ей, когда сборка будет готова. Пообещай написать.",
+          "answer": "Sure, I'll ping you as soon as it's ready."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ on Slack if the tests fail again.",
+          "answer": "Ping me on Slack if the tests fail again.",
+          "ru": "Напиши мне в Slack, если тесты снова упадут."
+        },
+        {
+          "text": "I ___ him twice, but he hasn't answered.",
+          "answer": "I pinged him twice, but he hasn't answered.",
+          "ru": "Я дважды ему писал, но он не ответил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague asks how to reach you if something breaks on your day off. You don't want daily messages, only real emergencies. Answer.",
+          "ru": "Коллега спрашивает, как с тобой связаться, если что-то сломается в твой выходной. Ты не хочешь ежедневных сообщений — только настоящие ЧП. Ответь.",
+          "model": "If it's really urgent, ping me on my phone. Everything else can wait until Monday."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do your colleagues or friends usually reach you quickly? Explain how they should do it.",
+        "ru": "Как коллеги или друзья обычно быстро с тобой связываются? Объясни, как им лучше это делать."
+      },
+      "examples": [
+        {
+          "en": "Ping me when you're free.",
+          "ru": "Напиши, когда освободишься."
+        },
+        {
+          "en": "She pinged the whole team about the outage.",
+          "ru": "Она написала всей команде о сбое."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.sync-up",
+      "kind": "phrasal",
+      "form": "sync up",
+      "variants": ["synced up", "syncing up", "a quick sync", "Let's sync"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Sync up = talk briefly to share updates and make sure you're aligned. The noun is a sync: Let's have a quick sync tomorrow.",
+        "ru": "Sync up — коротко созвониться или поговорить, чтобы обменяться новостями и свериться. Существительное — a sync: Let's have a quick sync tomorrow."
+      },
+      "cues": [
+        {
+          "en": "You and the designer are both busy right now, but you need to compare notes about the new screen. Suggest talking later today.",
+          "ru": "Вы с дизайнером сейчас оба заняты, но нужно свериться по новому экрану. Предложи поговорить сегодня позже.",
+          "answer": "Let's sync up later today about the new screen."
+        },
+        {
+          "en": "Your manager now wants a short weekly talk with you about progress. Tell a friend about this new routine.",
+          "ru": "Менеджер теперь хочет каждую неделю коротко обсуждать с тобой прогресс. Расскажи другу о новом порядке.",
+          "answer": "Now my manager and I have a quick sync every Monday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can we ___ before the client call? Ten minutes is enough.",
+          "answer": "Can we sync up before the client call? Ten minutes is enough.",
+          "ru": "Можем свериться перед звонком с клиентом? Десяти минут хватит."
+        },
+        {
+          "text": "We synced ___ yesterday and agreed on the plan.",
+          "answer": "We synced up yesterday and agreed on the plan.",
+          "ru": "Вчера мы созвонились, сверились и договорились о плане."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You and a backend developer are building the same feature from two sides, and you're afraid your parts won't fit. Suggest short regular talks.",
+          "ru": "Вы с бэкенд-разработчиком делаете одну функцию с двух сторон, и ты боишься, что части не сойдутся. Предложи регулярно коротко созваниваться.",
+          "model": "Let's sync up every morning for ten minutes so our parts fit together."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who do you need to talk to regularly to stay aligned — at work or at home? How often?",
+        "ru": "С кем тебе нужно регулярно сверяться — на работе или дома? Как часто?"
+      },
+      "examples": [
+        {
+          "en": "Let's sync up after the stand-up.",
+          "ru": "Давай сверимся после стендапа."
+        },
+        {
+          "en": "We need a quick sync with the QA team before the release.",
+          "ru": "Перед релизом нужно коротко свериться с тестировщиками."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.work-remotely",
+      "kind": "collocation",
+      "form": "work remotely",
+      "variants": ["working remotely", "worked remotely", "works remotely", "work remote", "working remote", "fully remote"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say work remotely or, more casually, work remote: a remote job, a remote team. Not work on remote or at remote — that's a word-for-word translation of «на удалёнке».",
+        "ru": "Говори work remotely или разговорно work remote: a remote job, a remote team. Не work on remote и не at remote — это дословный перевод «на удалёнке»."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “Do you have experience with distributed teams?” Say that for the last four years you haven't worked from an office.",
+          "ru": "На собеседовании: «Есть ли у вас опыт работы в распределённых командах?» Скажи, что последние четыре года ты работаешь не из офиса.",
+          "answer": "Yes, I've been working remotely for four years, with teammates in three countries."
+        },
+        {
+          "en": "A friend asks if you have to go to the office every day. You don't: your whole team works online only.",
+          "ru": "Друг спрашивает, нужно ли тебе каждый день ездить в офис. Нет: вся ваша команда работает только онлайн.",
+          "answer": "No, we're fully remote. I haven't been to an office in a year."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've been ___ since 2020, and I love it.",
+          "answer": "I've been working remotely since 2020, and I love it.",
+          "ru": "Я работаю удалённо с 2020 года, и мне это нравится."
+        },
+        {
+          "text": "Can I work ___ on Fridays?",
+          "answer": "Can I work remotely on Fridays?",
+          "ru": "Можно мне по пятницам работать удалённо?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's hard about working from home, and how do you handle it?” Answer honestly.",
+          "ru": "На собеседовании: «Что сложного в работе из дома и как вы с этим справляетесь?» Ответь честно.",
+          "model": "When you work remotely, it's easy to feel alone. I keep my camera on in meetings and have a short chat with teammates every week."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I work on remote for three years.",
+          "model": "I've been working remotely for three years."
+        }
+      ],
+      "own": {
+        "en": "Do you prefer working from an office or from anywhere? Explain why.",
+        "ru": "Тебе больше нравится работать из офиса или откуда угодно? Объясни почему."
+      },
+      "examples": [
+        {
+          "en": "Working remotely saves me two hours of commuting a day.",
+          "ru": "Удалёнка экономит мне два часа дороги в день."
+        },
+        {
+          "en": "Our team is fully remote: Lisbon, Warsaw and Austin.",
+          "ru": "Наша команда полностью удалённая: Лиссабон, Варшава и Остин."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.hybrid",
+      "kind": "collocation",
+      "form": "hybrid",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Hybrid = some days in the office, some at home: a hybrid schedule, a hybrid team, We're hybrid. The other options are fully remote and in-office.",
+        "ru": "Hybrid — часть дней в офисе, часть дома: a hybrid schedule, a hybrid team, We're hybrid. Другие варианты — fully remote и in-office."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “Would you prefer remote, office or a mix?” Say you'd like a mix, with two office days a week.",
+          "ru": "На собеседовании: «Что вы предпочитаете — удалёнку, офис или смешанный вариант?» Скажи, что хочешь смешанный — два дня в неделю в офисе.",
+          "answer": "I'd prefer a hybrid schedule, maybe two days a week in the office."
+        },
+        {
+          "en": "A friend asks how your new company works: office or home. You go in on Tuesdays and Thursdays.",
+          "ru": "Друг спрашивает, как устроена работа в твоей новой компании: офис или дом. Ты ездишь в офис по вторникам и четвергам.",
+          "answer": "We're hybrid. I go in on Tuesdays and Thursdays."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After the pandemic, our company switched to a ___ model.",
+          "answer": "After the pandemic, our company switched to a hybrid model.",
+          "ru": "После пандемии наша компания перешла на смешанный формат."
+        },
+        {
+          "text": "Is the position remote, ___ or in-office?",
+          "answer": "Is the position remote, hybrid or in-office?",
+          "ru": "Это позиция на удалёнке, в гибридном формате или в офисе?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, you want to know how often the team actually comes to the office. Ask.",
+          "ru": "В конце собеседования ты хочешь узнать, как часто команда на самом деле ходит в офис. Спроси.",
+          "model": "Is the team hybrid? How many days a week do people actually come into the office?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your ideal work setup: how many days at home and how many in an office?",
+        "ru": "Опиши свой идеальный формат работы: сколько дней дома и сколько в офисе?"
+      },
+      "examples": [
+        {
+          "en": "Hybrid works for me: quiet days at home, team days in the office.",
+          "ru": "Мне подходит гибрид: спокойные дни дома, командные — в офисе."
+        },
+        {
+          "en": "Hybrid teams need good rules for meetings.",
+          "ru": "Гибридным командам нужны чёткие правила для встреч."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.the-time-difference",
+      "kind": "collocation",
+      "form": "the time difference",
+      "variants": ["time difference", "time zone difference", "different time zones"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say the time difference, not the difference in time. Time zone is two words: What time zone are you in?",
+        "ru": "Говори the time difference, а не the difference in time. Time zone — два слова: What time zone are you in?"
+      },
+      "cues": [
+        {
+          "en": "Your teammate in California asks why you never join the 5 p.m. meeting. It's 3 a.m. for you. Explain.",
+          "ru": "Коллега из Калифорнии спрашивает, почему ты никогда не приходишь на встречу в пять вечера. У тебя в это время три часа ночи. Объясни.",
+          "answer": "It's the time difference. Your 5 p.m. is 3 a.m. for me."
+        },
+        {
+          "en": "A friend who moved to Canada asks when it's best to call you. Mention that you're eight hours ahead.",
+          "ru": "Друг, переехавший в Канаду, спрашивает, когда тебе лучше звонить. Упомяни, что у тебя на восемь часов больше.",
+          "answer": "With an eight-hour time difference, your morning is best for me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ makes it hard to call my parents every day.",
+          "answer": "The time difference makes it hard to call my parents every day.",
+          "ru": "Из-за разницы во времени сложно звонить родителям каждый день."
+        },
+        {
+          "text": "We're in different time ___, so we plan meetings carefully.",
+          "answer": "We're in different time zones, so we plan meetings carefully.",
+          "ru": "Мы в разных часовых поясах, поэтому встречи планируем аккуратно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview with a US company, they ask if working with a team ten hours behind you is a problem. Answer.",
+          "ru": "На собеседовании в американскую компанию спрашивают, не будет ли проблемой работать с командой, у которой на десять часов меньше. Ответь.",
+          "model": "The time difference isn't a problem. I can move my day a bit later and have a few hours together with the team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you have friends, family or colleagues in other countries? How do you deal with your clocks being different?",
+        "ru": "У тебя есть друзья, родные или коллеги в других странах? Как вы справляетесь с тем, что у вас разное время?"
+      },
+      "examples": [
+        {
+          "en": "What's the time difference between here and Tokyo?",
+          "ru": "Какая разница во времени между нами и Токио?"
+        },
+        {
+          "en": "With the time difference, I wake up to a lot of messages.",
+          "ru": "Из-за разницы во времени я просыпаюсь, а у меня куча сообщений."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.hours-of-overlap",
+      "kind": "collocation",
+      "form": "hours of overlap",
+      "variants": ["hour of overlap", "overlap with …", "overlapping hours"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Overlap = the hours when two teams in different time zones are both working. Interviewers at global companies often ask how much overlap you can offer.",
+        "ru": "Overlap — часы, когда команды из разных часовых поясов работают одновременно. В международных компаниях на собеседовании часто спрашивают, сколько часов пересечения ты можешь обеспечить."
+      },
+      "cues": [
+        {
+          "en": "At an interview: “Our team is in New York. Can you work with that?” Say you can be online at the same time as them for four hours a day.",
+          "ru": "На собеседовании: «Наша команда в Нью-Йорке. Вам это подходит?» Скажи, что можешь быть на связи одновременно с ними четыре часа в день.",
+          "answer": "Yes. I can give you four hours of overlap every day."
+        },
+        {
+          "en": "Your colleague complains that he can never catch the team in Asia online. Explain that you share only one working hour with them.",
+          "ru": "Коллега жалуется, что никак не может застать команду из Азии онлайн. Объясни, что у вас с ними совпадает только один рабочий час.",
+          "answer": "We only have one hour of overlap with them, so we plan everything for that hour."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have three ___ with the US team, from 4 to 7 p.m.",
+          "answer": "We have three hours of overlap with the US team, from 4 to 7 p.m.",
+          "ru": "С американской командой у нас пересекаются три часа — с 16 до 19."
+        },
+        {
+          "text": "Our working hours overlap ___ the design team only in the morning.",
+          "answer": "Our working hours overlap with the design team only in the morning.",
+          "ru": "С дизайнерами рабочее время совпадает только утром."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks how to plan meetings with a new partner team eight hours behind. Suggest using the shared working hours well.",
+          "ru": "Менеджер спрашивает, как планировать встречи с новой командой-партнёром, у которой на восемь часов меньше. Предложи грамотно использовать общие рабочие часы.",
+          "model": "We have about two hours of overlap, so let's keep those for meetings and do everything else in writing."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you work with a team in another time zone. How many shared hours would you need to work well?",
+        "ru": "Представь, что работаешь с командой в другом часовом поясе. Сколько общих часов тебе нужно, чтобы нормально работать?"
+      },
+      "examples": [
+        {
+          "en": "Four hours of overlap is usually enough for a distributed team.",
+          "ru": "Для распределённой команды обычно хватает четырёх часов пересечения."
+        },
+        {
+          "en": "We barely have an hour of overlap, so we write a lot.",
+          "ru": "У нас едва ли час пересечения, поэтому мы много пишем."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.async",
+      "kind": "collocation",
+      "form": "async",
+      "variants": ["asynchronously", "asynchronous"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Async (say AY-sink) = not in real time: people write updates and answer when they can instead of meeting. Work async, an async update, async communication.",
+        "ru": "Async (произносится «эй-синк») — не в реальном времени: люди пишут апдейты и отвечают, когда могут, вместо встреч. Work async, an async update, async communication."
+      },
+      "cues": [
+        {
+          "en": "A colleague suggests a daily one-hour call for a team spread across five time zones. Suggest written updates instead.",
+          "ru": "Коллега предлагает ежедневный часовой созвон для команды, разбросанной по пяти часовым поясам. Предложи вместо этого письменные апдейты.",
+          "answer": "With five time zones, a daily call is hard. Why don't we do stand-ups async, in a chat thread?"
+        },
+        {
+          "en": "At an interview: “How does your current team communicate?” Say that most things happen in writing, not in meetings.",
+          "ru": "На собеседовании: «Как общается ваша нынешняя команда?» Скажи, что почти всё происходит письменно, а не на встречах.",
+          "answer": "We work mostly async. We write updates and decisions in docs and only meet when it's really needed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We don't need a meeting for this. Let's handle it ___.",
+          "answer": "We don't need a meeting for this. Let's handle it async.",
+          "ru": "Встреча для этого не нужна. Решим в переписке."
+        },
+        {
+          "text": "Our team prefers ___ communication: docs and comments first, calls second.",
+          "answer": "Our team prefers async communication: docs and comments first, calls second.",
+          "ru": "Наша команда предпочитает асинхронное общение: сначала документы и комментарии, потом созвоны."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks why you suggest canceling one of the weekly meetings. Explain that the same updates could be shared in writing.",
+          "ru": "Менеджер спрашивает, почему ты предлагаешь отменить одну из еженедельных встреч. Объясни, что те же новости можно передавать письменно.",
+          "model": "Most of that meeting is just status updates. We could share them async and save everyone an hour."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you prefer solving things by messages or by talking? Give an example from your work or life.",
+        "ru": "Ты предпочитаешь решать вопросы перепиской или разговором? Приведи пример из работы или жизни."
+      },
+      "examples": [
+        {
+          "en": "Async work gives me long blocks of focus time.",
+          "ru": "Асинхронная работа даёт мне длинные отрезки времени для сосредоточенной работы."
+        },
+        {
+          "en": "Let's do the code review async and meet only if we disagree.",
+          "ru": "Давайте проведём код-ревью в переписке и встретимся, только если не сойдёмся во мнениях."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.log-off",
+      "kind": "phrasal",
+      "form": "log off",
+      "variants": ["logging off", "logged off", "logs off", "sign off", "signing off", "signed off"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Log off = stop working online for the day, or leave an app or a call: I'm logging off for the day. Sign off means the same here.",
+        "ru": "Log off — закончить работу онлайн на сегодня или выйти из приложения либо звонка: I'm logging off for the day. Sign off здесь значит то же самое."
+      },
+      "cues": [
+        {
+          "en": "It's 6 p.m. Tell your team chat that you're finishing for the day.",
+          "ru": "Шесть вечера. Напиши в чат команды, что на сегодня заканчиваешь.",
+          "answer": "I'm logging off for the day. See you tomorrow!"
+        },
+        {
+          "en": "A friend asks how you stop working in the evening when your laptop is at home. You have a strict rule: off at 7.",
+          "ru": "Друг спрашивает, как ты заканчиваешь работать вечером, если ноутбук дома. У тебя жёсткое правило: в семь всё выключаешь.",
+          "answer": "I have one rule: I log off at seven, no matter what."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll ___ early today. I have a doctor's appointment.",
+          "answer": "I'll log off early today. I have a doctor's appointment.",
+          "ru": "Сегодня закончу пораньше: у меня приём у врача."
+        },
+        {
+          "text": "She logged ___ an hour ago, so she won't see your message until tomorrow.",
+          "answer": "She logged off an hour ago, so she won't see your message until tomorrow.",
+          "ru": "Она вышла из сети час назад, так что твоё сообщение увидит только завтра."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You work remotely, and your manager often messages late in the evening. Politely explain when you finish and when you'll reply.",
+          "ru": "Ты работаешь удалённо, а менеджер часто пишет поздно вечером. Вежливо объясни, когда ты заканчиваешь и когда ответишь.",
+          "model": "Just so you know, I usually log off around six. If you message later, I'll answer first thing in the morning."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When and how do you finish your workday? Do you have any rules?",
+        "ru": "Когда и как ты заканчиваешь рабочий день? У тебя есть какие-то правила?"
+      },
+      "examples": [
+        {
+          "en": "Don't forget to log off before you leave the shared computer.",
+          "ru": "Не забудь выйти из системы, прежде чем отойти от общего компьютера."
+        },
+        {
+          "en": "I'm signing off. Have a good weekend, everyone!",
+          "ru": "Я на сегодня всё. Всем хороших выходных!"
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.out-of-office",
+      "kind": "collocation",
+      "form": "out of office",
+      "variants": ["out of the office", "OOO"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Out of office (OOO in chats) = not working: on vacation, sick or on a trip. An out-of-office message is an automatic email reply.",
+        "ru": "Out of office (в чатах OOO) — не на работе: в отпуске, на больничном или в командировке. Out-of-office message — автоответ на письма."
+      },
+      "cues": [
+        {
+          "en": "Warn your team that you won't be working next Monday and Tuesday.",
+          "ru": "Предупреди команду, что в следующий понедельник и вторник ты не работаешь.",
+          "answer": "Just so you know, I'll be out of office next Monday and Tuesday."
+        },
+        {
+          "en": "A client asks why the project manager hasn't answered for a week. She's on vacation. Explain.",
+          "ru": "Клиент спрашивает, почему менеджер проекта не отвечает уже неделю. Она в отпуске. Объясни.",
+          "answer": "Sorry about that. She's out of the office this week, but I can help you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'll be ___ until the 10th, with no access to email.",
+          "answer": "I'll be out of office until the 10th, with no access to email.",
+          "ru": "Меня не будет до 10-го, и почту я проверять не смогу."
+        },
+        {
+          "text": "Don't forget to set up your out-of-___ message before the holidays.",
+          "answer": "Don't forget to set up your out-of-office message before the holidays.",
+          "ru": "Не забудь настроить автоответ перед праздниками."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Before a two-week vacation, tell your team who will handle your tasks while you're away.",
+          "ru": "Перед двухнедельным отпуском скажи команде, кто будет заниматься твоими задачами, пока тебя нет.",
+          "model": "I'll be out of office for two weeks. Nina will handle my tasks, and she knows where everything is."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When are you next taking time off? Tell your team about it.",
+        "ru": "Когда у тебя следующий отпуск или выходные? Сообщи об этом команде."
+      },
+      "examples": [
+        {
+          "en": "He's out of office today, so the review will have to wait.",
+          "ru": "Его сегодня нет, так что ревью подождёт."
+        },
+        {
+          "en": "Sorry for the slow reply. I was OOO last week.",
+          "ru": "Извините за медленный ответ: на прошлой неделе меня не было."
+        }
+      ]
+    },
+    {
+      "id": "remote-work-and-video-calls.ill-let-you-go",
+      "kind": "formula",
+      "form": "I'll let you go",
+      "variants": ["I should let you go", "I'll let you get back to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A polite way to end a call or a chat: you end it as if for the other person's sake. Very American: Well, I'll let you go. Talk soon!",
+        "ru": "Вежливый способ закончить звонок или разговор: ты как бы отпускаешь собеседника ради него самого. Очень по-американски: Well, I'll let you go. Talk soon!"
+      },
+      "cues": [
+        {
+          "en": "You've been chatting with an old friend on the phone for half an hour. You know she's busy. End the call nicely.",
+          "ru": "Ты уже полчаса болтаешь по телефону со старой подругой. Ты знаешь, что она занята. Мило закончи разговор.",
+          "answer": "Well, I'll let you go. It was so good to hear from you!"
+        },
+        {
+          "en": "You called a busy colleague with a quick question, and she answered it. End the call politely so she can return to her work.",
+          "ru": "Ты позвонил занятой коллеге с быстрым вопросом, и она ответила. Вежливо закончи звонок, чтобы она могла вернуться к работе.",
+          "answer": "That's all I needed, thanks! I'll let you get back to your work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Okay, ___. Say hi to your parents for me!",
+          "answer": "Okay, I'll let you go. Say hi to your parents for me!",
+          "ru": "Ладно, не буду тебя задерживать. Передавай привет родителям!"
+        },
+        {
+          "text": "I know you're busy, so I'll let you ___. Talk soon!",
+          "answer": "I know you're busy, so I'll let you go. Talk soon!",
+          "ru": "Знаю, ты занят, так что не задерживаю. До связи!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter called you to schedule an interview. Everything is agreed, and you want to end the call in a warm, natural way.",
+          "ru": "Рекрутер позвонил, чтобы назначить собеседование. Обо всём договорились, и ты хочешь закончить звонок тепло и естественно.",
+          "model": "Great, thanks for your help! I'll let you go. Have a nice day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you're on a long call with a relative who needs to cook dinner. End the call warmly.",
+        "ru": "Представь, что долго говоришь по телефону с родственником, которому пора готовить ужин. Тепло закончи разговор."
+      },
+      "examples": [
+        {
+          "en": "Anyway, I'll let you go. Good luck tomorrow!",
+          "ru": "Ладно, не буду отвлекать. Удачи завтра!"
+        },
+        {
+          "en": "I should let you go. It's late there.",
+          "ru": "Не буду тебя задерживать — у вас там уже поздно."
+        }
+      ]
+    }
+  ]
+}

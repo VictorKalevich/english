@@ -1,0 +1,1300 @@
+{
+  "id": "explaining-architecture",
+  "stage": 2,
+  "order": 260,
+  "title": {
+    "en": "How your app is built",
+    "ru": "Рассказ об архитектуре"
+  },
+  "benefit": {
+    "en": "Explain how an app is built, from the big picture to the details, so that an interviewer or a new teammate can follow you.",
+    "ru": "Объяснять, как устроено приложение, от общей картины к деталям, — так, чтобы интервьюер или новый коллега легко следил за мыслью."
+  },
+  "items": [
+    {
+      "id": "explaining-architecture.at-a-high-level",
+      "kind": "linker",
+      "form": "At a high level, …",
+      "variants": ["at a high level"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "At a high level = the general picture, without details. It says nothing about quality. The preposition is at, not on.",
+        "ru": "At a high level — в общих чертах, без деталей. Это не про качество: «на высоком уровне» в смысле «отлично» так не скажешь. Предлог — at, не on."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how your last app was built. Start with the general picture: three layers, no details yet.",
+          "ru": "Интервьюер спрашивает, как было устроено твоё последнее приложение. Начни с общей картины: три слоя, пока без подробностей.",
+          "answer": "At a high level, the app has three layers: UI, domain and data."
+        },
+        {
+          "en": "A new manager who doesn't write code asks what your system does. Skip the technical part: it collects orders and sends them to stores.",
+          "ru": "Новый менеджер, который не пишет код, спрашивает, что делает ваша система. Технические подробности опусти: она собирает заказы и отправляет их в магазины.",
+          "answer": "At a high level, it collects orders and sends them to the right store."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the plan is simple: sell the old car, then buy a new one. We'll talk about the details later.",
+          "answer": "At a high level, the plan is simple: sell the old car, then buy a new one. We'll talk about the details later.",
+          "ru": "В общих чертах план простой: продать старую машину, потом купить новую. Детали обсудим позже."
+        },
+        {
+          "text": "Can you explain it at a ___ first? We can get to the code after that.",
+          "answer": "Can you explain it at a high level first? We can get to the code after that.",
+          "ru": "Можешь сначала объяснить в общих чертах? До кода дойдём потом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer says: “We only have five minutes. Tell me about your architecture.” Describe the whole app in two sentences.",
+          "ru": "Интервьюер говорит: «У нас всего пять минут. Расскажите про архитектуру». Опиши всё приложение в двух предложениях.",
+          "model": "At a high level, it's a single-activity app. Each screen has a ViewModel, and all the data comes from repositories."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe your current or last project in one or two sentences, with no details at all.",
+        "ru": "Опиши свой текущий или последний проект в одном-двух предложениях, совсем без подробностей."
+      },
+      "examples": [
+        {
+          "en": "At a high level, both apps work the same way.",
+          "ru": "В общих чертах оба приложения работают одинаково."
+        },
+        {
+          "en": "Let's keep the meeting short and discuss it at a high level.",
+          "ru": "Давайте проведём встречу коротко и обсудим всё в общих чертах."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.the-app-is-split-into",
+      "kind": "pattern",
+      "form": "The app is split into …",
+      "variants": ["is split into …", "are split into …", "was split into …", "split … into …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Split doesn't change in the past: split – split – split. The parts come after into: split into three modules.",
+        "ru": "Split не меняется в прошедшем: split – split – split. Части идут после into: split into three modules (не on)."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how the code in your project is organized. You have about ten modules, one for every feature.",
+          "ru": "Интервьюер спрашивает, как организован код в вашем проекте. У вас около десяти модулей — по одному на каждую функцию.",
+          "answer": "The app is split into about ten modules, one per feature."
+        },
+        {
+          "en": "A friend asks what your language course looks like. It has four parts, and every part takes a month.",
+          "ru": "Друг спрашивает, как устроен твой языковой курс. В нём четыре части, и каждая длится месяц.",
+          "answer": "The course is split into four parts, one month each."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The project is ___ three modules: core, data and UI.",
+          "answer": "The project is split into three modules: core, data and UI.",
+          "ru": "Проект разбит на три модуля: core, data и UI."
+        },
+        {
+          "text": "The book is split ___ short chapters, so it's great for the train.",
+          "answer": "The book is split into short chapters, so it's great for the train.",
+          "ru": "Книга разбита на короткие главы, так что для электрички — самое то."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Did you have one big module or several?” Say how yours was organized and why it helped.",
+          "ru": "На собеседовании: «У вас был один большой модуль или несколько?» Расскажи, как было у вас и чем это помогло.",
+          "model": "The app was split into feature modules. Builds got faster, and two teams could work without getting in each other's way."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an app, a course or a book you know well. What parts does it have?",
+        "ru": "Вспомни приложение, курс или книгу, которые хорошо знаешь. Из каких частей они состоят?"
+      },
+      "examples": [
+        {
+          "en": "The screen is split into two parts: a map and a list.",
+          "ru": "Экран разделён на две части: карта и список."
+        },
+        {
+          "en": "We split the backend into small services last year.",
+          "ru": "В прошлом году мы разбили бэкенд на небольшие сервисы."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.is-responsible-for",
+      "kind": "pattern",
+      "form": "… is responsible for …",
+      "variants": ["are responsible for …", "responsible for …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Not only people: a class, a layer or a module can be responsible for something too. After for, use a noun or a verb with -ing: responsible for saving files.",
+        "ru": "Так говорят не только о людях: класс, слой или модуль тоже «отвечает за» что-то. После for — существительное или глагол с -ing: responsible for saving files."
+      },
+      "cues": [
+        {
+          "en": "Someone points at the repository class and asks what its job is. It decides where to get data: the network or the database.",
+          "ru": "Кто-то показывает на класс репозитория и спрашивает, в чём его задача. Он решает, откуда брать данные: из сети или из базы.",
+          "answer": "The repository is responsible for deciding where the data comes from."
+        },
+        {
+          "en": "Your new neighbor asks who takes care of the garden in the yard. It's the building manager's job.",
+          "ru": "Новый сосед спрашивает, кто ухаживает за садом во дворе. Это входит в обязанности управляющего домом.",
+          "answer": "The building manager is responsible for the garden."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The ViewModel is ___ the state of the screen, and the UI only shows it.",
+          "answer": "The ViewModel is responsible for the state of the screen, and the UI only shows it.",
+          "ru": "ViewModel отвечает за состояние экрана, а UI только показывает его."
+        },
+        {
+          "text": "This small service is responsible ___ sending emails, nothing else.",
+          "answer": "This small service is responsible for sending emails, nothing else.",
+          "ru": "Этот маленький сервис отвечает за отправку писем, больше ни за что."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “What goes in your domain layer?” Describe this layer's job and one thing it knows nothing about.",
+          "ru": "Интервьюер спрашивает: «Что у вас лежит в доменном слое?» Опиши задачу этого слоя и то, о чём он ничего не знает.",
+          "model": "The domain layer is responsible for the business rules. It doesn't know anything about the UI or the network."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "This class is responsible of saving files.",
+          "model": "This class is responsible for saving files."
+        }
+      ],
+      "own": {
+        "en": "Choose one class or module from a project you know and say what its job is.",
+        "ru": "Выбери один класс или модуль из знакомого проекта и скажи, за что он отвечает."
+      },
+      "examples": [
+        {
+          "en": "One module is responsible for payments, and another one for orders.",
+          "ru": "Один модуль отвечает за платежи, другой — за заказы."
+        },
+        {
+          "en": "The left side of the brain is mostly responsible for language.",
+          "ru": "За язык отвечает в основном левое полушарие мозга."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.each-has-its-own",
+      "kind": "pattern",
+      "form": "Each … has its own …",
+      "variants": ["Each … has their own …", "Every … has its own …", "Each … had its own …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After each, use a singular noun and has: each layer has, not each layers have. For people, say their: each person has their own desk.",
+        "ru": "После each — существительное в единственном числе и has: each layer has, а не each layers have. О людях говорят their: each person has their own desk."
+      },
+      "cues": [
+        {
+          "en": "Explain your project structure: login is in one module, chat is in another, and so on for all the features.",
+          "ru": "Объясни структуру проекта: логин лежит в одном модуле, чат — в другом, и так со всеми функциями.",
+          "answer": "Each feature has its own module."
+        },
+        {
+          "en": "A friend asks if your two kids share a room. They don't: there are two kids' rooms in your apartment.",
+          "ru": "Подруга спрашивает, живут ли двое твоих детей в одной комнате. Нет: в квартире две детские.",
+          "answer": "No, each kid has their own room."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Each screen has its ___ ViewModel, so their states never mix.",
+          "answer": "Each screen has its own ViewModel, so their states never mix.",
+          "ru": "У каждого экрана своя ViewModel, поэтому их состояния не смешиваются."
+        },
+        {
+          "text": "On this street, ___ house has its own little garden.",
+          "answer": "On this street, each house has its own little garden.",
+          "ru": "На этой улице у каждого дома свой маленький сад."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how three teams can work on one app without breaking each other's code. Explain how you divided modules and tests.",
+          "ru": "Интервьюер спрашивает, как три команды могут работать над одним приложением и не ломать код друг другу. Объясни, как вы разделили модули и тесты.",
+          "model": "Each team has its own modules and its own tests, so most changes stay inside one team."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "Each modules have their own tests.",
+          "model": "Each module has its own tests."
+        }
+      ],
+      "own": {
+        "en": "Think of your family or your team. What does everyone have separately: a room, a mug, a laptop?",
+        "ru": "Вспомни свою семью или команду. Что у каждого отдельное: комната, кружка, ноутбук?"
+      },
+      "examples": [
+        {
+          "en": "Each layer has its own data models.",
+          "ru": "У каждого слоя свои модели данных."
+        },
+        {
+          "en": "Each city has its own way of making this soup.",
+          "ru": "В каждом городе этот суп готовят по-своему."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.single-source-of-truth",
+      "kind": "collocation",
+      "form": "single source of truth",
+      "variants": ["one source of truth"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "The one place where the correct data lives. Everything else reads from it. Usually with a or the: a single source of truth.",
+        "ru": "Единственное место, где лежат верные данные; всё остальное читает оттуда. Обычно с артиклем: a / the single source of truth."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why your screens read only from the local database, never from the network. The correct data lives only there.",
+          "ru": "Интервьюер спрашивает, почему экраны читают только из локальной базы и никогда — из сети. Верные данные лежат только там.",
+          "answer": "The database is our single source of truth, so every screen shows the same data."
+        },
+        {
+          "en": "Your team keeps plans in three spreadsheets, and the numbers never match. Say that you need only one official place.",
+          "ru": "Ваша команда ведёт планы в трёх таблицах, и цифры никогда не сходятся. Скажи, что нужно одно официальное место.",
+          "answer": "We need a single source of truth. Let's keep everything in one spreadsheet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The design file is our single ___. If a screenshot looks different, trust the file.",
+          "answer": "The design file is our single source of truth. If a screenshot looks different, trust the file.",
+          "ru": "Файл с дизайном — наш единственный источник правды. Если скриншот отличается, верьте файлу."
+        },
+        {
+          "text": "Two screens showed different prices because there was no single source of ___.",
+          "answer": "Two screens showed different prices because there was no single source of truth.",
+          "ru": "Два экрана показывали разные цены, потому что не было единого источника данных."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you keep the data correct when the network is slow?” Explain the role of your local database.",
+          "ru": "На собеседовании: «Как вы сохраняете данные корректными, когда сеть медленная?» Объясни роль локальной базы.",
+          "model": "The local database is the single source of truth. The network only updates it, and the UI just observes it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Where do your plans live: a calendar, a notebook, your head? Say which place you trust when they don't match.",
+        "ru": "Где живут твои планы: в календаре, в блокноте, в голове? Скажи, какому месту ты веришь, когда они расходятся."
+      },
+      "examples": [
+        {
+          "en": "The ViewModel is the single source of truth for the screen state.",
+          "ru": "ViewModel — единственный источник правды о состоянии экрана."
+        },
+        {
+          "en": "In our family, the fridge calendar is the single source of truth.",
+          "ru": "В нашей семье календарь на холодильнике — главный источник правды."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.separation-of-concerns",
+      "kind": "collocation",
+      "form": "separation of concerns",
+      "variants": [],
+      "cefr": "C1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Concerns here are areas of responsibility, not worries: each part of the code does its own job. No article is needed before it.",
+        "ru": "Concerns здесь — зоны ответственности, а не тревоги: каждая часть кода делает своё дело. Артикль обычно не нужен."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks which principle stops you from putting network calls and UI code in one class. Name it.",
+          "ru": "Интервьюер спрашивает, какой принцип не даёт тебе держать сетевые запросы и код интерфейса в одном классе. Назови его.",
+          "answer": "Separation of concerns. The UI shows the data, and other classes load it."
+        },
+        {
+          "en": "A junior asks why business logic shouldn't live in a composable. Name the principle: every part does only its own job.",
+          "ru": "Джуниор спрашивает, почему бизнес-логике не место в composable-функции. Назови принцип: каждая часть делает только своё дело.",
+          "answer": "It's about separation of concerns: the composable shows the state, and the logic lives somewhere else."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "MVVM gives you a clear ___ of concerns: the view draws, and the ViewModel holds the state.",
+          "answer": "MVVM gives you a clear separation of concerns: the view draws, and the ViewModel holds the state.",
+          "ru": "MVVM чётко разделяет ответственность: view рисует, а ViewModel хранит состояние."
+        },
+        {
+          "text": "There's no separation of ___ here: one class does networking, parsing and UI.",
+          "answer": "There's no separation of concerns here: one class does networking, parsing and UI.",
+          "ru": "Здесь нет разделения ответственности: один класс занимается и сетью, и парсингом, и интерфейсом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a review, you see an Activity with 2,000 lines: network, database and UI code together. Say what's missing and suggest a first step.",
+          "ru": "На ревью ты видишь Activity на две тысячи строк: сеть, база и интерфейс вперемешку. Скажи, чего не хватает, и предложи первый шаг.",
+          "model": "There's no separation of concerns here. Let's start by moving the network code into a repository."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you keep work and personal life apart: different phones, accounts, rooms? Describe it with this programming term as a joke.",
+        "ru": "Ты разделяешь работу и личную жизнь: разные телефоны, аккаунты, комнаты? Опиши это в шутку программистским термином."
+      },
+      "examples": [
+        {
+          "en": "Good separation of concerns makes code easier to change.",
+          "ru": "Когда ответственность разделена, код проще менять."
+        },
+        {
+          "en": "I never check work chats on my own phone. Separation of concerns!",
+          "ru": "Я никогда не читаю рабочие чаты с личного телефона. Разделение ответственности!"
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.depends-on",
+      "kind": "pattern",
+      "form": "… depends on …",
+      "variants": ["depend on …", "depended on …", "depending on …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Here it means “needs it to work”: module A depends on module B. The preposition is on, never from.",
+        "ru": "Здесь это «не работает без»: module A depends on module B. Предлог — on, а не from, хотя по-русски «зависит от»."
+      },
+      "cues": [
+        {
+          "en": "A teammate wants to delete the old network module. Warn her: the payments module still needs it.",
+          "ru": "Коллега хочет удалить старый сетевой модуль. Предупреди её: он всё ещё нужен модулю платежей.",
+          "answer": "Careful, the payments module still depends on it."
+        },
+        {
+          "en": "An interviewer asks what your domain layer needs from the Android framework. Nothing at all.",
+          "ru": "Интервьюер спрашивает, что из Android-фреймворка нужно вашему доменному слою. Совсем ничего.",
+          "answer": "Nothing. The domain layer doesn't depend on Android at all."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The UI layer ___ the domain layer, not the other way around.",
+          "answer": "The UI layer depends on the domain layer, not the other way around.",
+          "ru": "Слой UI зависит от доменного слоя, а не наоборот."
+        },
+        {
+          "text": "The whole island depends ___ one small airport.",
+          "answer": "The whole island depends on one small airport.",
+          "ru": "Весь остров зависит от одного маленького аэропорта."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do your modules know about each other?” Describe the rule: features use the core module, but never other features.",
+          "ru": "На собеседовании: «Как ваши модули связаны друг с другом?» Опиши правило: фичи используют модуль core, но не другие фичи.",
+          "model": "Every feature module depends on the core module, but features never depend on each other."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "This screen depends from three services.",
+          "model": "This screen depends on three services."
+        }
+      ],
+      "own": {
+        "en": "Which app or service can't you work without? Say what part of your day needs it.",
+        "ru": "Без какого приложения или сервиса ты не можешь работать? Скажи, какая часть твоего дня от него зависит."
+      },
+      "examples": [
+        {
+          "en": "Too many classes depend on this one, so be careful with changes.",
+          "ru": "От этого класса зависит слишком много других, так что меняй осторожно."
+        },
+        {
+          "en": "The town depends on tourists, so winters are hard there.",
+          "ru": "Город живёт за счёт туристов, поэтому зимой там тяжело."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.the-data-flows-from-to",
+      "kind": "pattern",
+      "form": "The data flows from … to …",
+      "variants": ["flows from … to …", "flow from … to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Useful for walking through a diagram: from the API to the cache, then to the UI. In Compose, people often say: state flows down, events flow up.",
+        "ru": "Удобно, когда идёшь по схеме: from the API to the cache, then to the UI. Про Compose часто говорят: state flows down, events flow up — состояние идёт вниз, события вверх."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks about the path of data in your app. It starts in the repository, then the ViewModel gets it, then the screen.",
+          "ru": "Интервьюер спрашивает о пути данных в приложении. Сначала они попадают в репозиторий, потом во ViewModel, потом на экран.",
+          "answer": "The data flows from the repository to the ViewModel, and then to the screen."
+        },
+        {
+          "en": "Explain the path of user events to a new teammate: they start on the screen, and the ViewModel receives them.",
+          "ru": "Объясни новому коллеге путь пользовательских событий: они начинаются на экране, а получает их ViewModel.",
+          "answer": "Events flow from the screen to the ViewModel."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The data ___ the server to the local database, and then to the UI.",
+          "answer": "The data flows from the server to the local database, and then to the UI.",
+          "ru": "Данные идут с сервера в локальную базу, а потом в интерфейс."
+        },
+        {
+          "text": "This river ___ from the mountains to the Black Sea.",
+          "answer": "This river flows from the mountains to the Black Sea.",
+          "ru": "Эта река течёт с гор в Чёрное море."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a whiteboard interview, you've drawn three boxes: API, repository, screen. Explain the path of a user's profile through them.",
+          "ru": "На собеседовании у доски ты нарисовал три блока: API, репозиторий, экран. Объясни путь профиля пользователя через них.",
+          "model": "The data flows from the API to the repository, where we save it. The screen then gets the profile from there."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Choose an app you use every day. How does information travel in it, from where to where?",
+        "ru": "Выбери приложение, которым пользуешься каждый день. Как в нём движется информация — откуда и куда?"
+      },
+      "examples": [
+        {
+          "en": "The data flows from the watch to the phone every few seconds.",
+          "ru": "Данные идут с часов на телефон каждые несколько секунд."
+        },
+        {
+          "en": "In Compose, state flows down and events flow up.",
+          "ru": "В Compose состояние передаётся вниз, а события — вверх."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.under-the-hood",
+      "kind": "idiom",
+      "form": "under the hood",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The hood is the front cover of a car, over the engine. Under the hood = inside, where users can't see it.",
+        "ru": "Hood — капот машины. Under the hood — «под капотом», внутри, где пользователь не видит."
+      },
+      "cues": [
+        {
+          "en": "A friend loves how simple a weather app looks. Tell her that inside, it's actually quite complicated.",
+          "ru": "Подруге нравится, каким простым выглядит приложение погоды. Скажи ей, что внутри оно на самом деле довольно сложное.",
+          "answer": "It looks simple, but it's pretty complicated under the hood."
+        },
+        {
+          "en": "A junior asks how the Room library really stores data inside. It uses SQLite.",
+          "ru": "Джуниор спрашивает, как библиотека Room на самом деле хранит данные внутри. Она использует SQLite.",
+          "answer": "Under the hood, Room uses SQLite."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new version looks the same, but ___, everything is different.",
+          "answer": "The new version looks the same, but under the hood, everything is different.",
+          "ru": "Новая версия выглядит так же, но под капотом всё другое."
+        },
+        {
+          "text": "I love cooking shows that explain what happens under the ___ when you bake bread.",
+          "answer": "I love cooking shows that explain what happens under the hood when you bake bread.",
+          "ru": "Обожаю кулинарные шоу, где объясняют, что на самом деле происходит внутри, когда печёшь хлеб."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You rewrote the settings screen, but it looks exactly the same. At the demo, your manager says: “I don't see any changes.” Explain.",
+          "ru": "Ты переписал экран настроек, но выглядит он точно так же. На демо менеджер говорит: «Не вижу никаких изменений». Объясни.",
+          "model": "You're right, it looks the same. We changed everything under the hood, so it opens twice as fast now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name an app or a device that looks simple. What do you think is really going on inside?",
+        "ru": "Назови приложение или устройство, которое выглядит просто. Что, по-твоему, на самом деле происходит внутри?"
+      },
+      "examples": [
+        {
+          "en": "You don't need to know what's under the hood to use the library.",
+          "ru": "Чтобы пользоваться библиотекой, не нужно знать, как она устроена внутри."
+        },
+        {
+          "en": "Both phones are almost the same under the hood.",
+          "ru": "Внутри эти два телефона почти одинаковые."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.talks-to",
+      "kind": "pattern",
+      "form": "… talks to …",
+      "variants": ["talk to …", "talking to …", "talks directly to …", "talk directly to …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Developers say this about code and devices, not only people: the app talks to the server = they exchange data. It's informal but fine at interviews.",
+        "ru": "Разработчики говорят так не только о людях: the app talks to the server — они обмениваются данными. Разговорно, но на собеседовании уместно."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks if your ViewModel makes network calls itself. It doesn't: it only communicates with the repository.",
+          "ru": "Интервьюер спрашивает, ходит ли ваша ViewModel в сеть сама. Нет: она общается только с репозиторием.",
+          "answer": "No, the ViewModel only talks to the repository."
+        },
+        {
+          "en": "Your parents' smart lamp doesn't react to the phone. The app and the lamp have lost their connection. Explain it simply.",
+          "ru": "Умная лампа родителей не реагирует на телефон. Приложение и лампа потеряли связь. Объясни это просто.",
+          "answer": "The app can't talk to the lamp right now. Let's restart the Wi-Fi."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The mobile app never ___ directly to the database. It always goes through the API.",
+          "answer": "The mobile app never talks directly to the database. It always goes through the API.",
+          "ru": "Мобильное приложение никогда не обращается к базе напрямую — только через API."
+        },
+        {
+          "text": "My watch and my phone ___ each other over Bluetooth.",
+          "answer": "My watch and my phone talk to each other over Bluetooth.",
+          "ru": "Мои часы и телефон общаются между собой по Bluetooth."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a system design interview, you've drawn a phone, your server and a payment provider. Explain which of them exchange data directly.",
+          "ru": "На собеседовании по системному дизайну ты нарисовал телефон, свой сервер и платёжного провайдера. Объясни, кто из них обменивается данными напрямую.",
+          "model": "The app talks to our server, and only the server talks to the payment provider."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which of your devices are connected to each other? Describe how they work together.",
+        "ru": "Какие твои устройства связаны между собой? Опиши, как они работают вместе."
+      },
+      "examples": [
+        {
+          "en": "These two modules shouldn't talk to each other directly.",
+          "ru": "Эти два модуля не должны обращаться друг к другу напрямую."
+        },
+        {
+          "en": "The thermostat talks to the heating system and saves us money.",
+          "ru": "Термостат общается с системой отопления и экономит нам деньги."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.it-boils-down-to",
+      "kind": "idiom",
+      "form": "It boils down to …",
+      "variants": ["boils down to …", "boil down to …", "boiled down to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Use it to leave out the details and name the main thing. After to: a noun or a verb with -ing: It boils down to keeping things simple.",
+        "ru": "Так отбрасывают детали и называют главное: «всё сводится к…». После to — существительное или глагол с -ing: It boils down to keeping things simple."
+      },
+      "cues": [
+        {
+          "en": "After a long talk about architecture, a colleague asks for the main idea in one sentence: keep the UI simple.",
+          "ru": "После долгого разговора об архитектуре коллега просит главную мысль в одном предложении: интерфейс должен быть простым.",
+          "answer": "It boils down to keeping the UI simple."
+        },
+        {
+          "en": "Your friends have discussed the trip for an hour: dates, hotels, flights. You see that only one thing really matters: money.",
+          "ru": "Друзья час обсуждают поездку: даты, отели, рейсы. Ты понимаешь, что по-настоящему важно только одно — деньги.",
+          "answer": "Honestly, it all boils down to money."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There are hundreds of tips for better sleep, but it all ___ to going to bed on time.",
+          "answer": "There are hundreds of tips for better sleep, but it all boils down to going to bed on time.",
+          "ru": "Советов для хорошего сна сотни, но всё сводится к тому, чтобы вовремя ложиться."
+        },
+        {
+          "text": "Most of our speed problems boiled ___ one thing: too many database queries.",
+          "answer": "Most of our speed problems boiled down to one thing: too many database queries.",
+          "ru": "Почти все наши проблемы со скоростью сводились к одному: слишком много запросов к базе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do teams spend so much time on architecture?” Forget the details and give the one core reason.",
+          "ru": "На собеседовании: «Почему команды тратят столько времени на архитектуру?» Отбрось детали и назови одну главную причину.",
+          "model": "I think it boils down to one thing: making the code easy to change later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What makes someone good at your job? Leave out the details and name the one main thing.",
+        "ru": "Что делает человека хорошим специалистом в твоей профессии? Отбрось детали и назови одно главное."
+      },
+      "examples": [
+        {
+          "en": "The whole argument boils down to who does the dishes.",
+          "ru": "Весь спор сводится к тому, кто моет посуду."
+        },
+        {
+          "en": "Clean code boils down to good names and small functions.",
+          "ru": "Чистый код сводится к хорошим именам и маленьким функциям."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.the-way-it-works-is",
+      "kind": "pattern",
+      "form": "The way it works is …",
+      "variants": ["The way this works is …", "The way it worked was …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "A natural way to start explaining a process. After is, just say a normal sentence. Don't add how: not “the way how it works”.",
+        "ru": "Естественное начало, когда объясняешь процесс. После is идёт обычное предложение. Слово how не нужно: не «the way how it works»."
+      },
+      "cues": [
+        {
+          "en": "Show a colleague your new sync feature. Start the explanation: the app saves changes locally, then sends them to the server.",
+          "ru": "Покажи коллеге новую синхронизацию. Начни объяснение: приложение сохраняет изменения локально, потом отправляет их на сервер.",
+          "answer": "The way it works is the app saves changes locally first and then sends them to the server."
+        },
+        {
+          "en": "A guest is looking at your coffee machine and doesn't know what to do. You put in a capsule, and the machine does the rest.",
+          "ru": "Гость смотрит на твою кофемашину и не знает, что делать. Вставляешь капсулу, остальное машина делает сама.",
+          "answer": "The way it works is you put in a capsule, and the machine does the rest."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ works is you scan the code on the door, and it opens.",
+          "answer": "The way it works is you scan the code on the door, and it opens.",
+          "ru": "Работает это так: сканируешь код на двери, и она открывается."
+        },
+        {
+          "text": "The way it ___ is you pick a time online, and a doctor calls you back.",
+          "answer": "The way it works is you pick a time online, and a doctor calls you back.",
+          "ru": "Устроено это так: выбираешь время онлайн, и врач тебе перезванивает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks what happens when users scroll through a long feed in your app. Explain the process in two sentences.",
+          "ru": "Интервьюер спрашивает, что происходит, когда пользователь листает длинную ленту в вашем приложении. Объясни процесс в двух предложениях.",
+          "model": "The way it works is we load twenty posts at a time. When the user gets close to the end, we request the next page."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "The way how it works is very simple.",
+          "model": "The way it works is very simple."
+        }
+      ],
+      "own": {
+        "en": "Explain a process you know well in two or three steps: a feature, a game, a family tradition.",
+        "ru": "Объясни в два-три шага процесс, который хорошо знаешь: функцию, игру, семейную традицию."
+      },
+      "examples": [
+        {
+          "en": "The way it works is everyone brings one dish, and we share.",
+          "ru": "Устроено это так: каждый приносит одно блюдо, и мы всем делимся."
+        },
+        {
+          "en": "The way it works is the first request gets a token, and we reuse it.",
+          "ru": "Работает это так: первый запрос получает токен, а дальше мы его переиспользуем."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.we-follow",
+      "kind": "pattern",
+      "form": "We follow …",
+      "variants": ["We followed …", "We're following …", "We try to follow …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Follow a pattern, a principle, rules, guidelines — with no preposition. For a general practice, use the present simple: We follow MVVM.",
+        "ru": "Follow a pattern, a principle, rules, guidelines — без предлога. Об обычной практике — present simple: We follow MVVM."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what your project's architecture is based on. It's the official Android guidelines.",
+          "ru": "Интервьюер спрашивает, на чём основана архитектура вашего проекта. На официальных рекомендациях для Android.",
+          "answer": "We follow the official Android guidelines."
+        },
+        {
+          "en": "A friend asks how your family shares the housework. You have a simple rule: the person who cooks doesn't wash the dishes.",
+          "ru": "Друг спрашивает, как вы в семье делите домашние дела. У вас простое правило: кто готовит, тот не моет посуду.",
+          "answer": "We follow a simple rule: if you cook, you don't do the dishes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ the MVVM pattern on this project, so every new screen has a familiar structure.",
+          "answer": "We follow the MVVM pattern on this project, so every new screen has a familiar structure.",
+          "ru": "На этом проекте мы придерживаемся MVVM, поэтому структура каждого нового экрана знакома."
+        },
+        {
+          "text": "___ my grandmother's recipe step by step, and the cake was perfect.",
+          "answer": "We followed my grandmother's recipe step by step, and the cake was perfect.",
+          "ru": "Мы шаг за шагом делали всё по бабушкиному рецепту, и торт вышел идеальным."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How do you keep the code consistent in a team of ten?” Tell them about your common rules and who checks them.",
+          "ru": "На собеседовании: «Как вы сохраняете единый стиль кода в команде из десяти человек?» Расскажи об общих правилах и о том, кто их проверяет.",
+          "model": "We follow a shared style guide, and the linter checks it on every pull request."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What rules or principles does your team or your family live by? Name one or two.",
+        "ru": "По каким правилам или принципам живёт твоя команда или семья? Назови одно-два."
+      },
+      "examples": [
+        {
+          "en": "We follow clean architecture, but not too strictly.",
+          "ru": "Мы придерживаемся чистой архитектуры, но без фанатизма."
+        },
+        {
+          "en": "We follow the same routine every night: bath, book, bed.",
+          "ru": "Каждый вечер у нас один и тот же порядок: ванна, книжка, спать."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.built-on-top-of",
+      "kind": "collocation",
+      "form": "built on top of …",
+      "variants": ["build on top of …", "build … on top of …", "built … on top of …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Use it when something ready is the base and you add your own part: built on top of SQLite. Don't confuse it with on top of that = also.",
+        "ru": "Так говорят, когда за основу взято готовое, а сверху добавлено своё: built on top of SQLite. Не путай с on top of that — «вдобавок»."
+      },
+      "cues": [
+        {
+          "en": "A junior asks how two networking libraries are connected. OkHttp is the base, and Retrofit adds a nicer API over it.",
+          "ru": "Джуниор спрашивает, как связаны две сетевые библиотеки. OkHttp — основа, а Retrofit добавляет над ней более удобный API.",
+          "answer": "Retrofit is built on top of OkHttp."
+        },
+        {
+          "en": "Someone asks about your design system. The base is Material components, and you added your own colors and shapes.",
+          "ru": "Тебя спрашивают о вашей дизайн-системе. Основа — компоненты Material, а вы добавили свои цвета и формы.",
+          "answer": "Our design system is built on top of Material components."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new search is built ___ the existing API, so the backend didn't have to change.",
+          "answer": "The new search is built on top of the existing API, so the backend didn't have to change.",
+          "ru": "Новый поиск сделан поверх существующего API, поэтому бэкенд менять не пришлось."
+        },
+        {
+          "text": "The old church was ___ on top of a Roman temple.",
+          "answer": "The old church was built on top of a Roman temple.",
+          "ru": "Старую церковь построили на месте римского храма."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager wants a chat in the app in two weeks. There's a ready-made chat SDK. Say how the team could be that fast.",
+          "ru": "Менеджер хочет чат в приложении через две недели. Есть готовый SDK для чатов. Скажи, за счёт чего команда успеет.",
+          "model": "We could build it on top of a ready-made chat SDK. Then two weeks sounds realistic."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a tool or a service you use that has another product as its base.",
+        "ru": "Назови инструмент или сервис, которым ты пользуешься и в основе которого лежит другой продукт."
+      },
+      "examples": [
+        {
+          "en": "The app is built on top of an open-source map library.",
+          "ru": "Приложение сделано на основе открытой библиотеки карт."
+        },
+        {
+          "en": "Don't build new features on top of broken code.",
+          "ru": "Не строй новые функции поверх сломанного кода."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.decouple-from",
+      "kind": "collocation",
+      "form": "decouple … from …",
+      "variants": ["decouples … from …", "decoupled … from …", "decoupling … from …", "decoupled from …"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Decouple [dee-KUH-pul] = make two parts independent, so you can change one without the other. The opposite is tightly coupled.",
+        "ru": "Decouple [ди-КА-пл] — сделать две части независимыми, чтобы менять одну, не трогая другую. Противоположное — tightly coupled, «сильно связаны»."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why there's an interface between your ViewModel and the database. You want to change one without touching the other.",
+          "ru": "Интервьюер спрашивает, зачем между ViewModel и базой стоит интерфейс. Ты хочешь менять одно, не трогая другое.",
+          "answer": "It decouples the ViewModel from the database, so we can change one without touching the other."
+        },
+        {
+          "en": "In a design review, you see that the payment code can't live without the cart code. Suggest making them independent.",
+          "ru": "На обсуждении дизайна ты видишь, что код оплаты не может жить без кода корзины. Предложи сделать их независимыми.",
+          "answer": "Can we decouple the payment code from the cart?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "These modules are too tightly coupled. Let's ___ the chat from the profile.",
+          "answer": "These modules are too tightly coupled. Let's decouple the chat from the profile.",
+          "ru": "Эти модули слишком сильно связаны. Давайте отвяжем чат от профиля."
+        },
+        {
+          "text": "Interfaces help you decouple your code ___ any specific library.",
+          "answer": "Interfaces help you decouple your code from any specific library.",
+          "ru": "Интерфейсы помогают не привязывать код к конкретной библиотеке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “You need to replace the analytics library, but it's called from two hundred places. How do you avoid this next time?”",
+          "ru": "На собеседовании: «Нужно заменить библиотеку аналитики, но она вызывается из двухсот мест. Как не попасть в такое в следующий раз?»",
+          "model": "I'd decouple the app from the library with my own interface. Then I'd only change one class next time."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of two parts of a project that you'd like to make independent of each other. Say which and why.",
+        "ru": "Вспомни две части проекта, которые ты хотел бы сделать независимыми друг от друга. Скажи, какие и зачем."
+      },
+      "examples": [
+        {
+          "en": "We decoupled the UI from the business logic, and testing got easier.",
+          "ru": "Мы отделили интерфейс от бизнес-логики, и тестировать стало проще."
+        },
+        {
+          "en": "Some companies decouple pay from working hours.",
+          "ru": "Некоторые компании не привязывают зарплату к отработанным часам."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.reusable",
+      "kind": "collocation",
+      "form": "reusable",
+      "variants": ["reuse", "reused", "reusing"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A teammate asks why your button component has so many parameters. You want it to work on any screen of the app.",
+          "ru": "Коллега спрашивает, почему у твоего компонента кнопки столько параметров. Ты хочешь, чтобы он подходил для любого экрана.",
+          "answer": "I wanted to make it reusable, so it works on any screen."
+        },
+        {
+          "en": "A cashier offers you a plastic bag. You don't need it: you carry a cloth bag that you take shopping every time.",
+          "ru": "Кассир предлагает тебе пластиковый пакет. Он не нужен: у тебя тканевая сумка, с которой ты каждый раз ходишь за покупками.",
+          "answer": "No, thanks. I have a reusable bag with me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Five screens need the same header, so let's turn it into a ___ component.",
+          "answer": "Five screens need the same header, so let's turn it into a reusable component.",
+          "ru": "Одинаковая шапка нужна на пяти экранах — давайте сделаем из неё переиспользуемый компонент."
+        },
+        {
+          "text": "Don't throw these cups away! They're ___, just wash them.",
+          "answer": "Don't throw these cups away! They're reusable, just wash them.",
+          "ru": "Не выбрасывай эти стаканы! Они многоразовые, просто помой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Five screens in the app show almost the same card. What would you do?” Suggest one common component.",
+          "ru": "На собеседовании: «Пять экранов приложения показывают почти одинаковую карточку. Что бы вы сделали?» Предложи один общий компонент.",
+          "model": "I'd make one reusable card and pass the differences as parameters."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you use many times instead of buying a new one: a bottle, a bag, a code template?",
+        "ru": "Чем ты пользуешься много раз вместо того, чтобы покупать новое: бутылкой, сумкой, шаблоном кода?"
+      },
+      "examples": [
+        {
+          "en": "Write small, reusable functions.",
+          "ru": "Пиши небольшие функции, которые можно переиспользовать."
+        },
+        {
+          "en": "I bought a reusable water bottle and stopped buying plastic ones.",
+          "ru": "Я купил многоразовую бутылку для воды и перестал покупать пластиковые."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.easy-to-test",
+      "kind": "collocation",
+      "form": "easy to test",
+      "variants": ["easier to test", "hard to test", "harder to test"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Easy + to + verb: easy to test, easy to read, easy to use. Not “easy for testing”.",
+        "ru": "Easy + to + глагол: easy to test, easy to read, easy to use. Не «easy for testing»."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you like small classes without Android code. You can check them in a few lines, without a device.",
+          "ru": "Интервьюер спрашивает, почему ты любишь маленькие классы без Android-кода. Проверить их можно парой строк, без устройства.",
+          "answer": "Because they're easy to test. You don't even need a device."
+        },
+        {
+          "en": "A colleague asks why your class gets the current time from outside. With a fake clock, you can check any date without problems.",
+          "ru": "Коллега спрашивает, почему твой класс получает текущее время снаружи. С фальшивыми часами можно без проблем проверить любую дату.",
+          "answer": "It makes the class easier to test. I can just pass in a fake clock."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Pure functions are ___: you give them input and check the output.",
+          "answer": "Pure functions are easy to test: you give them input and check the output.",
+          "ru": "Чистые функции легко тестировать: даёшь вход и проверяешь выход."
+        },
+        {
+          "text": "This class creates its own database, so it's not easy ___.",
+          "answer": "This class creates its own database, so it's not easy to test.",
+          "ru": "Этот класс сам создаёт базу данных, поэтому тестировать его непросто."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you like about dependency injection?” Name the benefit for checking your code automatically.",
+          "ru": "На собеседовании: «Что вам нравится в dependency injection?» Назови пользу для автоматических проверок кода.",
+          "model": "The code becomes easy to test. I can replace the real server with a fake one in one line."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "This code is easy for testing.",
+          "model": "This code is easy to test."
+        }
+      ],
+      "own": {
+        "en": "Which part of your code or your work is simple to check? Which part is a pain?",
+        "ru": "Какую часть твоего кода или работы проверить просто? А с какой одно мучение?"
+      },
+      "examples": [
+        {
+          "en": "We moved the logic out of the Activity to make it easy to test.",
+          "ru": "Мы вынесли логику из Activity, чтобы её было легко тестировать."
+        },
+        {
+          "en": "The idea is easy to test: open one small shop and see what happens.",
+          "ru": "Идею легко проверить: открой один маленький магазин и посмотри, что будет."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.scale",
+      "kind": "collocation",
+      "form": "scale",
+      "variants": ["scales", "scaled", "scaling", "scalable"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Here it's a verb: keep working well when there are more users, data or people. It scales / It doesn't scale. The adjective is scalable.",
+        "ru": "Здесь это глагол: продолжать хорошо работать, когда становится больше пользователей, данных или людей. It scales / It doesn't scale. Прилагательное — scalable."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what worries you about this solution. It's fine for a thousand users, but it'll break with a million.",
+          "ru": "Интервьюер спрашивает, что тебя беспокоит в этом решении. Для тысячи пользователей оно годится, но на миллионе сломается.",
+          "answer": "It works now, but it won't scale to a million users."
+        },
+        {
+          "en": "A friend bakes cakes at home and wants to sell hundreds a week. Say that it can't grow like that: she has one small oven.",
+          "ru": "Подруга печёт торты дома и хочет продавать сотни в неделю. Скажи, что так вырасти не получится: у неё одна маленькая духовка.",
+          "answer": "I love your cakes, but it doesn't scale. You only have one oven."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "One shared document was fine for three people, but it doesn't ___ to a team of fifty.",
+          "answer": "One shared document was fine for three people, but it doesn't scale to a team of fifty.",
+          "ru": "Для троих одного общего документа хватало, но для команды в пятьдесят человек это не годится."
+        },
+        {
+          "text": "We need a more ___ backend: the number of users doubles every year.",
+          "answer": "We need a more scalable backend: the number of users doubles every year.",
+          "ru": "Нам нужен бэкенд, который лучше масштабируется: число пользователей каждый год удваивается."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Your app has one module and two developers. Next year, there will be twenty. What would you change?”",
+          "ru": "На собеседовании: «В приложении один модуль и два разработчика. Через год их будет двадцать. Что бы вы изменили?»",
+          "model": "One module won't scale to twenty people. I'd start moving features into separate modules now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of something that works for a few people but would break for a hundred. What is it?",
+        "ru": "Вспомни что-нибудь, что работает для нескольких человек, но сломалось бы на сотне. Что это?"
+      },
+      "examples": [
+        {
+          "en": "The solution is simple, and it scales well.",
+          "ru": "Решение простое и хорошо масштабируется."
+        },
+        {
+          "en": "Answering every email by hand doesn't scale.",
+          "ru": "Если писем станет много, отвечать на каждое вручную не выйдет."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.legacy-code",
+      "kind": "collocation",
+      "form": "legacy code",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Old code that's still in use and hard to change. Code is uncountable: a lot of legacy code, not “many legacy codes”.",
+        "ru": "Старый код, который ещё используется и который трудно менять. Code — неисчисляемое: a lot of legacy code, а не «many legacy codes»."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what was hard on your last project. Half of the app was ten years old, and its authors had left long ago.",
+          "ru": "Интервьюер спрашивает, что было трудным на последнем проекте. Половине приложения было десять лет, а авторы давно ушли.",
+          "answer": "Working with legacy code. Half of the app was ten years old, and the authors were gone."
+        },
+        {
+          "en": "A new teammate opens a huge Java file from 2013 and looks scared. Welcome him with a joke about this old part of the project.",
+          "ru": "Новый коллега открывает огромный Java-файл 2013 года и пугается. Пошути, знакомя его с этой старой частью проекта.",
+          "answer": "Welcome to our legacy code! Nobody touches it without a cup of coffee."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There's a lot of ___ here from 2014, and everyone is afraid to change it.",
+          "answer": "There's a lot of legacy code here from 2014, and everyone is afraid to change it.",
+          "ru": "Здесь много легаси-кода ещё с 2014 года, и все боятся его менять."
+        },
+        {
+          "text": "We don't rewrite our ___ code all at once. We replace the old parts little by little.",
+          "answer": "We don't rewrite our legacy code all at once. We replace the old parts little by little.",
+          "ru": "Мы не переписываем легаси за один раз, а понемногу заменяем старые части."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “You need to change a big old class with no tests. How do you start?” Describe your first step.",
+          "ru": "На собеседовании: «Нужно изменить большой старый класс без тестов. С чего начнёте?» Опиши первый шаг.",
+          "model": "With legacy code, I write a few tests first, so I can see if I break anything. Then I change it in small steps."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "We have many legacy codes in this module.",
+          "model": "We have a lot of legacy code in this module."
+        }
+      ],
+      "own": {
+        "en": "Have you ever worked with very old code? How did it feel?",
+        "ru": "Тебе приходилось работать с очень старым кодом? Как ощущения?"
+      },
+      "examples": [
+        {
+          "en": "Legacy code isn't always bad. It has worked for years.",
+          "ru": "Легаси — не всегда плохо. Этот код работает годами."
+        },
+        {
+          "en": "I actually enjoy cleaning up legacy code.",
+          "ru": "Мне даже нравится приводить старый код в порядок."
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.from-scratch",
+      "kind": "idiom",
+      "form": "from scratch",
+      "variants": [],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks if you joined an existing project. No: when you came, there wasn't a single line of code.",
+          "ru": "Интервьюер спрашивает, пришёл ли ты на готовый проект. Нет: когда ты пришёл, не было ни строчки кода.",
+          "answer": "No, we built the app from scratch."
+        },
+        {
+          "en": "Guests love your pizza and ask if you bought it frozen. No, you made everything yourself, even the dough.",
+          "ru": "Гостям нравится твоя пицца, и они спрашивают, не из заморозки ли она. Нет, ты всё сделал сам, даже тесто.",
+          "answer": "No, I made it from scratch, even the dough."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I lost the file, so I had to write the whole report again ___.",
+          "answer": "I lost the file, so I had to write the whole report again from scratch.",
+          "ru": "Я потерял файл, и пришлось писать весь отчёт заново с нуля."
+        },
+        {
+          "text": "She moved to Canada with one suitcase and started her life from ___.",
+          "answer": "She moved to Canada with one suitcase and started her life from scratch.",
+          "ru": "Она переехала в Канаду с одним чемоданом и начала жизнь с нуля."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Would you improve this old app or throw it away and write a new one?” The app works and makes money. Give your opinion.",
+          "ru": "На собеседовании: «Вы бы улучшали это старое приложение или выбросили и написали новое?» Приложение работает и приносит деньги. Скажи своё мнение.",
+          "model": "I wouldn't rewrite it from scratch. It works and makes money, so I'd improve it step by step."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you made completely yourself, starting with nothing: a dish, an app, a piece of furniture?",
+        "ru": "Что ты сделал полностью сам, начав с нуля: блюдо, приложение, мебель?"
+      },
+      "examples": [
+        {
+          "en": "I learned Spanish from scratch in two years.",
+          "ru": "Я выучил испанский с нуля за два года."
+        },
+        {
+          "en": "Why write it from scratch when there's a good library?",
+          "ru": "Зачем писать с нуля, если есть хорошая библиотека?"
+        }
+      ]
+    },
+    {
+      "id": "explaining-architecture.the-idea-behind-is",
+      "kind": "pattern",
+      "form": "The idea behind … is …",
+      "variants": ["The idea behind … was …", "The main idea behind … is …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Use it to explain why something exists. After is: to + verb, or that + sentence.",
+        "ru": "Так объясняют, зачем что-то придумано. После is — to + глагол или that + предложение."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you keep every feature in a separate module. You want teams to work independently. Explain the thinking.",
+          "ru": "Интервьюер спрашивает, зачем вы держите каждую функцию в отдельном модуле. Вы хотите, чтобы команды работали независимо. Объясни замысел.",
+          "answer": "The idea behind feature modules is that teams can work independently."
+        },
+        {
+          "en": "Your friend is trying a month without shopping, and her brother doesn't get it. Explain the point: you see how little you need.",
+          "ru": "Подруга устроила себе месяц без покупок, а её брат не понимает зачем. Объясни смысл: видно, как мало тебе нужно.",
+          "answer": "The idea behind it is to see how little you really need."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The idea ___ dependency injection is simple: a class gets what it needs from the outside.",
+          "answer": "The idea behind dependency injection is simple: a class gets what it needs from the outside.",
+          "ru": "Идея dependency injection проста: класс получает всё нужное извне."
+        },
+        {
+          "text": "The ___ the four-day week is that rested people work better.",
+          "answer": "The idea behind the four-day week is that rested people work better.",
+          "ru": "Смысл четырёхдневной недели в том, что отдохнувшие люди работают лучше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do you show old data first and only then load new data?” Explain what you wanted to achieve.",
+          "ru": "На собеседовании: «Почему вы сначала показываете старые данные и только потом загружаете новые?» Объясни, чего вы хотели добиться.",
+          "model": "The idea behind this approach is that users never see an empty screen. Old news is better than a spinner."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Choose a rule, a tradition or a tool from your life and explain why it exists.",
+        "ru": "Выбери правило, традицию или инструмент из своей жизни и объясни, зачем они нужны."
+      },
+      "examples": [
+        {
+          "en": "The idea behind the app is to help neighbors share tools.",
+          "ru": "Идея приложения — помочь соседям делиться инструментами."
+        },
+        {
+          "en": "The idea behind code review is to learn from each other.",
+          "ru": "Смысл код-ревью — учиться друг у друга."
+        }
+      ]
+    }
+  ]
+}

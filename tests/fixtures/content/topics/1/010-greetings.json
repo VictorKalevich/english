@@ -1,0 +1,301 @@
+{
+  "id": "greetings",
+  "stage": 1,
+  "order": 10,
+  "title": {
+    "en": "Greetings",
+    "ru": "Приветствия"
+  },
+  "benefit": {
+    "en": "Say hello naturally.",
+    "ru": "Естественно здороваться."
+  },
+  "items": [
+    {
+      "id": "greetings.hi-there",
+      "kind": "formula",
+      "form": "hi there",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Cue one for hi there.",
+          "ru": "Подсказка один для hi there.",
+          "answer": "Well, hi there."
+        },
+        {
+          "en": "Cue two for hi there.",
+          "ru": "Подсказка два для hi there.",
+          "answer": "hi there, really."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Oh, ___ for sure.",
+          "answer": "Oh, hi there for sure.",
+          "ru": "О, конечно."
+        },
+        {
+          "text": "Yes, ___.",
+          "answer": "Yes, hi there.",
+          "ru": "Да."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A situation for hi there.",
+          "ru": "Ситуация.",
+          "model": "Hi, hi there."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say something true with it.",
+        "ru": "Скажи что-то правдивое."
+      },
+      "examples": [
+        {
+          "en": "hi there!",
+          "ru": "Пример."
+        },
+        {
+          "en": "So, hi there.",
+          "ru": "Ещё пример."
+        }
+      ]
+    },
+    {
+      "id": "greetings.how-is-it-going",
+      "kind": "formula",
+      "form": "how's it going",
+      "variants": [
+        "how is it going"
+      ],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Cue one for how's it going.",
+          "ru": "Подсказка один для how's it going.",
+          "answer": "Well, how's it going."
+        },
+        {
+          "en": "Cue two for how's it going.",
+          "ru": "Подсказка два для how's it going.",
+          "answer": "how's it going, really."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Oh, ___ for sure.",
+          "answer": "Oh, how's it going for sure.",
+          "ru": "О, конечно."
+        },
+        {
+          "text": "Yes, ___.",
+          "answer": "Yes, how's it going.",
+          "ru": "Да."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A situation for how's it going.",
+          "ru": "Ситуация.",
+          "model": "Hi, how's it going."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say something true with it.",
+        "ru": "Скажи что-то правдивое."
+      },
+      "examples": [
+        {
+          "en": "how's it going!",
+          "ru": "Пример."
+        },
+        {
+          "en": "So, how's it going.",
+          "ru": "Ещё пример."
+        }
+      ]
+    },
+    {
+      "id": "greetings.nice-to-meet-you",
+      "kind": "formula",
+      "form": "nice to meet you",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Cue one for nice to meet you.",
+          "ru": "Подсказка один для nice to meet you.",
+          "answer": "Well, nice to meet you."
+        },
+        {
+          "en": "Cue two for nice to meet you.",
+          "ru": "Подсказка два для nice to meet you.",
+          "answer": "nice to meet you, really."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Oh, ___ for sure.",
+          "answer": "Oh, nice to meet you for sure.",
+          "ru": "О, конечно."
+        },
+        {
+          "text": "Yes, ___.",
+          "answer": "Yes, nice to meet you.",
+          "ru": "Да."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A situation for nice to meet you.",
+          "ru": "Ситуация.",
+          "model": "Hi, nice to meet you."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say something true with it.",
+        "ru": "Скажи что-то правдивое."
+      },
+      "examples": [
+        {
+          "en": "nice to meet you!",
+          "ru": "Пример."
+        },
+        {
+          "en": "So, nice to meet you.",
+          "ru": "Ещё пример."
+        }
+      ]
+    },
+    {
+      "id": "greetings.see-you-later",
+      "kind": "formula",
+      "form": "see you later",
+      "variants": [],
+      "cefr": "A2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Cue one for see you later.",
+          "ru": "Подсказка один для see you later.",
+          "answer": "Well, see you later."
+        },
+        {
+          "en": "Cue two for see you later.",
+          "ru": "Подсказка два для see you later.",
+          "answer": "see you later, really."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Oh, ___ for sure.",
+          "answer": "Oh, see you later for sure.",
+          "ru": "О, конечно."
+        },
+        {
+          "text": "Yes, ___.",
+          "answer": "Yes, see you later.",
+          "ru": "Да."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A situation for see you later.",
+          "ru": "Ситуация.",
+          "model": "Hi, see you later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say something true with it.",
+        "ru": "Скажи что-то правдивое."
+      },
+      "examples": [
+        {
+          "en": "see you later!",
+          "ru": "Пример."
+        },
+        {
+          "en": "So, see you later.",
+          "ru": "Ещё пример."
+        }
+      ]
+    },
+    {
+      "id": "greetings.i-agree",
+      "kind": "mistake",
+      "form": "I agree",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Cue one for I agree.",
+          "ru": "Подсказка один для I agree.",
+          "answer": "Well, I agree."
+        },
+        {
+          "en": "Cue two for I agree.",
+          "ru": "Подсказка два для I agree.",
+          "answer": "I agree, really."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Oh, ___ for sure.",
+          "answer": "Oh, I agree for sure.",
+          "ru": "О, конечно."
+        },
+        {
+          "text": "Yes, ___.",
+          "answer": "Yes, I agree.",
+          "ru": "Да."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A situation for I agree.",
+          "ru": "Ситуация.",
+          "model": "Hi, I agree."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say something true with it.",
+        "ru": "Скажи что-то правдивое."
+      },
+      "examples": [
+        {
+          "en": "I agree!",
+          "ru": "Пример."
+        },
+        {
+          "en": "So, I agree.",
+          "ru": "Ещё пример."
+        }
+      ],
+      "errorKind": "tense",
+      "mistake": {
+        "wrong": "I am agree",
+        "right": "I agree with you",
+        "note": {
+          "en": "Agree is a verb.",
+          "ru": "Agree — глагол."
+        }
+      }
+    }
+  ]
+}

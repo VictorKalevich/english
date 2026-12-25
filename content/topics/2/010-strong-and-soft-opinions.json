@@ -1,0 +1,1263 @@
+{
+  "id": "strong-and-soft-opinions",
+  "stage": 2,
+  "order": 10,
+  "title": {
+    "en": "Strong and soft opinions",
+    "ru": "Мнение: твёрдо и осторожно"
+  },
+  "benefit": {
+    "en": "Show how sure you are: state a firm view, soften a doubtful one and sound balanced in a discussion or at an interview.",
+    "ru": "Показать, насколько ты уверен: твёрдо заявить позицию, смягчить сомнение и звучать взвешенно в споре и на собеседовании."
+  },
+  "items": [
+    {
+      "id": "strong-and-soft-opinions.im-convinced-that",
+      "kind": "pattern",
+      "form": "I'm convinced that …",
+      "variants": ["I am convinced that …", "I'm absolutely convinced that …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team is unsure about adding automated UI tests. You have no doubt at all that they'll pay off. Say it firmly.",
+          "ru": "Команда сомневается, стоит ли добавлять автотесты интерфейса. Ты ни капли не сомневаешься, что они окупятся. Скажи это твёрдо.",
+          "answer": "I'm convinced that UI tests will pay off. We lose days on manual checks before every release."
+        },
+        {
+          "en": "A friend keeps saying he's too old to learn to swim. You're completely sure he can do it. Tell him.",
+          "ru": "Друг твердит, что он слишком стар, чтобы научиться плавать. Ты полностью уверен, что у него получится. Скажи ему.",
+          "answer": "I'm convinced that you can learn in a month. You just need a good coach."
+        },
+        {
+          "en": "An interviewer asks why you value code reviews so much. Show that this is a firm belief based on experience.",
+          "ru": "Интервьюер спрашивает, почему ты так ценишь код-ревью. Покажи, что это твёрдое убеждение, основанное на опыте.",
+          "answer": "I'm convinced that code reviews make the whole team better. I've learned more from reviews than from any course."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the problem is in the cache. Every crash happens right after a refresh.",
+          "answer": "I'm convinced that the problem is in the cache. Every crash happens right after a refresh.",
+          "ru": "Я уверен, что проблема в кеше: каждый вылет случается сразу после обновления."
+        },
+        {
+          "text": "I'm ___ that she'll get the job. She's perfect for it.",
+          "answer": "I'm convinced that she'll get the job. She's perfect for it.",
+          "ru": "Я убеждён, что её возьмут. Она идеально подходит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a planning meeting, the product manager wants to skip the beta version to save time. You're certain this is a mistake. Give your view and a reason.",
+          "ru": "На планировании продакт хочет пропустить бета-версию ради экономии времени. Ты уверен, что это ошибка. Выскажись и приведи довод.",
+          "model": "I'm convinced that skipping the beta is a mistake. Real users will find bugs we never see in testing."
+        },
+        {
+          "en": "A friend asks if moving out of the city was the right choice for you. You have no regrets at all. Answer.",
+          "ru": "Друг спрашивает, правильно ли ты сделал, что переехал за город. Ты ни о чём не жалеешь. Ответь.",
+          "model": "Yes, and I'm convinced that it was the best decision of my life. I sleep so much better now."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound much more certain.",
+            "ru": "Скажи гораздо увереннее."
+          },
+          "source": "I think this approach will work.",
+          "model": "I'm convinced that this approach will work."
+        }
+      ],
+      "own": {
+        "en": "Name one thing about work or life that you're absolutely sure about, and say why.",
+        "ru": "Назови то, в чём ты абсолютно уверен, — в работе или в жизни, — и объясни почему."
+      },
+      "examples": [
+        {
+          "en": "I'm convinced that most bugs come from unclear requirements.",
+          "ru": "Я убеждён, что большинство багов — от нечётких требований."
+        },
+        {
+          "en": "I'm convinced that he forgot about our meeting. He's never this late.",
+          "ru": "Я уверен, что он забыл о встрече. Он никогда так не опаздывает."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.i-strongly-believe",
+      "kind": "pattern",
+      "form": "I strongly believe …",
+      "variants": ["I firmly believe …", "I really believe …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Strongly goes before believe: I strongly believe that… — not I believe strongly that… It sounds serious, so keep it for things that really matter to you, like values or important decisions.",
+        "ru": "Strongly ставят перед believe: I strongly believe that…, а не I believe strongly that… Звучит весомо, поэтому прибереги фразу для действительно важного: ценностей и серьёзных решений."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks about your values as a developer. Say what you're deeply sure of: the user comes first.",
+          "ru": "Интервьюер спрашивает о твоих ценностях как разработчика. Скажи, в чём ты глубоко уверен: пользователь на первом месте.",
+          "answer": "I strongly believe that the user comes first. Clean code matters, but only if the app actually helps people."
+        },
+        {
+          "en": "Friends are discussing whether kids should have phones at school. Share your firm position.",
+          "ru": "Друзья обсуждают, нужны ли детям телефоны в школе. Выскажи свою твёрдую позицию.",
+          "answer": "I strongly believe kids don't need phones in class. They can't focus with them."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ that every developer should write tests for their own code.",
+          "answer": "I strongly believe that every developer should write tests for their own code.",
+          "ru": "Я твёрдо уверен: каждый разработчик должен писать тесты к своему коду."
+        },
+        {
+          "text": "I ___ believe that everyone deserves a second chance.",
+          "answer": "I strongly believe that everyone deserves a second chance.",
+          "ru": "Я глубоко убеждён, что каждый заслуживает второго шанса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retrospective, someone suggests hiding small bugs from the client to keep them happy. You think this is wrong. Say so clearly but calmly.",
+          "ru": "На ретро кто-то предлагает скрывать мелкие баги от клиента, чтобы его не расстраивать. Ты считаешь это неправильным. Скажи об этом чётко, но спокойно.",
+          "model": "I strongly believe we should be honest with the client. If they find out later, we'll lose their trust."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound like a deep personal belief.",
+            "ru": "Подай это как глубокое личное убеждение."
+          },
+          "source": "Junior developers need mentors.",
+          "model": "I strongly believe that junior developers need mentors."
+        }
+      ],
+      "own": {
+        "en": "Share something you strongly believe in — about work, education or how people should treat each other.",
+        "ru": "Поделись тем, во что ты твёрдо веришь: о работе, образовании или о том, как людям стоит относиться друг к другу."
+      },
+      "examples": [
+        {
+          "en": "I strongly believe that good documentation saves more time than it takes.",
+          "ru": "Я твёрдо уверен, что хорошая документация экономит больше времени, чем отнимает."
+        },
+        {
+          "en": "I strongly believe you should travel while you're young.",
+          "ru": "Я глубоко убеждён, что путешествовать надо, пока молод."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.id-argue-that",
+      "kind": "pattern",
+      "form": "I'd argue that …",
+      "variants": ["I would argue that …", "I'd even argue that …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "I'd argue that… doesn't mean you want a fight. It's a calm, confident way to put forward a position, often one that others may not share: I'd argue that the old design was actually better.",
+        "ru": "I'd argue that… не значит «я поспорю». Это спокойный и уверенный способ выдвинуть позицию, часто такую, с которой не все согласятся: I'd argue that the old design was actually better."
+      },
+      "cues": [
+        {
+          "en": "Everyone says the project failed because of the tight deadline. You think the real cause was poor communication. Put your position forward.",
+          "ru": "Все говорят, что проект провалился из-за сжатых сроков. Ты считаешь, что настоящая причина — плохая коммуникация. Выдвини свою позицию.",
+          "answer": "I'd argue that the deadline wasn't the real problem. We just didn't talk to each other enough."
+        },
+        {
+          "en": "A friend says expensive gyms are a waste of money. You see it differently: a high price can keep you motivated. Make your case calmly.",
+          "ru": "Друг говорит, что дорогие спортзалы — пустая трата денег. Ты смотришь иначе: высокая цена может мотивировать. Спокойно изложи свою позицию.",
+          "answer": "I'd argue that paying more can actually help. If it's expensive, you don't want to skip it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ that a simple app with no bugs is better than a big one full of features.",
+          "answer": "I'd argue that a simple app with no bugs is better than a big one full of features.",
+          "ru": "Я бы сказал, что простое приложение без багов лучше большого, напичканного функциями."
+        },
+        {
+          "text": "Most people prefer summer, but I'd ___ that fall is the best season for travel.",
+          "answer": "Most people prefer summer, but I'd argue that fall is the best season for travel.",
+          "ru": "Большинство любит лето, но я бы поспорил: осень — лучшее время для путешествий."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Is it ever okay to have no unit tests?” You think it can be fine for a quick prototype. Give your position with a reason.",
+          "ru": "На собеседовании: «Бывает ли нормально обходиться без юнит-тестов?» Ты считаешь, что для быстрого прототипа — да. Изложи позицию с доводом.",
+          "model": "I'd argue that it's fine for a quick prototype. If you're going to throw the code away in two weeks, tests won't pay off."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Present this as a position you're ready to defend.",
+            "ru": "Подай это как позицию, которую ты готов отстаивать."
+          },
+          "source": "Meetings without an agenda are useless.",
+          "model": "I'd argue that meetings without an agenda are useless."
+        }
+      ],
+      "own": {
+        "en": "Think of a popular opinion you don't fully share. State your own position calmly.",
+        "ru": "Вспомни популярное мнение, которое ты разделяешь не полностью. Спокойно изложи свою позицию."
+      },
+      "examples": [
+        {
+          "en": "I'd argue that remote teams communicate better because they have to write things down.",
+          "ru": "Я бы сказал, что удалённые команды общаются лучше: им приходится всё записывать."
+        },
+        {
+          "en": "I'd argue that the book is better than the movie.",
+          "ru": "Я бы поспорил: книга лучше фильма."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.i-tend-to-think",
+      "kind": "pattern",
+      "form": "I tend to think …",
+      "variants": ["I tend to feel …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A colleague asks what matters more in a teammate: skills or attitude. You usually lean toward attitude, but you're not dogmatic about it. Answer.",
+          "ru": "Коллега спрашивает, что важнее в члене команды — навыки или отношение к делу. Ты обычно ставишь на отношение, но без категоричности. Ответь.",
+          "answer": "I tend to think attitude is more important. You can learn skills, but it's hard to change how someone works."
+        },
+        {
+          "en": "A friend asks if you prefer small towns or big cities for a vacation. Give a soft, general view.",
+          "ru": "Друг спрашивает, где тебе больше нравится отдыхать — в маленьких городках или в больших городах. Выскажи мягкое, общее мнение.",
+          "answer": "I tend to think small towns are more relaxing. Big cities tire me out."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the simplest solution is usually the right one.",
+          "answer": "I tend to think the simplest solution is usually the right one.",
+          "ru": "Мне кажется, самое простое решение обычно и есть правильное."
+        },
+        {
+          "text": "I tend to ___ people are kinder than we expect.",
+          "answer": "I tend to think people are kinder than we expect.",
+          "ru": "Я склонен думать, что люди добрее, чем мы ожидаем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Do you prefer to plan everything first or to start coding quickly?” Give a balanced answer that shows your usual approach.",
+          "ru": "На собеседовании: «Вы предпочитаете сначала всё спланировать или быстро начать писать код?» Дай взвешенный ответ и покажи свой обычный подход.",
+          "model": "I tend to think a short plan saves time. I sketch the main parts first and then start coding."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it softer and less categorical.",
+            "ru": "Скажи мягче и менее категорично."
+          },
+          "source": "Big companies are too slow.",
+          "model": "I tend to think big companies are a bit too slow."
+        }
+      ],
+      "own": {
+        "en": "Share a general view you usually hold — about food, sports or the way people work.",
+        "ru": "Поделись взглядом, которого ты обычно придерживаешься: о еде, спорте или о том, как люди работают."
+      },
+      "examples": [
+        {
+          "en": "I tend to think the first idea isn't always the best one.",
+          "ru": "Мне кажется, первая идея — не всегда лучшая."
+        },
+        {
+          "en": "I tend to think it's better to ask early than to stay stuck for a day.",
+          "ru": "По-моему, лучше спросить сразу, чем весь день буксовать."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.from-my-point-of-view",
+      "kind": "formula",
+      "form": "From my point of view, …",
+      "variants": ["From my perspective, …", "From where I stand, …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say from my point of view — not in my point of view or from my opinion. From my perspective means the same. The phrase already marks your view, so don't add I think right after it.",
+        "ru": "Правильно from my point of view, а не in my point of view или from my opinion. From my perspective значит то же самое. Фраза уже говорит «по-моему», так что I think сразу после неё не добавляй."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how AI tools are changing the developer's role. Start your answer so it's clear you're speaking from your own experience.",
+          "ru": "Интервьюер спрашивает, как AI-инструменты меняют роль разработчика. Начни ответ так, чтобы было ясно: ты говоришь из своего опыта.",
+          "answer": "From my point of view, developers will spend less time typing and more time reviewing and designing."
+        },
+        {
+          "en": "Your sister asks if she should take a cheaper flight with two stops. Give your view as someone who travels a lot.",
+          "ru": "Сестра спрашивает, стоит ли брать более дешёвый рейс с двумя пересадками. Выскажись как человек, который много путешествует.",
+          "answer": "From my point of view, it's not worth it. Two stops can turn a short trip into a whole day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the new process is better, but the designers might disagree.",
+          "answer": "From my point of view, the new process is better, but the designers might disagree.",
+          "ru": "С моей точки зрения, новый процесс лучше, но дизайнеры могут не согласиться."
+        },
+        {
+          "text": "From my ___ of view, the hotel was fine. The kids loved the pool.",
+          "answer": "From my point of view, the hotel was fine. The kids loved the pool.",
+          "ru": "На мой взгляд, отель был нормальный. Детям очень понравился бассейн."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The backend team wants to change the API format. You're the Android developer on the call. Explain how this looks from the mobile side.",
+          "ru": "Бэкенд-команда хочет поменять формат API. Ты на созвоне как Android-разработчик. Объясни, как это выглядит со стороны мобильного приложения.",
+          "model": "From my point of view, it's a big change. Old app versions will break, so we need to support both formats for a while."
+        },
+        {
+          "en": "A friend complains that his teenage son plays video games all day. Share how you see it.",
+          "ru": "Друг жалуется, что сын-подросток целыми днями играет в видеоигры. Расскажи, как ты на это смотришь.",
+          "model": "From my point of view, games aren't the problem. The problem is when he has nothing else to do."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "In my point of view, it's too expensive.",
+          "model": "From my point of view, it's too expensive."
+        }
+      ],
+      "own": {
+        "en": "Give your view on how people in your profession should keep learning.",
+        "ru": "Скажи, как, с твоей точки зрения, людям твоей профессии стоит продолжать учиться."
+      },
+      "examples": [
+        {
+          "en": "From my point of view, the release went well. Only two small bugs.",
+          "ru": "С моей точки зрения, релиз прошёл хорошо: всего два мелких бага."
+        },
+        {
+          "en": "From my perspective, the price is fair for what you get.",
+          "ru": "На мой взгляд, цена справедливая за то, что получаешь."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.i-have-mixed-feelings-about",
+      "kind": "pattern",
+      "form": "I have mixed feelings about …",
+      "variants": ["I've got mixed feelings about …", "I had mixed feelings about …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks if you like the city you moved to. Some things are great, some are hard. Give an honest answer.",
+          "ru": "Друг спрашивает, нравится ли тебе город, куда ты переехал. Что-то отлично, что-то даётся тяжело. Ответь честно.",
+          "answer": "I have mixed feelings about it. The people are great, but the winters are really long."
+        },
+        {
+          "en": "A teammate asks what you think of the new four-day work week. You love the free day, but the other days are packed. Answer.",
+          "ru": "Коллега спрашивает, что ты думаешь о новой четырёхдневке. Свободный день — это здорово, но остальные дни забиты под завязку. Ответь.",
+          "answer": "I have mixed feelings about the four-day week. I love Fridays off, but Monday to Thursday is crazy."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new manager. She's smart, but she changes the plan every week.",
+          "answer": "I have mixed feelings about the new manager. She's smart, but she changes the plan every week.",
+          "ru": "У меня двоякое отношение к новому менеджеру: она умная, но каждую неделю меняет план."
+        },
+        {
+          "text": "I have ___ feelings about the ending of the movie.",
+          "answer": "I have mixed feelings about the ending of the movie.",
+          "ru": "Концовка фильма вызвала у меня смешанные чувства."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What do you think about Kotlin Multiplatform?” You see real benefits but also risks. Give a balanced answer.",
+          "ru": "На собеседовании: «Что вы думаете о Kotlin Multiplatform?» Ты видишь и реальные плюсы, и риски. Дай взвешенный ответ.",
+          "model": "I have mixed feelings about it. Sharing logic saves time, but the tooling still isn't as smooth as native."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you feel both good and bad about — a job, a gadget or a habit — and explain both sides.",
+        "ru": "Назови то, к чему у тебя двоякое отношение, — работу, гаджет или привычку — и объясни обе стороны."
+      },
+      "examples": [
+        {
+          "en": "I have mixed feelings about AI code assistants. They're fast, but they make silly mistakes.",
+          "ru": "У меня двоякое отношение к AI-ассистентам: они быстрые, но делают глупые ошибки."
+        },
+        {
+          "en": "I had mixed feelings about leaving, but it was the right call.",
+          "ru": "Уезжать было и грустно, и радостно, но решение оказалось верным."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.im-not-entirely-sure-that",
+      "kind": "pattern",
+      "form": "I'm not entirely sure that …",
+      "variants": ["I'm not entirely sure …", "I am not entirely sure that …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "This is a polite way to doubt or disagree. Entirely makes it softer than I'm not sure, so the other person doesn't feel attacked. You can drop that: I'm not entirely sure it'll work.",
+        "ru": "Вежливый способ выразить сомнение или несогласие. Entirely смягчает фразу сильнее, чем просто I'm not sure, и собеседник не чувствует нападения. That можно опустить: I'm not entirely sure it'll work."
+      },
+      "cues": [
+        {
+          "en": "Your lead says the migration will take one day. You doubt it but don't want to sound rude. Say so.",
+          "ru": "Лид говорит, что миграция займёт один день. Ты сомневаешься, но не хочешь звучать грубо. Скажи об этом.",
+          "answer": "I'm not entirely sure that one day is enough. There are a lot of old tables to move."
+        },
+        {
+          "en": "A friend says the restaurant is open on Mondays. You have a feeling it's closed. Show your doubt politely.",
+          "ru": "Друг говорит, что ресторан открыт по понедельникам. Тебе кажется, что он закрыт. Вежливо вырази сомнение.",
+          "answer": "Hmm, I'm not entirely sure that it's open on Mondays. Let's call them first."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ users will notice the new button. It's pretty small.",
+          "answer": "I'm not entirely sure that users will notice the new button. It's pretty small.",
+          "ru": "Не уверен, что пользователи заметят новую кнопку: она довольно маленькая."
+        },
+        {
+          "text": "I'm not ___ sure that this is the right train.",
+          "answer": "I'm not entirely sure that this is the right train.",
+          "ru": "Я не совсем уверен, что это наш поезд."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a design review, a colleague suggests caching everything on the device. You have doubts about memory on cheap phones. Share them politely.",
+          "ru": "На обсуждении архитектуры коллега предлагает кешировать всё на устройстве. Ты сомневаешься насчёт памяти на дешёвых телефонах. Вежливо выскажи сомнения.",
+          "model": "I'm not entirely sure that caching everything is a good idea. Cheap phones might run out of memory."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it more polite and less direct.",
+            "ru": "Скажи вежливее и не так в лоб."
+          },
+          "source": "That's wrong.",
+          "model": "I'm not entirely sure that's right."
+        }
+      ],
+      "own": {
+        "en": "Think of a plan or a piece of advice you have doubts about. Express your doubt politely.",
+        "ru": "Вспомни план или совет, в котором ты сомневаешься. Вежливо вырази сомнение."
+      },
+      "examples": [
+        {
+          "en": "I'm not entirely sure that's the best approach, but let's try it.",
+          "ru": "Не уверен, что это лучший подход, но давай попробуем."
+        },
+        {
+          "en": "I'm not entirely sure that he read my email.",
+          "ru": "Я не совсем уверен, что он прочитал моё письмо."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.it-seems-fair-to-say",
+      "kind": "formula",
+      "form": "It seems fair to say …",
+      "variants": ["It's fair to say …", "It's safe to say …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Use it to sum up something most people would accept, without sounding too strong: It's fair to say the launch didn't go as planned. It's safe to say is close: you're sure nobody will argue.",
+        "ru": "Так подводят итог, с которым согласится большинство, без лишней категоричности: It's fair to say the launch didn't go as planned. It's safe to say — близкий вариант: ты уверен, что никто не станет спорить."
+      },
+      "cues": [
+        {
+          "en": "At a retrospective, sum up the sprint carefully: it was tough, but nobody is to blame.",
+          "ru": "На ретро аккуратно подведи итог спринта: он дался тяжело, но никто конкретно не виноват.",
+          "answer": "It seems fair to say this sprint was harder than we planned."
+        },
+        {
+          "en": "Friends are talking about a famous football player who's getting older. Give a careful, balanced summary.",
+          "ru": "Друзья обсуждают известного футболиста, который уже немолод. Дай аккуратную, взвешенную оценку.",
+          "answer": "It seems fair to say his best years are behind him, but he's still a great player."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new design is more popular. Users spend more time in the app.",
+          "answer": "It seems fair to say the new design is more popular. Users spend more time in the app.",
+          "ru": "Пожалуй, можно сказать, что новый дизайн нравится больше: пользователи проводят в приложении больше времени."
+        },
+        {
+          "text": "It's ___ to say that the trip didn't go as planned.",
+          "answer": "It's fair to say that the trip didn't go as planned.",
+          "ru": "Справедливо будет сказать, что поездка пошла не по плану."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about a project that was delivered late. Admit the problem in a calm, balanced way, then say what you learned.",
+          "ru": "На собеседовании спрашивают о проекте, который сдали с опозданием. Спокойно и взвешенно признай проблему, затем скажи, чему научился.",
+          "model": "It seems fair to say we underestimated the work. Since then, I always add time for testing to my estimates."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Sum up your last year in a careful, balanced way — at work or in your life.",
+        "ru": "Взвешенно подведи итог своего прошлого года — на работе или в жизни."
+      },
+      "examples": [
+        {
+          "en": "It seems fair to say we all need a break.",
+          "ru": "Пожалуй, можно сказать, что всем нам нужен отдых."
+        },
+        {
+          "en": "It's safe to say nobody will miss the old API.",
+          "ru": "Можно смело сказать, что по старому API никто скучать не будет."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.im-pretty-sure",
+      "kind": "pattern",
+      "form": "I'm pretty sure …",
+      "variants": ["I am pretty sure …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Pretty here means “quite”, not “beautiful”. I'm pretty sure is a very common way to say you're fairly, but not 100%, certain. It's softer than I'm sure.",
+        "ru": "Pretty здесь — «довольно», а не «красивый». I'm pretty sure — очень частый способ сказать «почти уверен, но не на все сто». Мягче, чем I'm sure."
+      },
+      "cues": [
+        {
+          "en": "A friend asks where the keys are. You think you left them on the kitchen table, though you're not completely certain.",
+          "ru": "Друг спрашивает, где ключи. Ты думаешь, что оставил их на кухонном столе, хотя не уверен на все сто.",
+          "answer": "I'm pretty sure they're on the kitchen table."
+        },
+        {
+          "en": "A teammate asks if the bug is fixed in the latest build. You merged the fix this morning. Answer with almost full confidence.",
+          "ru": "Коллега спрашивает, исправлен ли баг в последней сборке. Ты смёржил фикс сегодня утром. Ответь почти уверенно.",
+          "answer": "I'm pretty sure it's fixed. I merged it this morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the meeting is at two, not three.",
+          "answer": "I'm pretty sure the meeting is at two, not three.",
+          "ru": "Я почти уверен, что встреча в два, а не в три."
+        },
+        {
+          "text": "I'm ___ sure we've met before. Weren't you at the conference last year?",
+          "answer": "I'm pretty sure we've met before. Weren't you at the conference last year?",
+          "ru": "По-моему, мы уже встречались. Вы не были на конференции в прошлом году?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a code review, someone asks whether this old function is still used anywhere. You searched the project earlier and found nothing. Answer.",
+          "ru": "На код-ревью кто-то спрашивает, используется ли ещё где-нибудь эта старая функция. Ты уже искал по проекту и ничего не нашёл. Ответь.",
+          "model": "I'm pretty sure it's not used anymore. I searched the project this morning and found nothing."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a little less certain.",
+            "ru": "Скажи чуть менее уверенно."
+          },
+          "source": "I'm sure the store closes at nine.",
+          "model": "I'm pretty sure the store closes at nine."
+        }
+      ],
+      "own": {
+        "en": "Say something you're almost, but not completely, sure about — the weather, a plan or a fact.",
+        "ru": "Скажи о том, в чём ты почти, но не до конца уверен: погода, планы или какой-то факт."
+      },
+      "examples": [
+        {
+          "en": "I'm pretty sure I turned off the stove.",
+          "ru": "Я почти уверен, что выключил плиту."
+        },
+        {
+          "en": "I'm pretty sure this crash only happens on Android 10.",
+          "ru": "Кажется, этот вылет бывает только на Android 10."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.theres-no-doubt-that",
+      "kind": "pattern",
+      "form": "There's no doubt that …",
+      "variants": ["There's no doubt in my mind that …", "There is no doubt that …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A friend asks if learning to drive was worth it for you. You're completely certain it was. Say so.",
+          "ru": "Друг спрашивает, стоило ли тебе учиться водить. Ты абсолютно уверен, что да. Скажи об этом.",
+          "answer": "There's no doubt that it was worth it. I can go anywhere now."
+        },
+        {
+          "en": "Your manager asks whether moving to Compose helped the team. The results are obvious. Answer with confidence.",
+          "ru": "Менеджер спрашивает, помог ли команде переход на Compose. Результаты очевидны. Ответь уверенно.",
+          "answer": "There's no doubt that it helped. We build new screens almost twice as fast."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ she's the best designer on the team.",
+          "answer": "There's no doubt that she's the best designer on the team.",
+          "ru": "Без сомнения, она лучший дизайнер в команде."
+        },
+        {
+          "text": "There's no ___ in my mind that we made the right choice.",
+          "answer": "There's no doubt in my mind that we made the right choice.",
+          "ru": "У меня нет ни малейших сомнений, что мы сделали правильный выбор."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What was the most valuable thing you learned on your last project?” Answer with strong confidence.",
+          "ru": "На собеседовании: «Что было самым ценным, чему вы научились на прошлом проекте?» Ответь уверенно.",
+          "model": "There's no doubt that it was working with a strict code review process. It changed the way I write code."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a decision in your life that you're completely sure was right.",
+        "ru": "Назови решение в своей жизни, в правильности которого ты абсолютно уверен."
+      },
+      "examples": [
+        {
+          "en": "There's no doubt that sleep affects how well you code.",
+          "ru": "Нет никаких сомнений, что сон влияет на то, как ты пишешь код."
+        },
+        {
+          "en": "There's no doubt in my mind that he'll be a great dad.",
+          "ru": "Я ни капли не сомневаюсь, что он будет отличным папой."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.im-a-firm-believer-in",
+      "kind": "pattern",
+      "form": "I'm a firm believer in …",
+      "variants": ["I'm a big believer in …", "I am a firm believer in …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "After believer in, use a noun or an -ing form: I'm a firm believer in pair programming, in asking questions early. I'm a big believer in… is a more casual version.",
+        "ru": "После believer in — существительное или форма на -ing: I'm a firm believer in pair programming, in asking questions early. I'm a big believer in… — более разговорный вариант."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how you learn new things on the job. Say that you deeply believe in learning through practice.",
+          "ru": "Интервьюер спрашивает, как ты осваиваешь новое по ходу работы. Скажи, что глубоко веришь в обучение на практике.",
+          "answer": "I'm a firm believer in learning by doing. I read the docs, but I really learn when I build something."
+        },
+        {
+          "en": "A friend asks why you always walk to work, even in the rain. Explain your strong belief in daily exercise.",
+          "ru": "Друг спрашивает, почему ты всегда ходишь на работу пешком, даже в дождь. Объясни, что твёрдо веришь в ежедневное движение.",
+          "answer": "I'm a firm believer in moving every day. Walking to work is the easiest way to do it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ small pull requests. They're so much easier to review.",
+          "answer": "I'm a firm believer in small pull requests. They're so much easier to review.",
+          "ru": "Я убеждённый сторонник маленьких пул-реквестов: их гораздо проще ревьюить."
+        },
+        {
+          "text": "I'm a big ___ in having breakfast with the family.",
+          "answer": "I'm a big believer in having breakfast with the family.",
+          "ru": "Я большой сторонник семейных завтраков."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a team meeting, someone asks why you always write a short plan in the ticket before you start coding. Explain your principle.",
+          "ru": "На встрече тебя спрашивают, почему ты всегда пишешь в задаче короткий план, прежде чем начать кодить. Объясни свой принцип.",
+          "model": "I'm a firm believer in thinking before coding. Five minutes of notes can save me a whole day."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a habit or a principle you strongly believe in and say why it works for you.",
+        "ru": "Назови привычку или принцип, в которые ты твёрдо веришь, и скажи, почему они тебе подходят."
+      },
+      "examples": [
+        {
+          "en": "I'm a firm believer in honest feedback, even when it's hard to hear.",
+          "ru": "Я убеждённый сторонник честной обратной связи, даже когда её тяжело слышать."
+        },
+        {
+          "en": "I'm a big believer in afternoon naps.",
+          "ru": "Я большой поклонник дневного сна."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.i-feel-strongly-about",
+      "kind": "pattern",
+      "form": "I feel strongly about …",
+      "variants": ["I feel strongly that …", "I don't feel strongly about …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "I feel strongly about something means it really matters to you. I don't feel strongly about it means you don't mind either way — a polite way to let others decide.",
+        "ru": "I feel strongly about … — для тебя это действительно важно. I don't feel strongly about it — тебе всё равно, как решат; вежливый способ оставить выбор другим."
+      },
+      "cues": [
+        {
+          "en": "Your team is choosing a name for a new internal tool. You really don't care which one wins. Say so politely.",
+          "ru": "Команда выбирает название для нового внутреннего инструмента. Тебе правда всё равно, какое победит. Вежливо скажи об этом.",
+          "answer": "I don't feel strongly about the name. Any of these works for me."
+        },
+        {
+          "en": "A friend asks why you always bring your own bag to the store. Plastic waste really matters to you. Explain.",
+          "ru": "Друг спрашивает, почему ты всегда ходишь в магазин со своей сумкой. Проблема пластикового мусора для тебя по-настоящему важна. Объясни.",
+          "answer": "I feel strongly about plastic waste. It's a small thing, but it adds up."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ accessibility. Every app should work with a screen reader.",
+          "answer": "I feel strongly about accessibility. Every app should work with a screen reader.",
+          "ru": "Доступность для меня — принципиальный вопрос: каждое приложение должно работать с экранным диктором."
+        },
+        {
+          "text": "— Pizza or sushi? — I don't feel ___ about it. You choose.",
+          "answer": "— Pizza or sushi? — I don't feel strongly about it. You choose.",
+          "ru": "— Пицца или суши? — Мне без разницы. Выбирай ты."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Is there anything in a team's culture that really matters to you?” Name one thing and explain.",
+          "ru": "На собеседовании: «Есть ли в культуре команды что-то по-настоящему важное для вас?» Назови одну вещь и объясни.",
+          "model": "I feel strongly about respect in code reviews. You can be honest and still be kind."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one topic you feel strongly about and one you don't really care about.",
+        "ru": "Назови одну тему, которая для тебя принципиальна, и одну, к которой ты равнодушен."
+      },
+      "examples": [
+        {
+          "en": "I don't feel strongly about tabs or spaces, as long as we're consistent.",
+          "ru": "Мне без разницы, табы или пробелы, лишь бы везде одинаково."
+        },
+        {
+          "en": "I feel strongly about being on time. Being late is disrespectful.",
+          "ru": "Для меня важно не опаздывать: опоздание — это неуважение."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.as-far-as-im-concerned",
+      "kind": "formula",
+      "form": "As far as I'm concerned, …",
+      "variants": ["As far as I am concerned, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "This sounds firm: “this is my view, and others can think what they want”. Don't mix it up with as far as I know, which means “I believe this is true, but I may not know everything”.",
+        "ru": "Звучит твёрдо: «я считаю так, а другие пусть думают что хотят». Не путай с as far as I know — «насколько мне известно, но я могу чего-то не знать»."
+      },
+      "cues": [
+        {
+          "en": "Your friends keep arguing about which phone is better. You think both are fine. Give your firm personal view and end the argument.",
+          "ru": "Друзья всё спорят, какой телефон лучше. По-твоему, оба нормальные. Выскажи твёрдое личное мнение и закрой спор.",
+          "answer": "As far as I'm concerned, they're both fine. Just pick one."
+        },
+        {
+          "en": "A teammate worries that the task isn't perfect yet. In your view, it's ready to ship. Say so firmly.",
+          "ru": "Коллега переживает, что задача ещё не идеальна. По-твоему, её можно выпускать. Скажи это твёрдо.",
+          "answer": "As far as I'm concerned, it's ready. We can polish it in the next release."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, the project is finished. The client approved everything.",
+          "answer": "As far as I'm concerned, the project is finished. The client approved everything.",
+          "ru": "Для меня проект завершён: клиент всё одобрил."
+        },
+        {
+          "text": "As far as I'm ___, he can work from wherever he wants.",
+          "answer": "As far as I'm concerned, he can work from wherever he wants.",
+          "ru": "Лично я не против: пусть работает откуда хочет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks if you mind shifting your working hours to match a team in another time zone. You're totally fine with it. Answer.",
+          "ru": "Менеджер спрашивает, не против ли ты сдвинуть рабочие часы под команду в другом часовом поясе. Тебя это полностью устраивает. Ответь.",
+          "model": "As far as I'm concerned, it's no problem. I'm usually up early anyway."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give your firm personal view on something people often argue about, like pineapple on pizza or working on weekends.",
+        "ru": "Выскажи твёрдое мнение о чём-то спорном — например, об ананасах в пицце или о работе по выходным."
+      },
+      "examples": [
+        {
+          "en": "As far as I'm concerned, the best coffee is the one someone else makes.",
+          "ru": "Как по мне, лучший кофе — тот, который сварил кто-то другой."
+        },
+        {
+          "en": "As far as I'm concerned, green tests aren't enough. I want to see it on a real device.",
+          "ru": "Для меня зелёных тестов мало: я хочу увидеть это на реальном устройстве."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.personally",
+      "kind": "linker",
+      "form": "Personally, …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Personally shows that you speak only for yourself, often when others may disagree: Personally, I'd go with option B. Say Personally, I think… — not Personally for me… or Personally me….",
+        "ru": "Personally показывает, что ты говоришь только за себя, часто когда другие могут не согласиться: Personally, I'd go with option B. Говори Personally, I think…, а не Personally for me… или Personally me…."
+      },
+      "cues": [
+        {
+          "en": "The team likes the dark design for the new screen. You prefer the light one, but it's just your taste. Say so.",
+          "ru": "Команде нравится тёмный дизайн нового экрана. Тебе больше по душе светлый, но это просто вкус. Скажи об этом.",
+          "answer": "Personally, I like the light version more. But it's just my taste."
+        },
+        {
+          "en": "Friends are planning a beach vacation. You'd rather go to the mountains, but you don't want to argue. Say it softly.",
+          "ru": "Друзья планируют отдых на пляже. Ты бы лучше поехал в горы, но спорить не хочешь. Скажи это мягко.",
+          "answer": "Personally, I'd prefer the mountains, but I'm happy to go to the beach too."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, I think we should wait for the next version of the library.",
+          "answer": "Personally, I think we should wait for the next version of the library.",
+          "ru": "Лично я думаю, что стоит дождаться следующей версии библиотеки."
+        },
+        {
+          "text": "Everyone loved the movie, but ___, I found it boring.",
+          "answer": "Everyone loved the movie, but personally, I found it boring.",
+          "ru": "Всем фильм понравился, а мне лично было скучно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Some developers love working alone with headphones on. What about you?” Answer about your own style.",
+          "ru": "На собеседовании: «Некоторые разработчики любят работать в одиночку, в наушниках. А вы?» Ответь о своём стиле.",
+          "model": "Personally, I need both. I like quiet time to code, but I also enjoy discussing ideas with the team."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Show that this is only your own view.",
+            "ru": "Покажи, что это только твоё личное мнение."
+          },
+          "source": "Early mornings are the best time to work.",
+          "model": "Personally, I find early mornings the best time to work."
+        }
+      ],
+      "own": {
+        "en": "Say what you personally prefer in something where most people choose differently.",
+        "ru": "Скажи, что лично ты предпочитаешь там, где большинство выбирает иначе."
+      },
+      "examples": [
+        {
+          "en": "Personally, I don't see the point of smart fridges.",
+          "ru": "Лично я не понимаю, зачем нужны умные холодильники."
+        },
+        {
+          "en": "Personally, I'd split this module into two.",
+          "ru": "Я бы лично разбил этот модуль на два."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.i-could-be-wrong-but",
+      "kind": "formula",
+      "form": "I could be wrong, but …",
+      "variants": ["I might be wrong, but …", "I may be wrong, but …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "In a meeting, you suspect the crash comes from a third-party library, but you haven't proved it yet. Share your guess modestly.",
+          "ru": "На встрече ты подозреваешь, что вылет из-за сторонней библиотеки, но пока этого не доказал. Скромно поделись догадкой.",
+          "answer": "I could be wrong, but I think the crash comes from the analytics library."
+        },
+        {
+          "en": "A friend asks what time the museum closes. You think it's six, but you're not certain. Answer.",
+          "ru": "Друг спрашивает, во сколько закрывается музей. Тебе кажется, что в шесть, но ты не уверен. Ответь.",
+          "answer": "I could be wrong, but I think it closes at six."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ I think this is the same bug we fixed last month.",
+          "answer": "I could be wrong, but I think this is the same bug we fixed last month.",
+          "ru": "Может, я ошибаюсь, но, по-моему, это тот же баг, что мы чинили в прошлом месяце."
+        },
+        {
+          "text": "I could be ___, but wasn't the party on Saturday?",
+          "answer": "I could be wrong, but wasn't the party on Saturday?",
+          "ru": "Может, я путаю, но разве вечеринка была не в субботу?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they show you some code and ask why it's slow. You have an idea but aren't sure. Share it carefully.",
+          "ru": "На собеседовании тебе показывают код и спрашивают, почему он медленный. У тебя есть идея, но ты не уверен. Осторожно поделись ею.",
+          "model": "I could be wrong, but it looks like the list is sorted again on every scroll. That would explain it."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it sound more modest.",
+            "ru": "Скажи скромнее."
+          },
+          "source": "The problem is in the database.",
+          "model": "I could be wrong, but I think the problem is in the database."
+        }
+      ],
+      "own": {
+        "en": "Share a guess about something in the news or at work that you're not fully sure about.",
+        "ru": "Поделись догадкой о чём-то из новостей или с работы, в чём ты не до конца уверен."
+      },
+      "examples": [
+        {
+          "en": "I could be wrong, but I don't think he's coming.",
+          "ru": "Может, я и ошибаюсь, но, кажется, он не придёт."
+        },
+        {
+          "en": "I might be wrong, but isn't this endpoint deprecated?",
+          "ru": "Может, я ошибаюсь, но разве этот эндпоинт не устарел?"
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.its-hard-to-say",
+      "kind": "formula",
+      "form": "It's hard to say",
+      "variants": ["It's hard to tell", "It is hard to say", "That's hard to say"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your manager asks when the bug will be fixed. You haven't found the cause yet, so you can't give a date. Answer honestly.",
+          "ru": "Менеджер спрашивает, когда починят баг. Ты ещё не нашёл причину, поэтому назвать срок не можешь. Ответь честно.",
+          "answer": "It's hard to say. I still don't know what's causing it."
+        },
+        {
+          "en": "A friend asks who will win the game tonight. Both teams are strong. Answer.",
+          "ru": "Друг спрашивает, кто сегодня победит в матче. Обе команды сильные. Ответь.",
+          "answer": "It's hard to say. Both teams are in great shape."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Will prices go down next year? — ___. Nobody really knows.",
+          "answer": "— Will prices go down next year? — It's hard to say. Nobody really knows.",
+          "ru": "— Цены в следующем году снизятся? — Сложно сказать. Никто толком не знает."
+        },
+        {
+          "text": "It's hard to ___ how many users we'll have after the launch.",
+          "answer": "It's hard to say how many users we'll have after the launch.",
+          "ru": "Трудно сказать, сколько пользователей у нас будет после запуска."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Where do you see yourself in five years?” You have some ideas, but the industry changes fast. Start honestly and then share your plan.",
+          "ru": "На собеседовании: «Кем вы видите себя через пять лет?» Мысли есть, но отрасль быстро меняется. Начни честно, затем поделись планом.",
+          "model": "It's hard to say exactly, because things change so fast. But I'd like to be leading a mobile team by then."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Answer honestly, starting with the phrase: “Will you still live in the same city in ten years?”",
+        "ru": "Честно ответь на вопрос, начав с этой фразы: «Будешь ли ты жить в том же городе через десять лет?»"
+      },
+      "examples": [
+        {
+          "en": "— How long will it take? — It's hard to say until I look at the code.",
+          "ru": "— Сколько это займёт? — Сложно сказать, пока не посмотрю код."
+        },
+        {
+          "en": "It's hard to tell if he's joking or not.",
+          "ru": "Трудно понять, шутит он или нет."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.im-leaning-toward",
+      "kind": "pattern",
+      "form": "I'm leaning toward …",
+      "variants": ["I'm leaning towards …", "I'm leaning more toward …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Use it when you haven't fully decided, but one option feels better: I'm leaning toward the second offer. Americans usually say toward; towards is also fine. With an action, use -ing: I'm leaning toward staying.",
+        "ru": "Так говорят, когда окончательного решения нет, но один вариант нравится больше: I'm leaning toward the second offer. Американцы обычно говорят toward, но towards тоже правильно. С действием — -ing: I'm leaning toward staying."
+      },
+      "cues": [
+        {
+          "en": "Your team is choosing between two databases for the app. You haven't decided, but one looks better. Say which way you're going.",
+          "ru": "Команда выбирает между двумя базами данных для приложения. Ты ещё не решил, но одна выглядит лучше. Скажи, к чему склоняешься.",
+          "answer": "I'm leaning toward Room. Everyone knows it, and it works well with Flow."
+        },
+        {
+          "en": "A friend asks whether you'll buy a new laptop or fix the old one. You haven't decided yet, but you have a preference. Answer.",
+          "ru": "Друг спрашивает, купишь ли ты новый ноутбук или починишь старый. Ты ещё не решил, но предпочтение есть. Ответь.",
+          "answer": "I'm leaning toward fixing the old one. It's still pretty fast."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I haven't decided yet, but ___ the job in Berlin.",
+          "answer": "I haven't decided yet, but I'm leaning toward the job in Berlin.",
+          "ru": "Я ещё не решил, но склоняюсь к работе в Берлине."
+        },
+        {
+          "text": "I'm leaning ___ staying home this weekend. I'm so tired.",
+          "answer": "I'm leaning toward staying home this weekend. I'm so tired.",
+          "ru": "Склоняюсь к тому, чтобы на выходных сидеть дома. Я так устал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “If you had to choose between MVVM and MVI for a new app, which would you pick?” You see benefits in both but prefer one. Answer.",
+          "ru": "На собеседовании: «Если бы вы выбирали между MVVM и MVI для нового приложения, что бы вы взяли?» Ты видишь плюсы обоих, но одно тебе ближе. Ответь.",
+          "model": "I'm leaning toward MVVM for most apps. It's simpler, and the whole team usually knows it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a choice you're making right now. Say which option you're leaning toward and why.",
+        "ru": "Вспомни выбор, который ты делаешь сейчас. Скажи, к какому варианту склоняешься и почему."
+      },
+      "examples": [
+        {
+          "en": "I'm leaning toward a small wedding, just family and close friends.",
+          "ru": "Я склоняюсь к скромной свадьбе: только семья и близкие друзья."
+        },
+        {
+          "en": "I'm leaning toward keeping the old API for one more release.",
+          "ru": "Я склоняюсь к тому, чтобы оставить старый API ещё на один релиз."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.im-torn-between",
+      "kind": "pattern",
+      "form": "I'm torn between …",
+      "variants": ["I'm a bit torn between …", "I'm really torn between …", "I was torn between …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks where you're going on vacation. You can't choose between Italy and Portugal. Explain.",
+          "ru": "Друг спрашивает, куда ты едешь в отпуск. Ты не можешь выбрать между Италией и Португалией. Объясни.",
+          "answer": "I'm torn between Italy and Portugal. Both look amazing."
+        },
+        {
+          "en": "You got two job offers: one pays more, the other has a better team. A friend asks which one you'll take. Answer.",
+          "ru": "У тебя два оффера: в одном платят больше, в другом команда лучше. Друг спрашивает, какой ты примешь. Ответь.",
+          "answer": "I'm torn between them. One pays more, but the other team seems much stronger."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the blue one and the gray one. What do you think?",
+          "answer": "I'm torn between the blue one and the gray one. What do you think?",
+          "ru": "Не могу выбрать между синим и серым. Как думаешь?"
+        },
+        {
+          "text": "I'm ___ between fixing this now and waiting for the redesign.",
+          "answer": "I'm torn between fixing this now and waiting for the redesign.",
+          "ru": "Не знаю, что лучше: чинить это сейчас или ждать редизайна."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a planning meeting, your lead asks if you want the new payments feature or the performance task. Both interest you. Answer honestly.",
+          "ru": "На планировании лид спрашивает, что ты возьмёшь — новую функцию платежей или задачу по производительности. Тебе интересно и то и другое. Ответь честно.",
+          "model": "Honestly, I'm torn between the two. Payments sounds exciting, but I love performance work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe a choice where you couldn't decide between two options — now or in the past.",
+        "ru": "Опиши выбор, где ты не мог решить между двумя вариантами, — сейчас или в прошлом."
+      },
+      "examples": [
+        {
+          "en": "I'm torn between the steak and the pasta.",
+          "ru": "Не могу выбрать между стейком и пастой."
+        },
+        {
+          "en": "I was torn between Kotlin and Flutter for my side project.",
+          "ru": "Для пет-проекта я долго выбирал между Kotlin и Flutter."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.my-gut-feeling-is",
+      "kind": "pattern",
+      "form": "My gut feeling is …",
+      "variants": ["My gut tells me …", "My gut told me …", "My gut says …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Gut here means your instinct — a feeling you can't fully explain with facts. People say it at work too: My gut feeling is that the estimate is too low.",
+        "ru": "Gut здесь — чутьё, ощущение, которое до конца не объяснишь фактами. Так говорят и на работе: My gut feeling is that the estimate is too low."
+      },
+      "cues": [
+        {
+          "en": "Your team is about to hire a candidate who did well in the interview, but something about him worries you. Share your instinct.",
+          "ru": "Команда собирается взять кандидата, который хорошо прошёл собеседование, но что-то в нём тебя настораживает. Поделись своим чутьём.",
+          "answer": "My gut feeling is that he won't stay long. He kept asking about other offers."
+        },
+        {
+          "en": "A friend found a very cheap apartment online and wants to send a deposit. Something feels wrong to you. Say so.",
+          "ru": "Друг нашёл в интернете очень дешёвую квартиру и хочет внести залог. Тебе что-то не нравится. Скажи об этом.",
+          "answer": "My gut feeling is that it's a scam. It's way too cheap for that area."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I can't prove it yet, but ___ the bug is in the new login code.",
+          "answer": "I can't prove it yet, but my gut feeling is the bug is in the new login code.",
+          "ru": "Доказать пока не могу, но чутьё подсказывает, что баг в новом коде входа."
+        },
+        {
+          "text": "My gut ___ me we should leave now, before the traffic starts.",
+          "answer": "My gut tells me we should leave now, before the traffic starts.",
+          "ru": "Чутьё говорит, что выезжать надо сейчас, пока не начались пробки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your lead asks for a quick estimate of a feature nobody has looked at yet. You have no data, only your instinct. Answer.",
+          "ru": "Лид просит быстро оценить функцию, в которую ещё никто не вникал. Данных нет, только интуиция. Ответь.",
+          "model": "I haven't looked at the code yet, but my gut feeling is it's about a week of work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you followed your instinct — or didn't. Say what your gut told you.",
+        "ru": "Вспомни случай, когда ты доверился интуиции — или не доверился. Скажи, что подсказывало чутьё."
+      },
+      "examples": [
+        {
+          "en": "My gut feeling is that the client will ask for more changes.",
+          "ru": "Чутьё подсказывает, что клиент попросит ещё правок."
+        },
+        {
+          "en": "My gut told me not to take that job, and I was right.",
+          "ru": "Интуиция говорила мне не соглашаться на ту работу, и я оказался прав."
+        }
+      ]
+    },
+    {
+      "id": "strong-and-soft-opinions.i-suppose",
+      "kind": "pattern",
+      "form": "I suppose …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "I suppose sounds a bit unsure or reluctant. It's close to I guess, which is more common in American speech: I suppose you're right — maybe you are, but you're not happy about it. Don't use it for a strong opinion.",
+        "ru": "I suppose звучит неуверенно или с неохотой. Близко к I guess, которое в американской речи встречается чаще: I suppose you're right — «наверное, ты прав, хоть мне это и не нравится». Для твёрдого мнения не подходит."
+      },
+      "cues": [
+        {
+          "en": "A friend says you should probably leave early to avoid traffic. You don't really want to, but you agree it's reasonable. Answer.",
+          "ru": "Друг говорит, что, наверное, стоит выехать пораньше, чтобы не попасть в пробки. Тебе не очень хочется, но ты признаёшь, что это разумно. Ответь.",
+          "answer": "I suppose you're right. Let's leave at seven."
+        },
+        {
+          "en": "Your lead says the old screen will need a full rewrite one day. You don't love the idea, but it's probably true. Answer.",
+          "ru": "Лид говорит, что старый экран когда-нибудь придётся полностью переписать. Тебя это не радует, но это, скорее всего, правда. Ответь.",
+          "answer": "I suppose so. It's getting harder to change anything there."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Do we really need another meeting? — ___ we do. There are still open questions.",
+          "answer": "— Do we really need another meeting? — I suppose we do. There are still open questions.",
+          "ru": "— Нам правда нужна ещё одна встреча? — Видимо, да. Остались открытые вопросы."
+        },
+        {
+          "text": "I ___ it could work, but it sounds risky.",
+          "answer": "I suppose it could work, but it sounds risky.",
+          "ru": "Наверное, это может сработать, но звучит рискованно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend says it's time to replace your old car, which you love. You don't really want to, but you see the point. Answer.",
+          "ru": "Друг говорит, что пора менять твою старую машину, которую ты обожаешь. Тебе не хочется, но ты понимаешь, что он прав. Ответь.",
+          "model": "I suppose it's time. It's been in the repair shop three times this year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of advice you accepted without much excitement. Say what it was and how you agreed.",
+        "ru": "Вспомни совет, с которым ты согласился без особого энтузиазма. Скажи, что это был за совет и как ты согласился."
+      },
+      "examples": [
+        {
+          "en": "I suppose we could order pizza again.",
+          "ru": "Ну, можно, наверное, опять заказать пиццу."
+        },
+        {
+          "en": "I suppose the deadline is fair, but it'll be tight.",
+          "ru": "Пожалуй, срок разумный, но будет впритык."
+        }
+      ]
+    }
+  ]
+}

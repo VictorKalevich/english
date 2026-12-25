@@ -1,0 +1,1044 @@
+{
+  "id": "present-perfect-experience",
+  "stage": 1,
+  "order": 90,
+  "title": {
+    "en": "Experience and life so far",
+    "ru": "Опыт: что уже было и что ещё длится"
+  },
+  "benefit": {
+    "en": "Talk about your experience, recent news and how long things have lasted — the way interviewers expect to hear it.",
+    "ru": "Рассказать о своём опыте, свежих новостях и о том, сколько что-то длится, — так, как ждут на собеседовании."
+  },
+  "items": [
+    {
+      "id": "present-perfect-experience.have-you-ever",
+      "kind": "pattern",
+      "form": "Have you ever …?",
+      "variants": ["Has … ever …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Have you ever …? asks about experience at any time in your life. When you add details — when, where, with whom — switch to the simple past: Yes, I have. I went there in 2019.",
+        "ru": "Have you ever …? спрашивает об опыте за всю жизнь. Если добавляешь подробности — когда, где, с кем, — переходи на простое прошедшее: Yes, I have. I went there in 2019."
+      },
+      "cues": [
+        {
+          "en": "A friend says she's going to Japan. Ask if she has visited it before.",
+          "ru": "Подруга говорит, что едет в Японию. Спроси, бывала ли она там раньше.",
+          "answer": "Cool! Have you ever been there?"
+        },
+        {
+          "en": "At an interview, you want to know about the team's experience. Ask if they've had to rewrite the app from scratch.",
+          "ru": "На собеседовании ты хочешь узнать об опыте команды. Спроси, случалось ли им переписывать приложение с нуля.",
+          "answer": "Have you ever rewritten the app from scratch?"
+        },
+        {
+          "en": "A friend talks a lot about surfing. Ask if he has tried it himself.",
+          "ru": "Друг много рассказывает про сёрфинг. Спроси, пробовал ли он сам.",
+          "answer": "Have you ever tried it yourself?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ eaten something really strange abroad?",
+          "answer": "Have you ever eaten something really strange abroad?",
+          "ru": "Ты когда-нибудь ел за границей что-то совсем странное?"
+        },
+        {
+          "text": "Have you ___ worked with Bluetooth on Android?",
+          "answer": "Have you ever worked with Bluetooth on Android?",
+          "ru": "Тебе приходилось работать с Bluetooth на Android?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're interviewing a junior developer for your team. Ask about their experience with automated tests.",
+          "ru": "Ты собеседуешь джуна в свою команду. Спроси о его опыте с автотестами.",
+          "model": "Have you ever written UI tests, or only unit tests?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a question about the other person's experience.",
+            "ru": "Преврати это в вопрос об опыте собеседника."
+          },
+          "source": "I've ridden a horse.",
+          "model": "Have you ever ridden a horse?"
+        }
+      ],
+      "own": {
+        "en": "Ask someone three questions about their life experience — travel, food or work.",
+        "ru": "Задай кому-нибудь три вопроса о его жизненном опыте — о путешествиях, еде или работе."
+      },
+      "examples": [
+        {
+          "en": "— Have you ever been to Canada? — Yes, once. I went there for a conference in 2022.",
+          "ru": "— Ты бывал в Канаде? — Да, один раз. Ездил туда на конференцию в 2022-м."
+        },
+        {
+          "en": "Has the app ever crashed during a demo?",
+          "ru": "Приложение когда-нибудь падало во время демо?"
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.ive-never",
+      "kind": "pattern",
+      "form": "I've never …",
+      "variants": ["I have never …", "We've never …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Never already makes the sentence negative: I've never seen it — not I haven't never seen it.",
+        "ru": "Never уже делает фразу отрицательной: I've never seen it, а не I haven't never seen it."
+      },
+      "cues": [
+        {
+          "en": "Friends are talking about skiing. You have no experience at all.",
+          "ru": "Друзья обсуждают горные лыжи. У тебя нет никакого опыта.",
+          "answer": "I've never skied. Is it hard to learn?"
+        },
+        {
+          "en": "An interviewer asks about Flutter. You know what it is, but you haven't touched it in a real project.",
+          "ru": "Интервьюер спрашивает про Flutter. Ты знаешь, что это такое, но в реальном проекте с ним не сталкивался.",
+          "answer": "I've never used Flutter in a real project, but I know the basics."
+        },
+        {
+          "en": "Someone offers you sushi with raw fish. It's something new for you.",
+          "ru": "Тебе предлагают суши с сырой рыбой. Для тебя это в новинку.",
+          "answer": "Sure, I'll try it. I've never had raw fish before."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ been on a plane for more than four hours.",
+          "answer": "I've never been on a plane for more than four hours.",
+          "ru": "Я ни разу не летал дольше четырёх часов."
+        },
+        {
+          "text": "Honestly, I've ___ seen a bug like this.",
+          "answer": "Honestly, I've never seen a bug like this.",
+          "ru": "Честно, такого бага я ещё не видел."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, a teammate asks if you can set up the CI pipeline. You haven't done it before, but you're ready to learn.",
+          "ru": "На созвоне коллега спрашивает, сможешь ли ты настроить CI-пайплайн. Ты раньше этого не делал, но готов научиться.",
+          "model": "I've never set up a pipeline from scratch, but I'm happy to learn. Can someone show me where to start?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I haven't never been to Spain.",
+          "model": "I've never been to Spain."
+        }
+      ],
+      "own": {
+        "en": "Name something popular you've never done, and say if you want to try it.",
+        "ru": "Назови что-то популярное, чего ты никогда не делал, и скажи, хочешь ли попробовать."
+      },
+      "examples": [
+        {
+          "en": "I've never been good at drawing.",
+          "ru": "Рисовать я никогда не умел."
+        },
+        {
+          "en": "We've never had a release without at least one small bug.",
+          "ru": "У нас ещё не было релиза без хотя бы одного мелкого бага."
+        },
+        {
+          "en": "I've never actually met my manager in person.",
+          "ru": "С менеджером я, вообще-то, ни разу не встречался вживую."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.ive-been-to",
+      "kind": "pattern",
+      "form": "I've been to …",
+      "variants": ["I have been to …", "I've never been to …", "Have you been to …?", "Have you ever been to …?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Been to means you went and came back: I've been to Paris twice. Gone to means the person is there now: She's gone to Paris — she isn't here.",
+        "ru": "Been to — съездил и вернулся: I've been to Paris twice. Gone to — человек сейчас там: She's gone to Paris, то есть её здесь нет."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks if you know Italy. You visited it twice.",
+          "ru": "Коллега спрашивает, знаешь ли ты Италию. Ты ездил туда дважды.",
+          "answer": "Yes, I've been to Italy twice. I loved Rome."
+        },
+        {
+          "en": "Friends are planning a trip to Lisbon. You don't know the city at all and would love to go.",
+          "ru": "Друзья планируют поездку в Лиссабон. Ты там не бывал и очень хочешь поехать.",
+          "answer": "I've never been to Lisbon. I'd love to join you!"
+        },
+        {
+          "en": "Someone asks about Android conferences. You went to one in Berlin.",
+          "ru": "Тебя спрашивают про конференции по Android. Ты ездил на одну в Берлин.",
+          "answer": "I've been to one in Berlin. It was really useful."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a lot of countries, but never to Asia.",
+          "answer": "I've been to a lot of countries, but never to Asia.",
+          "ru": "Я был во многих странах, но в Азии — ни разу."
+        },
+        {
+          "text": "Have you been ___ the new office yet? It's huge.",
+          "answer": "Have you been to the new office yet? It's huge.",
+          "ru": "Ты уже был в новом офисе? Он огромный."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At dinner with new colleagues, someone asks about your travels. Name two places you know and one you still dream about.",
+          "ru": "На ужине с новыми коллегами тебя спрашивают о путешествиях. Назови два места, где был, и одно, о котором мечтаешь.",
+          "model": "I've been to Spain and Greece, but I've never been to Japan. That's my dream."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake: the person is back home now.",
+            "ru": "Исправь ошибку: человек уже вернулся домой."
+          },
+          "source": "I've gone to London three times.",
+          "model": "I've been to London three times."
+        }
+      ],
+      "own": {
+        "en": "Name a place you've been to and a place you've never been to but want to visit.",
+        "ru": "Назови место, где ты был, и место, где ещё не бывал, но хочешь побывать."
+      },
+      "examples": [
+        {
+          "en": "I've been to this café before. The coffee is great.",
+          "ru": "Я уже бывал в этом кафе. Кофе тут отличный."
+        },
+        {
+          "en": "— Is Mark here? — No, he's gone to the bank. He'll be back soon.",
+          "ru": "— Марк здесь? — Нет, ушёл в банк. Скоро вернётся."
+        },
+        {
+          "en": "Have you ever been to a hackathon?",
+          "ru": "Ты когда-нибудь был на хакатоне?"
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.ive-just",
+      "kind": "pattern",
+      "form": "I've just …",
+      "variants": ["I have just …", "I just …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Just means a moment ago: I've just sent it. Just goes between have and the verb. In American English, the simple past is very common too: I just sent it.",
+        "ru": "Just значит «только что»: I've just sent it. Just ставят между have и глаголом. В американском английском так же часто говорят в простом прошедшем: I just sent it."
+      },
+      "cues": [
+        {
+          "en": "Your teammate asks for the link to the design. You sent it a moment ago.",
+          "ru": "Коллега просит ссылку на дизайн. Ты отправил её секунду назад.",
+          "answer": "I've just sent it to you in the chat."
+        },
+        {
+          "en": "A friend calls and asks if you're free. You got home a minute ago.",
+          "ru": "Звонит друг и спрашивает, свободен ли ты. Ты минуту назад пришёл домой.",
+          "answer": "Yeah, I just got home. What's up?"
+        },
+        {
+          "en": "Your manager asks about the build. You looked at it seconds ago, and it's green.",
+          "ru": "Менеджер спрашивает про сборку. Ты смотрел на неё пару секунд назад — всё зелёное.",
+          "answer": "I've just checked. The build is green."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ pushed the fix. Can you test it on your phone?",
+          "answer": "I've just pushed the fix. Can you test it on your phone?",
+          "ru": "Я только что запушил фикс. Можешь проверить у себя на телефоне?"
+        },
+        {
+          "text": "Sorry, I've ___ woken up. Can I call you in ten minutes?",
+          "answer": "Sorry, I've just woken up. Can I call you in ten minutes?",
+          "ru": "Извини, я только проснулся. Можно перезвоню через десять минут?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team lead asks if you saw the new requirements from the client. You read them a minute ago and have one question.",
+          "ru": "Тимлид спрашивает, видел ли ты новые требования от заказчика. Ты прочитал их минуту назад, и у тебя есть вопрос.",
+          "model": "Yes, I've just read them. I have one question about the payment screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you've just done before this lesson.",
+        "ru": "Скажи, что ты сделал прямо перед этим занятием."
+      },
+      "examples": [
+        {
+          "en": "I've just had lunch, so I'm not hungry.",
+          "ru": "Я только что пообедал, так что не голоден."
+        },
+        {
+          "en": "I just saw your message. Sorry for the late reply!",
+          "ru": "Только что увидел твоё сообщение. Прости, что не сразу ответил!"
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.ive-already",
+      "kind": "pattern",
+      "form": "I've already …",
+      "variants": ["I have already …", "I already …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The present perfect has no finished time in it. With yesterday, last week, ago or in 2020, use the simple past: I've already sent it, but I sent it yesterday — not I have sent it yesterday.",
+        "ru": "В Present Perfect нет законченного времени. Со словами yesterday, last week, ago, in 2020 — только простое прошедшее: I've already sent it, но I sent it yesterday, а не I have sent it yesterday."
+      },
+      "cues": [
+        {
+          "en": "Your manager reminds you to update a library. You did it before he asked.",
+          "ru": "Менеджер напоминает обновить библиотеку. Ты сделал это ещё до его напоминания.",
+          "answer": "No worries, I've already updated it."
+        },
+        {
+          "en": "A friend wants to show you a new movie. You saw it last week.",
+          "ru": "Друг хочет показать тебе новый фильм. Ты его видел на прошлой неделе.",
+          "answer": "Oh, I've already seen it. Can we watch something else?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ told the client about the delay, so don't worry.",
+          "answer": "I've already told the client about the delay, so don't worry.",
+          "ru": "Я уже сказал заказчику о задержке, так что не переживай."
+        },
+        {
+          "text": "I've ___ fixed that bug. Update the app and check again.",
+          "answer": "I've already fixed that bug. Update the app and check again.",
+          "ru": "Я этот баг уже исправил. Обнови приложение и проверь ещё раз."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they offer to explain what Kotlin coroutines are. You know them well and use them every day.",
+          "ru": "На собеседовании предлагают объяснить, что такое корутины Kotlin. Ты хорошо их знаешь и используешь каждый день.",
+          "model": "Thanks, but I've already used coroutines a lot. I work with them every day."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say that it's done, without saying when.",
+            "ru": "Скажи, что это сделано, не называя, когда."
+          },
+          "source": "I sent the report yesterday.",
+          "model": "I've already sent the report."
+        }
+      ],
+      "own": {
+        "en": "Name two things you've already done today.",
+        "ru": "Назови два дела, которые ты сегодня уже сделал."
+      },
+      "examples": [
+        {
+          "en": "I've already paid for the tickets, so you owe me twenty dollars.",
+          "ru": "За билеты я уже заплатил, так что с тебя двадцать долларов."
+        },
+        {
+          "en": "I already told you that!",
+          "ru": "Я же тебе уже это говорил!"
+        },
+        {
+          "en": "I've already merged it. Too late!",
+          "ru": "Я уже смержил. Поздно!"
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.i-havent-yet",
+      "kind": "pattern",
+      "form": "I haven't … yet",
+      "variants": ["I have not … yet", "We haven't … yet"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Yet goes at the end of negatives and questions: I haven't decided yet. Have you finished yet? In positive sentences, use already: I've already finished.",
+        "ru": "Yet ставят в конце отрицаний и вопросов: I haven't decided yet. Have you finished yet? В утверждениях — already: I've already finished."
+      },
+      "cues": [
+        {
+          "en": "Your manager asks about the release notes. You plan to start them today.",
+          "ru": "Менеджер спрашивает про описание релиза. Ты собираешься взяться за него сегодня.",
+          "answer": "I haven't started them yet, but I'll do it today."
+        },
+        {
+          "en": "A friend asks what you think of a new series everyone is talking about. You plan to watch it this weekend.",
+          "ru": "Друг спрашивает, как тебе новый сериал, о котором все говорят. Ты собираешься посмотреть его на выходных.",
+          "answer": "I haven't seen it yet. I'm going to watch it this weekend."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ decided where to go on vacation yet.",
+          "answer": "I haven't decided where to go on vacation yet.",
+          "ru": "Я пока не решил, куда поехать в отпуск."
+        },
+        {
+          "text": "We haven't heard from the client ___.",
+          "answer": "We haven't heard from the client yet.",
+          "ru": "От заказчика пока ничего не слышно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask if you've worked with Kotlin Multiplatform. Not in production, but you're reading about it now.",
+          "ru": "На собеседовании спрашивают, работали ли вы с Kotlin Multiplatform. В продакшене — нет, но сейчас ты как раз о нём читаешь.",
+          "model": "I haven't used it in production yet, but I'm reading about it and trying it in a side project."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you want to do this year but haven't done yet.",
+        "ru": "Назови то, что хочешь сделать в этом году, но пока не сделал."
+      },
+      "examples": [
+        {
+          "en": "I haven't had breakfast yet. Let's grab something.",
+          "ru": "Я ещё не завтракал. Давай перехватим что-нибудь."
+        },
+        {
+          "en": "We haven't fixed it yet, but we know the cause.",
+          "ru": "Мы это ещё не починили, но причину знаем."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.have-you-yet",
+      "kind": "pattern",
+      "form": "Have you … yet?",
+      "variants": ["Has … yet?", "Did you … yet?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You sent your teammate a pull request this morning. Ask if they looked at it.",
+          "ru": "Утром ты отправил коллеге пул-реквест. Спроси, посмотрел ли он его.",
+          "answer": "Have you looked at my PR yet?"
+        },
+        {
+          "en": "Your friend wanted to buy tickets for the concert. Check if they did it.",
+          "ru": "Друг собирался купить билеты на концерт. Узнай, купил ли.",
+          "answer": "Have you bought the tickets yet?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ finished the report yet? The meeting is at two.",
+          "answer": "Have you finished the report yet? The meeting is at two.",
+          "ru": "Ты уже закончил отчёт? Встреча в два."
+        },
+        {
+          "text": "Has the build finished ___?",
+          "answer": "Has the build finished yet?",
+          "ru": "Сборка уже закончилась?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new team member started on Monday. Ask if they got access to the repository.",
+          "ru": "Новый коллега вышел в понедельник. Спроси, дали ли ему доступ к репозиторию.",
+          "model": "Have you gotten access to the repo yet? If not, I can ask the admin."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend about something they planned to do this month.",
+        "ru": "Спроси друга о чём-то, что он собирался сделать в этом месяце."
+      },
+      "examples": [
+        {
+          "en": "Have you eaten yet? Let's order something.",
+          "ru": "Ты уже ел? Давай закажем что-нибудь."
+        },
+        {
+          "en": "Did you call the bank yet?",
+          "ru": "Ты уже позвонил в банк?"
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.ive-worked-here-for",
+      "kind": "pattern",
+      "form": "I've worked here for …",
+      "variants": ["I have worked here for …", "I've worked here since …", "I've worked there for …", "I've worked at … for …", "I've been here for …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "For a situation that started in the past and is still true, Russian uses the present, but English uses the present perfect: I've worked here for three years — not I work here three years. For + a period (for two years), since + a starting point (since 2021).",
+        "ru": "Если ситуация началась в прошлом и длится до сих пор, по-русски говорят в настоящем, а по-английски — в Present Perfect: I've worked here for three years, а не I work here three years. For + срок (for two years), since + начальная точка (since 2021)."
+      },
+      "cues": [
+        {
+          "en": "A recruiter asks how long you've been at your current company. It's three years.",
+          "ru": "Рекрутер спрашивает, сколько ты уже в нынешней компании. Три года.",
+          "answer": "I've worked here for three years now."
+        },
+        {
+          "en": "A new colleague asks if you're new too. You joined the company in 2021.",
+          "ru": "Новый коллега спрашивает, новенький ли ты тоже. Ты пришёл в компанию в 2021 году.",
+          "answer": "No, I've worked here since 2021."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ almost five years, so I know the codebase pretty well.",
+          "answer": "I've worked here for almost five years, so I know the codebase pretty well.",
+          "ru": "Я здесь почти пять лет, так что код знаю неплохо."
+        },
+        {
+          "text": "I've been here ___ six months, and I still get lost in the office.",
+          "answer": "I've been here for six months, and I still get lost in the office.",
+          "ru": "Я здесь уже полгода и всё ещё теряюсь в офисе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why do you want to leave your current job?” First say how long you've been there, then give a reason.",
+          "ru": "На собеседовании: «Почему вы хотите уйти с текущей работы?» Сначала скажи, сколько ты там работаешь, потом назови причину.",
+          "model": "I've worked there for four years, and I've learned a lot, but now I want a bigger product and new challenges."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I work here for two years.",
+          "model": "I've worked here for two years."
+        }
+      ],
+      "own": {
+        "en": "Say how long you've worked or studied where you are now.",
+        "ru": "Скажи, сколько ты уже работаешь или учишься там, где ты сейчас."
+      },
+      "examples": [
+        {
+          "en": "I've worked here since the company had just ten people.",
+          "ru": "Я здесь с тех времён, когда в компании было всего десять человек."
+        },
+        {
+          "en": "I've worked at this company for two years, but on this team for only six months.",
+          "ru": "В компании я два года, а в этой команде — всего полгода."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.ive-been-working-on-since",
+      "kind": "pattern",
+      "form": "I've been working on … since …",
+      "variants": ["I have been working on … since …", "I've been working on … for …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Have been + -ing describes an activity that started in the past and is still going on: I've been working on this feature since Monday. Not I work on it since Monday.",
+        "ru": "Have been + -ing — для занятия, которое началось в прошлом и всё ещё продолжается: I've been working on this feature since Monday. Не I work on it since Monday."
+      },
+      "cues": [
+        {
+          "en": "At the stand-up, the manager asks about offline mode. You started it on Monday, and you're still busy with it.",
+          "ru": "На дейли менеджер спрашивает про офлайн-режим. Ты начал его в понедельник и всё ещё им занят.",
+          "answer": "I've been working on it since Monday. It should be ready by Thursday."
+        },
+        {
+          "en": "A friend asks about your side project. You started it last spring.",
+          "ru": "Друг спрашивает о твоём пет-проекте. Ты начал его прошлой весной.",
+          "answer": "I've been working on it since last spring, mostly on weekends."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ this bug since this morning, and I still can't reproduce it.",
+          "answer": "I've been working on this bug since this morning, and I still can't reproduce it.",
+          "ru": "Я с утра сижу над этим багом и до сих пор не могу его воспроизвести."
+        },
+        {
+          "text": "I've been working ___ the new design for two weeks, and it's almost done.",
+          "answer": "I've been working on the new design for two weeks, and it's almost done.",
+          "ru": "Я две недели работаю над новым дизайном, и он почти готов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What's the biggest thing you're doing in your current role?” Describe a long project and when it started.",
+          "ru": "На собеседовании: «Чем вы сейчас больше всего заняты на своей позиции?» Опиши большой проект и когда он начался.",
+          "model": "I've been working on our new payment flow since January. It's a big change, with a lot of testing."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a project, hobby or skill you've been working on for a while, and say when you started.",
+        "ru": "Назови проект, хобби или навык, над которым ты уже давно работаешь, и скажи, когда начал."
+      },
+      "examples": [
+        {
+          "en": "I've been working on my accent since last year. It's slowly getting better.",
+          "ru": "Я работаю над произношением с прошлого года. Понемногу становится лучше."
+        },
+        {
+          "en": "We've been working on this migration since the summer.",
+          "ru": "Мы занимаемся этой миграцией с лета."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.ive-known-for",
+      "kind": "mistake",
+      "form": "I've known … for …",
+      "variants": ["I have known … for …", "I've known … since …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Someone asks how you know your best friend. You met at school, twenty years ago.",
+          "ru": "Тебя спрашивают, откуда ты знаешь своего лучшего друга. Вы познакомились в школе двадцать лет назад.",
+          "answer": "We met at school. I've known him for twenty years."
+        },
+        {
+          "en": "A new colleague asks if you know the team lead well. You two have worked together since 2020.",
+          "ru": "Новый коллега спрашивает, хорошо ли ты знаешь тимлида. Вы работаете вместе с 2020 года.",
+          "answer": "Pretty well. I've known her since 2020."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ Anna for years. She's a great developer.",
+          "answer": "I've known Anna for years. She's a great developer.",
+          "ru": "Я знаю Анну много лет. Она отличный разработчик."
+        },
+        {
+          "text": "I've known about this problem ___ a long time, but nobody fixed it.",
+          "answer": "I've known about this problem for a long time, but nobody fixed it.",
+          "ru": "Я давно знаю об этой проблеме, но никто её так и не исправил."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you find out that your former colleague works at this company now. Say how long you two have known each other.",
+          "ru": "На собеседовании выясняется, что в компании теперь работает твой бывший коллега. Скажи, сколько вы знакомы.",
+          "model": "Oh, I know Mark! I've known him for about six years. We worked together on a banking app."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I know her for five years.",
+          "model": "I've known her for five years."
+        }
+      ],
+      "own": {
+        "en": "Name an old friend and say how long you've known each other.",
+        "ru": "Назови старого друга и скажи, сколько лет вы знакомы."
+      },
+      "examples": [
+        {
+          "en": "I've known her since university.",
+          "ru": "Мы знакомы с университета."
+        },
+        {
+          "en": "I've known about the change for a week, but I couldn't tell anyone.",
+          "ru": "Об изменении я знаю уже неделю, но не мог никому сказать."
+        }
+      ],
+      "mistake": {
+        "wrong": "I know him for ten years.",
+        "right": "I've known him for ten years.",
+        "note": {
+          "en": "Russian uses the present here (я знаю его десять лет), but when you say how long, English needs the present perfect: I've known him for ten years.",
+          "ru": "По-русски здесь настоящее время («я знаю его десять лет»), а по-английски, когда говоришь «сколько», нужен Present Perfect: I've known him for ten years."
+        }
+      },
+      "errorKind": "tense"
+    },
+    {
+      "id": "present-perfect-experience.ive-learned-a-lot",
+      "kind": "pattern",
+      "form": "I've learned a lot …",
+      "variants": ["I have learned a lot …", "I've learned so much …", "I learned a lot …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "An interviewer asks what your current job has given you. Talk about your team.",
+          "ru": "Интервьюер спрашивает, что тебе дала текущая работа. Скажи про команду.",
+          "answer": "I've learned a lot from my team, especially about clean architecture."
+        },
+        {
+          "en": "A friend asks about your first year of living abroad. It's been hard, but useful.",
+          "ru": "Друг спрашивает про твой первый год жизни за границей. Было тяжело, но полезно.",
+          "answer": "It hasn't been easy, but I've learned a lot about myself."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ from this project — especially from my mistakes.",
+          "answer": "I've learned a lot from this project — especially from my mistakes.",
+          "ru": "Этот проект многому меня научил — особенно мои ошибки."
+        },
+        {
+          "text": "I've learned a ___ since I started doing code reviews.",
+          "answer": "I've learned a lot since I started doing code reviews.",
+          "ru": "С тех пор как я начал делать код-ревью, я многому научился."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What was the most valuable thing about your last job?” Mention one big lesson.",
+          "ru": "На собеседовании: «Что было самым ценным на прошлой работе?» Назови один важный урок.",
+          "model": "I learned a lot about working with real users. We talked to them every week, and it changed how I build features."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you've learned a lot about this year — at work or outside it.",
+        "ru": "Скажи, о чём ты в этом году многое узнал — на работе или вне её."
+      },
+      "examples": [
+        {
+          "en": "I've learned a lot about testing since I joined this team.",
+          "ru": "С тех пор как я в этой команде, я многое узнал о тестировании."
+        },
+        {
+          "en": "We made a lot of mistakes, but I learned a lot.",
+          "ru": "Мы наделали кучу ошибок, но я многому научился."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.its-the-first-time-ive",
+      "kind": "pattern",
+      "form": "It's the first time I've …",
+      "variants": ["It is the first time I've …", "This is the first time I've …", "It's my first time …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "After It's the first time, English uses the present perfect: It's the first time I've been here. Not It's the first time I am here. A simpler option: It's my first time in London.",
+        "ru": "После It's the first time нужен Present Perfect: It's the first time I've been here. Не It's the first time I am here. Вариант попроще: It's my first time in London."
+      },
+      "cues": [
+        {
+          "en": "A local asks if you know the city well. You arrived yesterday and you've never visited before.",
+          "ru": "Местный житель спрашивает, хорошо ли ты знаешь город. Ты приехал вчера, а раньше здесь не бывал.",
+          "answer": "Not at all. It's the first time I've been here."
+        },
+        {
+          "en": "In a code review, a teammate asks why you have so many questions about GraphQL. You never used it before this task.",
+          "ru": "На код-ревью коллега спрашивает, почему у тебя столько вопросов про GraphQL. До этой задачи ты с ним не работал.",
+          "answer": "It's the first time I've used GraphQL, so I'm still learning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ spoken English at a conference. I'm so nervous!",
+          "answer": "It's the first time I've spoken English at a conference. I'm so nervous!",
+          "ru": "Я впервые выступаю на английском на конференции. Так волнуюсь!"
+        },
+        {
+          "text": "This is the first ___ I've tried this dish. It's delicious!",
+          "answer": "This is the first time I've tried this dish. It's delicious!",
+          "ru": "Я впервые пробую это блюдо. Очень вкусно!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your interviewer notices that you're nervous. Explain that you've never had an interview in English before.",
+          "ru": "Интервьюер замечает, что ты волнуешься. Объясни, что раньше ни разу не проходил собеседование на английском.",
+          "model": "Sorry, I'm a bit nervous. It's the first time I've had an interview in English."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "It's the first time I see snow.",
+          "model": "It's the first time I've seen snow."
+        }
+      ],
+      "own": {
+        "en": "Tell about something you're doing for the first time these days.",
+        "ru": "Расскажи о том, что ты в последнее время делаешь впервые."
+      },
+      "examples": [
+        {
+          "en": "It's my first time in New York, so everything looks huge.",
+          "ru": "Я впервые в Нью-Йорке, так что всё кажется огромным."
+        },
+        {
+          "en": "It's the first time I've seen him so angry.",
+          "ru": "Я впервые вижу его таким злым."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.ive-changed-my-mind",
+      "kind": "formula",
+      "form": "I've changed my mind",
+      "variants": ["I have changed my mind", "I changed my mind"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Yesterday you said you'd skip the team dinner. Now you want to go. Tell the organizer.",
+          "ru": "Вчера ты сказал, что не пойдёшь на командный ужин. Теперь хочешь пойти. Скажи организатору.",
+          "answer": "Actually, I've changed my mind. Can I still join the dinner?"
+        },
+        {
+          "en": "In a code review, you suggested renaming a class. After reading a teammate's comment, you now like the old name.",
+          "ru": "На код-ревью ты предлагал переименовать класс. Прочитав комментарий коллеги, ты согласился со старым названием.",
+          "answer": "Good point. I've changed my mind — let's keep the old name."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I wanted the blue one, but ___. I'll take the black one.",
+          "answer": "I wanted the blue one, but I've changed my mind. I'll take the black one.",
+          "ru": "Я хотел синий, но передумал. Возьму чёрный."
+        },
+        {
+          "text": "Sorry, I've changed my ___ about the trip. I can't take time off this month.",
+          "answer": "Sorry, I've changed my mind about the trip. I can't take time off this month.",
+          "ru": "Извини, я передумал насчёт поездки: в этом месяце не получится взять отпуск."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Have you ever changed your opinion about a technical decision?” Answer with a short example.",
+          "ru": "На собеседовании: «Случалось ли вам менять мнение о техническом решении?» Ответь коротким примером.",
+          "model": "Yes. I used to think UI tests weren't worth it, but after a few bad releases, I changed my mind."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something you changed your mind about recently — a plan, a purchase or an opinion.",
+        "ru": "Расскажи, насчёт чего ты недавно передумал — плана, покупки или мнения."
+      },
+      "examples": [
+        {
+          "en": "I've changed my mind. Let's stay in tonight.",
+          "ru": "Я передумал. Давай останемся сегодня дома."
+        },
+        {
+          "en": "She was going to quit, but she changed her mind after the offer.",
+          "ru": "Она собиралась уволиться, но после предложения передумала."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.its-been-a-while",
+      "kind": "formula",
+      "form": "It's been a while",
+      "variants": ["It has been a while", "It's been ages", "It's been a long time"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You bump into an old classmate in a supermarket. You haven't seen each other for years.",
+          "ru": "В супермаркете ты сталкиваешься со старым одноклассником. Вы не виделись много лет.",
+          "answer": "Hey! Wow, it's been a while. How are you?"
+        },
+        {
+          "en": "Your friend asks when you last went to the movies. You can't even remember.",
+          "ru": "Друг спрашивает, когда ты в последний раз был в кино. Ты даже не помнишь.",
+          "answer": "Good question. It's been ages."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ since I last wrote Java code. I might be a bit rusty.",
+          "answer": "It's been a while since I last wrote Java code. I might be a bit rusty.",
+          "ru": "Я давно не писал на Java, так что мог немного подзабыть."
+        },
+        {
+          "text": "It's been a long ___ since our last team dinner. Let's plan one!",
+          "answer": "It's been a long time since our last team dinner. Let's plan one!",
+          "ru": "Мы давно не ужинали всей командой. Давайте устроим!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask you about RxJava. You used it years ago and don't remember the details. Say so honestly.",
+          "ru": "На собеседовании тебя спрашивают про RxJava. Ты работал с ним много лет назад и деталей не помнишь. Честно скажи об этом.",
+          "model": "It's been a while since I used RxJava, so I don't remember all the details. These days I mostly use coroutines and Flow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something you haven't done in a long time and say if you miss it.",
+        "ru": "Назови то, чего ты давно не делал, и скажи, скучаешь ли по этому."
+      },
+      "examples": [
+        {
+          "en": "— When did you last take a real vacation? — It's been a while.",
+          "ru": "— Когда ты в последний раз нормально отдыхал? — Давненько."
+        },
+        {
+          "en": "It's been ages since we talked! What's new?",
+          "ru": "Сто лет не разговаривали! Что нового?"
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.have-you-heard-about",
+      "kind": "pattern",
+      "form": "Have you heard about …?",
+      "variants": ["Have you heard …?", "Did you hear about …?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Have you heard about …? brings up news. In American English, Did you hear about …? is just as common. To share news yourself, say I've heard that … or I heard that …",
+        "ru": "Have you heard about …? — так заводят разговор о новости. В американском английском так же часто говорят Did you hear about …? Чтобы самому поделиться новостью: I've heard that … или I heard that …"
+      },
+      "cues": [
+        {
+          "en": "You read that a famous band is coming to your city next month. Bring it up with a friend.",
+          "ru": "Ты прочитал, что в следующем месяце в твой город приезжает известная группа. Заведи об этом разговор с другом.",
+          "answer": "Have you heard about the concert next month? They're coming here!"
+        },
+        {
+          "en": "At lunch, you want to tell colleagues about the new office rules. Start the topic.",
+          "ru": "За обедом ты хочешь рассказать коллегам о новых правилах в офисе. Начни разговор.",
+          "answer": "Have you heard about the new office rules? No more meetings on Fridays."
+        },
+        {
+          "en": "A new version of Kotlin came out yesterday. Check if your teammate knows.",
+          "ru": "Вчера вышла новая версия Kotlin. Узнай, в курсе ли коллега.",
+          "answer": "Did you hear about the new Kotlin release?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new café on the corner? The coffee is amazing.",
+          "answer": "Have you heard about the new café on the corner? The coffee is amazing.",
+          "ru": "Слышал про новое кафе на углу? Кофе там потрясающий."
+        },
+        {
+          "text": "Have you heard ___ Tom? He's moving to Canada!",
+          "answer": "Have you heard about Tom? He's moving to Canada!",
+          "ru": "Слышал про Тома? Он переезжает в Канаду!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the stand-up, you want to warn the team about a big change in the Google Play rules.",
+          "ru": "На дейли ты хочешь предупредить команду о больших изменениях в правилах Google Play.",
+          "model": "Have you heard about the new Google Play rules? We need to update our privacy policy."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a friend some recent news — about someone you know, your city or tech — and start with this question.",
+        "ru": "Расскажи другу свежую новость — о знакомом, о городе или о технологиях — и начни с этого вопроса."
+      },
+      "examples": [
+        {
+          "en": "— Have you heard the news? — No, what happened?",
+          "ru": "— Слышал новость? — Нет, а что случилось?"
+        },
+        {
+          "en": "Have you heard about the new tram line? It goes right to our office.",
+          "ru": "Слышал про новую трамвайную линию? Она идёт прямо до нашего офиса."
+        }
+      ]
+    },
+    {
+      "id": "present-perfect-experience.have-you-had-a-chance-to",
+      "kind": "pattern",
+      "form": "Have you had a chance to …?",
+      "variants": ["Did you get a chance to …?", "Did you have a chance to …?"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You sent your team lead a document two days ago. Politely ask if he read it.",
+          "ru": "Два дня назад ты отправил тимлиду документ. Вежливо спроси, прочитал ли он его.",
+          "answer": "Have you had a chance to read my document?"
+        },
+        {
+          "en": "A friend promised to listen to your favorite album. Ask about it in a friendly way.",
+          "ru": "Друг обещал послушать твой любимый альбом. Спроси об этом по-дружески.",
+          "answer": "Have you had a chance to listen to that album?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ look at my pull request? No rush.",
+          "answer": "Have you had a chance to look at my pull request? No rush.",
+          "ru": "Ты успел посмотреть мой пул-реквест? Не к спеху."
+        },
+        {
+          "text": "Did you get a ___ to talk to the designer?",
+          "answer": "Did you get a chance to talk to the designer?",
+          "ru": "Ты успел поговорить с дизайнером?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A week after your interview, you call the recruiter. Politely ask if the team has reviewed your test task.",
+          "ru": "Через неделю после собеседования ты звонишь рекрутеру. Вежливо спроси, посмотрела ли команда твоё тестовое задание.",
+          "model": "Hi, I just wanted to follow up. Have you had a chance to look at my test task?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Politely ask a colleague or friend about something you sent them or asked them to do.",
+        "ru": "Вежливо спроси коллегу или друга о том, что ты ему отправил или о чём попросил."
+      },
+      "examples": [
+        {
+          "en": "Have you had a chance to try the new version? I'd love some feedback.",
+          "ru": "Ты уже попробовал новую версию? Буду рад отзыву."
+        },
+        {
+          "en": "Did you get a chance to check the numbers?",
+          "ru": "Ты успел проверить цифры?"
+        }
+      ]
+    }
+  ]
+}

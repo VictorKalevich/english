@@ -1,0 +1,945 @@
+{
+  "id": "feelings-and-preferences",
+  "stage": 1,
+  "order": 170,
+  "title": {
+    "en": "Feelings and preferences",
+    "ru": "Чувства и предпочтения"
+  },
+  "benefit": {
+    "en": "Say how you feel, what you like and don't like, and let others choose — in a friendly chat and at work.",
+    "ru": "Рассказать, как ты себя чувствуешь, что любишь и чего нет, и уступить выбор другому — в дружеском разговоре и на работе."
+  },
+  "items": [
+    {
+      "id": "feelings-and-preferences.im-looking-forward-to",
+      "kind": "pattern",
+      "form": "I'm looking forward to …",
+      "variants": ["I'm really looking forward to …", "I'm so looking forward to …", "I look forward to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "After looking forward to, use a noun or the -ing form: I'm looking forward to the trip, I'm looking forward to meeting you — not to meet you. I look forward to … sounds more formal, like in an email.",
+        "ru": "После looking forward to идёт существительное или глагол с -ing: I'm looking forward to the trip, I'm looking forward to meeting you, а не to meet you. I look forward to … звучит официальнее, как в письме."
+      },
+      "cues": [
+        {
+          "en": "Your vacation starts next week. Tell a coworker how happy you are about it.",
+          "ru": "Через неделю у тебя отпуск. Скажи коллеге, как ты его ждёшь.",
+          "answer": "I'm really looking forward to my vacation."
+        },
+        {
+          "en": "At the end of the first interview, the recruiter says you'll meet the team next week. Show that you're glad.",
+          "ru": "В конце первого собеседования рекрутер говорит, что на следующей неделе ты познакомишься с командой. Покажи, что ты рад.",
+          "answer": "Great! I'm looking forward to meeting the team."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ seeing you at the wedding!",
+          "answer": "I'm looking forward to seeing you at the wedding!",
+          "ru": "Очень жду встречи с тобой на свадьбе!"
+        },
+        {
+          "text": "I'm looking forward ___ working with you.",
+          "answer": "I'm looking forward to working with you.",
+          "ru": "С нетерпением жду совместной работы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You just accepted a job offer. Your future team lead calls to welcome you. Answer warmly.",
+          "ru": "Ты только что принял оффер. Будущий тимлид звонит поприветствовать тебя. Тепло ответь.",
+          "model": "Thank you! I'm really looking forward to working with you all."
+        },
+        {
+          "en": "A friend asks about your weekend plans. You're going to a concert by your favorite band. Tell him.",
+          "ru": "Друг спрашивает о планах на выходные. Ты идёшь на концерт любимой группы. Расскажи.",
+          "model": "I'm going to a concert on Saturday. I'm so looking forward to it!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I'm looking forward to meet you.",
+          "model": "I'm looking forward to meeting you."
+        }
+      ],
+      "own": {
+        "en": "Name something you're happily waiting for this month, using this phrase.",
+        "ru": "Назови этой фразой то, чего ты с радостью ждёшь в этом месяце."
+      },
+      "examples": [
+        {
+          "en": "I'm looking forward to the weekend. I need some rest.",
+          "ru": "Жду выходных. Мне нужно отдохнуть."
+        },
+        {
+          "en": "I look forward to hearing from you.",
+          "ru": "Буду ждать вашего ответа."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.i-cant-wait",
+      "kind": "formula",
+      "form": "I can't wait",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Add to + verb or for + noun: I can't wait to see you. I can't wait for summer.",
+        "ru": "Дальше идёт to + глагол или for + существительное: I can't wait to see you. I can't wait for summer."
+      },
+      "cues": [
+        {
+          "en": "Your friend just told you she's coming to visit next month. Show how excited you are.",
+          "ru": "Подруга только что сказала, что приедет к тебе в гости в следующем месяце. Покажи, как ты рад.",
+          "answer": "Really? I can't wait to see you!"
+        },
+        {
+          "en": "Your team will finally get new laptops next week. Say how impatient you are.",
+          "ru": "На следующей неделе команде наконец выдадут новые ноутбуки. Скажи, как тебе не терпится.",
+          "answer": "New laptops next week? I can't wait!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ for the summer. I need a break.",
+          "answer": "I can't wait for the summer. I need a break.",
+          "ru": "Скорей бы лето. Мне нужен отдых."
+        },
+        {
+          "text": "I can't ___ to try the new update!",
+          "answer": "I can't wait to try the new update!",
+          "ru": "Не терпится попробовать новое обновление!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague asks how you feel about your first conference talk next week. You're a bit nervous but mostly very excited. Answer.",
+          "ru": "Коллега спрашивает, как ты относишься к своему первому докладу на конференции на следующей неделе. Ты немного волнуешься, но в основном тебе не терпится. Ответь.",
+          "model": "A little nervous, but honestly, I can't wait!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it with more emotion.",
+            "ru": "Скажи эмоциональнее."
+          },
+          "source": "I want to see the new movie.",
+          "model": "I can't wait to see the new movie!"
+        }
+      ],
+      "own": {
+        "en": "Name an event you're really excited about. Talk about it with this phrase.",
+        "ru": "Назови событие, которого ты очень ждёшь. Скажи о нём этой фразой."
+      },
+      "examples": [
+        {
+          "en": "Two more days and we're on the beach. I can't wait!",
+          "ru": "Ещё два дня — и мы на пляже. Скорей бы!"
+        },
+        {
+          "en": "I can't wait to finally ship this feature.",
+          "ru": "Скорее бы уже выкатить эту фичу."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-excited-about",
+      "kind": "pattern",
+      "form": "I'm excited about …",
+      "variants": ["I'm really excited about …", "I'm so excited about …", "I'm excited to …", "I'm really excited to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Excited here means 'happy and full of energy about something good.' Use about + noun or to + verb: I'm excited about the project. I'm excited to start.",
+        "ru": "Excited здесь значит «радостно жду, полон энтузиазма». Дальше about + существительное или to + глагол: I'm excited about the project. I'm excited to start."
+      },
+      "cues": [
+        {
+          "en": "At an interview, they ask why you applied. Say their product really inspires you.",
+          "ru": "На собеседовании спрашивают, почему ты откликнулся. Скажи, что тебя очень вдохновляет их продукт.",
+          "answer": "I'm really excited about your product. I use it every day."
+        },
+        {
+          "en": "A friend asks about your trip to Japan next month. Show how happy you are about it.",
+          "ru": "Друг спрашивает о твоей поездке в Японию в следующем месяце. Покажи, как ты рад.",
+          "answer": "I'm so excited about it! It's my first time in Asia."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new project. We're building it from scratch.",
+          "answer": "I'm excited about the new project. We're building it from scratch.",
+          "ru": "Я в восторге от нового проекта. Мы делаем его с нуля."
+        },
+        {
+          "text": "I'm really excited ___ start on Monday!",
+          "answer": "I'm really excited to start on Monday!",
+          "ru": "Очень жду начала в понедельник!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On your first day at a new job, your manager asks how you feel. You're happy and ready to work. Answer.",
+          "ru": "В первый день на новой работе руководитель спрашивает, как ты себя чувствуешь. Ты рад и готов работать. Ответь.",
+          "model": "I'm really excited to be here. I want to meet everyone."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one thing in your work or life that you're excited about right now, and say why.",
+        "ru": "Назови одну вещь на работе или в жизни, которая тебя сейчас радует и вдохновляет, и скажи почему."
+      },
+      "examples": [
+        {
+          "en": "I'm so excited about the redesign. The app will look much better.",
+          "ru": "Я в восторге от редизайна. Приложение будет выглядеть гораздо лучше."
+        },
+        {
+          "en": "I'm excited to try Kotlin Multiplatform in a real project.",
+          "ru": "Мне не терпится попробовать Kotlin Multiplatform в реальном проекте."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-nervous-about",
+      "kind": "pattern",
+      "form": "I'm nervous about …",
+      "variants": ["I'm a bit nervous about …", "I'm a little nervous about …", "I'm really nervous about …", "I'm so nervous about …", "I'm kind of nervous about …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Tomorrow you have your first interview in English. Tell a friend how you feel about it.",
+          "ru": "Завтра у тебя первое собеседование на английском. Скажи другу, что ты чувствуешь.",
+          "answer": "I'm a bit nervous about tomorrow's interview."
+        },
+        {
+          "en": "You're flying for the first time in ten years. Tell your friend you feel uneasy.",
+          "ru": "Ты летишь на самолёте впервые за десять лет. Скажи другу, что тебе тревожно.",
+          "answer": "I'm really nervous about the flight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the presentation. My English isn't perfect.",
+          "answer": "I'm nervous about the presentation. My English isn't perfect.",
+          "ru": "Я волнуюсь из-за презентации. Мой английский не идеален."
+        },
+        {
+          "text": "I'm a little ___ about the release. It's a big change.",
+          "answer": "I'm a little nervous about the release. It's a big change.",
+          "ru": "Меня немного тревожит релиз. Изменение большое."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the start of an interview, the interviewer kindly asks how you're feeling. Be honest: speaking English worries you a bit, but you're happy to be there.",
+          "ru": "В начале собеседования интервьюер дружелюбно спрашивает, как ты себя чувствуешь. Ответь честно: немного волнуешься из-за английского, но рад быть здесь.",
+          "model": "Honestly, I'm a bit nervous about speaking English, but I'm happy to be here."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something coming up that makes you a little nervous, and say why.",
+        "ru": "Назови предстоящее событие, из-за которого ты немного волнуешься, и скажи почему."
+      },
+      "examples": [
+        {
+          "en": "I'm kind of nervous about the driving test.",
+          "ru": "Я немного переживаю из-за экзамена по вождению."
+        },
+        {
+          "en": "Don't be nervous about the demo. You know this app better than anyone.",
+          "ru": "Не волнуйся из-за демо. Ты знаешь это приложение лучше всех."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-stressed-out",
+      "kind": "formula",
+      "form": "I'm stressed out",
+      "variants": ["I'm stressed", "I'm so stressed", "I'm really stressed", "I'm a bit stressed"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks why you look worried. You have three deadlines this week. Explain.",
+          "ru": "Друг спрашивает, почему у тебя озабоченный вид. На этой неделе у тебя три дедлайна. Объясни.",
+          "answer": "I'm stressed out. I have three deadlines this week."
+        },
+        {
+          "en": "You're moving to a new apartment, and nothing is packed yet. Tell your sister how you feel.",
+          "ru": "Ты переезжаешь в новую квартиру, а ещё ничего не упаковано. Скажи сестре, как ты себя чувствуешь.",
+          "answer": "I'm so stressed out about the move."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. The release is tomorrow, and the tests keep failing.",
+          "answer": "I'm stressed out. The release is tomorrow, and the tests keep failing.",
+          "ru": "У меня стресс. Релиз завтра, а тесты всё падают."
+        },
+        {
+          "text": "I'm really stressed ___ about my exams.",
+          "answer": "I'm really stressed out about my exams.",
+          "ru": "Я весь на нервах из-за экзаменов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a one-on-one, your manager asks how you're doing. Honestly, the workload has been too much this month. Tell her.",
+          "ru": "На встрече один на один руководитель спрашивает, как дела. Честно говоря, в этом месяце нагрузка слишком большая. Скажи ей.",
+          "model": "To be honest, I'm a bit stressed out. I have too many tasks this month."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more natural, spoken way.",
+            "ru": "Скажи естественнее, как в живой речи."
+          },
+          "source": "I have a lot of stress.",
+          "model": "I'm really stressed out."
+        }
+      ],
+      "own": {
+        "en": "Say what usually makes you stressed out and what helps you relax.",
+        "ru": "Скажи, что обычно вызывает у тебя стресс и что помогает расслабиться."
+      },
+      "examples": [
+        {
+          "en": "I get stressed out when I have too many meetings.",
+          "ru": "Когда слишком много встреч, я начинаю нервничать."
+        },
+        {
+          "en": "— You okay? — Not really. I'm so stressed.",
+          "ru": "— Ты в порядке? — Не очень. Я весь на нервах."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-exhausted",
+      "kind": "formula",
+      "form": "I'm exhausted",
+      "variants": ["I'm so exhausted", "I'm completely exhausted", "I'm totally exhausted", "I'm just exhausted"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Exhausted is much stronger than tired: 'with no energy at all.' People don't say very exhausted; they say so exhausted or completely exhausted.",
+        "ru": "Exhausted гораздо сильнее, чем tired: «совсем без сил». Very exhausted не говорят — говорят so exhausted или completely exhausted."
+      },
+      "cues": [
+        {
+          "en": "You just came home after a 12-hour workday. Your partner asks how you are. Answer.",
+          "ru": "Ты только что вернулся домой после 12-часового рабочего дня. Твоя половинка спрашивает, как ты. Ответь.",
+          "answer": "I'm exhausted. I just want to sleep."
+        },
+        {
+          "en": "After a long hike, a friend suggests going dancing. You have no energy left. Say so.",
+          "ru": "После долгого похода друг предлагает пойти потанцевать. У тебя совсем нет сил. Скажи об этом.",
+          "answer": "No way, I'm completely exhausted."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. I worked all night on the release.",
+          "answer": "I'm exhausted. I worked all night on the release.",
+          "ru": "Я без сил. Всю ночь работал над релизом."
+        },
+        {
+          "text": "I'm so ___. Can we order food instead of cooking?",
+          "answer": "I'm so exhausted. Can we order food instead of cooking?",
+          "ru": "Я совсем вымотался. Может, закажем еду вместо готовки?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a three-day hackathon, a colleague asks if you want to go out and celebrate. You'd prefer to go home. Answer.",
+          "ru": "После трёхдневного хакатона коллега зовёт отметить. Ты бы лучше пошёл домой. Ответь.",
+          "model": "Thanks, but I'm exhausted. Let's celebrate next week."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it stronger.",
+            "ru": "Скажи сильнее."
+          },
+          "source": "I'm very tired.",
+          "model": "I'm exhausted."
+        }
+      ],
+      "own": {
+        "en": "Remember a day when you had no energy left at all. Say why, using this phrase.",
+        "ru": "Вспомни день, когда у тебя совсем не осталось сил. Расскажи почему, используя эту фразу."
+      },
+      "examples": [
+        {
+          "en": "I'm exhausted, but the app is finally live.",
+          "ru": "Я без сил, зато приложение наконец в проде."
+        },
+        {
+          "en": "— Long day? — Yeah, I'm totally exhausted.",
+          "ru": "— Тяжёлый день? — Ага, вымотался полностью."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-fed-up-with",
+      "kind": "pattern",
+      "form": "I'm fed up with …",
+      "variants": ["I'm so fed up with …", "I'm really fed up with …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your neighbors have been noisy every night for a month. Tell a friend you've had enough.",
+          "ru": "Соседи шумят каждую ночь уже месяц. Скажи другу, что с тебя хватит.",
+          "answer": "I'm fed up with my noisy neighbors."
+        },
+        {
+          "en": "The build breaks every day because of the same old test. Complain to a teammate.",
+          "ru": "Сборка каждый день падает из-за одного и того же старого теста. Пожалуйся коллеге.",
+          "answer": "I'm so fed up with this flaky test."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the rain. It's been raining for two weeks!",
+          "answer": "I'm fed up with the rain. It's been raining for two weeks!",
+          "ru": "Достал этот дождь. Он идёт уже две недели!"
+        },
+        {
+          "text": "I'm really fed ___ with all these meetings.",
+          "answer": "I'm really fed up with all these meetings.",
+          "ru": "Меня уже реально достали все эти встречи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks why you're looking for a new job. You've worked on the same old app for years with nothing new. Explain.",
+          "ru": "Друг спрашивает, почему ты ищешь новую работу. Ты годами делаешь одно и то же старое приложение без ничего нового. Объясни.",
+          "model": "Honestly, I'm fed up with working on the same old app. I want something new."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a small thing in your daily life that really annoys you. Complain about it with this phrase.",
+        "ru": "Назови мелочь в повседневной жизни, которая тебя сильно раздражает. Пожалуйся на неё этой фразой."
+      },
+      "examples": [
+        {
+          "en": "I'm fed up with waiting for the bus every morning.",
+          "ru": "Мне надоело каждое утро ждать автобус."
+        },
+        {
+          "en": "She was fed up with her old phone, so she bought a new one.",
+          "ru": "Ей надоел старый телефон, и она купила новый."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-proud-of",
+      "kind": "pattern",
+      "form": "I'm proud of …",
+      "variants": ["I'm really proud of …", "I'm very proud of …", "I'm most proud of …", "I'm pretty proud of …", "I'm so proud of …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At an interview, they ask which project means the most to you. Name the banking app you built.",
+          "ru": "На собеседовании спрашивают, какой проект для тебя самый важный. Назови банковское приложение, которое ты сделал.",
+          "answer": "I'm most proud of the banking app I built last year."
+        },
+        {
+          "en": "Your younger brother passed a very hard exam. Tell him how you feel about him.",
+          "ru": "Младший брат сдал очень трудный экзамен. Скажи ему, что ты чувствуешь.",
+          "answer": "I'm so proud of you!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ my team. We shipped it in just two months.",
+          "answer": "I'm proud of my team. We shipped it in just two months.",
+          "ru": "Я горжусь своей командой. Мы выпустили это всего за два месяца."
+        },
+        {
+          "text": "I'm really ___ of how fast my English is improving.",
+          "answer": "I'm really proud of how fast my English is improving.",
+          "ru": "Я очень доволен тем, как быстро улучшается мой английский."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'Tell me about an achievement at work.' You made the app start twice as fast. Answer.",
+          "ru": "На собеседовании: «Расскажите о своём достижении на работе». Ты вдвое ускорил запуск приложения. Ответь.",
+          "model": "I'm really proud of one thing: I made our app start twice as fast."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one thing you did this year that you're proud of.",
+        "ru": "Назови одно своё достижение в этом году, которым ты гордишься."
+      },
+      "examples": [
+        {
+          "en": "I'm pretty proud of this code. It's short and clear.",
+          "ru": "Я вполне доволен этим кодом: он короткий и понятный."
+        },
+        {
+          "en": "My parents are proud of me.",
+          "ru": "Родители мной гордятся."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-not-in-the-mood-for",
+      "kind": "pattern",
+      "form": "I'm not in the mood for …",
+      "variants": ["I'm not really in the mood for …", "I'm in the mood for …", "I'm not in the mood to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend suggests a horror movie tonight, but you want something light. Say so.",
+          "ru": "Друг предлагает сегодня посмотреть ужастик, а тебе хочется чего-то лёгкого. Скажи об этом.",
+          "answer": "I'm not in the mood for a horror movie. How about a comedy?"
+        },
+        {
+          "en": "You really want Italian food tonight. Tell your partner.",
+          "ru": "Тебе сегодня очень хочется итальянской еды. Скажи своей половинке.",
+          "answer": "I'm in the mood for pizza tonight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a party tonight. I just want to stay home.",
+          "answer": "I'm not in the mood for a party tonight. I just want to stay home.",
+          "ru": "Мне сегодня не до вечеринок. Хочу просто побыть дома."
+        },
+        {
+          "text": "Sorry, I'm not in the ___ to talk right now.",
+          "answer": "Sorry, I'm not in the mood to talk right now.",
+          "ru": "Прости, мне сейчас не хочется разговаривать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a hard day of debugging, a colleague wants to discuss a new architecture idea. You're tired. Answer politely.",
+          "ru": "После тяжёлого дня отладки коллега хочет обсудить новую идею по архитектуре. Ты устал. Вежливо ответь.",
+          "model": "Sorry, I'm not really in the mood for a big discussion today. Can we talk tomorrow?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you're in the mood for tonight and what you're not in the mood for.",
+        "ru": "Скажи, чего тебе хочется сегодня вечером, а к чему нет настроения."
+      },
+      "examples": [
+        {
+          "en": "I'm not in the mood for cooking. Let's order in.",
+          "ru": "Неохота готовить. Давай закажем."
+        },
+        {
+          "en": "— Want to go running? — I'm not really in the mood, sorry.",
+          "ru": "— Пойдём на пробежку? — Что-то нет настроения, извини."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-not-a-big-fan-of",
+      "kind": "pattern",
+      "form": "I'm not a big fan of …",
+      "variants": ["I'm not a huge fan of …", "I'm not really a fan of …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A soft, polite way to say you don't like something. It sounds much softer than I don't like.",
+        "ru": "Мягкий, вежливый способ сказать, что тебе что-то не нравится. Звучит гораздо мягче, чем I don't like."
+      },
+      "cues": [
+        {
+          "en": "A friend offers you sushi, but you don't really like raw fish. Say no softly.",
+          "ru": "Друг угощает суши, но ты не очень любишь сырую рыбу. Мягко откажись.",
+          "answer": "Thanks, but I'm not a big fan of raw fish."
+        },
+        {
+          "en": "At an interview, they ask what you think of very long meetings. You don't like them. Answer politely.",
+          "ru": "На собеседовании спрашивают, как ты относишься к очень длинным совещаниям. Тебе они не нравятся. Ответь вежливо.",
+          "answer": "Honestly, I'm not a big fan of long meetings. Short calls work better for me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ winter. It's too cold and dark.",
+          "answer": "I'm not a big fan of winter. It's too cold and dark.",
+          "ru": "Я не очень люблю зиму. Слишком холодно и темно."
+        },
+        {
+          "text": "I'm not a big ___ of this library. It's too heavy.",
+          "answer": "I'm not a big fan of this library. It's too heavy.",
+          "ru": "Мне не очень нравится эта библиотека. Она слишком тяжёлая."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague suggests putting all the screen logic into one huge file. You don't like the idea. Say so politely and suggest something else.",
+          "ru": "Коллега предлагает сложить всю логику экрана в один огромный файл. Тебе эта идея не нравится. Вежливо скажи об этом и предложи другой вариант.",
+          "model": "I'm not a big fan of one huge file. Maybe we could split it by feature?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more softly and politely.",
+            "ru": "Скажи мягче и вежливее."
+          },
+          "source": "I hate crowded places.",
+          "model": "I'm not a big fan of crowded places."
+        }
+      ],
+      "own": {
+        "en": "Name a food, a sport or an app that you don't really like. Say so politely with this phrase.",
+        "ru": "Назови еду, вид спорта или приложение, которые тебе не очень нравятся. Скажи об этом вежливо этой фразой."
+      },
+      "examples": [
+        {
+          "en": "I'm not a huge fan of horror movies.",
+          "ru": "Я не большой любитель фильмов ужасов."
+        },
+        {
+          "en": "I'm not really a fan of working at night.",
+          "ru": "Я не особо люблю работать по ночам."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.its-not-really-my-thing",
+      "kind": "formula",
+      "form": "It's not really my thing",
+      "variants": ["It's not my thing", "isn't really my thing", "isn't my thing", "aren't really my thing", "aren't my thing"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A coworker invites you to a karaoke night. You don't enjoy singing. Say no in a friendly way.",
+          "ru": "Коллега зовёт тебя на вечер караоке. Ты не любишь петь. Дружелюбно откажись.",
+          "answer": "Thanks, but karaoke isn't really my thing."
+        },
+        {
+          "en": "A friend asks if you like camping. You prefer hotels. Answer casually.",
+          "ru": "Друг спрашивает, любишь ли ты ходить в походы с палатками. Тебе больше по душе отели. Ответь по-простому.",
+          "answer": "Camping? It's not really my thing. I like a real bed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I tried yoga, but ___.",
+          "answer": "I tried yoga, but it's not really my thing.",
+          "ru": "Я пробовал йогу, но это не моё."
+        },
+        {
+          "text": "Front-end isn't really my ___. I prefer mobile.",
+          "answer": "Front-end isn't really my thing. I prefer mobile.",
+          "ru": "Фронтенд — не совсем моё. Мне ближе мобильная разработка."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'Would you also like to work on our iOS app?' You want to stay with Android. Answer politely.",
+          "ru": "На собеседовании: «Не хотели бы вы работать и над нашим iOS-приложением?» Ты хочешь остаться в Android. Ответь вежливо.",
+          "model": "Honestly, iOS isn't really my thing. I'd like to focus on Android."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a popular hobby that you don't enjoy. Say so with this phrase and add what you like instead.",
+        "ru": "Назови популярное хобби, которое тебе не нравится. Скажи об этом этой фразой и добавь, что тебе нравится вместо него."
+      },
+      "examples": [
+        {
+          "en": "Big parties aren't really my thing.",
+          "ru": "Большие тусовки — не моё."
+        },
+        {
+          "en": "— Want to watch the game? — Sports aren't my thing, sorry.",
+          "ru": "— Посмотрим матч? — Спорт — это не моё, извини."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.id-rather",
+      "kind": "pattern",
+      "form": "I'd rather …",
+      "variants": ["I would rather …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After I'd rather, use the verb without to: I'd rather stay home — not I'd rather to stay. To compare, add than: I'd rather walk than take the bus. The negative is I'd rather not.",
+        "ru": "После I'd rather глагол идёт без to: I'd rather stay home, а не I'd rather to stay. Для сравнения добавляют than: I'd rather walk than take the bus. Отрицание — I'd rather not."
+      },
+      "cues": [
+        {
+          "en": "Your friend asks if you want to go out tonight. You'd prefer to stay home. Answer.",
+          "ru": "Друг спрашивает, пойдёшь ли ты куда-нибудь сегодня вечером. Ты бы предпочёл остаться дома. Ответь.",
+          "answer": "I'd rather stay home tonight."
+        },
+        {
+          "en": "A teammate asks if you'll fix the bug today or tomorrow morning. You prefer today. Answer.",
+          "ru": "Коллега спрашивает, исправишь ли ты баг сегодня или завтра утром. Тебе удобнее сегодня. Ответь.",
+          "answer": "I'd rather do it today, while it's fresh in my head."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ walk than take the bus. It's a nice day.",
+          "answer": "I'd rather walk than take the bus. It's a nice day.",
+          "ru": "Я лучше пройдусь пешком, чем поеду на автобусе. Погода хорошая."
+        },
+        {
+          "text": "I'd ___ not talk about it right now.",
+          "answer": "I'd rather not talk about it right now.",
+          "ru": "Я бы не хотел сейчас об этом говорить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'Do you prefer building new features or fixing old bugs?' You like new features more, but bugs are okay too. Answer.",
+          "ru": "На собеседовании: «Вам больше нравится делать новые фичи или чинить старые баги?» Тебе больше по душе фичи, но и баги не проблема. Ответь.",
+          "model": "I'd rather build new features, but I'm fine with fixing bugs too."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "I'd rather to stay home.",
+          "model": "I'd rather stay home."
+        }
+      ],
+      "own": {
+        "en": "Choose between two things, like tea or coffee, or the city or the countryside. Say which you'd pick with this phrase.",
+        "ru": "Выбери между двумя вещами: чай или кофе, город или деревня. Скажи этой фразой, что бы ты выбрал."
+      },
+      "examples": [
+        {
+          "en": "— Pizza or sushi? — I'd rather have sushi.",
+          "ru": "— Пицца или суши? — Я бы взял суши."
+        },
+        {
+          "en": "I'd rather not deploy on a Friday.",
+          "ru": "Я бы не стал выкатывать в пятницу."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.i-dont-mind",
+      "kind": "pattern",
+      "form": "I don't mind …",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After I don't mind, use the -ing form: I don't mind waiting. On its own, I don't mind means 'Either is fine with me.'",
+        "ru": "После I don't mind идёт глагол с -ing: I don't mind waiting. Само по себе I don't mind значит «мне всё равно, меня устроит любой вариант»."
+      },
+      "cues": [
+        {
+          "en": "Your friend apologizes because there's a 20-minute wait for a table. It's fine with you. Answer.",
+          "ru": "Друг извиняется: столик придётся ждать 20 минут. Тебя это устраивает. Ответь.",
+          "answer": "That's okay, I don't mind waiting."
+        },
+        {
+          "en": "A colleague asks if you want the window seat or the aisle seat on the flight. Either is fine. Answer.",
+          "ru": "Коллега спрашивает, какое место в самолёте ты хочешь — у окна или у прохода. Тебе всё равно. Ответь.",
+          "answer": "I don't mind. You choose."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ working late this week if it helps the release.",
+          "answer": "I don't mind working late this week if it helps the release.",
+          "ru": "Я не против задержаться на этой неделе, если это поможет релизу."
+        },
+        {
+          "text": "I don't ___ cooking. Actually, I like it.",
+          "answer": "I don't mind cooking. Actually, I like it.",
+          "ru": "Я не против готовить. Мне даже нравится."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: 'Some of our meetings are early in the morning because of the time difference. Is that a problem?' It isn't. Answer.",
+          "ru": "На собеседовании: «Некоторые встречи у нас рано утром из-за разницы во времени. Это проблема?» Нет. Ответь.",
+          "model": "No, I don't mind early meetings. I usually get up at seven anyway."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one task that many people hate, but you don't mind doing.",
+        "ru": "Назови дело, которое многие терпеть не могут, а ты не против."
+      },
+      "examples": [
+        {
+          "en": "— Do you mind if I open the window? — No, I don't mind.",
+          "ru": "— Не возражаешь, если я открою окно? — Нет, открывай."
+        },
+        {
+          "en": "I don't mind the rain. I like the sound.",
+          "ru": "Я не против дождя. Мне нравится, как он шумит."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.im-fine-with",
+      "kind": "pattern",
+      "form": "I'm fine with …",
+      "variants": ["I'm okay with …", "I'm totally fine with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "Your team wants to move the stand-up to 9:30. That works for you. Say so.",
+          "ru": "Команда хочет перенести дейли на 9:30. Тебе это подходит. Скажи об этом.",
+          "answer": "I'm fine with 9:30."
+        },
+        {
+          "en": "Your friends want to eat at the Mexican place, not your favorite café. You agree.",
+          "ru": "Друзья хотят пойти в мексиканский ресторан, а не в твоё любимое кафе. Ты не против.",
+          "answer": "Sure, I'm fine with Mexican."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ either option. Let's just decide.",
+          "answer": "I'm fine with either option. Let's just decide.",
+          "ru": "Меня устроит любой вариант. Давайте просто решим."
+        },
+        {
+          "text": "If the client wants a dark theme, I'm ___ with that.",
+          "answer": "If the client wants a dark theme, I'm fine with that.",
+          "ru": "Если клиент хочет тёмную тему — я не против."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the end of an interview, the recruiter says the next round is a take-home task with three days to do it. That's okay for you. Answer.",
+          "ru": "В конце собеседования рекрутер говорит, что следующий этап — домашнее задание на три дня. Тебя это устраивает. Ответь.",
+          "model": "I'm fine with that. Three days should be enough."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say you agree in a calm, natural way.",
+            "ru": "Спокойно и естественно скажи, что согласен."
+          },
+          "source": "Yes, this plan is acceptable for me.",
+          "model": "I'm fine with that."
+        }
+      ],
+      "own": {
+        "en": "Name a change at work or at home that some people don't like, but you're fine with.",
+        "ru": "Назови изменение на работе или дома, которое кому-то не нравится, а тебя устраивает."
+      },
+      "examples": [
+        {
+          "en": "I'm okay with working remotely, but I miss the team sometimes.",
+          "ru": "Меня устраивает удалёнка, но иногда скучаю по команде."
+        },
+        {
+          "en": "— Can we skip the movie and just walk? — I'm totally fine with that.",
+          "ru": "— Может, вместо кино просто погуляем? — Я только за."
+        }
+      ]
+    },
+    {
+      "id": "feelings-and-preferences.its-up-to-you",
+      "kind": "formula",
+      "form": "It's up to you",
+      "variants": ["Up to you", "It's your call"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend asks where to go for dinner. You don't care; she can choose. Answer.",
+          "ru": "Подруга спрашивает, куда пойти ужинать. Тебе всё равно — пусть выбирает она. Ответь.",
+          "answer": "It's up to you. I'm happy with anything."
+        },
+        {
+          "en": "A junior developer asks whether to show a list or a grid on the screen. You want them to decide. Answer.",
+          "ru": "Джуниор спрашивает, сделать на экране список или сетку. Ты хочешь, чтобы он решил сам. Ответь.",
+          "answer": "Both are fine. It's up to you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Should I take the job? — ___. It's your career.",
+          "answer": "— Should I take the job? — It's up to you. It's your career.",
+          "ru": "— Соглашаться на эту работу? — Решать тебе. Это твоя карьера."
+        },
+        {
+          "text": "We can leave now or later. It's ___ to you.",
+          "answer": "We can leave now or later. It's up to you.",
+          "ru": "Можем выехать сейчас или позже. Как скажешь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A guest at your home asks if they should take off their shoes. You don't care either way. Answer.",
+          "ru": "Гость спрашивает, разуваться ли ему. Тебе без разницы. Ответь.",
+          "model": "It's up to you. Whatever's comfortable."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a more natural way.",
+            "ru": "Скажи естественнее."
+          },
+          "source": "You can decide.",
+          "model": "It's up to you."
+        }
+      ],
+      "own": {
+        "en": "Think of a choice you recently left to someone else. Say what it was and use this phrase.",
+        "ru": "Вспомни выбор, который ты недавно оставил за другим человеком. Скажи, что это было, и используй эту фразу."
+      },
+      "examples": [
+        {
+          "en": "— Tea or coffee? — Up to you, whatever's easier.",
+          "ru": "— Чай или кофе? — Как тебе удобнее."
+        },
+        {
+          "en": "It's your call. You know this code better than I do.",
+          "ru": "Решай сам. Ты знаешь этот код лучше меня."
+        }
+      ]
+    }
+  ]
+}

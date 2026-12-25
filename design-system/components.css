@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — компоненты v1.0.0
+ * English Coach Design System — компоненты v1.5.0
  * Только var(--ds-*) из tokens.css: здесь нет «сырых» цветов и px.
  * Именование: .ds-<блок>, .ds-<блок>__<элемент>, .ds-<блок>--<модификатор>.
  * Ширина 30rem в @media — граница «телефон / шире»: в условиях @media переменные CSS не работают.
@@ -174,10 +174,19 @@
 .ds-btn--ghost { background: none; color: var(--ds-color-link); }
 .ds-btn--danger { background: none; color: var(--ds-color-danger); border-color: var(--ds-color-separator); }
 .ds-btn--sm { min-height: var(--ds-size-control-sm); padding: 0 var(--ds-space-3); font-size: var(--ds-text-sm); }
+/* Вход через Google: нейтральная кнопка с логотипом по правилам Google Sign-In */
+.ds-btn--google { background: var(--ds-color-surface); color: var(--ds-color-text); border-color: var(--ds-color-separator); }
+.ds-btn--google::before {
+  content: '';
+  flex: none;
+  width: var(--ds-size-icon-sm);
+  height: var(--ds-size-icon-sm);
+  background: url('icons/google.svg') center / contain no-repeat;
+}
 @media (hover: hover) {
   .ds-btn:hover:not(:disabled) { background: var(--ds-color-accent-hover); }
   .ds-btn--secondary:hover:not(:disabled) { background: var(--ds-color-fill-strong); }
-  .ds-btn--ghost:hover:not(:disabled), .ds-btn--danger:hover:not(:disabled) { background: var(--ds-color-fill); }
+  .ds-btn--ghost:hover:not(:disabled), .ds-btn--danger:hover:not(:disabled), .ds-btn--google:hover:not(:disabled) { background: var(--ds-color-fill); }
 }
 .ds-icon-btn {
   display: inline-flex;
@@ -224,6 +233,81 @@
   cursor: pointer;
 }
 .ds-toggle[aria-pressed="true"] { border-color: transparent; background: var(--ds-color-accent-soft); color: var(--ds-color-link); }
+
+/* Метка неотправленных ответов: видна, пока очередь не ушла на сервер (FR-037) */
+.ds-sync {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ds-space-1);
+  min-height: var(--ds-size-tag);
+  padding: 0 var(--ds-space-2);
+  border-radius: var(--ds-radius-pill);
+  background: var(--ds-color-hard-soft);
+  color: var(--ds-color-hard);
+  font-size: var(--ds-text-xs);
+  font-weight: var(--ds-weight-semibold);
+}
+.ds-sync::before { content: ''; width: var(--ds-space-2); height: var(--ds-space-2); border-radius: var(--ds-radius-round); background: currentColor; }
+
+/* Выбор из списка: нативный select в стиле полей */
+.ds-select {
+  width: 100%;
+  min-height: var(--ds-size-control);
+  padding: 0 var(--ds-space-3);
+  border: var(--ds-size-border) solid var(--ds-color-separator);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-color-surface);
+  color: var(--ds-color-text);
+  font: inherit;
+  font-size: var(--ds-text-base);
+}
+.ds-textarea {
+  width: 100%;
+  min-height: calc(var(--ds-size-control) * 2);
+  padding: var(--ds-space-2) var(--ds-space-3);
+  border: var(--ds-size-border) solid var(--ds-color-separator);
+  border-radius: var(--ds-radius-md);
+  background: var(--ds-color-surface);
+  color: var(--ds-color-text);
+  font: inherit;
+  font-size: var(--ds-text-base);
+  resize: vertical;
+}
+.ds-textarea:focus-visible { outline: var(--ds-size-focus) solid var(--ds-color-focus); outline-offset: var(--ds-space-0-5); }
+.ds-select:focus-visible { outline: var(--ds-size-focus) solid var(--ds-color-focus); outline-offset: var(--ds-space-0-5); }
+.ds-field { display: grid; gap: var(--ds-space-1); }
+.ds-field__label { font-size: var(--ds-text-sm); font-weight: var(--ds-weight-semibold); }
+
+/* Чек-лист самопроверки говорения: пункты-переключатели */
+.ds-checklist { display: grid; gap: var(--ds-space-2); margin: 0; padding: 0; list-style: none; }
+.ds-checklist__item {
+  display: flex;
+  align-items: center;
+  gap: var(--ds-space-3);
+  width: 100%;
+  min-height: var(--ds-size-touch);
+  padding: var(--ds-space-2) var(--ds-space-3);
+  border: var(--ds-size-border) solid var(--ds-color-separator);
+  border-radius: var(--ds-radius-md);
+  background: none;
+  color: var(--ds-color-text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.ds-checklist__item[aria-checked="true"] { border-color: transparent; background: var(--ds-color-good-soft); color: var(--ds-color-good); }
+.ds-checklist__mark {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: var(--ds-size-icon-sm);
+  height: var(--ds-size-icon-sm);
+  border: var(--ds-size-border-strong) solid currentColor;
+  border-radius: var(--ds-radius-sm);
+  font-size: var(--ds-text-xs);
+  line-height: 1;
+}
+.ds-checklist__item[aria-checked="true"] .ds-checklist__mark::after { content: '✓'; font-weight: var(--ds-weight-bold); }
 
 /* ========== Метки ========== */
 .ds-tag {
@@ -374,6 +458,13 @@
 /* ========== Сводки ========== */
 .ds-next { display: flex; flex-direction: column; gap: var(--ds-space-1); }
 .ds-next__when { font-size: var(--ds-text-xl); font-weight: var(--ds-weight-bold); line-height: var(--ds-leading-tight); }
+/* Нагрузка на неделю: столбик на день, высота — через --ds-week (0–100%) */
+.ds-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--ds-space-2); align-items: end; }
+.ds-week__day { display: flex; flex-direction: column; align-items: center; gap: var(--ds-space-1); min-width: 0; font-size: var(--ds-text-xs); color: var(--ds-color-text-muted); }
+.ds-week__day--today { color: var(--ds-color-text); font-weight: var(--ds-weight-semibold); }
+.ds-week__count { font-variant-numeric: tabular-nums; }
+.ds-week__bar { display: flex; align-items: flex-end; width: 100%; height: var(--ds-size-week-bar); border-radius: var(--ds-radius-sm); background: var(--ds-color-fill); overflow: hidden; }
+.ds-week__fill { width: 100%; height: var(--ds-week, 0%); background: var(--ds-color-accent); }
 .ds-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--ds-space-3); }
 .ds-stat { display: flex; flex-direction: column; gap: var(--ds-space-0-5); min-width: 0; }
 .ds-stat__value {

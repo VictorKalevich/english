@@ -1,0 +1,1018 @@
+{
+  "id": "present-continuous-now-and-plans",
+  "stage": 1,
+  "order": 70,
+  "title": {
+    "en": "What's happening now and plans",
+    "ru": "Что происходит сейчас и что уже запланировано"
+  },
+  "benefit": {
+    "en": "Say what you're doing right now, what keeps you busy these days and what's already arranged.",
+    "ru": "Рассказать, чем ты занят прямо сейчас и в последнее время и о чём уже договорился."
+  },
+  "items": [
+    {
+      "id": "present-continuous-now-and-plans.im-working-on",
+      "kind": "pattern",
+      "form": "I'm working on …",
+      "variants": ["I am working on …", "I'm still working on …", "We're working on …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "At the morning stand-up, say which task keeps you busy today.",
+          "ru": "На утреннем дейли скажи, какой задачей ты занят сегодня.",
+          "answer": "Today I'm working on the new login screen."
+        },
+        {
+          "en": "A friend asks why you've been so busy this week. Mention a personal project.",
+          "ru": "Друг спрашивает, почему ты всю неделю такой занятой. Расскажи про личный проект.",
+          "answer": "I'm working on a small app for my running club."
+        },
+        {
+          "en": "Your manager asks about the payment bug. It isn't fixed yet, but you're on it.",
+          "ru": "Менеджер спрашивает про баг с оплатой. Он ещё не исправлен, но ты им уже занимаешься.",
+          "answer": "I'm still working on it. I think I found the cause."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a big refactoring, so I can't take new tasks this week.",
+          "answer": "I'm working on a big refactoring, so I can't take new tasks this week.",
+          "ru": "Я занят большим рефакторингом, так что на этой неделе новые задачи взять не могу."
+        },
+        {
+          "text": "— Can you look at my PR? — Sure, but I'm working ___ something urgent. Give me an hour.",
+          "answer": "— Can you look at my PR? — Sure, but I'm working on something urgent. Give me an hour.",
+          "ru": "— Посмотришь мой PR? — Конечно, но я сейчас делаю срочную задачу. Дай мне час."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about your current project.” Describe it in one or two sentences.",
+          "ru": "На собеседовании: «Расскажите о вашем текущем проекте». Опиши его в одном-двух предложениях.",
+          "model": "Right now I'm working on offline mode for a delivery app, so users can place orders without internet."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you're working on this week — at work, at home or in your studies.",
+        "ru": "Скажи, над чем ты работаешь на этой неделе — на работе, дома или в учёбе."
+      },
+      "examples": [
+        {
+          "en": "We're working on a new design for the settings screen.",
+          "ru": "Мы делаем новый дизайн экрана настроек."
+        },
+        {
+          "en": "I'm working on my English every day. Slowly, but it's getting better.",
+          "ru": "Каждый день занимаюсь английским. Медленно, но становится лучше."
+        },
+        {
+          "en": "— Is the fix ready? — Not yet, I'm still working on it.",
+          "ru": "— Фикс готов? — Ещё нет, я над ним работаю."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.right-now-im",
+      "kind": "pattern",
+      "form": "Right now I'm …",
+      "variants": ["I'm … right now", "Right now we're …", "We're … right now"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use -ing for what's happening now or around now: I'm cooking. Use the simple form for habits and facts: I cook every day. Know, like, want and need usually don't take -ing: I know, not I'm knowing.",
+        "ru": "Форма с -ing — для того, что происходит сейчас: I'm cooking. Простая форма — для привычек и фактов: I cook every day. Know, like, want, need обычно без -ing: I know, а не I'm knowing."
+      },
+      "cues": [
+        {
+          "en": "A friend calls and asks if you can talk. You're in the middle of cooking dinner.",
+          "ru": "Звонит друг и спрашивает, можешь ли ты говорить. Ты как раз готовишь ужин.",
+          "answer": "Right now I'm cooking dinner. Can I call you back in twenty minutes?"
+        },
+        {
+          "en": "A colleague asks if you can pair with him on a task. You're on another call.",
+          "ru": "Коллега спрашивает, можешь ли ты поработать с ним в паре. Ты на другом созвоне.",
+          "answer": "I'm on another call right now. How about in half an hour?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ at the airport, so the connection might be bad.",
+          "answer": "Right now I'm at the airport, so the connection might be bad.",
+          "ru": "Я сейчас в аэропорту, так что связь может быть плохой."
+        },
+        {
+          "text": "I'm driving right ___. I'll text you when I get home.",
+          "answer": "I'm driving right now. I'll text you when I get home.",
+          "ru": "Я сейчас за рулём. Напишу, когда доберусь домой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team lead messages: “Can you take a look at a crash in production?” You're in the middle of building the release.",
+          "ru": "Тимлид пишет: «Можешь глянуть на краш в продакшене?» Ты как раз собираешь релиз.",
+          "model": "Right now I'm building the release, but I can look at the crash right after."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say what's happening now, not what usually happens.",
+            "ru": "Скажи, что происходит сейчас, а не что бывает обычно."
+          },
+          "source": "I work from a café.",
+          "model": "Right now I'm working from a café."
+        }
+      ],
+      "own": {
+        "en": "Describe where you are and what's happening around you right now.",
+        "ru": "Опиши, где ты и что вокруг тебя происходит прямо сейчас."
+      },
+      "examples": [
+        {
+          "en": "Right now I'm testing the app on an old Android phone.",
+          "ru": "Сейчас я тестирую приложение на старом андроиде."
+        },
+        {
+          "en": "We're having dinner right now. Can I call you later?",
+          "ru": "Мы сейчас ужинаем. Можно я перезвоню попозже?"
+        },
+        {
+          "en": "Sorry, I'm in a meeting right now.",
+          "ru": "Извини, я сейчас на встрече."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.im-meeting",
+      "kind": "pattern",
+      "form": "I'm meeting …",
+      "variants": ["I am meeting …", "I'm seeing …", "We're meeting …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For plans that are already arranged — with a time and other people — use -ing: I'm meeting Kate on Friday. Don't use will here: I will meet Kate sounds like a promise or a sudden decision.",
+        "ru": "Для того, о чём уже договорились, — со временем и людьми — используют -ing: I'm meeting Kate on Friday. Will здесь не нужен: I will meet Kate звучит как обещание или внезапное решение."
+      },
+      "cues": [
+        {
+          "en": "A colleague invites you to have lunch together tomorrow. You already have lunch plans with an old friend.",
+          "ru": "Коллега зовёт тебя завтра вместе пообедать. У тебя уже назначен обед со старым другом.",
+          "answer": "Sorry, I'm meeting an old friend for lunch tomorrow."
+        },
+        {
+          "en": "A friend asks about your Saturday. You've already arranged to see your cousin.",
+          "ru": "Друг спрашивает про твою субботу. Ты уже договорился встретиться с двоюродным братом.",
+          "answer": "I'm seeing my cousin on Saturday. We're going hiking."
+        },
+        {
+          "en": "Your manager asks when you'll discuss the new screens with the designer. It's set for Thursday.",
+          "ru": "Менеджер спрашивает, когда ты обсудишь с дизайнером новые экраны. Встреча стоит на четверг.",
+          "answer": "I'm meeting the designer on Thursday at two."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I can't stay late today. ___ my sister at six.",
+          "answer": "I can't stay late today. I'm meeting my sister at six.",
+          "ru": "Сегодня не могу задержаться: в шесть встречаюсь с сестрой."
+        },
+        {
+          "text": "We're ___ the client on Monday to show them the demo.",
+          "answer": "We're meeting the client on Monday to show them the demo.",
+          "ru": "В понедельник у нас встреча с заказчиком: покажем ему демо."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter wants to schedule a call on Wednesday afternoon. At that time you have a final interview with another team.",
+          "ru": "Рекрутер хочет назначить звонок на среду, вторую половину дня. В это время у тебя финальное собеседование с другой командой.",
+          "model": "Wednesday afternoon is hard for me, I'm meeting another team then. Could we do Thursday morning?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it as a plan that's already arranged.",
+            "ru": "Скажи это как план, о котором уже договорились."
+          },
+          "source": "I will meet Tom tomorrow at five.",
+          "model": "I'm meeting Tom tomorrow at five."
+        }
+      ],
+      "own": {
+        "en": "Name a meeting you already have planned this week: who, when and why.",
+        "ru": "Назови встречу, которая у тебя уже запланирована на этой неделе: с кем, когда и зачем."
+      },
+      "examples": [
+        {
+          "en": "I'm meeting a few old colleagues for drinks on Friday.",
+          "ru": "В пятницу встречаюсь с бывшими коллегами — посидим где-нибудь."
+        },
+        {
+          "en": "I'm seeing the dentist tomorrow morning. Not looking forward to it.",
+          "ru": "Завтра утром иду к стоматологу. Не то чтобы жду с нетерпением."
+        },
+        {
+          "en": "We're meeting the product team at three to go over the roadmap.",
+          "ru": "В три у нас встреча с продуктовой командой — пройдёмся по роадмапу."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.what-are-you-doing",
+      "kind": "pattern",
+      "form": "What are you doing …?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "This question can be about now or about plans. Time words decide: What are you doing? — right now. What are you doing tonight? — your plans.",
+        "ru": "Этот вопрос бывает и про «сейчас», и про планы. Решают слова о времени: What are you doing? — прямо сейчас; What are you doing tonight? — какие планы на вечер."
+      },
+      "cues": [
+        {
+          "en": "It's Friday afternoon. Ask a colleague about their plans for Saturday and Sunday.",
+          "ru": "Пятница, вторая половина дня. Спроси коллегу о планах на субботу и воскресенье.",
+          "answer": "So what are you doing this weekend?"
+        },
+        {
+          "en": "You hear strange noises from your roommate's room. Ask about it.",
+          "ru": "Из комнаты соседа доносятся странные звуки. Спроси, в чём дело.",
+          "answer": "Hey, what are you doing in there?"
+        },
+        {
+          "en": "You want to invite a friend to the movies tonight. First, find out about their evening.",
+          "ru": "Ты хочешь позвать друга в кино сегодня. Сначала узнай, какие у него планы на вечер.",
+          "answer": "What are you doing tonight? Want to see a movie?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ after work? We're getting pizza if you want to join.",
+          "answer": "What are you doing after work? We're getting pizza if you want to join.",
+          "ru": "Что делаешь после работы? Мы идём за пиццей, присоединяйся."
+        },
+        {
+          "text": "What are you ___ for the holidays? Going anywhere?",
+          "answer": "What are you doing for the holidays? Going anywhere?",
+          "ru": "Чем займёшься на праздниках? Куда-нибудь едешь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your teammate is pushing commits straight to the main branch on a Friday night. Ask about it — half joking, half worried.",
+          "ru": "Коллега в пятницу вечером пушит коммиты прямо в main. Спроси, в чём дело, — полушутя, полувстревоженно.",
+          "model": "Hey, what are you doing in main on a Friday night? Is everything okay?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend about their plans for tonight or the weekend, then answer the same question yourself.",
+        "ru": "Спроси друга о планах на вечер или на выходные, а потом сам ответь на этот вопрос."
+      },
+      "examples": [
+        {
+          "en": "— What are you doing on Sunday? — Nothing special. Why?",
+          "ru": "— Что делаешь в воскресенье? — Ничего особенного. А что?"
+        },
+        {
+          "en": "What are you doing? You've been staring at that screen for an hour!",
+          "ru": "Что ты там делаешь? Уже час смотришь в этот экран!"
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.are-you-doing-anything",
+      "kind": "pattern",
+      "form": "Are you doing anything …?",
+      "variants": [],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You have an extra ticket for a concert on Saturday. Before you invite a friend, check their plans.",
+          "ru": "У тебя есть лишний билет на концерт в субботу. Прежде чем позвать друга, узнай его планы.",
+          "answer": "Are you doing anything on Saturday? I have an extra ticket for a concert."
+        },
+        {
+          "en": "Your colleague's birthday is next week. Ask about her plans for that day.",
+          "ru": "На следующей неделе у коллеги день рождения. Спроси, какие у неё планы на этот день.",
+          "answer": "Are you doing anything for your birthday?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ tonight? We're having a few people over.",
+          "answer": "Are you doing anything tonight? We're having a few people over.",
+          "ru": "Ты сегодня вечером чем-то занят? У нас соберётся пара друзей."
+        },
+        {
+          "text": "Are you doing ___ after the stand-up? I need help with a merge conflict.",
+          "answer": "Are you doing anything after the stand-up? I need help with a merge conflict.",
+          "ru": "Ты чем-то занят после дейли? Нужна помощь с конфликтом при мерже."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You want to invite a new teammate to lunch with the team on Friday. Ask in a friendly way.",
+          "ru": "Ты хочешь позвать нового коллегу на обед с командой в пятницу. Спроси по-дружески.",
+          "model": "Are you doing anything for lunch on Friday? A few of us are going to a new ramen place."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask someone about their plans for the next holiday, and then say what you're doing.",
+        "ru": "Спроси кого-нибудь о планах на ближайший праздник, а потом расскажи о своих."
+      },
+      "examples": [
+        {
+          "en": "— Are you doing anything this weekend? — Not really. Just resting.",
+          "ru": "— Ты чем-нибудь занят на выходных? — Да нет. Просто отдыхаю."
+        },
+        {
+          "en": "Are you doing anything special for New Year's?",
+          "ru": "Как-то по-особенному встречаешь Новый год?"
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.im-not-doing-anything",
+      "kind": "pattern",
+      "form": "I'm not doing anything …",
+      "variants": ["I am not doing anything …", "I'm not doing much …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks about your Sunday plans. You have none and plan to stay home.",
+          "ru": "Друг спрашивает о твоих планах на воскресенье. Планов нет, ты собираешься сидеть дома.",
+          "answer": "I'm not doing anything on Sunday. Just staying home."
+        },
+        {
+          "en": "A colleague invites you to a meetup tonight. Your evening is free.",
+          "ru": "Коллега зовёт тебя сегодня на митап. Вечер у тебя свободен.",
+          "answer": "Sure! I'm not doing anything tonight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "— Got any plans for the holidays? — No, ___ special. Just relaxing.",
+          "answer": "— Got any plans for the holidays? — No, I'm not doing anything special. Just relaxing.",
+          "ru": "— Есть планы на праздники? — Нет, ничего особенного. Просто отдыхаю."
+        },
+        {
+          "text": "I'm not ___ anything right now, so I can review your code.",
+          "answer": "I'm not doing anything right now, so I can review your code.",
+          "ru": "Я сейчас ничем не занят, так что могу посмотреть твой код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team lead asks if anyone can help test the release this afternoon. You just finished your task.",
+          "ru": "Тимлид спрашивает, может ли кто-нибудь сегодня днём помочь протестировать релиз. Ты только что закончил свою задачу.",
+          "model": "I can help. I'm not doing anything urgent this afternoon."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a free day or evening you have soon and say how you'd like to spend it.",
+        "ru": "Назови ближайший свободный день или вечер и скажи, как хочешь его провести."
+      },
+      "examples": [
+        {
+          "en": "I'm not doing much this weekend. Maybe a long walk.",
+          "ru": "На выходных особо ничем не занят. Может, долго погуляю."
+        },
+        {
+          "en": "I'm not doing anything after six, so call me anytime.",
+          "ru": "После шести я свободен, так что звони когда угодно."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.im-starting",
+      "kind": "pattern",
+      "form": "I'm starting …",
+      "variants": ["I am starting …", "We're starting …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks about your news. You got a new job, and your first day is next Monday.",
+          "ru": "Друг спрашивает, какие у тебя новости. Ты нашёл новую работу, и первый день — в следующий понедельник.",
+          "answer": "Big news: I'm starting a new job next Monday!"
+        },
+        {
+          "en": "A colleague asks what's next for you after this task. It's the notifications feature, from tomorrow.",
+          "ru": "Коллега спрашивает, что у тебя после этой задачи. С завтрашнего дня — фича с уведомлениями.",
+          "answer": "I'm starting the notifications feature tomorrow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a Spanish course in September. Wish me luck!",
+          "answer": "I'm starting a Spanish course in September. Wish me luck!",
+          "ru": "В сентябре начинаю курсы испанского. Пожелай мне удачи!"
+        },
+        {
+          "text": "We're ___ the new sprint on Wednesday, not Monday.",
+          "answer": "We're starting the new sprint on Wednesday, not Monday.",
+          "ru": "Новый спринт мы начинаем в среду, а не в понедельник."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your neighbor asks why there are boxes in the hallway. Renovation work in your apartment begins next week.",
+          "ru": "Сосед спрашивает, откуда в коридоре коробки. Со следующей недели у тебя в квартире ремонт.",
+          "model": "Sorry about the mess! We're starting renovations next week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you're starting soon — a project, a course or a habit — and when.",
+        "ru": "Скажи, что ты скоро начинаешь — проект, курс или привычку — и когда."
+      },
+      "examples": [
+        {
+          "en": "I'm starting the gym again on Monday. For real this time.",
+          "ru": "С понедельника снова иду в спортзал. На этот раз точно."
+        },
+        {
+          "en": "We're starting the move to Kotlin 2 next sprint.",
+          "ru": "В следующем спринте начинаем переход на Kotlin 2."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.im-currently",
+      "kind": "pattern",
+      "form": "I'm currently …",
+      "variants": ["I am currently …", "Currently I'm …", "We're currently …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "A recruiter asks about your job situation. Say where you work now and that you're open to new offers.",
+          "ru": "Рекрутер спрашивает о твоей ситуации с работой. Скажи, где ты сейчас работаешь и что открыт к предложениям.",
+          "answer": "I'm currently working at a logistics company, but I'm open to new opportunities."
+        },
+        {
+          "en": "Someone at a meetup asks about your current project. It's a banking app.",
+          "ru": "На митапе тебя спрашивают о текущем проекте. Это банковское приложение.",
+          "answer": "I'm currently building a banking app with Jetpack Compose."
+        },
+        {
+          "en": "A friend asks about your English. Mention the online course you're taking these months.",
+          "ru": "Друг спрашивает про твой английский. Расскажи про онлайн-курс, который ты проходишь в эти месяцы.",
+          "answer": "I'm currently taking an online course, three times a week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ looking for a remote position as a senior Android developer.",
+          "answer": "I'm currently looking for a remote position as a senior Android developer.",
+          "ru": "Сейчас я ищу удалённую позицию старшего Android-разработчика."
+        },
+        {
+          "text": "We're ___ moving our app from XML to Compose.",
+          "answer": "We're currently moving our app from XML to Compose.",
+          "ru": "Сейчас мы переводим приложение с XML на Compose."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your interview starts with “Tell me about your current role.” Give your role, your team and one main task.",
+          "ru": "Собеседование начинается с «Расскажите о своей текущей роли». Назови роль, команду и одну главную задачу.",
+          "model": "I'm currently a mobile developer in a team of six, and I'm mostly responsible for the payments feature."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what you're currently doing at work or in your studies, and one thing you're learning.",
+        "ru": "Скажи, чем ты сейчас занимаешься на работе или в учёбе и что новое осваиваешь."
+      },
+      "examples": [
+        {
+          "en": "I'm currently between jobs, so I have time for side projects.",
+          "ru": "Сейчас я между работами, так что есть время на свои проекты."
+        },
+        {
+          "en": "We're currently hiring two more Android developers.",
+          "ru": "Сейчас мы ищем ещё двух Android-разработчиков."
+        },
+        {
+          "en": "I'm currently reading a book about clean code. It's pretty good.",
+          "ru": "Сейчас читаю книгу про чистый код. Неплохая."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.im-trying-to",
+      "kind": "pattern",
+      "form": "I'm trying to …",
+      "variants": ["I am trying to …", "We're trying to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "I'm trying to … is about now or this period: I'm trying to fix this bug. I try to … is a habit: I try to go to bed early.",
+        "ru": "I'm trying to … — про «сейчас» или нынешний период: I'm trying to fix this bug. I try to … — про привычку: I try to go to bed early."
+      },
+      "cues": [
+        {
+          "en": "A teammate asks why you look so focused. You've been fighting a bug for an hour.",
+          "ru": "Коллега спрашивает, почему ты такой сосредоточенный. Ты уже час воюешь с багом.",
+          "answer": "I'm trying to fix this crash. It only happens on one phone."
+        },
+        {
+          "en": "A friend offers you a beer. Explain that drinking less is your goal these weeks.",
+          "ru": "Друг предлагает тебе пиво. Объясни, что в эти недели у тебя цель — пить меньше.",
+          "answer": "No, thanks. I'm trying to drink less these days."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ understand how this old code works. Nobody wrote any comments.",
+          "answer": "I'm trying to understand how this old code works. Nobody wrote any comments.",
+          "ru": "Пытаюсь понять, как работает этот старый код. Комментариев никто не писал."
+        },
+        {
+          "text": "Shh, I'm trying ___ concentrate.",
+          "answer": "Shh, I'm trying to concentrate.",
+          "ru": "Тихо, я пытаюсь сосредоточиться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, your manager asks why the release is late. Explain that the team is busy with a payments problem before the release.",
+          "ru": "На созвоне менеджер спрашивает, почему задерживается релиз. Объясни, что команда сейчас бьётся над проблемой с платежами.",
+          "model": "We're trying to fix a payments issue before we release. It should be ready tomorrow."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Talk about this period of your life, not about a habit.",
+            "ru": "Скажи о нынешнем периоде, а не о привычке."
+          },
+          "source": "I try to call my parents more.",
+          "model": "I'm trying to call my parents more these days."
+        }
+      ],
+      "own": {
+        "en": "Say what you're trying to do or change in your life right now.",
+        "ru": "Скажи, чего ты сейчас пытаешься добиться или что хочешь изменить в своей жизни."
+      },
+      "examples": [
+        {
+          "en": "I'm trying to save money for a new laptop.",
+          "ru": "Я коплю на новый ноутбук."
+        },
+        {
+          "en": "We're trying to make the app start faster.",
+          "ru": "Мы пытаемся ускорить запуск приложения."
+        },
+        {
+          "en": "Sorry, I'm trying to listen to the meeting.",
+          "ru": "Извини, я пытаюсь слушать, что говорят на встрече."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.are-you-still",
+      "kind": "pattern",
+      "form": "Are you still …?",
+      "variants": ["Is … still …?"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You meet an old friend. Last time you talked, she worked at a bank. Ask if that's still true.",
+          "ru": "Ты встречаешь старую знакомую. Когда вы говорили в прошлый раз, она работала в банке. Спроси, так ли это до сих пор.",
+          "answer": "Are you still working at the bank?"
+        },
+        {
+          "en": "A teammate took a task two days ago. Ask if they're busy with it or done.",
+          "ru": "Коллега взял задачу два дня назад. Спроси, занят ли он ею или уже закончил.",
+          "answer": "Are you still working on the search screen, or is it done?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ living in the same place, near the park?",
+          "answer": "Are you still living in the same place, near the park?",
+          "ru": "Ты всё там же живёшь, у парка?"
+        },
+        {
+          "text": "Are you ___ on the call? I can't hear anything.",
+          "answer": "Are you still on the call? I can't hear anything.",
+          "ru": "Ты ещё на звонке? Ничего не слышно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter told you about a job a month ago. Now you're interested. Call back and check if the position is open.",
+          "ru": "Месяц назад рекрутер рассказал тебе о вакансии. Теперь тебе интересно. Перезвони и узнай, открыта ли ещё позиция.",
+          "model": "Hi, we talked last month about the Android role. Are you still looking for someone?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone you haven't talked to in a while. Ask them about something from their life back then.",
+        "ru": "Вспомни человека, с которым давно не общался. Спроси его о чём-то из его тогдашней жизни."
+      },
+      "examples": [
+        {
+          "en": "Are you still playing in that band?",
+          "ru": "Ты всё ещё играешь в той группе?"
+        },
+        {
+          "en": "Is the bug still happening after the update?",
+          "ru": "Баг всё ещё воспроизводится после обновления?"
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.whats-going-on",
+      "kind": "formula",
+      "form": "What's going on?",
+      "variants": ["What is going on?"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You join a call and everyone looks worried. Ask about it.",
+          "ru": "Ты подключаешься к созвону, а все выглядят встревоженными. Спроси, в чём дело.",
+          "answer": "Hi everyone. What's going on?"
+        },
+        {
+          "en": "The build was green an hour ago, and now all the tests fail. Ask your teammate.",
+          "ru": "Час назад сборка была зелёной, а теперь все тесты падают. Спроси коллегу.",
+          "answer": "What's going on with the build? Everything was green an hour ago."
+        },
+        {
+          "en": "You hear shouting in the street. Ask your neighbor.",
+          "ru": "С улицы доносятся крики. Спроси соседа.",
+          "answer": "What's going on out there?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ with the app? It keeps freezing on my phone.",
+          "answer": "What's going on with the app? It keeps freezing on my phone.",
+          "ru": "Что творится с приложением? У меня на телефоне оно всё время зависает."
+        },
+        {
+          "text": "Hey! What's going ___ with you these days?",
+          "answer": "Hey! What's going on with you these days?",
+          "ru": "Привет! Как у тебя вообще дела?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "On Monday morning you see forty new messages in the team chat. Ask a colleague on a quick call.",
+          "ru": "В понедельник утром ты видишь сорок новых сообщений в командном чате. Спроси коллегу на коротком созвоне.",
+          "model": "Morning! What's going on? I see forty new messages in the chat."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend or colleague about their life or work with this question, and add one detail about yours.",
+        "ru": "Спроси этим вопросом друга или коллегу о его жизни или работе и добавь одну деталь о своей."
+      },
+      "examples": [
+        {
+          "en": "What's going on? Why is everyone in the kitchen?",
+          "ru": "Что происходит? Почему все на кухне?"
+        },
+        {
+          "en": "I don't know what's going on with my phone. The battery dies by noon.",
+          "ru": "Не знаю, что творится с телефоном: к обеду батарея садится."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.im-running-late",
+      "kind": "formula",
+      "form": "I'm running late",
+      "variants": ["I am running late", "I'm running … late", "We're running … late"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're stuck in traffic and will be about ten minutes late for dinner with a friend. Call them.",
+          "ru": "Ты застрял в пробке и опоздаешь на ужин с другом минут на десять. Позвони ему.",
+          "answer": "Hey, I'm running about ten minutes late. Traffic is crazy."
+        },
+        {
+          "en": "Your previous meeting is taking longer, and you'll join the next call a bit later. Send a quick voice message.",
+          "ru": "Предыдущая встреча затягивается, и на следующий созвон ты подключишься чуть позже. Отправь короткое голосовое.",
+          "answer": "Hi all, I'm running a bit late. Start without me, I'll join in five."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Sorry, ___. The train is stuck.",
+          "answer": "Sorry, I'm running late. The train is stuck.",
+          "ru": "Прости, опаздываю. Поезд застрял."
+        },
+        {
+          "text": "I'm running a few minutes ___ — save me a seat!",
+          "answer": "I'm running a few minutes late — save me a seat!",
+          "ru": "Опаздываю на пару минут — займи мне место!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your online interview starts in five minutes, but your laptop is installing updates and won't start. Call the recruiter.",
+          "ru": "Онлайн-собеседование через пять минут, а ноутбук устанавливает обновления и не включается. Позвони рекрутеру.",
+          "model": "Hi, I'm so sorry, I'm running a few minutes late. My laptop is installing updates. I'll join as soon as I can."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you're late for something today. Call and explain how late you'll be and why.",
+        "ru": "Представь, что сегодня куда-то опаздываешь. Позвони и объясни, на сколько и почему."
+      },
+      "examples": [
+        {
+          "en": "We're running a little late, so let's skip the demo today.",
+          "ru": "Мы немного выбиваемся из графика, так что демо сегодня пропустим."
+        },
+        {
+          "en": "I'm running late again. My bus just didn't show up.",
+          "ru": "Я опять опаздываю. Автобус просто не пришёл."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.these-days-im",
+      "kind": "pattern",
+      "form": "These days I'm …",
+      "variants": ["I'm … these days", "These days we're …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "An old friend asks what's new in your life. Mention a new hobby — for example, cooking Thai food.",
+          "ru": "Старый друг спрашивает, что у тебя нового. Расскажи о новом увлечении — например, ты учишься готовить тайскую еду.",
+          "answer": "These days I'm learning to cook Thai food. It's harder than it looks."
+        },
+        {
+          "en": "A former colleague asks if you still work late a lot. Your life is calmer in this period.",
+          "ru": "Бывший коллега спрашивает, засиживаешься ли ты всё так же допоздна. Сейчас у тебя жизнь поспокойнее.",
+          "answer": "Not anymore. These days I'm done by six."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ running a lot more. I feel great.",
+          "answer": "These days I'm running a lot more. I feel great.",
+          "ru": "Последнее время я гораздо больше бегаю. Чувствую себя отлично."
+        },
+        {
+          "text": "I'm reading a lot about AI ___. It's changing so fast.",
+          "answer": "I'm reading a lot about AI these days. It's changing so fast.",
+          "ru": "Я сейчас много читаю про ИИ. Там всё так быстро меняется."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What keeps you busy outside of work?” Mention what you're doing in this period of your life.",
+          "ru": "На собеседовании: «Чем вы заняты вне работы?» Расскажи, чем занимаешься в этот период жизни.",
+          "model": "These days I'm working on a small open-source library and improving my English."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Say what's new in your life these days — a habit, a project or a hobby.",
+        "ru": "Расскажи, что у тебя нового в последнее время — привычка, проект или хобби."
+      },
+      "examples": [
+        {
+          "en": "These days I'm helping with the iOS version too.",
+          "ru": "Сейчас я помогаю ещё и с iOS-версией."
+        },
+        {
+          "en": "I'm sleeping much better these days. No phone in bed.",
+          "ru": "Последнее время сплю гораздо лучше. Без телефона в кровати."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.its-getting",
+      "kind": "pattern",
+      "form": "It's getting …",
+      "variants": ["It is getting …", "Things are getting …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Getting + adjective shows a change in progress: It's getting cold. My English is getting better. Where Russian has one verb (холодает, темнеет), English says it's getting cold, it's getting dark.",
+        "ru": "Getting + прилагательное показывает изменение в процессе: It's getting cold. My English is getting better. Где по-русски один глагол (холодает, темнеет), по-английски — it's getting cold, it's getting dark."
+      },
+      "cues": [
+        {
+          "en": "You're at a friend's place in the evening. You look at the clock and think it's time to go home soon.",
+          "ru": "Ты вечером в гостях у друга. Смотришь на часы и думаешь, что скоро пора домой.",
+          "answer": "Wow, it's getting late. I should go soon."
+        },
+        {
+          "en": "A friend asks how your new job is going. The first weeks were hard, but now it's easier.",
+          "ru": "Друг спрашивает, как дела на новой работе. Первые недели было тяжело, а теперь легче.",
+          "answer": "It was hard at first, but it's getting easier."
+        },
+        {
+          "en": "You look out the window on an October evening. Comment on the weather.",
+          "ru": "Октябрьский вечер, ты смотришь в окно. Скажи что-нибудь о погоде.",
+          "answer": "It's getting cold. Winter is coming."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Let's turn on the light. ___ dark in here.",
+          "answer": "Let's turn on the light. It's getting dark in here.",
+          "ru": "Давай включим свет. Тут уже темно."
+        },
+        {
+          "text": "Things are getting ___ at work. We finally hired two more people.",
+          "answer": "Things are getting better at work. We finally hired two more people.",
+          "ru": "На работе становится лучше: наконец наняли ещё двух человек."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a retro, you want to say that the build is slower every week and testing small changes is becoming hard.",
+          "ru": "На ретро ты хочешь сказать, что сборка с каждой неделей всё медленнее и проверять мелкие правки становится тяжело.",
+          "model": "Our build is getting really slow. It's getting hard to test even small changes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name something in your life that's changing right now — for better or for worse.",
+        "ru": "Назови что-то в своей жизни, что сейчас меняется — к лучшему или к худшему."
+      },
+      "examples": [
+        {
+          "en": "My English is getting better. I understand most of the meetings now.",
+          "ru": "Мой английский становится лучше: теперь я понимаю большую часть созвонов."
+        },
+        {
+          "en": "It's getting expensive to eat out in this city.",
+          "ru": "Есть в ресторанах в этом городе становится дорого."
+        },
+        {
+          "en": "Hurry up, it's getting late!",
+          "ru": "Давай быстрее, уже поздно!"
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.im-having",
+      "kind": "pattern",
+      "form": "I'm having …",
+      "variants": ["I am having …", "We're having …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "When have means own, don't use -ing: I have a car, not I'm having a car. When it means eat, drink or experience, -ing is fine: I'm having lunch, I'm having a great time, I'm having trouble with the build.",
+        "ru": "Если have значит «владеть», -ing не нужен: I have a car, а не I'm having a car. Если «есть», «пить» или «переживать» — можно с -ing: I'm having lunch, I'm having a great time, I'm having trouble with the build."
+      },
+      "cues": [
+        {
+          "en": "A colleague calls you at 1 p.m. You're eating in a café.",
+          "ru": "Коллега звонит тебе в час дня. Ты ешь в кафе.",
+          "answer": "Hi, I'm having lunch right now. Can I call you back?"
+        },
+        {
+          "en": "A friend asks how your vacation is going. You love it.",
+          "ru": "Друг спрашивает, как проходит твой отпуск. Тебе очень нравится.",
+          "answer": "I'm having a great time! The weather is perfect."
+        },
+        {
+          "en": "The app won't build on your laptop. Tell the team on a call that you need help.",
+          "ru": "Приложение не собирается у тебя на ноутбуке. Скажи команде на созвоне, что нужна помощь.",
+          "answer": "I'm having trouble with the build. Can someone help me?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a hard time with this test. It fails only on the CI server.",
+          "answer": "I'm having a hard time with this test. It fails only on the CI server.",
+          "ru": "С этим тестом у меня беда: он падает только на CI-сервере."
+        },
+        {
+          "text": "We're ___ a small party on Saturday. Want to come?",
+          "answer": "We're having a small party on Saturday. Want to come?",
+          "ru": "В субботу у нас небольшая вечеринка. Придёшь?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team lead asks how your first week is going. Say it's good, but there are problems with the VPN.",
+          "ru": "Тимлид спрашивает, как проходит твоя первая неделя. Скажи, что всё хорошо, но есть проблемы с VPN.",
+          "model": "It's going well, thanks! I'm having some trouble with the VPN, though."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it's happening right now.",
+            "ru": "Скажи, что это происходит прямо сейчас."
+          },
+          "source": "I have lunch at one.",
+          "model": "I'm having lunch right now."
+        }
+      ],
+      "own": {
+        "en": "Say how your day or week is going: use this phrase for one good or one bad thing.",
+        "ru": "Скажи, как проходит твой день или неделя: расскажи с этой фразой об одном хорошем или плохом моменте."
+      },
+      "examples": [
+        {
+          "en": "I'm having coffee with a friend. Can we talk later?",
+          "ru": "Я пью кофе с другом. Можем поговорить позже?"
+        },
+        {
+          "en": "We're having problems with notifications on some older phones.",
+          "ru": "У нас проблемы с уведомлениями на некоторых старых телефонах."
+        },
+        {
+          "en": "I'm having a really busy week.",
+          "ru": "У меня очень загруженная неделя."
+        }
+      ]
+    },
+    {
+      "id": "present-continuous-now-and-plans.were-releasing",
+      "kind": "pattern",
+      "form": "We're releasing …",
+      "variants": ["We are releasing …", "We're shipping …", "We're launching …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks when your app update comes out. It's planned for Thursday.",
+          "ru": "Друг спрашивает, когда выйдет обновление твоего приложения. Оно запланировано на четверг.",
+          "answer": "We're releasing it on Thursday. Fingers crossed."
+        },
+        {
+          "en": "The support team asks when users will get the fix for the login bug. It's in tomorrow's version.",
+          "ru": "Поддержка спрашивает, когда пользователи получат исправление бага со входом. Оно войдёт в завтрашнюю версию.",
+          "answer": "We're shipping the fix tomorrow, in version 3.2."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the new design next week, so expect some feedback from users.",
+          "answer": "We're releasing the new design next week, so expect some feedback from users.",
+          "ru": "Новый дизайн выходит на следующей неделе, так что ждите отзывов от пользователей."
+        },
+        {
+          "text": "We're ___ the tablet version in the spring.",
+          "answer": "We're launching the tablet version in the spring.",
+          "ru": "Весной мы запускаем версию для планшетов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask about the status of your current project. A big version comes out at the end of the month.",
+          "ru": "На собеседовании спрашивают, на какой стадии твой текущий проект. В конце месяца выходит большая версия.",
+          "model": "We're releasing a big update at the end of the month, so right now we're mostly testing and fixing bugs."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Talk about something that your team, company or friends are launching soon.",
+        "ru": "Расскажи, что скоро выпускает или запускает твоя команда, компания или знакомые."
+      },
+      "examples": [
+        {
+          "en": "We're releasing on Tuesday, so no big changes after Friday.",
+          "ru": "Релиз во вторник, так что после пятницы никаких крупных изменений."
+        },
+        {
+          "en": "We're shipping dark mode in the next version.",
+          "ru": "В следующей версии выкатываем тёмную тему."
+        }
+      ]
+    }
+  ]
+}

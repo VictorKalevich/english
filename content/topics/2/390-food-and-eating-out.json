@@ -1,0 +1,1449 @@
+{
+  "id": "food-and-eating-out",
+  "stage": 2,
+  "order": 390,
+  "title": {
+    "en": "Food and eating out",
+    "ru": "Еда и рестораны"
+  },
+  "benefit": {
+    "en": "Book a table, order, ask for the check, invite people for a meal — and talk about what you love, hate and cook.",
+    "ru": "Забронировать столик, сделать заказ, попросить счёт, позвать поесть — и рассказать, что ты любишь, терпеть не можешь и готовишь."
+  },
+  "items": [
+    {
+      "id": "food-and-eating-out.grab-a-bite",
+      "kind": "collocation",
+      "form": "grab a bite",
+      "variants": [
+        "grab a bite to eat",
+        "grabbed a bite",
+        "grabbing a bite",
+        "grab something to eat",
+        "grab lunch",
+        "grab a coffee",
+        "grab some lunch"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Informal: eat something quick. The same verb works with grab lunch, grab a coffee. Not for a formal dinner.",
+        "ru": "Разговорное «перекусить на скорую руку». Так же: grab lunch, grab a coffee. Для торжественного ужина не подходит."
+      },
+      "cues": [
+        {
+          "en": "You and a colleague have thirty minutes between meetings, and you're both hungry. Suggest a quick meal at the place downstairs.",
+          "ru": "У вас с коллегой полчаса между встречами, и оба голодны. Предложи быстро поесть в кафе внизу.",
+          "answer": "We have half an hour. Want to grab a bite downstairs?"
+        },
+        {
+          "en": "Your friend calls: where are you? You stopped at a gas station to eat something quickly on the way to her place.",
+          "ru": "Звонит подруга: ты где? По дороге к ней ты остановился на заправке, чтобы быстро поесть.",
+          "answer": "I stopped to grab a bite. I'll be there in twenty minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The movie starts at eight, so let's ___ before it. Maybe just a sandwich.",
+          "answer": "The movie starts at eight, so let's grab a bite before it. Maybe just a sandwich.",
+          "ru": "Фильм начинается в восемь, давай перед ним перекусим. Хотя бы бутербродом."
+        },
+        {
+          "text": "We grabbed a ___ to eat at the station and ran for the train.",
+          "answer": "We grabbed a bite to eat at the station and ran for the train.",
+          "ru": "Мы перекусили на вокзале и побежали на поезд."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a meetup, you want to continue talking with a developer who works at an interesting company. Invite him for something simple to eat.",
+          "ru": "После митапа ты хочешь продолжить разговор с разработчиком из интересной компании. Позови его поесть чего-нибудь простого.",
+          "model": "I really liked your talk. A few of us are going to grab a bite nearby. Do you want to join?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Where do you go when you need to eat something fast near your home or office? What do you get?",
+        "ru": "Куда ты идёшь, когда надо быстро поесть недалеко от дома или офиса? Что берёшь?"
+      },
+      "examples": [
+        {
+          "en": "I didn't have time to grab a bite all day.",
+          "ru": "Я за весь день не успел даже перекусить."
+        },
+        {
+          "en": "Let's grab lunch next week and catch up.",
+          "ru": "Давай на следующей неделе пообедаем и поболтаем."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.eat-out",
+      "kind": "phrasal",
+      "form": "eat out",
+      "variants": ["ate out", "eating out", "eats out", "eaten out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Have a meal at a café or restaurant, not at home. No object: not “eat out pizza”. The opposite is eat in or stay in.",
+        "ru": "Есть не дома, а в кафе или ресторане. Дополнения нет: не eat out pizza. Наоборот — eat in, stay in."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how often you cook. Almost never: you go to cafés and restaurants four times a week.",
+          "ru": "Друг спрашивает, часто ли ты готовишь. Почти никогда: четыре раза в неделю ты ходишь по кафе и ресторанам.",
+          "answer": "Almost never. I eat out four times a week."
+        },
+        {
+          "en": "It's Friday, the fridge is empty, and nobody wants to stand at the stove. Suggest a restaurant to your family.",
+          "ru": "Пятница, холодильник пустой, и никто не хочет стоять у плиты. Предложи семье ресторан.",
+          "answer": "Nobody wants to cook. Let's eat out tonight!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Since the baby was born, we rarely ___, because it's easier to have dinner at home.",
+          "answer": "Since the baby was born, we rarely eat out, because it's easier to have dinner at home.",
+          "ru": "С тех пор как родился малыш, мы редко ходим в рестораны: проще поужинать дома."
+        },
+        {
+          "text": "I saved two hundred dollars last month because I stopped eating ___ and cooked for myself.",
+          "answer": "I saved two hundred dollars last month because I stopped eating out and cooked for myself.",
+          "ru": "В прошлом месяце я сэкономил двести долларов: перестал ходить по кафе и готовил сам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A relocation manager asks about your monthly costs in your city. Restaurants are cheap there, so you hardly cook. Explain.",
+          "ru": "Менеджер по релокации спрашивает о твоих ежемесячных расходах. Рестораны в городе недорогие, поэтому ты почти не готовишь. Объясни.",
+          "model": "I spend about three hundred a month on food. Restaurants are cheap here, so I eat out a lot."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How often do you go to restaurants, and what's your favorite place? Why do you like it?",
+        "ru": "Как часто ты ходишь в рестораны и какое место у тебя любимое? Чем оно тебе нравится?"
+      },
+      "examples": [
+        {
+          "en": "We ate out every night on vacation.",
+          "ru": "В отпуске мы каждый вечер ужинали в ресторанах."
+        },
+        {
+          "en": "Eating out with three kids is a challenge.",
+          "ru": "Поход в ресторан с тремя детьми — испытание."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.im-starving",
+      "kind": "formula",
+      "form": "I'm starving",
+      "variants": ["I am starving", "I was starving", "we're starving", "you must be starving", "starving"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Informal for “very hungry”. Not very starving; say absolutely starving. About real hunger in the world, the word is serious.",
+        "ru": "Разговорное «умираю с голоду». Very starving не говорят, только absolutely starving. О настоящем голоде в мире слово звучит серьёзно."
+      },
+      "cues": [
+        {
+          "en": "You haven't eaten since breakfast, and it's eight in the evening. You come home and smell soup. What do you say?",
+          "ru": "Ты не ел с завтрака, а уже восемь вечера. Приходишь домой, пахнет супом. Что ты скажешь?",
+          "answer": "Is that soup? I'm starving!"
+        },
+        {
+          "en": "A friend asks if you want to eat before or after the museum. You can't wait any longer, your stomach is making noises.",
+          "ru": "Друг спрашивает, поедим до музея или после. Ждать ты больше не можешь, в животе урчит.",
+          "answer": "Before, please. I'm starving."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When's dinner? ___. I only had an apple today.",
+          "answer": "When's dinner? I'm starving. I only had an apple today.",
+          "ru": "Когда ужин? Умираю с голоду. Я сегодня съел одно яблоко."
+        },
+        {
+          "text": "You flew for ten hours without any food? You must be ___! Sit down, I'll make you an omelet.",
+          "answer": "You flew for ten hours without any food? You must be starving! Sit down, I'll make you an omelet.",
+          "ru": "Ты десять часов летел без еды? Ты, наверное, умираешь с голоду! Садись, сделаю тебе омлет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's two o'clock, the planning meeting is still going on, and nobody has had lunch. Joke a little and ask for a break.",
+          "ru": "Два часа дня, планирование всё идёт, а обеда ни у кого не было. Пошути немного и попроси перерыв.",
+          "model": "Can we take a break? I'm starving, and I'm starting to estimate everything in pizzas."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you were really, really hungry. Where were you, and what did you eat in the end?",
+        "ru": "Расскажи, когда ты был по-настоящему голоден. Где это было и что ты в итоге съел?"
+      },
+      "examples": [
+        {
+          "en": "The kids are starving after swimming.",
+          "ru": "Дети после бассейна умирают с голоду."
+        },
+        {
+          "en": "I'm starving. Is there anything in the fridge?",
+          "ru": "Умираю с голоду. В холодильнике есть что-нибудь?"
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.im-full",
+      "kind": "formula",
+      "form": "I'm full",
+      "variants": ["I am full", "I'm so full", "I'm really full", "I was full", "I was so full"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A polite way to stop eating: Thanks, I'm full. It was delicious. I'm stuffed is stronger and more informal.",
+        "ru": "Вежливо отказаться от добавки: Thanks, I'm full. It was delicious. Сильнее и разговорнее — I'm stuffed («объелся»)."
+      },
+      "cues": [
+        {
+          "en": "Your friend's mother offers you a third plate of pasta. It's delicious, but you can't eat any more. Refuse politely.",
+          "ru": "Мама друга предлагает тебе третью тарелку пасты. Очень вкусно, но больше в тебя не влезет. Вежливо откажись.",
+          "answer": "It's delicious, but I'm full. Thank you!"
+        },
+        {
+          "en": "The waiter asks if you'd like dessert. You've just finished a huge steak, and there's no room left.",
+          "ru": "Официант спрашивает, будешь ли ты десерт. Ты только что съел огромный стейк, и места не осталось.",
+          "answer": "No, thanks. I'm really full."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, but I'll still try a small piece of that cake. It looks too good.",
+          "answer": "I'm full, but I'll still try a small piece of that cake. It looks too good.",
+          "ru": "Я наелся, но маленький кусочек торта всё равно попробую: уж больно хорошо выглядит."
+        },
+        {
+          "text": "I was so ___ after Thanksgiving dinner that I couldn't get up from the couch.",
+          "answer": "I was so full after Thanksgiving dinner that I couldn't get up from the couch.",
+          "ru": "После ужина на День благодарения я так наелся, что не мог встать с дивана."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're a guest at your boss's home. His wife made five dishes and wants you to try them all. You can't eat more, but you don't want to hurt her.",
+          "ru": "Ты в гостях у начальника. Его жена приготовила пять блюд и хочет, чтобы ты попробовал все. Больше ты не съешь, но обидеть её не хочется.",
+          "model": "Everything was amazing, really, but I'm so full. Could I take a little of the pie home?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You're visiting friends, and they keep putting food on your plate. Stop them nicely.",
+        "ru": "Ты в гостях, и тебе всё время подкладывают еду. Мягко останови хозяев."
+      },
+      "examples": [
+        {
+          "en": "I'm full. Do you want my fries?",
+          "ru": "Я наелся. Хочешь мою картошку?"
+        },
+        {
+          "en": "I can't finish this. I'm full.",
+          "ru": "Не могу доесть. Я сыт."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.make-a-reservation",
+      "kind": "collocation",
+      "form": "make a reservation",
+      "variants": [
+        "made a reservation",
+        "making a reservation",
+        "have a reservation",
+        "had a reservation",
+        "a reservation"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Make a reservation = book a table or a room. At the door of the restaurant: I have a reservation under Kim.",
+        "ru": "Make a reservation — забронировать столик или номер. На входе в ресторан: I have a reservation under Kim — «У меня забронировано на фамилию Ким»."
+      },
+      "cues": [
+        {
+          "en": "You call a popular restaurant because you want a table for Saturday at seven. Start the conversation.",
+          "ru": "Ты звонишь в популярный ресторан, потому что хочешь столик на субботу в семь. Начни разговор.",
+          "answer": "Hi, I'd like to make a reservation for Saturday at seven."
+        },
+        {
+          "en": "You come to a restaurant where you booked a table yesterday. The hostess asks how she can help you.",
+          "ru": "Ты приходишь в ресторан, где вчера заказал столик. Хостес спрашивает, чем помочь.",
+          "answer": "Hi, I have a reservation for two, under Sokolov."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That sushi bar is always full on Fridays, so I called and ___ for eight o'clock.",
+          "answer": "That sushi bar is always full on Fridays, so I called and made a reservation for eight o'clock.",
+          "ru": "Этот суши-бар по пятницам всегда забит, так что я позвонил и забронировал столик на восемь."
+        },
+        {
+          "text": "Do you have a ___, sir? I'm afraid all our tables are booked tonight.",
+          "answer": "Do you have a reservation, sir? I'm afraid all our tables are booked tonight.",
+          "ru": "Вы бронировали столик? Боюсь, сегодня всё занято."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You booked a table for four, but two more friends are coming. Call the restaurant and ask to change it.",
+          "ru": "Ты забронировал столик на четверых, но придут ещё двое друзей. Позвони в ресторан и попроси изменить бронь.",
+          "model": "Hi, I made a reservation for four tonight, under Novak. Could you make it six, please?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it politely on the phone.",
+            "ru": "Скажи это вежливо по телефону."
+          },
+          "source": "I want a table at nine tonight.",
+          "model": "Hi, could I make a reservation for nine tonight, please?"
+        }
+      ],
+      "own": {
+        "en": "Call your favorite restaurant: say the day, the time, how many people, and one special wish.",
+        "ru": "Позвони в любимый ресторан: назови день, время, сколько человек и одно особое пожелание."
+      },
+      "examples": [
+        {
+          "en": "You can make a reservation on their website.",
+          "ru": "Забронировать столик можно на их сайте."
+        },
+        {
+          "en": "We had a reservation, but they gave our table away.",
+          "ru": "У нас была бронь, но столик отдали другим."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.a-table-for",
+      "kind": "survival",
+      "form": "a table for …",
+      "variants": ["table for …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You walk into a café with your wife and your son. The hostess smiles at you. Tell her what you need.",
+          "ru": "Ты заходишь в кафе с женой и сыном. Хостес тебе улыбается. Скажи, что вам нужно.",
+          "answer": "Hi! A table for three, please."
+        },
+        {
+          "en": "It's a warm evening, and you're with your girlfriend. You'd like to sit outside. Ask the waiter.",
+          "ru": "Тёплый вечер, ты с девушкой. Вам хочется сесть на улице. Спроси официанта.",
+          "answer": "Do you have a table for two outside?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Good evening! Could we get ___ five, somewhere quiet?",
+          "answer": "Good evening! Could we get a table for five, somewhere quiet?",
+          "ru": "Добрый вечер! Можно нам столик на пятерых, где потише?"
+        },
+        {
+          "text": "“Just a ___ for one?” asked the waiter. “Yes, I'm eating alone tonight.”",
+          "answer": "“Just a table for one?” asked the waiter. “Yes, I'm eating alone tonight.”",
+          "ru": "«Столик на одного?» — спросил официант. «Да, сегодня я ужинаю один»."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your whole team, eight people, walks into a pizza place without a booking. Ask if there's space, and say you can wait.",
+          "ru": "Вы всей командой, восемь человек, заходите в пиццерию без брони. Спроси, есть ли места, и скажи, что готовы подождать.",
+          "model": "Hi, we don't have a reservation. Is there any chance of a table for eight? We're happy to wait."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You walk into a restaurant with your friends. Say how many of you there are and where you'd like to sit.",
+        "ru": "Ты заходишь в ресторан с друзьями. Скажи, сколько вас и где хотите сесть."
+      },
+      "examples": [
+        {
+          "en": "A table for four by the window, if possible.",
+          "ru": "Столик на четверых у окна, если можно."
+        },
+        {
+          "en": "It's a thirty-minute wait for a table for two.",
+          "ru": "Столик на двоих нужно ждать полчаса."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.could-i-get",
+      "kind": "formula",
+      "form": "Could I get …?",
+      "variants": ["Could I get", "Can I get", "Could we get some", "Could we get another"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The most natural way to order in the US: Could I get / Can I get…? I want… sounds rude. Give me… is for close friends only.",
+        "ru": "Самый естественный способ заказать в США: Could I get / Can I get…? I want… звучит грубо, а Give me… — только для своих."
+      },
+      "cues": [
+        {
+          "en": "The waiter is ready to take your order. You want the tomato soup and a green salad. Order politely.",
+          "ru": "Официант готов принять заказ. Ты хочешь томатный суп и зелёный салат. Закажи вежливо.",
+          "answer": "Could I get the tomato soup and a green salad, please?"
+        },
+        {
+          "en": "Your fork fell on the floor. Speak to the waiter.",
+          "ru": "Вилка упала на пол. Обратись к официанту.",
+          "answer": "Excuse me, could I get another fork, please?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a large cappuccino with oat milk, please? And a croissant.",
+          "answer": "Could I get a large cappuccino with oat milk, please? And a croissant.",
+          "ru": "Можно большой капучино на овсяном молоке? И круассан."
+        },
+        {
+          "text": "This steak is almost raw. Could I ___ it cooked a little more, please?",
+          "answer": "This steak is almost raw. Could I get it cooked a little more, please?",
+          "ru": "Стейк почти сырой. Можно его ещё немного прожарить?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're ordering a burger but don't eat onions, and you'd like a salad, not fries. Tell the waiter everything in one polite question.",
+          "ru": "Ты заказываешь бургер, но лук не ешь, а вместо картошки хочешь салат. Скажи всё официанту одним вежливым вопросом.",
+          "model": "Could I get the cheeseburger without onions, and a side salad instead of fries?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the order polite.",
+            "ru": "Сделай заказ вежливым."
+          },
+          "source": "I want a black coffee and the check.",
+          "model": "Could I get a black coffee and the check, please?"
+        }
+      ],
+      "own": {
+        "en": "Order your perfect breakfast at an American diner: food, drink, and one special request.",
+        "ru": "Закажи идеальный завтрак в американской закусочной: еду, напиток и одно особое пожелание."
+      },
+      "examples": [
+        {
+          "en": "Could I get some ice, please?",
+          "ru": "Можно мне льда?"
+        },
+        {
+          "en": "Can I get a slice of the apple pie?",
+          "ru": "Можно кусочек яблочного пирога?"
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.what-do-you-recommend",
+      "kind": "survival",
+      "form": "What do you recommend?",
+      "variants": [
+        "What would you recommend?",
+        "What would you recommend",
+        "What do you recommend",
+        "do you recommend"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Recommend + a thing: I recommend the fish. Not “recommend me”: say Can you recommend a good wine?",
+        "ru": "Recommend + что: I recommend the fish. Recommend me something — частая ошибка; говори Can you recommend a good wine?"
+      },
+      "cues": [
+        {
+          "en": "The menu has eighty dishes, and you know none of them. Ask the waitress for her advice.",
+          "ru": "В меню восемьдесят блюд, и ни одного знакомого. Попроси совета у официантки.",
+          "answer": "Everything looks good. What do you recommend?"
+        },
+        {
+          "en": "You're in a wine shop. You're cooking fish tonight and don't know which bottle to choose. Ask the seller.",
+          "ru": "Ты в винном магазине. Вечером готовишь рыбу и не знаешь, какую бутылку выбрать. Спроси продавца.",
+          "answer": "I'm making fish tonight. What would you recommend?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's my first time at a Korean restaurant. ___? I don't like spicy food.",
+          "answer": "It's my first time at a Korean restaurant. What do you recommend? I don't like spicy food.",
+          "ru": "Я впервые в корейском ресторане. Что посоветуете? Острое я не люблю."
+        },
+        {
+          "text": "You know this city well. What would you ___ for a quiet dinner?",
+          "answer": "You know this city well. What would you recommend for a quiet dinner?",
+          "ru": "Ты хорошо знаешь этот город. Что посоветуешь для спокойного ужина?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've just joined a team, and there are ten books about Kotlin on the shelf. Ask a senior colleague which one to read first.",
+          "ru": "Ты только пришёл в команду, а на полке десять книг о Kotlin. Спроси старшего коллегу, какую прочитать первой.",
+          "model": "I'd like to learn more about coroutines. What do you recommend? Is there one book I should start with?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You're at a café in a new country. Tell the waiter what you like and ask for advice.",
+        "ru": "Ты в кафе в новой для себя стране. Расскажи официанту, что любишь, и попроси совета."
+      },
+      "examples": [
+        {
+          "en": "What do you recommend for a vegetarian?",
+          "ru": "Что посоветуете вегетарианцу?"
+        },
+        {
+          "en": "So many ice cream flavors! What do you recommend?",
+          "ru": "Сколько сортов мороженого! Что посоветуете?"
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.for-here-or-to-go",
+      "kind": "survival",
+      "form": "For here or to go?",
+      "variants": ["for here", "to go"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The cashier asks: For here or to go? Answer: For here, please or To go, please. British English: eat in or take away.",
+        "ru": "На кассе спросят: For here or to go? — «Здесь или с собой?» Отвечай: For here, please или To go, please. В Британии — eat in or take away."
+      },
+      "cues": [
+        {
+          "en": "You work at a coffee shop. A customer has ordered a latte. You need to know if you should use a real cup or a paper one.",
+          "ru": "Ты работаешь в кофейне. Клиент заказал латте. Тебе нужно понять, наливать в чашку или в бумажный стакан.",
+          "answer": "One latte. For here or to go?"
+        },
+        {
+          "en": "You're buying two burritos, and you want to eat them at home. Tell the cashier.",
+          "ru": "Ты покупаешь два буррито и хочешь съесть их дома. Скажи кассиру.",
+          "answer": "Two chicken burritos to go, please."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "“Is that ___?” “To go, please. I'm in a hurry.”",
+          "answer": "“Is that for here or to go?” “To go, please. I'm in a hurry.”",
+          "ru": "«Вам здесь или с собой?» — «С собой, пожалуйста. Я спешу»."
+        },
+        {
+          "text": "One green tea for ___, please. I'm going to sit by the window and work.",
+          "answer": "One green tea for here, please. I'm going to sit by the window and work.",
+          "ru": "Зелёный чай, я выпью здесь. Сяду у окна и поработаю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You ate only half of your pasta at a restaurant. You'd like to take the rest home. Ask the waiter.",
+          "ru": "В ресторане ты съел только половину пасты. Остальное хочешь забрать домой. Спроси официанта.",
+          "model": "It was great, but it's too much for me. Could I get this to go?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You're at the counter of a coffee shop. Order something and say if you'll stay or leave with it.",
+        "ru": "Ты у стойки в кофейне. Закажи что-нибудь и скажи, останешься или заберёшь с собой."
+      },
+      "examples": [
+        {
+          "en": "Can I get a coffee to go?",
+          "ru": "Можно кофе с собой?"
+        },
+        {
+          "en": "I ordered it for here, but I have to run. Can you put it in a paper cup?",
+          "ru": "Я просил здесь, но надо бежать. Перельёте в бумажный стакан?"
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.could-we-get-the-check",
+      "kind": "survival",
+      "form": "Could we get the check?",
+      "variants": [
+        "Could I get the check",
+        "Could we get the check",
+        "Can we get the check",
+        "Can I get the check",
+        "get the check",
+        "the check, please"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In American restaurants, it's the check. In British English, the bill. A store gives you a receipt, not a check.",
+        "ru": "В американском ресторане счёт — the check, в британском — the bill. Чек из магазина — a receipt, а не a check."
+      },
+      "cues": [
+        {
+          "en": "You and your friends have finished dinner. You'd like to pay and go. Catch the waiter's eye.",
+          "ru": "Вы с друзьями поужинали. Хотите расплатиться и уйти. Обратись к официанту.",
+          "answer": "Excuse me, could we get the check, please?"
+        },
+        {
+          "en": "You're having lunch alone, and your next meeting is in ten minutes. You need to pay fast.",
+          "ru": "Ты обедаешь один, и через десять минут у тебя встреча. Тебе нужно быстро заплатить.",
+          "answer": "Sorry, I'm in a hurry. Could I get the check, please?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're ready to pay. ___, please?",
+          "answer": "We're ready to pay. Could we get the check, please?",
+          "ru": "Мы готовы расплатиться. Можно счёт?"
+        },
+        {
+          "text": "No dessert for me, thanks. Can I get the ___? I'll pay by card.",
+          "answer": "No dessert for me, thanks. Can I get the check? I'll pay by card.",
+          "ru": "Десерт не буду, спасибо. Можно счёт? Оплачу картой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The waiter brought the bill, but there's a bottle of wine on it that you didn't order. Point it out politely.",
+          "ru": "Официант принёс счёт, а в нём бутылка вина, которую вы не заказывали. Вежливо обрати на это внимание.",
+          "model": "I think there's a mistake. We didn't order any wine. Could we get the check without it, please?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it politely to the waiter.",
+            "ru": "Скажи это официанту вежливо."
+          },
+          "source": "We want to pay now.",
+          "model": "Excuse me, could we get the check, please?"
+        }
+      ],
+      "own": {
+        "en": "Dinner is over. Tell the waiter how it was, and ask to pay.",
+        "ru": "Ужин окончен. Скажи официанту, понравилось ли тебе, и попроси счёт."
+      },
+      "examples": [
+        {
+          "en": "Could we get the check when you have a second?",
+          "ru": "Можно нам счёт, когда у вас будет минутка?"
+        },
+        {
+          "en": "Just the check, please. We're all set.",
+          "ru": "Только счёт, пожалуйста. Больше ничего не нужно."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.leave-a-tip",
+      "kind": "collocation",
+      "form": "leave a tip",
+      "variants": [
+        "left a tip",
+        "leaving a tip",
+        "leave a big tip",
+        "left a big tip",
+        "leave a twenty-percent tip",
+        "a tip"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "In the US, people normally leave 18–20 percent at a restaurant with waiters. You can also tip somebody: Did you tip the driver?",
+        "ru": "В США в ресторане с официантами обычно оставляют 18–20 процентов. Можно и глаголом: Did you tip the driver? — «Ты оставил водителю чаевые?»"
+      },
+      "cues": [
+        {
+          "en": "You're visiting New York for the first time. Ask a friend who lives there about extra money for the waiter.",
+          "ru": "Ты впервые в Нью-Йорке. Спроси друга, который там живёт, про деньги сверх счёта для официанта.",
+          "answer": "How much of a tip should I leave here?"
+        },
+        {
+          "en": "The waitress was wonderful with your noisy kids. You want to give her some extra money. Tell your wife.",
+          "ru": "Официантка замечательно справилась с вашими шумными детьми. Ты хочешь оставить ей денег сверх счёта. Скажи жене.",
+          "answer": "She was so nice to the kids. Let's leave a big tip."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The service was terrible, so we didn't ___. We just paid for the food and left.",
+          "answer": "The service was terrible, so we didn't leave a tip. We just paid for the food and left.",
+          "ru": "Обслуживание было ужасным, так что чаевых мы не оставили. Просто заплатили за еду и ушли."
+        },
+        {
+          "text": "In Japan, you don't need to leave a ___. The waiter may even run after you to return the money.",
+          "answer": "In Japan, you don't need to leave a tip. The waiter may even run after you to return the money.",
+          "ru": "В Японии чаевые оставлять не нужно. Официант может даже побежать за тобой, чтобы вернуть деньги."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An American colleague is coming to your country and asks how it works in restaurants there: do people give extra money to waiters? Explain.",
+          "ru": "К тебе в страну едет американский коллега и спрашивает, как у вас в ресторанах: принято ли давать деньги официантам? Объясни.",
+          "model": "You don't have to, but it's nice to leave a tip if you liked the service. Ten percent is totally fine here."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When do you give extra money to a waiter, a driver or a courier? How much?",
+        "ru": "Когда ты даёшь официанту, водителю или курьеру деньги сверху? Сколько?"
+      },
+      "examples": [
+        {
+          "en": "We always leave a tip in cash.",
+          "ru": "Чаевые мы всегда оставляем наличными."
+        },
+        {
+          "en": "Don't forget to leave a tip for the tour guide.",
+          "ru": "Не забудь оставить чаевые экскурсоводу."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.order-in",
+      "kind": "phrasal",
+      "form": "order in",
+      "variants": ["ordered in", "ordering in", "orders in", "order takeout", "ordered takeout"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Order food to your home: Let's order in. With the food, say order a pizza. Takeout is food you pick up or get delivered.",
+        "ru": "Заказать еду домой: Let's order in. Если называешь блюдо — просто order a pizza. Takeout — еда навынос или с доставкой."
+      },
+      "cues": [
+        {
+          "en": "It's raining, you're both tired, and nobody wants to cook or go anywhere. Suggest getting Thai food delivered.",
+          "ru": "Идёт дождь, вы оба устали, и никто не хочет ни готовить, ни куда-то идти. Предложи доставку тайской еды.",
+          "answer": "Let's just order in tonight. How about Thai?"
+        },
+        {
+          "en": "A friend asks what you ate while your kitchen was being repaired. A courier came every evening.",
+          "ru": "Друг спрашивает, что вы ели, пока ремонтировали кухню. Каждый вечер приезжал курьер.",
+          "answer": "We ordered in every night for a month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We were too tired to go to a restaurant, so we ___ and ate noodles in front of the TV.",
+          "answer": "We were too tired to go to a restaurant, so we ordered in and ate noodles in front of the TV.",
+          "ru": "Мы слишком устали, чтобы идти в ресторан, поэтому заказали доставку и ели лапшу перед телевизором."
+        },
+        {
+          "text": "Should we cook, go out, or order ___? There's a new pizza place that delivers in twenty minutes.",
+          "answer": "Should we cook, go out, or order in? There's a new pizza place that delivers in twenty minutes.",
+          "ru": "Приготовим, пойдём куда-нибудь или закажем домой? Открылась новая пиццерия, доставляют за двадцать минут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The team is staying late to fix a release. It's seven, and nobody has eaten. You're the team lead. Suggest food for everybody.",
+          "ru": "Команда задержалась, чтобы починить релиз. Семь вечера, никто не ел. Ты тимлид. Предложи всем поесть.",
+          "model": "Guys, let's order in. Pizza or sushi? Tell me what you want, and the company will pay for it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How often do you get food delivered? What's your usual order?",
+        "ru": "Как часто ты заказываешь доставку еды? Что обычно берёшь?"
+      },
+      "examples": [
+        {
+          "en": "On Fridays, we order in and watch a movie.",
+          "ru": "По пятницам мы заказываем еду домой и смотрим кино."
+        },
+        {
+          "en": "I don't feel like cooking. Can we order in?",
+          "ru": "Мне не хочется готовить. Может, закажем что-нибудь домой?"
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.home-cooked",
+      "kind": "collocation",
+      "form": "a home-cooked meal",
+      "variants": ["home-cooked meal", "home-cooked meals", "home-cooked food", "home-cooked"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You've been on a business trip for two weeks, eating at hotels and airports. Tell your wife what you're dreaming of.",
+          "ru": "Ты две недели в командировке, ешь в отелях и аэропортах. Скажи жене, о чём мечтаешь.",
+          "answer": "I'm so tired of restaurants. I just want a home-cooked meal."
+        },
+        {
+          "en": "A foreign colleague is alone in your city and eats only fast food. Invite him for dinner at your place, made in your kitchen.",
+          "ru": "Иностранный коллега один в твоём городе и ест только фастфуд. Пригласи его к себе на ужин, приготовленный на твоей кухне.",
+          "answer": "Come over on Sunday. You need a real home-cooked meal!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After a month of cafeteria food at the camp, the kids were happy to get ___ from Grandma.",
+          "answer": "After a month of cafeteria food at the camp, the kids were happy to get a home-cooked meal from Grandma.",
+          "ru": "После месяца столовской еды в лагере дети были рады домашней бабушкиной еде."
+        },
+        {
+          "text": "This little café is famous for its home-___ food: soups and pies like your mom makes.",
+          "answer": "This little café is famous for its home-cooked food: soups and pies like your mom makes.",
+          "ru": "Это маленькое кафе славится домашней едой: супами и пирогами, как у мамы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your new neighbors have just moved in. Their kitchen isn't ready, and they have two small kids. Bring them dinner and say a few words.",
+          "ru": "Новые соседи только что въехали. Кухня у них не готова, а детей двое. Принеси им ужин и скажи пару слов.",
+          "model": "Welcome to the building! I thought you might like a home-cooked meal. It's just chicken and potatoes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What food from your childhood kitchen do you miss most? Who made it?",
+        "ru": "По какому блюду из детства ты скучаешь больше всего? Кто его готовил?"
+      },
+      "examples": [
+        {
+          "en": "Nothing smells better than a home-cooked meal.",
+          "ru": "Ничто не пахнет лучше домашней еды."
+        },
+        {
+          "en": "Home-cooked food is cheaper and usually better for you.",
+          "ru": "Домашняя еда дешевле и обычно полезнее."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.leftovers",
+      "kind": "collocation",
+      "form": "leftovers",
+      "variants": ["leftover pizza", "leftover"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Food that stays after a meal. Always plural as a noun: eat leftovers. Before another noun, no s: leftover pizza.",
+        "ru": "Еда, оставшаяся после обеда или праздника. Существительное — всегда во множественном числе: eat leftovers. Перед другим словом — без s: leftover pizza."
+      },
+      "cues": [
+        {
+          "en": "There's a lot of food in the fridge from last night's party. Your son asks what's for lunch.",
+          "ru": "В холодильнике полно еды со вчерашней вечеринки. Сын спрашивает, что на обед.",
+          "answer": "We're having leftovers. There's plenty of chicken from last night."
+        },
+        {
+          "en": "Your guests are leaving, and half of the cake is still on the table. You can't finish it alone. Offer it to them.",
+          "ru": "Гости уходят, а на столе ещё половина торта. Один ты его не съешь. Предложи им.",
+          "answer": "Please take some leftovers home. I can't eat all this cake!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I never buy lunch at work. I just bring ___ from dinner and heat them up.",
+          "answer": "I never buy lunch at work. I just bring leftovers from dinner and heat them up.",
+          "ru": "Я никогда не покупаю обед на работе. Просто приношу то, что осталось от ужина, и разогреваю."
+        },
+        {
+          "text": "Cold ___ pizza for breakfast is the best thing about the morning after a party.",
+          "answer": "Cold leftover pizza for breakfast is the best thing about the morning after a party.",
+          "ru": "Холодная вчерашняя пицца на завтрак — лучшее, что есть в утре после вечеринки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a company event, there are twenty untouched sandwiches. A colleague wants to throw them away. Suggest something better.",
+          "ru": "После корпоратива осталось двадцать нетронутых бутербродов. Коллега хочет их выбросить. Предложи вариант получше.",
+          "model": "Don't throw them away! Let's put the leftovers in the office kitchen and post in the chat. They'll be gone in ten minutes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you usually do with food that you didn't finish? Is there a dish that tastes better the next day?",
+        "ru": "Что ты обычно делаешь с едой, которую не доел? Есть ли блюдо, которое на следующий день вкуснее?"
+      },
+      "examples": [
+        {
+          "en": "She made a great soup from leftovers.",
+          "ru": "Из остатков она сварила отличный суп."
+        },
+        {
+          "en": "There won't be any leftovers. Everyone's hungry.",
+          "ru": "Ничего не останется: все голодные."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.sweet-tooth",
+      "kind": "idiom",
+      "form": "have a sweet tooth",
+      "variants": [
+        "has a sweet tooth",
+        "had a sweet tooth",
+        "I've got a sweet tooth",
+        "having a sweet tooth",
+        "a sweet tooth"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Love sugary food. Always singular: a sweet tooth, not “sweet teeth”.",
+        "ru": "«Быть сладкоежкой». Всегда в единственном числе: a sweet tooth, не sweet teeth."
+      },
+      "cues": [
+        {
+          "en": "A colleague sees chocolate, cookies and candy on your desk and laughs. Explain with a smile.",
+          "ru": "Коллега видит у тебя на столе шоколад, печенье и конфеты и смеётся. Объясни с улыбкой.",
+          "answer": "What can I say? I have a sweet tooth."
+        },
+        {
+          "en": "You're choosing a gift for your aunt. She can't live without cakes and chocolate. Suggest a box of candy to your sister.",
+          "ru": "Вы выбираете подарок тёте. Она жить не может без тортов и шоколада. Предложи сестре коробку конфет.",
+          "answer": "She has a sweet tooth, so let's get her a big box of chocolates."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My dad ___: he hides cookies all over the house, and Mom finds them.",
+          "answer": "My dad has a sweet tooth: he hides cookies all over the house, and Mom finds them.",
+          "ru": "Папа сладкоежка: прячет печенье по всему дому, а мама находит."
+        },
+        {
+          "text": "I don't have a sweet ___. I'd choose cheese over cake any day.",
+          "answer": "I don't have a sweet tooth. I'd choose cheese over cake any day.",
+          "ru": "Я не сладкоежка. Я всегда выберу сыр, а не торт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend is on a diet and asks you not to buy ice cream for the weekend. You love desserts. Agree, but make a joke.",
+          "ru": "Подруга на диете и просит не покупать мороженое на выходные. Ты обожаешь десерты. Согласись, но пошути.",
+          "model": "That's going to be hard, because I have a sweet tooth. Okay, no ice cream, but I'm keeping my chocolate."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you like desserts, or do you prefer salty snacks? What can't you say no to?",
+        "ru": "Ты любишь десерты или предпочитаешь солёное? Перед чем не можешь устоять?"
+      },
+      "examples": [
+        {
+          "en": "If you have a sweet tooth, try the honey cake.",
+          "ru": "Если ты сладкоежка, попробуй медовик."
+        },
+        {
+          "en": "All three kids have a sweet tooth, just like their mom.",
+          "ru": "Все трое детей — сладкоежки, все в маму."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.i-dont-eat",
+      "kind": "pattern",
+      "form": "I don't eat …",
+      "variants": ["I do not eat …", "doesn't eat …", "don't eat …"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The simplest way to talk about your diet: I don't eat meat. Labels work too: I'm a vegetarian, I'm vegan. For a medical reason, say I can't have dairy.",
+        "ru": "Самый простой способ сказать об ограничениях: I don't eat meat. Или словом: I'm a vegetarian, I'm vegan. По здоровью — I can't have dairy."
+      },
+      "cues": [
+        {
+          "en": "You're a vegetarian. A friend is planning a barbecue and asks what to buy for you. Tell him about meat.",
+          "ru": "Ты вегетарианец. Друг готовит барбекю и спрашивает, что для тебя купить. Скажи про мясо.",
+          "answer": "I don't eat meat, but I love grilled vegetables."
+        },
+        {
+          "en": "You and your wife are ordering one big pizza. Pork is off the list for her. Tell the waiter.",
+          "ru": "Вы с женой заказываете одну большую пиццу. Свинину она исключила. Скажи официанту.",
+          "answer": "My wife doesn't eat pork. Is there a pizza without it?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ fish. I just can't stand the smell. Is there anything with chicken?",
+          "answer": "I don't eat fish. I just can't stand the smell. Is there anything with chicken?",
+          "ru": "Я не ем рыбу: просто не выношу запах. Есть что-нибудь с курицей?"
+        },
+        {
+          "text": "He's vegan, so he doesn't ___ eggs or cheese either.",
+          "answer": "He's vegan, so he doesn't eat eggs or cheese either.",
+          "ru": "Он веган, поэтому ни яиц, ни сыра тоже не ест."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The company is ordering lunch for a two-day workshop and asks about special wishes. You avoid dairy and pork. Answer the organizer.",
+          "ru": "Компания заказывает обеды на двухдневный воркшоп и спрашивает про особые пожелания. Ты избегаешь молочного и свинины. Ответь организатору.",
+          "model": "Thanks for asking! I don't eat pork or dairy. Everything else is fine."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What food do you avoid, and why? Explain it to a host who's cooking for you.",
+        "ru": "Каких продуктов ты избегаешь и почему? Объясни это хозяину, который для тебя готовит."
+      },
+      "examples": [
+        {
+          "en": "I don't eat after eight in the evening.",
+          "ru": "После восьми вечера я не ем."
+        },
+        {
+          "en": "My brother doesn't eat anything green.",
+          "ru": "Мой брат не ест ничего зелёного."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.acquired-taste",
+      "kind": "idiom",
+      "form": "It's an acquired taste",
+      "variants": ["an acquired taste"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "You don't like it at first, but you may love it after a few tries: blue cheese, olives, jazz. It's also a polite way to say “I don't like it”.",
+        "ru": "То, что нравится не сразу, а распробовав: сыр с плесенью, оливки, джаз. Ещё это вежливый способ сказать «мне не нравится»."
+      },
+      "cues": [
+        {
+          "en": "Your guest tries kvass for the first time and makes a face. Tell her that most people learn to love it slowly.",
+          "ru": "Гостья впервые пробует квас и морщится. Скажи ей, что большинство привыкает к нему и любит не сразу.",
+          "answer": "Don't worry, it's an acquired taste. Try it again tomorrow!"
+        },
+        {
+          "en": "A friend asks if you like the strange new music his band plays. You don't, but you want to be polite and leave some hope.",
+          "ru": "Друг спрашивает, нравится ли тебе странная новая музыка его группы. Не нравится, но хочется быть вежливым и оставить надежду.",
+          "answer": "It's interesting! I think it's an acquired taste."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I hated olives as a kid, and now I eat them every day. ___, I guess.",
+          "answer": "I hated olives as a kid, and now I eat them every day. It's an acquired taste, I guess.",
+          "ru": "В детстве я терпеть не мог оливки, а теперь ем каждый день. Видимо, их надо распробовать."
+        },
+        {
+          "text": "Black coffee without sugar is an acquired ___. It took me a year to enjoy it.",
+          "answer": "Black coffee without sugar is an acquired taste. It took me a year to enjoy it.",
+          "ru": "Чёрный кофе без сахара — это на любителя. Я полюбил его только через год."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A foreign friend sees herring with beets and mayonnaise on your holiday table and looks afraid. Encourage her to try it, but be honest.",
+          "ru": "Иностранная подруга видит на твоём праздничном столе селёдку под шубой и пугается. Уговори её попробовать, но честно.",
+          "model": "I know it looks strange, and it's an acquired taste. Try a tiny bit. If you hate it, there's plenty of chicken."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you hate at first but love now? It can be food, music, a sport, or a programming language.",
+        "ru": "Что ты сначала терпеть не мог, а теперь любишь? Это может быть еда, музыка, спорт или язык программирования."
+      },
+      "examples": [
+        {
+          "en": "His sense of humor is an acquired taste.",
+          "ru": "Его чувство юмора — на любителя."
+        },
+        {
+          "en": "Blue cheese is an acquired taste.",
+          "ru": "Сыр с плесенью нравится не сразу."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.help-yourself",
+      "kind": "formula",
+      "form": "Help yourself",
+      "variants": ["Help yourselves", "help yourself to …", "helped myself to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "“Take what you want, don't ask.” To many people: Help yourselves. With the thing, add to: Help yourself to some tea.",
+        "ru": "«Угощайся, бери сам». Нескольким людям — Help yourselves. Чем именно — с to: Help yourself to some tea."
+      },
+      "cues": [
+        {
+          "en": "A friend has come over. There's a bowl of fruit on the table. Tell him he can take as much as he wants without asking.",
+          "ru": "К тебе зашёл друг. На столе ваза с фруктами. Скажи, что он может брать сколько хочет, не спрашивая.",
+          "answer": "There's fruit on the table. Help yourself!"
+        },
+        {
+          "en": "Your guests are standing shyly next to a table full of food. Invite them all to start.",
+          "ru": "Гости робко стоят у накрытого стола. Пригласи всех начинать.",
+          "answer": "Please don't be shy. Help yourselves, everyone!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "“Can I have some more water?” “Of course, ___. The bottle's right there.”",
+          "answer": "“Can I have some more water?” “Of course, help yourself. The bottle's right there.”",
+          "ru": "«Можно ещё воды?» — «Конечно, наливай. Бутылка вон там»."
+        },
+        {
+          "text": "Help yourself ___ coffee and snacks. The kitchen is at the end of the hall.",
+          "answer": "Help yourself to coffee and snacks. The kitchen is at the end of the hall.",
+          "ru": "Берите кофе и перекусы, не стесняйтесь. Кухня в конце коридора."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's a new developer's first day. You're showing her the office kitchen: coffee, cookies, fruit, all free. What do you say?",
+          "ru": "У новой коллеги первый рабочий день. Ты показываешь ей кухню в офисе: кофе, печенье, фрукты — всё бесплатно. Что ты скажешь?",
+          "model": "This is the kitchen. Help yourself to anything here. The coffee machine is a bit moody, but the coffee is good."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Friends are at your place. Tell them what food and drinks there are, and invite them to take what they like.",
+        "ru": "У тебя дома друзья. Расскажи, что есть из еды и напитков, и предложи брать что нравится."
+      },
+      "examples": [
+        {
+          "en": "I helped myself to a second piece. I hope that's okay.",
+          "ru": "Я сам взял второй кусок. Надеюсь, ничего страшного."
+        },
+        {
+          "en": "The cookies are for everybody. Help yourself.",
+          "ru": "Печенье для всех. Угощайся."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.hits-the-spot",
+      "kind": "idiom",
+      "form": "It hits the spot",
+      "variants": ["hits the spot", "hit the spot", "really hit the spot"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Said about food or drink that is exactly what you needed right now. Often in the past, after a meal: That really hit the spot.",
+        "ru": "О еде или напитке, который пришёлся как раз кстати: «то, что надо». Часто в прошедшем, когда уже поел: That really hit the spot."
+      },
+      "cues": [
+        {
+          "en": "You came in from the cold, and your friend gave you hot soup. It was exactly what you needed. Thank her.",
+          "ru": "Ты пришёл с мороза, и подруга налила тебе горячего супа. Это было именно то, что нужно. Поблагодари её.",
+          "answer": "Thank you! That soup really hit the spot."
+        },
+        {
+          "en": "It's a very hot day, and you're drinking ice-cold lemonade after a long bike ride. Say how perfect it is right now.",
+          "ru": "Очень жаркий день, после долгой поездки на велосипеде ты пьёшь ледяной лимонад. Скажи, как он сейчас идеален.",
+          "answer": "Ah, cold lemonade. It hits the spot!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I was cold, wet, and hungry, so that bowl of ramen really ___.",
+          "answer": "I was cold, wet, and hungry, so that bowl of ramen really hit the spot.",
+          "ru": "Я замёрз, промок и проголодался, так что эта миска рамена пришлась как нельзя кстати."
+        },
+        {
+          "text": "Nothing hits the ___ like watermelon on a hot day.",
+          "answer": "Nothing hits the spot like watermelon on a hot day.",
+          "ru": "В жару нет ничего лучше арбуза."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You and your friends have climbed a mountain. At the top, you open a thermos of tea and sandwiches. React after the first bite.",
+          "ru": "Вы с друзьями поднялись на гору. Наверху ты открываешь термос с чаем и бутерброды. Что скажешь после первого кусочка?",
+          "model": "Wow, this hits the spot! I think it's the best sandwich I've ever had."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What food or drink is exactly right for you after a long, cold day?",
+        "ru": "Какая еда или напиток — самое то после долгого холодного дня?"
+      },
+      "examples": [
+        {
+          "en": "That breakfast hit the spot.",
+          "ru": "Завтрак был то, что надо."
+        },
+        {
+          "en": "Sometimes just bread and butter hits the spot.",
+          "ru": "Иногда простой хлеб с маслом — самое оно."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.go-bad",
+      "kind": "collocation",
+      "form": "go bad",
+      "variants": ["went bad", "gone bad", "goes bad", "going bad"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Food goes bad when it's too old to eat. Go here means “become”. For milk, people also say go sour.",
+        "ru": "«Испортиться» — о еде. Go здесь значит «стать». О молоке говорят ещё go sour — «скиснуть»."
+      },
+      "cues": [
+        {
+          "en": "You open the milk, and it smells terrible. Stop your brother before he pours it into his coffee.",
+          "ru": "Ты открываешь молоко, и оно ужасно пахнет. Останови брата, пока он не налил его в кофе.",
+          "answer": "Don't use that milk! It's gone bad."
+        },
+        {
+          "en": "You're leaving for two weeks, and there's fresh fish and salad in the fridge. Suggest giving the food to a neighbor and say why.",
+          "ru": "Ты уезжаешь на две недели, а в холодильнике свежая рыба и салат. Предложи отдать еду соседке и скажи почему.",
+          "answer": "Let's give it to Mrs. Miller, or it'll go bad."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Put the chicken in the fridge, or it will ___ in this heat.",
+          "answer": "Put the chicken in the fridge, or it will go bad in this heat.",
+          "ru": "Убери курицу в холодильник, а то в такую жару она испортится."
+        },
+        {
+          "text": "We bought too many bananas, and half of them went ___ before we could eat them.",
+          "answer": "We bought too many bananas, and half of them went bad before we could eat them.",
+          "ru": "Мы купили слишком много бананов, и половина испортилась, прежде чем мы успели их съесть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You share an apartment with two people. There's old, smelly food in the fridge, and it isn't yours. Speak up without a fight.",
+          "ru": "Ты снимаешь квартиру с двумя соседями. В холодильнике старая вонючая еда, и она не твоя. Скажи об этом без ссоры.",
+          "model": "Hey, guys, some of the food in the fridge has gone bad. Could everyone check their shelf tonight?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What food do you often throw away because it got too old? How could you avoid it?",
+        "ru": "Какую еду ты часто выбрасываешь, потому что она испортилась? Как этого избежать?"
+      },
+      "examples": [
+        {
+          "en": "Honey never goes bad.",
+          "ru": "Мёд никогда не портится."
+        },
+        {
+          "en": "Smell this. Has it gone bad?",
+          "ru": "Понюхай. Это не испортилось?"
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.picky-eater",
+      "kind": "collocation",
+      "form": "a picky eater",
+      "variants": ["picky eater", "picky eaters", "such a picky eater"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Picky = you like very few things and say no to the rest: picky about food, picky about clothes. British English: fussy.",
+        "ru": "Picky — привередливый: picky about food, picky about clothes. В Британии чаще fussy."
+      },
+      "cues": [
+        {
+          "en": "Your friend's daughter is coming to you for dinner. She likes only plain pasta and refuses everything else. How does her father warn you?",
+          "ru": "К вам на ужин придёт дочка друга. Она ест только макароны без ничего и отказывается от всего остального. Как её отец тебя предупредит?",
+          "answer": "Don't cook anything special. She's a picky eater."
+        },
+        {
+          "en": "A host asks if there's any food you don't like. You're easy: you eat everything. Reassure her.",
+          "ru": "Хозяйка спрашивает, нет ли продуктов, которые ты не любишь. С тобой просто: ты ешь всё. Успокой её.",
+          "answer": "Don't worry, I'm not a picky eater. I like everything."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "As a kid, I was ___: no soup, no fish, no vegetables, just bread and cheese.",
+          "answer": "As a kid, I was a picky eater: no soup, no fish, no vegetables, just bread and cheese.",
+          "ru": "В детстве я был страшно привередлив в еде: ни супа, ни рыбы, ни овощей, только хлеб с сыром."
+        },
+        {
+          "text": "Our cat is such a ___ eater that she only accepts one brand of food.",
+          "answer": "Our cat is such a picky eater that she only accepts one brand of food.",
+          "ru": "Наша кошка такая привереда, что признаёт корм только одной марки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're choosing a restaurant for a team dinner of ten people. Some of them refuse a lot of foods. Suggest a place where everyone will find something.",
+          "ru": "Ты выбираешь ресторан для ужина командой, вас десять. Некоторые много чего не едят. Предложи место, где каждый найдёт что-то для себя.",
+          "model": "We have a few picky eaters, so let's choose a place with a big menu. The Italian one has pizza, salads, and fish."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Were you difficult about food as a child? What did you refuse to eat, and do you eat it now?",
+        "ru": "Ты в детстве привередничал в еде? От чего отказывался и ешь ли это сейчас?"
+      },
+      "examples": [
+        {
+          "en": "Cooking for a picky eater takes patience.",
+          "ru": "Готовить для привереды — нужно терпение."
+        },
+        {
+          "en": "My husband is a picky eater, but our kids eat everything.",
+          "ru": "Муж привередлив в еде, а дети едят всё."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.im-craving",
+      "kind": "pattern",
+      "form": "I'm craving …",
+      "variants": ["I was craving …", "craving …", "crave …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Want one certain food very, very much. No for after the verb: I'm craving chocolate. The noun does take for: a craving for chocolate.",
+        "ru": "Очень-очень хотеть чего-то конкретного. После глагола нет for: I'm craving chocolate. А у существительного есть: a craving for chocolate."
+      },
+      "cues": [
+        {
+          "en": "It's eleven at night, and you can't stop thinking about a big, juicy burger. Tell your wife.",
+          "ru": "Одиннадцать вечера, а ты не можешь перестать думать о большом сочном бургере. Скажи жене.",
+          "answer": "I'm craving a burger. Is anything still open?"
+        },
+        {
+          "en": "You're choosing a place for lunch. All week you've been dreaming about spicy noodles. Tell your colleagues.",
+          "ru": "Вы выбираете, где пообедать. Всю неделю ты мечтаешь об острой лапше. Скажи коллегам.",
+          "answer": "Can we go to the Chinese place? I'm craving spicy noodles."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When my wife was pregnant, she was always ___ pickles, even at three in the morning.",
+          "answer": "When my wife was pregnant, she was always craving pickles, even at three in the morning.",
+          "ru": "Когда жена была беременна, ей постоянно до смерти хотелось солёных огурцов, даже в три часа ночи."
+        },
+        {
+          "text": "I don't usually eat sweets, but today I'm ___ chocolate so badly that I can't think about work.",
+          "answer": "I don't usually eat sweets, but today I'm craving chocolate so badly that I can't think about work.",
+          "ru": "Обычно я не ем сладкого, но сегодня мне так хочется шоколада, что я не могу думать о работе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've lived abroad for a year. A friend from home is visiting and asks what to bring. You dream about the black bread you grew up with.",
+          "ru": "Ты год живёшь за границей. К тебе едет друг с родины и спрашивает, что привезти. Ты мечтаешь о чёрном хлебе, на котором вырос.",
+          "model": "Bring black bread, please! I've been craving it for months. You can't find a good one here."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it with a stronger verb than “want”.",
+            "ru": "Скажи это с глаголом посильнее, чем want."
+          },
+          "source": "I really want some chocolate right now.",
+          "model": "I'm craving chocolate right now."
+        }
+      ],
+      "own": {
+        "en": "What food could you eat right now, this very minute? When did you last have it?",
+        "ru": "Что бы ты съел прямо сейчас, сию минуту? Когда ты ел это в последний раз?"
+      },
+      "examples": [
+        {
+          "en": "I'm craving something salty.",
+          "ru": "Ужасно хочется чего-нибудь солёного."
+        },
+        {
+          "en": "After the flu, I was craving oranges.",
+          "ru": "После гриппа мне безумно хотелось апельсинов."
+        }
+      ]
+    },
+    {
+      "id": "food-and-eating-out.make-dinner",
+      "kind": "collocation",
+      "form": "make dinner",
+      "variants": [
+        "made dinner",
+        "making dinner",
+        "makes dinner",
+        "make breakfast",
+        "made breakfast",
+        "making breakfast",
+        "make lunch",
+        "made lunch",
+        "making lunch"
+      ],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "No article with meals: make dinner, have lunch. Use a only with an adjective: a big breakfast. Not “cook a dinner” or “do dinner”.",
+        "ru": "С названиями приёмов пищи артикля нет: make dinner, have lunch. Артикль появляется с прилагательным: a big breakfast. Не do dinner."
+      },
+      "cues": [
+        {
+          "en": "Your wife is coming home late and tired tonight. Tell her she doesn't need to cook: you'll do it.",
+          "ru": "Жена сегодня вернётся поздно и уставшая. Скажи, что готовить ей не нужно: ты всё сделаешь сам.",
+          "answer": "Don't worry about food. I'll make dinner tonight."
+        },
+        {
+          "en": "A friend calls at seven in the evening. You're at the stove with a pan in your hand. Say you'll call back.",
+          "ru": "Друг звонит в семь вечера. Ты стоишь у плиты со сковородкой в руке. Скажи, что перезвонишь.",
+          "answer": "I'm making dinner right now. Can I call you back in an hour?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "On Mother's Day, the kids ___ and brought it to her in bed: burnt toast and flowers.",
+          "answer": "On Mother's Day, the kids made breakfast and brought it to her in bed: burnt toast and flowers.",
+          "ru": "В День матери дети приготовили завтрак и принесли ей в постель: подгоревшие тосты и цветы."
+        },
+        {
+          "text": "We take turns: I ___ dinner on weekdays, and he cooks on weekends.",
+          "answer": "We take turns: I make dinner on weekdays, and he cooks on weekends.",
+          "ru": "Мы чередуемся: по будням ужин готовлю я, а по выходным — он."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your parents are visiting this evening, and you got stuck at work. Call your partner and ask for help with the food. Offer something in return.",
+          "ru": "Вечером приедут родители, а ты застрял на работе. Позвони своей девушке и попроси помочь с едой. Предложи что-нибудь взамен.",
+          "model": "I'm still at the office, and my parents are coming at seven. Could you make dinner? I'll wash the dishes all week, I promise."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who cooks at your place? Describe the last evening meal you prepared yourself.",
+        "ru": "Кто у вас дома готовит? Опиши последний ужин, который ты приготовил сам."
+      },
+      "examples": [
+        {
+          "en": "He makes dinner, and I do the dishes.",
+          "ru": "Он готовит ужин, а я мою посуду."
+        },
+        {
+          "en": "I made lunch for tomorrow, so I won't have to buy it.",
+          "ru": "Я приготовил обед на завтра, так что покупать не придётся."
+        }
+      ]
+    }
+  ]
+}

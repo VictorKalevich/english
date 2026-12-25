@@ -1,0 +1,1205 @@
+{
+  "id": "narrative-tenses-in-stories",
+  "stage": 2,
+  "order": 70,
+  "title": {
+    "en": "Past perfect and past continuous in stories",
+    "ru": "Past perfect и past continuous в рассказах"
+  },
+  "benefit": {
+    "en": "Show what had happened earlier and what was going on in the background, so your stories are clear and sound natural.",
+    "ru": "Показывать, что случилось раньше и что происходило фоном, — чтобы рассказ был понятным и звучал естественно."
+  },
+  "items": [
+    {
+      "id": "narrative-tenses-in-stories.i-had-already-by-the-time",
+      "kind": "pattern",
+      "form": "I had already … by the time …",
+      "variants": ["I'd already … by the time …", "We'd already … by the time …", "She'd already … by the time …", "He'd already … by the time …", "They'd already … by the time …", "… had already … by the time …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Use the past perfect (had + V3) for something that happened before another past moment: I had already left by the time she called. Without that “earlier — later” contrast, the simple past is enough. In speech, had becomes 'd: I'd already left.",
+        "ru": "Past perfect (had + V3) — для того, что случилось раньше другого момента в прошлом: I had already left by the time she called. Если такого «раньше — позже» нет, хватает простого прошедшего. В речи had сокращается до 'd: I'd already left."
+      },
+      "cues": [
+        {
+          "en": "You fell asleep at 8:30. At nine, your friend called to invite you to a party. Tell someone about it.",
+          "ru": "Ты уснул в половине девятого. В девять позвонил друг, чтобы позвать тебя на вечеринку. Расскажи об этом.",
+          "answer": "I'd already fallen asleep by the time he called."
+        },
+        {
+          "en": "Your team found and fixed a bug at 10 a.m. The client noticed it at 11. Give your manager the good news.",
+          "ru": "Команда нашла и исправила баг в 10 утра. Клиент заметил его в 11. Сообщи менеджеру хорошую новость.",
+          "answer": "We had already fixed it by the time the client noticed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ eaten everything by the time I got to the party.",
+          "answer": "They had already eaten everything by the time I got to the party.",
+          "ru": "Когда я пришёл на вечеринку, они уже всё съели."
+        },
+        {
+          "text": "I'd already sent the email by the ___ I saw the typo.",
+          "answer": "I'd already sent the email by the time I saw the typo.",
+          "ru": "Я уже отправил письмо, когда увидел опечатку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Did the outage affect many users?” Say that your team rolled back the release at 2 a.m., before most of your US users woke up.",
+          "ru": "На собеседовании: «Сбой затронул много пользователей?» Скажи, что команда откатила релиз в два часа ночи, до того как проснулось большинство пользователей в США.",
+          "model": "Not many. We had already rolled back the release by the time most of our US users woke up."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Join the two sentences. Show which action came first.",
+            "ru": "Соедини два предложения. Покажи, какое действие было раньше."
+          },
+          "source": "The movie started at seven. We arrived at seven twenty.",
+          "model": "The movie had already started by the time we arrived."
+        }
+      ],
+      "own": {
+        "en": "Remember a time you arrived too late for something — a train, a sale or a party. Say what had already happened.",
+        "ru": "Вспомни, как ты куда-то опоздал — на поезд, распродажу или вечеринку. Скажи, что к тому моменту уже произошло."
+      },
+      "examples": [
+        {
+          "en": "The shop had already closed by the time we got there.",
+          "ru": "Когда мы добрались, магазин уже закрылся."
+        },
+        {
+          "en": "I'd already pushed the fix by the time QA reported the bug.",
+          "ru": "Я уже запушил исправление к тому моменту, как тестировщики сообщили о баге."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.by-the-time-i-got-there",
+      "kind": "pattern",
+      "form": "By the time I got there, …",
+      "variants": ["By the time we got there, …", "By the time I got home, …", "By the time we got home, …", "By the time I got back, …", "By the time I got to …", "By the time we got to …", "By the time I arrived, …", "By the time we arrived, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You came forty minutes late to your friend's birthday dinner. The main course was over. Tell what you found.",
+          "ru": "Ты пришёл на день рождения друга с опозданием на сорок минут. Основное блюдо уже съели. Расскажи, что ты застал.",
+          "answer": "By the time I got there, everyone had finished the main course."
+        },
+        {
+          "en": "You drove to the office to help with a server problem, but your team solved it while you were on the road. Tell a colleague.",
+          "ru": "Ты поехал в офис помочь с проблемой на сервере, но, пока ты был в дороге, команда её решила. Расскажи коллеге.",
+          "answer": "By the time I got there, they had already fixed it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the concert was over.",
+          "answer": "By the time we got there, the concert was over.",
+          "ru": "Когда мы добрались, концерт уже закончился."
+        },
+        {
+          "text": "By the time I got ___, the kids had fallen asleep.",
+          "answer": "By the time I got home, the kids had fallen asleep.",
+          "ru": "Когда я вернулся домой, дети уже уснули."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks if you got a cheap TV at the big Saturday sale. You came at noon, and all the cheap ones were gone.",
+          "ru": "Друг спрашивает, удалось ли тебе купить дешёвый телевизор на большой субботней распродаже. Ты пришёл в полдень, а все дешёвые уже разобрали.",
+          "model": "No. By the time I got there, all the cheap ones had sold out."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake.",
+            "ru": "Исправь ошибку."
+          },
+          "source": "By the time I got there, everybody left.",
+          "model": "By the time I got there, everybody had left."
+        }
+      ],
+      "own": {
+        "en": "Remember a time you arrived somewhere and things had already changed. Describe what you found.",
+        "ru": "Вспомни, как ты куда-то пришёл, а там уже всё изменилось. Опиши, что ты застал."
+      },
+      "examples": [
+        {
+          "en": "By the time I got there, the line went around the block.",
+          "ru": "Когда я пришёл, очередь растянулась на целый квартал."
+        },
+        {
+          "en": "By the time I got to the office, the build was green again.",
+          "ru": "Пока я доехал до офиса, сборка снова позеленела."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.by-then",
+      "kind": "linker",
+      "form": "By then, …",
+      "variants": ["By that time, …", "By that point, …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "You spent forty minutes looking for parking. The movie started at eight, and you found a spot at 8:15. Tell a friend.",
+          "ru": "Ты сорок минут искал парковку. Фильм начинался в восемь, а место ты нашёл в 8:15. Расскажи другу.",
+          "answer": "I finally found a spot at a quarter past eight. By then, the movie had already started."
+        },
+        {
+          "en": "Explain to a teammate: the designers sent the new mockups on Thursday, but you'd finished the screen on Tuesday.",
+          "ru": "Объясни коллеге: дизайнеры прислали новые макеты в четверг, а экран ты доделал ещё во вторник.",
+          "answer": "They sent the new mockups on Thursday. By then, I'd already finished the screen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We called a doctor at midnight. ___, the fever had gone down.",
+          "answer": "We called a doctor at midnight. By then, the fever had gone down.",
+          "ru": "Мы вызвали врача в полночь. К тому времени температура уже спала."
+        },
+        {
+          "text": "The client approved the budget in May. By that ___, half the team had left.",
+          "answer": "The client approved the budget in May. By that time, half the team had left.",
+          "ru": "Клиент утвердил бюджет в мае. К тому времени половина команды уже ушла."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why didn't you just use the new official library?” Explain that it came out a year later, when your own solution was already working well in production.",
+          "ru": "На собеседовании: «Почему вы просто не взяли новую официальную библиотеку?» Объясни, что она вышла на год позже, а ваше собственное решение уже хорошо работало на проде.",
+          "model": "It came out a year later. By then, our own solution had been working in production for months."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about news that came too late — a reply, an offer or an invitation. Say what had already happened.",
+        "ru": "Расскажи о новости, которая пришла слишком поздно, — ответе, предложении или приглашении. Скажи, что к тому времени уже произошло."
+      },
+      "examples": [
+        {
+          "en": "By then, it was too late to change anything.",
+          "ru": "К тому времени что-то менять было уже поздно."
+        },
+        {
+          "en": "She replied a week later. By that point, I'd accepted another offer.",
+          "ru": "Она ответила через неделю. К тому моменту я уже принял другое предложение."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.i-had-just-when",
+      "kind": "pattern",
+      "form": "I had just … when …",
+      "variants": ["I'd just … when …", "We had just … when …", "We'd just … when …", "… had just … when …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Had just + V3 shows that something happened a moment before an interruption: I'd just sat down when the phone rang. Don't use the past perfect for every step — for a simple sequence, the simple past is enough: I got up, made coffee and opened my laptop.",
+        "ru": "Had just + V3 показывает, что действие случилось за миг до того, как что-то его перебило: I'd just sat down when the phone rang. Не ставь past perfect для каждого шага: для простой последовательности хватает простого прошедшего: I got up, made coffee and opened my laptop."
+      },
+      "cues": [
+        {
+          "en": "You finished painting the fence. A minute later, it started to rain. Tell a friend.",
+          "ru": "Ты закончил красить забор. Через минуту пошёл дождь. Расскажи другу.",
+          "answer": "I'd just finished painting the fence when it started to rain."
+        },
+        {
+          "en": "You merged your pull request, and a second later your lead wrote that the API had changed. Tell the team.",
+          "ru": "Ты смёржил свой пул-реквест, и через секунду лид написал, что API поменялся. Расскажи команде.",
+          "answer": "I had just merged my pull request when our lead wrote that the API had changed."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ gotten into the shower when the doorbell rang.",
+          "answer": "I'd just gotten into the shower when the doorbell rang.",
+          "ru": "Только я залез в душ, как в дверь позвонили."
+        },
+        {
+          "text": "We had just ___ the release when the first crash reports came in.",
+          "answer": "We had just started the release when the first crash reports came in.",
+          "ru": "Мы только начали релиз, как пришли первые отчёты о крашах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks why you're so annoyed. You cleaned the whole kitchen, and five minutes later your roommate started cooking a huge dinner.",
+          "ru": "Друг спрашивает, чего ты такой недовольный. Ты убрал всю кухню, а через пять минут сосед по квартире взялся готовить огромный ужин.",
+          "model": "I'd just cleaned the whole kitchen when my roommate started cooking a huge dinner."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Join the two sentences. Show that the first action happened a moment earlier.",
+            "ru": "Соедини два предложения. Покажи, что первое действие случилось за мгновение до второго."
+          },
+          "source": "I turned off my computer. Then my manager called.",
+          "model": "I'd just turned off my computer when my manager called."
+        }
+      ],
+      "own": {
+        "en": "Remember a time something happened right after you finished a task — cleaning, cooking or coding. Tell about it.",
+        "ru": "Вспомни, как что-то случилось сразу после того, как ты закончил дело: уборку, готовку или код. Расскажи об этом."
+      },
+      "examples": [
+        {
+          "en": "We'd just sat down to dinner when the lights went out.",
+          "ru": "Только мы сели ужинать, как погас свет."
+        },
+        {
+          "en": "I'd just closed my laptop when the alert came in.",
+          "ru": "Только я закрыл ноутбук, как пришёл алерт."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.id-never-before",
+      "kind": "pattern",
+      "form": "I'd never … before",
+      "variants": ["I had never … before", "We'd never … before", "We had never … before", "I hadn't … before"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "I've never… is about your life up to now. I'd never… is about your life up to a moment in the past: When I moved to Boston, I'd never seen snow. Compare: I've never been to Japan (and still haven't).",
+        "ru": "I've never… — опыт до сегодняшнего дня. I'd never… — опыт до какого-то момента в прошлом: When I moved to Boston, I'd never seen snow. Сравни: I've never been to Japan (и до сих пор не был)."
+      },
+      "cues": [
+        {
+          "en": "Last winter you went skiing for the first time in your life. Tell a friend how nervous you were.",
+          "ru": "Прошлой зимой ты впервые в жизни встал на лыжи. Расскажи другу, как ты нервничал.",
+          "answer": "I was so nervous. I'd never skied before."
+        },
+        {
+          "en": "When you joined your current project, you had no experience with Bluetooth. Tell a colleague how you learned.",
+          "ru": "Когда ты пришёл на текущий проект, у тебя не было опыта с Bluetooth. Расскажи коллеге, как ты разбирался.",
+          "answer": "I'd never worked with Bluetooth before, so I spent the first week reading the docs."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When I arrived in Mexico, ___ eaten real tacos before.",
+          "answer": "When I arrived in Mexico, I'd never eaten real tacos before.",
+          "ru": "Когда я приехал в Мексику, я ещё ни разу не пробовал настоящих тако."
+        },
+        {
+          "text": "I had ___ given a talk in English before that conference.",
+          "answer": "I had never given a talk in English before that conference.",
+          "ru": "До той конференции я ни разу не выступал с докладом на английском."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time you had to learn something new quickly.” Your team needed to add payments, and you had no experience with payment SDKs. Start the story.",
+          "ru": "На собеседовании: «Расскажите, как вам пришлось быстро чему-то научиться». Команде нужно было добавить оплату, а опыта с платёжными SDK у тебя не было. Начни рассказ.",
+          "model": "We needed to add payments, and I'd never worked with a payment SDK before. So I built a small test app first."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Fix the mistake: the story is about the past.",
+            "ru": "Исправь ошибку: речь о прошлом."
+          },
+          "source": "When I started this job, I've never used Git before.",
+          "model": "When I started this job, I'd never used Git before."
+        }
+      ],
+      "own": {
+        "en": "Tell about something you did for the first time as an adult. Say how you felt and why.",
+        "ru": "Расскажи о том, что ты впервые сделал уже взрослым. Скажи, что чувствовал и почему."
+      },
+      "examples": [
+        {
+          "en": "I'd never seen the ocean before I turned twenty.",
+          "ru": "До двадцати лет я ни разу не видел океан."
+        },
+        {
+          "en": "We'd never had an outage like that before.",
+          "ru": "Такого сбоя у нас раньше никогда не было."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.it-was-the-first-time-id",
+      "kind": "pattern",
+      "form": "It was the first time I'd …",
+      "variants": ["It was the first time I had …", "That was the first time I'd …", "That was the first time I had …", "It was the first time we'd …", "It was the first time we had …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After It was the first time…, the usual choice is the past perfect: It was the first time I'd flown alone. About the present, use the present perfect: It's the first time I've flown alone.",
+        "ru": "После It was the first time… обычно ставят past perfect: It was the first time I'd flown alone. О настоящем — present perfect: It's the first time I've flown alone."
+      },
+      "cues": [
+        {
+          "en": "Tell a friend about your trip to New York last year. Before that trip, you'd only seen small towns.",
+          "ru": "Расскажи другу о поездке в Нью-Йорк в прошлом году. До неё ты бывал только в маленьких городах.",
+          "answer": "It was the first time I'd been to such a big city."
+        },
+        {
+          "en": "Tell a colleague about the conference last month. You gave a talk to three hundred people, and before that you'd only spoken at small meetings.",
+          "ru": "Расскажи коллеге о конференции в прошлом месяце. Ты выступал перед тремястами людьми, а раньше говорил только на небольших встречах.",
+          "answer": "It was the first time I'd spoken in front of so many people."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ seen snow, so I just stood there and laughed.",
+          "answer": "It was the first time I'd seen snow, so I just stood there and laughed.",
+          "ru": "Я тогда впервые увидел снег — стоял и смеялся."
+        },
+        {
+          "text": "That was the first time I'd ___ a production bug on my own.",
+          "answer": "That was the first time I'd fixed a production bug on my own.",
+          "ru": "Тогда я впервые сам исправил баг на проде."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks about the day you got your driver's license. That evening you drove with nobody next to you — something you'd never done.",
+          "ru": "Друг спрашивает про день, когда ты получил права. В тот вечер ты поехал один, без никого рядом, — раньше такого не было.",
+          "model": "That evening I drove alone. It was the first time I'd driven without anyone next to me, and I was super careful."
+        },
+        {
+          "en": "At an interview: “What was your first leadership experience?” Your lead got sick, and you ran the sprint planning for the whole team. Explain why it was a big moment.",
+          "ru": "На собеседовании: «Каким был ваш первый опыт руководства?» Лид заболел, и ты проводил планирование спринта для всей команды. Объясни, почему это был важный момент.",
+          "model": "Our lead got sick, so I ran the sprint planning. It was the first time I'd led a meeting for the whole team, and it went really well."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a first experience you remember well — a first flight, a first salary or a first trip alone.",
+        "ru": "Расскажи о каком-нибудь «первом разе», который хорошо запомнился: первый полёт, первая зарплата или первая поездка в одиночку."
+      },
+      "examples": [
+        {
+          "en": "It was the first time I'd cooked for twelve people.",
+          "ru": "Я тогда впервые готовил на двенадцать человек."
+        },
+        {
+          "en": "It was the first time we'd released without a single crash.",
+          "ru": "Впервые у нас релиз прошёл без единого краша."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.had-you-ever-before",
+      "kind": "pattern",
+      "form": "Had you ever … before?",
+      "variants": ["Had you … before?", "Had he ever … before?", "Had she ever … before?", "Had they ever … before?"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend tells you about her big hike in the mountains last summer. Ask if she had done anything like it earlier.",
+          "ru": "Подруга рассказывает о большом походе в горы прошлым летом. Спроси, делала ли она что-то подобное раньше.",
+          "answer": "Had you ever done a hike like that before?"
+        },
+        {
+          "en": "A colleague tells you how he managed a release last month. Ask if he had any experience with releases earlier.",
+          "ru": "Коллега рассказывает, как в прошлом месяце вёл релиз. Спроси, был ли у него до этого такой опыт.",
+          "answer": "Had you ever managed a release before?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ been to Asia before that trip?",
+          "answer": "Had you ever been to Asia before that trip?",
+          "ru": "Ты до той поездки бывал в Азии?"
+        },
+        {
+          "text": "Had you ever used Compose ___ that project?",
+          "answer": "Had you ever used Compose before that project?",
+          "ru": "До того проекта ты когда-нибудь работал с Compose?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend says she ran a marathon in the spring. Ask a natural follow-up question about her running experience before the race.",
+          "ru": "Подруга говорит, что весной пробежала марафон. Задай естественный уточняющий вопрос о её беговом опыте до забега.",
+          "model": "Wow! Had you ever run that far before?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Ask a friend about something big they did recently, and check if they'd done it before.",
+        "ru": "Спроси друга о чём-то значительном, что он недавно сделал, и уточни, делал ли он это раньше."
+      },
+      "examples": [
+        {
+          "en": "Had you ever driven on the left before you moved to London?",
+          "ru": "До переезда в Лондон ты когда-нибудь ездил по левой стороне?"
+        },
+        {
+          "en": "— I ran the planning last sprint. — Nice! Had you done it before?",
+          "ru": "— В прошлом спринте я вёл планирование. — Здорово! А раньше доводилось?"
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.i-realized-id",
+      "kind": "pattern",
+      "form": "I realized I'd …",
+      "variants": ["I realized I had …", "I realized that I'd …", "I realized that I had …", "We realized we'd …", "We realized we had …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You got to the airport and saw that your passport was still on the table at home. Tell a friend.",
+          "ru": "Ты приехал в аэропорт и обнаружил, что паспорт остался дома на столе. Расскажи другу.",
+          "answer": "When I got to the airport, I realized I'd left my passport on the table at home."
+        },
+        {
+          "en": "Halfway through a demo, you saw that you were showing an old version of the app. Tell your team what happened.",
+          "ru": "Посреди демо ты заметил, что показываешь старую версию приложения. Расскажи команде, что произошло.",
+          "answer": "Halfway through the demo, I realized I'd installed the old build."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "At the checkout, ___ forgotten my wallet.",
+          "answer": "At the checkout, I realized I'd forgotten my wallet.",
+          "ru": "Уже на кассе я понял, что забыл кошелёк."
+        },
+        {
+          "text": "After an hour of debugging, I realized I had ___ the wrong file.",
+          "answer": "After an hour of debugging, I realized I had been editing the wrong file.",
+          "ru": "Через час отладки я понял, что правил не тот файл."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a mistake you made.” You once sent a test push notification to all real users. Describe the moment you noticed it.",
+          "ru": "На собеседовании: «Расскажите о своей ошибке». Однажды ты отправил тестовое push-уведомление всем реальным пользователям. Опиши момент, когда ты это заметил.",
+          "model": "My own phone buzzed with my test message, and I realized I'd sent it to all our real users. I told my lead right away."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a moment when you suddenly understood you'd made a mistake. Tell what happened.",
+        "ru": "Вспомни момент, когда ты вдруг понял, что ошибся. Расскажи, что случилось."
+      },
+      "examples": [
+        {
+          "en": "I realized I'd been calling him by the wrong name for a month.",
+          "ru": "Я понял, что уже месяц называю его чужим именем."
+        },
+        {
+          "en": "We realized we'd missed the last train.",
+          "ru": "Мы поняли, что опоздали на последний поезд."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.id-completely-forgotten",
+      "kind": "pattern",
+      "form": "I'd completely forgotten …",
+      "variants": ["I had completely forgotten …", "I'd totally forgotten …", "I'd forgotten …", "I had forgotten …", "We'd completely forgotten …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your dentist called to ask where you were. The appointment was today, and it never crossed your mind. Tell a friend.",
+          "ru": "Стоматолог позвонил спросить, где ты. Приём был сегодня, а ты о нём и не вспомнил. Расскажи другу.",
+          "answer": "The dentist called to ask where I was. I'd completely forgotten about the appointment."
+        },
+        {
+          "en": "At planning, someone asked about the analytics task you promised two weeks ago. You never thought about it after that day. Admit it.",
+          "ru": "На планировании спросили про задачу с аналитикой, которую ты обещал сделать две недели назад. С того дня ты о ней ни разу не вспомнил. Признайся.",
+          "answer": "Sorry, I'd completely forgotten about the analytics task. I'll start on it today."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ about the meeting, so I was still in my pajamas when they called.",
+          "answer": "I'd completely forgotten about the meeting, so I was still in my pajamas when they called.",
+          "ru": "Я совсем забыл про встречу, поэтому, когда мне позвонили, я ещё был в пижаме."
+        },
+        {
+          "text": "I had completely ___ that the certificate expired in March.",
+          "answer": "I had completely forgotten that the certificate expired in March.",
+          "ru": "Я совершенно забыл, что сертификат истекал в марте."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friends threw you a surprise party, and you came late in your gym clothes, because your birthday wasn't on your mind at all. Tell the story.",
+          "ru": "Друзья устроили тебе вечеринку-сюрприз, а ты пришёл поздно и в спортивной форме: о своём дне рождения ты и не вспоминал. Расскажи эту историю.",
+          "model": "I came in late, in my gym clothes. I'd completely forgotten it was my own birthday!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you forgot something important — a date, a promise or a document. Tell what happened when you remembered.",
+        "ru": "Вспомни, как ты забыл о чём-то важном: о дате, обещании или документе. Расскажи, что было, когда ты вспомнил."
+      },
+      "examples": [
+        {
+          "en": "I'd completely forgotten how beautiful that town was.",
+          "ru": "Я совсем забыл, какой красивый этот город."
+        },
+        {
+          "en": "We'd completely forgotten about the old API, and it was still getting traffic.",
+          "ru": "Мы совсем забыли про старый API, а на него всё ещё шёл трафик."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.no-one-had-told-me",
+      "kind": "pattern",
+      "form": "No one had told me …",
+      "variants": ["Nobody had told me …", "No one had told us …", "Nobody had told us …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "cues": [
+        {
+          "en": "On your first day at a new gym, you came in jeans, but sports clothes were required. Explain to a friend why you were embarrassed: you got no warning.",
+          "ru": "В первый день в новом спортзале ты пришёл в джинсах, а там обязательна спортивная форма. Объясни другу, почему тебе было неловко: тебя не предупредили.",
+          "answer": "No one had told me about the dress code, so I showed up in jeans."
+        },
+        {
+          "en": "At a retro, explain why your feature broke: the backend team changed the API format, and your team got no warning.",
+          "ru": "На ретро объясни, почему сломалась твоя функция: бэкенд-команда поменяла формат API, а вашу команду не предупредили.",
+          "answer": "The backend team changed the format, and no one had told us about it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ that the restaurant only took cash.",
+          "answer": "No one had told me that the restaurant only took cash.",
+          "ru": "Никто мне не сказал, что в ресторане принимают только наличные."
+        },
+        {
+          "text": "Nobody had ___ us the meeting was moved, so we waited in the wrong room.",
+          "answer": "Nobody had told us the meeting was moved, so we waited in the wrong room.",
+          "ru": "Нам никто не сказал, что встречу перенесли, и мы ждали не в той переговорке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “What went wrong in that project?” Explain that the client changed the requirements in March, but the news never reached your team.",
+          "ru": "На собеседовании: «Что пошло не так в том проекте?» Объясни, что клиент изменил требования в марте, но до вашей команды эта новость так и не дошла.",
+          "model": "The client had changed the requirements in March, but no one had told us. We found out two weeks before the release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you were the last to know about something important. Tell what happened.",
+        "ru": "Вспомни, как ты последним узнал о чём-то важном. Расскажи, что произошло."
+      },
+      "examples": [
+        {
+          "en": "No one had told me it was a costume party.",
+          "ru": "Никто не сказал мне, что вечеринка костюмированная."
+        },
+        {
+          "en": "Nobody had told us the server would be offline that night.",
+          "ru": "Нас никто не предупредил, что в ту ночь сервер будет выключен."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.id-heard-so-much-about",
+      "kind": "pattern",
+      "form": "I'd heard so much about …",
+      "variants": ["I had heard so much about …", "I'd heard a lot about …", "I had heard a lot about …", "We'd heard so much about …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Tell a friend about a famous restaurant you finally visited. Everyone had talked about it for years, but the food was just okay.",
+          "ru": "Расскажи другу о знаменитом ресторане, куда ты наконец сходил. О нём все говорили годами, а еда оказалась так себе.",
+          "answer": "I'd heard so much about that place, but the food was just okay."
+        },
+        {
+          "en": "Tell a colleague about meeting the company's best engineer. People had talked about her for months, and she really impressed you.",
+          "ru": "Расскажи коллеге, как ты познакомился с лучшим инженером компании. О ней говорили месяцами, и она правда тебя впечатлила.",
+          "answer": "I'd heard so much about her, and she's really as smart as people say."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ this city, and it was even better than I expected.",
+          "answer": "I'd heard so much about this city, and it was even better than I expected.",
+          "ru": "Я столько слышал об этом городе, и он оказался даже лучше, чем я ожидал."
+        },
+        {
+          "text": "I'd heard a ___ about that framework, so I was excited to try it.",
+          "answer": "I'd heard a lot about that framework, so I was excited to try it.",
+          "ru": "Я много слышал об этом фреймворке, поэтому мне не терпелось его попробовать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks about the new movie you saw. Everyone said it was amazing, but you were bored. Answer.",
+          "ru": "Друг спрашивает про новый фильм, который ты посмотрел. Все говорили, что он потрясающий, а тебе было скучно. Ответь.",
+          "model": "Honestly? I'd heard so much about it, and I was bored after twenty minutes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a place, a film or a product that everyone praised. Was it as good as you'd heard?",
+        "ru": "Расскажи о месте, фильме или продукте, который все хвалили. Оказался ли он таким, как о нём говорили?"
+      },
+      "examples": [
+        {
+          "en": "I'd heard so much about the place, so I booked a table a month ahead.",
+          "ru": "Я столько слышал об этом месте, что забронировал столик за месяц."
+        },
+        {
+          "en": "We'd heard so much about the new tool, but it didn't fit our project.",
+          "ru": "Мы столько слышали про этот новый инструмент, но нашему проекту он не подошёл."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.until-then",
+      "kind": "linker",
+      "form": "Until then, …",
+      "variants": ["Up until then, …", "Until that point, …", "Up to that point, …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Until then points back to everything before a key moment, so the past perfect often follows: Until then, I'd only worked with Java.",
+        "ru": "Until then отсылает ко всему, что было до ключевого момента, поэтому дальше часто идёт past perfect: Until then, I'd only worked with Java."
+      },
+      "cues": [
+        {
+          "en": "You moved to a city by the sea at twenty-five. Before that, you'd only seen the sea in photos. Tell a friend.",
+          "ru": "В двадцать пять лет ты переехал в город у моря. Раньше ты видел море только на фотографиях. Расскажи другу.",
+          "answer": "I moved there when I was twenty-five. Until then, I'd only seen the sea in photos."
+        },
+        {
+          "en": "At your second job, you started writing automated tests. Before that, you'd always tested by hand. Tell a colleague.",
+          "ru": "На второй работе ты начал писать автотесты. До этого ты всегда тестировал вручную. Расскажи коллеге.",
+          "answer": "I started writing automated tests at my second job. Until then, I'd always tested everything by hand."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Then my daughter was born. ___, I'd never changed a diaper.",
+          "answer": "Then my daughter was born. Until then, I'd never changed a diaper.",
+          "ru": "А потом родилась дочь. До этого я ни разу не менял подгузник."
+        },
+        {
+          "text": "Up until ___, our team had only built apps for phones.",
+          "answer": "Up until then, our team had only built apps for phones.",
+          "ru": "До тех пор наша команда делала приложения только для телефонов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “How did you start working with tablets?” Explain that a client asked for tablet support two years ago, and before that you'd only built apps for phones.",
+          "ru": "На собеседовании: «Как вы начали работать с планшетами?» Объясни, что два года назад клиент попросил поддержку планшетов, а до этого ты делал приложения только для телефонов.",
+          "model": "A client asked for tablet support two years ago. Until then, I'd only built apps for phones, so I had to learn a lot about adaptive layouts."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of an event that changed your habits. Tell how you lived before it, starting with the phrase.",
+        "ru": "Вспомни событие, которое изменило твои привычки. Расскажи, как ты жил до него, начав с этой фразы."
+      },
+      "examples": [
+        {
+          "en": "Until then, I'd never thought about moving abroad.",
+          "ru": "До того момента я ни разу не задумывался о переезде за границу."
+        },
+        {
+          "en": "Up to that point, the project had gone really well.",
+          "ru": "До этого момента проект шёл очень хорошо."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.id-been-for-when",
+      "kind": "pattern",
+      "form": "I'd been … for … when …",
+      "variants": ["I had been … for … when …", "We'd been … for … when …", "We had been … for … when …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Had been + -ing shows how long something was going on before another past event: I'd been working there for a year when they offered me a promotion. It stresses the duration, so for or since is often nearby.",
+        "ru": "Had been + -ing показывает, как долго что-то длилось до другого события в прошлом: I'd been working there for a year when they offered me a promotion. Тут важна длительность, поэтому рядом часто стоит for или since."
+      },
+      "cues": [
+        {
+          "en": "You waited for the bus for forty minutes, and then a friend drove by and offered you a ride. Tell someone.",
+          "ru": "Ты сорок минут ждал автобус, а потом мимо проезжал друг и предложил тебя подвезти. Расскажи кому-нибудь.",
+          "answer": "I'd been waiting for the bus for forty minutes when a friend drove by and offered me a ride."
+        },
+        {
+          "en": "You worked on a feature for three weeks, and then the client canceled it. Tell a friend.",
+          "ru": "Ты три недели делал фичу, а потом клиент её отменил. Расскажи другу.",
+          "answer": "I'd been working on that feature for three weeks when the client canceled it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ living there for two years when I finally met my neighbors.",
+          "answer": "I'd been living there for two years when I finally met my neighbors.",
+          "ru": "Я прожил там уже два года, когда наконец познакомился с соседями."
+        },
+        {
+          "text": "We had been ___ for the bug for two days when a new intern found it in five minutes.",
+          "answer": "We had been looking for the bug for two days when a new intern found it in five minutes.",
+          "ru": "Мы два дня искали этот баг, а новый стажёр нашёл его за пять минут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Why did you leave your previous company?” You had worked there for four years, and then they moved the whole mobile team to a web project. Explain.",
+          "ru": "На собеседовании: «Почему вы ушли из прошлой компании?» Ты проработал там четыре года, а потом всю мобильную команду перевели на веб-проект. Объясни.",
+          "model": "I'd been working there for four years when they moved the whole mobile team to a web project. I wanted to keep doing Android, so I started looking."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Join the two sentences and show how long the first action lasted.",
+            "ru": "Соедини два предложения и покажи, сколько длилось первое действие."
+          },
+          "source": "We drove for six hours. Then the car broke down.",
+          "model": "We'd been driving for six hours when the car broke down."
+        }
+      ],
+      "own": {
+        "en": "Tell about something that interrupted a long activity — a trip, a job or a hobby. Say how long it had been going on.",
+        "ru": "Расскажи о том, что прервало долгое занятие — поездку, работу или хобби. Скажи, сколько оно уже длилось."
+      },
+      "examples": [
+        {
+          "en": "We'd been dating for five years when he finally proposed.",
+          "ru": "Мы встречались уже пять лет, когда он наконец сделал предложение."
+        },
+        {
+          "en": "I'd been on call for only an hour when the first alert came.",
+          "ru": "Я дежурил всего час, когда пришёл первый алерт."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.we-were-in-the-middle-of-when",
+      "kind": "pattern",
+      "form": "We were in the middle of … when …",
+      "variants": ["I was in the middle of … when …", "We were right in the middle of … when …", "I was right in the middle of … when …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "The past continuous (was/were + -ing) and in the middle of describe an action in progress — the background of a story. The short event that interrupts it is in the simple past: We were in the middle of a demo when the Wi-Fi died.",
+        "ru": "Past continuous (was/were + -ing) и in the middle of описывают действие в процессе — фон истории. Короткое событие, которое его прерывает, — в простом прошедшем: We were in the middle of a demo when the Wi-Fi died."
+      },
+      "cues": [
+        {
+          "en": "Your family dinner was interrupted by the fire alarm. Tell a friend.",
+          "ru": "Ваш семейный ужин прервала пожарная сигнализация. Расскажи другу.",
+          "answer": "We were in the middle of dinner when the fire alarm went off."
+        },
+        {
+          "en": "Your team's release was interrupted: the build server went down halfway through. Tell your manager.",
+          "ru": "Ваш релиз прервался: на полпути упал сервер сборки. Расскажи менеджеру.",
+          "answer": "We were in the middle of the release when the build server went down."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ a job interview when my cat walked across the keyboard.",
+          "answer": "I was in the middle of a job interview when my cat walked across the keyboard.",
+          "ru": "Я был посреди собеседования, когда кошка прошлась по клавиатуре."
+        },
+        {
+          "text": "We were in the middle ___ moving when my brother broke his leg.",
+          "answer": "We were in the middle of moving when my brother broke his leg.",
+          "ru": "Мы как раз переезжали, когда брат сломал ногу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a time you had to deal with an emergency.” Production went down during a meeting with the client. Start the story.",
+          "ru": "На собеседовании: «Расскажите, как вам пришлось действовать в экстренной ситуации». Прод упал прямо во время встречи с клиентом. Начни рассказ.",
+          "model": "We were in the middle of a meeting with the client when our monitoring showed that production was down."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time something important interrupted you. Say what you were doing and what happened.",
+        "ru": "Вспомни, как тебя прервало что-то важное. Скажи, чем ты был занят и что случилось."
+      },
+      "examples": [
+        {
+          "en": "I was in the middle of a sentence when the call dropped.",
+          "ru": "Я был на полуслове, когда звонок оборвался."
+        },
+        {
+          "en": "We were right in the middle of lunch when the boss walked in.",
+          "ru": "Мы как раз обедали, когда вошёл начальник."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.i-was-just-about-to-when",
+      "kind": "pattern",
+      "form": "I was just about to … when …",
+      "variants": ["I was about to … when …", "We were just about to … when …", "We were about to … when …"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You were ready to leave the house, and then your neighbor knocked on the door. Explain to a friend why you're late.",
+          "ru": "Ты уже собирался выходить из дома, и тут в дверь постучал сосед. Объясни другу, почему опоздал.",
+          "answer": "Sorry! I was just about to leave when my neighbor knocked on the door."
+        },
+        {
+          "en": "You were ready to press the button to publish the app, and then QA found a crash. Tell a colleague.",
+          "ru": "Ты уже собирался нажать кнопку публикации приложения, и тут тестировщики нашли краш. Расскажи коллеге.",
+          "answer": "I was just about to publish the app when QA found a crash."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ call you when your message came in.",
+          "answer": "I was just about to call you when your message came in.",
+          "ru": "Я как раз собирался тебе позвонить, и тут пришло твоё сообщение."
+        },
+        {
+          "text": "We were just about to ___ when it started snowing.",
+          "answer": "We were just about to leave when it started snowing.",
+          "ru": "Мы уже собирались уходить, как пошёл снег."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Tell a friend about your job search: you were ready to accept an offer from one company, and then the company you really wanted called you back.",
+          "ru": "Расскажи другу о поиске работы: ты уже собирался принять предложение одной компании, и тут перезвонила та, в которую ты на самом деле хотел.",
+          "model": "I was just about to accept the first offer when the company I really wanted called me back."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time something stopped you right before you did something. Tell what happened.",
+        "ru": "Вспомни, как что-то остановило тебя в последний момент. Расскажи, что произошло."
+      },
+      "examples": [
+        {
+          "en": "I was about to give up when I finally saw the error.",
+          "ru": "Я уже был готов сдаться, когда наконец увидел ошибку."
+        },
+        {
+          "en": "We were just about to order when the waiter said the kitchen was closed.",
+          "ru": "Мы уже собирались сделать заказ, когда официант сказал, что кухня закрыта."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.just-as-i-was",
+      "kind": "pattern",
+      "form": "Just as I was …",
+      "variants": ["Just as we were …", "Just as he was …", "Just as she was …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your phone rang at the exact moment you were locking the door to leave. Tell someone.",
+          "ru": "Телефон зазвонил ровно в тот момент, когда ты запирал дверь, чтобы уйти. Расскажи кому-нибудь.",
+          "answer": "Just as I was locking the door, my phone rang."
+        },
+        {
+          "en": "The video call froze at the exact moment you were showing the most important slide. Tell a teammate.",
+          "ru": "Видеозвонок завис ровно в тот момент, когда ты показывал самый важный слайд. Расскажи коллеге.",
+          "answer": "Just as I was showing the key slide, the call froze."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ falling asleep, the neighbors started drilling.",
+          "answer": "Just as I was falling asleep, the neighbors started drilling.",
+          "ru": "Только я начал засыпать, как соседи взялись за дрель."
+        },
+        {
+          "text": "Just as we were ___ the office, the alert came in.",
+          "answer": "Just as we were leaving the office, the alert came in.",
+          "ru": "Мы уже выходили из офиса, и тут пришёл алерт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks why your shirt is covered in coffee. At the exact moment you were taking a sip, someone bumped into you.",
+          "ru": "Друг спрашивает, почему у тебя вся рубашка в кофе. Ровно в тот момент, когда ты делал глоток, кто-то в тебя врезался.",
+          "model": "Just as I was taking a sip, a guy bumped into me. So now I smell like coffee."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a moment of really bad timing. Say what you were doing and what happened at that exact moment.",
+        "ru": "Вспомни на редкость неудачное совпадение по времени. Скажи, что ты делал и что случилось ровно в этот момент."
+      },
+      "examples": [
+        {
+          "en": "Just as I was getting into bed, the baby woke up.",
+          "ru": "Только я лёг, как проснулся малыш."
+        },
+        {
+          "en": "Just as we were about to deploy, the client called with a new request.",
+          "ru": "Мы уже собирались выкатывать, и тут клиент позвонил с новой просьбой."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.i-was-on-my-way-to-when",
+      "kind": "pattern",
+      "form": "I was on my way to … when …",
+      "variants": ["I was on my way home when …", "I was on my way back when …", "We were on our way to … when …", "We were on our way home when …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You were driving to the airport, and your flight got canceled. Tell a friend when you found out.",
+          "ru": "Ты ехал в аэропорт, и тут твой рейс отменили. Расскажи другу, когда ты узнал.",
+          "answer": "I was on my way to the airport when they canceled my flight."
+        },
+        {
+          "en": "You were walking home from the office, and your lead called about a crash. Explain at home why you were late.",
+          "ru": "Ты шёл домой из офиса, и тут позвонил лид насчёт краша. Объясни домашним, почему задержался.",
+          "answer": "I was on my way home when my lead called about a crash, so I had to go back."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the gym when I ran into my old boss.",
+          "answer": "I was on my way to the gym when I ran into my old boss.",
+          "ru": "Я шёл в спортзал и тут наткнулся на своего бывшего начальника."
+        },
+        {
+          "text": "We were on our way ___ when the car started making a strange noise.",
+          "answer": "We were on our way home when the car started making a strange noise.",
+          "ru": "Мы ехали домой, и тут машина начала издавать странный звук."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague asks why you missed the morning stand-up. You were going to the office, and your train got stuck in a tunnel for an hour.",
+          "ru": "Коллега спрашивает, почему ты пропустил утренний стендап. Ты ехал в офис, и поезд на час застрял в тоннеле.",
+          "model": "Sorry about that. I was on my way to the office when my train got stuck in a tunnel for an hour."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something unexpected that happened on your way somewhere.",
+        "ru": "Расскажи о чём-то неожиданном, что случилось с тобой по дороге куда-то."
+      },
+      "examples": [
+        {
+          "en": "I was on my way to work when I saw a deer in the middle of the road.",
+          "ru": "Я ехал на работу и вдруг увидел оленя посреди дороги."
+        },
+        {
+          "en": "I was on my way to the interview when the recruiter called to cancel it.",
+          "ru": "Я уже ехал на собеседование, когда рекрутер позвонил и всё отменил."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.the-whole-time-i-was",
+      "kind": "pattern",
+      "form": "The whole time I was …",
+      "variants": ["The whole time we were …", "The whole time he was …", "The whole time she was …", "the whole time"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Use the past continuous for two longer actions going on at the same time: The whole time I was talking, my microphone was off. The whole time stresses that it lasted from start to finish.",
+        "ru": "Past continuous — для двух длительных действий, которые шли одновременно: The whole time I was talking, my microphone was off. The whole time подчёркивает, что это длилось от начала до конца."
+      },
+      "cues": [
+        {
+          "en": "You talked for five minutes on a video call, and your microphone was off from start to finish. Tell a friend this embarrassing story.",
+          "ru": "Ты пять минут говорил на видеозвонке, а микрофон был выключен от начала до конца. Расскажи другу эту неловкую историю.",
+          "answer": "The whole time I was talking, my microphone was off."
+        },
+        {
+          "en": "You spent a whole day making one function faster. Later you found out the app never even called it. Tell a colleague.",
+          "ru": "Ты целый день ускорял одну функцию. Потом выяснилось, что приложение её вообще не вызывает. Расскажи коллеге.",
+          "answer": "The whole time I was optimizing that function, nothing was even calling it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ waiting at the wrong entrance, my friends were at the other one.",
+          "answer": "The whole time I was waiting at the wrong entrance, my friends were at the other one.",
+          "ru": "Всё то время, что я ждал не у того входа, друзья стояли у другого."
+        },
+        {
+          "text": "The whole time we were ___, the client was watching our shared screen.",
+          "answer": "The whole time we were debugging, the client was watching our shared screen.",
+          "ru": "Всё время, пока мы отлаживали, клиент смотрел на наш общий экран."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Tell friends a funny story: you spent ten minutes searching the apartment for your phone, and you were using its flashlight to look.",
+          "ru": "Расскажи друзьям забавную историю: ты десять минут искал по квартире телефон, подсвечивая себе его же фонариком.",
+          "model": "The whole time I was looking for my phone, I was using its flashlight!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a funny story where you were busy with one thing while something else was happening without you knowing.",
+        "ru": "Расскажи забавную историю: ты был занят одним, а в это время, без твоего ведома, происходило другое."
+      },
+      "examples": [
+        {
+          "en": "The whole time she was speaking, her phone was recording.",
+          "ru": "Всё время, пока она говорила, телефон записывал."
+        },
+        {
+          "en": "I was smiling the whole time, but I was so nervous.",
+          "ru": "Я всё время улыбался, хотя страшно нервничал."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.he-was-always",
+      "kind": "pattern",
+      "form": "He was always …",
+      "variants": ["She was always …", "They were always …", "My … was always …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Was always + -ing describes a repeated habit in the past, usually an annoying one: My old roommate was always borrowing my stuff. Always goes between was and the -ing verb.",
+        "ru": "Was always + -ing описывает повторяющуюся привычку в прошлом — обычно раздражающую: My old roommate was always borrowing my stuff. Always ставят между was и глаголом с -ing."
+      },
+      "cues": [
+        {
+          "en": "Describe your old roommate's annoying habit: again and again, he ate your food from the fridge.",
+          "ru": "Опиши раздражающую привычку твоего бывшего соседа по квартире: он снова и снова ел твою еду из холодильника.",
+          "answer": "He was always eating my food from the fridge."
+        },
+        {
+          "en": "Describe a former manager's annoying habit: she changed the priorities in the middle of every sprint.",
+          "ru": "Опиши раздражающую привычку бывшей начальницы: она меняла приоритеты посреди каждого спринта.",
+          "answer": "She was always changing the priorities in the middle of the sprint."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My brother was the worst. ___ taking my bike without asking.",
+          "answer": "My brother was the worst. He was always taking my bike without asking.",
+          "ru": "Брат был невыносим: вечно брал мой велосипед без спроса."
+        },
+        {
+          "text": "My old laptop was ___ freezing in the middle of calls.",
+          "answer": "My old laptop was always freezing in the middle of calls.",
+          "ru": "Мой старый ноутбук вечно зависал посреди созвонов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview: “Tell me about a difficult colleague.” Without being rude, describe a teammate who often promised quick fixes and then forgot about them.",
+          "ru": "На собеседовании: «Расскажите о трудном коллеге». Без грубости опиши коллегу, который часто обещал быстрые исправления, а потом о них забывал.",
+          "model": "He was a really nice guy, but he was always promising quick fixes and then forgetting about them. So I suggested we track everything in tickets."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe someone from your past with an annoying habit — a classmate, a neighbor or a coworker.",
+        "ru": "Опиши кого-нибудь из своего прошлого с раздражающей привычкой — одноклассника, соседа или коллегу."
+      },
+      "examples": [
+        {
+          "en": "She was always losing her keys.",
+          "ru": "Она вечно теряла ключи."
+        },
+        {
+          "en": "They were always calling meetings that could be emails.",
+          "ru": "Они вечно назначали встречи, которые можно было заменить письмом."
+        }
+      ]
+    },
+    {
+      "id": "narrative-tenses-in-stories.id-been-meaning-to",
+      "kind": "pattern",
+      "form": "I'd been meaning to …",
+      "variants": ["I had been meaning to …", "We'd been meaning to …", "We had been meaning to …"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "I'd been meaning to… = I'd planned to do it for a long time but kept not doing it: I'd been meaning to call her for months, and then she called me.",
+        "ru": "I'd been meaning to… = давно собирался что-то сделать, но всё откладывал: I'd been meaning to call her for months, and then she called me."
+      },
+      "cues": [
+        {
+          "en": "For months you planned to see a doctor about your back but kept putting it off. Then it got really bad. Tell a friend.",
+          "ru": "Ты несколько месяцев собирался сходить к врачу со спиной, но всё откладывал. А потом стало совсем плохо. Расскажи другу.",
+          "answer": "I'd been meaning to see a doctor about my back for months, and then it got really bad."
+        },
+        {
+          "en": "For a long time your team planned to update an old library but never did. Then it caused a security issue. Tell a colleague.",
+          "ru": "Ваша команда давно собиралась обновить старую библиотеку, но так и не обновила. А потом из-за неё возникла проблема с безопасностью. Расскажи коллеге.",
+          "answer": "We'd been meaning to update that library for ages, and then it caused a security issue."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ fix that shelf, and then it fell down in the middle of the night.",
+          "answer": "I'd been meaning to fix that shelf, and then it fell down in the middle of the night.",
+          "ru": "Я давно собирался починить ту полку, а потом она рухнула посреди ночи."
+        },
+        {
+          "text": "We had been ___ to write tests for that module, but there was never time.",
+          "answer": "We had been meaning to write tests for that module, but there was never time.",
+          "ru": "Мы давно хотели написать тесты для этого модуля, но всё не хватало времени."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Tell a friend how you finally started swimming lessons: you planned to learn for years, and then your nephew asked you to swim with him.",
+          "ru": "Расскажи другу, как ты наконец пошёл учиться плавать: ты годами собирался, а потом племянник позвал тебя поплавать вместе.",
+          "model": "I'd been meaning to learn for years, and then my nephew asked me to swim with him. So I finally signed up for lessons."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something you'd planned to do for a long time and finally did. What made you finally do it?",
+        "ru": "Расскажи о том, что ты давно собирался сделать и наконец сделал. Что тебя в итоге подтолкнуло?"
+      },
+      "examples": [
+        {
+          "en": "I'd been meaning to read that book for years.",
+          "ru": "Я годами собирался прочитать эту книгу."
+        },
+        {
+          "en": "We'd been meaning to clean up the old code, and the new hire finally did it.",
+          "ru": "Мы давно собирались почистить старый код, и наконец это сделал новичок."
+        }
+      ]
+    }
+  ]
+}

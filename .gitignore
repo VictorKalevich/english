@@ -22,3 +22,11 @@ Thumbs.db
 # Схема — только миграции, они в git остаются.
 *.sql
 !migrations/*.sql
+
+# Сборка и генерируемые файлы
+!.dev.vars.example
+public/content/
+src/worker/generated/
+worker-configuration.d.ts
+playwright-report/
+.cloudflare/

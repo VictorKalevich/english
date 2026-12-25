@@ -2,6 +2,12 @@
 
 Формат — [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/), версии — [SemVer](https://semver.org/lang/ru/).
 
+## Unreleased
+
+### Fixed
+
+- Страница входа показывает ошибку, если сервер не смог начать вход через Google.
+
 ## 0.1.0 — 2026-12-25
 
 ### Added

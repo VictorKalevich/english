@@ -6,15 +6,22 @@ const ERRORS: Record<string, string> = {
   registration_closed: 'Регистрация сейчас закрыта. Если вы уже занимались, войдите тем же аккаунтом Google.',
 };
 
+const UNKNOWN = 'Не получилось войти. Попробуйте ещё раз.';
+
 export function Login() {
   const { query } = useLocation();
   const [busy, setBusy] = useState(false);
-  const error = query.error ? (ERRORS[query.error] ?? 'Не получилось войти. Попробуйте ещё раз.') : null;
+  const [failed, setFailed] = useState(false);
+  const error = failed ? UNKNOWN : query.error ? (ERRORS[query.error] ?? UNKNOWN) : null;
 
   const onSignIn = async () => {
     setBusy(true);
+    setFailed(false);
     try {
       await signInWithGoogle();
+    } catch (e) {
+      console.error(e);
+      setFailed(true);
     } finally {
       setBusy(false);
     }

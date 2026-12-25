@@ -3,7 +3,8 @@ import { createAuthClient } from 'better-auth/client';
 export const authClient = createAuthClient({ basePath: '/api/auth' });
 
 export async function signInWithGoogle(): Promise<void> {
-  await authClient.signIn.social({ provider: 'google', callbackURL: '/', errorCallbackURL: '/login' });
+  const { error } = await authClient.signIn.social({ provider: 'google', callbackURL: '/', errorCallbackURL: '/login' });
+  if (error) throw new Error(error.message ?? `sign-in: ${error.status}`);
 }
 
 export async function signOut(): Promise<void> {

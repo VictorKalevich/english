@@ -1,0 +1,1492 @@
+{
+  "id": "travel-and-getting-around",
+  "stage": 2,
+  "order": 380,
+  "title": {
+    "en": "Travel and getting around",
+    "ru": "Путешествия и дорога"
+  },
+  "benefit": {
+    "en": "Handle flights, hotels and city transport, ask for directions, and tell people about your trips.",
+    "ru": "Справляться с перелётами, отелями и городским транспортом, спрашивать дорогу и рассказывать о своих поездках."
+  },
+  "items": [
+    {
+      "id": "travel-and-getting-around.go-on-a-trip",
+      "kind": "collocation",
+      "form": "go on a trip",
+      "variants": [
+        "went on a trip",
+        "going on a trip",
+        "goes on a trip",
+        "gone on a trip",
+        "go on a business trip",
+        "going on a business trip",
+        "went on a business trip",
+        "go on trips",
+        "take a trip",
+        "took a trip"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Go on a trip or take a trip. Travel is a verb, not a thing you count: not “a travel”. A journey is long or difficult; for a normal vacation, say trip.",
+        "ru": "Go on a trip или take a trip. Travel — глагол, сказать a travel нельзя. Journey — долгий или трудный путь, об обычной поездке говорят trip."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks about your plans for May. You and your wife will be in Georgia for ten days. Tell her.",
+          "ru": "Коллега спрашивает о планах на май. Вы с женой на десять дней едете в Грузию. Расскажи ей.",
+          "answer": "My wife and I are going on a trip to Georgia for ten days."
+        },
+        {
+          "en": "A friend asks why you didn't come to his party in June. You were in Berlin for work that week.",
+          "ru": "Друг спрашивает, почему тебя не было на его вечеринке в июне. Ту неделю ты провёл в Берлине по работе.",
+          "answer": "Sorry, I went on a business trip to Berlin that week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When I was ten, my whole class ___ to the mountains, and I saw snow in summer.",
+          "answer": "When I was ten, my whole class went on a trip to the mountains, and I saw snow in summer.",
+          "ru": "Когда мне было десять, мы всем классом ездили в горы, и я увидел снег летом."
+        },
+        {
+          "text": "We're going on a ___ next week. Could you water our plants?",
+          "answer": "We're going on a trip next week. Could you water our plants?",
+          "ru": "На следующей неделе мы уезжаем. Польёшь наши цветы?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've just met someone at a conference dinner. The talk is slowing down. Ask about his last vacation somewhere far away.",
+          "ru": "Ты только что познакомился с кем-то на ужине после конференции. Разговор затухает. Спроси, куда он в последний раз ездил далеко отдыхать.",
+          "model": "Do you travel much? When did you last go on a trip just for fun?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Where did you last travel? Say when, with whom, and one thing you remember.",
+        "ru": "Куда ты ездил в последний раз? Скажи когда, с кем и что запомнилось."
+      },
+      "examples": [
+        {
+          "en": "They go on a trip every spring, even if it's just two days.",
+          "ru": "Каждую весну они куда-нибудь едут, хотя бы на два дня."
+        },
+        {
+          "en": "Let's take a trip to the coast this weekend.",
+          "ru": "Давай на выходных съездим на побережье."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.book-a-flight",
+      "kind": "collocation",
+      "form": "book a flight",
+      "variants": [
+        "booked a flight",
+        "booking a flight",
+        "book our flights",
+        "booked our flights",
+        "booked my flight",
+        "book my flight",
+        "book the flight",
+        "booked the flight"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You book a flight, a hotel, a table or a tour. Americans say book a flight more often than “buy a plane ticket”, though both are fine.",
+        "ru": "Book — забронировать: a flight, a hotel, a tour. «Купить билет на самолёт» — чаще book a flight, хотя и buy a plane ticket правильно."
+      },
+      "cues": [
+        {
+          "en": "You and a friend are planning Barcelona in July. Plane tickets get more expensive every day. Tell her what you should do today.",
+          "ru": "Вы с подругой планируете в июле Барселону. Билеты на самолёт дорожают с каждым днём. Скажи, что надо сделать уже сегодня.",
+          "answer": "Prices are going up. We should book a flight today."
+        },
+        {
+          "en": "Your mother asks if you're really coming for New Year's. You already have the plane ticket. Reassure her.",
+          "ru": "Мама спрашивает, правда ли ты приедешь на Новый год. Билет на самолёт у тебя уже есть. Успокой её.",
+          "answer": "Yes, Mom, I've already booked my flight. I land on the thirtieth."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I always ___ on a Tuesday, because I read that plane tickets are cheaper then.",
+          "answer": "I always book a flight on a Tuesday, because I read that plane tickets are cheaper then.",
+          "ru": "Я всегда покупаю авиабилеты по вторникам: где-то читал, что они тогда дешевле."
+        },
+        {
+          "text": "She booked a ___ to Tokyo by mistake. She wanted Toronto!",
+          "answer": "She booked a flight to Tokyo by mistake. She wanted Toronto!",
+          "ru": "Она по ошибке взяла билет в Токио. А хотела в Торонто!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A company invites you to its office in Amsterdam for a final interview. Ask who will take care of the plane tickets, you or them.",
+          "ru": "Компания приглашает тебя на финальное собеседование в офис в Амстердаме. Спроси, кто занимается билетами на самолёт — ты или они.",
+          "model": "I'd be happy to come. Should I book the flight myself, or will your team do it?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you look for plane tickets? How early do you usually buy them?",
+        "ru": "Как ты ищешь билеты на самолёт? Насколько заранее обычно покупаешь?"
+      },
+      "examples": [
+        {
+          "en": "We booked our flights six months early.",
+          "ru": "Мы забронировали билеты за полгода."
+        },
+        {
+          "en": "Don't book a flight until your visa is ready.",
+          "ru": "Не покупай билет, пока не готова виза."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.miss-my-flight",
+      "kind": "collocation",
+      "form": "miss my flight",
+      "variants": [
+        "missed my flight",
+        "missed our flight",
+        "miss our flight",
+        "missing my flight",
+        "miss your flight",
+        "missed her flight",
+        "missed his flight",
+        "miss the bus",
+        "missed the train",
+        "missed the bus"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Miss a flight, a train, a bus = arrive too late for it. No preposition: I missed my flight. If you're late but still get on the plane, you didn't miss it.",
+        "ru": "«Опоздать на самолёт (поезд, автобус)», когда он уже ушёл, — miss, без предлога: I missed my flight. А late for — просто «опаздывать»: может, ещё успеешь."
+      },
+      "cues": [
+        {
+          "en": "You got to the airport too late, and the plane was already in the air. Call your wife and tell her.",
+          "ru": "Ты приехал в аэропорт слишком поздно, самолёт уже улетел. Позвони жене и скажи.",
+          "answer": "I missed my flight. The next one is tomorrow morning."
+        },
+        {
+          "en": "Your friend is still packing, and his plane leaves in ninety minutes. The airport is far. Hurry him up.",
+          "ru": "Друг всё ещё собирает вещи, а самолёт через полтора часа. До аэропорта далеко. Поторопи его.",
+          "answer": "Hurry up! You're going to miss your flight!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ because my alarm didn't ring, and I woke up when the plane was taking off.",
+          "answer": "I missed my flight because my alarm didn't ring, and I woke up when the plane was taking off.",
+          "ru": "Я опоздал на самолёт, потому что не сработал будильник: проснулся, когда он уже взлетал."
+        },
+        {
+          "text": "We had only forty minutes between planes, so we almost missed ___ to Denver.",
+          "answer": "We had only forty minutes between planes, so we almost missed our flight to Denver.",
+          "ru": "Между рейсами было всего сорок минут, и мы чуть не опоздали на самолёт в Денвер."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your first plane landed late, and the second one left without you. Go to the airline desk and ask what they can do.",
+          "ru": "Первый самолёт сел с опозданием, а второй улетел без тебя. Подойди к стойке авиакомпании и спроси, чем они могут помочь.",
+          "model": "Hi, my first plane was late, and I missed my flight to Oslo. Can you put me on the next one?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say that it really happened last week.",
+            "ru": "Скажи, что это и правда случилось на прошлой неделе."
+          },
+          "source": "I'm afraid I'll miss my flight.",
+          "model": "I missed my flight last week."
+        }
+      ],
+      "own": {
+        "en": "Were you ever too late for a plane, a train or a bus? What did you do?",
+        "ru": "Ты когда-нибудь опаздывал на самолёт, поезд или автобус? Что ты сделал?"
+      },
+      "examples": [
+        {
+          "en": "If we don't leave now, we'll miss our flight.",
+          "ru": "Если не выйдем сейчас, опоздаем на самолёт."
+        },
+        {
+          "en": "He missed the train by ten seconds.",
+          "ru": "Он опоздал на поезд на десять секунд."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.get-through-security",
+      "kind": "collocation",
+      "form": "get through security",
+      "variants": [
+        "got through security",
+        "getting through security",
+        "go through security",
+        "going through security",
+        "went through security"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Security here = the airport check of you and your bags. No the: go through security. The same with customs: go through customs.",
+        "ru": "Security — досмотр в аэропорту, без артикля: go through security. Так же о таможне: go through customs."
+      },
+      "cues": [
+        {
+          "en": "Your friend is waiting at the gate. You're still in the long line where they check bags and people. Call him.",
+          "ru": "Друг ждёт у выхода на посадку. А ты ещё в длинной очереди, где проверяют сумки и людей. Позвони ему.",
+          "answer": "The line is crazy. I'll be there as soon as I get through security."
+        },
+        {
+          "en": "Your grandma is flying for the first time and has a bottle of water in her bag. Tell her what to do before the check.",
+          "ru": "Бабушка летит впервые, и в сумке у неё бутылка воды. Скажи, что с ней сделать до досмотра.",
+          "answer": "Drink your water before you go through security. They won't let you keep it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It took us an hour to ___, because they opened every bag.",
+          "answer": "It took us an hour to get through security, because they opened every bag.",
+          "ru": "Досмотр в аэропорту занял час: открывали каждую сумку."
+        },
+        {
+          "text": "I always wear shoes that are easy to take off when I go through ___ at the airport.",
+          "answer": "I always wear shoes that are easy to take off when I go through security at the airport.",
+          "ru": "На досмотр в аэропорту я всегда надеваю обувь, которую легко снять."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your plane leaves in twenty-five minutes, and there are fifty people in the line in front of you. Ask an airport worker for help.",
+          "ru": "До вылета двадцать пять минут, а перед тобой в очереди на досмотр пятьдесят человек. Попроси помощи у сотрудницы аэропорта.",
+          "model": "Excuse me, my flight leaves in twenty-five minutes. Is there a faster way to get through security?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you like least about airports? Give a tip that makes flying easier.",
+        "ru": "Что тебе меньше всего нравится в аэропортах? Дай совет, который облегчает перелёт."
+      },
+      "examples": [
+        {
+          "en": "We got through security in five minutes.",
+          "ru": "Мы прошли досмотр за пять минут."
+        },
+        {
+          "en": "Going through security with a baby is an adventure.",
+          "ru": "Проходить досмотр с младенцем — то ещё приключение."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.a-layover",
+      "kind": "collocation",
+      "form": "a layover",
+      "variants": [
+        "layover",
+        "layovers",
+        "a two-hour layover",
+        "a long layover",
+        "a six-hour layover",
+        "a short layover"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "The wait between two flights: a three-hour layover in Istanbul. In British English, it's a stopover. A flight without one is direct or nonstop.",
+        "ru": "Пересадка, ожидание между рейсами: a three-hour layover in Istanbul. Рейс без пересадок — direct или nonstop."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how you're flying to New York. Not directly: you change planes in Frankfurt and wait there for five hours.",
+          "ru": "Друг спрашивает, как ты летишь в Нью-Йорк. Не напрямую: во Франкфурте меняешь самолёт и ждёшь там пять часов.",
+          "answer": "I have a layover in Frankfurt. Five hours, unfortunately."
+        },
+        {
+          "en": "You have nine hours in Doha between your two planes. Ask a friend who lives there if you two can meet.",
+          "ru": "Между двумя рейсами у тебя девять часов в Дохе. Спроси знакомую, которая там живёт, можно ли увидеться.",
+          "answer": "I have a long layover in Doha on Friday. Do you want to have lunch?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The ticket is cheap, but there's ___ in Warsaw, so the trip takes all day.",
+          "answer": "The ticket is cheap, but there's a layover in Warsaw, so the trip takes all day.",
+          "ru": "Билет дешёвый, но с пересадкой в Варшаве, так что дорога займёт весь день."
+        },
+        {
+          "text": "A forty-minute ___ is too short. If the first plane is late, you won't catch the second one.",
+          "answer": "A forty-minute layover is too short. If the first plane is late, you won't catch the second one.",
+          "ru": "Сорок минут на пересадку — слишком мало. Если первый самолёт опоздает, на второй ты не успеешь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your parents want the cheapest tickets, but the plan has two changes and a night in an airport. Explain why it's a bad choice.",
+          "ru": "Родители хотят самые дешёвые билеты, но там две пересадки и ночь в аэропорту. Объясни, почему это плохой выбор.",
+          "model": "It's cheap because there are two layovers, and one of them is overnight. Let's pay a bit more and fly direct."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you do in an airport when you have to wait for hours between planes?",
+        "ru": "Чем ты занимаешься в аэропорту, когда нужно часами ждать следующего рейса?"
+      },
+      "examples": [
+        {
+          "en": "We saw half of Vienna during our layover.",
+          "ru": "За время пересадки мы посмотрели половину Вены."
+        },
+        {
+          "en": "Is it direct, or is there a layover?",
+          "ru": "Это прямой рейс или с пересадкой?"
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.flight-got-delayed",
+      "kind": "collocation",
+      "form": "My flight got delayed",
+      "variants": [
+        "flight got delayed",
+        "flight was delayed",
+        "flight is delayed",
+        "flight has been delayed",
+        "flights were delayed",
+        "flights got delayed",
+        "train was delayed",
+        "train got delayed"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Delayed = it will leave later. Canceled = it won't leave at all. Say by how long with by: delayed by two hours.",
+        "ru": "Delayed — задержан, canceled — отменён совсем. На сколько — с by: delayed by two hours."
+      },
+      "cues": [
+        {
+          "en": "You're still at the airport because your plane will leave three hours later than planned. A friend is going to pick you up. Warn him.",
+          "ru": "Ты всё ещё в аэропорту: самолёт вылетит на три часа позже. Друг собирается тебя встречать. Предупреди его.",
+          "answer": "My flight got delayed by three hours. Don't leave home yet."
+        },
+        {
+          "en": "You came to a meeting in another city at noon, not at ten. There was fog, and planes couldn't leave on time. Apologize.",
+          "ru": "Ты приехал на встречу в другом городе в полдень, а не в десять. Был туман, и самолёты не вылетали вовремя. Извинись.",
+          "answer": "I'm so sorry I'm late. My flight was delayed because of the fog."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Because of the storm, all ___, and hundreds of people slept on the airport floor.",
+          "answer": "Because of the storm, all flights were delayed, and hundreds of people slept on the airport floor.",
+          "ru": "Из-за шторма задержали все рейсы, и сотни людей спали на полу в аэропорту."
+        },
+        {
+          "text": "My flight got ___ twice: first until noon, then until five.",
+          "answer": "My flight got delayed twice: first until noon, then until five.",
+          "ru": "Мой рейс откладывали дважды: сначала до полудня, потом до пяти."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your interview is at four, but you're stuck at an airport: the plane will leave only in the evening. Leave the recruiter a voice message.",
+          "ru": "Собеседование в четыре, а ты застрял в аэропорту: самолёт вылетит только вечером. Запиши рекрутеру голосовое.",
+          "model": "Hi, I'm at the airport, and my flight got delayed until tonight. Could we move the interview to tomorrow? I'm really sorry."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's your longest wait at an airport or a station? What happened, and how did you spend the time?",
+        "ru": "Сколько ты дольше всего ждал в аэропорту или на вокзале? Что случилось и как ты убил время?"
+      },
+      "examples": [
+        {
+          "en": "Check the app. Is our flight delayed?",
+          "ru": "Посмотри в приложении: наш рейс задерживается?"
+        },
+        {
+          "en": "The train was delayed, so we had time for coffee.",
+          "ru": "Поезд задержался, и мы успели выпить кофе."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.carry-on",
+      "kind": "collocation",
+      "form": "a carry-on",
+      "variants": ["carry-on", "carry-ons", "a carry-on bag", "my carry-on"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "The small bag you take into the cabin. The big one you give to the airline is a checked bag. You check a bag.",
+        "ru": "Ручная кладь, сумка в салон. Чемодан, который сдаёшь в багаж, — a checked bag, «сдать» — check a bag."
+      },
+      "cues": [
+        {
+          "en": "At the airport, they ask if you have suitcases to check. You have only one small bag that you'll take on the plane.",
+          "ru": "В аэропорту спрашивают, сдаёшь ли ты багаж. У тебя только одна небольшая сумка, которую ты возьмёшь в салон.",
+          "answer": "No, I just have a carry-on."
+        },
+        {
+          "en": "Your friend put her laptop and medicine in the big suitcase that goes under the plane. Give her better advice.",
+          "ru": "Подруга положила ноутбук и лекарства в большой чемодан, который сдаёт в багаж. Посоветуй получше.",
+          "answer": "Put your laptop and medicine in your carry-on. Suitcases get lost."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "For a weekend trip, ___ is enough. I don't want to wait for my suitcase after we land.",
+          "answer": "For a weekend trip, a carry-on is enough. I don't want to wait for my suitcase after we land.",
+          "ru": "На выходные хватит ручной клади. Не хочу после посадки ждать чемодан."
+        },
+        {
+          "text": "My carry-___ didn't fit under the seat, so they put it with the big suitcases.",
+          "answer": "My carry-on didn't fit under the seat, so they put it with the big suitcases.",
+          "ru": "Моя сумка не поместилась под сиденье, и её отправили к большим чемоданам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You found very cheap tickets, but you don't know what bags you can take for this price. Call the airline.",
+          "ru": "Ты нашёл очень дешёвые билеты, но не знаешь, какой багаж входит в цену. Позвони в авиакомпанию.",
+          "model": "Hi, does the basic ticket include a carry-on, or just a small bag under the seat?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you always take into the cabin on a long flight? Name three things.",
+        "ru": "Что ты всегда берёшь с собой в салон в долгий перелёт? Назови три вещи."
+      },
+      "examples": [
+        {
+          "en": "Two weeks in Asia with just a carry-on. Impressive!",
+          "ru": "Две недели в Азии с одной ручной кладью. Впечатляет!"
+        },
+        {
+          "en": "Your carry-on can weigh up to eight kilos.",
+          "ru": "Ручная кладь может весить до восьми килограммов."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.id-like-to-check-in",
+      "kind": "survival",
+      "form": "I'd like to check in",
+      "variants": [
+        "I would like to check in",
+        "like to check in",
+        "check in",
+        "checked in",
+        "checking in",
+        "check out",
+        "checked out",
+        "checking out"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Check in = register when you arrive at a hotel or before a flight. Check out = pay and leave the hotel. The nouns: check-in, checkout.",
+        "ru": "Check in — заселиться в отель или зарегистрироваться на рейс. Check out — выехать из отеля. Существительные: check-in, checkout."
+      },
+      "cues": [
+        {
+          "en": "You've just arrived at a hotel with your suitcase. You have a booking under the name Orlov. Speak to the person at the desk.",
+          "ru": "Ты только что приехал в отель с чемоданом. У тебя бронь на фамилию Орлов. Обратись к сотруднику на стойке.",
+          "answer": "Hi, I'd like to check in. I have a reservation under Orlov."
+        },
+        {
+          "en": "It's your last morning at the hotel. You want to pay for the minibar and return the key. Speak to the front desk.",
+          "ru": "Последнее утро в отеле. Ты хочешь оплатить мини-бар и сдать ключ. Обратись на стойку.",
+          "answer": "Good morning. I'd like to check out, please. Here's the key."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Good afternoon! ___, please. Here's my passport, and the room is for two nights.",
+          "answer": "Good afternoon! I'd like to check in, please. Here's my passport, and the room is for two nights.",
+          "ru": "Добрый день! Я хотел бы заселиться. Вот паспорт, номер на две ночи."
+        },
+        {
+          "text": "We have to ___ of the hotel by eleven, but they'll keep our bags until the evening.",
+          "answer": "We have to check out of the hotel by eleven, but they'll keep our bags until the evening.",
+          "ru": "Из отеля надо выехать до одиннадцати, но сумки они подержат до вечера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You arrive at the hotel at nine in the morning, but rooms are ready only at two. You're tired after a night train. Ask for an early room.",
+          "ru": "Ты приехал в отель в девять утра, а номера готовы только к двум. Ты устал после ночного поезда. Попроси заселить пораньше.",
+          "model": "Hi, I know it's early, but is there any chance I could check in now? I was on a train all night."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You're at a hotel desk in another country. Say your name, how long you're staying, and ask one question.",
+        "ru": "Ты у стойки отеля в другой стране. Назови имя, скажи, на сколько ты приехал, и задай один вопрос."
+      },
+      "examples": [
+        {
+          "en": "You can check in online 24 hours before the flight.",
+          "ru": "Зарегистрироваться на рейс онлайн можно за сутки."
+        },
+        {
+          "en": "What time do we have to check out?",
+          "ru": "Во сколько нужно освободить номер?"
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.off-the-beaten-path",
+      "kind": "idiom",
+      "form": "off the beaten path",
+      "variants": ["off the beaten track"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Away from the places that everyone visits. In British English, off the beaten track. It's a compliment: quiet and special.",
+        "ru": "Вдали от туристических троп, там, куда не доходят толпы. Звучит как похвала. Британцы говорят off the beaten track."
+      },
+      "cues": [
+        {
+          "en": "You love tiny villages with no tourists, far from the famous places. A travel agent asks what kind of vacation you like.",
+          "ru": "Ты любишь крошечные деревни без туристов, вдали от знаменитых мест. Турагент спрашивает, какой отдых тебе нравится.",
+          "answer": "I like places off the beaten path, with no crowds."
+        },
+        {
+          "en": "Your friend found a hidden beach that isn't in any guidebook. Ask her how she finds such places.",
+          "ru": "Подруга нашла укромный пляж, которого нет ни в одном путеводителе. Спроси, как она находит такие места.",
+          "answer": "How do you always find these places off the beaten path?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The restaurant is a little ___, on a quiet street where you'll only meet locals.",
+          "answer": "The restaurant is a little off the beaten path, on a quiet street where you'll only meet locals.",
+          "ru": "Ресторан немного в стороне от туристических мест, на тихой улице, где встретишь только местных."
+        },
+        {
+          "text": "We rented a car to explore villages off the ___ path, where buses don't go.",
+          "answer": "We rented a car to explore villages off the beaten path, where buses don't go.",
+          "ru": "Мы взяли машину, чтобы посмотреть глухие деревни, куда не ходят автобусы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An American colleague is coming to your country. She's seen the capital already and wants something unusual. Recommend a place.",
+          "ru": "К тебе в страну едет коллега из Америки. Столицу она уже видела и хочет чего-то необычного. Посоветуй место.",
+          "model": "If you want something off the beaten path, go to the lakes in the north. You'll hardly see any tourists there."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name a beautiful place near you that few tourists know. Why should people go there?",
+        "ru": "Назови красивое место рядом с тобой, о котором мало кто из туристов знает. Почему туда стоит поехать?"
+      },
+      "examples": [
+        {
+          "en": "It's off the beaten path, but it's worth the drive.",
+          "ru": "Это в стороне от туристических маршрутов, но доехать стоит."
+        },
+        {
+          "en": "I prefer small towns off the beaten path to big resorts.",
+          "ru": "Маленькие городки вдали от толп мне нравятся больше крупных курортов."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.do-some-sightseeing",
+      "kind": "collocation",
+      "form": "do some sightseeing",
+      "variants": [
+        "did some sightseeing",
+        "doing some sightseeing",
+        "go sightseeing",
+        "went sightseeing",
+        "going sightseeing",
+        "do a lot of sightseeing",
+        "did a lot of sightseeing"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Do some sightseeing or go sightseeing. Sightseeing has no plural. The places themselves are the sights: see the sights.",
+        "ru": "Do some sightseeing или go sightseeing — «посмотреть достопримечательности». Множественного числа нет. Сами места — the sights: see the sights."
+      },
+      "cues": [
+        {
+          "en": "You have a free afternoon after a conference in Prague. You want to look at the castle and the famous bridge. A colleague asks about your plans.",
+          "ru": "После конференции в Праге у тебя свободный день. Ты хочешь посмотреть замок и знаменитый мост. Коллега спрашивает о планах.",
+          "answer": "I'm going to do some sightseeing. The castle first, then the bridge."
+        },
+        {
+          "en": "A friend asks how you spent your days in Istanbul. Mosques, palaces, old streets, from morning till night.",
+          "ru": "Подруга спрашивает, чем ты занимался в Стамбуле. Мечети, дворцы, старые улицы — с утра до ночи.",
+          "answer": "We went sightseeing from morning till night. My feet still hurt!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ on the first day: the museum, the old town, and the TV tower.",
+          "answer": "We did some sightseeing on the first day: the museum, the old town, and the TV tower.",
+          "ru": "В первый день мы посмотрели достопримечательности: музей, старый город и телебашню."
+        },
+        {
+          "text": "It's too hot to go ___ at noon. Let's see the cathedral in the evening.",
+          "answer": "It's too hot to go sightseeing at noon. Let's see the cathedral in the evening.",
+          "ru": "В полдень слишком жарко, чтобы ходить по достопримечательностям. Посмотрим собор вечером."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friends want to lie on the beach all week. You'd like to see the ancient temples too. Suggest a compromise.",
+          "ru": "Друзья хотят всю неделю лежать на пляже. А тебе хочется посмотреть и древние храмы. Предложи компромисс.",
+          "model": "How about this: beach in the morning, and we do some sightseeing after five, when it's cooler?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "A friend has one day in your city. What should he see, and in what order?",
+        "ru": "У друга один день в твоём городе. Что ему посмотреть и в каком порядке?"
+      },
+      "examples": [
+        {
+          "en": "We did a lot of sightseeing and very little sleeping.",
+          "ru": "Мы посмотрели кучу всего и почти не спали."
+        },
+        {
+          "en": "I'd rather sit in a café than go sightseeing.",
+          "ru": "Я лучше посижу в кафе, чем пойду по достопримечательностям."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.get-lost",
+      "kind": "collocation",
+      "form": "get lost",
+      "variants": ["got lost", "getting lost", "gets lost", "I'm lost", "we're lost"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get lost = lose your way; I'm lost = I don't know where I am (or I don't understand). Careful: Get lost! as a command is rude and means “go away”.",
+        "ru": "Get lost — заблудиться, I'm lost — «я заблудился» или «я запутался». Осторожно: Get lost! как приказ — грубое «Проваливай!»."
+      },
+      "cues": [
+        {
+          "en": "You're an hour late for dinner in a new part of town: all the streets looked the same, and your phone was off. Explain.",
+          "ru": "Ты на час опоздал на ужин в незнакомом районе: все улицы одинаковые, а телефон был выключен. Объясни.",
+          "answer": "Sorry! All the streets look the same here, and I got lost."
+        },
+        {
+          "en": "You're in an unfamiliar neighborhood and don't know where you are. Stop a passerby and ask for help.",
+          "ru": "Ты в незнакомом районе и не понимаешь, где находишься. Останови прохожую и попроси помощи.",
+          "answer": "Excuse me, I'm lost. Where's the nearest subway station?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Take a map. It's easy to ___ in the old town, with all those tiny streets.",
+          "answer": "Take a map. It's easy to get lost in the old town, with all those tiny streets.",
+          "ru": "Возьми карту. В старом городе с его крошечными улочками легко заблудиться."
+        },
+        {
+          "text": "We got ___ in the forest and found the road only when it was dark.",
+          "answer": "We got lost in the forest and found the road only when it was dark.",
+          "ru": "Мы заблудились в лесу и вышли на дорогу, только когда стемнело."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new teammate opens your huge project for the first time and can't find anything. Calm him down and offer a tour of the code.",
+          "ru": "Новый коллега впервые открыл ваш огромный проект и ничего не может найти. Успокой его и предложи провести по коду.",
+          "model": "Everybody gets lost in this project at first. Let me show you the main modules, it'll take twenty minutes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you couldn't find your way. Who or what helped you?",
+        "ru": "Расскажи, как ты однажды не мог найти дорогу. Кто или что тебе помогло?"
+      },
+      "examples": [
+        {
+          "en": "I like getting lost in a new city.",
+          "ru": "Люблю теряться в незнакомом городе."
+        },
+        {
+          "en": "My package got lost in the mail.",
+          "ru": "Моя посылка потерялась на почте."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.how-do-i-get-to",
+      "kind": "survival",
+      "form": "How do I get to …?",
+      "variants": ["How do we get to …", "how to get to …", "how I get to …", "How can I get to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get to = reach a place. More polite: Could you tell me how to get to…? After could you tell me, there's no do. With here, there, home, no to: How do I get there?",
+        "ru": "Get to — добраться до места. Вежливее: Could you tell me how to get to…? — уже без do. С here, there, home предлога to нет: How do I get there?"
+      },
+      "cues": [
+        {
+          "en": "You're a tourist in Chicago. You want to see the art museum but don't know the way. Ask a police officer.",
+          "ru": "Ты турист в Чикаго. Хочешь в художественный музей, но не знаешь дороги. Спроси полицейского.",
+          "answer": "Excuse me, how do I get to the art museum?"
+        },
+        {
+          "en": "You and your friend are at the airport and want to go to the old town. Ask at the information desk about the way.",
+          "ru": "Вы с другом в аэропорту, и вам нужно в старый город. Спроси на стойке информации, как туда добраться.",
+          "answer": "Hi, how do we get to the old town from here?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ your office from the train station? Is there a bus, or should I walk?",
+          "answer": "How do I get to your office from the train station? Is there a bus, or should I walk?",
+          "ru": "Как добраться от вокзала до вашего офиса? Есть автобус или лучше пешком?"
+        },
+        {
+          "text": "Could you tell me how to ___ the hospital? I need the emergency room.",
+          "answer": "Could you tell me how to get to the hospital? I need the emergency room.",
+          "ru": "Не подскажете, как добраться до больницы? Мне нужно в приёмный покой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You have an interview in an office you've never visited. The recruiter calls to confirm the time. Ask about the way from the subway.",
+          "ru": "У тебя собеседование в офисе, где ты ни разу не был. Рекрутер звонит подтвердить время. Спроси, как дойти от метро.",
+          "model": "Ten o'clock is perfect. How do I get to your office from the subway?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the question more polite.",
+            "ru": "Задай вопрос вежливее."
+          },
+          "source": "How do I get to the beach?",
+          "model": "Excuse me, could you tell me how to get to the beach?"
+        }
+      ],
+      "own": {
+        "en": "You're in the center of your favorite city. Ask a stranger the way to a place you'd love to see.",
+        "ru": "Ты в центре любимого города. Спроси у прохожего дорогу к месту, которое очень хочешь увидеть."
+      },
+      "examples": [
+        {
+          "en": "How do I get to gate 42?",
+          "ru": "Как пройти к выходу 42?"
+        },
+        {
+          "en": "A tourist asked me how to get to the castle.",
+          "ru": "Туристка спросила у меня, как добраться до замка."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.within-walking-distance",
+      "kind": "collocation",
+      "form": "within walking distance",
+      "variants": ["in walking distance", "walking distance"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Close enough to go on foot. Of what — with of: within walking distance of the beach.",
+        "ru": "«В пешей доступности». От чего — с of: within walking distance of the beach, а не from."
+      },
+      "cues": [
+        {
+          "en": "You're booking a room by phone. You don't want to take a taxi to the beach every day; you'd like to go on foot. Ask about it.",
+          "ru": "Ты бронируешь номер по телефону. Не хочется каждый день брать такси до пляжа, хочется пешком. Спроси об этом.",
+          "answer": "Is the beach within walking distance?"
+        },
+        {
+          "en": "A friend asks why you like your apartment. A park, a school and a supermarket are all five minutes away on foot.",
+          "ru": "Друг спрашивает, чем тебе нравится квартира. Парк, школа и супермаркет — в пяти минутах пешком.",
+          "answer": "Everything I need is within walking distance: a park, a school, a supermarket."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You won't need a car here. All the main sights are ___ of the hotel.",
+          "answer": "You won't need a car here. All the main sights are within walking distance of the hotel.",
+          "ru": "Машина здесь не нужна: до всех главных достопримечательностей от отеля можно дойти пешком."
+        },
+        {
+          "text": "I chose this gym because it's within walking ___ of my office, just two blocks away.",
+          "answer": "I chose this gym because it's within walking distance of my office, just two blocks away.",
+          "ru": "Я выбрал этот зал, потому что от офиса до него можно дойти пешком: всего два квартала."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your colleague is coming from abroad and asks where to stay near your office. She doesn't want to use taxis. Recommend a place.",
+          "ru": "Коллега приезжает из-за границы и спрашивает, где поселиться рядом с офисом. На такси она ездить не хочет. Посоветуй место.",
+          "model": "There's a nice small hotel within walking distance of the office. It takes about seven minutes through the park."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What useful places can you reach on foot from your home in ten minutes?",
+        "ru": "До каких полезных мест от твоего дома можно дойти пешком за десять минут?"
+      },
+      "examples": [
+        {
+          "en": "There are three great bakeries within walking distance.",
+          "ru": "В пешей доступности три отличные пекарни."
+        },
+        {
+          "en": "Is it within walking distance, or should we take a cab?",
+          "ru": "Туда можно дойти пешком или возьмём такси?"
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.get-around",
+      "kind": "phrasal",
+      "form": "get around",
+      "variants": ["getting around", "got around", "gets around"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Move from place to place in a city or country: How do you get around? — By bike. The place comes right after it: get around the city.",
+        "ru": "Передвигаться по городу или стране: How do you get around? — By bike. Место — сразу после: get around the city."
+      },
+      "cues": [
+        {
+          "en": "You're planning a week in Rome. Ask a friend who lived there what transport to use inside the city.",
+          "ru": "Ты планируешь неделю в Риме. Спроси подругу, которая там жила, на чём лучше ездить по городу.",
+          "answer": "What's the best way to get around Rome?"
+        },
+        {
+          "en": "A visitor asks if she needs a car in your city. You go everywhere by bike and tram, and it's easy.",
+          "ru": "Гостья спрашивает, нужна ли в вашем городе машина. Ты везде ездишь на велосипеде и трамвае, и это просто.",
+          "answer": "You don't need a car. It's easy to get around by bike or tram."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The island is tiny, so most people ___ on scooters.",
+          "answer": "The island is tiny, so most people get around on scooters.",
+          "ru": "Остров крошечный, и большинство ездит на скутерах."
+        },
+        {
+          "text": "Getting ___ the city is easy: the subway runs all night.",
+          "answer": "Getting around the city is easy: the subway runs all night.",
+          "ru": "Передвигаться по городу легко: метро работает всю ночь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your grandfather broke his leg and uses a wheelchair for a month. A neighbor asks how he manages. Tell her about the ramp and your help.",
+          "ru": "Дедушка сломал ногу и месяц ездит на инвалидной коляске. Соседка спрашивает, как он справляется. Расскажи о пандусе и своей помощи.",
+          "model": "He gets around pretty well, actually. There's a ramp at the entrance, and I take him to the park every evening."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do people usually travel inside your city? What's the fastest way?",
+        "ru": "На чём обычно ездят в твоём городе? Как быстрее всего?"
+      },
+      "examples": [
+        {
+          "en": "How did you get around without speaking Japanese?",
+          "ru": "Как ты там передвигался, не зная японского?"
+        },
+        {
+          "en": "She gets around town on an old green bike.",
+          "ru": "Она ездит по городу на старом зелёном велосипеде."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.public-transportation",
+      "kind": "collocation",
+      "form": "public transportation",
+      "variants": ["public transport"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "American: public transportation; British: public transport. No the and no plural: take public transportation.",
+        "ru": "В Америке — public transportation, в Британии — public transport. Без артикля и множественного числа: take public transportation."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how you go to work without a car. You use buses and the subway. Answer in general, don't name them.",
+          "ru": "Друг спрашивает, как ты ездишь на работу без машины. Ты пользуешься автобусами и метро. Ответь обобщённо, не называя их.",
+          "answer": "I take public transportation. It's cheaper than a car."
+        },
+        {
+          "en": "You're thinking of moving to a suburb without a car. Ask the owner of the house about buses and trains there, using one general term.",
+          "ru": "Ты думаешь переехать в пригород, машины у тебя нет. Спроси хозяина дома про автобусы и электрички одним общим словом.",
+          "answer": "What's the public transportation like here?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The city made ___ free on weekends, so now the buses and trams are always full.",
+          "answer": "The city made public transportation free on weekends, so now the buses and trams are always full.",
+          "ru": "По выходным город сделал общественный транспорт бесплатным, и теперь автобусы и трамваи всегда полные."
+        },
+        {
+          "text": "There's no public ___ after midnight, so we had to take a taxi.",
+          "answer": "There's no public transportation after midnight, so we had to take a taxi.",
+          "ru": "После полуночи общественный транспорт не ходит, и нам пришлось брать такси."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Two tourists want to rent a car in your crowded city center. Parking there is impossible. Suggest something better.",
+          "ru": "Двое туристов хотят взять машину в твоём забитом центре. Припарковаться там невозможно. Предложи вариант получше.",
+          "model": "Honestly, I'd skip the car. Parking is a nightmare, and public transportation goes everywhere you need."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How good are the buses and trains where you live? What would you change?",
+        "ru": "Насколько хорошо у вас ходят автобусы и поезда? Что бы ты изменил?"
+      },
+      "examples": [
+        {
+          "en": "Vienna has amazing public transportation.",
+          "ru": "В Вене потрясающий общественный транспорт."
+        },
+        {
+          "en": "I read a lot when I use public transportation.",
+          "ru": "В общественном транспорте я много читаю."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.stuck-in-traffic",
+      "kind": "collocation",
+      "form": "get stuck in traffic",
+      "variants": ["stuck in traffic", "got stuck in traffic", "getting stuck in traffic"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Get stuck = the moment it happens; be stuck = the state now. No article: in traffic. A traffic jam takes an article: in a traffic jam.",
+        "ru": "Get stuck — попасть в пробку, be stuck — стоять в ней. Traffic без артикля: in traffic, но in a traffic jam."
+      },
+      "cues": [
+        {
+          "en": "You're in a taxi, and the cars haven't moved for twenty minutes. Your meeting starts now. Call a colleague.",
+          "ru": "Ты в такси, и машины двадцать минут стоят на месте. Встреча начинается прямо сейчас. Позвони коллеге.",
+          "answer": "I'm stuck in traffic. Please start without me."
+        },
+        {
+          "en": "Your guests want to drive to the airport at six in the evening, the worst time on the roads. Advise them to leave early.",
+          "ru": "Гости хотят ехать в аэропорт в шесть вечера, в самое плохое время на дорогах. Посоветуй выехать пораньше.",
+          "answer": "Leave at four, or you'll get stuck in traffic."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ on the bridge for two hours and missed the first half of the concert.",
+          "answer": "We got stuck in traffic on the bridge for two hours and missed the first half of the concert.",
+          "ru": "Мы два часа простояли в пробке на мосту и пропустили первую половину концерта."
+        },
+        {
+          "text": "I bought a bike because I was tired of being stuck in ___ every morning.",
+          "answer": "I bought a bike because I was tired of being stuck in traffic every morning.",
+          "ru": "Я купил велосипед, потому что устал каждое утро стоять в пробках."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're going to be late for an interview because of an accident on the highway. Call and say when you'll arrive.",
+          "ru": "Из-за аварии на шоссе ты опаздываешь на собеседование. Позвони и скажи, когда приедешь.",
+          "model": "Hi, I'm so sorry, there's been an accident, and I'm stuck in traffic. I should be there by ten twenty."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When and where are the roads the worst in your city? How do you avoid that?",
+        "ru": "Когда и где в твоём городе хуже всего на дорогах? Как ты этого избегаешь?"
+      },
+      "examples": [
+        {
+          "en": "I listen to audiobooks when I'm stuck in traffic.",
+          "ru": "В пробках я слушаю аудиокниги."
+        },
+        {
+          "en": "The ambulance got stuck in traffic, too.",
+          "ru": "Скорая тоже застряла в пробке."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.its-a-drive",
+      "kind": "pattern",
+      "form": "It's a … drive",
+      "variants": [
+        "it's about a … drive",
+        "it's only a … drive",
+        "a … drive",
+        "it's a … walk",
+        "it's a … flight",
+        "it's only a … walk",
+        "it was a … drive"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Before drive, walk, flight, the time works like an adjective: a two-hour drive, a ten-minute walk. Hour and minute stay singular.",
+        "ru": "Время перед drive, walk, flight — как прилагательное: a two-hour drive, a ten-minute walk. Hour и minute — без s."
+      },
+      "cues": [
+        {
+          "en": "A friend asks how far the lake is. By car, it takes two hours. Answer with one short phrase about the road.",
+          "ru": "Друг спрашивает, далеко ли до озера. На машине — два часа. Ответь одной короткой фразой о дороге.",
+          "answer": "Not too far. It's a two-hour drive."
+        },
+        {
+          "en": "A visitor wants to call a taxi to the station. On foot, it's just five minutes. Tell him.",
+          "ru": "Гость хочет вызвать такси до вокзала. Пешком туда всего пять минут. Скажи ему.",
+          "answer": "You don't need a taxi. It's a five-minute walk."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My parents live close. ___ thirty-minute drive, so I see them every weekend.",
+          "answer": "My parents live close. It's a thirty-minute drive, so I see them every weekend.",
+          "ru": "Родители живут близко: полчаса на машине, так что мы видимся каждые выходные."
+        },
+        {
+          "text": "From Lisbon to Porto, it's a three-hour ___, but take the train if you hate driving.",
+          "answer": "From Lisbon to Porto, it's a three-hour drive, but take the train if you hate driving.",
+          "ru": "От Лиссабона до Порту три часа на машине, но если не любишь водить, поезжай на поезде."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're planning a team weekend. The mountain house is beautiful but four hours away by car. The hotel by the river is one hour away. Give your opinion.",
+          "ru": "Вы планируете выезд командой. Домик в горах красивый, но до него четыре часа на машине. До отеля у реки — час. Скажи, что думаешь.",
+          "model": "The mountain house is gorgeous, but it's a four-hour drive. For one weekend, I'd choose the hotel by the river."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it shorter, with the time before “drive”.",
+            "ru": "Скажи короче, поставив время перед drive."
+          },
+          "source": "It takes three hours to get there by car.",
+          "model": "It's a three-hour drive."
+        }
+      ],
+      "own": {
+        "en": "What nice places are not far from your city by car? How long does it take?",
+        "ru": "Какие красивые места недалеко от твоего города, если ехать на машине? Сколько это занимает?"
+      },
+      "examples": [
+        {
+          "en": "It's a long drive, so bring some music.",
+          "ru": "Ехать долго, так что захвати музыку."
+        },
+        {
+          "en": "It's a nine-hour flight, and I can't sleep on planes.",
+          "ru": "Лететь девять часов, а спать в самолёте я не умею."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.travel-light",
+      "kind": "collocation",
+      "form": "travel light",
+      "variants": ["traveling light", "traveled light", "travels light"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend is surprised that you have one small backpack for a two-week trip. You like it this way. Explain.",
+          "ru": "Друг удивлён, что у тебя на две недели один маленький рюкзак. Тебе так нравится. Объясни.",
+          "answer": "I like to travel light. Two shirts and a toothbrush are enough."
+        },
+        {
+          "en": "Your wife is packing five pairs of shoes for a weekend. There will be a lot of stairs and trains. Give her advice.",
+          "ru": "Жена укладывает на выходные пять пар обуви. Впереди много лестниц и поездов. Дай ей совет.",
+          "answer": "There'll be a lot of stairs. Let's travel light this time."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I learned to ___ after I carried a thirty-kilo suitcase up to the sixth floor.",
+          "answer": "I learned to travel light after I carried a thirty-kilo suitcase up to the sixth floor.",
+          "ru": "Я научился ездить налегке после того, как затащил тридцатикилограммовый чемодан на шестой этаж."
+        },
+        {
+          "text": "With two small kids, you can't really travel ___: you need toys, food, and ten T-shirts.",
+          "answer": "With two small kids, you can't really travel light: you need toys, food, and ten T-shirts.",
+          "ru": "С двумя маленькими детьми налегке не поедешь: нужны игрушки, еда и десять футболок."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend is going hiking for the first time and asks what to pack. Her list has forty things. Help her.",
+          "ru": "Подруга впервые идёт в поход и спрашивает, что брать. В её списке сорок вещей. Помоги ей.",
+          "model": "Forty things? You'll have to carry all that! Travel light: water, a warm jacket, food, and a flashlight."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you pack for a weekend trip? Do you usually take too much?",
+        "ru": "Что ты берёшь с собой на выходные? Обычно набираешь лишнего?"
+      },
+      "examples": [
+        {
+          "en": "She travels light: one bag for a whole month.",
+          "ru": "Она путешествует налегке: одна сумка на целый месяц."
+        },
+        {
+          "en": "Traveling light saves time at the airport.",
+          "ru": "Когда едешь налегке, в аэропорту всё быстрее."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.tourist-trap",
+      "kind": "collocation",
+      "form": "a tourist trap",
+      "variants": ["tourist trap", "tourist traps", "a total tourist trap"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your friend wants to eat at a place on the main square: photos on the menu, bad food, double prices, and only foreigners inside. Warn him.",
+          "ru": "Друг хочет поесть на главной площади: меню с фотографиями, еда плохая, цены двойные, внутри одни иностранцы. Предупреди его.",
+          "answer": "Don't eat there. It's a tourist trap."
+        },
+        {
+          "en": "A visitor asks about a famous market in your city. Locals never go there: everything is overpriced and made for foreigners. Be honest.",
+          "ru": "Приезжая спрашивает о знаменитом рынке в твоём городе. Местные туда не ходят: всё дорого и рассчитано на иностранцев. Скажи честно.",
+          "answer": "Honestly, it's a bit of a tourist trap. I'd go to the farmers' market instead."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The street with the souvenir shops is ___: a magnet costs ten dollars there.",
+          "answer": "The street with the souvenir shops is a tourist trap: a magnet costs ten dollars there.",
+          "ru": "Улица с сувенирными лавками — ловушка для туристов: магнит там стоит десять долларов."
+        },
+        {
+          "text": "I expected the old castle to be a tourist ___, but it was cheap, quiet, and really interesting.",
+          "answer": "I expected the old castle to be a tourist trap, but it was cheap, quiet, and really interesting.",
+          "ru": "Я думал, старый замок — это развод для туристов, а там оказалось недорого, спокойно и очень интересно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're in Venice for one day. Your partner wants to take an expensive boat ride with a singing driver. Give your opinion and suggest a cheaper way.",
+          "ru": "Вы на один день в Венеции. Твоя девушка хочет на дорогую прогулку в лодке с поющим гребцом. Скажи, что думаешь, и предложи вариант дешевле.",
+          "model": "It looks romantic, but I think it's a tourist trap. The regular water bus goes down the same canal for a few euros."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which place in your country is popular with visitors but not worth the money?",
+        "ru": "Какое место в твоей стране популярно у приезжих, но не стоит своих денег?"
+      },
+      "examples": [
+        {
+          "en": "How do you avoid tourist traps?",
+          "ru": "Как не попасться в туристические ловушки?"
+        },
+        {
+          "en": "Yes, it's a tourist trap, but the view is amazing.",
+          "ru": "Да, место туристическое и дорогое, но вид потрясающий."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.a-round-trip",
+      "kind": "collocation",
+      "form": "a round trip",
+      "variants": ["round trip", "a round-trip ticket", "round-trip tickets", "round-trip"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "There and back. The opposite is one-way: a one-way ticket. British English: a return ticket.",
+        "ru": "«Туда и обратно». Билет в одну сторону — a one-way ticket. В Британии «туда и обратно» — a return ticket."
+      },
+      "cues": [
+        {
+          "en": "You're buying a train ticket to Boston, and you'll come back on Sunday. The clerk asks what you need.",
+          "ru": "Ты покупаешь билет на поезд в Бостон, а в воскресенье вернёшься. Кассир спрашивает, что тебе нужно.",
+          "answer": "A round trip to Boston, please. I'm coming back on Sunday."
+        },
+        {
+          "en": "You found a flight to Rome for ninety euros, and the way back is included in the price. Share it with a friend.",
+          "ru": "Ты нашёл перелёт в Рим за девяносто евро, и обратная дорога входит в цену. Поделись с подругой.",
+          "answer": "Ninety euros to Rome, and that's a round trip!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My office is thirty miles from home, so every day I drive sixty miles ___.",
+          "answer": "My office is thirty miles from home, so every day I drive sixty miles round trip.",
+          "ru": "До офиса тридцать миль, так что каждый день я проезжаю шестьдесят миль туда и обратно."
+        },
+        {
+          "text": "I bought a ___ ticket, but I loved it there so much that I never used the second half.",
+          "answer": "I bought a round-trip ticket, but I loved it there so much that I never used the second half.",
+          "ru": "Я купил билет туда и обратно, но мне там так понравилось, что обратный я не использовал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're calling a taxi company. You need a car to the hospital, an hour of waiting, and the way home. Ask how much it costs.",
+          "ru": "Ты звонишь в такси. Нужна машина до больницы, час ожидания и дорога домой. Спроси, сколько это стоит.",
+          "model": "Hi, how much is a round trip from Oak Street to the hospital? The driver would need to wait for about an hour."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you're buying a ticket to your dream city. Say where, when you leave and when you come back.",
+        "ru": "Представь, что покупаешь билет в город мечты. Скажи куда, когда уезжаешь и когда возвращаешься."
+      },
+      "examples": [
+        {
+          "en": "Is that price one-way or round trip?",
+          "ru": "Это цена в одну сторону или туда и обратно?"
+        },
+        {
+          "en": "Round-trip tickets are often cheaper than two one-way tickets.",
+          "ru": "Билеты туда и обратно часто дешевле двух отдельных."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.here-on-business",
+      "kind": "survival",
+      "form": "I'm here on business",
+      "variants": [
+        "I am here on business",
+        "here on business",
+        "on business",
+        "here on vacation",
+        "I'm here on vacation"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "No article: on business, on vacation. At the border, short answers are best: I'm here on business, for five days.",
+        "ru": "Без артикля: on business, on vacation. На границе отвечай коротко: I'm here on business, for five days."
+      },
+      "cues": [
+        {
+          "en": "At passport control: “What's the purpose of your visit?” You've come for meetings with a client.",
+          "ru": "На паспортном контроле: «Цель вашего визита?» Ты приехал на встречи с клиентом.",
+          "answer": "I'm here on business, for three days."
+        },
+        {
+          "en": "At passport control: “Work or pleasure?” You came to lie on the beach for two weeks.",
+          "ru": "На паспортном контроле: «По работе или отдыхать?» Ты приехал на две недели полежать на пляже.",
+          "answer": "I'm here on vacation, for two weeks."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "No, I'm not a tourist. ___: my company is opening an office here.",
+          "answer": "No, I'm not a tourist. I'm here on business: my company is opening an office here.",
+          "ru": "Нет, я не турист. Я здесь по работе: наша компания открывает тут офис."
+        },
+        {
+          "text": "My dad was often away on ___, so he brought us toys from airports.",
+          "answer": "My dad was often away on business, so he brought us toys from airports.",
+          "ru": "Папа часто уезжал в командировки и привозил нам игрушки из аэропортов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the hotel breakfast, a stranger starts small talk: “First time in Texas?” Say why you came and what you hope to see.",
+          "ru": "За завтраком в отеле незнакомец заводит разговор: «Впервые в Техасе?» Скажи, зачем приехал и что надеешься посмотреть.",
+          "model": "Yes, it is. I'm here on business, but I have a free day tomorrow, and I'd love to see a real ranch."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You're at the border of another country. Answer the officer: why you came, for how long, and where you're staying.",
+        "ru": "Ты на границе другой страны. Ответь офицеру: зачем приехал, на сколько и где остановишься."
+      },
+      "examples": [
+        {
+          "en": "Are you here on business or for pleasure?",
+          "ru": "Вы здесь по работе или отдыхаете?"
+        },
+        {
+          "en": "She's in Singapore on business until Friday.",
+          "ru": "Она до пятницы в командировке в Сингапуре."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.jet-lagged",
+      "kind": "collocation",
+      "form": "jet-lagged",
+      "variants": ["jet lag", "jet-lag", "so jet-lagged"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Feeling: I'm jet-lagged. Noun with no article: I have jet lag, I have bad jet lag.",
+        "ru": "Состояние — I'm jet-lagged. Существительное без артикля: I have jet lag, I have bad jet lag."
+      },
+      "cues": [
+        {
+          "en": "You flew from Tokyo to New York yesterday and woke up at three in the morning. A colleague asks why you look so sleepy.",
+          "ru": "Вчера ты прилетел из Токио в Нью-Йорк и проснулся в три часа ночи. Коллега спрашивает, почему ты такой сонный.",
+          "answer": "I'm jet-lagged. I've been up since three."
+        },
+        {
+          "en": "Your friend is flying across eight time zones for a wedding and will arrive the same morning. Advise her to come two days earlier.",
+          "ru": "Подруга летит на свадьбу через восемь часовых поясов и прибывает в то же утро. Посоветуй приехать на два дня раньше.",
+          "answer": "Come two days early. You'll have terrible jet lag."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm still ___ after the flight from Seoul. My body thinks it's midnight.",
+          "answer": "I'm still jet-lagged after the flight from Seoul. My body thinks it's midnight.",
+          "ru": "Я ещё не перестроился после перелёта из Сеула. Организм думает, что сейчас полночь."
+        },
+        {
+          "text": "The best cure for jet ___ is daylight: go for a walk and don't sleep until evening.",
+          "answer": "The best cure for jet lag is daylight: go for a walk and don't sleep until evening.",
+          "ru": "Лучшее средство от джетлага — дневной свет: гуляй и не ложись до вечера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You flew to the head office in San Francisco last night. Your manager plans a big workshop with you for eight tomorrow morning. Ask politely for a later time.",
+          "ru": "Вчера вечером ты прилетел в головной офис в Сан-Франциско. Менеджер ставит большой воркшоп с тобой на восемь утра. Вежливо попроси время попозже.",
+          "model": "Could we start at eleven? I'm still pretty jet-lagged, and I'd like to be useful at the workshop."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever flown across several time zones? How did you feel, and what did you do?",
+        "ru": "Летал ли ты через несколько часовых поясов? Как себя чувствовал и что делал?"
+      },
+      "examples": [
+        {
+          "en": "Jet lag is always worse when I fly east.",
+          "ru": "Когда я лечу на восток, сбой ритма всегда сильнее."
+        },
+        {
+          "en": "The kids were jet-lagged and wanted breakfast at 4 a.m.",
+          "ru": "Дети не перестроились после перелёта и в четыре утра захотели завтракать."
+        }
+      ]
+    },
+    {
+      "id": "travel-and-getting-around.give-a-ride",
+      "kind": "collocation",
+      "form": "give … a ride",
+      "variants": [
+        "gave … a ride",
+        "giving … a ride",
+        "gives … a ride",
+        "get a ride",
+        "got a ride",
+        "need a ride",
+        "a ride"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Take somebody somewhere in your car: give me a ride, give Anna a ride. British English: give somebody a lift. Asking: Can I get a ride?",
+        "ru": "«Подвезти»: give me a ride, give Anna a ride. Человек — в середине. В Британии — give somebody a lift."
+      },
+      "cues": [
+        {
+          "en": "You have a car, and your colleague is waiting for a bus in the rain. She lives near you. Offer help.",
+          "ru": "Ты на машине, а коллега ждёт автобус под дождём. Она живёт недалеко от тебя. Предложи помощь.",
+          "answer": "I'm going your way. Can I give you a ride?"
+        },
+        {
+          "en": "Your car is at the mechanic's, and you need to be at the airport at five tomorrow morning. Ask a good friend for a favor.",
+          "ru": "Твоя машина в ремонте, а завтра в пять утра тебе надо в аэропорт. Попроси хорошего друга об одолжении.",
+          "answer": "Could you give me a ride to the airport tomorrow? I know it's early."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My neighbor ___ to the hospital when my son broke his arm. I was too nervous to drive.",
+          "answer": "My neighbor gave me a ride to the hospital when my son broke his arm. I was too nervous to drive.",
+          "ru": "Сосед отвёз меня в больницу, когда сын сломал руку: я слишком нервничал, чтобы садиться за руль."
+        },
+        {
+          "text": "Does anyone need a ___ to the station? I have two free seats in the car.",
+          "answer": "Does anyone need a ride to the station? I have two free seats in the car.",
+          "ru": "Кого-нибудь подвезти до вокзала? У меня в машине два свободных места."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a meetup, a developer you've just met says that he missed the last train. You have a car. What do you say?",
+          "ru": "После митапа разработчик, с которым ты только что познакомился, говорит, что опоздал на последний поезд. Ты на машине. Что ты скажешь?",
+          "model": "No problem, I can give you a ride. Where do you live? We can talk about your side project on the way."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a polite request.",
+            "ru": "Сделай из этого вежливую просьбу."
+          },
+          "source": "Drive me to the station.",
+          "model": "Could you give me a ride to the station, please?"
+        }
+      ],
+      "own": {
+        "en": "Who last took you somewhere by car, or who did you take? Where were you going?",
+        "ru": "Кто тебя последний раз подвозил или кого подвозил ты? Куда вы ехали?"
+      },
+      "examples": [
+        {
+          "en": "Thanks for giving my mom a ride.",
+          "ru": "Спасибо, что подвёз мою маму."
+        },
+        {
+          "en": "We got a ride from a friendly truck driver.",
+          "ru": "Нас подвёз дружелюбный дальнобойщик."
+        }
+      ]
+    }
+  ]
+}

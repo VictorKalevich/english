@@ -1,0 +1,1472 @@
+{
+  "id": "health-and-wellbeing",
+  "stage": 2,
+  "order": 370,
+  "title": {
+    "en": "Health and well-being",
+    "ru": "Здоровье и самочувствие"
+  },
+  "benefit": {
+    "en": "Say you're sick, explain a problem to a doctor, take a sick day — and talk about sleep, sports and good habits.",
+    "ru": "Сказать, что заболел, объяснить проблему врачу, взять больничный — и поговорить о сне, спорте и полезных привычках."
+  },
+  "items": [
+    {
+      "id": "health-and-wellbeing.not-feeling-well",
+      "kind": "formula",
+      "form": "I'm not feeling well",
+      "variants": [
+        "I am not feeling well",
+        "not feeling well",
+        "I don't feel well",
+        "doesn't feel well",
+        "wasn't feeling well",
+        "didn't feel well",
+        "isn't feeling well",
+        "I'm not feeling very well"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "No myself after feel: I'm not feeling well, not “I don't feel myself well”. In casual speech, Americans also say I don't feel good.",
+        "ru": "После feel не нужно myself: I'm not feeling well, а не I don't feel myself well. В разговоре американцы говорят и I don't feel good."
+      },
+      "cues": [
+        {
+          "en": "You're at a party, and your head and stomach start to hurt. Tell your friend why you want to go home.",
+          "ru": "Ты на вечеринке, и у тебя разболелись голова и живот. Скажи другу, почему хочешь домой.",
+          "answer": "I'm sorry, I'm not feeling well. I think I'll go home."
+        },
+        {
+          "en": "Your daughter has a fever this morning. Call her school and explain why she's staying home.",
+          "ru": "У дочки утром температура. Позвони в школу и объясни, почему она остаётся дома.",
+          "answer": "Hi, Emma won't be at school today. She's not feeling well."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___. Could you drive me to the hospital?",
+          "answer": "I'm not feeling well. Could you drive me to the hospital?",
+          "ru": "Мне нехорошо. Можешь отвезти меня в больницу?"
+        },
+        {
+          "text": "He left the wedding early because he wasn't ___ well. It was probably the fish.",
+          "answer": "He left the wedding early because he wasn't feeling well. It was probably the fish.",
+          "ru": "Он рано ушёл со свадьбы, потому что ему стало нехорошо. Наверное, из-за рыбы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You have an online interview in an hour, but you have a fever and can hardly talk. Write or call the recruiter and ask to move it.",
+          "ru": "Через час у тебя онлайн-собеседование, но у тебя температура и ты едва говоришь. Свяжись с рекрутером и попроси перенести.",
+          "model": "I'm really sorry, but I'm not feeling well today. Could we move the interview to later this week?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it about yesterday.",
+            "ru": "Скажи о вчерашнем дне."
+          },
+          "source": "I'm not feeling well, so I'm staying in bed.",
+          "model": "I wasn't feeling well yesterday, so I stayed in bed."
+        }
+      ],
+      "own": {
+        "en": "When were you last sick? How did it start?",
+        "ru": "Когда ты болел в последний раз? С чего всё началось?"
+      },
+      "examples": [
+        {
+          "en": "You look pale. Are you not feeling well?",
+          "ru": "Ты бледный. Тебе нехорошо?"
+        },
+        {
+          "en": "I don't feel well after that bus ride.",
+          "ru": "Мне нехорошо после этой поездки на автобусе."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.come-down-with",
+      "kind": "phrasal",
+      "form": "come down with …",
+      "variants": ["came down with …", "coming down with …", "comes down with …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Start to have an illness, usually a cold, the flu or a virus. I'm coming down with something = I feel I'm getting sick. Not for a broken leg or a headache.",
+        "ru": "Подхватить болезнь — обычно простуду, грипп, вирус. I'm coming down with something — «Кажется, я заболеваю». О сломанной ноге или головной боли так не говорят."
+      },
+      "cues": [
+        {
+          "en": "Since this morning, you've been cold and weak, and your nose is running. You feel it's the start of an illness. Tell your wife.",
+          "ru": "С утра тебя знобит, ты слаб, и течёт нос. Ты чувствуешь, что болезнь только начинается. Скажи жене.",
+          "answer": "I think I'm coming down with something."
+        },
+        {
+          "en": "Your friends ask why you canceled the camping trip. Your son caught the flu the night before.",
+          "ru": "Друзья спрашивают, почему ты отменил поход. Накануне вечером сын заболел гриппом.",
+          "answer": "My son came down with the flu the night before."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Half of the kids in his class ___ chickenpox in the same week.",
+          "answer": "Half of the kids in his class came down with chickenpox in the same week.",
+          "ru": "Половина детей в его классе заболела ветрянкой за одну неделю."
+        },
+        {
+          "text": "Drink some hot tea. You don't want to come ___ a cold before your vacation.",
+          "answer": "Drink some hot tea. You don't want to come down with a cold before your vacation.",
+          "ru": "Выпей горячего чая. Не хватало ещё простудиться перед отпуском."
+        }
+      ],
+      "situations": [
+        {
+          "en": "It's Thursday, the team is going to the office on Friday, and you feel the first signs of a virus. Say you'd better work from home.",
+          "ru": "Сегодня четверг, в пятницу команда собирается в офисе, а у тебя первые признаки вируса. Скажи, что лучше поработаешь из дома.",
+          "model": "I might be coming down with something, so I'd better work from home tomorrow. I don't want to get anyone sick."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you do when you feel the first signs of a cold?",
+        "ru": "Что ты делаешь, когда чувствуешь первые признаки простуды?"
+      },
+      "examples": [
+        {
+          "en": "She came down with a fever on the plane.",
+          "ru": "В самолёте у неё поднялась температура."
+        },
+        {
+          "en": "Everyone in the office is coming down with that virus.",
+          "ru": "В офисе все один за другим подхватывают этот вирус."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.have-a-cold",
+      "kind": "collocation",
+      "form": "I've got a cold",
+      "variants": [
+        "I have a cold",
+        "had a cold",
+        "got a cold",
+        "have a cold",
+        "caught a cold",
+        "catch a cold",
+        "has a cold",
+        "a bad cold"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Always with a: I have a cold, I caught a cold. Without it, I'm cold means that you need a sweater.",
+        "ru": "Обязательно с артиклем: I have a cold, I caught a cold. А I'm cold — «мне холодно»."
+      },
+      "cues": [
+        {
+          "en": "Your nose is running and you're sneezing, but it's nothing serious. A colleague on a call asks why your voice sounds strange.",
+          "ru": "У тебя насморк, и ты чихаешь, но ничего серьёзного. Коллега на созвоне спрашивает, почему у тебя странный голос.",
+          "answer": "I've got a cold. It's nothing serious."
+        },
+        {
+          "en": "Your friend walked home in the rain without a jacket and is sneezing today. Say what happened to him.",
+          "ru": "Друг шёл домой под дождём без куртки и сегодня чихает. Скажи, что с ним случилось.",
+          "answer": "He walked home in the rain and caught a cold."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, so don't come too close. I don't want you to get it before your exam.",
+          "answer": "I've got a cold, so don't come too close. I don't want you to get it before your exam.",
+          "ru": "Я простужен, так что не подходи близко. Не хочу заразить тебя перед экзаменом."
+        },
+        {
+          "text": "I always catch a ___ when the seasons change. My nose runs for a week.",
+          "answer": "I always catch a cold when the seasons change. My nose runs for a week.",
+          "ru": "Я всегда простужаюсь в межсезонье: целую неделю течёт нос."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend invites you to go swimming in the lake. You're sneezing and have a runny nose. Say no and suggest another day.",
+          "ru": "Друг зовёт тебя купаться на озеро. Ты чихаешь, и у тебя течёт нос. Откажись и предложи другой день.",
+          "model": "I'd love to, but I have a cold. How about next weekend?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How often do you get sick in winter? What helps you: medicine, tea, or just sleep?",
+        "ru": "Часто ли ты болеешь зимой? Что тебе помогает: лекарства, чай или просто сон?"
+      },
+      "examples": [
+        {
+          "en": "It's just a cold, not the flu. I get one every November.",
+          "ru": "Это просто простуда, не грипп. Я простужаюсь каждый ноябрь."
+        },
+        {
+          "en": "I had a bad cold all last week.",
+          "ru": "Всю прошлую неделю я был сильно простужен."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.a-sore-throat",
+      "kind": "collocation",
+      "form": "a sore throat",
+      "variants": ["sore throat"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Sore = it hurts, often after an illness or exercise: a sore throat, sore legs, a sore back. With have: I have a sore throat.",
+        "ru": "Sore — болит, ноет: a sore throat, sore legs, a sore back. С глаголом have: I have a sore throat — «У меня болит горло»."
+      },
+      "cues": [
+        {
+          "en": "It hurts when you swallow. You're at a pharmacy. Say what the problem is and ask for something to help.",
+          "ru": "Тебе больно глотать. Ты в аптеке. Скажи, что тебя беспокоит, и попроси что-нибудь от этого.",
+          "answer": "Hi, I have a sore throat. Do you have anything for it?"
+        },
+        {
+          "en": "Your favorite team won last night, and you screamed for two hours. Explain to a colleague why you're speaking so quietly.",
+          "ru": "Вчера выиграла твоя любимая команда, и ты кричал два часа. Объясни коллеге, почему говоришь так тихо.",
+          "answer": "I screamed all night at the game, and now I have a sore throat."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hot tea with honey is great for ___, but don't drink it too hot.",
+          "answer": "Hot tea with honey is great for a sore throat, but don't drink it too hot.",
+          "ru": "Горячий чай с мёдом хорошо помогает, когда болит горло, только не пей кипяток."
+        },
+        {
+          "text": "The singer had a sore ___, so they canceled the concert.",
+          "answer": "The singer had a sore throat, so they canceled the concert.",
+          "ru": "У певицы болело горло, и концерт отменили."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You have to present the new app design to a client in an hour, but you can hardly speak. Ask a teammate to do it for you.",
+          "ru": "Через час тебе показывать клиенту новый дизайн приложения, а ты едва говоришь. Попроси коллегу сделать это за тебя.",
+          "model": "I have a terrible sore throat, and I can hardly speak. Could you present the design today? I'll answer questions in the chat."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do people in your family do when it hurts to swallow? Tell about a home remedy.",
+        "ru": "Что делают в твоей семье, когда больно глотать? Расскажи о домашнем средстве."
+      },
+      "examples": [
+        {
+          "en": "I woke up with a sore throat and a headache.",
+          "ru": "Я проснулся с больным горлом и головной болью."
+        },
+        {
+          "en": "Ice cream actually helps with a sore throat.",
+          "ru": "При больном горле мороженое и правда помогает."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.call-in-sick",
+      "kind": "collocation",
+      "form": "call in sick",
+      "variants": ["called in sick", "calling in sick", "calls in sick"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Tell your boss that you're not coming to work because you're ill. People say it even when they send a message, not call.",
+        "ru": "Сообщить на работу, что заболел и не выйдешь. Так говорят, даже если не звонят, а пишут сообщение."
+      },
+      "cues": [
+        {
+          "en": "You woke up with a high fever. Tell your wife that you'll let your boss know you're not coming today.",
+          "ru": "Ты проснулся с высокой температурой. Скажи жене, что предупредишь начальника, что сегодня не выйдешь.",
+          "answer": "I have a fever. I'm going to call in sick today."
+        },
+        {
+          "en": "At stand-up, somebody asks where Daniel is. He wrote this morning that he's ill and won't work today.",
+          "ru": "На стендапе спрашивают, где Дэниел. Утром он написал, что заболел и сегодня не работает.",
+          "answer": "Daniel called in sick this morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Three waiters ___ on Saturday, so the owner had to serve the tables himself.",
+          "answer": "Three waiters called in sick on Saturday, so the owner had to serve the tables himself.",
+          "ru": "В субботу трое официантов сообщили, что заболели, и хозяину пришлось самому обслуживать столики."
+        },
+        {
+          "text": "If you feel this bad, just call in ___. The meeting can wait.",
+          "answer": "If you feel this bad, just call in sick. The meeting can wait.",
+          "ru": "Если тебе так плохо, просто возьми больничный. Встреча подождёт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate comes to the office coughing hard. You're worried about him and about everybody else. What do you say?",
+          "ru": "Коллега приходит в офис и сильно кашляет. Ты беспокоишься и за него, и за остальных. Что ты скажешь?",
+          "model": "You sound awful. You should've called in sick! Go home, and we'll handle your tasks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is it okay on your team to stay home with a mild cold? What do people usually do?",
+        "ru": "Принято ли у вас в команде оставаться дома с лёгкой простудой? Как обычно поступают?"
+      },
+      "examples": [
+        {
+          "en": "I hate calling in sick on a Monday. It looks suspicious.",
+          "ru": "Терпеть не могу отпрашиваться по болезни в понедельник: это выглядит подозрительно."
+        },
+        {
+          "en": "She called in sick and then posted beach photos.",
+          "ru": "Она сказалась больной, а потом выложила фото с пляжа."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.make-an-appointment",
+      "kind": "collocation",
+      "form": "make an appointment",
+      "variants": [
+        "made an appointment",
+        "making an appointment",
+        "have an appointment",
+        "had an appointment",
+        "an appointment"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "An appointment is a set time with a doctor, a dentist, a hairdresser or a bank. With friends, you have plans, not an appointment.",
+        "ru": "Appointment — запись на определённое время: к врачу, стоматологу, парикмахеру, в банк. О встрече с друзьями так не говорят, там — plans."
+      },
+      "cues": [
+        {
+          "en": "Your tooth hurts. Call the dentist's office and ask for a time this week.",
+          "ru": "У тебя болит зуб. Позвони в стоматологию и попроси записать тебя на этой неделе.",
+          "answer": "Hi, I'd like to make an appointment for this week. My tooth hurts."
+        },
+        {
+          "en": "Your friend's back has been hurting for a month, and he's waiting for it to go away. Tell him to choose a time with a specialist.",
+          "ru": "У друга месяц болит спина, а он ждёт, что само пройдёт. Скажи, чтобы записался к специалисту.",
+          "answer": "Stop waiting. Just make an appointment with a specialist."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ with the eye doctor for Thursday at ten, because my screen looks blurry.",
+          "answer": "I made an appointment with the eye doctor for Thursday at ten, because my screen looks blurry.",
+          "ru": "Я записался к окулисту на четверг на десять: экран расплывается перед глазами."
+        },
+        {
+          "text": "Do I need to make an ___, or can I just walk in?",
+          "answer": "Do I need to make an appointment, or can I just walk in?",
+          "ru": "Нужно записываться или можно просто прийти?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "You can't come to the clinic on Wednesday because of a release. Call them and ask for another day.",
+          "ru": "В среду ты не сможешь прийти в клинику из-за релиза. Позвони и попроси другой день.",
+          "model": "Hi, I have an appointment with Dr. Lee on Wednesday, but I can't come. Is there anything on Friday?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a polite phone call.",
+            "ru": "Сделай из этого вежливую реплику по телефону."
+          },
+          "source": "I want to come to the dentist on Monday.",
+          "model": "Hello, I'd like to make an appointment with the dentist for Monday, please."
+        }
+      ],
+      "own": {
+        "en": "How do you usually get a time with a doctor: by phone, in an app, or do you just go there?",
+        "ru": "Как ты обычно попадаешь к врачу: по телефону, через приложение или просто приходишь?"
+      },
+      "examples": [
+        {
+          "en": "I have an appointment at the hair salon at five.",
+          "ru": "У меня запись в парикмахерскую на пять."
+        },
+        {
+          "en": "You can make an appointment online now.",
+          "ru": "Теперь можно записаться через интернет."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.see-a-doctor",
+      "kind": "collocation",
+      "form": "see a doctor",
+      "variants": [
+        "saw a doctor",
+        "seen a doctor",
+        "seeing a doctor",
+        "see the doctor",
+        "go to the doctor",
+        "went to the doctor",
+        "see a specialist"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "See a doctor = visit one for help. Also go to the doctor. Visit a doctor sounds more formal.",
+        "ru": "«Сходить к врачу» — see a doctor или go to the doctor. Visit a doctor звучит официальнее."
+      },
+      "cues": [
+        {
+          "en": "Your friend has had a cough for a month and drinks only tea. You're worried. Tell her to get medical help.",
+          "ru": "Подруга месяц кашляет и пьёт один чай. Ты беспокоишься. Скажи, что ей нужна помощь медиков.",
+          "answer": "A whole month? You should really see a doctor."
+        },
+        {
+          "en": "Your knee was hurting after soccer. A teammate asks what you did about it. You got it checked yesterday, and it's fine.",
+          "ru": "После футбола у тебя болело колено. Товарищ по команде спрашивает, что ты с ним сделал. Вчера тебя осмотрели, всё в порядке.",
+          "answer": "I saw a doctor yesterday. She said it's nothing serious."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If the fever doesn't go down in three days, you need to ___.",
+          "answer": "If the fever doesn't go down in three days, you need to see a doctor.",
+          "ru": "Если температура не спадёт за три дня, нужно идти к врачу."
+        },
+        {
+          "text": "My grandpa hates hospitals. He hasn't seen a ___ in ten years.",
+          "answer": "My grandpa hates hospitals. He hasn't seen a doctor in ten years.",
+          "ru": "Дедушка терпеть не может больницы. Он десять лет не был у врача."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On vacation abroad, a bee stings you, and your arm gets big and red. You're at the hotel desk. Ask for help.",
+          "ru": "В отпуске за границей тебя ужалила пчела, рука распухла и покраснела. Ты у стойки отеля. Попроси помощи.",
+          "model": "A bee stung me, and my arm looks really bad. I need to see a doctor. Is there a clinic nearby?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you go for a medical check-up regularly, or only when something hurts?",
+        "ru": "Ты регулярно проверяешь здоровье или идёшь, только когда что-то болит?"
+      },
+      "examples": [
+        {
+          "en": "Have you seen a doctor about your headaches?",
+          "ru": "Ты был у врача по поводу головных болей?"
+        },
+        {
+          "en": "I finally went to the doctor, and he told me to rest.",
+          "ru": "Я наконец сходил к врачу, и он велел отдыхать."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.it-hurts-when",
+      "kind": "pattern",
+      "form": "It hurts when …",
+      "variants": ["hurts when …", "hurt when …", "hurts a lot when …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Name the body part or use it: My back hurts when I sit. Use my, not the. Hurt stays the same in the past.",
+        "ru": "Назови часть тела или скажи it: My back hurts when I sit. С my, а не the. В прошедшем hurt не меняется."
+      },
+      "cues": [
+        {
+          "en": "You're at the doctor's with a bad shoulder. The problem comes only as you raise your arm. Explain.",
+          "ru": "Ты у врача с больным плечом. Беспокоит оно, только если поднять руку. Объясни.",
+          "answer": "It hurts when I raise my arm."
+        },
+        {
+          "en": "You twisted your ankle. A friend asks how it is. Sitting is fine, but walking is painful.",
+          "ru": "Ты подвернул ногу. Друг спрашивает, как она. Сидеть нормально, а ходить больно.",
+          "answer": "I'm fine when I sit, but it hurts when I walk."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The dentist touched the tooth and asked, “Does it ___ I do this?”",
+          "answer": "The dentist touched the tooth and asked, “Does it hurt when I do this?”",
+          "ru": "Стоматолог дотронулся до зуба и спросил: «Больно, когда я так делаю?»"
+        },
+        {
+          "text": "My stomach ___ when I drink coffee, so I switched to tea.",
+          "answer": "My stomach hurts when I drink coffee, so I switched to tea.",
+          "ru": "От кофе у меня болит живот, так что я перешёл на чай."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You call an online doctor about your wrist. The problem started after long days at the keyboard, and typing makes it worse. Describe it.",
+          "ru": "Ты на онлайн-приёме у врача из-за запястья. Всё началось после долгих дней за клавиатурой, и печатать больнее всего. Опиши проблему.",
+          "model": "It's my right wrist. It hurts when I type, especially in the evening. It started about two weeks ago."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe an injury you once had. What was painful to do?",
+        "ru": "Опиши травму, которая у тебя когда-то была. Что было больно делать?"
+      },
+      "examples": [
+        {
+          "en": "My eyes hurt when I work in the dark.",
+          "ru": "У меня болят глаза, когда я работаю в темноте."
+        },
+        {
+          "en": "It only hurts when I laugh.",
+          "ru": "Болит, только когда смеюсь."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.get-in-shape",
+      "kind": "collocation",
+      "form": "get in shape",
+      "variants": [
+        "got in shape",
+        "getting in shape",
+        "get back in shape",
+        "getting back in shape",
+        "got back in shape",
+        "in great shape",
+        "stay in shape",
+        "in good shape"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Get in shape = become fit. Stay or keep in shape = remain fit. No article: not “in a shape”.",
+        "ru": "Get in shape — прийти в форму, stay in shape — поддерживать её. Без артикля: не in a shape."
+      },
+      "cues": [
+        {
+          "en": "Summer is three months away. You want to be strong and fit by then. Tell a friend why you joined a swimming club.",
+          "ru": "До лета три месяца. К этому времени ты хочешь стать сильным и подтянутым. Скажи другу, зачем записался в бассейн.",
+          "answer": "I want to get in shape before summer."
+        },
+        {
+          "en": "Your uncle is sixty-five, but he runs ten kilometers every morning and looks amazing. Tell your wife about him.",
+          "ru": "Дяде шестьдесят пять, но каждое утро он пробегает десять километров и отлично выглядит. Скажи о нём жене.",
+          "answer": "He's sixty-five, and he's in great shape!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After the baby was born, it took her a year to ___ again.",
+          "answer": "After the baby was born, it took her a year to get in shape again.",
+          "ru": "После рождения ребёнка ей понадобился год, чтобы вернуть форму."
+        },
+        {
+          "text": "You don't need a gym to stay in ___. Just walk and take the stairs.",
+          "answer": "You don't need a gym to stay in shape. Just walk and take the stairs.",
+          "ru": "Чтобы держать себя в форме, зал не нужен. Просто ходи пешком и поднимайся по лестнице."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your colleague wants to run a half marathon in May but never runs. Give him a realistic plan for the first month.",
+          "ru": "Коллега хочет в мае пробежать полумарафон, хотя никогда не бегает. Предложи реалистичный план на первый месяц.",
+          "model": "First, get in shape slowly: run two or three times a week, just twenty minutes. Then add five minutes every week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you do to stay fit? If nothing, what could you start with?",
+        "ru": "Что ты делаешь, чтобы поддерживать форму? Если ничего — с чего мог бы начать?"
+      },
+      "examples": [
+        {
+          "en": "I got in shape by biking to work.",
+          "ru": "Я пришёл в форму, потому что стал ездить на работу на велосипеде."
+        },
+        {
+          "en": "She's getting back in shape after her knee surgery.",
+          "ru": "После операции на колене она возвращается в форму."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.out-of-shape",
+      "kind": "collocation",
+      "form": "out of shape",
+      "variants": [],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You climbed to the fourth floor and can't catch your breath. You haven't exercised for a year. Laugh at yourself.",
+          "ru": "Ты поднялся на четвёртый этаж и не можешь отдышаться. Год никакого спорта. Посмейся над собой.",
+          "answer": "Wow, I'm really out of shape. It's only the fourth floor!"
+        },
+        {
+          "en": "Friends invite you to a ten-hour mountain hike tomorrow. You haven't done any sports since summer. Say it's too hard for you.",
+          "ru": "Друзья зовут тебя завтра на десять часов в горы. С лета ты не занимался никаким спортом. Скажи, что для тебя это слишком.",
+          "answer": "Ten hours? I'm too out of shape for that. Maybe a shorter one?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I played soccer with my nephews and was tired after five minutes. I'm so ___.",
+          "answer": "I played soccer with my nephews and was tired after five minutes. I'm so out of shape.",
+          "ru": "Поиграл с племянниками в футбол и выдохся через пять минут. Совсем потерял форму."
+        },
+        {
+          "text": "He sat at a desk for two years and got really out of ___.",
+          "answer": "He sat at a desk for two years and got really out of shape.",
+          "ru": "Он два года просидел за столом и совсем потерял форму."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On your first day at a dance class, the teacher asks about your experience and fitness. Be honest and add a joke.",
+          "ru": "На первом занятии танцами преподаватель спрашивает о твоём опыте и физической подготовке. Ответь честно и пошути.",
+          "model": "I've never danced before, and I'm pretty out of shape. But I'm great at sitting down!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Was there a moment when you noticed your body was weaker than before? What did you do?",
+        "ru": "Был ли момент, когда ты заметил, что тело стало слабее, чем раньше? Что ты сделал?"
+      },
+      "examples": [
+        {
+          "en": "Working from home, I got out of shape fast.",
+          "ru": "На удалёнке я быстро потерял форму."
+        },
+        {
+          "en": "Even out of shape, she beat all of us.",
+          "ru": "Даже не в лучшей форме она обыграла нас всех."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.hit-the-gym",
+      "kind": "collocation",
+      "form": "hit the gym",
+      "variants": ["hitting the gym", "hits the gym"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Informal for “go to the gym and exercise”. Hit stays the same in the past: I hit the gym yesterday. Also: hit the shower, hit the beach.",
+        "ru": "Разговорное «пойти в качалку, позаниматься». В прошедшем hit не меняется. Так же: hit the shower, hit the beach."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks what you're doing after work. You're going to lift weights for an hour. Say it in a casual way.",
+          "ru": "Коллега спрашивает, что ты делаешь после работы. Ты идёшь на час потягать железо. Скажи по-простому.",
+          "answer": "I'm going to hit the gym for an hour."
+        },
+        {
+          "en": "Your roommate trains with weights every morning at six, even on Sundays. You're impressed. Tell a friend.",
+          "ru": "Сосед каждое утро в шесть тренируется с железом, даже по воскресеньям. Ты под впечатлением. Расскажи другу.",
+          "answer": "He hits the gym at six every morning, even on Sundays!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ate two pizzas on Sunday, so on Monday I ___ and ran on the treadmill for an hour.",
+          "answer": "I ate two pizzas on Sunday, so on Monday I hit the gym and ran on the treadmill for an hour.",
+          "ru": "В воскресенье я съел две пиццы, поэтому в понедельник пошёл в зал и час бегал на дорожке."
+        },
+        {
+          "text": "Let's hit the ___ before breakfast. It's never crowded at seven, and all the machines are free.",
+          "answer": "Let's hit the gym before breakfast. It's never crowded at seven, and all the machines are free.",
+          "ru": "Давай сходим в зал до завтрака. В семь там никого и все тренажёры свободны."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend is angry after a bad day and wants to sit on the couch with chips. Suggest a workout together instead.",
+          "ru": "Друг злой после плохого дня и хочет валяться на диване с чипсами. Предложи вместо этого вместе потренироваться.",
+          "model": "Come on, let's hit the gym instead. You'll feel much better in an hour, and the chips can wait."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you like training with weights and machines, or do you prefer another kind of exercise? Why?",
+        "ru": "Тебе нравится тренироваться в зале или ты предпочитаешь другую нагрузку? Почему?"
+      },
+      "examples": [
+        {
+          "en": "I hit the gym three times a week.",
+          "ru": "Я хожу в зал три раза в неделю."
+        },
+        {
+          "en": "She's been hitting the gym hard this year.",
+          "ru": "В этом году она усердно занимается в зале."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.cut-down-on",
+      "kind": "phrasal",
+      "form": "cut down on …",
+      "variants": ["cutting down on …", "cuts down on …", "cut down"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Do or use less of something, not stop completely: cut down on sugar. To stop completely: quit or give up. Cut doesn't change in the past.",
+        "ru": "Сократить, а не бросить совсем: cut down on sugar — есть меньше сахара. Бросить совсем — quit, give up. В прошедшем cut не меняется."
+      },
+      "cues": [
+        {
+          "en": "You used to drink six cups of coffee a day. Now it's two, and you sleep better. A colleague asks what changed.",
+          "ru": "Раньше ты выпивал шесть чашек кофе в день. Теперь две, и спишь ты лучше. Коллега спрашивает, что изменилось.",
+          "answer": "I cut down on coffee. Only two cups a day now."
+        },
+        {
+          "en": "The doctor looks at your father's tests: he should eat much less salt. Pass the message on to your father.",
+          "ru": "Врач посмотрел анализы отца: соли надо есть гораздо меньше. Передай это отцу.",
+          "answer": "Dad, the doctor says you need to cut down on salt."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't want to stop eating meat, but I'm trying to ___ it.",
+          "answer": "I don't want to stop eating meat, but I'm trying to cut down on it.",
+          "ru": "Совсем отказываться от мяса я не хочу, но стараюсь есть его поменьше."
+        },
+        {
+          "text": "We cut ___ meetings, and now everybody has more time to code.",
+          "answer": "We cut down on meetings, and now everybody has more time to code.",
+          "ru": "Мы сократили число встреч, и теперь у всех больше времени на код."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend spends five hours a day on social media and complains that he has no time. Suggest a small, realistic step.",
+          "ru": "Друг по пять часов в день сидит в соцсетях и жалуется, что нет времени. Предложи небольшой реалистичный шаг.",
+          "model": "You don't have to delete everything. Just cut down on it: no phone after ten, for example."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say the same thing with a phrasal verb.",
+            "ru": "Скажи то же самое с фразовым глаголом."
+          },
+          "source": "I'm trying to eat less sugar.",
+          "model": "I'm trying to cut down on sugar."
+        }
+      ],
+      "own": {
+        "en": "What would you like to do or eat less of this year?",
+        "ru": "Чего тебе хотелось бы в этом году делать или есть поменьше?"
+      },
+      "examples": [
+        {
+          "en": "She's cutting down on sugar before the wedding.",
+          "ru": "Перед свадьбой она старается есть меньше сладкого."
+        },
+        {
+          "en": "He cut down on smoking, but he hasn't quit yet.",
+          "ru": "Он стал меньше курить, но пока не бросил."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.get-enough-sleep",
+      "kind": "collocation",
+      "form": "get enough sleep",
+      "variants": [
+        "getting enough sleep",
+        "got enough sleep",
+        "gets enough sleep",
+        "get some sleep",
+        "get more sleep",
+        "got some sleep"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "With get, sleep is a noun with no article: get some sleep, get eight hours of sleep. Russian “выспаться” is usually this phrase.",
+        "ru": "После get слово sleep — существительное без артикля: get some sleep, get eight hours of sleep. Так обычно переводится «высыпаться»."
+      },
+      "cues": [
+        {
+          "en": "You're tired all the time because you go to bed at two and get up at seven. The doctor asks about your nights.",
+          "ru": "Ты всё время уставший, потому что ложишься в два, а встаёшь в семь. Врач спрашивает, как ты спишь.",
+          "answer": "I don't get enough sleep. Maybe five hours a night."
+        },
+        {
+          "en": "Your teammate worked until three in the morning, and his eyes are closing on the call. Tell him to go to bed.",
+          "ru": "Коллега работал до трёх ночи, и глаза у него слипаются прямо на созвоне. Скажи, чтобы шёл спать.",
+          "answer": "Go get some sleep. We'll finish without you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Teenagers rarely ___ because school starts so early.",
+          "answer": "Teenagers rarely get enough sleep because school starts so early.",
+          "ru": "Подростки редко высыпаются, потому что школа начинается слишком рано."
+        },
+        {
+          "text": "I can't think clearly when I don't get enough ___. I need at least seven hours.",
+          "answer": "I can't think clearly when I don't get enough sleep. I need at least seven hours.",
+          "ru": "Я плохо соображаю, когда не высыпаюсь. Мне нужно хотя бы семь часов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend has an important interview tomorrow morning and wants to study all night. Give better advice.",
+          "ru": "У друга завтра утром важное собеседование, и он хочет всю ночь готовиться. Дай совет получше.",
+          "model": "Close the laptop and get some sleep. You already know this stuff, and a clear head matters more."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How many hours do you sleep, and is it okay for you? What keeps you up at night?",
+        "ru": "Сколько часов ты спишь, и хватает ли тебе этого? Что не даёт уснуть?"
+      },
+      "examples": [
+        {
+          "en": "Are you getting enough sleep these days?",
+          "ru": "Ты сейчас высыпаешься?"
+        },
+        {
+          "en": "New parents never get enough sleep.",
+          "ru": "Молодые родители никогда не высыпаются."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.a-good-nights-sleep",
+      "kind": "collocation",
+      "form": "a good night's sleep",
+      "variants": ["good night's sleep"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "One long, deep sleep. You get it or need it. Don't forget 's: night's.",
+        "ru": "Крепкий сон всю ночь. Глаголы — get, need, have. Не забудь 's: a good night's sleep."
+      },
+      "cues": [
+        {
+          "en": "You were nervous and angry yesterday, but then you slept nine hours, and now everything looks better. Say what helped you.",
+          "ru": "Вчера ты нервничал и злился, но потом проспал девять часов, и теперь всё видится лучше. Скажи, что тебе помогло.",
+          "answer": "I feel so much better. I just needed a good night's sleep."
+        },
+        {
+          "en": "After three weeks with a crying baby, Grandma took him for the night. In the morning, tell her how grateful you are.",
+          "ru": "После трёх недель с плачущим малышом бабушка забрала его на ночь. Утром скажи ей, как ты благодарен.",
+          "answer": "Thank you so much! I finally got a good night's sleep."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't make big decisions at midnight. Everything looks different after ___.",
+          "answer": "Don't make big decisions at midnight. Everything looks different after a good night's sleep.",
+          "ru": "Не принимай важных решений в полночь. Когда как следует выспишься, всё выглядит иначе."
+        },
+        {
+          "text": "With this noisy neighbor upstairs, I haven't had a good ___ sleep in weeks.",
+          "answer": "With this noisy neighbor upstairs, I haven't had a good night's sleep in weeks.",
+          "ru": "Из-за шумного соседа сверху я уже несколько недель нормально не спал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've been looking for a bug for ten hours, it's late, and you make more and more mistakes. Tell your teammate you'll continue tomorrow and why.",
+          "ru": "Ты десять часов ищешь баг, уже поздно, и ошибок всё больше. Скажи коллеге, что продолжишь завтра, и объясни почему.",
+          "model": "I'm making silly mistakes now. I need a good night's sleep, and I'll look at it with fresh eyes tomorrow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What helps you sleep well: a dark room, a book, no screens, something else?",
+        "ru": "Что помогает тебе хорошо спать: тёмная комната, книга, никаких экранов, что-то ещё?"
+      },
+      "examples": [
+        {
+          "en": "There's nothing a good night's sleep can't fix.",
+          "ru": "Нет ничего, что не исправил бы крепкий сон."
+        },
+        {
+          "en": "I never get a good night's sleep on a train.",
+          "ru": "В поезде мне никогда не удаётся нормально выспаться."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.recover-from",
+      "kind": "collocation",
+      "form": "recover from …",
+      "variants": ["recovered from …", "recovering from …", "recovers from …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Get well again after an illness, an operation or a bad event. In tech, too: The app recovers from network errors.",
+        "ru": "Восстановиться после болезни, операции или неприятности. И в IT: The app recovers from network errors — приложение продолжает работать после сетевых ошибок."
+      },
+      "cues": [
+        {
+          "en": "Your mother had knee surgery in March and still walks slowly. A neighbor asks why she isn't in the garden.",
+          "ru": "В марте маме прооперировали колено, и она пока ходит медленно. Соседка спрашивает, почему её не видно в саду.",
+          "answer": "She's still recovering from knee surgery."
+        },
+        {
+          "en": "You had the flu. A colleague is surprised that you were weak for two weeks more. Explain how long it took.",
+          "ru": "Ты переболел гриппом. Коллега удивляется, что ты ещё две недели был слаб. Объясни, сколько это заняло.",
+          "answer": "It took me two weeks to recover from the flu."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The skier is ___ a broken leg and hopes to race again next winter.",
+          "answer": "The skier is recovering from a broken leg and hopes to race again next winter.",
+          "ru": "Лыжник восстанавливается после перелома ноги и надеется снова выступать следующей зимой."
+        },
+        {
+          "text": "It took the company years to ___ from the crisis.",
+          "answer": "It took the company years to recover from the crisis.",
+          "ru": "Компании понадобились годы, чтобы оправиться от кризиса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What happens in your app if the connection is lost during an upload?” Say that the app handles it and continues later.",
+          "ru": "На собеседовании: «Что происходит в вашем приложении, если во время загрузки пропадает связь?» Скажи, что приложение справляется и продолжает позже.",
+          "model": "The app can recover from that. We save the progress, and WorkManager retries the upload when the network is back."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What helped you get back to normal after an illness, a hard project or a sad event?",
+        "ru": "Что помогло тебе прийти в себя после болезни, тяжёлого проекта или грустного события?"
+      },
+      "examples": [
+        {
+          "en": "I need a day to recover from that party.",
+          "ru": "Мне нужен день, чтобы прийти в себя после этой вечеринки."
+        },
+        {
+          "en": "He recovered from the accident faster than anyone expected.",
+          "ru": "Он оправился после аварии быстрее, чем все ожидали."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.get-well-soon",
+      "kind": "formula",
+      "form": "Get well soon",
+      "variants": ["Feel better soon", "Feel better", "I hope you feel better soon"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Americans often just say Feel better! It's a wish to a sick person, not advice.",
+        "ru": "Американцы часто говорят просто Feel better! Это пожелание больному — «Выздоравливай!», а не совет."
+      },
+      "cues": [
+        {
+          "en": "A teammate writes that she has a fever and won't work today. Answer kindly with a wish.",
+          "ru": "Коллега пишет, что у неё температура и сегодня она не работает. Ответь по-доброму, с пожеланием.",
+          "answer": "Oh no! Get well soon, and don't worry about work."
+        },
+        {
+          "en": "You visit your friend in the hospital. It's time to go. What wish do you say at the door?",
+          "ru": "Ты навестил друга в больнице. Пора уходить. Что ты пожелаешь ему в дверях?",
+          "answer": "I'll come again on Sunday. Feel better soon!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I heard you caught the flu. ___! We miss you at practice.",
+          "answer": "I heard you caught the flu. Get well soon! We miss you at practice.",
+          "ru": "Слышал, у тебя грипп. Выздоравливай! Нам тебя не хватает на тренировках."
+        },
+        {
+          "text": "The kids made a big card for their sick teacher that said, “Get ___ soon!”",
+          "answer": "The kids made a big card for their sick teacher that said, “Get well soon!”",
+          "ru": "Дети сделали для заболевшей учительницы большую открытку: «Выздоравливайте!»"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your interviewer writes that she's ill and has to move your interview. Reply politely, and say a new date is no problem.",
+          "ru": "Интервьюер пишет, что заболела и вынуждена перенести собеседование. Вежливо ответь и скажи, что новая дата — не проблема.",
+          "model": "No problem at all, any day next week works for me. Get well soon!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "A close friend is in bed with a fever. Leave her a short, warm voice message.",
+        "ru": "Близкая подруга лежит с температурой. Запиши ей короткое тёплое голосовое сообщение."
+      },
+      "examples": [
+        {
+          "en": "Get well soon, Grandpa! We love you.",
+          "ru": "Выздоравливай, дедушка! Мы тебя любим."
+        },
+        {
+          "en": "Rest up and feel better!",
+          "ru": "Отдыхай и выздоравливай!"
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.take-care-of-yourself",
+      "kind": "formula",
+      "form": "take care of yourself",
+      "variants": [
+        "took care of yourself",
+        "taking care of yourself",
+        "take care of myself",
+        "taking care of myself",
+        "take better care of yourself",
+        "take better care of myself"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "It means “look after your health and rest”. As a goodbye to someone going through a hard time, it sounds warm. The short Take care! is just “bye”.",
+        "ru": "«Береги себя, заботься о здоровье». На прощание звучит тепло, особенно если человеку непросто. Короткое Take care! — просто «Пока!»."
+      },
+      "cues": [
+        {
+          "en": "Your sister is raising three kids and forgets about her own health and rest. Remind her gently.",
+          "ru": "Сестра растит троих детей и забывает о собственном здоровье и отдыхе. Мягко напомни ей.",
+          "answer": "The kids need you healthy. Please take care of yourself."
+        },
+        {
+          "en": "A friend is leaving for a hard six-month job in the north. Say goodbye warmly and with some concern.",
+          "ru": "Друг уезжает на полгода на тяжёлую работу на север. Попрощайся тепло и с заботой.",
+          "answer": "Call us when you get there, and take care of yourself!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You can't help others if you don't ___: sleep, eat well, rest.",
+          "answer": "You can't help others if you don't take care of yourself: sleep, eat well, rest.",
+          "ru": "Ты не сможешь помогать другим, если не заботишься о себе: спи, хорошо ешь, отдыхай."
+        },
+        {
+          "text": "After my health scare, I started to take better care of ___.",
+          "answer": "After my health scare, I started to take better care of myself.",
+          "ru": "Когда здоровье меня всерьёз напугало, я стал больше заботиться о себе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your former manager writes that he left work because of heart problems. Answer with support.",
+          "ru": "Бывший менеджер пишет, что ушёл с работы из-за проблем с сердцем. Ответь со словами поддержки.",
+          "model": "I'm really sorry to hear that. Forget about work for now and take care of yourself. I'm here if you need anything."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What good habit do you have for your health and mood? What would you like to add?",
+        "ru": "Какая у тебя есть полезная привычка для здоровья и настроения? Какую хотелось бы добавить?"
+      },
+      "examples": [
+        {
+          "en": "Taking care of yourself isn't a luxury.",
+          "ru": "Забота о себе — не роскошь."
+        },
+        {
+          "en": "It's flu season, so take care of yourself.",
+          "ru": "Сейчас сезон гриппа, так что береги себя."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.eat-healthy",
+      "kind": "collocation",
+      "form": "eat healthy",
+      "variants": ["eating healthy", "eats healthy", "ate healthy", "eat healthier", "eating healthier"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "In everyday American English, people say eat healthy, though grammar books prefer eat healthily. With a noun: healthy food.",
+        "ru": "В живой американской речи говорят eat healthy, хотя по правилам — eat healthily. С существительным: healthy food."
+      },
+      "cues": [
+        {
+          "en": "You stopped buying chips and soda, and now it's vegetables, fish and fruit. A friend notices your new lunches. Explain.",
+          "ru": "Ты перестал покупать чипсы и газировку, теперь у тебя овощи, рыба и фрукты. Друг замечает твои новые обеды. Объясни.",
+          "answer": "I'm trying to eat healthy these days."
+        },
+        {
+          "en": "Your son lives on burgers and noodles in the dorm. You're a worried parent on the phone. Ask about his food.",
+          "ru": "Сын в общежитии живёт на бургерах и лапше. Ты беспокоишься. По телефону спроси, как он питается.",
+          "answer": "Are you eating healthy over there, or is it burgers every day?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's hard to ___ on business trips, with all that airport fast food.",
+          "answer": "It's hard to eat healthy on business trips, with all that airport fast food.",
+          "ru": "В командировках трудно питаться правильно: вокруг один аэропортовый фастфуд."
+        },
+        {
+          "text": "Eating ___ doesn't have to be expensive: beans, eggs, and carrots are cheap.",
+          "answer": "Eating healthy doesn't have to be expensive: beans, eggs, and carrots are cheap.",
+          "ru": "Правильное питание не обязано быть дорогим: фасоль, яйца и морковь стоят недорого."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The office manager asks what snacks to buy for the team. There are only cookies in the kitchen now. Suggest something better.",
+          "ru": "Офис-менеджер спрашивает, какие перекусы купить команде. Сейчас на кухне одно печенье. Предложи что-то получше.",
+          "model": "Could we get some fruit and nuts? A lot of us are trying to eat healthy, and the cookies don't help."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe what you ate yesterday. Was it good for you?",
+        "ru": "Опиши, что ты вчера ел. Это было полезно?"
+      },
+      "examples": [
+        {
+          "en": "I eat healthy during the week and relax on Saturdays.",
+          "ru": "По будням я питаюсь правильно, а по субботам даю себе послабление."
+        },
+        {
+          "en": "She started eating healthier after college.",
+          "ru": "После университета она стала питаться правильнее."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.lose-weight",
+      "kind": "collocation",
+      "form": "lose weight",
+      "variants": [
+        "lost weight",
+        "losing weight",
+        "loses weight",
+        "lose some weight",
+        "lost some weight",
+        "lost a lot of weight",
+        "lose a little weight"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "No article and no my: lose weight, not “lose my weight”. The opposite is gain weight or put on weight. Americans count in pounds: lose ten pounds.",
+        "ru": "Без артикля и без my: lose weight. Наоборот — gain weight, put on weight. Американцы считают в фунтах: lose ten pounds — около 4,5 кг."
+      },
+      "cues": [
+        {
+          "en": "You're ninety-five kilos, and the doctor says it's too much for your height. Tell a friend why you walk everywhere now.",
+          "ru": "Ты весишь девяносто пять килограммов, и врач говорит, что для твоего роста это много. Объясни другу, почему ты теперь везде ходишь пешком.",
+          "answer": "My doctor says I need to lose weight, so I walk everywhere."
+        },
+        {
+          "en": "Your old jeans are too big for you now. A friend asks if you're on a diet. You just stopped eating at night.",
+          "ru": "Старые джинсы стали тебе велики. Друг спрашивает, не на диете ли ты. Ты просто перестал есть по ночам.",
+          "answer": "No diet. I just stopped eating at night, and I lost some weight."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He started running to ___, but then he fell in love with it and ran a marathon.",
+          "answer": "He started running to lose weight, but then he fell in love with it and ran a marathon.",
+          "ru": "Он начал бегать, чтобы похудеть, но потом полюбил бег и пробежал марафон."
+        },
+        {
+          "text": "I'm not trying to lose ___, I just want more energy.",
+          "answer": "I'm not trying to lose weight, I just want more energy.",
+          "ru": "Я не пытаюсь похудеть, просто хочу больше энергии."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend wants to eat only apples for two weeks to be thinner by her birthday. Say what you think and suggest a safer way.",
+          "ru": "Подруга хочет две недели есть одни яблоки, чтобы постройнеть к дню рождения. Скажи, что думаешь, и предложи способ безопаснее.",
+          "model": "Please don't. You'll lose weight for a week, and then it'll come back. Try walking more and eating less sugar."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you think about diets? Do they work?",
+        "ru": "Как ты относишься к диетам? Работают ли они?"
+      },
+      "examples": [
+        {
+          "en": "Our cat needs to lose weight, too.",
+          "ru": "Нашему коту тоже надо похудеть."
+        },
+        {
+          "en": "I lost a lot of weight after the hospital.",
+          "ru": "После больницы я сильно похудел."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.allergic-to",
+      "kind": "pattern",
+      "form": "I'm allergic to …",
+      "variants": ["I am allergic to …", "allergic to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Allergic to + noun: allergic to nuts. The stress is on the second syllable: a-LER-gic. The noun is an allergy (AL-ler-gy).",
+        "ru": "Предлог to: allergic to nuts — «аллергия на орехи». Ударение: a-LER-gic, но AL-ler-gy; звук g — как в «джинсы»."
+      },
+      "cues": [
+        {
+          "en": "You're ordering dessert. Nuts are dangerous for you. Warn the waiter.",
+          "ru": "Ты заказываешь десерт. Орехи для тебя опасны. Предупреди официанта.",
+          "answer": "Does it have nuts? I'm allergic to nuts."
+        },
+        {
+          "en": "Friends want to give your daughter a kitten. She sneezes and her eyes get red near cats. Explain why it's a bad idea.",
+          "ru": "Друзья хотят подарить твоей дочери котёнка. Рядом с кошками она чихает, и глаза краснеют. Объясни, почему это плохая идея.",
+          "answer": "That's so sweet, but she's allergic to cats."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Before the operation, tell the doctor if you're ___ any medicine.",
+          "answer": "Before the operation, tell the doctor if you're allergic to any medicine.",
+          "ru": "Перед операцией скажи врачу, если у тебя аллергия на какие-нибудь лекарства."
+        },
+        {
+          "text": "Every spring, I sneeze for two months, because I'm allergic ___ pollen.",
+          "answer": "Every spring, I sneeze for two months, because I'm allergic to pollen.",
+          "ru": "Каждую весну я два месяца чихаю: у меня аллергия на пыльцу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're invited to dinner at a colleague's house. Seafood makes you really sick. Let her know politely before she cooks.",
+          "ru": "Коллега позвала тебя на ужин. От морепродуктов тебе становится совсем плохо. Вежливо предупреди её, пока она не начала готовить.",
+          "model": "Thanks for the invitation! Just so you know, I'm allergic to seafood. Everything else is fine."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a question to your guests.",
+            "ru": "Сделай из этого вопрос гостям."
+          },
+          "source": "I'm allergic to nuts.",
+          "model": "Is anyone here allergic to nuts?"
+        }
+      ],
+      "own": {
+        "en": "Is there any food, animal or medicine that's bad for you or someone in your family? What happens?",
+        "ru": "Есть ли еда, животные или лекарства, которые вредны тебе или кому-то из семьи? Что происходит?"
+      },
+      "examples": [
+        {
+          "en": "Is anyone allergic to dairy?",
+          "ru": "У кого-нибудь есть аллергия на молочные продукты?"
+        },
+        {
+          "en": "He jokes that he's allergic to Mondays.",
+          "ru": "Он шутит, что у него аллергия на понедельники."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.side-effects",
+      "kind": "collocation",
+      "form": "side effects",
+      "variants": ["side effect"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "An extra result you didn't want, first of all from medicine. In programming, a side effect is a change outside a function; Compose has side-effect APIs like LaunchedEffect.",
+        "ru": "Побочное действие, прежде всего лекарства. В программировании side effect — изменение за пределами функции; в Compose для этого есть API вроде LaunchedEffect."
+      },
+      "cues": [
+        {
+          "en": "The doctor gives you new pills. You're afraid they can make you sleepy or sick. Ask about it.",
+          "ru": "Врач выписывает тебе новые таблетки. Ты боишься, что от них будет клонить в сон или тошнить. Спроси об этом.",
+          "answer": "Do these pills have any side effects?"
+        },
+        {
+          "en": "You took allergy medicine and slept through two meetings. Explain to your manager that it was because of the pills.",
+          "ru": "Ты принял таблетки от аллергии и проспал две встречи. Объясни менеджеру, что это из-за лекарства.",
+          "answer": "I'm so sorry. I took allergy pills, and sleepiness is a side effect."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The vaccine is safe. The most common ___ are a sore arm and a mild fever.",
+          "answer": "The vaccine is safe. The most common side effects are a sore arm and a mild fever.",
+          "ru": "Вакцина безопасна. Самые частые побочные эффекты — боль в руке и небольшая температура."
+        },
+        {
+          "text": "A pure function has no ___ effects: it just takes values and returns a result.",
+          "answer": "A pure function has no side effects: it just takes values and returns a result.",
+          "ru": "У чистой функции нет побочных эффектов: она просто принимает значения и возвращает результат."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “Why shouldn't you start a network request right inside a composable function?” Explain it simply.",
+          "ru": "На собеседовании: «Почему нельзя запускать сетевой запрос прямо внутри composable-функции?» Объясни просто.",
+          "model": "Because a composable can run many times. Side effects like network calls belong in the ViewModel or in LaunchedEffect."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you read the instructions before you take medicine? Why or why not?",
+        "ru": "Ты читаешь инструкцию, прежде чем принимать лекарство? Почему?"
+      },
+      "examples": [
+        {
+          "en": "One nice side effect of biking is that I save money.",
+          "ru": "Приятный побочный эффект велосипеда — я экономлю деньги."
+        },
+        {
+          "en": "She stopped taking the pills because of the side effects.",
+          "ru": "Она перестала пить таблетки из-за побочных эффектов."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.mental-health",
+      "kind": "collocation",
+      "form": "mental health",
+      "variants": ["a mental health day"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "How you feel emotionally: stress, mood, anxiety. In the US, people openly say I need a mental health day = a day off to rest from stress.",
+        "ru": "Психологическое состояние: стресс, настроение, тревога. В США спокойно говорят a mental health day — выходной, чтобы прийти в себя от стресса."
+      },
+      "cues": [
+        {
+          "en": "You stopped reading the news before bed. You're less anxious and in a better mood now. Explain why you did it.",
+          "ru": "Ты перестал читать новости перед сном. Теперь у тебя меньше тревоги и лучше настроение. Объясни, зачем ты это сделал.",
+          "answer": "I did it for my mental health. I'm much calmer now."
+        },
+        {
+          "en": "A friend hides that he talks to a therapist. Tell him it's normal: feelings need care just like the body does.",
+          "ru": "Друг скрывает, что ходит к психологу. Скажи, что это нормально: о чувствах надо заботиться так же, как о теле.",
+          "answer": "There's nothing to hide. Mental health is just as important as physical health."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our company pays for therapy, because they take ___ seriously.",
+          "answer": "Our company pays for therapy, because they take mental health seriously.",
+          "ru": "Наша компания оплачивает психотерапию, потому что серьёзно относится к психологическому здоровью."
+        },
+        {
+          "text": "Walking in the forest is really good for your mental ___: it lowers stress and anxiety.",
+          "answer": "Walking in the forest is really good for your mental health: it lowers stress and anxiety.",
+          "ru": "Прогулки по лесу очень полезны для психики: они снижают стресс и тревогу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After two months of nonstop stress, you want one free day just to calm down. Ask your manager. You have a good relationship.",
+          "ru": "После двух месяцев непрерывного стресса тебе нужен один свободный день, просто чтобы успокоиться. Попроси менеджера, отношения у вас хорошие.",
+          "model": "It's been a stressful two months. Would it be okay if I took a mental health day on Friday?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What helps you stay calm and in a good mood when life is stressful?",
+        "ru": "Что помогает тебе сохранять спокойствие и хорошее настроение, когда вокруг сплошной стресс?"
+      },
+      "examples": [
+        {
+          "en": "Social media can be bad for your mental health.",
+          "ru": "Соцсети могут плохо влиять на психику."
+        },
+        {
+          "en": "People talk about mental health much more openly now.",
+          "ru": "Сейчас о психологическом здоровье говорят гораздо более открыто."
+        }
+      ]
+    },
+    {
+      "id": "health-and-wellbeing.pull-an-all-nighter",
+      "kind": "idiom",
+      "form": "pull an all-nighter",
+      "variants": [
+        "pulled an all-nighter",
+        "pulling an all-nighter",
+        "pull all-nighters",
+        "pulled all-nighters"
+      ],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Stay awake all night to study or work. The verb is pull, not make. For a party, just say we stayed up all night.",
+        "ru": "Не спать всю ночь ради учёбы или работы. Глагол — pull, не make. О вечеринке говорят просто: we stayed up all night."
+      },
+      "cues": [
+        {
+          "en": "You studied until sunrise and went straight to the exam. A classmate asks why your eyes are red.",
+          "ru": "Ты занимался до рассвета и сразу пошёл на экзамен. Однокурсник спрашивает, почему у тебя красные глаза.",
+          "answer": "I pulled an all-nighter before the exam."
+        },
+        {
+          "en": "The demo is tomorrow, and a teammate offers to work until morning without sleep. You think it's a bad idea.",
+          "ru": "Демо завтра, и коллега предлагает работать до утра без сна. Ты считаешь, что это плохая идея.",
+          "answer": "Let's not pull an all-nighter. We'll just make more bugs."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "In college, I often had to ___ to finish my essays: I wrote from ten till six in the morning.",
+          "answer": "In college, I often had to pull an all-nighter to finish my essays: I wrote from ten till six in the morning.",
+          "ru": "В университете мне часто приходилось не спать всю ночь, чтобы дописать эссе: я писал с десяти вечера до шести утра."
+        },
+        {
+          "text": "I'm forty now. If I pull an ___, I need three days to feel normal.",
+          "answer": "I'm forty now. If I pull an all-nighter, I need three days to feel normal.",
+          "ru": "Мне уже сорок. Если я всю ночь не сплю, потом три дня прихожу в себя."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how your team meets tough dates. Say that good planning works for you, not sleepless nights.",
+          "ru": "На собеседовании спрашивают, как команда справляется с жёсткими сроками. Скажи, что вам помогает хороший план, а не бессонные ночи.",
+          "model": "We cut the scope early. I don't believe in pulling an all-nighter: tired people break things."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did you last work or study all night? Was it worth it?",
+        "ru": "Когда ты последний раз работал или учился всю ночь? Оно того стоило?"
+      },
+      "examples": [
+        {
+          "en": "The whole team pulled an all-nighter before the launch.",
+          "ru": "Перед запуском вся команда не спала всю ночь."
+        },
+        {
+          "en": "She pulled an all-nighter to sew the costume.",
+          "ru": "Она всю ночь не спала и шила костюм."
+        }
+      ]
+    }
+  ]
+}

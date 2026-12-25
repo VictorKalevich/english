@@ -1,0 +1,1395 @@
+{
+  "id": "talking-about-work-life",
+  "stage": 2,
+  "order": 350,
+  "title": {
+    "en": "Work and life",
+    "ru": "Работа и жизнь"
+  },
+  "benefit": {
+    "en": "Talk about your job the way people really do: busy weeks, raises, days off, tiredness, big career changes — and how you keep time for yourself.",
+    "ru": "Говорить о работе так, как о ней говорят в жизни: завалы, прибавки, отгулы, усталость, смена профессии — и как ты оставляешь время на себя."
+  },
+  "items": [
+    {
+      "id": "talking-about-work-life.work-life-balance",
+      "kind": "collocation",
+      "form": "work-life balance",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Usually with good, better, healthy or poor: a good work-life balance. The verbs are have, keep and improve.",
+        "ru": "Обычно с good, better, healthy, poor: a good work-life balance. Глаголы — have, keep, improve. По-русски это «баланс между работой и личной жизнью»."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you like your new company. You finish at six and always have time for your family. Name this advantage.",
+          "ru": "Друг спрашивает, чем тебе нравится новая компания. Ты заканчиваешь в шесть, и на семью всегда есть время. Назови этот плюс.",
+          "answer": "The work-life balance is great. I finish at six and I'm home for dinner."
+        },
+        {
+          "en": "At the end of an interview, you want to know if people there have time for a life outside the office. Ask about it.",
+          "ru": "В конце собеседования ты хочешь узнать, остаётся ли у людей там время на жизнь вне офиса. Спроси об этом.",
+          "answer": "What's the work-life balance like on your team?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She took a lower salary because she wanted a better ___: fewer meetings, more evenings with her kids.",
+          "answer": "She took a lower salary because she wanted a better work-life balance: fewer meetings, more evenings with her kids.",
+          "ru": "Она согласилась на меньшую зарплату ради баланса между работой и жизнью: меньше встреч, больше вечеров с детьми."
+        },
+        {
+          "text": "It's hard to keep a healthy work-life ___ when your boss texts you at midnight.",
+          "answer": "It's hard to keep a healthy work-life balance when your boss texts you at midnight.",
+          "ru": "Трудно сохранять здоровый баланс работы и личной жизни, когда начальник пишет тебе в полночь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The recruiter asks: “What matters to you besides salary?” Say you want time for your life outside the office, and explain why it's good for your work too.",
+          "ru": "Рекрутер спрашивает: «Что для вас важно, кроме зарплаты?» Скажи, что тебе нужно время на жизнь вне офиса, и объясни, почему это полезно и для работы.",
+          "model": "Work-life balance is important to me. When I have time to rest, I write better code and make fewer mistakes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you have enough time for your life outside work right now? What helps, and what gets in the way?",
+        "ru": "Хватает ли тебе сейчас времени на жизнь вне работы? Что помогает, а что мешает?"
+      },
+      "examples": [
+        {
+          "en": "Remote work really improved my work-life balance.",
+          "ru": "С удалёнкой у меня стало гораздо лучше с балансом работы и жизни."
+        },
+        {
+          "en": "Startups are fun, but the work-life balance can be terrible.",
+          "ru": "В стартапах интересно, но времени на личную жизнь может не оставаться совсем."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.burn-out",
+      "kind": "phrasal",
+      "form": "burn out",
+      "variants": ["burned out", "burning out", "burns out", "burnout"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Verb: burn out. How you feel: I'm burned out. The noun is one word: burnout.",
+        "ru": "Глагол — burn out: I burned out. Состояние — I'm burned out. Существительное пишется слитно: burnout — «выгорание»."
+      },
+      "cues": [
+        {
+          "en": "Your teammate has worked every weekend for three months. He's tired of everything and doesn't care anymore. Say what's happening to him.",
+          "ru": "Коллега три месяца работает без выходных. Он от всего устал, и ему уже всё равно. Скажи, что с ним происходит.",
+          "answer": "I'm worried about Mark. I think he's burning out."
+        },
+        {
+          "en": "A friend asks why you left your last project. You had no energy left for it at all, even after a vacation.",
+          "ru": "Друг спрашивает, почему ты ушёл с прошлого проекта. Сил на него не осталось совсем, даже после отпуска.",
+          "answer": "I was completely burned out. Even a vacation didn't help."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If you keep working twelve hours a day, you'll ___ by spring.",
+          "answer": "If you keep working twelve hours a day, you'll burn out by spring.",
+          "ru": "Если будешь и дальше работать по двенадцать часов, к весне выгоришь."
+        },
+        {
+          "text": "A lot of nurses are leaving the hospital because of ___.",
+          "answer": "A lot of nurses are leaving the hospital because of burnout.",
+          "ru": "Многие медсёстры уходят из больницы из-за выгорания."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “How do you handle long, stressful projects?” Say what you do so that you don't lose all your energy.",
+          "ru": "На собеседовании спрашивают: «Как вы справляетесь с долгими напряжёнными проектами?» Скажи, что ты делаешь, чтобы не потерять все силы.",
+          "model": "I plan breaks and I don't work on weekends unless it's urgent. I burned out once, and I don't want to repeat that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you or someone you know ever lost all energy for work? What helped?",
+        "ru": "Было ли, что ты или кто-то из знакомых совсем терял силы работать? Что помогло?"
+      },
+      "examples": [
+        {
+          "en": "She burned out and took six months off.",
+          "ru": "Она выгорела и взяла полгода перерыва."
+        },
+        {
+          "en": "I love teaching, but I'm a little burned out right now.",
+          "ru": "Я люблю преподавать, но сейчас немного выгорел."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.dead-end-job",
+      "kind": "collocation",
+      "form": "a dead-end job",
+      "variants": ["dead-end job", "dead-end jobs"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your cousin works at a copy shop. No promotion, no new skills, no future there. How do you describe this kind of work?",
+          "ru": "Двоюродный брат работает в копировальном центре. Ни повышения, ни новых навыков, ни будущего. Как ты назовёшь такую работу?",
+          "answer": "Honestly, it's a dead-end job. He should look for something else."
+        },
+        {
+          "en": "A friend asks why you went back to school at thirty. Your work then was leading nowhere.",
+          "ru": "Друг спрашивает, почему ты в тридцать пошёл учиться. Тогдашняя работа никуда не вела.",
+          "answer": "I was stuck in a dead-end job, and I wanted a real career."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There's nowhere to grow at this call center. It's ___.",
+          "answer": "There's nowhere to grow at this call center. It's a dead-end job.",
+          "ru": "В этом колл-центре расти некуда. Это работа без перспектив."
+        },
+        {
+          "text": "He spent ten years in dead-end ___ before he learned to code.",
+          "answer": "He spent ten years in dead-end jobs before he learned to code.",
+          "ru": "Он десять лет перебивался работами без будущего, пока не научился программировать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your sister got an offer: good money, but the same simple tasks forever and no chance to move up. She asks what you think.",
+          "ru": "Сестре сделали предложение: деньги хорошие, но одни и те же простые задачи навсегда и никакого роста. Она спрашивает твоё мнение.",
+          "model": "The money is nice, but it sounds like a dead-end job. I'd ask them what people do there after two years."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Describe a kind of work that has no future, in your opinion. Why?",
+        "ru": "Опиши работу, у которой, по-твоему, нет перспектив. Почему?"
+      },
+      "examples": [
+        {
+          "en": "It started as a dead-end job, but then they opened a new office.",
+          "ru": "Поначалу это была работа без перспектив, но потом открыли новый офис."
+        },
+        {
+          "en": "I don't want to be in a dead-end job at forty.",
+          "ru": "Не хочу в сорок лет сидеть на работе без будущего."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.quit-my-job",
+      "kind": "collocation",
+      "form": "quit my job",
+      "variants": [
+        "quit his job",
+        "quit her job",
+        "quit your job",
+        "quit their jobs",
+        "quitting my job",
+        "quit the job"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Quit doesn't change in the past: I quit my job last year. In a formal setting or an interview, say I left the company or I resigned.",
+        "ru": "Quit в прошедшем не меняется: I quit my job last year. На собеседовании и в официальной речи мягче звучит I left the company или I resigned."
+      },
+      "cues": [
+        {
+          "en": "You told your boss this morning that you're leaving, and you feel great. Tell your best friend the news.",
+          "ru": "Сегодня утром ты сказал начальнику, что уходишь, и чувствуешь себя прекрасно. Сообщи новость лучшему другу.",
+          "answer": "Guess what? I quit my job this morning!"
+        },
+        {
+          "en": "Your neighbor left the bank last year to open a bakery. Tell a friend about her.",
+          "ru": "Соседка в прошлом году ушла из банка, чтобы открыть пекарню. Расскажи о ней другу.",
+          "answer": "My neighbor quit her job at the bank and opened a bakery."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't ___ until you've signed a contract with the new company.",
+          "answer": "Don't quit your job until you've signed a contract with the new company.",
+          "ru": "Не увольняйся, пока не подписал договор с новой компанией."
+        },
+        {
+          "text": "I'm thinking about ___ my job and traveling for a year.",
+          "answer": "I'm thinking about quitting my job and traveling for a year.",
+          "ru": "Подумываю уволиться и год путешествовать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend is angry at his manager and wants to leave today, with no savings. Give him calm advice.",
+          "ru": "Друг злится на менеджера и хочет уйти прямо сегодня, а сбережений у него нет. Дай спокойный совет.",
+          "model": "I get it, but don't quit your job today. Find something new first, and then leave."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say that it happened two years ago.",
+            "ru": "Скажи, что это случилось два года назад."
+          },
+          "source": "I'm going to quit my job and go freelance.",
+          "model": "Two years ago, I quit my job and went freelance."
+        }
+      ],
+      "own": {
+        "en": "Have you ever left a company by your own choice? Say when and why — or what could make you do it.",
+        "ru": "Уходил ли ты из компании по собственному желанию? Скажи когда и почему — или что могло бы тебя заставить."
+      },
+      "examples": [
+        {
+          "en": "He quit his job to take care of his parents.",
+          "ru": "Он уволился, чтобы ухаживать за родителями."
+        },
+        {
+          "en": "I almost quit my job after that release.",
+          "ru": "После того релиза я чуть не уволился."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.get-laid-off",
+      "kind": "collocation",
+      "form": "get laid off",
+      "variants": [
+        "got laid off",
+        "was laid off",
+        "were laid off",
+        "been laid off",
+        "getting laid off",
+        "laid off"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Laid off = the company cut the position; it's not your fault. Fired = you lost the job because of your work or behavior. Don't mix them up in an interview.",
+        "ru": "Laid off — попал под сокращение, твоей вины нет. Fired — уволили за плохую работу или поведение. На собеседовании их путать нельзя."
+      },
+      "cues": [
+        {
+          "en": "The recruiter asks why you left your last company. They closed the whole mobile department, and you lost your position.",
+          "ru": "Рекрутер спрашивает, почему ты ушёл из прошлой компании. Там закрыли весь мобильный отдел, и ты остался без места.",
+          "answer": "The company closed its mobile department, and the whole team got laid off."
+        },
+        {
+          "en": "Business is bad at your friend's factory. He's afraid the company will cut people and he'll be one of them. Tell your wife.",
+          "ru": "На заводе у друга дела плохи. Он боится, что людей будут сокращать и он попадёт в их число. Расскажи жене.",
+          "answer": "Tom is worried that he'll get laid off."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Two hundred people ___ last month because the company lost its biggest client.",
+          "answer": "Two hundred people were laid off last month because the company lost its biggest client.",
+          "ru": "В прошлом месяце сократили двести человек: компания потеряла крупнейшего клиента."
+        },
+        {
+          "text": "I didn't leave by choice. I got laid ___ when they moved the office to another country.",
+          "answer": "I didn't leave by choice. I got laid off when they moved the office to another country.",
+          "ru": "Я ушёл не по своей воле: попал под сокращение, когда офис перевели в другую страну."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, they ask about a four-month gap in your résumé. There were job cuts, and you used the time to study. Answer calmly.",
+          "ru": "На собеседовании спрашивают о четырёхмесячном перерыве в резюме. Было сокращение, и ты потратил это время на учёбу. Ответь спокойно.",
+          "model": "I was laid off in March along with half of my team. I used the time to learn Compose and build a small app."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine your company cuts your position next month. What would you do first?",
+        "ru": "Представь, что в следующем месяце твою должность сократят. Что ты сделаешь первым делом?"
+      },
+      "examples": [
+        {
+          "en": "My dad got laid off twice, but he always found something better.",
+          "ru": "Папу дважды сокращали, но он всегда находил что-то получше."
+        },
+        {
+          "en": "She was laid off a week before Christmas.",
+          "ru": "Её сократили за неделю до Рождества."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.job-hunting",
+      "kind": "collocation",
+      "form": "job hunting",
+      "variants": ["job hunt", "job-hunting"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "I'm job hunting — no preposition. As a noun: How's the job hunt going? A more neutral phrase is look for a job.",
+        "ru": "I'm job hunting — без предлога. Существительное: How's the job hunt going? Нейтральнее — look for a job."
+      },
+      "cues": [
+        {
+          "en": "A former colleague asks what you're busy with these days. You send résumés and go to interviews every week.",
+          "ru": "Бывший коллега спрашивает, чем ты сейчас занят. Каждую неделю ты рассылаешь резюме и ходишь на собеседования.",
+          "answer": "I'm job hunting. I have two interviews this week."
+        },
+        {
+          "en": "Your friend has been trying to find a new position since summer. Ask how it's going.",
+          "ru": "Подруга с лета пытается найти новое место. Спроси, как продвигается дело.",
+          "answer": "How's the job hunt going? Any good offers?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ is a full-time job: résumés, calls, tests, interviews.",
+          "answer": "Job hunting is a full-time job: résumés, calls, tests, interviews.",
+          "ru": "Поиск работы — это сам по себе полный рабочий день: резюме, звонки, тесты, собеседования."
+        },
+        {
+          "text": "After three months of job ___, I finally got two offers in one day.",
+          "answer": "After three months of job hunting, I finally got two offers in one day.",
+          "ru": "После трёх месяцев поисков работы я наконец получил два предложения в один день."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You meet an Android developer at a meetup. Tell him you're trying to find a new position now and ask if his company needs people.",
+          "ru": "На митапе ты знакомишься с Android-разработчиком. Скажи, что сейчас ищешь новое место, и спроси, нужны ли люди в его компанию.",
+          "model": "Actually, I'm job hunting right now. Is your company hiring Android developers, by any chance?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's the most annoying part of trying to find a new position? And what helps you stay calm?",
+        "ru": "Что больше всего раздражает в поиске нового места? А что помогает не нервничать?"
+      },
+      "examples": [
+        {
+          "en": "I hate job hunting in December. Nobody answers.",
+          "ru": "Терпеть не могу искать работу в декабре: никто не отвечает."
+        },
+        {
+          "en": "My job hunt took longer than I expected.",
+          "ru": "Поиски работы заняли больше времени, чем я думал."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.get-a-raise",
+      "kind": "collocation",
+      "form": "get a raise",
+      "variants": [
+        "got a raise",
+        "ask for a raise",
+        "asked for a raise",
+        "asking for a raise",
+        "gave me a raise",
+        "getting a raise",
+        "a raise"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A raise is more money for the same job. A promotion is a higher position. In British English it's a pay rise.",
+        "ru": "A raise — прибавка к зарплате на той же должности. A promotion — повышение в должности. В британском английском прибавка — a pay rise."
+      },
+      "cues": [
+        {
+          "en": "Great news: from next month, your salary is ten percent higher. Tell your wife.",
+          "ru": "Отличная новость: со следующего месяца твоя зарплата на десять процентов больше. Скажи жене.",
+          "answer": "I got a raise! Ten percent, starting next month."
+        },
+        {
+          "en": "Your friend has had the same salary for three years, and the company is doing well. Tell him what he should do.",
+          "ru": "Друг три года получает одну и ту же зарплату, а дела у компании идут хорошо. Скажи, что ему стоит сделать.",
+          "answer": "You should ask for a raise. You really deserve it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I didn't ___ this year, but they gave me five more vacation days.",
+          "answer": "I didn't get a raise this year, but they gave me five more vacation days.",
+          "ru": "В этом году мне не подняли зарплату, зато дали ещё пять дней отпуска."
+        },
+        {
+          "text": "She asked for a ___ and showed her boss how much money her project had saved.",
+          "answer": "She asked for a raise and showed her boss how much money her project had saved.",
+          "ru": "Она попросила прибавку и показала начальнику, сколько денег сэкономил её проект."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're in a one-on-one with your manager. You've led two big releases this year. Bring up your salary politely.",
+          "ru": "Ты на личной встрече с менеджером. За год ты провёл два больших релиза. Вежливо заговори о зарплате.",
+          "model": "I've led two big releases this year, so I'd like to talk about a raise. Is this a good time?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you're going to talk to your boss about more money. What reasons would you give?",
+        "ru": "Представь, что собираешься поговорить с начальником о прибавке. Какие доводы приведёшь?"
+      },
+      "examples": [
+        {
+          "en": "Everyone on the team got a raise in January.",
+          "ru": "В январе зарплату подняли всей команде."
+        },
+        {
+          "en": "I was too shy to ask for a raise for years.",
+          "ru": "Я годами стеснялся попросить прибавку."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.make-a-living",
+      "kind": "collocation",
+      "form": "make a living",
+      "variants": [
+        "makes a living",
+        "made a living",
+        "making a living",
+        "make his living",
+        "makes his living"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Make a living = earn enough money for normal life. Use as or by + -ing: He makes a living as a musician / by teaching guitar. Do you do it for a living? = Is it your job?",
+        "ru": "Make a living — зарабатывать на жизнь. Дальше as + профессия или by + -ing: as a musician, by teaching guitar. What do you do for a living? — «Кем ты работаешь?»"
+      },
+      "cues": [
+        {
+          "en": "Your friend loves drawing and wants to leave the office for it. You're not sure drawing will pay for food and rent. Say so.",
+          "ru": "Подруга любит рисовать и хочет ради этого уйти из офиса. Ты сомневаешься, что рисование прокормит и оплатит квартиру. Скажи об этом.",
+          "answer": "Your drawings are beautiful, but it's hard to make a living as an artist."
+        },
+        {
+          "en": "Someone asks about your uncle. He repairs old motorcycles, and it pays all his bills.",
+          "ru": "Тебя спрашивают о дяде. Он чинит старые мотоциклы, и этого ему хватает на всё.",
+          "answer": "He makes a living by repairing old motorcycles."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can you really ___ from mobile games, or do you need a second job?",
+          "answer": "Can you really make a living from mobile games, or do you need a second job?",
+          "ru": "На мобильных играх правда можно прожить или нужна вторая работа?"
+        },
+        {
+          "text": "My grandparents ___ a living by selling vegetables at the market.",
+          "answer": "My grandparents made a living by selling vegetables at the market.",
+          "ru": "Бабушка с дедушкой зарабатывали на жизнь, продавая овощи на рынке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A student asks if he can live on the money from his own app in the store. Be honest: some people can, but it's rare.",
+          "ru": "Студент спрашивает, можно ли прожить на доход от собственного приложения в магазине. Ответь честно: у кого-то получается, но редко.",
+          "model": "Some people make a living from their own apps, but it's rare. I'd start it as a hobby and keep a regular job."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "If you couldn't work in IT, how would you earn your money?",
+        "ru": "Если бы ты не мог работать в IT, чем бы ты зарабатывал?"
+      },
+      "examples": [
+        {
+          "en": "She makes a living as a wedding photographer.",
+          "ru": "Она зарабатывает на жизнь свадебными съёмками."
+        },
+        {
+          "en": "It's not my dream, but it's a way to make a living.",
+          "ru": "Это не мечта, но на жизнь заработать можно."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.nine-to-five",
+      "kind": "collocation",
+      "form": "a nine-to-five job",
+      "variants": ["nine-to-five job", "a nine-to-five", "nine-to-five"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You're a freelancer. A friend asks if you miss regular office hours, the same every day. You don't.",
+          "ru": "Ты фрилансер. Друг спрашивает, не скучаешь ли ты по обычному офисному графику, каждый день одному и тому же. Не скучаешь.",
+          "answer": "Not at all. A nine-to-five job isn't for me."
+        },
+        {
+          "en": "Your brother works shifts and nights. He dreams of a normal schedule: mornings at the office, evenings free. Say what he wants.",
+          "ru": "Брат работает посменно и по ночам. Он мечтает об обычном графике: утром в офис, вечера свободны. Скажи, чего он хочет.",
+          "answer": "He's tired of night shifts. He just wants a nine-to-five."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I like having ___: I know exactly when my day ends.",
+          "answer": "I like having a nine-to-five job: I know exactly when my day ends.",
+          "ru": "Мне нравится обычная работа с девяти до пяти: я точно знаю, когда закончится мой день."
+        },
+        {
+          "text": "Being a doctor isn't a nine-to-___ job. They can call you at three in the morning.",
+          "answer": "Being a doctor isn't a nine-to-five job. They can call you at three in the morning.",
+          "ru": "Врач — это не работа от звонка до звонка: могут вызвать и в три ночи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend thinks developers sit in the office on a strict schedule. Explain that your hours are flexible.",
+          "ru": "Приятель думает, что разработчики сидят в офисе по строгому графику. Объясни, что у тебя гибкие часы.",
+          "model": "It's not really a nine-to-five job. I start around ten, and nobody minds if I finish later in the evening."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you prefer a strict daily schedule or flexible hours? Why?",
+        "ru": "Тебе ближе строгий график или гибкие часы? Почему?"
+      },
+      "examples": [
+        {
+          "en": "He left his nine-to-five to become a tour guide.",
+          "ru": "Он бросил обычную офисную работу и стал гидом."
+        },
+        {
+          "en": "With two kids, a nine-to-five job suits me perfectly.",
+          "ru": "С двумя детьми работа с девяти до пяти мне идеально подходит."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.take-a-day-off",
+      "kind": "collocation",
+      "form": "take a day off",
+      "variants": [
+        "took a day off",
+        "taking a day off",
+        "takes a day off",
+        "take … off",
+        "took … off",
+        "taking … off"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Put the time in the middle: take Friday off, take two weeks off. To say that you're free: I'm off on Friday or I have Friday off.",
+        "ru": "Срок ставь в середину: take Friday off, take two weeks off. Просто «у меня выходной» — I'm off on Friday или I have Friday off."
+      },
+      "cues": [
+        {
+          "en": "You're moving to a new apartment on Friday and can't work. Ask your manager.",
+          "ru": "В пятницу ты переезжаешь на новую квартиру и работать не сможешь. Спроси менеджера.",
+          "answer": "I'm moving this week. Can I take Friday off?"
+        },
+        {
+          "en": "Your colleague looks terrible after a hard month. Tell her not to come to work tomorrow and to rest.",
+          "ru": "Коллега ужасно выглядит после тяжёлого месяца. Посоветуй ей завтра не выходить на работу и отдохнуть.",
+          "answer": "You look tired. Why don't you take a day off tomorrow?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ last week and just slept, read, and walked the dog.",
+          "answer": "I took a day off last week and just slept, read, and walked the dog.",
+          "ru": "На прошлой неделе я взял выходной и просто спал, читал и гулял с собакой."
+        },
+        {
+          "text": "We're taking two weeks ___ in August to go to the mountains.",
+          "answer": "We're taking two weeks off in August to go to the mountains.",
+          "ru": "В августе мы берём две недели отпуска и едем в горы."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At stand-up, warn the team that you won't be working on Monday, and say who will answer questions about the release.",
+          "ru": "На стендапе предупреди команду, что в понедельник ты не работаешь, и скажи, кто ответит на вопросы о релизе.",
+          "model": "Just so you know, I'm taking Monday off. If anything comes up with the release, please ask Nina."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a polite question to your manager.",
+            "ru": "Сделай из этого вежливый вопрос менеджеру."
+          },
+          "source": "I'm not working on Thursday and Friday.",
+          "model": "Would it be okay if I took Thursday and Friday off?"
+        }
+      ],
+      "own": {
+        "en": "When did you last rest on a workday? What did you do — or what would you do with a free Wednesday?",
+        "ru": "Когда ты последний раз отдыхал в будний день? Что делал — или чем бы занялся в свободную среду?"
+      },
+      "examples": [
+        {
+          "en": "I always take a day off on my birthday.",
+          "ru": "В свой день рождения я всегда беру выходной."
+        },
+        {
+          "en": "She took the afternoon off to see her son's play.",
+          "ru": "Она отпросилась после обеда, чтобы посмотреть спектакль сына."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.im-swamped",
+      "kind": "formula",
+      "form": "I'm swamped",
+      "variants": ["I am swamped", "I was swamped", "we're swamped", "been swamped", "swamped"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Informal, for being far too busy. Add with: swamped with emails. It explains a “no” politely, so offer another time.",
+        "ru": "Разговорное: «завален делами». Чем именно — with: swamped with emails. Удобно для вежливого отказа, но лучше сразу предложить другое время."
+      },
+      "cues": [
+        {
+          "en": "A teammate asks you to join one more call today. You have far too much to do before the release. Refuse and explain.",
+          "ru": "Коллега зовёт тебя сегодня ещё на один созвон. До релиза у тебя выше крыши дел. Откажись и объясни.",
+          "answer": "Sorry, I'm swamped today. Can we do it tomorrow?"
+        },
+        {
+          "en": "You didn't answer your friend's message all week because there was a mountain of work. Apologize.",
+          "ru": "Ты всю неделю не отвечал на сообщение друга, потому что была гора работы. Извинись.",
+          "answer": "Sorry I didn't text back. I've been swamped at work all week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'd love to help, but ___ with bug reports right now.",
+          "answer": "I'd love to help, but I'm swamped with bug reports right now.",
+          "ru": "Я бы с радостью помог, но сейчас завален баг-репортами."
+        },
+        {
+          "text": "Accountants are always ___ in April, before the tax deadline.",
+          "answer": "Accountants are always swamped in April, before the tax deadline.",
+          "ru": "В апреле, перед сроком сдачи налогов, бухгалтеры всегда по уши в работе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager wants to give you one more feature this week. You really have no time. Say so and offer a solution.",
+          "ru": "Менеджер хочет дать тебе на этой неделе ещё одну фичу. Времени совсем нет. Скажи об этом и предложи решение.",
+          "model": "I'm swamped with the payment screen this week. I could start on Monday, or maybe Alex could take it?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Explain it to a colleague informally, with one short word for “too busy”.",
+            "ru": "Объясни это коллеге по-простому, одним коротким словом вместо «слишком занят»."
+          },
+          "source": "I have too much work today, so I can't join the call.",
+          "model": "Sorry, I'm swamped today, so I can't join the call."
+        }
+      ],
+      "own": {
+        "en": "When was your last crazy busy week? What was on your list?",
+        "ru": "Когда у тебя была последняя безумно загруженная неделя? Что было в списке дел?"
+      },
+      "examples": [
+        {
+          "en": "The post office is swamped before the holidays.",
+          "ru": "Перед праздниками на почте завал."
+        },
+        {
+          "en": "I'm swamped this week, but I'm free next Tuesday.",
+          "ru": "На этой неделе я завален делами, но в следующий вторник свободен."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.commute",
+      "kind": "collocation",
+      "form": "commute",
+      "variants": ["commutes", "commuted", "commuting"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Noun and verb: My commute is an hour. I commute by train. It's only the regular trip to work and back, not any trip.",
+        "ru": "И существительное, и глагол: My commute is an hour. I commute by train. Это только регулярная дорога на работу и обратно, а не любая поездка."
+      },
+      "cues": [
+        {
+          "en": "A new colleague asks how long you travel to the office. It's forty minutes by subway each way.",
+          "ru": "Новый коллега спрашивает, сколько ты добираешься до офиса. Сорок минут на метро в одну сторону.",
+          "answer": "My commute is about forty minutes by subway."
+        },
+        {
+          "en": "A friend asks why you prefer to work from home. You used to spend two hours a day on the road.",
+          "ru": "Друг спрашивает, почему тебе больше нравится работать из дома. Раньше ты тратил на дорогу два часа в день.",
+          "answer": "I don't miss the commute. It took me two hours a day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I listen to English podcasts during my morning ___ on the train.",
+          "answer": "I listen to English podcasts during my morning commute on the train.",
+          "ru": "По утрам в электричке по дороге на работу я слушаю подкасты на английском."
+        },
+        {
+          "text": "She lives in the suburbs and ___ to the city every day.",
+          "answer": "She lives in the suburbs and commutes to the city every day.",
+          "ru": "Она живёт в пригороде и каждый день ездит на работу в город."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You like an offer, but the office is ninety minutes from your home. Tell the recruiter about your concern and ask about remote days.",
+          "ru": "Предложение тебе нравится, но офис в полутора часах от дома. Скажи рекрутеру, что тебя смущает, и спроси про удалёнку.",
+          "model": "I like the role, but the commute would be ninety minutes each way. Could I work from home a few days a week?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you get to work, how long does it take, and what do you do on the way? Or tell about your past job.",
+        "ru": "Как ты добираешься на работу, сколько это занимает и чем ты занят в пути? Или расскажи о прошлой работе."
+      },
+      "examples": [
+        {
+          "en": "A short commute is worth more than a big office.",
+          "ru": "Жить недалеко от работы ценнее, чем иметь большой кабинет."
+        },
+        {
+          "en": "He commutes by bike, even in the rain.",
+          "ru": "Он ездит на работу на велосипеде даже в дождь."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.side-project",
+      "kind": "collocation",
+      "form": "a side project",
+      "variants": ["side project", "side projects"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Something you build in your free time, usually for fun or to learn. If the goal is extra money, people say a side hustle.",
+        "ru": "То, что делаешь в свободное время — для удовольствия или чтобы научиться новому («пет-проект»; pet project значит скорее «любимое детище»). Если цель — подработка, говорят a side hustle."
+      },
+      "cues": [
+        {
+          "en": "In an interview, they ask if you code outside work. You're building a small recipe app in the evenings.",
+          "ru": "На собеседовании спрашивают, пишешь ли ты код вне работы. По вечерам ты делаешь небольшое приложение с рецептами.",
+          "answer": "Yes, I have a side project. It's a small recipe app."
+        },
+        {
+          "en": "A junior developer wants to learn Compose, but there's no Compose at his work. Give him an idea.",
+          "ru": "Начинающий разработчик хочет освоить Compose, но на работе его нет. Подскажи идею.",
+          "answer": "Start a side project and build it all in Compose."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The app was just ___ that I worked on after dinner, but now it has ten thousand users.",
+          "answer": "The app was just a side project that I worked on after dinner, but now it has ten thousand users.",
+          "ru": "Приложение было просто пет-проектом, которым я занимался после ужина, а теперь у него десять тысяч пользователей."
+        },
+        {
+          "text": "Between the kids and my job, I have no time for side ___.",
+          "answer": "Between the kids and my job, I have no time for side projects.",
+          "ru": "Дети и работа — на проекты для души времени не остаётся."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks: “How do you keep your skills up to date?” Tell him about something small you build in your free time and what it teaches you.",
+          "ru": "Интервьюер спрашивает: «Как вы поддерживаете свои навыки?» Расскажи о чём-то небольшом, что ты делаешь в свободное время, и чему это тебя учит.",
+          "model": "I have a side project, a habit tracker for Android. I use it to try new libraries before I bring them to work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you build, or would you like to build, outside your main job? Describe it in two sentences.",
+        "ru": "Что ты делаешь или хотел бы сделать помимо основной работы? Опиши в двух предложениях."
+      },
+      "examples": [
+        {
+          "en": "Her side project is a podcast about old movies.",
+          "ru": "В свободное время она делает подкаст о старых фильмах."
+        },
+        {
+          "en": "I learned more from my side project than from any course.",
+          "ru": "Пет-проект научил меня большему, чем любые курсы."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.be-my-own-boss",
+      "kind": "collocation",
+      "form": "be my own boss",
+      "variants": [
+        "being my own boss",
+        "be your own boss",
+        "being your own boss",
+        "be her own boss",
+        "being her own boss",
+        "being his own boss",
+        "be their own boss",
+        "is his own boss",
+        "I'm my own boss"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "A friend asks why you want to start a business. You don't want a manager to tell you what to do.",
+          "ru": "Друг спрашивает, почему ты хочешь открыть своё дело. Ты не хочешь, чтобы тебе указывал начальник.",
+          "answer": "I want to be my own boss."
+        },
+        {
+          "en": "Your cousin opened a barbershop and works only for herself now. Say what she likes most about it.",
+          "ru": "Двоюродная сестра открыла парикмахерскую и теперь работает только на себя. Скажи, что ей в этом нравится больше всего.",
+          "answer": "She loves being her own boss."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When you're a freelancer, you can ___, but nobody pays for your vacation.",
+          "answer": "When you're a freelancer, you can be your own boss, but nobody pays for your vacation.",
+          "ru": "Фрилансер сам себе начальник, но отпуск ему никто не оплачивает."
+        },
+        {
+          "text": "The best thing about being my own ___ is that I choose my clients.",
+          "answer": "The best thing about being my own boss is that I choose my clients.",
+          "ru": "Самое лучшее в работе на себя — я сам выбираю клиентов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend thinks freelance life is all freedom. You tried it for a year. Tell him one good thing and one hard thing.",
+          "ru": "Друг думает, что фриланс — сплошная свобода. Ты пробовал это год. Назови один плюс и одну трудность.",
+          "model": "I liked being my own boss, but I worked more than ever. There was always one more client to call."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Would you like to work only for yourself, with no manager? Why or why not?",
+        "ru": "Хотел бы ты работать только на себя, без начальника? Почему?"
+      },
+      "examples": [
+        {
+          "en": "He drives a taxi because he likes being his own boss.",
+          "ru": "Он таксует, потому что ему нравится быть самому себе начальником."
+        },
+        {
+          "en": "Not everyone is ready to be their own boss.",
+          "ru": "Не каждый готов работать на себя."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.set-boundaries",
+      "kind": "collocation",
+      "form": "set boundaries",
+      "variants": [
+        "setting boundaries",
+        "set clear boundaries",
+        "setting clear boundaries",
+        "set some boundaries",
+        "sets boundaries"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Set boundaries = say clearly what is okay for you and what isn't. With people: set boundaries with your boss. Between things: between work and home.",
+        "ru": "Set boundaries — обозначить личные границы: что для тебя приемлемо, а что нет. С кем — with your boss; между чем — between work and home."
+      },
+      "cues": [
+        {
+          "en": "Your friend's boss calls her every Sunday. She never says no. Tell her she needs to make clear what's okay and what isn't.",
+          "ru": "Начальник звонит подруге каждое воскресенье, а она никогда не отказывает. Скажи, что ей пора дать понять, что можно, а что нельзя.",
+          "answer": "You need to set boundaries with your boss. Sunday is your day."
+        },
+        {
+          "en": "In an interview, they ask how you work from home without working all night. You turn off chat at seven, and your team knows it.",
+          "ru": "На собеседовании спрашивают, как тебе удаётся на удалёнке не работать до ночи. В семь ты выключаешь чат, и команда об этом знает.",
+          "answer": "I set clear boundaries: after seven, I don't read work messages."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's okay to ___ with your relatives, even if they think it's rude.",
+          "answer": "It's okay to set boundaries with your relatives, even if they think it's rude.",
+          "ru": "Обозначать границы с родственниками — нормально, даже если они считают это грубым."
+        },
+        {
+          "text": "I had to learn to set ___ between work and home when my office was in the kitchen.",
+          "answer": "I had to learn to set boundaries between work and home when my office was in the kitchen.",
+          "ru": "Когда мой офис был на кухне, пришлось учиться отделять работу от дома."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A client writes to you at night and expects an answer in minutes. Your new teammate asks how to deal with him.",
+          "ru": "Клиент пишет тебе по ночам и ждёт ответа через пару минут. Новый коллега спрашивает, как с ним быть.",
+          "model": "Set boundaries early. I told him I answer messages from nine to six, and he was fine with it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What rule do you have — or want to have — so that work doesn't take over your evenings?",
+        "ru": "Какое правило у тебя есть — или тебе хотелось бы завести, — чтобы работа не съедала вечера?"
+      },
+      "examples": [
+        {
+          "en": "Setting boundaries isn't selfish.",
+          "ru": "Обозначать свои границы — не эгоизм."
+        },
+        {
+          "en": "My therapist helped me set boundaries with my mom.",
+          "ru": "Психолог помог мне выстроить границы в отношениях с мамой."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.rewarding",
+      "kind": "collocation",
+      "form": "a rewarding job",
+      "variants": ["rewarding job", "rewarding"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Rewarding = it makes you feel that your work matters. It's about satisfaction, not money. For money, say well-paid.",
+        "ru": "Rewarding — приносит удовлетворение, чувство, что делаешь важное дело. Это не про деньги: «хорошо оплачиваемый» — well-paid."
+      },
+      "cues": [
+        {
+          "en": "Your sister teaches kids to read. It's hard and the pay is low, but it makes her happy and proud. Describe her work.",
+          "ru": "Сестра учит детей читать. Это тяжело и платят мало, но она счастлива и гордится этим. Опиши её работу.",
+          "answer": "She doesn't earn much, but it's a rewarding job."
+        },
+        {
+          "en": "In an interview, they ask what you liked about your last project, an app for doctors. It really helped people and gave you deep satisfaction.",
+          "ru": "На собеседовании спрашивают, что тебе нравилось в прошлом проекте — приложении для врачей. Оно правда помогало людям и приносило глубокое удовлетворение.",
+          "answer": "It was really rewarding. Doctors used our app every day to help people."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Being a firefighter is dangerous, but it's ___, because you save lives.",
+          "answer": "Being a firefighter is dangerous, but it's a rewarding job, because you save lives.",
+          "ru": "Быть пожарным опасно, но это приносит удовлетворение: ты спасаешь жизни."
+        },
+        {
+          "text": "Mentoring juniors takes time, but it's very ___ to watch them grow.",
+          "answer": "Mentoring juniors takes time, but it's very rewarding to watch them grow.",
+          "ru": "Наставничество отнимает время, но видеть, как джуны растут, — огромное удовольствие."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The interviewer asks: “What part of your work do you enjoy most?” Say that it's when users write that your app helped them.",
+          "ru": "Интервьюер спрашивает: «Какая часть работы вам нравится больше всего?» Скажи, что это когда пользователи пишут, что приложение им помогло.",
+          "model": "The most rewarding part is hearing from users. One man wrote that our app helped him find his lost dog."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What part of your work gives you a feeling that it matters?",
+        "ru": "Какая часть твоей работы даёт ощущение, что всё это не зря?"
+      },
+      "examples": [
+        {
+          "en": "Volunteering at the shelter is tiring but rewarding.",
+          "ru": "Волонтёрить в приюте утомительно, но это того стоит."
+        },
+        {
+          "en": "I left a well-paid job for a more rewarding one.",
+          "ru": "Я ушёл с денежной работы на ту, что приносит больше удовлетворения."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.switch-careers",
+      "kind": "collocation",
+      "form": "switch careers",
+      "variants": ["switched careers", "switching careers", "switches careers", "a career switch"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Switch careers = change your profession, not just the company. The plural is normal, even for one person. For a new company, say switch jobs.",
+        "ru": "Switch careers — сменить профессию, а не просто компанию; множественное число нормально и для одного человека. Сменить место работы — switch jobs."
+      },
+      "cues": [
+        {
+          "en": "You were a math teacher, and then you became a developer. In an interview, say what you did five years ago.",
+          "ru": "Ты был учителем математики, а потом стал разработчиком. На собеседовании скажи, что ты сделал пять лет назад.",
+          "answer": "I used to teach math, but five years ago I switched careers and became a developer."
+        },
+        {
+          "en": "Your friend is a lawyer, but he hates it and dreams of becoming a chef. He thinks it's too late at forty. Encourage him.",
+          "ru": "Друг — юрист, но ненавидит это и мечтает стать поваром. Он считает, что в сорок уже поздно. Поддержи его.",
+          "answer": "It's never too late to switch careers. Forty is not old!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She was a nurse for ten years before she decided to ___ and become a designer.",
+          "answer": "She was a nurse for ten years before she decided to switch careers and become a designer.",
+          "ru": "Она десять лет была медсестрой, а потом решила сменить профессию и стать дизайнером."
+        },
+        {
+          "text": "___ careers was scary: at thirty-five, I was a junior again.",
+          "answer": "Switching careers was scary: at thirty-five, I was a junior again.",
+          "ru": "Менять профессию было страшно: в тридцать пять я снова стал джуном."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A cashier wants to become an Android developer and asks for one honest piece of advice from you.",
+          "ru": "Кассир хочет стать Android-разработчиком и просит у тебя один честный совет.",
+          "model": "Lots of people switch careers and do well, but it takes time. Build one small app and see if you enjoy it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "If you had to choose a completely new profession, what would it be?",
+        "ru": "Если бы пришлось выбрать совершенно новую профессию, какой бы она была?"
+      },
+      "examples": [
+        {
+          "en": "My dad switched careers at fifty.",
+          "ru": "Папа сменил профессию в пятьдесят."
+        },
+        {
+          "en": "Half of our QA team switched careers in the last few years.",
+          "ru": "Половина наших тестировщиков пришла из других профессий за последние несколько лет."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.unplug",
+      "kind": "collocation",
+      "form": "unplug",
+      "variants": ["unplugged", "unplugging", "unplugs"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "First meaning: pull the plug out of the wall. About people: stop using phones and computers and forget about work for a while.",
+        "ru": "Прямое значение — выдернуть вилку из розетки. О людях — отложить телефон и компьютер, отключиться от работы и новостей."
+      },
+      "cues": [
+        {
+          "en": "You're going to a cabin in the woods for the weekend: no laptop, no phone, no news. Tell a colleague why.",
+          "ru": "На выходные ты едешь в домик в лесу: без ноутбука, без телефона, без новостей. Скажи коллеге зачем.",
+          "answer": "I need to unplug for a couple of days, so I'm leaving my phone at home."
+        },
+        {
+          "en": "Your wife answers work emails on the beach. Ask her to put the screen away and forget the office.",
+          "ru": "Жена на пляже отвечает на рабочие письма. Попроси её убрать экран и забыть про офис.",
+          "answer": "Come on, we're on vacation. Try to unplug a little."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There's no Wi-Fi at the campsite, so it's the perfect place to ___.",
+          "answer": "There's no Wi-Fi at the campsite, so it's the perfect place to unplug.",
+          "ru": "В кемпинге нет вайфая — идеальное место, чтобы отключиться от всего."
+        },
+        {
+          "text": "I completely ___ for a week: no chats, no emails, not even maps.",
+          "answer": "I completely unplugged for a week: no chats, no emails, not even maps.",
+          "ru": "Я на неделю полностью отключился: ни чатов, ни почты, ни даже карт."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks: “How do you rest after a stressful release?” Say you stay away from screens and go hiking.",
+          "ru": "На собеседовании спрашивают: «Как вы отдыхаете после напряжённого релиза?» Скажи, что держишься подальше от экранов и идёшь в поход.",
+          "model": "I unplug completely. I go hiking for a day or two and leave my laptop at home."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Could you live a whole weekend without your phone and laptop? What would be hardest?",
+        "ru": "Смог бы ты прожить выходные без телефона и ноутбука? Что было бы труднее всего?"
+      },
+      "examples": [
+        {
+          "en": "We unplug every Sunday and play board games.",
+          "ru": "По воскресеньям мы убираем гаджеты и играем в настолки."
+        },
+        {
+          "en": "It's hard to unplug when your whole life is on your phone.",
+          "ru": "Трудно отключиться от всего, когда вся жизнь в телефоне."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.recharge",
+      "kind": "collocation",
+      "form": "recharge",
+      "variants": [
+        "recharged",
+        "recharging",
+        "recharges",
+        "recharge my batteries",
+        "recharge your batteries"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "After a long week with people, you want to spend Saturday alone with a book and get your energy back. Tell your friend.",
+          "ru": "После долгой недели на людях ты хочешь провести субботу один с книгой и восстановить силы. Скажи подруге.",
+          "answer": "I'm staying home on Saturday. I need some time to recharge."
+        },
+        {
+          "en": "Your teammate is back from vacation, rested and full of ideas. Ask if the trip gave him new energy.",
+          "ru": "Коллега вернулся из отпуска отдохнувший и полный идей. Спроси, набрался ли он сил в поездке.",
+          "answer": "Welcome back! Did you recharge your batteries?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Running in the park helps me ___ after a day at my desk.",
+          "answer": "Running in the park helps me recharge after a day at my desk.",
+          "ru": "Пробежка в парке помогает мне восстановить силы после дня за столом."
+        },
+        {
+          "text": "I came back from the lake rested and fully ___, ready for a new sprint.",
+          "answer": "I came back from the lake rested and fully recharged, ready for a new sprint.",
+          "ru": "Я вернулся с озера отдохнувшим и полным сил, готовым к новому спринту."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager asks if the team should start the next big project right after the release. Suggest a quiet week first, so that people get their energy back.",
+          "ru": "Менеджер спрашивает, не начать ли следующий большой проект сразу после релиза. Предложи сначала спокойную неделю, чтобы люди восстановили силы.",
+          "model": "I'd suggest a quiet week first. People need time to recharge, and we can fix small bugs in the meantime."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you get your energy back after a hard week? Alone or with people?",
+        "ru": "Как ты восстанавливаешь силы после тяжёлой недели? Один или в компании?"
+      },
+      "examples": [
+        {
+          "en": "I'm an introvert, so I recharge alone.",
+          "ru": "Я интроверт, поэтому набираюсь сил в одиночестве."
+        },
+        {
+          "en": "A long weekend is enough for me to recharge my batteries.",
+          "ru": "Мне хватает длинных выходных, чтобы восстановиться."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.stuck-in-a-rut",
+      "kind": "idiom",
+      "form": "stuck in a rut",
+      "variants": ["in a rut", "out of a rut", "out of this rut", "out of the rut"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "A rut is a deep track a wheel leaves in the road. In a rut = every day is the same, and you can't change it. You get or feel stuck in a rut and get out of it.",
+        "ru": "Rut — колея. In a rut — жизнь идёт по одному и тому же кругу, и выбраться не получается. Get / feel stuck in a rut — застрять, get out of a rut — выбраться."
+      },
+      "cues": [
+        {
+          "en": "Every day is the same for you: office, dinner, TV, sleep. Nothing new for years. Tell a friend how you feel.",
+          "ru": "Каждый день у тебя одинаковый: офис, ужин, телевизор, сон. Годами ничего нового. Скажи другу, что ты чувствуешь.",
+          "answer": "I feel like I'm stuck in a rut. Every day is the same."
+        },
+        {
+          "en": "Your brother has cooked the same three dinners for a year and is bored with his life. Suggest a dance class to change something.",
+          "ru": "Брат год готовит одни и те же три ужина, и жизнь ему наскучила. Предложи ему танцы, чтобы что-то поменять.",
+          "answer": "Try a dance class! It might help you get out of this rut."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I was ___, doing the same tasks year after year, so I asked for a new project.",
+          "answer": "I was stuck in a rut, doing the same tasks year after year, so I asked for a new project.",
+          "ru": "Я застрял в рутине, из года в год делал одно и то же, поэтому попросился на новый проект."
+        },
+        {
+          "text": "Travel is a great way to get out of a ___.",
+          "answer": "Travel is a great way to get out of a rut.",
+          "ru": "Путешествия — отличный способ выбраться из рутины."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks why you're changing companies if everything is fine. You've stopped learning, and each month is like the last one.",
+          "ru": "Друг спрашивает, зачем менять компанию, если всё хорошо. Ты перестал учиться новому, и каждый месяц похож на предыдущий.",
+          "model": "The people are great, but I'm stuck in a rut. I haven't learned anything new in a year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you do when every week starts to look the same?",
+        "ru": "Что ты делаешь, когда все недели становятся одинаковыми?"
+      },
+      "examples": [
+        {
+          "en": "Our team was in a rut until the new designer came.",
+          "ru": "Команда варилась в рутине, пока не пришёл новый дизайнер."
+        },
+        {
+          "en": "When I'm stuck in a rut, I change my morning routine.",
+          "ru": "Когда жизнь превращается в рутину, я меняю свои утренние привычки."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.do-what-i-love",
+      "kind": "collocation",
+      "form": "do what I love",
+      "variants": [
+        "doing what I love",
+        "do what you love",
+        "doing what you love",
+        "do what they love",
+        "does what he loves",
+        "does what she loves",
+        "doing what she loves",
+        "doing what he loves"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "An old classmate asks if you're happy with your profession. You enjoy building apps so much that you feel lucky to get paid for it.",
+          "ru": "Бывший одноклассник спрашивает, доволен ли ты профессией. Тебе так нравится делать приложения, что получать за это деньги — просто везение.",
+          "answer": "Very happy. I get to do what I love, and they even pay me for it!"
+        },
+        {
+          "en": "Your daughter is choosing between law, which bores her, and music, her passion. Tell her to follow her passion.",
+          "ru": "Дочь выбирает между юриспруденцией, которая ей скучна, и музыкой, её страстью. Посоветуй ей следовать за страстью.",
+          "answer": "Do what you love. The rest will work out."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I don't make a lot of money with my pottery, but at least I ___.",
+          "answer": "I don't make a lot of money with my pottery, but at least I do what I love.",
+          "ru": "На керамике много не заработаешь, зато я занимаюсь любимым делом."
+        },
+        {
+          "text": "She's seventy and still teaches ballet, because she's doing what she ___.",
+          "answer": "She's seventy and still teaches ballet, because she's doing what she loves.",
+          "ru": "Ей семьдесят, а она до сих пор преподаёт балет, потому что это её любимое дело."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “You have ten years of experience. Why don't you want to become a manager?” Explain that writing code is what makes you happy.",
+          "ru": "На собеседовании: «У вас десять лет опыта. Почему вы не хотите стать менеджером?» Объясни, что счастливым тебя делает именно код.",
+          "model": "I thought about it, but I want to keep doing what I love, and that's writing code. I'm happy to mentor people, though."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is your job also your passion, or is it just a job? Explain in two or three sentences.",
+        "ru": "Твоя работа — ещё и увлечение или просто работа? Объясни в двух-трёх предложениях."
+      },
+      "examples": [
+        {
+          "en": "It's a privilege to do what you love every day.",
+          "ru": "Каждый день заниматься любимым делом — это привилегия."
+        },
+        {
+          "en": "He left the bank, and now he's doing what he loves: baking bread.",
+          "ru": "Он ушёл из банка и теперь занимается любимым делом — печёт хлеб."
+        }
+      ]
+    },
+    {
+      "id": "talking-about-work-life.work-long-hours",
+      "kind": "collocation",
+      "form": "work long hours",
+      "variants": ["worked long hours", "working long hours", "works long hours", "long hours"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Long hours = more hours a day than normal. Always plural and without the: work long hours. Not “work much time”.",
+        "ru": "Long hours — рабочий день длиннее обычного. Всегда во множественном числе и без артикля: work long hours. Не work much time."
+      },
+      "cues": [
+        {
+          "en": "Your wife is a surgeon. She's at the hospital from seven in the morning till nine at night. Tell a friend about her schedule.",
+          "ru": "Твоя жена — хирург. Она в больнице с семи утра до девяти вечера. Расскажи другу о её графике.",
+          "answer": "She works long hours, so I usually cook dinner."
+        },
+        {
+          "en": "You want to know if developers in this company often stay late in the evening. Ask the interviewer.",
+          "ru": "Ты хочешь узнать, часто ли разработчики в этой компании засиживаются допоздна. Спроси интервьюера.",
+          "answer": "Do people here often work long hours, or is it just before releases?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We had to ___ before the launch: ten or eleven a day, for three weeks.",
+          "answer": "We had to work long hours before the launch: ten or eleven a day, for three weeks.",
+          "ru": "Перед запуском пришлось работать подолгу: по десять-одиннадцать часов в день три недели подряд."
+        },
+        {
+          "text": "The pay is good, but the ___ hours are killing me. I leave home at six and get back at ten.",
+          "answer": "The pay is good, but the long hours are killing me. I leave home at six and get back at ten.",
+          "ru": "Платят хорошо, но такой длинный рабочий день меня убивает: ухожу в шесть, прихожу в десять."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how you feel about staying late. Say it's okay sometimes, before a release, but not all the time.",
+          "ru": "На собеседовании спрашивают, как ты относишься к переработкам. Скажи, что иногда, перед релизом, это нормально, но не постоянно.",
+          "model": "I don't mind working long hours for a week before a release, but if it happens every month, something's wrong with the plan."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it about the past: you don't do it anymore.",
+            "ru": "Скажи о прошлом: теперь ты так не делаешь."
+          },
+          "source": "I work long hours, and I never see my kids.",
+          "model": "I used to work long hours, and I never saw my kids."
+        }
+      ],
+      "own": {
+        "en": "What was the longest working day of your life? Why did you stay so late?",
+        "ru": "Какой рабочий день был самым длинным в твоей жизни? Почему ты так задержался?"
+      },
+      "examples": [
+        {
+          "en": "Truck drivers work long hours, often at night.",
+          "ru": "Дальнобойщики работают подолгу, часто по ночам."
+        },
+        {
+          "en": "Long hours don't always mean good results.",
+          "ru": "Долгий рабочий день не всегда означает хороший результат."
+        }
+      ]
+    }
+  ]
+}

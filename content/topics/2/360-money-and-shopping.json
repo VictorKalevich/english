@@ -1,0 +1,1372 @@
+{
+  "id": "money-and-shopping",
+  "stage": 2,
+  "order": 360,
+  "title": {
+    "en": "Money and shopping",
+    "ru": "Деньги и покупки"
+  },
+  "benefit": {
+    "en": "Talk about prices, savings and purchases, split a bill, return a bad buy — and say honestly when something is too expensive.",
+    "ru": "Говорить о ценах, накоплениях и покупках, делить счёт, возвращать неудачную покупку — и честно сказать, когда что-то слишком дорого."
+  },
+  "items": [
+    {
+      "id": "money-and-shopping.cant-afford",
+      "kind": "pattern",
+      "form": "I can't afford …",
+      "variants": ["can't afford …", "couldn't afford …", "can afford …", "could afford …", "afford …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Afford + a thing or to + verb: I can't afford a car / to buy a car. It's also about time and risk: We can't afford another delay.",
+        "ru": "После afford — предмет или to + глагол: I can't afford a car / to buy a car. Так говорят и о времени или риске: We can't afford another delay — «Ещё одной задержки мы себе позволить не можем»."
+      },
+      "cues": [
+        {
+          "en": "Your friends invite you to a ski resort for a week. You just don't have that kind of money this winter. Explain.",
+          "ru": "Друзья зовут тебя на неделю на горнолыжный курорт. Этой зимой у тебя просто нет таких денег. Объясни.",
+          "answer": "It sounds amazing, but I can't afford it this winter."
+        },
+        {
+          "en": "Your team has already moved the release twice. Tell them that a third delay would be a disaster.",
+          "ru": "Команда уже дважды переносила релиз. Скажи, что третья задержка станет катастрофой.",
+          "answer": "We can't afford another delay. The client will leave."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Rent is so high downtown that most students ___ to live there.",
+          "answer": "Rent is so high downtown that most students can't afford to live there.",
+          "ru": "Аренда в центре такая высокая, что большинству студентов жить там не по карману."
+        },
+        {
+          "text": "When we were young, we couldn't ___ a car, so we biked everywhere.",
+          "answer": "When we were young, we couldn't afford a car, so we biked everywhere.",
+          "ru": "В молодости машина была нам не по карману, и мы везде ездили на велосипедах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A real estate agent shows you a beautiful apartment with a huge monthly payment. Say you love it, but it's too much for you.",
+          "ru": "Риелтор показывает тебе прекрасную квартиру с огромным ежемесячным платежом. Скажи, что она тебе очень нравится, но это слишком дорого.",
+          "model": "I love the view, but I can't afford this place. Do you have anything smaller?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it about the past.",
+            "ru": "Скажи о прошлом."
+          },
+          "source": "I can't afford to eat out every day.",
+          "model": "Back then, I couldn't afford to eat out every day."
+        }
+      ],
+      "own": {
+        "en": "What would you love to buy or do, but it's too expensive for you right now?",
+        "ru": "Что ты с удовольствием купил бы или сделал, но сейчас это слишком дорого?"
+      },
+      "examples": [
+        {
+          "en": "Can we afford a bigger place next year?",
+          "ru": "Мы сможем позволить себе квартиру побольше в следующем году?"
+        },
+        {
+          "en": "I can't afford to lose this job.",
+          "ru": "Мне никак нельзя потерять эту работу."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.save-up-for",
+      "kind": "phrasal",
+      "form": "save up for …",
+      "variants": ["saved up for …", "saving up for …", "saves up for …", "saving up", "saved up", "save up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Save up = put money away little by little for one goal: save up for a trip, save up to buy a car. Save alone can also mean “spend less”: I saved ten dollars.",
+        "ru": "Save up — понемногу копить на что-то конкретное: save up for a trip, save up to buy a car. Просто save — ещё и «сэкономить»: I saved ten dollars."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you stopped buying coffee every morning. You put this money away because you want a motorcycle.",
+          "ru": "Друг спрашивает, почему ты перестал каждое утро покупать кофе. Ты откладываешь эти деньги, потому что хочешь мотоцикл.",
+          "answer": "I'm saving up for a motorcycle."
+        },
+        {
+          "en": "Your niece paid for her own guitar. She put away her pocket money for a year. Tell a friend, you're proud of her.",
+          "ru": "Племянница сама купила себе гитару: год откладывала карманные деньги. Расскажи другу, ты ею гордишься.",
+          "answer": "She saved up for a whole year and bought the guitar herself."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We're ___ a house, so no big vacations for the next two years.",
+          "answer": "We're saving up for a house, so no big vacations for the next two years.",
+          "ru": "Мы копим на дом, так что в ближайшие два года никаких больших отпусков."
+        },
+        {
+          "text": "It took him six months to save ___ for a new laptop.",
+          "answer": "It took him six months to save up for a new laptop.",
+          "ru": "Чтобы накопить на новый ноутбук, ему понадобилось полгода."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your teenage son wants the newest phone today. Suggest that he earns the money himself, little by little, and offer to pay half.",
+          "ru": "Сын-подросток хочет самый новый телефон прямо сегодня. Предложи ему собрать деньги самому, понемногу, и пообещай добавить половину.",
+          "model": "How about this: you save up for half of it, and I'll pay the other half."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What big thing are you putting money away for now, or what was the last one?",
+        "ru": "На какую крупную покупку ты сейчас откладываешь деньги или откладывал в последний раз?"
+      },
+      "examples": [
+        {
+          "en": "I'm saving up for my daughter's college.",
+          "ru": "Я коплю дочери на университет."
+        },
+        {
+          "en": "They saved up for years to open this café.",
+          "ru": "Они годами копили, чтобы открыть это кафе."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.on-a-budget",
+      "kind": "collocation",
+      "form": "on a budget",
+      "variants": ["on a tight budget", "on a small budget"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "On a budget = with limited money that you plan carefully. If money is really short, say on a tight budget.",
+        "ru": "On a budget — когда денег немного и траты приходится планировать. Если совсем в обрез — on a tight budget."
+      },
+      "cues": [
+        {
+          "en": "You're looking for a hotel in Lisbon. Tell the travel agent that you have limited money for this trip.",
+          "ru": "Ты ищешь отель в Лиссабоне. Скажи турагенту, что деньги на эту поездку ограничены.",
+          "answer": "We're on a budget, so nothing fancy, please."
+        },
+        {
+          "en": "A friend traveled around Asia for three months with very little money. You're impressed. Tell another friend about it.",
+          "ru": "Подруга три месяца ездила по Азии почти без денег. Ты впечатлён. Расскажи другому другу.",
+          "answer": "She traveled around Asia on a tight budget for three months!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I'm ___ this month, so let's cook at home instead of going out.",
+          "answer": "I'm on a budget this month, so let's cook at home instead of going out.",
+          "ru": "В этом месяце я экономлю, так что давай приготовим дома, а не пойдём в ресторан."
+        },
+        {
+          "text": "It's a great blog with tips for decorating your home on a ___.",
+          "answer": "It's a great blog with tips for decorating your home on a budget.",
+          "ru": "Отличный блог с советами, как недорого оформить квартиру."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're planning a birthday party for a friend with other guests. Some of them are students. Suggest something cheap, like a picnic, and say why.",
+          "ru": "Вы с другими гостями планируете день рождения друга. Некоторые из них — студенты. Предложи что-то недорогое, например пикник, и объясни почему.",
+          "model": "A few of us are on a budget, so how about a picnic in the park? Everyone can bring something."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Give one good tip for a traveler who doesn't have much money.",
+        "ru": "Дай один хороший совет путешественнику, у которого мало денег."
+      },
+      "examples": [
+        {
+          "en": "You can eat well on a budget if you shop at the market.",
+          "ru": "Можно вкусно питаться и недорого, если закупаться на рынке."
+        },
+        {
+          "en": "We built the first version of the app on a tight budget.",
+          "ru": "Первую версию приложения мы сделали почти без денег."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.a-good-deal",
+      "kind": "collocation",
+      "form": "a good deal",
+      "variants": ["a great deal", "a better deal", "good deals", "great deals", "a really good deal"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A deal here is a price that's good for you: get a good deal on a car. Before a noun with of, a great deal of means “a lot of”: a great deal of time.",
+        "ru": "A good deal — выгодная цена, удачная покупка: get a good deal on a car. Не путай с a great deal of time — «очень много времени»."
+      },
+      "cues": [
+        {
+          "en": "You got two pairs of good sneakers for the price of one. A friend likes them. Tell him how happy you are with the price.",
+          "ru": "Ты купил две пары хороших кроссовок по цене одной. Другу они понравились. Скажи, как ты доволен ценой.",
+          "answer": "I got a really good deal: two pairs for the price of one."
+        },
+        {
+          "en": "Your friend wants to buy a used car for eight thousand. You know such cars usually cost eleven. Give your opinion.",
+          "ru": "Друг хочет купить подержанную машину за восемь тысяч. Ты знаешь, что такие обычно стоят одиннадцать. Скажи, что думаешь.",
+          "answer": "Eight thousand? That's a good deal. I'd take it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The hotel was half price in November, so we got ___.",
+          "answer": "The hotel was half price in November, so we got a good deal.",
+          "ru": "В ноябре отель стоил вдвое дешевле, так что нам досталось выгодно."
+        },
+        {
+          "text": "This site often has great ___ on flights if you book early.",
+          "answer": "This site often has great deals on flights if you book early.",
+          "ru": "На этом сайте часто бывают выгодные билеты, если бронировать заранее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're buying a used bike at a flea market. The seller wants $120. Politely ask for a lower price.",
+          "ru": "Ты покупаешь подержанный велосипед на блошином рынке. Продавец просит 120 долларов. Вежливо попроси скинуть цену.",
+          "model": "It's a nice bike, but it needs new tires. If you give me a better deal, I'll take it right now."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's the best thing you've ever bought for a low price?",
+        "ru": "Какая твоя самая удачная покупка по низкой цене?"
+      },
+      "examples": [
+        {
+          "en": "Three books for ten dollars is a great deal.",
+          "ru": "Три книги за десять долларов — отличная цена."
+        },
+        {
+          "en": "I got a good deal on a monitor last Black Friday.",
+          "ru": "На прошлую «чёрную пятницу» я выгодно взял монитор."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.a-waste-of-money",
+      "kind": "collocation",
+      "form": "a waste of money",
+      "variants": ["waste of money", "waste money on …", "wasted money on …", "wasting money on …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The same pattern works with time: a waste of time. The verb is waste money on something.",
+        "ru": "Так же говорят о времени: a waste of time. Глагол — waste money on something."
+      },
+      "cues": [
+        {
+          "en": "You bought an expensive juicer and used it twice. A friend asks if she should buy one. Give your honest opinion.",
+          "ru": "Ты купил дорогую соковыжималку и пользовался ею дважды. Подруга спрашивает, стоит ли ей брать такую. Скажи честно.",
+          "answer": "Don't buy it. It's a waste of money. I used mine twice."
+        },
+        {
+          "en": "Your wife wants to order a third streaming service, but you never watch the first two. React.",
+          "ru": "Жена хочет подключить третий стриминговый сервис, а вы и первые два не смотрите. Отреагируй.",
+          "answer": "We don't even watch the ones we have. It'd be a waste of money."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That online course was ___: ten hours of video, and I learned nothing.",
+          "answer": "That online course was a waste of money: ten hours of video, and I learned nothing.",
+          "ru": "Этот онлайн-курс — выброшенные деньги: десять часов видео, а я ничему не научился."
+        },
+        {
+          "text": "I used to ___ money on lottery tickets every week, and I never won a cent.",
+          "answer": "I used to waste money on lottery tickets every week, and I never won a cent.",
+          "ru": "Раньше я каждую неделю тратил деньги впустую на лотерейные билеты и не выиграл ни цента."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team pays for a testing service that nobody has opened in half a year. Bring this up at the budget meeting.",
+          "ru": "Команда платит за сервис для тестирования, который никто не открывал полгода. Подними этот вопрос на встрече по бюджету.",
+          "model": "Nobody has used this service since spring. It's a waste of money, so I suggest we cancel it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do people around you buy that seems completely useless to you?",
+        "ru": "Что люди вокруг тебя покупают, хотя, по-твоему, это совершенно бесполезно?"
+      },
+      "examples": [
+        {
+          "en": "Extended warranties are usually a waste of money.",
+          "ru": "Расширенная гарантия — обычно пустая трата денег."
+        },
+        {
+          "en": "It wasn't a waste of money. We use it every day.",
+          "ru": "Деньги потрачены не зря: мы пользуемся этим каждый день."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.cost-a-fortune",
+      "kind": "idiom",
+      "form": "It cost me a fortune",
+      "variants": [
+        "cost me a fortune",
+        "cost us a fortune",
+        "cost … a fortune",
+        "costs a fortune",
+        "cost a fortune"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Cost doesn't change in the past: it cost me a fortune yesterday. There's no preposition before the person: cost me, not “cost for me”.",
+        "ru": "Cost в прошедшем не меняется: it cost me a fortune yesterday. Перед человеком предлога нет: cost me, а не cost for me."
+      },
+      "cues": [
+        {
+          "en": "You had to call a plumber on New Year's Eve, and he asked for a crazy amount of money. Complain to a friend.",
+          "ru": "В новогоднюю ночь пришлось вызвать сантехника, и он взял безумные деньги. Пожалуйся другу.",
+          "answer": "The plumber came on New Year's Eve, and it cost me a fortune."
+        },
+        {
+          "en": "Your friend wants to have her wedding in a castle. You know such weddings are extremely expensive. Warn her.",
+          "ru": "Подруга хочет сыграть свадьбу в замке. Ты знаешь, что это стоит бешеных денег. Предупреди её.",
+          "answer": "It's a beautiful idea, but a wedding in a castle costs a fortune."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't touch that vase! It ___, and there's no other one like it.",
+          "answer": "Don't touch that vase! It cost me a fortune, and there's no other one like it.",
+          "ru": "Не трогай эту вазу! Я отдал за неё кучу денег, и второй такой нет."
+        },
+        {
+          "text": "Fixing the car after the accident cost us a ___, so we canceled our trip.",
+          "answer": "Fixing the car after the accident cost us a fortune, so we canceled our trip.",
+          "ru": "Ремонт машины после аварии влетел нам в копеечку, и мы отменили поездку."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how your trip to Switzerland was. The mountains were great, but the food was unbelievably expensive.",
+          "ru": "Друг спрашивает, как прошла поездка в Швейцарию. Горы прекрасные, но еда невероятно дорогая.",
+          "model": "The mountains were stunning, but eating out cost us a fortune. One pizza was thirty francs!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's the most money you've ever spent on one evening, one trip or one repair?",
+        "ru": "Сколько ты максимум тратил за один вечер, одну поездку или один ремонт?"
+      },
+      "examples": [
+        {
+          "en": "Dental work here costs a fortune.",
+          "ru": "Лечить зубы здесь — целое состояние."
+        },
+        {
+          "en": "That mistake in production cost the company a fortune.",
+          "ru": "Та ошибка в продакшене обошлась компании в огромные деньги."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.rip-off",
+      "kind": "collocation",
+      "form": "It's a rip-off",
+      "variants": ["It was a rip-off", "what a rip-off", "such a rip-off", "a total rip-off", "a rip-off"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Informal: the price is unfairly high for what you get. It's a complaint, so say it to friends, not to the seller.",
+        "ru": "Разговорное: «обдираловка», цена несправедливо завышена. Это жалоба, так что говори так друзьям, а не продавцу."
+      },
+      "cues": [
+        {
+          "en": "At the airport, a small bottle of water is eight dollars. Say to your friend that this price is unfair.",
+          "ru": "В аэропорту маленькая бутылка воды стоит восемь долларов. Скажи другу, что цена — грабёж.",
+          "answer": "Eight dollars for water? It's a rip-off!"
+        },
+        {
+          "en": "You paid fifty dollars for a boat tour that lasted ten minutes. A friend asks if it was good.",
+          "ru": "Ты заплатил пятьдесят долларов за прогулку на лодке, которая длилась десять минут. Друг спрашивает, понравилось ли.",
+          "answer": "No, it was a rip-off. Fifty dollars for ten minutes!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't change your money at the hotel. ___: they take fifteen percent.",
+          "answer": "Don't change your money at the hotel. It's a rip-off: they take fifteen percent.",
+          "ru": "Не меняй деньги в отеле. Это обдираловка: они берут пятнадцать процентов."
+        },
+        {
+          "text": "Twenty bucks for parking? What a rip-___!",
+          "answer": "Twenty bucks for parking? What a rip-off!",
+          "ru": "Двадцать баксов за парковку? Да это грабёж!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend is about to buy concert tickets from a stranger for three times the normal price. Stop him.",
+          "ru": "Друг собирается купить у незнакомца билеты на концерт втрое дороже обычного. Останови его.",
+          "model": "Don't do it! That's three times the price. It's a rip-off, and the tickets may be fake."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Where in your city are the prices unfairly high? What do they charge?",
+        "ru": "Где в твоём городе цены просто грабительские? Сколько там берут?"
+      },
+      "examples": [
+        {
+          "en": "The popcorn at that theater is a total rip-off.",
+          "ru": "Попкорн в этом кинотеатре — чистый грабёж."
+        },
+        {
+          "en": "I thought the course was a rip-off, but it was actually useful.",
+          "ru": "Я думал, курс — развод на деньги, а он оказался полезным."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.make-ends-meet",
+      "kind": "idiom",
+      "form": "make ends meet",
+      "variants": ["made ends meet", "making ends meet", "makes ends meet"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Have just enough money for basic things. Often with it's hard to…, struggle to… or can barely….",
+        "ru": "«Сводить концы с концами». Часто с it's hard to…, struggle to…, can barely…. The перед ends не ставь."
+      },
+      "cues": [
+        {
+          "en": "Your neighbor has two jobs, but the money is barely enough for rent and food. Tell your wife about his situation.",
+          "ru": "Сосед работает на двух работах, но денег едва хватает на квартиру и еду. Расскажи жене о его положении.",
+          "answer": "He has two jobs, and he can still barely make ends meet."
+        },
+        {
+          "en": "A friend asks about your student years. You washed dishes at night just to have money for basic things.",
+          "ru": "Друг спрашивает о твоих студенческих годах. По ночам ты мыл посуду, чтобы хватало хотя бы на самое нужное.",
+          "answer": "It was hard. I washed dishes at night to make ends meet."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "With prices going up every month, many families struggle to ___.",
+          "answer": "With prices going up every month, many families struggle to make ends meet.",
+          "ru": "Цены растут каждый месяц, и многим семьям трудно сводить концы с концами."
+        },
+        {
+          "text": "After the divorce, she had trouble making ___ on one salary.",
+          "answer": "After the divorce, she had trouble making ends meet on one salary.",
+          "ru": "После развода ей было трудно сводить концы с концами на одну зарплату."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend wonders why your parents never traveled when you were a child. There were four kids and one small salary. Explain.",
+          "ru": "Друг удивляется, почему твои родители не путешествовали, когда ты был маленьким. Четверо детей и одна небольшая зарплата. Объясни.",
+          "model": "There were four of us, and only Dad worked. They were just trying to make ends meet."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is life hard for people with an average salary in your city? Explain why.",
+        "ru": "Трудно ли в твоём городе жить на среднюю зарплату? Объясни почему."
+      },
+      "examples": [
+        {
+          "en": "Some artists teach in schools just to make ends meet.",
+          "ru": "Некоторые художники преподают в школах, просто чтобы свести концы с концами."
+        },
+        {
+          "en": "We made ends meet, but there was nothing left for fun.",
+          "ru": "Концы с концами мы сводили, но на развлечения ничего не оставалось."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.splurge-on",
+      "kind": "collocation",
+      "form": "splurge on …",
+      "variants": ["splurged on …", "splurging on …", "splurge", "splurged"],
+      "cefr": "C1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Splurge = spend a lot on something nice that you don't really need, to make yourself happy. It sounds light, not guilty.",
+        "ru": "Splurge — раскошелиться на что-то приятное, без чего можно обойтись. Звучит легко, без чувства вины."
+      },
+      "cues": [
+        {
+          "en": "It's your tenth anniversary. Usually you live simply, but tonight you want a really expensive restaurant. Suggest it to your wife.",
+          "ru": "У вас десятая годовщина. Обычно вы живёте скромно, но сегодня тебе хочется в действительно дорогой ресторан. Предложи жене.",
+          "answer": "It's our anniversary. Let's splurge on a fancy dinner!"
+        },
+        {
+          "en": "A colleague notices your new expensive headphones. You didn't really need them, but you wanted to make yourself happy.",
+          "ru": "Коллега замечает твои новые дорогие наушники. Они были не то чтобы нужны, просто захотелось себя порадовать.",
+          "answer": "Yeah, I splurged on them after I got my bonus."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We stayed in cheap hostels all week, but on the last night we ___ a hotel with a pool.",
+          "answer": "We stayed in cheap hostels all week, but on the last night we splurged on a hotel with a pool.",
+          "ru": "Всю неделю мы жили в дешёвых хостелах, но на последнюю ночь раскошелились на отель с бассейном."
+        },
+        {
+          "text": "I don't buy many clothes, but I like to ___ on good shoes.",
+          "answer": "I don't buy many clothes, but I like to splurge on good shoes.",
+          "ru": "Одежды я покупаю немного, но на хорошую обувь денег не жалею."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend finally got her first big paycheck. She wants something nice for herself but feels bad about it. Encourage her.",
+          "ru": "Подруга наконец получила первую большую зарплату. Ей хочется порадовать себя чем-нибудь, но совестно. Поддержи её.",
+          "model": "You worked hard for it! Splurge on something you've always wanted. You can save next month."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you happily spend a lot on, even if you don't really need it?",
+        "ru": "На что ты с удовольствием тратишь много, даже если это не так уж нужно?"
+      },
+      "examples": [
+        {
+          "en": "He splurged on front-row seats.",
+          "ru": "Он раскошелился на места в первом ряду."
+        },
+        {
+          "en": "Once a year, we splurge on a weekend at a spa.",
+          "ru": "Раз в год мы позволяем себе выходные в спа."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.split-the-bill",
+      "kind": "collocation",
+      "form": "split the bill",
+      "variants": ["split it", "splitting the bill", "split the check", "split the cost"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Americans also say split the check. Split doesn't change in the past. Split it evenly = everyone pays the same amount.",
+        "ru": "В Америке говорят и split the check. Split в прошедшем не меняется. Split it evenly — всем поровну."
+      },
+      "cues": [
+        {
+          "en": "You had lunch with two colleagues. The waiter asks how you'd like to pay. Suggest that each of you pays a part.",
+          "ru": "Ты пообедал с двумя коллегами. Официант спрашивает, как вы будете платить. Предложи, чтобы каждый заплатил свою часть.",
+          "answer": "Should we split the bill?"
+        },
+        {
+          "en": "On a first date, she offers to pay for everything because she chose the restaurant. You'd like to pay your half. Say it nicely.",
+          "ru": "На первом свидании девушка предлагает заплатить за всё, потому что ресторан выбрала она. Ты хочешь заплатить свою половину. Скажи об этом мягко.",
+          "answer": "That's sweet, but let's split the bill."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There were six of us, so we ___: twenty dollars each.",
+          "answer": "There were six of us, so we split the bill: twenty dollars each.",
+          "ru": "Нас было шестеро, так что мы поделили счёт: по двадцать долларов с каждого."
+        },
+        {
+          "text": "Can you ___ the bill three ways, please? We'll pay separately.",
+          "answer": "Can you split the bill three ways, please? We'll pay separately.",
+          "ru": "Разделите, пожалуйста, счёт на троих. Мы платим отдельно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your roommate and you ordered a new vacuum cleaner for the apartment. You paid. Remind him about his part, in a friendly way.",
+          "ru": "Вы с соседом по квартире заказали новый пылесос. Заплатил ты. По-дружески напомни ему о его доле.",
+          "model": "Hey, the vacuum was ninety dollars. Can we split the cost? Forty-five each."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make it a friendly suggestion.",
+            "ru": "Сделай из этого дружеское предложение."
+          },
+          "source": "Everyone must pay separately.",
+          "model": "Why don't we split the bill?"
+        }
+      ],
+      "own": {
+        "en": "How do you and your friends usually pay at a restaurant? Does one person pay, or everyone?",
+        "ru": "Как вы с друзьями обычно платите в ресторане? Кто-то один или каждый за себя?"
+      },
+      "examples": [
+        {
+          "en": "We always split the bill evenly. It's easier.",
+          "ru": "Мы всегда делим счёт поровну, так проще."
+        },
+        {
+          "en": "Let's split it. You paid last time.",
+          "ru": "Давай пополам. В прошлый раз платил ты."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.its-on-me",
+      "kind": "formula",
+      "form": "It's on me",
+      "variants": ["Dinner's on me", "Lunch is on me", "Coffee's on me", "on me", "on us", "on the house"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "It's on me = I'll pay for everyone. Put the thing first if you like: Lunch is on me. On the house = the restaurant gives it for free.",
+        "ru": "It's on me — «я угощаю». Можно назвать, чем именно: Lunch is on me. On the house — «за счёт заведения»."
+      },
+      "cues": [
+        {
+          "en": "Your friend takes out her wallet at the coffee shop. You want to pay for both of you. Stop her.",
+          "ru": "В кофейне подруга достаёт кошелёк. Ты хочешь заплатить за вас обоих. Останови её.",
+          "answer": "Put your wallet away. It's on me."
+        },
+        {
+          "en": "You just got a new job, and you want to buy dinner for your friends tonight. Invite them.",
+          "ru": "Ты только что нашёл новую работу и хочешь сегодня угостить друзей ужином. Пригласи их.",
+          "answer": "I got the job! Let's celebrate. Dinner's on me."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You drove me to the airport, so lunch is ___.",
+          "answer": "You drove me to the airport, so lunch is on me.",
+          "ru": "Ты отвёз меня в аэропорт, так что обед с меня."
+        },
+        {
+          "text": "We waited an hour for our table, so dessert was on the ___.",
+          "answer": "We waited an hour for our table, so dessert was on the house.",
+          "ru": "Мы час ждали столик, так что десерт был за счёт заведения."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate stayed late to help you fix a crash before the release. Thank him and invite him for a pizza. You'll pay.",
+          "ru": "Коллега задержался, чтобы помочь тебе починить падение перед релизом. Поблагодари его и позови на пиццу. Платишь ты.",
+          "model": "You saved me last night, thank you! Let's go for pizza after work. It's on me."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it in a friendlier, more casual way.",
+            "ru": "Скажи это дружелюбнее и проще."
+          },
+          "source": "I will pay for your lunch today.",
+          "model": "Lunch is on me today!"
+        }
+      ],
+      "own": {
+        "en": "When did you last pay for a friend, or a friend for you? What was the reason?",
+        "ru": "Когда ты последний раз платил за друга или друг за тебя? По какому поводу?"
+      },
+      "examples": [
+        {
+          "en": "No, no, it's on me. You paid last week.",
+          "ru": "Нет-нет, плачу я. На прошлой неделе платил ты."
+        },
+        {
+          "en": "Order whatever you want. Tonight is on us.",
+          "ru": "Заказывайте что хотите. Сегодня угощаем мы."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.get-a-refund",
+      "kind": "collocation",
+      "form": "get a refund",
+      "variants": ["got a refund", "a full refund", "a refund", "getting a refund"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You get a refund on a thing or for a thing. The store gives you a refund. If you want another item instead of money, ask for an exchange.",
+        "ru": "Get a refund on / for something — получить деньги назад. Если нужен другой товар, а не деньги, проси an exchange — обмен."
+      },
+      "cues": [
+        {
+          "en": "You bought a kettle yesterday, and it doesn't work. You have the receipt. Ask the store for your money back.",
+          "ru": "Вчера ты купил чайник, а он не работает. Чек у тебя есть. Попроси в магазине вернуть деньги.",
+          "answer": "This kettle doesn't work. Can I get a refund? Here's the receipt."
+        },
+        {
+          "en": "The concert was canceled. Your friend is upset about the money. Tell her that the organizers will send everything back.",
+          "ru": "Концерт отменили. Подруга расстроена из-за денег. Скажи, что организаторы всё вернут.",
+          "answer": "Don't worry, we'll get a full refund."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The jacket had a hole in it, so I took it back and ___.",
+          "answer": "The jacket had a hole in it, so I took it back and got a refund.",
+          "ru": "В куртке была дырка, так что я отнёс её обратно и вернул деньги."
+        },
+        {
+          "text": "You can't get a ___ on sale items, only an exchange.",
+          "answer": "You can't get a refund on sale items, only an exchange.",
+          "ru": "За товары со скидкой деньги не возвращают, можно только обменять."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You call an airline. They changed your flight to another day, and this doesn't work for you. Ask politely for your money.",
+          "ru": "Ты звонишь в авиакомпанию. Твой рейс перенесли на другой день, и тебе это не подходит. Вежливо попроси вернуть деньги.",
+          "model": "Hi, my flight was moved to Tuesday, and that doesn't work for me. Could I get a refund, please?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you returned something to a store. Was it easy?",
+        "ru": "Расскажи, как ты возвращал что-то в магазин. Это было просто?"
+      },
+      "examples": [
+        {
+          "en": "If you cancel within 24 hours, you get a full refund.",
+          "ru": "При отмене в течение суток возвращают всю сумму."
+        },
+        {
+          "en": "It took a month to get a refund for that broken tablet.",
+          "ru": "Деньги за сломанный планшет возвращали целый месяц."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.in-debt",
+      "kind": "collocation",
+      "form": "in debt",
+      "variants": ["out of debt", "into debt", "debt-free"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Be in debt, get into debt, get out of debt. The b in debt is silent: /det/. I owe him $50 is about one person.",
+        "ru": "Be in debt — быть в долгах, get into debt — влезть в долги, get out of debt — выбраться из них. Буква b не читается: /det/. «Я должен ему 50 долларов» — I owe him $50."
+      },
+      "cues": [
+        {
+          "en": "Your cousin has three credit cards and a car loan, and he can't pay any of it back. Describe his situation.",
+          "ru": "У двоюродного брата три кредитки и автокредит, и вернуть он ничего не может. Опиши его положение.",
+          "answer": "He has three credit cards and a car loan. He's deep in debt."
+        },
+        {
+          "en": "You've just paid the last part of your student loan. You don't owe anything to anyone now. Share the news.",
+          "ru": "Ты только что внёс последний платёж по студенческому кредиту. Теперь ты никому ничего не должен. Поделись новостью.",
+          "answer": "I made my last payment today. I'm finally out of debt!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "They borrowed money for the wedding, and three years later they're still ___.",
+          "answer": "They borrowed money for the wedding, and three years later they're still in debt.",
+          "ru": "На свадьбу они заняли денег и три года спустя всё ещё в долгах."
+        },
+        {
+          "text": "Be careful with credit cards. It's easy to get into ___.",
+          "answer": "Be careful with credit cards. It's easy to get into debt.",
+          "ru": "Осторожнее с кредитками: влезть в долги очень легко."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend wants to take a loan for a luxury vacation. You think owing money for a year is a bad price for one week. Tell him.",
+          "ru": "Друг хочет взять кредит на роскошный отпуск. Ты считаешь, что год выплат — слишком дорогая цена за одну неделю. Скажи ему.",
+          "model": "I wouldn't do it. You'll have one great week, and then you'll be in debt for a year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you think about loans? When is it okay to borrow money from a bank?",
+        "ru": "Как ты относишься к кредитам? Когда нормально брать деньги в банке?"
+      },
+      "examples": [
+        {
+          "en": "A lot of American students graduate in debt.",
+          "ru": "Многие американские студенты выпускаются с долгами."
+        },
+        {
+          "en": "It took her five years to get out of debt.",
+          "ru": "Чтобы выбраться из долгов, ей понадобилось пять лет."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.pay-by-card",
+      "kind": "collocation",
+      "form": "pay by card",
+      "variants": [
+        "pay with a card",
+        "pay with my card",
+        "paid by card",
+        "paying by card",
+        "pay in cash",
+        "pay cash",
+        "paid in cash",
+        "paying in cash",
+        "paid cash"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Pay by card or with a card, but pay in cash or simply pay cash. Without the: not “pay by the card”.",
+        "ru": "Pay by card или with a card, но pay in cash или просто pay cash. Артикля the нет: не pay by the card."
+      },
+      "cues": [
+        {
+          "en": "You're in a taxi and have no paper money. Before the ride, ask the driver about payment.",
+          "ru": "Ты в такси, наличных нет. Перед поездкой спроси водителя об оплате.",
+          "answer": "Can I pay by card?"
+        },
+        {
+          "en": "A tourist is going to a small village market. The sellers there don't have terminals, so she needs bills and coins. Warn her.",
+          "ru": "Туристка едет на рынок в маленькую деревню. Терминалов у продавцов нет, нужны купюры и монеты. Предупреди её.",
+          "answer": "You have to pay in cash there, so stop at an ATM first."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I left my wallet at home, but I can ___ on my phone.",
+          "answer": "I left my wallet at home, but I can pay by card on my phone.",
+          "ru": "Кошелёк я забыл дома, но могу заплатить картой с телефона."
+        },
+        {
+          "text": "The plumber gave us a discount because we paid in ___, not by card.",
+          "answer": "The plumber gave us a discount because we paid in cash, not by card.",
+          "ru": "Сантехник сделал нам скидку, потому что мы заплатили наличными, а не картой."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a small café, you've already eaten, and then you see the sign “No cards”. You have no cash. Talk to the waiter.",
+          "ru": "Ты уже поел в маленьком кафе и вдруг видишь табличку «Карты не принимаем». Наличных нет. Поговори с официантом.",
+          "model": "I'm so sorry, I didn't see the sign, and I can only pay by card. Is there an ATM nearby?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When do you still use paper money, and when do you use only your phone or card?",
+        "ru": "Когда ты всё ещё пользуешься наличными, а когда только телефоном или картой?"
+      },
+      "examples": [
+        {
+          "en": "Are you paying by card or in cash?",
+          "ru": "Вы платите картой или наличными?"
+        },
+        {
+          "en": "In Sweden, almost nobody pays in cash anymore.",
+          "ru": "В Швеции почти никто уже не платит наличными."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.shop-around",
+      "kind": "phrasal",
+      "form": "shop around",
+      "variants": ["shopped around", "shopping around", "shops around"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Compare prices in different places before you buy: shop around for insurance. No object right after it.",
+        "ru": "Shop around — сравнить цены в разных местах, прежде чем покупать. На что — с for: shop around for insurance."
+      },
+      "cues": [
+        {
+          "en": "Your friend wants to buy a washing machine in the first store he enters. Advise him to compare prices in other places first.",
+          "ru": "Друг хочет купить стиральную машину в первом же магазине. Посоветуй сначала сравнить цены в других местах.",
+          "answer": "Don't buy the first one you see. Shop around a little."
+        },
+        {
+          "en": "A colleague asks how you found such cheap car insurance. You compared six companies.",
+          "ru": "Коллега спрашивает, как ты нашёл такую дешёвую автостраховку. Ты сравнил шесть компаний.",
+          "answer": "I shopped around. I called six companies."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's worth ___ for a mortgage, because every bank offers a different rate.",
+          "answer": "It's worth shopping around for a mortgage, because every bank offers a different rate.",
+          "ru": "Перед ипотекой стоит сравнить предложения: ставка в каждом банке своя."
+        },
+        {
+          "text": "We shopped ___ for two weeks and saved three hundred dollars on the sofa.",
+          "answer": "We shopped around for two weeks and saved three hundred dollars on the sofa.",
+          "ru": "Мы две недели сравнивали цены и сэкономили на диване триста долларов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your company needs a new crash-reporting service. The manager wants the first one from the search. Suggest comparing a few.",
+          "ru": "Компании нужен новый сервис для отчётов о падениях. Менеджер хочет взять первый из поиска. Предложи сравнить несколько.",
+          "model": "Let's shop around first. I can compare three services and bring you a table on Monday."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "For which things do you compare prices in many places, and which do you just buy?",
+        "ru": "Для каких покупок ты сравниваешь цены в разных местах, а что просто берёшь?"
+      },
+      "examples": [
+        {
+          "en": "If you shop around, you can find the same phone for much less.",
+          "ru": "Если поискать, тот же телефон можно найти гораздо дешевле."
+        },
+        {
+          "en": "She never shops around. She just buys what she likes.",
+          "ru": "Она никогда не сравнивает цены, просто покупает то, что нравится."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.on-sale",
+      "kind": "collocation",
+      "form": "on sale",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "In American English, on sale = at a lower price than usual. For sale = the owner wants to sell it: This house is for sale.",
+        "ru": "В американском английском on sale — «со скидкой». «Продаётся» — for sale: This house is for sale. Путать их — частая ошибка."
+      },
+      "cues": [
+        {
+          "en": "A friend loves your new coat and thinks it was expensive. In fact, the price was seventy percent lower that week.",
+          "ru": "Подруге нравится твоё новое пальто, и она думает, что оно дорогое. На самом деле в ту неделю цену снизили на семьдесят процентов.",
+          "answer": "It wasn't expensive at all. It was on sale, seventy percent off."
+        },
+        {
+          "en": "You see a tag with the old price crossed out on a pair of jeans. Ask the clerk if the lower price is right.",
+          "ru": "На джинсах ценник с зачёркнутой старой ценой. Спроси продавца, верна ли сниженная цена.",
+          "answer": "Excuse me, are these jeans on sale?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I only buy this olive oil when it's ___, because the regular price is crazy.",
+          "answer": "I only buy this olive oil when it's on sale, because the regular price is crazy.",
+          "ru": "Я покупаю это оливковое масло только со скидкой: обычная цена просто безумная."
+        },
+        {
+          "text": "Winter boots go on ___ in February, so I always wait.",
+          "answer": "Winter boots go on sale in February, so I always wait.",
+          "ru": "В феврале на зимнюю обувь начинаются скидки, поэтому я всегда жду."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend wants to buy a drone today. You know that next week, on Black Friday, the price will drop. Advise him.",
+          "ru": "Друг хочет купить дрон сегодня. Ты знаешь, что на следующей неделе, в «чёрную пятницу», цена упадёт. Дай совет.",
+          "model": "Wait a week. It'll be on sale on Black Friday, and you'll save at least a hundred bucks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What did you last buy at a lower price than usual? Did you really need it?",
+        "ru": "Что ты последний раз купил со скидкой? Тебе это правда было нужно?"
+      },
+      "examples": [
+        {
+          "en": "Strawberries are on sale this week.",
+          "ru": "На этой неделе скидка на клубнику."
+        },
+        {
+          "en": "The game was on sale for five dollars, so I got it.",
+          "ru": "Игра была со скидкой, всего за пять долларов, и я её взял."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.for-free",
+      "kind": "collocation",
+      "form": "for free",
+      "variants": [],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "For free answers “how much did you pay?”: I got it for free. Before a noun or after be, use just free: free tickets, the app is free.",
+        "ru": "For free — «бесплатно»: I got it for free. Перед существительным и после be — просто free: free tickets, the app is free."
+      },
+      "cues": [
+        {
+          "en": "Your neighbor is moving and gave you her old sofa. You didn't pay anything. A friend asks how much it was.",
+          "ru": "Соседка переезжает и отдала тебе свой старый диван. Ты ничего не заплатил. Друг спрашивает, сколько он стоил.",
+          "answer": "Nothing! My neighbor gave it to me for free."
+        },
+        {
+          "en": "Your friend wants to pay for English podcasts. Tell him that he doesn't need to spend money on them.",
+          "ru": "Друг хочет платить за подкасты на английском. Скажи, что деньги на них тратить не нужно.",
+          "answer": "Don't pay for them. You can listen to most of them for free."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Kids under six get into the museum ___, so we only bought two tickets.",
+          "answer": "Kids under six get into the museum for free, so we only bought two tickets.",
+          "ru": "Детей до шести лет пускают в музей бесплатно, так что мы купили только два билета."
+        },
+        {
+          "text": "I fixed her website for ___, because she's an old friend.",
+          "answer": "I fixed her website for free, because she's an old friend.",
+          "ru": "Я починил ей сайт бесплатно: она моя старая подруга."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An acquaintance asks you to build an app for his business and doesn't want to pay. Refuse politely.",
+          "ru": "Знакомый просит сделать приложение для его бизнеса, а платить не хочет. Вежливо откажись.",
+          "model": "I'd like to help, but it's a few months of work, and I can't do that for free."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's the best thing you've ever gotten without paying?",
+        "ru": "Что самое лучшее ты получал, не заплатив ни копейки?"
+      },
+      "examples": [
+        {
+          "en": "The hotel let us stay one more night for free.",
+          "ru": "Отель разрешил нам остаться ещё на одну ночь бесплатно."
+        },
+        {
+          "en": "Nobody works for free.",
+          "ru": "Бесплатно никто не работает."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.worth-every-penny",
+      "kind": "idiom",
+      "form": "worth every penny",
+      "variants": ["worth every cent"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "Your new mattress was very expensive, but now you sleep like a baby. A friend asks if you're sorry about the price.",
+          "ru": "Новый матрас стоил очень дорого, но теперь ты спишь как младенец. Друг спрашивает, не жалеешь ли ты о деньгах.",
+          "answer": "Not at all. It was worth every penny."
+        },
+        {
+          "en": "You paid a lot for a private tour in Rome, and it was the best day of your trip. Recommend it.",
+          "ru": "Ты дорого заплатил за индивидуальную экскурсию по Риму, и это был лучший день поездки. Посоветуй её.",
+          "answer": "The tour is expensive, but it's worth every penny."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "These boots cost two hundred dollars, and they're ___: I've worn them for eight winters.",
+          "answer": "These boots cost two hundred dollars, and they're worth every penny: I've worn them for eight winters.",
+          "ru": "Эти ботинки стоили двести долларов и окупили каждый цент: я ношу их восьмую зиму."
+        },
+        {
+          "text": "Hiring a good lawyer was worth every ___. She won the case.",
+          "answer": "Hiring a good lawyer was worth every penny. She won the case.",
+          "ru": "Хороший адвокат стоил этих денег: дело она выиграла."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team lead asks if the paid UI testing tool was a good purchase. It's not cheap, but it saves you hours every week.",
+          "ru": "Тимлид спрашивает, удачной ли покупкой оказался платный инструмент для UI-тестов. Он недешёвый, но экономит вам часы каждую неделю.",
+          "model": "It's worth every penny. We used to spend a whole day on manual checks before each release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Name one expensive thing you bought and have never been sorry about.",
+        "ru": "Назови одну дорогую покупку, о которой ты ни разу не пожалел."
+      },
+      "examples": [
+        {
+          "en": "The front-row tickets were worth every penny.",
+          "ru": "Билеты в первый ряд стоили своих денег до последней копейки."
+        },
+        {
+          "en": "Her piano lessons are worth every cent.",
+          "ru": "Её уроки фортепиано стоят каждого потраченного цента."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.cost-of-living",
+      "kind": "collocation",
+      "form": "the cost of living",
+      "variants": ["cost of living"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "How much everyday life costs in a place: rent, food, transportation. It's high or low, not expensive or cheap.",
+        "ru": "Сколько стоит обычная жизнь в городе или стране: жильё, еда, транспорт. Она high или low, а не expensive или cheap."
+      },
+      "cues": [
+        {
+          "en": "A company offers you a job in Zurich. Before you name a salary, you want to know how much rent, food and everything else is there. Ask the recruiter.",
+          "ru": "Компания предлагает тебе работу в Цюрихе. Прежде чем назвать зарплату, ты хочешь понять, сколько там стоят жильё, еда и всё остальное. Спроси рекрутера.",
+          "answer": "What's the cost of living like in Zurich?"
+        },
+        {
+          "en": "A friend asks why you moved from the capital to a small town. Rent, food and services are half the price there.",
+          "ru": "Друг спрашивает, почему ты переехал из столицы в маленький город. Жильё, еда и услуги там вдвое дешевле.",
+          "answer": "The cost of living is much lower here."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Salaries in San Francisco look huge, but so is ___: a small studio is three thousand a month.",
+          "answer": "Salaries in San Francisco look huge, but so is the cost of living: a small studio is three thousand a month.",
+          "ru": "Зарплаты в Сан-Франциско кажутся огромными, но и жизнь там дорогая: маленькая студия стоит три тысячи в месяц."
+        },
+        {
+          "text": "The cost of ___ went up last year, but my salary didn't.",
+          "answer": "The cost of living went up last year, but my salary didn't.",
+          "ru": "В прошлом году жизнь подорожала, а моя зарплата не выросла."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend from abroad wants to live in your city for a year. Tell her in general how expensive or cheap everyday life is.",
+          "ru": "Знакомая из-за границы хочет год пожить в твоём городе. В общих чертах расскажи ей, дорогая там жизнь или нет.",
+          "model": "The cost of living is pretty low here. You can rent a nice apartment, eat out twice a week, and still save money."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare everyday prices in two cities you know. Where is life more expensive?",
+        "ru": "Сравни повседневные цены в двух городах, которые ты знаешь. Где жизнь дороже?"
+      },
+      "examples": [
+        {
+          "en": "The cost of living is rising everywhere.",
+          "ru": "Жизнь дорожает везде."
+        },
+        {
+          "en": "We chose Portugal because of the weather and the low cost of living.",
+          "ru": "Мы выбрали Португалию из-за погоды и недорогой жизни."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.impulse-buy",
+      "kind": "collocation",
+      "form": "an impulse buy",
+      "variants": ["impulse buy", "impulse buys", "impulse buying", "an impulse purchase"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "cues": [
+        {
+          "en": "You went to the store for bread and came home with a ukulele. Your wife asks why. You didn't plan it at all.",
+          "ru": "Ты пошёл в магазин за хлебом, а вернулся с укулеле. Жена спрашивает зачем. Ты совсем этого не планировал.",
+          "answer": "I don't know! It was an impulse buy."
+        },
+        {
+          "en": "A friend spends too much on things she never planned to get. You make a list before you go to the store. Share the trick.",
+          "ru": "Подруга слишком много тратит на вещи, которые не собиралась покупать. Ты перед магазином составляешь список. Поделись приёмом.",
+          "answer": "I always make a list. It saves me from impulse buys."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The red hat was ___: I saw it in the window, and five minutes later it was mine.",
+          "answer": "The red hat was an impulse buy: I saw it in the window, and five minutes later it was mine.",
+          "ru": "Красную шляпу я купил импульсивно: увидел в витрине, и через пять минут она была моей."
+        },
+        {
+          "text": "Stores put candy next to the register because it's a classic ___ buy.",
+          "answer": "Stores put candy next to the register because it's a classic impulse buy.",
+          "ru": "Конфеты кладут у кассы, потому что их обычно покупают не раздумывая."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend has a new espresso machine for a thousand dollars but only drinks tea. Ask jokingly how it happened.",
+          "ru": "У друга новая кофемашина за тысячу долларов, хотя пьёт он только чай. Шутливо спроси, как так вышло.",
+          "model": "You don't even drink coffee! Let me guess: it was an impulse buy?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about something you bought without thinking. Do you still have it?",
+        "ru": "Расскажи о вещи, которую ты купил не подумав. Она ещё у тебя?"
+      },
+      "examples": [
+        {
+          "en": "I wait 24 hours before every big purchase, so I don't make impulse buys.",
+          "ru": "Перед каждой крупной покупкой я жду сутки, чтобы не покупать сгоряча."
+        },
+        {
+          "en": "The kayak was an impulse buy, but we love it.",
+          "ru": "Каяк мы купили, поддавшись порыву, но обожаем его."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.price-range",
+      "kind": "collocation",
+      "form": "in my price range",
+      "variants": [
+        "out of my price range",
+        "in your price range",
+        "in our price range",
+        "within my price range",
+        "within our price range",
+        "out of our price range",
+        "price range"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "In or within my price range = I can pay this much. Out of my price range = too expensive. It's a polite way to say “too much”.",
+        "ru": "In / within my price range — «в пределах моего бюджета». Out of my price range — «для меня дороговато». Это вежливый способ сказать «слишком дорого»."
+      },
+      "cues": [
+        {
+          "en": "A salesman shows you a laptop for three thousand dollars. You planned to spend a thousand. Say politely that it's too much.",
+          "ru": "Продавец показывает тебе ноутбук за три тысячи долларов. Ты рассчитывал на тысячу. Вежливо скажи, что это слишком дорого.",
+          "answer": "It's a great laptop, but it's out of my price range."
+        },
+        {
+          "en": "You're looking for an apartment to rent with your girlfriend. You finally found one that you two can pay for. Tell her.",
+          "ru": "Вы с девушкой ищете квартиру в аренду. Ты наконец нашёл ту, которую вы потянете. Скажи ей.",
+          "answer": "I found one that's in our price range, and it's near the park!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The first ring was too expensive, but this one is ___, and she'll love it.",
+          "answer": "The first ring was too expensive, but this one is in my price range, and she'll love it.",
+          "ru": "Первое кольцо было слишком дорогим, а это мне по карману, и ей оно понравится."
+        },
+        {
+          "text": "What's your price ___? We have sofas from four hundred to four thousand dollars.",
+          "answer": "What's your price range? We have sofas from four hundred to four thousand dollars.",
+          "ru": "На какую сумму вы рассчитываете? У нас есть диваны от четырёхсот до четырёх тысяч долларов."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're choosing a camera as a gift. Tell the clerk how much you can spend and ask what he'd recommend for that money.",
+          "ru": "Ты выбираешь фотоаппарат в подарок. Скажи продавцу, сколько готов потратить, и спроси, что он посоветует за эти деньги.",
+          "model": "I'm looking for a camera under five hundred dollars. What do you have in that price range?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more politely, without the word “expensive”.",
+            "ru": "Скажи вежливее, без слова expensive."
+          },
+          "source": "This is too expensive for me.",
+          "model": "I'm afraid it's a bit out of my price range."
+        }
+      ],
+      "own": {
+        "en": "If you were buying a new phone today, how much would you spend, and what would you choose?",
+        "ru": "Если бы ты сегодня покупал новый телефон, сколько бы потратил и что бы выбрал?"
+      },
+      "examples": [
+        {
+          "en": "Nothing in this neighborhood is in my price range.",
+          "ru": "В этом районе мне ничего не по карману."
+        },
+        {
+          "en": "The hotel by the beach was out of our price range.",
+          "ru": "Отель у пляжа был нам не по средствам."
+        }
+      ]
+    },
+    {
+      "id": "money-and-shopping.tighten-my-belt",
+      "kind": "idiom",
+      "form": "tighten my belt",
+      "variants": [
+        "tighten our belts",
+        "tighten your belt",
+        "tighten their belts",
+        "tightened our belts",
+        "tightening our belts",
+        "tighten its belt"
+      ],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Start spending less because money is short. With we and they, use the plural: tighten our belts. Often with have to.",
+        "ru": "«Затянуть пояс». С we и they — множественное число: tighten our belts. Часто с have to."
+      },
+      "cues": [
+        {
+          "en": "Your wife is on leave with the baby, and there's only one salary now. Say that your family has to spend less this year.",
+          "ru": "Жена в декрете, зарплата теперь одна. Скажи, что в этом году вашей семье придётся тратить меньше.",
+          "answer": "We have to tighten our belts this year. No trips, no restaurants."
+        },
+        {
+          "en": "You spent too much on Christmas gifts. A friend invites you to a pricey sushi place in January. Explain why you're saying no.",
+          "ru": "Ты слишком много потратил на рождественские подарки. В январе друг зовёт тебя в дорогой суши-бар. Объясни отказ.",
+          "answer": "Not this month, sorry. I need to tighten my belt after Christmas."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When Dad lost his job, we all had to ___ and live on Mom's salary.",
+          "answer": "When Dad lost his job, we all had to tighten our belts and live on Mom's salary.",
+          "ru": "Когда папа потерял работу, всем нам пришлось затянуть пояса и жить на мамину зарплату."
+        },
+        {
+          "text": "The city has less money this year, so it has to tighten its ___.",
+          "answer": "The city has less money this year, so it has to tighten its belt.",
+          "ru": "В этом году у города меньше денег, так что придётся затянуть пояс."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a team meeting, the manager explains why there's no trip to a conference this year. How would you say it in his place?",
+          "ru": "На встрече команды менеджер объясняет, почему в этом году не будет поездки на конференцию. Как бы ты сказал это на его месте?",
+          "model": "We lost a big client, so we have to tighten our belts. The conference will have to wait until next year."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "If you had to spend much less next month, what would you give up first?",
+        "ru": "Если бы в следующем месяце пришлось тратить гораздо меньше, от чего бы ты отказался в первую очередь?"
+      },
+      "examples": [
+        {
+          "en": "We tightened our belts for a year and paid off the car.",
+          "ru": "Мы год жили экономно и выплатили кредит за машину."
+        },
+        {
+          "en": "Everyone is tightening their belts right now.",
+          "ru": "Сейчас все затягивают пояса."
+        }
+      ]
+    }
+  ]
+}

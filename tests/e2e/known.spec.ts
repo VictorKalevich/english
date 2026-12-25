@@ -3,6 +3,8 @@ import { expect, test } from '@playwright/test';
 test('проверка темы на «Легко» засчитывает тему без изучения', async ({ page, isMobile }, info) => {
   await page.request.post('/api/dev/login', { data: { email: `known-${info.project.name}-${Date.now()}@example.test` } });
   await page.goto('/session');
+  const topic = page.getByText('Small talk basics', { exact: true });
+  await expect(topic).toBeVisible();
   await expect(page.getByText('Проверка перед темой')).toBeVisible();
   for (let i = 0; i < 5; i++) {
     await page.getByRole('button', { name: 'Показать ответ' }).click();
@@ -10,9 +12,9 @@ test('проверка темы на «Легко» засчитывает те�
     else await page.keyboard.press('Digit4');
   }
   await expect(page.getByText('Тема засчитана')).toBeVisible();
-  // Новые выражения темы убраны из занятия — дальше сразу говорение.
-  await expect(page.getByRole('button', { name: /^Начать ·/ })).toBeVisible();
-  await expect(page.getByText('Проверка перед темой')).toBeHidden();
+  // Новые выражения темы убраны из занятия — дальше тема этапа 2 из смеси 80/20, тоже с проверки.
+  await expect(topic).toBeHidden();
+  await expect(page.getByText('Проверка перед темой')).toBeVisible();
 });
 
 test('«Я это знаю» и «Другая ошибка» во время занятия', async ({ page }, info) => {

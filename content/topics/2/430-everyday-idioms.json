@@ -1,0 +1,1575 @@
+{
+  "id": "everyday-idioms",
+  "stage": 2,
+  "order": 430,
+  "title": {
+    "en": "Everyday idioms",
+    "ru": "Повседневные идиомы"
+  },
+  "benefit": {
+    "en": "Understand and use the short, colorful phrases that Americans drop into everyday talk all the time.",
+    "ru": "Понимать и самому вставлять короткие яркие выражения, которые американцы постоянно используют в обычном разговоре."
+  },
+  "items": [
+    {
+      "id": "everyday-idioms.a-piece-of-cake",
+      "kind": "idiom",
+      "form": "a piece of cake",
+      "variants": ["It was a piece of cake", "It's a piece of cake", "piece of cake"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Very easy. Use it with be: The test was a piece of cake. As a short answer: Piece of cake!",
+        "ru": "«Проще простого». С глаголом be: The test was a piece of cake. Коротким ответом: Piece of cake!"
+      },
+      "cues": [
+        {
+          "en": "You were afraid of your driving test, but it took ten minutes, and you made no mistakes. A friend asks how it went.",
+          "ru": "Ты боялся экзамена по вождению, а он занял десять минут, и ты не сделал ни одной ошибки. Друг спрашивает, как прошло.",
+          "answer": "I was worried for nothing. It was a piece of cake!"
+        },
+        {
+          "en": "Your neighbor can't put a shelf together. For you, it's a five-minute job. Offer help and say how simple it is.",
+          "ru": "Соседка не может собрать полку. Для тебя это дело пяти минут. Предложи помощь и скажи, как это просто.",
+          "answer": "Let me do it. It's a piece of cake."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After running a marathon, a five-kilometer race is ___.",
+          "answer": "After running a marathon, a five-kilometer race is a piece of cake.",
+          "ru": "После марафона пробежать пять километров — раз плюнуть."
+        },
+        {
+          "text": "Changing a tire is a piece of ___ once someone shows you how.",
+          "answer": "Changing a tire is a piece of cake once someone shows you how.",
+          "ru": "Поменять колесо — проще простого, если тебе разок показали."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate is nervous about adding a new language to the app. You did it last month: all the texts are in one file. Calm him down.",
+          "ru": "Коллега нервничает: ему нужно добавить в приложение новый язык. Ты делал это в прошлом месяце: все тексты лежат в одном файле. Успокой его.",
+          "model": "Don't worry, it's a piece of cake. All the texts are in one file. I'll show you where it is."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What's very easy for you but difficult for other people?",
+        "ru": "Что тебе даётся очень легко, а другим трудно?"
+      },
+      "examples": [
+        {
+          "en": "The first interview was a piece of cake. The second wasn't.",
+          "ru": "Первое собеседование было легче лёгкого. Второе — нет."
+        },
+        {
+          "en": "Cooking rice is a piece of cake.",
+          "ru": "Сварить рис — проще простого."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.it-slipped-my-mind",
+      "kind": "idiom",
+      "form": "It slipped my mind",
+      "variants": [
+        "slipped my mind",
+        "completely slipped my mind",
+        "totally slipped my mind",
+        "it must have slipped my mind",
+        "slipped … mind"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A softer way to say “I forgot”. The thing is the subject: The meeting slipped my mind. Not “I slipped my mind”.",
+        "ru": "Мягче, чем I forgot: «вылетело из головы». Подлежащее — то, что забыл: The meeting slipped my mind. Не I slipped my mind."
+      },
+      "cues": [
+        {
+          "en": "You promised to buy milk on the way home, but you were thinking about work and came back without it. Apologize to your wife.",
+          "ru": "Ты обещал купить по дороге молоко, но думал о работе и пришёл без него. Извинись перед женой.",
+          "answer": "Oh no, the milk! Sorry, it completely slipped my mind."
+        },
+        {
+          "en": "A colleague is waiting for a file you promised yesterday. You didn't remember it at all. Apologize and say when she'll get it.",
+          "ru": "Коллега ждёт файл, который ты обещал вчера. Ты о нём совершенно не вспомнил. Извинись и скажи, когда пришлёшь.",
+          "answer": "I'm so sorry, it slipped my mind. I'll send it in five minutes."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I wanted to call you on your birthday, but ___. I feel terrible.",
+          "answer": "I wanted to call you on your birthday, but it slipped my mind. I feel terrible.",
+          "ru": "Я хотел позвонить тебе в день рождения, но забыл. Мне ужасно стыдно."
+        },
+        {
+          "text": "Dad's appointment slipped my ___, and he waited at the clinic for an hour.",
+          "answer": "Dad's appointment slipped my mind, and he waited at the clinic for an hour.",
+          "ru": "У меня вылетело из головы, что папу нужно забрать от врача, и он час прождал в клинике."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At the stand-up, the team lead asks if you've updated the ticket with the client's comments. You forgot because of an urgent bug. Be honest and offer a fix.",
+          "ru": "На стендапе тимлид спрашивает, добавил ли ты в тикет комментарии клиента. Из-за срочного бага ты забыл. Признайся и скажи, что сделаешь.",
+          "model": "Sorry, it slipped my mind with that urgent bug yesterday. I'll add the comments right after this call."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more softly.",
+            "ru": "Скажи помягче."
+          },
+          "source": "I forgot about our call.",
+          "model": "Sorry, our call slipped my mind."
+        }
+      ],
+      "own": {
+        "en": "What did you forget to do lately? Apologize to the person who was waiting for it.",
+        "ru": "Что ты недавно забыл сделать? Извинись перед тем, кто этого ждал."
+      },
+      "examples": [
+        {
+          "en": "His name has slipped my mind.",
+          "ru": "У меня вылетело из головы, как его зовут."
+        },
+        {
+          "en": "It slipped my mind that the store closes early today.",
+          "ru": "Я и забыл, что магазин сегодня закрывается раньше."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.it-rings-a-bell",
+      "kind": "idiom",
+      "form": "It rings a bell",
+      "variants": [
+        "rings a bell",
+        "ring a bell",
+        "That rings a bell",
+        "doesn't ring a bell",
+        "ring any bells",
+        "Does it ring a bell?"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "It sounds familiar, but you can't remember exactly. Negative: It doesn't ring a bell. Question: Does the name ring a bell?",
+        "ru": "«Что-то знакомое», но точно не вспомнить. Отрицание: It doesn't ring a bell. Вопрос: Does the name ring a bell?"
+      },
+      "cues": [
+        {
+          "en": "A friend asks if you know a band called Blue Lemon. You've heard the name before, but you can't remember any songs.",
+          "ru": "Друг спрашивает, знаешь ли ты группу Blue Lemon. Название ты где-то слышал, но ни одной песни не вспомнишь.",
+          "answer": "Blue Lemon? It rings a bell, but I can't remember any songs."
+        },
+        {
+          "en": "A woman on the phone says you studied together. Her name is Olga Brand. You don't remember anybody like that. Say it politely.",
+          "ru": "Женщина по телефону говорит, что вы вместе учились. Её зовут Ольга Бранд. Ты никого такого не помнишь. Вежливо скажи об этом.",
+          "answer": "I'm sorry, but the name doesn't ring a bell."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Does the address 12 Garden Street ___? I think we used to live near there.",
+          "answer": "Does the address 12 Garden Street ring a bell? I think we used to live near there.",
+          "ru": "Адрес Гарден-стрит, 12, тебе ничего не напоминает? Кажется, мы жили где-то рядом."
+        },
+        {
+          "text": "His face rings a ___. Was he in that movie about the submarine?",
+          "answer": "His face rings a bell. Was he in that movie about the submarine?",
+          "ru": "Лицо у него знакомое. Это не он играл в том фильме про подводную лодку?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you're asked about a small library. You think you saw it in an article once, but you've never used it. Answer honestly and stay positive.",
+          "ru": "На собеседовании спрашивают о небольшой библиотеке. Кажется, ты видел её в какой-то статье, но никогда не использовал. Ответь честно и сохрани хорошее впечатление.",
+          "model": "The name rings a bell, but I've never used it. Could you tell me what it does? I may have worked with something similar."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a name or place that sounds familiar, but you can't say why. What could it be?",
+        "ru": "Вспомни имя или место, которое кажется тебе знакомым, но непонятно почему. Что это может быть?"
+      },
+      "examples": [
+        {
+          "en": "That error message rings a bell.",
+          "ru": "Где-то я уже видел эту ошибку."
+        },
+        {
+          "en": "“Do you know Lee Park?” “It doesn't ring a bell.”",
+          "ru": "«Ты знаешь Ли Пака?» — «Что-то не припомню»."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.better-late-than-never",
+      "kind": "idiom",
+      "form": "Better late than never",
+      "variants": ["better late than never"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Said when something finally happens after a delay. With a smile, it's friendly. About your own lateness, apologize first.",
+        "ru": "«Лучше поздно, чем никогда». С улыбкой звучит дружелюбно. Если опоздал сам, сначала извинись."
+      },
+      "cues": [
+        {
+          "en": "Your birthday was in March. In June, your uncle sends you a card and a present. Your wife laughs. What do you say?",
+          "ru": "Твой день рождения был в марте. В июне дядя присылает открытку и подарок. Жена смеётся. Что ты скажешь?",
+          "answer": "Well, better late than never!"
+        },
+        {
+          "en": "Your grandfather is learning to swim at seventy-five. Some neighbors think it's silly. Support him.",
+          "ru": "Дедушка в семьдесят пять лет учится плавать. Некоторые соседи считают, что это глупо. Поддержи его.",
+          "answer": "Good for you, Grandpa. Better late than never!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You finally watched the show I recommended five years ago? ___!",
+          "answer": "You finally watched the show I recommended five years ago? Better late than never!",
+          "ru": "Ты наконец посмотрел сериал, который я советовал пять лет назад? Лучше поздно, чем никогда!"
+        },
+        {
+          "text": "The city has fixed our elevator after two years. Better ___ than never, I guess.",
+          "answer": "The city has fixed our elevator after two years. Better late than never, I guess.",
+          "ru": "Через два года нам наконец починили лифт. Что ж, лучше поздно, чем никогда."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You ordered a book for a course. The course ended a month ago, and the book has just arrived. The courier apologizes. Answer with humor.",
+          "ru": "Ты заказал книгу для курса. Курс закончился месяц назад, а книга пришла только сейчас. Курьер извиняется. Ответь с юмором.",
+          "model": "Don't worry about it. Better late than never! I'll read it for fun."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you started or finished later than most people? Are you glad you did it?",
+        "ru": "Что ты начал или закончил позже большинства людей? Рад, что всё-таки сделал это?"
+      },
+      "examples": [
+        {
+          "en": "He apologized a year later. Better late than never.",
+          "ru": "Он извинился через год. Лучше поздно, чем никогда."
+        },
+        {
+          "en": "We finally wrote tests for this. Better late than never.",
+          "ru": "Мы наконец написали на это тесты. Лучше поздно, чем никогда."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.under-the-weather",
+      "kind": "idiom",
+      "form": "I'm under the weather",
+      "variants": [
+        "under the weather",
+        "feeling under the weather",
+        "feeling a bit under the weather",
+        "a little under the weather",
+        "feel under the weather"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A little sick: a cold, a headache, low energy. Not for a serious illness. Usually with feel or a bit.",
+        "ru": "Слегка нездоровится: простуда, голова, слабость. О серьёзной болезни так не говорят. Обычно с feel или a bit."
+      },
+      "cues": [
+        {
+          "en": "You have a light cold and no energy. A friend invites you to go skating. Say no and explain how you feel.",
+          "ru": "Ты слегка простыл, сил нет. Друг зовёт на каток. Откажись и объясни, как себя чувствуешь.",
+          "answer": "Not today, sorry. I'm feeling a bit under the weather."
+        },
+        {
+          "en": "Your colleague asks why Emma isn't on the call. She has a headache and a runny nose, nothing serious.",
+          "ru": "Коллега спрашивает, почему Эммы нет на созвоне. У неё болит голова и насморк, ничего серьёзного.",
+          "answer": "Emma's a little under the weather today. She should be back tomorrow."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You look pale. Are you feeling ___?",
+          "answer": "You look pale. Are you feeling under the weather?",
+          "ru": "Ты бледный. Неважно себя чувствуешь?"
+        },
+        {
+          "text": "The whole family has been under the ___ since we got back from the cold lake.",
+          "answer": "The whole family has been under the weather since we got back from the cold lake.",
+          "ru": "Всей семье нездоровится с тех пор, как мы вернулись с холодного озера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You have an online interview tomorrow, but you're coughing and have almost no voice. Call the recruiter and ask for another day.",
+          "ru": "Завтра у тебя собеседование по видео, но ты кашляешь и почти без голоса. Позвони рекрутеру и попроси перенести.",
+          "model": "Hi, I'm sorry, but I'm a bit under the weather and I'm losing my voice. Could we move the interview to Thursday?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you do when you feel a little sick: work, sleep, drink tea?",
+        "ru": "Что ты делаешь, когда тебе слегка нездоровится: работаешь, спишь, пьёшь чай?"
+      },
+      "examples": [
+        {
+          "en": "He's under the weather, so I'm walking his dog.",
+          "ru": "Ему нездоровится, поэтому с его собакой гуляю я."
+        },
+        {
+          "en": "I was under the weather all week.",
+          "ru": "Я всю неделю неважно себя чувствовал."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.once-in-a-blue-moon",
+      "kind": "idiom",
+      "form": "once in a blue moon",
+      "variants": ["only once in a blue moon"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Very, very rarely. Usually at the end of the sentence: We eat out once in a blue moon. Once in a while is much more often.",
+        "ru": "«Раз в сто лет», очень редко. Обычно в конце: We eat out once in a blue moon. Не путай с once in a while — «иногда»."
+      },
+      "cues": [
+        {
+          "en": "Someone offers you a cigarette. You smoke maybe one a year, at a big party. Say how rare it is.",
+          "ru": "Тебе предлагают сигарету. Ты куришь, может, одну в год, на большой вечеринке. Скажи, насколько это редко.",
+          "answer": "No, thanks. I only smoke once in a blue moon."
+        },
+        {
+          "en": "Your brother lives in the next town but almost never visits. Your aunt asks how often you see him.",
+          "ru": "Брат живёт в соседнем городе, но почти никогда не приезжает. Тётя спрашивает, часто ли вы видитесь.",
+          "answer": "Honestly? Once in a blue moon."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It snows here ___, so when it does, the whole city stops.",
+          "answer": "It snows here once in a blue moon, so when it does, the whole city stops.",
+          "ru": "Снег здесь выпадает раз в сто лет, поэтому, когда это случается, весь город встаёт."
+        },
+        {
+          "text": "My husband cooks once in a blue ___, but it's always something amazing.",
+          "answer": "My husband cooks once in a blue moon, but it's always something amazing.",
+          "ru": "Муж готовит раз в сто лет, зато всегда что-то потрясающее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate wants to spend a week on a settings screen that almost no user opens. Tell him what you think about the priorities.",
+          "ru": "Коллега хочет потратить неделю на экран настроек, который почти никто не открывает. Скажи, что думаешь о приоритетах.",
+          "model": "Users open that screen once in a blue moon. Let's fix the search first, because people use it every day."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it with an idiom.",
+            "ru": "Скажи с идиомой."
+          },
+          "source": "I almost never wear a suit.",
+          "model": "I wear a suit once in a blue moon."
+        }
+      ],
+      "own": {
+        "en": "What do you do very rarely but always enjoy?",
+        "ru": "Что ты делаешь очень редко, но всегда с удовольствием?"
+      },
+      "examples": [
+        {
+          "en": "We go to the theater once in a blue moon.",
+          "ru": "В театр мы выбираемся раз в сто лет."
+        },
+        {
+          "en": "She calls me once in a blue moon.",
+          "ru": "Она звонит мне раз в год по обещанию."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.its-a-small-world",
+      "kind": "idiom",
+      "form": "It's a small world",
+      "variants": ["small world", "What a small world", "It's such a small world"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Said when you meet someone in an unexpected place or find a friend in common. Short version: Small world!",
+        "ru": "«Мир тесен» — когда неожиданно встретил знакомого или выяснилось, что у вас общие друзья. Коротко: Small world!"
+      },
+      "cues": [
+        {
+          "en": "You're on vacation in Vietnam, and in a tiny café, you see your old math teacher. What do you say to her?",
+          "ru": "Ты в отпуске во Вьетнаме и в крошечном кафе видишь свою бывшую учительницу математики. Что ты ей скажешь?",
+          "answer": "Mrs. Orlova? I can't believe it! It's a small world!"
+        },
+        {
+          "en": "A new colleague mentions her cousin, and it turns out that he's your neighbor. React.",
+          "ru": "Новая коллега упоминает двоюродного брата, и оказывается, что это твой сосед. Отреагируй.",
+          "answer": "Wait, Leo is your cousin? He lives next door to me! Small world!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You went to the same summer camp? ___!",
+          "answer": "You went to the same summer camp? It's a small world!",
+          "ru": "Вы ездили в один и тот же лагерь? Как тесен мир!"
+        },
+        {
+          "text": "Our taxi driver turned out to be my dad's army friend. What a small ___!",
+          "answer": "Our taxi driver turned out to be my dad's army friend. What a small world!",
+          "ru": "Таксист оказался папиным армейским другом. Как тесен мир!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you find out that the interviewer worked with your former team lead at another company. React naturally and add something nice.",
+          "ru": "На собеседовании выясняется, что интервьюер работал с твоим бывшим тимлидом в другой компании. Отреагируй естественно и добавь что-нибудь приятное.",
+          "model": "You worked with Marina? It's a small world! She taught me almost everything I know about testing."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you ran into someone you knew in a very unexpected place.",
+        "ru": "Расскажи, как ты встретил знакомого в совершенно неожиданном месте."
+      },
+      "examples": [
+        {
+          "en": "It's a small world. We have the same dentist!",
+          "ru": "Мир тесен. У нас один и тот же стоматолог!"
+        },
+        {
+          "en": "Small world! I grew up on that street, too.",
+          "ru": "Как тесен мир! Я тоже вырос на той улице."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.cost-an-arm-and-a-leg",
+      "kind": "idiom",
+      "form": "cost an arm and a leg",
+      "variants": [
+        "costs an arm and a leg",
+        "an arm and a leg",
+        "costing an arm and a leg",
+        "cost me an arm and a leg"
+      ],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Be very expensive. Cost doesn't change in the past: It cost an arm and a leg. Informal, often a complaint.",
+        "ru": "«Стоить бешеных денег». В прошедшем cost не меняется: It cost an arm and a leg. Разговорное, часто с досадой."
+      },
+      "cues": [
+        {
+          "en": "You had to fix a tooth abroad without insurance. A friend asks about the price. It was terribly high.",
+          "ru": "Тебе пришлось лечить зуб за границей без страховки. Друг спрашивает о цене. Она была ужасно высокой.",
+          "answer": "It cost an arm and a leg! Next time, I'm buying insurance."
+        },
+        {
+          "en": "Your daughter wants to ride a horse at her birthday party. You've seen the prices, and they're crazy. Tell your wife.",
+          "ru": "Дочка хочет на день рождения покататься на лошади. Ты видел цены, они безумные. Скажи жене.",
+          "answer": "It's a sweet idea, but it costs an arm and a leg."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Parking downtown ___, so we always take the subway.",
+          "answer": "Parking downtown costs an arm and a leg, so we always take the subway.",
+          "ru": "Парковка в центре стоит бешеных денег, поэтому мы всегда ездим на метро."
+        },
+        {
+          "text": "These shoes are handmade, but they didn't cost an arm and a ___.",
+          "answer": "These shoes are handmade, but they didn't cost an arm and a leg.",
+          "ru": "Эти туфли ручной работы, но стоили они не бешеных денег."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A startup founder wants to rent the most powerful servers from day one. The app has two hundred users. Suggest something more reasonable.",
+          "ru": "Основатель стартапа хочет с первого дня арендовать самые мощные серверы. У приложения двести пользователей. Предложи что-нибудь поразумнее.",
+          "model": "Those servers cost an arm and a leg. With two hundred users, a small one is enough. We can always upgrade later."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What was surprisingly expensive the last time you paid for it?",
+        "ru": "Что в последний раз обошлось тебе неожиданно дорого?"
+      },
+      "examples": [
+        {
+          "en": "Good childcare costs an arm and a leg here.",
+          "ru": "Хорошая няня или садик здесь стоят бешеных денег."
+        },
+        {
+          "en": "The repair cost me an arm and a leg.",
+          "ru": "Ремонт обошёлся мне в кругленькую сумму."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.kill-two-birds",
+      "kind": "idiom",
+      "form": "kill two birds with one stone",
+      "variants": [
+        "killed two birds with one stone",
+        "killing two birds with one stone",
+        "kills two birds with one stone",
+        "two birds with one stone",
+        "two birds, one stone"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Do two useful things with one action. A short version is common in speech: Two birds, one stone.",
+        "ru": "Одним действием решить две задачи: «убить двух зайцев». В английском — птицы и камень. В речи часто коротко: Two birds, one stone."
+      },
+      "cues": [
+        {
+          "en": "You bike to work: it's free transport and exercise at the same time. A colleague asks why you don't take the bus.",
+          "ru": "Ты ездишь на работу на велосипеде: это и бесплатный транспорт, и спорт. Коллега спрашивает, почему не на автобусе.",
+          "answer": "I get to work and exercise at the same time. It kills two birds with one stone."
+        },
+        {
+          "en": "You need to visit your aunt and to buy a sofa. The furniture store is on her street. Suggest a plan to your wife.",
+          "ru": "Нужно навестить тётю и купить диван. Мебельный магазин на её улице. Предложи жене план.",
+          "answer": "Let's visit my aunt and stop by the furniture store. We'll kill two birds with one stone."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I listen to English podcasts while I cook, so I ___.",
+          "answer": "I listen to English podcasts while I cook, so I kill two birds with one stone.",
+          "ru": "Я слушаю подкасты на английском, пока готовлю, и убиваю двух зайцев."
+        },
+        {
+          "text": "By inviting both families to one dinner, we killed two birds with one ___.",
+          "answer": "By inviting both families to one dinner, we killed two birds with one stone.",
+          "ru": "Мы пригласили обе семьи на один ужин и убили двух зайцев."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You have to learn a new testing library, and your project has no tests. Tell your team lead how you can solve both things together.",
+          "ru": "Тебе нужно освоить новую библиотеку для тестов, а в проекте тестов нет. Скажи тимлиду, как решить обе задачи разом.",
+          "model": "I'd like to write tests for the login screen with the new library. That way, I'll kill two birds with one stone."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which two useful things can you do at the same time? Give an example from your week.",
+        "ru": "Какие два полезных дела ты можешь делать одновременно? Приведи пример из своей недели."
+      },
+      "examples": [
+        {
+          "en": "Walk to the store, and you'll kill two birds with one stone.",
+          "ru": "Сходи в магазин пешком — убьёшь двух зайцев."
+        },
+        {
+          "en": "We met the client and saw Rome. Two birds, one stone.",
+          "ru": "Мы встретились с клиентом и посмотрели Рим. Двух зайцев одним выстрелом."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.break-the-ice",
+      "kind": "idiom",
+      "form": "break the ice",
+      "variants": ["broke the ice", "breaking the ice", "breaks the ice", "to break the ice"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Say or do something so that people who don't know each other feel relaxed. A game or question for this is an icebreaker.",
+        "ru": "Снять неловкость между незнакомыми людьми: «растопить лёд». Игра или вопрос для этого — an icebreaker."
+      },
+      "cues": [
+        {
+          "en": "Ten new people are sitting in a room in silence before a workshop. You suggest a funny question for everyone, so they relax. Say why.",
+          "ru": "Десять незнакомых людей молча сидят перед воркшопом. Ты предлагаешь всем ответить на забавный вопрос, чтобы люди расслабились. Объясни зачем.",
+          "answer": "Let's start with a silly question, just to break the ice."
+        },
+        {
+          "en": "Your first dinner with your girlfriend's parents started very quietly. Then you told a joke about your cat, and everybody relaxed. Tell a friend.",
+          "ru": "Первый ужин с родителями твоей девушки начался в тишине. Потом ты пошутил про своего кота, и все расслабились. Расскажи другу.",
+          "answer": "It was awkward at first, but my cat joke broke the ice."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The host put on some music and offered drinks to ___.",
+          "answer": "The host put on some music and offered drinks to break the ice.",
+          "ru": "Чтобы разрядить обстановку, хозяин включил музыку и предложил напитки."
+        },
+        {
+          "text": "The baby broke the ___: she smiled at everyone, and the strangers on the train started talking.",
+          "answer": "The baby broke the ice: she smiled at everyone, and the strangers on the train started talking.",
+          "ru": "Лёд растопила малышка: она всем улыбалась, и незнакомцы в поезде разговорились."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're interviewing a very nervous candidate. Before the technical part, you want him to feel comfortable. Tell your co-interviewer your plan.",
+          "ru": "Ты собеседуешь очень взволнованного кандидата. Перед технической частью хочешь, чтобы он почувствовал себя свободнее. Расскажи о плане своему напарнику.",
+          "model": "He looks nervous. I'll ask about his hobby project first to break the ice, and then we'll move on to the coding part."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you usually start a conversation with people you don't know?",
+        "ru": "Как ты обычно начинаешь разговор с незнакомыми людьми?"
+      },
+      "examples": [
+        {
+          "en": "A simple compliment can break the ice.",
+          "ru": "Растопить лёд может простой комплимент."
+        },
+        {
+          "en": "What's a good question to break the ice?",
+          "ru": "Какой вопрос хорош, чтобы завязать разговор?"
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.get-cold-feet",
+      "kind": "idiom",
+      "form": "get cold feet",
+      "variants": [
+        "got cold feet",
+        "getting cold feet",
+        "gets cold feet",
+        "gotten cold feet",
+        "had cold feet",
+        "having cold feet"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Suddenly become too afraid to do something you planned: a wedding, a move, a big purchase. Not about real cold.",
+        "ru": "Струсить и передумать в последний момент: перед свадьбой, переездом, крупной покупкой. К холоду отношения не имеет."
+      },
+      "cues": [
+        {
+          "en": "You had a ticket for a parachute jump. At the airfield, you got scared and went home. Admit it to your friends.",
+          "ru": "У тебя был билет на прыжок с парашютом. На аэродроме ты испугался и уехал домой. Признайся друзьям.",
+          "answer": "I was ready to jump, but I got cold feet at the last minute."
+        },
+        {
+          "en": "Your friend is getting married on Saturday, and today he suddenly says he's not sure and wants to run away. What do you ask him?",
+          "ru": "Друг в субботу женится, а сегодня вдруг говорит, что не уверен и хочет сбежать. Что ты у него спросишь?",
+          "answer": "Are you getting cold feet? That's normal. Talk to her."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The buyers ___ and didn't sign the papers for the house.",
+          "answer": "The buyers got cold feet and didn't sign the papers for the house.",
+          "ru": "Покупатели в последний момент испугались и не подписали документы на дом."
+        },
+        {
+          "text": "I always get cold ___ before I ask for a raise.",
+          "answer": "I always get cold feet before I ask for a raise.",
+          "ru": "Каждый раз, когда я собираюсь попросить о повышении, мне становится страшно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague agreed to speak at a big conference. Now, a week before it, she wants to cancel because she's afraid. Encourage her.",
+          "ru": "Коллега согласилась выступить на большой конференции. А теперь, за неделю, хочет отказаться: ей страшно. Подбодри её.",
+          "model": "Everyone gets cold feet before their first big talk. You know this topic better than anyone. Let's practice together tomorrow."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Did you ever plan something brave and then change your mind out of fear? What was it?",
+        "ru": "Бывало ли, что ты решился на смелый поступок, а потом испугался и передумал? Что это было?"
+      },
+      "examples": [
+        {
+          "en": "The investor got cold feet and pulled out.",
+          "ru": "Инвестор испугался и вышел из сделки."
+        },
+        {
+          "en": "Don't get cold feet now! We've paid for the tickets.",
+          "ru": "Только не вздумай теперь струсить! Билеты уже куплены."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.on-the-tip-of-my-tongue",
+      "kind": "idiom",
+      "form": "on the tip of my tongue",
+      "variants": [
+        "It's on the tip of my tongue",
+        "it was on the tip of my tongue",
+        "is on the tip of my tongue"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "You know the word but can't say it right now. A useful phrase when you're speaking English and need a second.",
+        "ru": "«Вертится на языке»: знаешь слово, но не можешь вспомнить прямо сейчас. Удобно, чтобы выиграть секунду, когда говоришь по-английски."
+      },
+      "cues": [
+        {
+          "en": "You're telling a friend about a movie. You know the actor's name very well, but you just can't say it at this moment.",
+          "ru": "Ты рассказываешь другу о фильме. Имя актёра ты отлично знаешь, но прямо сейчас никак не можешь его произнести.",
+          "answer": "What's his name? It's on the tip of my tongue!"
+        },
+        {
+          "en": "You're speaking English and suddenly forget a simple word. You almost have it. Ask the other person to wait a second.",
+          "ru": "Ты говоришь по-английски и вдруг забываешь простое слово. Ты вот-вот его вспомнишь. Попроси собеседника подождать секунду.",
+          "answer": "Give me a second. The word is on the tip of my tongue."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The name of that café is ___. It's something with “moon”.",
+          "answer": "The name of that café is on the tip of my tongue. It's something with “moon”.",
+          "ru": "Название этого кафе вертится у меня на языке. Что-то со словом moon."
+        },
+        {
+          "text": "The answer was on the tip of my ___, but the other team was faster.",
+          "answer": "The answer was on the tip of my tongue, but the other team was faster.",
+          "ru": "Ответ вертелся у меня на языке, но другая команда оказалась быстрее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In a technical interview, you're asked for the name of a design pattern. You can explain how it works, but the name won't come. Keep talking.",
+          "ru": "На техническом интервью спрашивают, как называется паттерн. Ты можешь объяснить, как он работает, но название не вспоминается. Не молчи.",
+          "model": "The name is on the tip of my tongue. Let me explain how it works: one object changes, and all the others get a notification."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which words or names do you often forget at the worst moment? What do you say then?",
+        "ru": "Какие слова или имена ты часто забываешь в самый неподходящий момент? Что тогда говоришь?"
+      },
+      "examples": [
+        {
+          "en": "Wait, don't tell me! It's on the tip of my tongue.",
+          "ru": "Стой, не подсказывай! На языке вертится."
+        },
+        {
+          "en": "Her last name is on the tip of my tongue.",
+          "ru": "Её фамилия вертится у меня на языке."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.beat-around-the-bush",
+      "kind": "idiom",
+      "form": "beat around the bush",
+      "variants": [
+        "beating around the bush",
+        "stop beating around the bush",
+        "beats around the bush",
+        "don't beat around the bush"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Talk a lot but avoid the main point. Mostly with a negative or stop: Stop beating around the bush. To a boss, it sounds rude.",
+        "ru": "«Ходить вокруг да около». Чаще с отрицанием или stop: Stop beating around the bush. Начальнику так говорить невежливо."
+      },
+      "cues": [
+        {
+          "en": "Your friend has been talking about the weather and his car for ten minutes. You see that he wants to ask for something. Push him in a friendly way.",
+          "ru": "Друг десять минут говорит о погоде и своей машине. Ты видишь, что он хочет о чём-то попросить. По-дружески поторопи его.",
+          "answer": "Stop beating around the bush. What do you need?"
+        },
+        {
+          "en": "You have bad news for your business partner: you're leaving. You don't want a long introduction. Start the conversation.",
+          "ru": "У тебя плохая новость для партнёра по бизнесу: ты уходишь. Долгих вступлений ты не хочешь. Начни разговор.",
+          "answer": "I won't beat around the bush: I'm leaving the company."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The doctor didn't ___. She told me to stop smoking that same day.",
+          "answer": "The doctor didn't beat around the bush. She told me to stop smoking that same day.",
+          "ru": "Врач не стала ходить вокруг да около. Она велела мне бросить курить в тот же день."
+        },
+        {
+          "text": "Politicians love to beat around the ___ when someone asks about money.",
+          "answer": "Politicians love to beat around the bush when someone asks about money.",
+          "ru": "Политики обожают юлить, когда их спрашивают о деньгах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A recruiter has been describing the friendly office and free fruit for five minutes, but you've asked about the salary twice. Be polite but clear.",
+          "ru": "Рекрутер пять минут расписывает дружный офис и бесплатные фрукты, а ты уже дважды спросил о зарплате. Будь вежлив, но говори прямо.",
+          "model": "It sounds like a great place. I don't want to beat around the bush, though: what's the salary range for this position?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you prefer people who speak directly or gently? How do you deliver bad news yourself?",
+        "ru": "Тебе больше нравится, когда говорят прямо или мягко? А как ты сам сообщаешь плохие новости?"
+      },
+      "examples": [
+        {
+          "en": "Don't beat around the bush. Did I fail?",
+          "ru": "Не тяни. Я провалился?"
+        },
+        {
+          "en": "He beat around the bush for an hour before he asked for a loan.",
+          "ru": "Он целый час ходил вокруг да около, а потом попросил в долг."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.hit-the-road",
+      "kind": "idiom",
+      "form": "hit the road",
+      "variants": ["hitting the road", "let's hit the road"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Leave, start a trip or go home. Friendly and informal: Time to hit the road. The past is also hit.",
+        "ru": "Отправляться в путь или уходить домой. Разговорное: Time to hit the road. Прошедшее тоже hit."
+      },
+      "cues": [
+        {
+          "en": "You're at your friends' country house. It's late, and you have a three-hour drive home. Say it's time to leave.",
+          "ru": "Вы у друзей на даче. Уже поздно, а до дома три часа езды. Скажи, что пора ехать.",
+          "answer": "It's getting late. We should hit the road."
+        },
+        {
+          "en": "You want to leave for the mountains before the morning traffic. Your family is still having breakfast. Hurry them up.",
+          "ru": "Вы хотите выехать в горы до утренних пробок. А семья ещё завтракает. Поторопи всех.",
+          "answer": "Come on, everyone! Let's hit the road before the traffic starts."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We ___ at five in the morning and saw the sunrise over the fields.",
+          "answer": "We hit the road at five in the morning and saw the sunrise over the fields.",
+          "ru": "Мы выехали в пять утра и увидели рассвет над полями."
+        },
+        {
+          "text": "The band is hitting the ___ again: thirty cities in two months.",
+          "answer": "The band is hitting the road again: thirty cities in two months.",
+          "ru": "Группа снова едет на гастроли: тридцать городов за два месяца."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After a team dinner, your colleagues want to stay for another hour, but you have an early release tomorrow. Leave without spoiling the mood.",
+          "ru": "После ужина командой коллеги хотят посидеть ещё часок, а у тебя завтра с утра релиз. Уйди так, чтобы не испортить настроение.",
+          "model": "This was great, guys, but I have to hit the road. We have an early release tomorrow. Have one more for me!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "You're about to leave for a long car trip. What do you take, and when do you start?",
+        "ru": "Ты собираешься в долгую поездку на машине. Что берёшь с собой и во сколько выезжаешь?"
+      },
+      "examples": [
+        {
+          "en": "Finish your coffee, and let's hit the road.",
+          "ru": "Допивай кофе, и поехали."
+        },
+        {
+          "en": "It's time for me to hit the road.",
+          "ru": "Мне пора в путь."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.keep-your-fingers-crossed",
+      "kind": "idiom",
+      "form": "Keep your fingers crossed",
+      "variants": [
+        "keep your fingers crossed for …",
+        "keeping my fingers crossed",
+        "I'll keep my fingers crossed",
+        "fingers crossed",
+        "I'm keeping my fingers crossed",
+        "keeping our fingers crossed"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Hope for good luck. For somebody: I'll keep my fingers crossed for you. A short version: Fingers crossed!",
+        "ru": "«Держать кулачки». За кого-то: I'll keep my fingers crossed for you. Коротко: Fingers crossed!"
+      },
+      "cues": [
+        {
+          "en": "Your friend has a final interview in an hour. Wish her luck and tell her that you'll be hoping for her.",
+          "ru": "У подруги через час финальное собеседование. Пожелай ей удачи и скажи, что будешь за неё болеть.",
+          "answer": "Good luck! I'll keep my fingers crossed for you."
+        },
+        {
+          "en": "You've applied for a visa, and the answer comes tomorrow. A colleague asks if you'll get it. You can only hope.",
+          "ru": "Ты подал на визу, ответ придёт завтра. Коллега спрашивает, дадут ли. Остаётся только надеяться.",
+          "answer": "I should hear back tomorrow. Fingers crossed!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The vet says our cat may get better this week. ___!",
+          "answer": "The vet says our cat may get better this week. Keep your fingers crossed!",
+          "ru": "Ветеринар говорит, что на этой неделе коту может стать лучше. Держите за нас кулачки!"
+        },
+        {
+          "text": "We're keeping our fingers ___ for good weather on the wedding day.",
+          "answer": "We're keeping our fingers crossed for good weather on the wedding day.",
+          "ru": "Скрестили пальцы и надеемся, что в день свадьбы будет хорошая погода."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've just sent the new version of your app to the store. The review can take a day, and the client is waiting. Update him with some hope.",
+          "ru": "Ты только что отправил новую версию приложения на проверку в магазин. Она может занять сутки, а клиент ждёт. Расскажи ему, как дела, и обнадёжь.",
+          "model": "We've sent it for review. Fingers crossed, it'll be in the store by tomorrow evening. I'll write to you as soon as it's there."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What are you hoping for right now? Ask a friend to hope together with you.",
+        "ru": "На что ты сейчас надеешься? Попроси друга поболеть за тебя."
+      },
+      "examples": [
+        {
+          "en": "My exam is at ten. Keep your fingers crossed!",
+          "ru": "Экзамен в десять. Держи за меня кулачки!"
+        },
+        {
+          "en": "Fingers crossed, the plane leaves on time.",
+          "ru": "Надеюсь, самолёт вылетит вовремя, тьфу-тьфу-тьфу."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.break-a-leg",
+      "kind": "idiom",
+      "form": "Break a leg!",
+      "variants": ["break a leg"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "“Good luck!” before a performance: a play, a concert, a talk. Not before surgery, sports or a flight: it sounds strange there.",
+        "ru": "«Ни пуха ни пера!» — перед выступлением: спектаклем, концертом, докладом. Перед операцией, матчем или полётом прозвучит странно."
+      },
+      "cues": [
+        {
+          "en": "Your sister is about to go on stage in a school play. Wish her a great performance, the way actors do.",
+          "ru": "Сестра вот-вот выйдет на сцену в школьном спектакле. Пожелай ей удачного выступления так, как это принято у актёров.",
+          "answer": "You look great! Break a leg!"
+        },
+        {
+          "en": "Your friend's band is playing its first big concert tonight. You can't come. Call him and wish him success.",
+          "ru": "Группа твоего друга сегодня даёт первый большой концерт. Прийти ты не можешь. Позвони и пожелай ему успеха.",
+          "answer": "I wish I could be there. Break a leg tonight!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There are three hundred people in the hall, and they're all waiting for you. ___!",
+          "answer": "There are three hundred people in the hall, and they're all waiting for you. Break a leg!",
+          "ru": "В зале триста человек, и все ждут тебя. Ни пуха ни пера!"
+        },
+        {
+          "text": "Everybody told me to break a ___ before my first stand-up show.",
+          "answer": "Everybody told me to break a leg before my first stand-up show.",
+          "ru": "Перед моим первым стендапом все желали мне ни пуха ни пера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate is going to give a talk about coroutines at a big meetup in ten minutes. He's walking back and forth. Support him.",
+          "ru": "Через десять минут коллега выступает на большом митапе с докладом о корутинах. Он ходит туда-сюда. Поддержи его.",
+          "model": "You've practiced this ten times, and your slides are great. Take a deep breath, and break a leg!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Your friend is performing in public today. What would you say before it starts?",
+        "ru": "Твой друг сегодня выступает на публике. Что ты скажешь ему перед началом?"
+      },
+      "examples": [
+        {
+          "en": "Break a leg, Anna! We're in the front row.",
+          "ru": "Ни пуха ни пера, Анна! Мы в первом ряду."
+        },
+        {
+          "en": "“I'm on in five minutes.” “Break a leg!”",
+          "ru": "«Мой выход через пять минут». — «Ни пуха ни пера!»"
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.not-my-cup-of-tea",
+      "kind": "idiom",
+      "form": "It's not my cup of tea",
+      "variants": [
+        "not my cup of tea",
+        "isn't my cup of tea",
+        "not really my cup of tea",
+        "not everyone's cup of tea",
+        "aren't my cup of tea",
+        "not her cup of tea",
+        "isn't everyone's cup of tea"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A polite way to say you don't like something. Almost always negative. It works for music, movies, sports, and even tea.",
+        "ru": "Вежливое «это не моё». Почти всегда с отрицанием. Подходит для музыки, кино, спорта и чего угодно ещё."
+      },
+      "cues": [
+        {
+          "en": "Friends invite you to an opera. You respect it, but it really isn't what you enjoy. Refuse politely.",
+          "ru": "Друзья зовут тебя в оперу. Ты относишься к ней с уважением, но удовольствия не получаешь. Вежливо откажись.",
+          "answer": "Thanks, but opera's not my cup of tea. Have fun!"
+        },
+        {
+          "en": "Your wife loves horror movies. She asks if you'd like to watch one with her. You'd choose a comedy any day.",
+          "ru": "Жена любит ужастики. Она спрашивает, посмотришь ли ты один вместе с ней. Ты бы всегда выбрал комедию.",
+          "answer": "Horror's really not my cup of tea. How about a comedy?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I tried golf twice, but ___. Too slow.",
+          "answer": "I tried golf twice, but it's not my cup of tea. Too slow.",
+          "ru": "Я дважды пробовал гольф, но это не моё. Слишком медленно."
+        },
+        {
+          "text": "His humor isn't everyone's cup of ___, but I laughed the whole evening.",
+          "answer": "His humor isn't everyone's cup of tea, but I laughed the whole evening.",
+          "ru": "Его юмор не всем по душе, но я смеялся весь вечер."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager suggests that you become a people manager. You love writing code, and endless meetings aren't for you. Decline and say what you'd like to do.",
+          "ru": "Начальник предлагает тебе стать руководителем. Ты любишь писать код, а бесконечные встречи не для тебя. Откажись и скажи, чем бы хотел заниматься.",
+          "model": "Thank you for thinking of me. To be honest, managing people isn't my cup of tea. I'd rather grow as a technical expert."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more politely.",
+            "ru": "Скажи повежливее."
+          },
+          "source": "I hate this kind of music.",
+          "model": "This kind of music is not my cup of tea."
+        }
+      ],
+      "own": {
+        "en": "What do many people love that you just don't enjoy? Say it politely.",
+        "ru": "Что многие обожают, а тебе просто не нравится? Скажи об этом вежливо."
+      },
+      "examples": [
+        {
+          "en": "Camping is not my cup of tea. I need a shower.",
+          "ru": "Палатки — это не моё. Мне нужен душ."
+        },
+        {
+          "en": "Reality shows are not my cup of tea.",
+          "ru": "Реалити-шоу — это не для меня."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.jump-to-conclusions",
+      "kind": "idiom",
+      "form": "jump to conclusions",
+      "variants": [
+        "jumping to conclusions",
+        "jumped to conclusions",
+        "jumps to conclusions",
+        "don't jump to conclusions",
+        "jump to a conclusion",
+        "jumped to the wrong conclusion"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Decide too fast, before you know the facts. Usually negative: Let's not jump to conclusions. Conclusions is plural here.",
+        "ru": "Делать поспешные выводы, не зная фактов. Чаще с отрицанием: Let's not jump to conclusions. Обычно во множественном числе."
+      },
+      "cues": [
+        {
+          "en": "Your wife sees a broken vase and blames the dog. But the window is open, and it's very windy. Ask her to check the facts first.",
+          "ru": "Жена видит разбитую вазу и винит собаку. Но открыто окно, а на улице сильный ветер. Попроси её сначала разобраться.",
+          "answer": "Let's not jump to conclusions. Maybe it was the wind."
+        },
+        {
+          "en": "A friend didn't answer your message for two hours, and you decided she was angry. In fact, she was at the dentist. Admit your mistake to her.",
+          "ru": "Подруга два часа не отвечала, и ты решил, что она обиделась. А она была у стоматолога. Признай свою ошибку.",
+          "answer": "I thought you were mad at me. Sorry, I jumped to conclusions."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't ___ just because he's late. The trains are a mess today.",
+          "answer": "Don't jump to conclusions just because he's late. The trains are a mess today.",
+          "ru": "Не делай поспешных выводов только потому, что он опаздывает. Поезда сегодня ходят как попало."
+        },
+        {
+          "text": "The police jumped to ___ and arrested the wrong man.",
+          "answer": "The police jumped to conclusions and arrested the wrong man.",
+          "ru": "Полиция поспешила с выводами и арестовала не того."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After your release, the number of orders dropped. The manager says your code is the reason. It's also a national holiday. Suggest looking at the data.",
+          "ru": "После твоего релиза упало число заказов. Менеджер говорит, что виноват твой код. Но сегодня ещё и национальный праздник. Предложи посмотреть на данные.",
+          "model": "I understand the concern, but let's not jump to conclusions. Today's a holiday. Can we compare it with the same day last year?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Remember a time you judged a person or situation too quickly. What was the truth?",
+        "ru": "Вспомни, как ты слишком быстро осудил человека или ситуацию. Как всё было на самом деле?"
+      },
+      "examples": [
+        {
+          "en": "You're jumping to conclusions. Ask her first.",
+          "ru": "Ты торопишься с выводами. Сначала спроси её."
+        },
+        {
+          "en": "One bad review? Let's not jump to conclusions.",
+          "ru": "Один плохой отзыв? Давайте не будем спешить с выводами."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.let-the-cat-out-of-the-bag",
+      "kind": "idiom",
+      "form": "let the cat out of the bag",
+      "variants": [
+        "lets the cat out of the bag",
+        "letting the cat out of the bag",
+        "the cat is out of the bag",
+        "the cat's out of the bag"
+      ],
+      "cefr": "C1",
+      "group": "recognition",
+      "why": "rare",
+      "rule": {
+        "en": "Tell a secret by accident. In everyday talk, people more often say I spoiled the surprise or The secret is out.",
+        "ru": "Случайно выдать секрет: «проболтаться». В обычной речи чаще скажут I spoiled the surprise или The secret is out."
+      },
+      "cues": [],
+      "clozes": [],
+      "situations": [],
+      "transforms": [],
+      "examples": [
+        {
+          "en": "We planned a surprise party, but Dad let the cat out of the bag.",
+          "ru": "Мы готовили вечеринку-сюрприз, но папа проболтался."
+        },
+        {
+          "en": "The cat's out of the bag: they're getting married.",
+          "ru": "Секрет раскрыт: они женятся."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.out-of-the-blue",
+      "kind": "idiom",
+      "form": "out of the blue",
+      "variants": ["completely out of the blue", "came out of the blue", "totally out of the blue"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Suddenly, when nobody expects it. It goes at the end or at the beginning: Out of the blue, she quit.",
+        "ru": "Ни с того ни с сего, как гром среди ясного неба. Стоит в конце или в начале: Out of the blue, she quit."
+      },
+      "cues": [
+        {
+          "en": "Your ex-classmate hasn't written for ten years, and yesterday he suddenly called and invited you to his wedding. Tell your wife.",
+          "ru": "Бывший одноклассник не писал десять лет, а вчера вдруг позвонил и пригласил на свадьбу. Расскажи жене.",
+          "answer": "Remember Artem? He called me out of the blue and invited us to his wedding!"
+        },
+        {
+          "en": "Everything was fine at work, and then one morning the boss announced that the office was closing. Nobody expected it. Tell a friend.",
+          "ru": "На работе всё было хорошо, и вдруг однажды утром начальник объявил, что офис закрывают. Никто этого не ждал. Расскажи другу.",
+          "answer": "It came out of the blue. One morning, he just said they were closing the office."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We were having dinner when, ___, she said she wanted to move to Iceland.",
+          "answer": "We were having dinner when, out of the blue, she said she wanted to move to Iceland.",
+          "ru": "Мы ужинали, и вдруг ни с того ни с сего она сказала, что хочет переехать в Исландию."
+        },
+        {
+          "text": "The job offer came completely out of the ___. I wasn't even looking.",
+          "answer": "The job offer came completely out of the blue. I wasn't even looking.",
+          "ru": "Предложение о работе свалилось как снег на голову. Я даже не искал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A client who was always happy suddenly wants to end the contract. Your director asks if there were any signs. There weren't. Answer and suggest a next step.",
+          "ru": "Клиент, который всегда был доволен, вдруг хочет расторгнуть договор. Директор спрашивает, были ли тревожные признаки. Их не было. Ответь и предложи, что делать.",
+          "model": "No, it came out of the blue. Last week, they were happy with everything. I'd like to call them today and ask what happened."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a surprise that you didn't expect at all: a call, a gift, a piece of news.",
+        "ru": "Расскажи о полной неожиданности: звонке, подарке или новости."
+      },
+      "examples": [
+        {
+          "en": "Out of the blue, my phone started speaking Spanish.",
+          "ru": "Ни с того ни с сего телефон заговорил со мной по-испански."
+        },
+        {
+          "en": "He proposed out of the blue, on a bus.",
+          "ru": "Он сделал предложение совершенно внезапно, в автобусе."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.speak-of-the-devil",
+      "kind": "idiom",
+      "form": "Speak of the devil",
+      "variants": ["speak of the devil"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Said when the person you're talking about suddenly appears or calls. It's a friendly joke, but use it only with people you know well.",
+        "ru": "«Лёгок на помине!» — когда появляется или звонит тот, о ком говорили. Дружеская шутка, но только со своими."
+      },
+      "cues": [
+        {
+          "en": "You and a friend are talking about Kevin, and at that very moment, he walks into the café. What do you say?",
+          "ru": "Вы с другом говорите о Кевине, и в эту самую секунду он входит в кафе. Что ты скажешь?",
+          "answer": "Speak of the devil! Kevin, we were just talking about you."
+        },
+        {
+          "en": "You're telling your wife that your mom hasn't called today. Your phone rings, and it's her. React.",
+          "ru": "Ты говоришь жене, что мама сегодня не звонила. Тут звонит телефон, и это она. Отреагируй.",
+          "answer": "Speak of the devil. It's Mom!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "“Has anyone seen Julia?” “___, here she comes!”",
+          "answer": "“Has anyone seen Julia?” “Speak of the devil, here she comes!”",
+          "ru": "«Кто-нибудь видел Юлю?» — «Лёгка на помине, вон она идёт!»"
+        },
+        {
+          "text": "Well, speak of the ___! We were just saying that you make the best pizza in town.",
+          "answer": "Well, speak of the devil! We were just saying that you make the best pizza in town.",
+          "ru": "О, лёгок на помине! Мы как раз говорили, что ты готовишь лучшую пиццу в городе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "On a call, the team is discussing a question that only the designer can answer. Suddenly she joins the meeting. Greet her and bring her into the talk.",
+          "ru": "На созвоне команда обсуждает вопрос, на который может ответить только дизайнер. И тут она подключается. Поприветствуй её и введи в разговор.",
+          "model": "Speak of the devil! Hi, Sofia. We were just wondering about the colors on the payment screen. Do you have a minute?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine: you're talking about a friend, and he suddenly appears. What do you say to him?",
+        "ru": "Представь: вы говорите о друге, и он вдруг появляется. Что ты ему скажешь?"
+      },
+      "examples": [
+        {
+          "en": "Speak of the devil! How was your trip, Ben?",
+          "ru": "Лёгок на помине! Как съездил, Бен?"
+        },
+        {
+          "en": "Oh, speak of the devil, he's calling me right now.",
+          "ru": "О, лёгок на помине, как раз звонит."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.dont-judge-a-book",
+      "kind": "idiom",
+      "form": "Don't judge a book by its cover",
+      "variants": [
+        "judge a book by its cover",
+        "you can't judge a book by its cover",
+        "never judge a book by its cover",
+        "judging a book by its cover",
+        "judged a book by its cover"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Don't decide what a person or thing is like only by how it looks. Works for people, places, food, and apps.",
+        "ru": "Не суди по внешнему виду: внешность обманчива. Годится о людях, местах, еде, приложениях."
+      },
+      "cues": [
+        {
+          "en": "Your friend doesn't want to go into a small café because the walls are ugly. You know the food there is fantastic. Convince him.",
+          "ru": "Друг не хочет заходить в маленькое кафе, потому что стены там облезлые. А ты знаешь, что кормят там потрясающе. Уговори его.",
+          "answer": "Don't judge a book by its cover. They have the best soup in town!"
+        },
+        {
+          "en": "Your mother is worried about your new neighbor: he has tattoos on his face. In fact, he's a kind children's doctor. Reassure her.",
+          "ru": "Маму тревожит твой новый сосед: у него татуировки на лице. На самом деле он добрейший детский врач. Успокой её.",
+          "answer": "You can't judge a book by its cover, Mom. He's a children's doctor."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "He wears old jeans and drives a rusty car, but he owns three hotels. ___.",
+          "answer": "He wears old jeans and drives a rusty car, but he owns three hotels. Don't judge a book by its cover.",
+          "ru": "Он ходит в старых джинсах и ездит на ржавой машине, но у него три отеля. Не суди по внешности."
+        },
+        {
+          "text": "The website looks like it's from 1998, but the prices are great. You can't judge a book by its ___.",
+          "answer": "The website looks like it's from 1998, but the prices are great. You can't judge a book by its cover.",
+          "ru": "Сайт выглядит как из 1998 года, но цены отличные. Внешность обманчива."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After an interview, your colleague wants to reject a candidate because his résumé looks boring and has typos. You were impressed by his answers. Defend him.",
+          "ru": "После собеседования коллега хочет отказать кандидату: резюме скучное и с опечатками. А тебя его ответы впечатлили. Заступись за него.",
+          "model": "Let's not judge a book by its cover. The résumé isn't great, but he solved the task faster than anyone else."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Whose looks once gave you the wrong idea? What was this person really like?",
+        "ru": "Чья внешность однажды ввела тебя в заблуждение? Каким этот человек оказался на самом деле?"
+      },
+      "examples": [
+        {
+          "en": "Never judge a book by its cover. That tiny car is really fast.",
+          "ru": "Внешность обманчива. Эта крошечная машинка очень быстрая."
+        },
+        {
+          "en": "I judged a book by its cover, and I was wrong.",
+          "ru": "Я судил по внешнему виду и ошибся."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.the-last-straw",
+      "kind": "idiom",
+      "form": "the last straw",
+      "variants": [
+        "That was the last straw",
+        "That's the last straw",
+        "was the last straw",
+        "it's the last straw",
+        "the final straw"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "The last bad thing in a series, after which you can't take it anymore. The final straw means the same.",
+        "ru": "«Последняя капля»: после неё терпение лопается. В английском — соломинка, а не капля. The final straw — то же самое."
+      },
+      "cues": [
+        {
+          "en": "Your neighbor had loud parties every night. Then he broke your mailbox, and you finally called the police. Explain why you did it that day.",
+          "ru": "Сосед каждую ночь устраивал шумные вечеринки. Потом сломал твой почтовый ящик, и ты наконец вызвал полицию. Объясни, почему именно тогда.",
+          "answer": "I was patient for months, but the mailbox was the last straw."
+        },
+        {
+          "en": "Your sister left her job. She'd worked without a raise for years, and then they canceled her vacation. Explain her decision to your parents.",
+          "ru": "Сестра ушла с работы. Годами ей не повышали зарплату, а потом ещё и отменили отпуск. Объясни родителям её решение.",
+          "answer": "They canceled her vacation, and that was the last straw."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The coffee was cold, the room was dirty, and when I saw a mouse, it was ___.",
+          "answer": "The coffee was cold, the room was dirty, and when I saw a mouse, it was the last straw.",
+          "ru": "Кофе был холодный, номер грязный, а когда я увидел мышь, это стало последней каплей."
+        },
+        {
+          "text": "He forgot our anniversary again. For me, that was the last ___.",
+          "answer": "He forgot our anniversary again. For me, that was the last straw.",
+          "ru": "Он опять забыл о нашей годовщине. Для меня это стало последней каплей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You use a cloud service at work. It was slow for months, and yesterday it lost your data. Convince the team lead that it's time to change it.",
+          "ru": "На работе вы пользуетесь облачным сервисом. Он месяцами тормозил, а вчера потерял ваши данные. Убеди тимлида, что пора его менять.",
+          "model": "We've been patient with this service, but losing our data was the last straw. I'd like to suggest two other options."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time when your patience ran out. What happened right before it?",
+        "ru": "Расскажи, как у тебя однажды лопнуло терпение. Что случилось перед этим?"
+      },
+      "examples": [
+        {
+          "en": "That's the last straw. I'm calling the manager.",
+          "ru": "Всё, моё терпение лопнуло. Зову менеджера."
+        },
+        {
+          "en": "The third delay was the last straw.",
+          "ru": "Третья задержка стала последней каплей."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.go-with-the-flow",
+      "kind": "idiom",
+      "form": "go with the flow",
+      "variants": [
+        "going with the flow",
+        "went with the flow",
+        "goes with the flow",
+        "just go with the flow"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Relax and accept what happens, without a strict plan. Usually positive: calm and flexible.",
+        "ru": "Не напрягаться и действовать по обстоятельствам. Обычно в хорошем смысле, а русское «плыть по течению» часто звучит как упрёк."
+      },
+      "cues": [
+        {
+          "en": "You're on vacation with friends. One asks for the exact plan for tomorrow, hour by hour. You prefer to relax and see what happens.",
+          "ru": "Ты с друзьями в отпуске. Один просит точный план на завтра, по часам. Ты предпочитаешь расслабиться и посмотреть, как пойдёт.",
+          "answer": "We're on vacation! Let's just go with the flow."
+        },
+        {
+          "en": "Your friend is having his first dance class and is worried that he doesn't know the steps. Tell him not to think and to move with the music and the others.",
+          "ru": "Друг пришёл на первый урок танцев и переживает, что не знает движений. Скажи ему не думать, а двигаться под музыку вместе со всеми.",
+          "answer": "Don't think too much. Just go with the flow!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I used to plan every minute of my trips, but now I ___.",
+          "answer": "I used to plan every minute of my trips, but now I go with the flow.",
+          "ru": "Раньше я планировал каждую минуту поездки, а теперь действую по настроению."
+        },
+        {
+          "text": "She never argues about where to eat. She just goes with the ___.",
+          "answer": "She never argues about where to eat. She just goes with the flow.",
+          "ru": "Она никогда не спорит, куда пойти поесть. Ей всё подходит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're asked in an interview how you react when priorities change in the middle of a sprint. You stay calm, but you want to know the reason. Answer.",
+          "ru": "На собеседовании спрашивают, как ты реагируешь, когда приоритеты меняются посреди спринта. Ты остаёшься спокоен, но хочешь знать причину. Ответь.",
+          "model": "I can go with the flow, because changes are normal. But I always ask why the priority has changed, so we don't lose the bigger goal."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you like to plan everything, or do you prefer to see how things go? Give an example.",
+        "ru": "Ты любишь всё планировать или смотришь по ситуации? Приведи пример."
+      },
+      "examples": [
+        {
+          "en": "With small kids, you learn to go with the flow.",
+          "ru": "С маленькими детьми учишься подстраиваться под обстоятельства."
+        },
+        {
+          "en": "We had no plan. We just went with the flow.",
+          "ru": "Плана у нас не было. Просто смотрели, как пойдёт."
+        }
+      ]
+    },
+    {
+      "id": "everyday-idioms.easier-said-than-done",
+      "kind": "idiom",
+      "form": "Easier said than done",
+      "variants": ["easier said than done", "That's easier said than done", "it's easier said than done"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Good advice, but hard to follow. A typical answer to simple advice: That's easier said than done.",
+        "ru": "«Легко сказать…» Типичный ответ на простой совет: That's easier said than done."
+      },
+      "cues": [
+        {
+          "en": "You can't sleep because of stress. Your friend's advice is simple: “Just stop thinking about work!” Answer him.",
+          "ru": "Ты не спишь из-за стресса. Совет друга прост: «Просто перестань думать о работе!» Ответь ему.",
+          "answer": "Easier said than done! My brain never stops."
+        },
+        {
+          "en": "Your doctor tells you to give up sugar completely. You love desserts, and your wife is a baker. React.",
+          "ru": "Врач велит полностью отказаться от сахара. Ты обожаешь десерты, а жена у тебя — кондитер. Отреагируй.",
+          "answer": "That's easier said than done. My wife makes cakes for a living!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "“Just be yourself at the interview.” “___. My hands are shaking.”",
+          "answer": "“Just be yourself at the interview.” “Easier said than done. My hands are shaking.”",
+          "ru": "«Просто будь собой на собеседовании». — «Легко сказать. У меня руки трясутся»."
+        },
+        {
+          "text": "Saving ten percent of your salary is a great idea, but it's easier ___ than done.",
+          "answer": "Saving ten percent of your salary is a great idea, but it's easier said than done.",
+          "ru": "Откладывать десять процентов зарплаты — отличная идея, но легче сказать, чем сделать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The manager suggests: “Let's just rewrite the old module this week!” It's ten years old and has no tests. Show him that it's not so simple.",
+          "ru": "Менеджер предлагает: «Давайте просто перепишем старый модуль на этой неделе!» Ему десять лет, и тестов нет. Покажи, что всё не так просто.",
+          "model": "That's easier said than done. The code is ten years old, and there are no tests. We need at least a month."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What good advice do you often hear but find hard to follow?",
+        "ru": "Какой хороший совет ты часто слышишь, но следовать ему трудно?"
+      },
+      "examples": [
+        {
+          "en": "“Relax!” “Easier said than done.”",
+          "ru": "«Расслабься!» — «Легко сказать»."
+        },
+        {
+          "en": "Learning to say no is easier said than done.",
+          "ru": "Научиться отказывать легче на словах, чем на деле."
+        }
+      ]
+    }
+  ]
+}

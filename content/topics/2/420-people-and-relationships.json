@@ -1,0 +1,1510 @@
+{
+  "id": "people-and-relationships",
+  "stage": 2,
+  "order": 420,
+  "title": {
+    "en": "People and relationships",
+    "ru": "Люди и отношения"
+  },
+  "benefit": {
+    "en": "Describe friends, family, and coworkers, tell how you met, and say who you admire and who drives you crazy.",
+    "ru": "Описать друзей, родных и коллег, рассказать, как вы познакомились, кем ты восхищаешься и кто тебя бесит."
+  },
+  "items": [
+    {
+      "id": "people-and-relationships.get-to-know",
+      "kind": "pattern",
+      "form": "get to know …",
+      "variants": ["got to know …", "getting to know …", "get to know"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A process: you learn more about a person step by step. The first moment is meet: I met her in May and got to know her over the summer.",
+        "ru": "Это процесс: узнаёшь человека постепенно. Первая встреча — meet: I met her in May and got to know her over the summer."
+      },
+      "cues": [
+        {
+          "en": "You thought your new coworker was cold. After a few lunches together, you see that he's really funny. Tell a friend how your opinion changed.",
+          "ru": "Новый коллега казался тебе холодным. После нескольких совместных обедов ты видишь, что он очень смешной. Расскажи другу, как изменилось твоё мнение.",
+          "answer": "He seemed cold at first, but he's really funny once you get to know him."
+        },
+        {
+          "en": "You like a woman from your yoga class. You'd like to learn more about her, so you invite her for coffee. What do you say?",
+          "ru": "Тебе нравится девушка с йоги. Ты хочешь узнать о ней побольше и зовёшь её на кофе. Что ты скажешь?",
+          "answer": "I'd love to get to know you better. Do you want to grab a coffee?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The best way to ___ a city is to walk around without a plan.",
+          "answer": "The best way to get to know a city is to walk around without a plan.",
+          "ru": "Лучший способ узнать город — гулять по нему без плана."
+        },
+        {
+          "text": "We got to ___ our neighbors during the blackout, when everyone came out with candles.",
+          "answer": "We got to know our neighbors during the blackout, when everyone came out with candles.",
+          "ru": "С соседями мы познакомились поближе, когда отключили свет и все вышли со свечами."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're starting as a team lead for six people you've never met. Your manager asks what you'll do in the first weeks. Answer.",
+          "ru": "Ты становишься тимлидом шести человек, с которыми раньше не встречался. Менеджер спрашивает, чем ты займёшься в первые недели. Ответь.",
+          "model": "First, I'd like to get to know everyone. I'll have a one-on-one with each person and ask what works and what doesn't."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a close friend. How did you learn more about each other in the beginning?",
+        "ru": "Вспомни близкого друга. Как вы узнавали друг друга поначалу?"
+      },
+      "examples": [
+        {
+          "en": "I got to know him on a business trip.",
+          "ru": "Мы с ним сблизились в командировке."
+        },
+        {
+          "en": "It takes time to get to know people.",
+          "ru": "Чтобы узнать людей, нужно время."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.have-a-lot-in-common",
+      "kind": "collocation",
+      "form": "have a lot in common",
+      "variants": [
+        "had a lot in common",
+        "has a lot in common",
+        "have so much in common",
+        "have nothing in common",
+        "had nothing in common",
+        "don't have much in common",
+        "have a lot in common with …",
+        "has a lot in common with …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Have similar interests or experience. With a person: I have a lot in common with her. The opposite: We have nothing in common.",
+        "ru": "Иметь общие интересы или опыт. С кем — with: I have a lot in common with her. Наоборот: We have nothing in common."
+      },
+      "cues": [
+        {
+          "en": "You and your new roommate both love chess, hiking, and old movies. Tell your sister why you're happy with him.",
+          "ru": "Вы с новым соседом по квартире оба любите шахматы, походы и старое кино. Скажи сестре, почему ты им доволен.",
+          "answer": "He's great! We have a lot in common."
+        },
+        {
+          "en": "You went on a date. She loves clubs and shopping, and you love books and silence. A friend asks why there won't be a second date.",
+          "ru": "Ты был на свидании. Она любит клубы и шопинг, а ты — книги и тишину. Друг спрашивает, почему второго свидания не будет.",
+          "answer": "She's nice, but we have nothing in common."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My wife and her sister look alike, but they don't ___.",
+          "answer": "My wife and her sister look alike, but they don't have much in common.",
+          "ru": "Моя жена и её сестра похожи внешне, но общего у них мало."
+        },
+        {
+          "text": "Cooking has a lot in ___ with programming: you follow steps, and one small mistake ruins everything.",
+          "answer": "Cooking has a lot in common with programming: you follow steps, and one small mistake ruins everything.",
+          "ru": "У кулинарии много общего с программированием: действуешь по шагам, и одна маленькая ошибка всё портит."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a conference, you've been talking to a developer from Brazil for an hour. You both have twins, both write Kotlin, and both play the guitar. Say goodbye and stay friends.",
+          "ru": "На конференции ты час проговорил с разработчиком из Бразилии. У вас обоих двойняшки, оба пишете на Kotlin и играете на гитаре. Попрощайся так, чтобы продолжить дружбу.",
+          "model": "It was so nice to meet you. We have a lot in common! Let's exchange numbers."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who are you most similar to: a friend, a relative or a coworker? What do you share?",
+        "ru": "На кого ты больше всего похож: на друга, родственника или коллегу? Что вас объединяет?"
+      },
+      "examples": [
+        {
+          "en": "You two should meet. You have a lot in common.",
+          "ru": "Вам надо познакомиться. У вас много общего."
+        },
+        {
+          "en": "I have a lot in common with my boss: we both hate meetings.",
+          "ru": "У нас с начальником много общего: оба ненавидим встречи."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.we-go-way-back",
+      "kind": "idiom",
+      "form": "We go way back",
+      "variants": ["go way back", "they go way back", "Anna and I go way back", "goes way back"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "We've known each other for a very long time. Always in the present: We go way back.",
+        "ru": "«Мы знакомы сто лет». Всегда в настоящем времени: We go way back."
+      },
+      "cues": [
+        {
+          "en": "You hug the owner of a restaurant like a brother. Your date is surprised. You two went to kindergarten together. Explain.",
+          "ru": "Ты обнимаешь владельца ресторана как брата. Твоя спутница удивлена. Вы с ним ходили в один детский сад. Объясни.",
+          "answer": "This is Max. We go way back. We were in kindergarten together!"
+        },
+        {
+          "en": "A recruiter asks if you know her candidate. You've been friends with him since your first year at university, fifteen years ago.",
+          "ru": "Рекрутер спрашивает, знаешь ли ты её кандидата. Вы дружите с первого курса, уже пятнадцать лет.",
+          "answer": "Yes, Daniel and I go way back. We met in our first year of college."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Of course I trust her with my keys. ___.",
+          "answer": "Of course I trust her with my keys. We go way back.",
+          "ru": "Конечно, я доверяю ей ключи. Мы знакомы сто лет."
+        },
+        {
+          "text": "My dad and our dentist go way ___. They were in the army together.",
+          "answer": "My dad and our dentist go way back. They were in the army together.",
+          "ru": "Папа и наш стоматолог знакомы с незапамятных времён. Они вместе служили в армии."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your new manager and your old team lead are laughing like old friends. A colleague asks how they know each other. They worked at their first company together twenty years ago.",
+          "ru": "Новый менеджер и ваш старый тимлид смеются как давние друзья. Коллега спрашивает, откуда они друг друга знают. Двадцать лет назад они вместе работали в своей первой компании.",
+          "model": "Oh, they go way back. They started at the same company twenty years ago."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who have you known the longest, except your family? How did you meet?",
+        "ru": "Кого, кроме родных, ты знаешь дольше всех? Как вы познакомились?"
+      },
+      "examples": [
+        {
+          "en": "Be nice to him. We go way back.",
+          "ru": "Будь с ним поласковее. Мы знакомы сто лет."
+        },
+        {
+          "en": "Our families go way back.",
+          "ru": "Наши семьи дружат с давних пор."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.keep-in-touch",
+      "kind": "collocation",
+      "form": "keep in touch",
+      "variants": [
+        "kept in touch",
+        "keeping in touch",
+        "keeps in touch",
+        "stay in touch",
+        "stayed in touch",
+        "keep in touch with …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Continue to call or write to each other. Stay in touch means the same. With a person: keep in touch with old friends.",
+        "ru": "Не терять связь. То же самое — stay in touch. С кем — with: keep in touch with old friends."
+      },
+      "cues": [
+        {
+          "en": "It's your last day at the company. You like your colleagues and want to hear from them after you leave. Say goodbye.",
+          "ru": "Твой последний день в компании. Коллеги тебе нравятся, и ты хочешь общаться с ними и дальше. Попрощайся.",
+          "answer": "I'm going to miss you all. Let's keep in touch!"
+        },
+        {
+          "en": "Your best friend moved to Canada five years ago. Someone asks if you still talk. Yes, every Sunday by video.",
+          "ru": "Лучший друг пять лет назад уехал в Канаду. Тебя спрашивают, общаетесь ли вы. Да, каждое воскресенье по видео.",
+          "answer": "Yes, we keep in touch. We have a video call every Sunday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I still ___ my first English teacher. She sends me a card every New Year.",
+          "answer": "I still keep in touch with my first English teacher. She sends me a card every New Year.",
+          "ru": "Я до сих пор общаюсь со своей первой учительницей английского. Каждый Новый год она присылает мне открытку."
+        },
+        {
+          "text": "We promised to stay in ___, but after a year, nobody was writing anymore.",
+          "answer": "We promised to stay in touch, but after a year, nobody was writing anymore.",
+          "ru": "Мы обещали не теряться, но через год уже никто никому не писал."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You didn't get the job, but the interviewer was friendly and said there may be another position in spring. End the call well.",
+          "ru": "На работу тебя не взяли, но интервьюер был приветлив и сказал, что весной может открыться другая вакансия. Хорошо закончи разговор.",
+          "model": "Thank you for being so honest. I'd love to keep in touch, so please write to me if something opens up in spring."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which old friends or colleagues do you still talk to? How often, and where?",
+        "ru": "С кем из старых друзей или коллег ты до сих пор общаешься? Как часто и где?"
+      },
+      "examples": [
+        {
+          "en": "Have a safe flight, and keep in touch!",
+          "ru": "Хорошего полёта, и не пропадай!"
+        },
+        {
+          "en": "We've kept in touch since school.",
+          "ru": "Мы общаемся ещё со школы."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.lose-touch",
+      "kind": "collocation",
+      "form": "lose touch",
+      "variants": ["lost touch", "losing touch", "lost touch with …", "lose touch with …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Slowly stop talking to somebody. Nobody is angry; life just goes on. With a person: We lost touch, or I lost touch with him.",
+        "ru": "Постепенно перестать общаться, без ссоры. We lost touch или с with: I lost touch with him."
+      },
+      "cues": [
+        {
+          "en": "Someone asks about your best friend from school. You used to write to each other, then less and less, and now you don't even have his number.",
+          "ru": "Тебя спрашивают о лучшем школьном друге. Сначала вы переписывались, потом всё реже, и теперь у тебя нет даже его номера.",
+          "answer": "We lost touch after school. I don't even have his number."
+        },
+        {
+          "en": "Your friend is moving abroad, and you're afraid that you'll slowly stop talking. Tell her that you don't want this.",
+          "ru": "Подруга уезжает за границу, и ты боишься, что вы постепенно перестанете общаться. Скажи ей, что не хочешь этого.",
+          "answer": "Let's call each other every month. I don't want to lose touch."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "After my grandparents sold the house, we ___ everyone from that village.",
+          "answer": "After my grandparents sold the house, we lost touch with everyone from that village.",
+          "ru": "Когда бабушка с дедушкой продали дом, мы растеряли связь со всеми из той деревни."
+        },
+        {
+          "text": "It's so easy to lose ___ with people when you have small kids and no free time.",
+          "answer": "It's so easy to lose touch with people when you have small kids and no free time.",
+          "ru": "Так легко растерять друзей, когда у тебя маленькие дети и нет свободного времени."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A former colleague calls you after six years of silence: he invites you to join his startup. You're glad to hear his voice. Answer him.",
+          "ru": "После шести лет молчания звонит бывший коллега: он зовёт тебя в свой стартап. Ты рад его слышать. Ответь.",
+          "model": "Oleg! It's so good to hear from you. I'm sorry we lost touch. Tell me everything about the startup!"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it shorter.",
+            "ru": "Скажи короче."
+          },
+          "source": "We used to talk every week, but little by little we stopped.",
+          "model": "We lost touch."
+        }
+      ],
+      "own": {
+        "en": "Is there someone you no longer talk to but would like to find again? Who is it?",
+        "ru": "Есть ли человек, с которым вы больше не общаетесь, но которого тебе хотелось бы найти? Кто это?"
+      },
+      "examples": [
+        {
+          "en": "They lost touch when she got married.",
+          "ru": "Они перестали общаться, когда она вышла замуж."
+        },
+        {
+          "en": "I lost touch with most of my classmates.",
+          "ru": "С большинством одноклассников я потерял связь."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.get-on-my-nerves",
+      "kind": "idiom",
+      "form": "get on my nerves",
+      "variants": [
+        "gets on my nerves",
+        "getting on my nerves",
+        "got on my nerves",
+        "get on … nerves",
+        "gets on … nerves",
+        "getting on … nerves"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Annoy somebody, usually because it happens again and again. Change the person: gets on her nerves. It's informal, so be careful at work.",
+        "ru": "Раздражать, действовать на нервы, обычно раз за разом. Меняй, кому: gets on her nerves. Выражение разговорное, на работе с ним осторожнее."
+      },
+      "cues": [
+        {
+          "en": "Your roommate whistles the same song all day long. You can't stand it anymore. Tell a friend.",
+          "ru": "Сосед по комнате целыми днями насвистывает одну и ту же песню. Ты больше не можешь. Пожалуйся другу.",
+          "answer": "He whistles all day. It's really getting on my nerves."
+        },
+        {
+          "en": "Your girlfriend looks annoyed while you're clicking your pen. Ask her if it bothers her.",
+          "ru": "Ты щёлкаешь ручкой, и твоя девушка, кажется, злится. Спроси, не раздражает ли её это.",
+          "answer": "Sorry, is my pen getting on your nerves?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "That car alarm has been going off since six, and it's ___.",
+          "answer": "That car alarm has been going off since six, and it's getting on my nerves.",
+          "ru": "Эта сигнализация орёт с шести утра и действует мне на нервы."
+        },
+        {
+          "text": "I love my brother, but after two days together, he gets on my ___.",
+          "answer": "I love my brother, but after two days together, he gets on my nerves.",
+          "ru": "Я люблю брата, но после двух дней вместе он начинает меня бесить."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague sends you a message, then calls, and then comes to your desk with the same question. Complain to a friend, but be fair to the colleague.",
+          "ru": "Коллега пишет тебе, потом звонит, а потом подходит к столу с тем же вопросом. Пожалуйся другу, но будь справедлив к коллеге.",
+          "model": "She's a good person, but she gets on my nerves sometimes. She asks me everything three times."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What small everyday things annoy you the most?",
+        "ru": "Какие бытовые мелочи раздражают тебя больше всего?"
+      },
+      "examples": [
+        {
+          "en": "His jokes get on everyone's nerves.",
+          "ru": "Его шутки всем действуют на нервы."
+        },
+        {
+          "en": "Turn that music down. It's getting on my nerves.",
+          "ru": "Сделай музыку потише. Она действует мне на нервы."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.make-friends",
+      "kind": "collocation",
+      "form": "make friends",
+      "variants": [
+        "made friends",
+        "making friends",
+        "makes friends",
+        "make friends with …",
+        "made friends with …",
+        "make new friends",
+        "made a lot of friends",
+        "make a lot of friends"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Always plural, no article: make friends. With one person too: I made friends with a guy from Spain. Not “find friends”.",
+        "ru": "Всегда во множественном числе и без артикля: make friends. Даже с одним человеком: I made friends with a guy from Spain. Не find friends."
+      },
+      "cues": [
+        {
+          "en": "Your son was afraid of his new school. On the first day, he already played soccer with three boys. Tell your wife the good news.",
+          "ru": "Сын боялся идти в новую школу. А в первый же день играл в футбол с тремя мальчиками. Поделись новостью с женой.",
+          "answer": "Guess what? He's already made friends with three boys!"
+        },
+        {
+          "en": "You moved to a new city and don't know anyone. Ask a neighbor for advice: where can you meet people?",
+          "ru": "Ты переехал в другой город и никого не знаешь. Спроси совета у соседа: где можно с кем-нибудь познакомиться?",
+          "answer": "I'm new here. What's a good place to make friends?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Working from home is great, but it's hard to ___ when you never see your team.",
+          "answer": "Working from home is great, but it's hard to make friends when you never see your team.",
+          "ru": "Работать из дома здорово, но трудно подружиться, если никогда не видишь команду."
+        },
+        {
+          "text": "Our dog made ___ with the neighbor's cat, and now they sleep together.",
+          "answer": "Our dog made friends with the neighbor's cat, and now they sleep together.",
+          "ru": "Наш пёс подружился с соседской кошкой, и теперь они спят вместе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A foreign colleague has been in your city for a month and feels lonely. Give her two ideas on how to meet people.",
+          "ru": "Иностранная коллега месяц живёт в твоём городе, и ей одиноко. Подскажи ей два способа познакомиться с людьми.",
+          "model": "It's easy to make friends at the climbing gym, and there's a board game night every Thursday. Want to come with me?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is it easy for you to meet new people? Where did you meet your last new friend?",
+        "ru": "Легко ли тебе знакомиться с людьми? Где ты встретил своего последнего нового друга?"
+      },
+      "examples": [
+        {
+          "en": "I've made a lot of friends through running.",
+          "ru": "Благодаря бегу я завёл много друзей."
+        },
+        {
+          "en": "Kids make friends in five minutes.",
+          "ru": "Дети заводят друзей за пять минут."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.hit-it-off",
+      "kind": "idiom",
+      "form": "hit it off",
+      "variants": [
+        "hit it off right away",
+        "hit it off with …",
+        "hitting it off",
+        "really hit it off",
+        "didn't hit it off"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Like each other from the first minutes. The past is also hit: We hit it off right away. With a person: I hit it off with her brother.",
+        "ru": "Сразу найти общий язык. Прошедшее тоже hit: We hit it off right away. С кем — with: I hit it off with her brother."
+      },
+      "cues": [
+        {
+          "en": "You met your best friend on a train. You liked each other from the first minute and talked for six hours. Tell how it was.",
+          "ru": "Лучшего друга ты встретил в поезде. Вы понравились друг другу с первой минуты и проговорили шесть часов. Расскажи, как это было.",
+          "answer": "We met on a train and hit it off right away. We talked for six hours!"
+        },
+        {
+          "en": "You set up a dinner for two single friends, but they sat in silence all evening. Your wife asks how it went.",
+          "ru": "Ты устроил ужин для двух одиноких друзей, но они весь вечер промолчали. Жена спрашивает, как всё прошло.",
+          "answer": "Not great. They didn't hit it off at all."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I was nervous about meeting her parents, but we ___, and her dad showed me his whole fishing collection.",
+          "answer": "I was nervous about meeting her parents, but we hit it off, and her dad showed me his whole fishing collection.",
+          "ru": "Я боялся знакомиться с её родителями, но мы сразу поладили, и её отец показал мне всю свою рыболовную коллекцию."
+        },
+        {
+          "text": "I didn't expect my dog and your cat to hit ___ like that.",
+          "answer": "I didn't expect my dog and your cat to hit it off like that.",
+          "ru": "Не ожидал, что мой пёс и твоя кошка так подружатся."
+        }
+      ],
+      "situations": [
+        {
+          "en": "After the final interview, your friend asks about your future manager. You had the same sense of humor, and an hour passed like ten minutes. Describe it.",
+          "ru": "После финального собеседования друг спрашивает о твоём будущем начальнике. У вас одинаковое чувство юмора, и час пролетел как десять минут. Расскажи.",
+          "model": "I think it went well. The manager and I really hit it off. We laughed a lot, and an hour felt like ten minutes."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of someone you liked right from the start. What helped you two connect?",
+        "ru": "Вспомни человека, который понравился тебе сразу. Что помогло вам сойтись?"
+      },
+      "examples": [
+        {
+          "en": "They hit it off at my birthday party.",
+          "ru": "Они сразу понравились друг другу на моём дне рождения."
+        },
+        {
+          "en": "I hit it off with my new neighbors.",
+          "ru": "Мы с новыми соседями сразу поладили."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.good-with-people",
+      "kind": "collocation",
+      "form": "good with people",
+      "variants": [
+        "great with people",
+        "good with kids",
+        "great with kids",
+        "really good with people",
+        "good with animals",
+        "not very good with people",
+        "amazingly good with animals"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Good with + people, kids, animals, numbers, money. For activities, it's good at: good at cooking.",
+        "ru": "Good with — о людях, детях, животных, цифрах, деньгах: «умеет обращаться». О занятиях — good at: good at cooking."
+      },
+      "cues": [
+        {
+          "en": "Your team needs someone to talk to customers. Suggest Lena: she's friendly, patient, and always finds the right words.",
+          "ru": "Команде нужен человек для общения с клиентами. Предложи Лену: она приветливая, терпеливая и всегда находит нужные слова.",
+          "answer": "Let's ask Lena. She's really good with people."
+        },
+        {
+          "en": "You're looking for a babysitter. Your friend's sister has worked at a summer camp for years, and children love her. Recommend her to your wife.",
+          "ru": "Вам нужна няня. Сестра твоего друга много лет работает в летнем лагере, и дети её обожают. Посоветуй её жене.",
+          "answer": "What about Kate? She's great with kids."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A good nurse has to be ___, not just know medicine.",
+          "answer": "A good nurse has to be good with people, not just know medicine.",
+          "ru": "Хорошая медсестра должна уметь ладить с людьми, а не только разбираться в медицине."
+        },
+        {
+          "text": "He's shy at parties, but he's amazingly good ___ animals.",
+          "answer": "He's shy at parties, but he's amazingly good with animals.",
+          "ru": "На вечеринках он стесняется, зато с животными ладит поразительно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer says the role includes a lot of meetings with clients. She asks if it's a problem for a developer. For you, it's a plus. Explain.",
+          "ru": "Интервьюер говорит, что на этой позиции много встреч с клиентами, и спрашивает, не проблема ли это для разработчика. Для тебя это плюс. Объясни.",
+          "model": "Not at all. I'm good with people, and I like explaining technical things in simple words."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who in your family or team finds a common language with anybody? How do they do it?",
+        "ru": "Кто в твоей семье или команде с кем угодно найдёт общий язык? Как это у него получается?"
+      },
+      "examples": [
+        {
+          "en": "You should be a teacher. You're so good with kids.",
+          "ru": "Тебе бы учителем работать. Ты так здорово ладишь с детьми."
+        },
+        {
+          "en": "She's good with people but bad with numbers.",
+          "ru": "С людьми она ладит, а с цифрами нет."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.easygoing",
+      "kind": "collocation",
+      "form": "easygoing",
+      "variants": ["easy-going", "pretty easygoing", "so easygoing", "really easygoing"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Relaxed, not easily angry or worried. It's always positive. Also spelled easy-going.",
+        "ru": "Лёгкий в общении, спокойный, не заводится по пустякам. Всегда похвала. Пишут и easy-going."
+      },
+      "cues": [
+        {
+          "en": "A new hire asks what your boss is like. He never shouts, doesn't get angry about small things, and is relaxed about working hours.",
+          "ru": "Новенький спрашивает, какой у вас начальник. Он никогда не кричит, не злится по мелочам и спокойно относится к графику.",
+          "answer": "Don't worry, he's pretty easygoing."
+        },
+        {
+          "en": "You're looking for a travel partner for a two-week trip. You want someone relaxed who won't be upset if plans change. Describe the ideal person.",
+          "ru": "Ты ищешь попутчика на двухнедельную поездку. Нужен спокойный человек, который не расстроится, если планы изменятся. Опиши его.",
+          "answer": "I need someone easygoing, because our plans will change every day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My husband is ___: whatever I choose for dinner, he's happy.",
+          "answer": "My husband is easygoing: whatever I choose for dinner, he's happy.",
+          "ru": "С мужем легко: что бы я ни выбрала на ужин, он доволен."
+        },
+        {
+          "text": "She was strict with us as a mom, but she's a really ___ grandma.",
+          "answer": "She was strict with us as a mom, but she's a really easygoing grandma.",
+          "ru": "С нами мама была строгой, зато бабушка из неё очень добродушная."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview, you're asked how your colleagues would describe you. They'd say you're calm and easy to work with, but serious about quality. Answer.",
+          "ru": "На собеседовании спрашивают, как бы тебя описали коллеги. Они бы сказали, что ты спокойный и с тобой легко работать, но к качеству ты относишься серьёзно. Ответь.",
+          "model": "They'd probably say I'm easygoing and calm. But when it comes to quality, I can be pretty strict."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Are you usually relaxed or do you worry about details? What would your friends say?",
+        "ru": "Ты обычно расслаблен или переживаешь из-за мелочей? Что сказали бы друзья?"
+      },
+      "examples": [
+        {
+          "en": "The whole team is friendly and easygoing.",
+          "ru": "Вся команда дружелюбная, с ними легко."
+        },
+        {
+          "en": "He's easygoing until you touch his guitar.",
+          "ru": "Он спокойный человек, пока не тронешь его гитару."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.down-to-earth",
+      "kind": "collocation",
+      "form": "down-to-earth",
+      "variants": ["down to earth", "so down-to-earth", "very down-to-earth", "really down-to-earth"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Simple, practical, and friendly; doesn't act important. A compliment, especially about rich, famous or senior people.",
+        "ru": "Простой, без звёздности, приземлённый в хорошем смысле. Комплимент, особенно известному, богатому человеку или начальнику."
+      },
+      "cues": [
+        {
+          "en": "You met a famous actor at a party. He talked to you like an old neighbor and even helped with the dishes. Describe him.",
+          "ru": "На вечеринке ты познакомился с известным актёром. Он болтал с тобой, как старый сосед, и даже помог помыть посуду. Опиши его.",
+          "answer": "He's so down-to-earth! He even helped with the dishes."
+        },
+        {
+          "en": "The director of your company eats in the common kitchen and knows everybody's name. A friend asks if she acts like a big boss.",
+          "ru": "Директор твоей компании ест на общей кухне и знает всех по имени. Друг спрашивает, не строит ли она из себя большую начальницу.",
+          "answer": "Not at all. She's very down-to-earth."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "They're millionaires, but they're ___: they drive an old car and grow their own tomatoes.",
+          "answer": "They're millionaires, but they're down-to-earth: they drive an old car and grow their own tomatoes.",
+          "ru": "Они миллионеры, но люди простые: ездят на старой машине и выращивают помидоры."
+        },
+        {
+          "text": "I expected a star with bodyguards, but she was really down to ___.",
+          "answer": "I expected a star with bodyguards, but she was really down to earth.",
+          "ru": "Я ожидал увидеть звезду с охраной, а она оказалась совсем простой в общении."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You've been to a talk by a well-known Android expert. Afterward, he spent an hour answering beginners' questions. Tell your team about him.",
+          "ru": "Ты был на докладе известного эксперта по Android. После доклада он час отвечал на вопросы новичков. Расскажи о нём команде.",
+          "model": "The talk was great, and he's really down-to-earth. He stayed for an hour and answered every question, even the basic ones."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which successful person you know or admire behaves in a simple, friendly way?",
+        "ru": "Кто из успешных людей, которых ты знаешь или уважаешь, ведёт себя просто и дружелюбно?"
+      },
+      "examples": [
+        {
+          "en": "I like her because she's so down-to-earth.",
+          "ru": "Она мне нравится, потому что она такая простая в общении."
+        },
+        {
+          "en": "For a famous chef, he's very down-to-earth.",
+          "ru": "Для знаменитого шефа он очень прост в общении."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.outgoing",
+      "kind": "collocation",
+      "form": "outgoing",
+      "variants": ["more outgoing", "very outgoing", "so outgoing", "the most outgoing"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Friendly and happy to talk to new people. The opposite is shy or quiet. It's about character, not about going out a lot.",
+        "ru": "Общительный, легко знакомится. Наоборот — shy, quiet. Это о характере, а не о том, что человек часто куда-то ходит."
+      },
+      "cues": [
+        {
+          "en": "Your daughter talks to everyone: the bus driver, the cashier, people in line. A friend asks what she's like.",
+          "ru": "Дочка болтает со всеми: с водителем автобуса, с кассиром, с людьми в очереди. Друг спрашивает, какая она.",
+          "answer": "She's very outgoing. She talks to everybody!"
+        },
+        {
+          "en": "You were a quiet child and hid from guests. Now you love meeting people. A colleague doesn't believe that you've changed. Explain.",
+          "ru": "В детстве ты был тихим и прятался от гостей. А теперь обожаешь знакомиться. Коллега не верит, что ты так изменился. Объясни.",
+          "answer": "I was really shy as a kid. I became more outgoing in college."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You don't have to be ___ to work in sales, but it helps.",
+          "answer": "You don't have to be outgoing to work in sales, but it helps.",
+          "ru": "Чтобы работать в продажах, быть общительным не обязательно, но это помогает."
+        },
+        {
+          "text": "My twin sons are so different: one is quiet, and the other is the most ___ kid in class.",
+          "answer": "My twin sons are so different: one is quiet, and the other is the most outgoing kid in class.",
+          "ru": "Мои близнецы такие разные: один тихий, а другой — самый общительный в классе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You need two people to represent your company at a job fair, and they'll be talking to strangers all day. Suggest a colleague and explain your choice.",
+          "ru": "Нужны два человека, чтобы представлять компанию на ярмарке вакансий: весь день общаться с незнакомцами. Предложи коллегу и объясни выбор.",
+          "model": "I'd send Nina. She's outgoing, and she can explain what we do in two sentences."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it with one adjective.",
+            "ru": "Скажи одним прилагательным."
+          },
+          "source": "She loves meeting new people and talks to everyone.",
+          "model": "She's very outgoing."
+        }
+      ],
+      "own": {
+        "en": "Do you start conversations with strangers, or do you wait? Give an example.",
+        "ru": "Ты сам заговариваешь с незнакомыми или ждёшь? Приведи пример."
+      },
+      "examples": [
+        {
+          "en": "She's outgoing and makes friends easily.",
+          "ru": "Она общительная и легко заводит друзей."
+        },
+        {
+          "en": "I'm not very outgoing in the morning.",
+          "ru": "По утрам я не очень-то общителен."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.reliable",
+      "kind": "collocation",
+      "form": "reliable",
+      "variants": [
+        "really reliable",
+        "very reliable",
+        "more reliable",
+        "the most reliable",
+        "not very reliable",
+        "unreliable"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "You can trust that this person or thing will do the job. Works for people, cars, apps, and sources. The opposite is unreliable.",
+        "ru": "Надёжный: на человека или вещь можно рассчитывать. Подходит людям, машинам, приложениям, источникам. Наоборот — unreliable."
+      },
+      "cues": [
+        {
+          "en": "You're asked to recommend a former colleague. He always does what he promises and never misses a date. Describe him in a few words.",
+          "ru": "Тебя просят дать рекомендацию бывшему коллеге. Он всегда делает, что обещал, и никогда не срывает сроки. Опиши его парой слов.",
+          "answer": "He's really reliable. If he promises something, he does it."
+        },
+        {
+          "en": "Your car is fifteen years old, and it has never broken down. A friend asks why you don't buy a new one.",
+          "ru": "Твоей машине пятнадцать лет, и она ни разу не ломалась. Друг спрашивает, почему ты не купишь новую.",
+          "answer": "Why would I? It's old, but it's very reliable."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We need a more ___ internet connection. This one goes down every evening.",
+          "answer": "We need a more reliable internet connection. This one goes down every evening.",
+          "ru": "Нам нужен интернет понадёжнее. Этот отваливается каждый вечер."
+        },
+        {
+          "text": "Ask Sam to feed the cat. He's the most ___ person I know.",
+          "answer": "Ask Sam to feed the cat. He's the most reliable person I know.",
+          "ru": "Попроси Сэма покормить кота. Он самый надёжный человек из всех, кого я знаю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team wants to use a small library written by one student. It looks nice, but it hasn't been updated for two years. Share your doubts.",
+          "ru": "Команда хочет взять маленькую библиотеку, которую написал один студент. Выглядит она хорошо, но два года не обновлялась. Поделись сомнениями.",
+          "model": "It looks nice, but I'm not sure it's reliable. Nobody has updated it in two years. What if we find a bug?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who can you always count on? Tell about a time this person helped you.",
+        "ru": "На кого ты всегда можешь рассчитывать? Расскажи, как этот человек тебе помог."
+      },
+      "examples": [
+        {
+          "en": "The buses here are cheap but not very reliable.",
+          "ru": "Автобусы здесь дешёвые, но надеяться на них не стоит."
+        },
+        {
+          "en": "I need a reliable plumber. Do you know anyone?",
+          "ru": "Мне нужен надёжный сантехник. Знаешь кого-нибудь?"
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.can-be-a-bit",
+      "kind": "pattern",
+      "form": "He can be a bit …",
+      "variants": ["can be a bit …", "she can be a bit …", "I can be a bit …", "can be a little …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A soft way to talk about someone's bad side: not always, and not too much. He can be a bit stubborn is kinder than He's stubborn.",
+        "ru": "Мягко сказать о недостатке: не всегда и не слишком. He can be a bit stubborn звучит добрее, чем He's stubborn."
+      },
+      "cues": [
+        {
+          "en": "A friend is meeting your father for the first time. Dad sometimes argues and never changes his mind. Warn your friend gently.",
+          "ru": "Друг впервые встретится с твоим отцом. Папа иногда спорит и никогда не меняет своего мнения. Мягко предупреди друга.",
+          "answer": "My dad's great, but he can be a bit stubborn."
+        },
+        {
+          "en": "In an interview, name your weak side without making it sound terrible: sometimes you're too quiet in big meetings.",
+          "ru": "На собеседовании назови свою слабую сторону, но так, чтобы это не звучало ужасно: иногда на больших встречах ты слишком молчалив.",
+          "answer": "I can be a bit quiet in big meetings, but I'm working on it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our new neighbor ___ loud on weekends, but he always says sorry.",
+          "answer": "Our new neighbor can be a bit loud on weekends, but he always says sorry.",
+          "ru": "Новый сосед бывает шумноват по выходным, но всегда извиняется."
+        },
+        {
+          "text": "Kids can be a ___ shy at first. Give them ten minutes.",
+          "answer": "Kids can be a bit shy at first. Give them ten minutes.",
+          "ru": "Дети поначалу бывают застенчивыми. Дай им минут десять."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A junior is upset: a senior colleague left very short, dry comments on her code. You know that he's kind, and he just writes like that. Comfort her.",
+          "ru": "Джуниор расстроена: старший коллега оставил к её коду очень короткие, сухие комментарии. Ты знаешь, что он добрый и просто так пишет. Утешь её.",
+          "model": "Don't take it to heart. Greg can be a bit direct in writing, but he's really nice. Talk to him, and you'll see."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it more gently.",
+            "ru": "Скажи помягче."
+          },
+          "source": "My sister is bossy.",
+          "model": "My sister can be a bit bossy."
+        }
+      ],
+      "own": {
+        "en": "What are your little weaknesses? Describe one or two of them gently.",
+        "ru": "Какие у тебя маленькие слабости? Мягко опиши одну-две."
+      },
+      "examples": [
+        {
+          "en": "She can be a bit cold with strangers.",
+          "ru": "С незнакомыми она бывает холодновата."
+        },
+        {
+          "en": "My boss can be a bit impatient.",
+          "ru": "Мой начальник бывает нетерпелив."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.have-a-falling-out",
+      "kind": "idiom",
+      "form": "have a falling-out with …",
+      "variants": [
+        "had a falling-out with …",
+        "have a falling-out",
+        "had a falling-out",
+        "had a big falling-out",
+        "having a falling-out",
+        "a falling-out"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A serious argument, after which people stop talking. Usually in the past: We had a falling-out. With over, name the reason: a falling-out over money.",
+        "ru": "Серьёзная ссора, после которой перестают общаться. Обычно в прошедшем: We had a falling-out. Причина — с over: a falling-out over money."
+      },
+      "cues": [
+        {
+          "en": "Your cousin isn't at the family dinner. A year ago, he and your uncle had a terrible argument about a house, and they haven't talked since. Explain quietly.",
+          "ru": "На семейном ужине нет двоюродного брата. Год назад он страшно поругался с дядей из-за дома, и с тех пор они не разговаривают. Тихо объясни.",
+          "answer": "He and Uncle Joe had a falling-out over the house. They don't talk anymore."
+        },
+        {
+          "en": "A friend asks why you no longer play in the band. You and the singer argued badly, and you never spoke again.",
+          "ru": "Друг спрашивает, почему ты больше не играешь в группе. Вы с вокалистом сильно поругались и больше не общались.",
+          "answer": "I had a falling-out with the singer, so I left."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The two founders ___, and the company split in half.",
+          "answer": "The two founders had a falling-out, and the company split in half.",
+          "ru": "Основатели рассорились, и компания раскололась пополам."
+        },
+        {
+          "text": "My sister and I had a big ___ over a wedding dress, but we laugh about it now.",
+          "answer": "My sister and I had a big falling-out over a wedding dress, but we laugh about it now.",
+          "ru": "Мы с сестрой страшно разругались из-за свадебного платья, а теперь над этим смеёмся."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're planning a birthday party. Two of your friends stopped talking to each other after a fight about money. Ask your wife for advice: invite both or not?",
+          "ru": "Ты планируешь день рождения. Двое твоих друзей не разговаривают после ссоры из-за денег. Посоветуйся с женой: звать обоих или нет?",
+          "model": "Igor and Paul had a falling-out last month, and they're still not talking. Should I invite both of them?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever stopped talking to someone after an argument? How did it end?",
+        "ru": "Бывало ли, что после ссоры ты переставал с кем-то общаться? Чем всё закончилось?"
+      },
+      "examples": [
+        {
+          "en": "We had a falling-out, but we're friends again.",
+          "ru": "Мы были в ссоре, но теперь снова дружим."
+        },
+        {
+          "en": "She had a falling-out with her roommate over the dishes.",
+          "ru": "Она рассорилась с соседкой из-за посуды."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.be-there-for",
+      "kind": "pattern",
+      "form": "be there for …",
+      "variants": [
+        "been there for …",
+        "was there for …",
+        "always there for …",
+        "were there for …",
+        "I'm here for you",
+        "I'll be there for …",
+        "we're here for you",
+        "are there for you"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Help and support someone in a hard time. It's about feelings, not only about being in the same place. In the moment, say I'm here for you.",
+        "ru": "Поддержать, быть рядом в трудную минуту, даже на расстоянии. Прямо сейчас говорят: I'm here for you."
+      },
+      "cues": [
+        {
+          "en": "Your friend has lost his job, and he's very down. You want him to know that he can call you at any time.",
+          "ru": "Друг потерял работу и совсем упал духом. Ты хочешь, чтобы он знал: тебе можно звонить в любое время.",
+          "answer": "Call me anytime, day or night. I'll be there for you."
+        },
+        {
+          "en": "You're giving a toast at your sister's wedding. She has supported you in the hardest moments of your life. Thank her.",
+          "ru": "Ты говоришь тост на свадьбе сестры. Она поддерживала тебя в самые тяжёлые минуты. Поблагодари её.",
+          "answer": "You've always been there for me. Thank you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When my wife was in the hospital, our neighbors ___ us every single day.",
+          "answer": "When my wife was in the hospital, our neighbors were there for us every single day.",
+          "ru": "Когда жена лежала в больнице, соседи поддерживали нас каждый божий день."
+        },
+        {
+          "text": "He's a busy father, but he's always ___ for his kids.",
+          "answer": "He's a busy father, but he's always there for his kids.",
+          "ru": "Он занятой отец, но дети всегда могут на него рассчитывать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate's father has just died. She has to go home for two weeks and is worried about her tasks. Support her.",
+          "ru": "У коллеги только что умер отец. Ей нужно уехать домой на две недели, и она переживает из-за задач. Поддержи её.",
+          "model": "I'm so sorry. Please don't think about work now. We'll take care of everything, and we're here for you."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who supported you at a difficult time? What did they do?",
+        "ru": "Кто поддержал тебя в трудное время? Что он сделал?"
+      },
+      "examples": [
+        {
+          "en": "My brother was there for me after the divorce.",
+          "ru": "После развода меня поддерживал брат."
+        },
+        {
+          "en": "Real friends are there for you when things go wrong.",
+          "ru": "Настоящие друзья рядом, когда всё идёт не так."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.spend-quality-time",
+      "kind": "collocation",
+      "form": "spend quality time with …",
+      "variants": [
+        "spending quality time with …",
+        "spent quality time with …",
+        "spend some quality time with …",
+        "quality time",
+        "quality time together",
+        "spend more quality time with …"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Time when you give someone all your attention: no phone, no work. No article: quality time, not “a quality time”.",
+        "ru": "Время, когда ты по-настоящему рядом: без телефона и работы. Без артикля: quality time, не a quality time."
+      },
+      "cues": [
+        {
+          "en": "You refused to work this weekend. You want to be with your kids, with no phone and no laptop. Explain it to a colleague.",
+          "ru": "Ты отказался работать в эти выходные. Хочешь побыть с детьми, без телефона и ноутбука. Объясни коллеге.",
+          "answer": "I want to spend some quality time with my kids this weekend."
+        },
+        {
+          "en": "You and your wife live together but only talk about bills and shopping. Suggest a trip for two, so you can really be with each other.",
+          "ru": "Вы с женой живёте вместе, но говорите только о счетах и покупках. Предложи поездку вдвоём, чтобы по-настоящему побыть друг с другом.",
+          "answer": "Let's go away for the weekend. We need some quality time together."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Every summer, she takes a week off to ___ her grandmother in the village.",
+          "answer": "Every summer, she takes a week off to spend quality time with her grandmother in the village.",
+          "ru": "Каждое лето она берёт неделю отпуска, чтобы побыть с бабушкой в деревне."
+        },
+        {
+          "text": "Sitting on the couch with two phones isn't ___ time.",
+          "answer": "Sitting on the couch with two phones isn't quality time.",
+          "ru": "Сидеть на диване, уткнувшись каждый в свой телефон, — это не значит быть вместе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, they ask what's important for you outside of work. You have a small son, and your evenings belong to him. Answer honestly but positively.",
+          "ru": "На собеседовании спрашивают, что для тебя важно вне работы. У тебя маленький сын, и вечера ты посвящаешь ему. Ответь честно, но позитивно.",
+          "model": "I have a three-year-old, so I like to spend quality time with him in the evening. It helps me come to work with a fresh head."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When were you last with someone you love with no phones around? What did you do?",
+        "ru": "Когда ты последний раз был с близким человеком и без телефонов? Что вы делали?"
+      },
+      "examples": [
+        {
+          "en": "We cook together on Sundays. That's our quality time.",
+          "ru": "По воскресеньям мы вместе готовим. Это время только для нас."
+        },
+        {
+          "en": "I'd like to spend more quality time with my parents.",
+          "ru": "Хочется больше бывать с родителями."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.raise-kids",
+      "kind": "collocation",
+      "form": "raise kids",
+      "variants": [
+        "raised kids",
+        "raising kids",
+        "raise children",
+        "raised children",
+        "raise three kids",
+        "raised three kids",
+        "raised four kids",
+        "raised me",
+        "raised us",
+        "was raised by …",
+        "raising two kids",
+        "raise a child",
+        "raising a child"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Take care of children until they're adults. Not “grow kids”: kids grow up, parents raise them. I was raised by my grandparents.",
+        "ru": "Растить детей. Не grow kids: дети grow up сами, а родители их raise. Меня вырастили бабушка с дедушкой — I was raised by my grandparents."
+      },
+      "cues": [
+        {
+          "en": "Your grandmother was alone after the war with four small children. All of them became good people. Tell a friend what she did.",
+          "ru": "Бабушка после войны осталась одна с четырьмя маленькими детьми. Все выросли хорошими людьми. Расскажи другу, что она сделала.",
+          "answer": "My grandma raised four kids all by herself."
+        },
+        {
+          "en": "You and your wife want to move from a noisy city to a small town. Friends ask why. The town is safe and green, perfect for a family.",
+          "ru": "Вы с женой хотите переехать из шумного города в маленький городок. Друзья спрашивают почему. Там безопасно и зелено, идеально для семьи.",
+          "answer": "It's quiet and safe. We think it's a great place to raise kids."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ in two languages isn't easy, but ours already speak both.",
+          "answer": "Raising kids in two languages isn't easy, but ours already speak both.",
+          "ru": "Растить детей на двух языках непросто, но наши уже говорят на обоих."
+        },
+        {
+          "text": "I was ___ by my grandparents, because my parents worked abroad.",
+          "answer": "I was raised by my grandparents, because my parents worked abroad.",
+          "ru": "Меня вырастили бабушка с дедушкой, потому что родители работали за границей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A young colleague is going to be a father and asks you how to combine a baby and a developer's job. You have two children. Give advice.",
+          "ru": "Молодой коллега скоро станет отцом и спрашивает, как совместить малыша и работу разработчика. У тебя двое детей. Дай совет.",
+          "model": "Raising a child is a second job, so be honest with your team about your hours. And sleep whenever you can!"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What was most important for your parents when you were growing up? Would you do the same?",
+        "ru": "Что было самым важным для твоих родителей, когда ты рос? Ты бы делал так же?"
+      },
+      "examples": [
+        {
+          "en": "It's expensive to raise kids in a big city.",
+          "ru": "Растить детей в большом городе дорого."
+        },
+        {
+          "en": "They raised three kids in a tiny apartment.",
+          "ru": "Они вырастили троих детей в крошечной квартире."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.take-after",
+      "kind": "phrasal",
+      "form": "take after …",
+      "variants": ["takes after …", "took after …", "taking after …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Look or behave like an older relative: She takes after her dad. Only about family. The verb and after always stay together.",
+        "ru": "Пойти в кого-то из старших родственников внешностью или характером: She takes after her dad. Только о родне. Глагол не разделяется."
+      },
+      "cues": [
+        {
+          "en": "Your son has the same smile and the same temper as your wife. A guest asks who he's more like.",
+          "ru": "У сына та же улыбка и тот же характер, что у твоей жены. Гость спрашивает, на кого он больше похож.",
+          "answer": "He takes after his mom: the same smile and the same temper."
+        },
+        {
+          "en": "Everyone in your family is tall and blond, but you're short and dark, just like your grandfather. Explain it to a friend looking at a family photo.",
+          "ru": "В семье все высокие и светловолосые, а ты невысокий и тёмный, точь-в-точь дедушка. Объясни подруге, которая смотрит на семейное фото.",
+          "answer": "I take after my grandfather. He was short and dark, too."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She ___ her aunt: she can fix anything with a screwdriver and some tape.",
+          "answer": "She takes after her aunt: she can fix anything with a screwdriver and some tape.",
+          "ru": "Она вся в тётю: починит что угодно отвёрткой и скотчем."
+        },
+        {
+          "text": "Which of your parents do you take ___?",
+          "answer": "Which of your parents do you take after?",
+          "ru": "В кого ты пошёл: в маму или в папу?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "A colleague shows you a video of her daughter, who's taking apart an old phone to see what's inside. The mother is an engineer. React warmly.",
+          "ru": "Коллега показывает видео: дочка разбирает старый телефон, чтобы посмотреть, что внутри. Мама — инженер. Тепло отреагируй.",
+          "model": "That's adorable! She clearly takes after you. You'll be hiring her in fifteen years."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who in your family are you like, in looks or in character? In what way?",
+        "ru": "На кого из родных ты похож внешне или характером? Чем именно?"
+      },
+      "examples": [
+        {
+          "en": "I take after my mom. We both cry at movies.",
+          "ru": "Я весь в маму. Мы оба плачем над фильмами."
+        },
+        {
+          "en": "None of the kids take after their father.",
+          "ru": "Никто из детей не пошёл в отца."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.reminds-me-of",
+      "kind": "pattern",
+      "form": "… reminds me of …",
+      "variants": ["reminds me of …", "remind me of …", "reminded me of …", "reminds me of"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Remind of = make you think of something similar. Remind to = help you not to forget: Remind me to call Mom. Not “remember me of”.",
+        "ru": "Remind of — «напоминать, быть похожим». Remind to — «напомнить сделать»: Remind me to call Mom. Не remember me of."
+      },
+      "cues": [
+        {
+          "en": "You smell fresh apple pie on the street and think of your grandmother's kitchen. Tell your friend.",
+          "ru": "На улице запахло свежим яблочным пирогом, и тебе вспомнилась бабушкина кухня. Скажи другу.",
+          "answer": "That smell reminds me of my grandma's kitchen."
+        },
+        {
+          "en": "Your new colleague laughs and moves her hands just like your sister. Tell your wife about her.",
+          "ru": "Новая коллега смеётся и размахивает руками точь-в-точь как твоя сестра. Расскажи о ней жене.",
+          "answer": "She's so funny. She reminds me of my sister."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "This song always ___ our first summer in Georgia.",
+          "answer": "This song always reminds me of our first summer in Georgia.",
+          "ru": "Эта песня всегда напоминает мне о нашем первом лете в Грузии."
+        },
+        {
+          "text": "The view from the hill reminded me ___ a postcard my dad once sent me.",
+          "answer": "The view from the hill reminded me of a postcard my dad once sent me.",
+          "ru": "Вид с холма напомнил мне открытку, которую мне когда-то прислал папа."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A teammate describes a strange bug: the app crashes only when the user turns the phone. You had something very similar last year. Join the conversation.",
+          "ru": "Коллега описывает странный баг: приложение падает, только когда поворачиваешь телефон. В прошлом году у тебя было что-то очень похожее. Вступи в разговор.",
+          "model": "That reminds me of a bug we had last year. We were losing the state when the screen rotated. Can I look at your code?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Use a different verb with the same meaning.",
+            "ru": "Скажи то же самое другим глаголом."
+          },
+          "source": "When I hear this song, I think of my school days.",
+          "model": "This song reminds me of my school days."
+        }
+      ],
+      "own": {
+        "en": "What smell, song or place takes you back to your childhood?",
+        "ru": "Какой запах, песня или место возвращает тебя в детство?"
+      },
+      "examples": [
+        {
+          "en": "You remind me of someone. Have we met?",
+          "ru": "Ты мне кого-то напоминаешь. Мы знакомы?"
+        },
+        {
+          "en": "His voice reminds me of an old radio host.",
+          "ru": "Его голос напоминает мне старого радиоведущего."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.a-good-listener",
+      "kind": "collocation",
+      "form": "a good listener",
+      "variants": [
+        "good listener",
+        "great listener",
+        "a great listener",
+        "good listeners",
+        "a better listener"
+      ],
+      "cefr": "B1",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "English often uses “a good + -er” where Russian uses a verb: She's a good listener, He's a fast learner, I'm a bad cook.",
+        "ru": "Где по-русски глагол («умеет слушать»), в английском часто существительное на -er: She's a good listener, He's a fast learner, I'm a bad cook."
+      },
+      "cues": [
+        {
+          "en": "Everybody goes to your friend with their problems. She never interrupts, asks the right questions, and remembers everything. Describe her.",
+          "ru": "К твоей подруге все идут со своими проблемами. Она не перебивает, задаёт правильные вопросы и всё помнит. Опиши её.",
+          "answer": "She never interrupts you. She's a really good listener."
+        },
+        {
+          "en": "You're asked what makes someone a strong team lead. For you, it's more important to hear people than to talk. Answer.",
+          "ru": "Тебя спрашивают, что отличает сильного тимлида. Для тебя важнее слышать людей, чем говорить. Ответь.",
+          "answer": "First of all, a team lead has to be a good listener."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My barber is ___. I tell him more than I tell my doctor.",
+          "answer": "My barber is a good listener. I tell him more than I tell my doctor.",
+          "ru": "Мой парикмахер умеет слушать. Я рассказываю ему больше, чем врачу."
+        },
+        {
+          "text": "I'm trying to be a better ___: I put my phone away and don't interrupt.",
+          "answer": "I'm trying to be a better listener: I put my phone away and don't interrupt.",
+          "ru": "Я стараюсь внимательнее слушать людей: убираю телефон и не перебиваю."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're giving feedback to a talented colleague. He has great ideas, but he interrupts others and misses important details. Say it kindly.",
+          "ru": "Ты даёшь обратную связь талантливому коллеге. Идеи у него отличные, но он перебивает и упускает важные детали. Скажи это по-доброму.",
+          "model": "Your ideas are great. If you were a better listener, people would support them even more. Try to let others finish first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who do you go to when you need to talk something out? Why this person?",
+        "ru": "К кому ты идёшь, когда нужно выговориться? Почему именно к нему?"
+      },
+      "examples": [
+        {
+          "en": "Thanks for hearing me out. You're a good listener.",
+          "ru": "Спасибо, что выслушал. Ты умеешь слушать."
+        },
+        {
+          "en": "Good listeners ask questions.",
+          "ru": "Кто умеет слушать, тот задаёт вопросы."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.a-sense-of-humor",
+      "kind": "collocation",
+      "form": "a sense of humor",
+      "variants": [
+        "sense of humor",
+        "a great sense of humor",
+        "a good sense of humor",
+        "a dry sense of humor",
+        "no sense of humor"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use have: She has a great sense of humor. American spelling: humor. A dry sense of humor means joking with a serious face.",
+        "ru": "С глаголом have: She has a great sense of humor. В США пишут humor. A dry sense of humor — шутить с серьёзным лицом."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why you fell in love with your wife. She made you laugh on the first date, and she still does.",
+          "ru": "Друг спрашивает, за что ты полюбил жену. Она рассмешила тебя на первом же свидании и смешит до сих пор.",
+          "answer": "She has a great sense of humor. She still makes me laugh every day."
+        },
+        {
+          "en": "You made a small joke, but your new neighbor didn't smile and explained why you were wrong. Tell your roommate about him.",
+          "ru": "Ты слегка пошутил, а новый сосед даже не улыбнулся и объяснил, в чём ты неправ. Расскажи о нём другу, с которым живёшь.",
+          "answer": "I don't think the new guy has a sense of humor."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You need ___ to survive three kids and a puppy.",
+          "answer": "You need a sense of humor to survive three kids and a puppy.",
+          "ru": "Чтобы выжить с тремя детьми и щенком, нужно чувство юмора."
+        },
+        {
+          "text": "Our math teacher had a dry ___ of humor, and it took us a year to understand he was joking.",
+          "answer": "Our math teacher had a dry sense of humor, and it took us a year to understand he was joking.",
+          "ru": "Наш учитель математики шутил с каменным лицом, и мы только через год поняли, что это шутки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're choosing between two equally strong candidates for your team. One is always serious; the other made everyone laugh even during a hard task. Tell your manager who you prefer.",
+          "ru": "Ты выбираешь между двумя одинаково сильными кандидатами. Один всегда серьёзен, другой всех рассмешил даже на сложном задании. Скажи менеджеру, кого бы ты взял.",
+          "model": "They're both strong, but I'd choose Nick. He has a good sense of humor, and he stays calm under stress."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who makes you laugh the most? What kind of jokes do you like?",
+        "ru": "Кто смешит тебя больше всех? Какие шутки тебе нравятся?"
+      },
+      "examples": [
+        {
+          "en": "Keep your sense of humor. It's only a printer.",
+          "ru": "Не теряй чувства юмора. Это всего лишь принтер."
+        },
+        {
+          "en": "We have the same sense of humor.",
+          "ru": "У нас одинаковое чувство юмора."
+        }
+      ]
+    },
+    {
+      "id": "people-and-relationships.look-up-to",
+      "kind": "phrasal",
+      "form": "look up to …",
+      "variants": ["looked up to …", "looks up to …", "looking up to …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Admire and respect someone, often older or more experienced. Look up without to means find information.",
+        "ru": "Восхищаться, равняться на кого-то, часто старшего или более опытного. Look up без to — «найти информацию»."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks who has influenced your career. Your first team lead was calm, fair, and very smart, and you wanted to be like her.",
+          "ru": "Интервьюер спрашивает, кто повлиял на твою карьеру. Твоя первая тимлид была спокойной, справедливой и очень умной, и ты хотел быть похожим на неё.",
+          "answer": "My first team lead. I really looked up to her, and I still use what she taught me."
+        },
+        {
+          "en": "Your teenage son wants to skip school. Remind him that his little brother copies everything he does and admires him.",
+          "ru": "Сын-подросток хочет прогулять школу. Напомни ему, что младший брат во всём ему подражает и им восхищается.",
+          "answer": "Think about your brother. He looks up to you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "As a kid, I ___ firefighters, and I dreamed of a red truck.",
+          "answer": "As a kid, I looked up to firefighters, and I dreamed of a red truck.",
+          "ru": "В детстве я восхищался пожарными и мечтал о красной машине."
+        },
+        {
+          "text": "Young players look up ___ her because she never gives up.",
+          "answer": "Young players look up to her because she never gives up.",
+          "ru": "Молодые спортсмены равняются на неё, потому что она никогда не сдаётся."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your company is starting a mentoring program. The manager asks you to be a mentor, but you doubt it. A colleague says that younger developers already admire you. How does he put it?",
+          "ru": "В компании запускают программу наставничества. Менеджер зовёт тебя в наставники, но ты сомневаешься. Коллега говорит, что младшие разработчики и так тобой восхищаются. Как он это скажет?",
+          "model": "Come on, you'd be perfect. The juniors already look up to you, and you explain things so clearly."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who did you admire as a child, and who do you admire now? Why?",
+        "ru": "Кем ты восхищался в детстве и кем восхищаешься сейчас? Почему?"
+      },
+      "examples": [
+        {
+          "en": "I've always looked up to my older sister.",
+          "ru": "Я всегда равнялся на старшую сестру."
+        },
+        {
+          "en": "Everybody needs someone to look up to.",
+          "ru": "Каждому нужен кто-то, на кого можно равняться."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1522 @@
+{
+  "id": "technology-in-everyday-life",
+  "stage": 2,
+  "order": 400,
+  "title": {
+    "en": "Technology in everyday life",
+    "ru": "Технологии в жизни"
+  },
+  "benefit": {
+    "en": "Talk about phones, apps, subscriptions, and AI: what helps you, what annoys you, and what you can't live without.",
+    "ru": "Поговорить о телефонах, приложениях, подписках и ИИ: что помогает, что бесит и без чего ты уже не можешь."
+  },
+  "items": [
+    {
+      "id": "technology-in-everyday-life.my-phone-died",
+      "kind": "formula",
+      "form": "My phone died",
+      "variants": [
+        "my phone's about to die",
+        "my phone is about to die",
+        "my laptop's about to die",
+        "my laptop died",
+        "my battery died",
+        "phone died",
+        "phone is dying",
+        "phone's dying"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Say died about an empty battery, not “was discharged”. If there's still a little left: My phone's about to die.",
+        "ru": "О севшей батарее говорят died, а не discharged. Если заряд вот-вот кончится: My phone's about to die."
+      },
+      "cues": [
+        {
+          "en": "Your wife called you ten times, but your battery was empty. You finally get home. Explain.",
+          "ru": "Жена звонила тебе десять раз, но батарея села. Ты наконец дома. Объясни.",
+          "answer": "I'm so sorry I missed your calls. My phone died."
+        },
+        {
+          "en": "You're talking to a friend, and there's one percent left on the screen. Warn him that you may disappear.",
+          "ru": "Ты говоришь с другом, а на экране один процент заряда. Предупреди, что можешь пропасть.",
+          "answer": "My phone's about to die, so I'll call you back from home."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ in the middle of the hike, so I don't have any pictures from the top.",
+          "answer": "My phone died in the middle of the hike, so I don't have any pictures from the top.",
+          "ru": "Телефон сел посреди похода, так что фотографий с вершины у меня нет."
+        },
+        {
+          "text": "Does anyone have a charger? My laptop's about to ___, and I have two more meetings.",
+          "answer": "Does anyone have a charger? My laptop's about to die, and I have two more meetings.",
+          "ru": "Есть у кого-нибудь зарядка? У меня сейчас ноутбук сядет, а впереди ещё две встречи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're doing a remote interview, the power is out in your building, and your laptop has five minutes left. Tell the interviewer and offer a solution.",
+          "ru": "Ты проходишь собеседование по видео, в доме отключили свет, а ноутбука хватит минут на пять. Скажи интервьюеру и предложи выход.",
+          "model": "I'm really sorry, the power is out here, and my laptop's about to die. Can I rejoin from my phone?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When did your phone let you down at the worst possible moment? What did you do?",
+        "ru": "Когда телефон подвёл тебя в самый неподходящий момент? Что ты сделал?"
+      },
+      "examples": [
+        {
+          "en": "My phone died, so I couldn't show my ticket.",
+          "ru": "У меня сел телефон, и я не смог показать билет."
+        },
+        {
+          "en": "Hurry up, my phone is dying!",
+          "ru": "Быстрее, у меня телефон садится!"
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.keep-up-with-the-latest",
+      "kind": "pattern",
+      "form": "keep up with the latest …",
+      "variants": ["keeping up with the latest …", "keeps up with the latest …", "kept up with the latest …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Know all the new things in your field: keep up with the latest news, trends, releases. A common interview question: How do you keep up with the latest trends?",
+        "ru": "«Быть в курсе всего нового»: keep up with the latest news, trends, releases. Частый вопрос на собеседовании: How do you keep up with the latest trends?"
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks why you read three newsletters every Monday. You want to know about all the new things in Android.",
+          "ru": "Интервьюер спрашивает, зачем ты каждый понедельник читаешь три рассылки. Ты хочешь знать обо всём новом в Android.",
+          "answer": "I want to keep up with the latest changes in Android."
+        },
+        {
+          "en": "Your nephew talks about new games every week, and you've already lost count. Admit that you can't follow all of them.",
+          "ru": "Племянник каждую неделю рассказывает о новых играх, а ты давно сбился со счёта. Признайся, что не успеваешь за всеми следить.",
+          "answer": "There are too many! I can't keep up with the latest games anymore."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I listen to tech podcasts on the train to ___ trends.",
+          "answer": "I listen to tech podcasts on the train to keep up with the latest trends.",
+          "ru": "В поезде я слушаю подкасты о технологиях, чтобы быть в курсе последних трендов."
+        },
+        {
+          "text": "My aunt is seventy, but she keeps up with the ___ fashion better than I do.",
+          "answer": "My aunt is seventy, but she keeps up with the latest fashion better than I do.",
+          "ru": "Тёте семьдесят, но за модой она следит лучше меня."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you're asked how you learn about new tools and libraries. Name two sources and say how much time you spend.",
+          "ru": "На собеседовании спрашивают, как ты узнаёшь о новых инструментах и библиотеках. Назови два источника и скажи, сколько времени тратишь.",
+          "model": "I keep up with the latest releases through newsletters and conference talks. It takes me about an hour a week."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you learn about new things in your field? What do you read, watch or listen to?",
+        "ru": "Как ты узнаёшь о новом в своей области? Что читаешь, смотришь или слушаешь?"
+      },
+      "examples": [
+        {
+          "en": "It's hard to keep up with the latest gadgets.",
+          "ru": "За новыми гаджетами трудно угнаться."
+        },
+        {
+          "en": "She keeps up with the latest research on sleep.",
+          "ru": "Она следит за новейшими исследованиями сна."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.user-friendly",
+      "kind": "collocation",
+      "form": "user-friendly",
+      "variants": ["more user-friendly", "not very user-friendly"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Easy to use, even for a beginner. About apps, sites, devices, and instructions, not about people.",
+        "ru": "Удобный и понятный даже новичку. Так говорят о приложениях, сайтах, технике и инструкциях, но не о людях."
+      },
+      "cues": [
+        {
+          "en": "Your grandmother learned to use the new banking app in five minutes. Tell a colleague what you think of the app.",
+          "ru": "Бабушка разобралась в новом банковском приложении за пять минут. Скажи коллеге, что думаешь об этом приложении.",
+          "answer": "Even my grandma gets it. It's really user-friendly."
+        },
+        {
+          "en": "A government website has tiny text and forty fields on one page, and it's impossible to find anything. Complain to a friend.",
+          "ru": "На государственном сайте мелкий текст, сорок полей на одной странице, и ничего не найти. Пожалуйся другу.",
+          "answer": "I spent an hour on that site. It's not very user-friendly."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We moved the search button to the top and made the menu shorter, so the app is more ___ now.",
+          "answer": "We moved the search button to the top and made the menu shorter, so the app is more user-friendly now.",
+          "ru": "Мы подняли кнопку поиска наверх и сократили меню, так что приложением теперь удобнее пользоваться."
+        },
+        {
+          "text": "I returned that coffee machine. It had twelve buttons and wasn't ___ at all.",
+          "answer": "I returned that coffee machine. It had twelve buttons and wasn't user-friendly at all.",
+          "ru": "Я вернул ту кофемашину. На ней было двенадцать кнопок, и разобраться в ней было невозможно."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A product manager shows you a new sign-in screen with six steps. You think people will get confused. Say it politely and suggest a change.",
+          "ru": "Продакт показывает новый экран входа из шести шагов. Ты думаешь, что люди запутаются. Скажи об этом вежливо и предложи изменение.",
+          "model": "I like the design, but six steps is a lot. Could we make it more user-friendly and ask only for an email first?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which app or device do you find the easiest to use? What makes it so simple?",
+        "ru": "Каким приложением или устройством тебе пользоваться проще всего? Что в нём такого удобного?"
+      },
+      "examples": [
+        {
+          "en": "The new version is much more user-friendly.",
+          "ru": "Новая версия гораздо удобнее."
+        },
+        {
+          "en": "I need a user-friendly camera for my dad.",
+          "ru": "Мне нужен простой и понятный фотоаппарат для папы."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.a-glitch",
+      "kind": "collocation",
+      "form": "a glitch",
+      "variants": ["glitches", "glitch", "a small glitch", "a technical glitch"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "A small, short technical problem, often without a clear reason. A bug is a mistake in the code that somebody has to fix.",
+        "ru": "Небольшой кратковременный сбой, часто непонятно почему. Bug — ошибка в коде, которую нужно исправить."
+      },
+      "cues": [
+        {
+          "en": "Your sister sees a million dollars in her bank account for one minute. Then the number goes back to normal. Calm her down.",
+          "ru": "Сестра на минуту увидела у себя на счёте миллион долларов. Потом сумма стала обычной. Успокой её.",
+          "answer": "Don't get too excited. It was probably just a glitch."
+        },
+        {
+          "en": "During your online presentation, the slides went black for a few seconds and came back. Apologize lightly to the audience.",
+          "ru": "Во время онлайн-презентации слайды на пару секунд почернели и вернулись. Легко извинись перед слушателями.",
+          "answer": "Sorry about that, we had a small glitch. Let's continue."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The airline sold tickets to Tokyo for ten dollars because of ___ on its website.",
+          "answer": "The airline sold tickets to Tokyo for ten dollars because of a glitch on its website.",
+          "ru": "Из-за сбоя на сайте авиакомпания продавала билеты в Токио по десять долларов."
+        },
+        {
+          "text": "The game is fun, but it's full of ___: my character keeps walking through walls.",
+          "answer": "The game is fun, but it's full of glitches: my character keeps walking through walls.",
+          "ru": "Игра классная, но в ней полно глюков: мой персонаж постоянно проходит сквозь стены."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A tester says the button color changed for a second on one old phone, and nobody can repeat it. Say what you think it is and what you'll do.",
+          "ru": "Тестировщик говорит, что на одном старом телефоне на секунду сменился цвет кнопки, и никто не может это повторить. Скажи, что это, по-твоему, и что ты сделаешь.",
+          "model": "It sounds like a glitch on that device, but I'll check the logs, just in case."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a strange or funny moment when a device or app behaved in a weird way.",
+        "ru": "Расскажи о странном или смешном случае, когда техника или приложение повели себя непонятно."
+      },
+      "examples": [
+        {
+          "en": "There was a glitch, and everyone got the same email five times.",
+          "ru": "Случился сбой, и всем пять раз пришло одно и то же письмо."
+        },
+        {
+          "en": "It's just a technical glitch. Refresh the page.",
+          "ru": "Это просто технический сбой. Обнови страницу."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.screen-time",
+      "kind": "collocation",
+      "form": "screen time",
+      "variants": ["daily screen time", "my screen time"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The hours you spend looking at a phone, computer or TV. No article and no plural: too much screen time.",
+        "ru": "Время, проведённое перед экраном телефона, компьютера или телевизора. Без артикля и множественного числа: too much screen time."
+      },
+      "cues": [
+        {
+          "en": "Your phone shows a weekly report: seven hours a day on it. You're shocked. Tell a friend.",
+          "ru": "Телефон показывает отчёт за неделю: по семь часов в день. Ты в шоке. Скажи другу.",
+          "answer": "My screen time is seven hours a day. That's insane!"
+        },
+        {
+          "en": "Your eight-year-old plays on a tablet all day. Suggest a one-hour daily limit to your wife.",
+          "ru": "Ваш восьмилетний сын целый день играет на планшете. Предложи жене ограничение: час в день.",
+          "answer": "Let's limit his screen time to an hour a day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The doctor said my headaches come from too much ___ and not enough sleep.",
+          "answer": "The doctor said my headaches come from too much screen time and not enough sleep.",
+          "ru": "Врач сказал, что голова у меня болит оттого, что я слишком много смотрю в экран и мало сплю."
+        },
+        {
+          "text": "We cut our kids' ___ time in half, and they started reading again.",
+          "answer": "We cut our kids' screen time in half, and they started reading again.",
+          "ru": "Мы вдвое сократили детям время за гаджетами, и они снова начали читать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend asks how you relax after eight hours of coding. In the evening, you want to rest your eyes, so you go for a walk or cook. Explain.",
+          "ru": "Друг спрашивает, как ты отдыхаешь после восьми часов кода. Вечером хочется дать глазам отдых, поэтому ты гуляешь или готовишь. Объясни.",
+          "model": "I get enough screen time at work, so in the evening I go for a walk or cook something."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it shorter, with a noun phrase.",
+            "ru": "Скажи короче, одним словосочетанием."
+          },
+          "source": "I look at my phone and my laptop too many hours a day.",
+          "model": "I have too much screen time."
+        }
+      ],
+      "own": {
+        "en": "How many hours a day do you look at your phone? Are you happy with this number?",
+        "ru": "Сколько часов в день ты смотришь в телефон? Тебя это число устраивает?"
+      },
+      "examples": [
+        {
+          "en": "No screen time before bed. That's our rule.",
+          "ru": "Никаких гаджетов перед сном — такое у нас правило."
+        },
+        {
+          "en": "My screen time doubles when I'm sick.",
+          "ru": "Когда я болею, я провожу у экрана вдвое больше времени."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.im-addicted-to",
+      "kind": "pattern",
+      "form": "I'm addicted to …",
+      "variants": ["I am addicted to …", "addicted to …", "I got addicted to …"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "To is a preposition here: addicted to coffee, addicted to checking the news, not “to check”. In casual talk, it's often a joke.",
+        "ru": "To здесь предлог, после него существительное или -ing: addicted to checking the news, не to check. В обычном разговоре это часто шутка."
+      },
+      "cues": [
+        {
+          "en": "You open the same puzzle game fifty times a day and can't stop. Admit it to your friend.",
+          "ru": "Ты по пятьдесят раз в день открываешь одну и ту же головоломку и не можешь остановиться. Признайся другу.",
+          "answer": "I need help. I'm addicted to this game."
+        },
+        {
+          "en": "Your brother checks his messages at dinner, in the shower, and at night. You're worried. Tell him what you think.",
+          "ru": "Брат проверяет сообщения за ужином, в душе и по ночам. Ты беспокоишься. Скажи ему, что думаешь.",
+          "answer": "Put it down for a minute. I think you're addicted to your phone."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She can't start her day without three espressos. She's completely ___ coffee.",
+          "answer": "She can't start her day without three espressos. She's completely addicted to coffee.",
+          "ru": "Она не может начать день без трёх эспрессо. Она без кофе жить не может."
+        },
+        {
+          "text": "I deleted the app because I was addicted ___ watching short videos.",
+          "answer": "I deleted the app because I was addicted to watching short videos.",
+          "ru": "Я удалил приложение, потому что подсел на короткие видео."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Colleagues are talking about bad habits. Yours is reading the news every ten minutes, even at work. Confess and say how you're fighting it.",
+          "ru": "Коллеги говорят о вредных привычках. Ты каждые десять минут читаешь новости, даже на работе. Признайся и скажи, как с этим борешься.",
+          "model": "I'm addicted to checking the news. I've turned off all the notifications, and it's getting better."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is there an app, a show or a snack that you can't stop coming back to?",
+        "ru": "Есть ли приложение, сериал или вкусняшка, от которых ты не можешь оторваться?"
+      },
+      "examples": [
+        {
+          "en": "Half the office is addicted to that chess app.",
+          "ru": "Пол-офиса подсело на это шахматное приложение."
+        },
+        {
+          "en": "I'm addicted to true crime podcasts.",
+          "ru": "Я подсел на подкасты о реальных преступлениях."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.scroll-through",
+      "kind": "collocation",
+      "form": "scroll through …",
+      "variants": ["scrolling through …", "scrolled through …", "scrolls through …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Move a long page or feed up and down on a screen. Often for wasting time: I was scrolling through my phone.",
+        "ru": "Листать ленту или длинную страницу. Часто — о потраченном впустую времени: I was scrolling through my phone («залипал в телефоне»)."
+      },
+      "cues": [
+        {
+          "en": "Your wife asks why you came to bed at two. You were looking at one funny post after another on your phone.",
+          "ru": "Жена спрашивает, почему ты лёг в два. Ты просматривал в телефоне один смешной пост за другим.",
+          "answer": "I was scrolling through memes and lost track of time."
+        },
+        {
+          "en": "A friend can't find your message with the address. It's somewhere higher in the chat. Tell her to move up and look for it.",
+          "ru": "Подруга не может найти твоё сообщение с адресом. Оно где-то выше в чате. Скажи ей пролистать вверх и поискать.",
+          "answer": "It's in our chat. Just scroll through the messages from Monday."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Every morning, I ___ the headlines while my coffee is brewing.",
+          "answer": "Every morning, I scroll through the headlines while my coffee is brewing.",
+          "ru": "Каждое утро, пока варится кофе, я пролистываю заголовки."
+        },
+        {
+          "text": "I found this apartment by accident when I was ___ through ads at the bus stop.",
+          "answer": "I found this apartment by accident when I was scrolling through ads at the bus stop.",
+          "ru": "Эту квартиру я нашёл случайно, когда листал объявления на остановке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're showing a colleague a log file with two thousand lines, and he starts reading it from the top. Offer a faster way.",
+          "ru": "Ты показываешь коллеге лог на две тысячи строк, и он начинает читать с самого начала. Предложи способ побыстрее.",
+          "model": "You don't have to scroll through the whole file. Just search for the word “error”."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you usually look at on your phone when you're bored: news, photos, videos?",
+        "ru": "Что ты обычно листаешь в телефоне, когда скучно: новости, фотографии, видео?"
+      },
+      "examples": [
+        {
+          "en": "He was scrolling through his phone during the whole movie.",
+          "ru": "Он весь фильм листал что-то в телефоне."
+        },
+        {
+          "en": "I scrolled through fifty reviews before I bought it.",
+          "ru": "Прежде чем купить, я пролистал полсотни отзывов."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.sign-up-for",
+      "kind": "phrasal",
+      "form": "sign up for …",
+      "variants": ["signed up for …", "signing up for …", "signed … up for …", "sign up", "signed up"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Register for a service, course or event: sign up for a gym. Sign in means enter an account you already have.",
+        "ru": "Записаться или зарегистрироваться: sign up for a gym. А sign in — войти в уже существующий аккаунт."
+      },
+      "cues": [
+        {
+          "en": "You put your name on the list for a free online course about AI. It starts on Monday. Tell a colleague.",
+          "ru": "Ты записался на бесплатный онлайн-курс по ИИ. Он начинается в понедельник. Скажи коллеге.",
+          "answer": "I signed up for a free AI course. It starts on Monday."
+        },
+        {
+          "en": "A friend wants to run the city marathon with you. The registration closes tonight. Remind him.",
+          "ru": "Друг хочет бежать с тобой городской марафон. Регистрация закрывается сегодня вечером. Напомни ему.",
+          "answer": "Don't forget to sign up for the marathon. Tonight's the last day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ a free trial and forgot about it, and a month later they charged me fifty dollars.",
+          "answer": "I signed up for a free trial and forgot about it, and a month later they charged me fifty dollars.",
+          "ru": "Я оформил бесплатный пробный период и забыл о нём, а через месяц с меня списали пятьдесят долларов."
+        },
+        {
+          "text": "You don't need to sign ___ to read the articles, only to leave comments.",
+          "answer": "You don't need to sign up to read the articles, only to leave comments.",
+          "ru": "Чтобы читать статьи, регистрироваться не нужно — только чтобы оставлять комментарии."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team lead is looking for people to give short talks at an internal meetup. You'd like to try, but you want a topic you know well. Answer.",
+          "ru": "Тимлид ищет, кто выступит с коротким докладом на внутреннем митапе. Ты не против попробовать, но с темой, которую хорошо знаешь. Ответь.",
+          "model": "I'd like to sign up for a ten-minute talk. Can I speak about testing? I know that topic well."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What was the last service, class or event you registered for? Was it worth it?",
+        "ru": "На какой сервис, курс или мероприятие ты регистрировался последний раз? Стоило того?"
+      },
+      "examples": [
+        {
+          "en": "Did you sign up for the newsletter?",
+          "ru": "Ты подписался на рассылку?"
+        },
+        {
+          "en": "My wife signed us up for a dance class.",
+          "ru": "Жена записала нас на танцы."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.cancel-a-subscription",
+      "kind": "collocation",
+      "form": "cancel a subscription",
+      "variants": [
+        "cancel my subscription",
+        "canceled my subscription",
+        "cancel the subscription",
+        "canceled the subscription",
+        "canceling my subscription",
+        "cancel your subscription",
+        "canceled a subscription",
+        "canceled two subscriptions",
+        "cancel their subscription"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A subscription is something you pay for every month. American spelling: canceled, canceling, with one l.",
+        "ru": "Subscription — платная подписка на сервис. В американском варианте canceled, canceling пишутся с одной l."
+      },
+      "cues": [
+        {
+          "en": "You pay for a music service every month but never use it. Tell your wife you're going to stop paying.",
+          "ru": "Ты каждый месяц платишь за музыкальный сервис, но не пользуешься им. Скажи жене, что больше платить не будешь.",
+          "answer": "I never use it, so I'm going to cancel my subscription."
+        },
+        {
+          "en": "You write to the support chat of a fitness app. You don't want to pay for it anymore, but there's no button for that. Ask for help.",
+          "ru": "Ты пишешь в поддержку фитнес-приложения. Платить за него ты больше не хочешь, а нужной кнопки нет. Попроси помочь.",
+          "answer": "Hi, I'd like to cancel my subscription, but I can't find the button. Could you help me?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The free month ends tomorrow. If you don't ___ today, they'll charge your card.",
+          "answer": "The free month ends tomorrow. If you don't cancel the subscription today, they'll charge your card.",
+          "ru": "Бесплатный месяц кончается завтра. Если сегодня не отменишь подписку, деньги спишут с карты."
+        },
+        {
+          "text": "I canceled two ___ last night, and now I save thirty dollars a month.",
+          "answer": "I canceled two subscriptions last night, and now I save thirty dollars a month.",
+          "ru": "Вчера вечером я отменил две подписки и теперь экономлю тридцать долларов в месяц."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your product manager wants to hide the button that lets people stop paying. You think it will make users angry. Give your opinion.",
+          "ru": "Продакт хочет спрятать кнопку, с помощью которой люди перестают платить. Ты считаешь, что это разозлит пользователей. Выскажись.",
+          "model": "I don't think we should hide it. If people can't cancel their subscription easily, they'll leave one-star reviews."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Which services do you pay for every month? Is there one you should stop paying for?",
+        "ru": "За какие сервисы ты платишь каждый месяц? Есть ли среди них такой, от которого пора отказаться?"
+      },
+      "examples": [
+        {
+          "en": "You can cancel your subscription at any time.",
+          "ru": "Подписку можно отменить в любой момент."
+        },
+        {
+          "en": "I canceled my subscription after they raised the price.",
+          "ru": "Я отменил подписку, когда они подняли цену."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.privacy-concerns",
+      "kind": "collocation",
+      "form": "privacy concerns",
+      "variants": ["concerns about privacy", "concerned about privacy", "concerned about my privacy"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Worries about who can see your personal data. Often with have or because of: I have privacy concerns, because of privacy concerns.",
+        "ru": "Опасения из-за личных данных. Обычно с have или because of: I have privacy concerns, because of privacy concerns."
+      },
+      "cues": [
+        {
+          "en": "Your friend wants to put a smart speaker in your bedroom. You're worried that someone could listen to you. Refuse and explain.",
+          "ru": "Друг хочет поставить тебе в спальню умную колонку. Ты боишься, что тебя могут подслушивать. Откажись и объясни.",
+          "answer": "No, thanks. I have some privacy concerns about those things."
+        },
+        {
+          "en": "Many users deleted your app after it started asking for their contacts and location. Explain the reason to your manager.",
+          "ru": "Многие удалили ваше приложение, когда оно стало запрашивать контакты и местоположение. Объясни менеджеру причину.",
+          "answer": "I think people left because of privacy concerns."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The city stopped using face recognition cameras because of ___.",
+          "answer": "The city stopped using face recognition cameras because of privacy concerns.",
+          "ru": "Город отказался от камер с распознаванием лиц: людей беспокоила сохранность личных данных."
+        },
+        {
+          "text": "I'm concerned about my ___, so I cover my laptop camera with a sticker.",
+          "answer": "I'm concerned about my privacy, so I cover my laptop camera with a sticker.",
+          "ru": "Я беспокоюсь о личных данных, поэтому заклеиваю камеру ноутбука."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The marketing team wants the app to collect the exact location of every user all the time. Object politely and offer another option.",
+          "ru": "Маркетинг хочет, чтобы приложение постоянно собирало точное местоположение каждого пользователя. Вежливо возрази и предложи другой вариант.",
+          "model": "I understand the idea, but it raises privacy concerns. Can we use just the city, and only if the user agrees?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you worry about your personal data online? What do you do to protect it?",
+        "ru": "Беспокоишься ли ты о своих личных данных в интернете? Что делаешь, чтобы их защитить?"
+      },
+      "examples": [
+        {
+          "en": "Some parents have privacy concerns about the school app.",
+          "ru": "Некоторых родителей беспокоит, что школьное приложение делает с личными данными."
+        },
+        {
+          "en": "There are serious privacy concerns around smart cameras.",
+          "ru": "Умные камеры вызывают серьёзные вопросы насчёт приватности."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.get-used-to",
+      "kind": "pattern",
+      "form": "get used to …",
+      "variants": ["got used to …", "getting used to …", "gets used to …", "gotten used to …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "After to, use a noun or -ing: get used to working at night. Don't mix it with I used to work at night: that's an old habit.",
+        "ru": "После to — существительное или -ing: get used to working at night. Не путай с I used to work at night — «раньше я работал по ночам»."
+      },
+      "cues": [
+        {
+          "en": "You bought a new phone a week ago, and the buttons are in different places. It's still a bit strange for you. Tell a friend.",
+          "ru": "Неделю назад ты купил новый телефон, и кнопки в нём на других местах. Тебе всё ещё немного непривычно. Скажи другу.",
+          "answer": "It's a good phone, but I'm still getting used to it."
+        },
+        {
+          "en": "A colleague hates the new design of the chat app. You hated it too, but after a few days it felt normal. Comfort her.",
+          "ru": "Коллегу бесит новый дизайн мессенджера. Тебя он тоже бесил, но через несколько дней стал привычным. Утешь её.",
+          "answer": "Give it a few days. You'll get used to it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It took me a month to ___ driving on the left.",
+          "answer": "It took me a month to get used to driving on the left.",
+          "ru": "Мне понадобился месяц, чтобы привыкнуть к левостороннему движению."
+        },
+        {
+          "text": "I never got used ___ getting up at five, so I changed my shift.",
+          "answer": "I never got used to getting up at five, so I changed my shift.",
+          "ru": "Я так и не привык вставать в пять, поэтому поменял смену."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how it was to move from the old Android layouts in XML to Compose. The first weeks were hard; now you like it more. Answer.",
+          "ru": "Интервьюер спрашивает, как тебе дался переход с XML-вёрстки на Compose. Первые недели было трудно, а теперь тебе так больше нравится. Ответь.",
+          "model": "It took me a few weeks to get used to thinking in state, but now I don't want to go back."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say that the process is still going on.",
+            "ru": "Скажи, что процесс ещё идёт."
+          },
+          "source": "The new keyboard feels strange to me.",
+          "model": "I'm still getting used to the new keyboard."
+        }
+      ],
+      "own": {
+        "en": "What was strange or difficult for you at first but feels normal now?",
+        "ru": "Что сначала казалось тебе странным или трудным, а теперь стало обычным?"
+      },
+      "examples": [
+        {
+          "en": "You get used to the noise after a while.",
+          "ru": "К шуму со временем привыкаешь."
+        },
+        {
+          "en": "My mom has finally gotten used to video calls.",
+          "ru": "Мама наконец-то привыкла к видеозвонкам."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.rely-on",
+      "kind": "collocation",
+      "form": "rely on …",
+      "variants": ["relied on …", "relying on …", "relies on …", "rely too much on …", "rely on"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Need something or trust that it will work. The preposition is always on: rely on GPS. Rely on someone to do something: I rely on her to test it.",
+        "ru": "Полагаться на что-то или кого-то. Предлог всегда on: rely on GPS. С действием: I rely on her to test it."
+      },
+      "cues": [
+        {
+          "en": "You can't find your way even in your own city without a map app. Admit it to a friend.",
+          "ru": "Без карт в телефоне ты даже в своём городе не найдёшь дорогу. Признайся другу.",
+          "answer": "I rely on GPS for everything. Without it, I'd be lost."
+        },
+        {
+          "en": "A junior colleague copies every answer from an AI chat and doesn't check it. Advise him not to trust it so much.",
+          "ru": "Младший коллега копирует все ответы из чата с ИИ и не проверяет их. Посоветуй ему не доверять ИИ настолько.",
+          "answer": "It's a useful tool, but don't rely on it too much. Always check the answer."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Small shops in the village ___ tourists, so winter is always hard for them.",
+          "answer": "Small shops in the village rely on tourists, so winter is always hard for them.",
+          "ru": "Деревенские магазинчики живут за счёт туристов, поэтому зимой им всегда тяжело."
+        },
+        {
+          "text": "You can rely ___ Marta. If she says it'll be ready on Friday, it will be.",
+          "answer": "You can rely on Marta. If she says it'll be ready on Friday, it will be.",
+          "ru": "На Марту можно положиться. Если она говорит, что будет готово в пятницу, значит, будет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An architect asks why your app should work without the internet. Your users are drivers, and the connection on the road is weak. Explain.",
+          "ru": "Архитектор спрашивает, зачем вашему приложению работать без интернета. Твои пользователи — водители, а в дороге связь слабая. Объясни.",
+          "model": "Our users are on the road all day. We can't rely on a stable connection, so we save everything locally first."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What technology would you really miss if it disappeared tomorrow? Why do you need it so much?",
+        "ru": "Без какой технологии тебе было бы по-настоящему трудно, если бы завтра она исчезла? Зачем она тебе так нужна?"
+      },
+      "examples": [
+        {
+          "en": "I don't rely on my memory. I write everything down.",
+          "ru": "Я не полагаюсь на память — всё записываю."
+        },
+        {
+          "en": "We rely on automated tests before every release.",
+          "ru": "Перед каждым релизом мы полагаемся на автотесты."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.ai-is-changing",
+      "kind": "pattern",
+      "form": "AI is changing …",
+      "variants": ["AI is changing", "AI has changed …", "AI is already changing …", "AI will change …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "AI = artificial intelligence, said letter by letter: ay-eye. No article: AI helps me, not “the AI helps me”, when you mean the technology in general.",
+        "ru": "AI — artificial intelligence, читается по буквам: «эй-ай». О технологии вообще — без артикля: AI helps me, а не the AI."
+      },
+      "cues": [
+        {
+          "en": "A friend asks if smart programs really make a difference in your profession. You write code very differently from two years ago.",
+          "ru": "Друг спрашивает, правда ли умные программы на что-то влияют в твоей профессии. Ты пишешь код совсем не так, как два года назад.",
+          "answer": "Definitely. AI is changing the way we write code."
+        },
+        {
+          "en": "At dinner, your parents ask why your cousin, a teacher, no longer gives essays as homework. Students let a chatbot write them. Explain the big picture.",
+          "ru": "За ужином родители спрашивают, почему твоя двоюродная сестра, учительница, больше не задаёт сочинения на дом. За учеников их пишет чат-бот. Объясни, что происходит.",
+          "answer": "Kids just ask a chatbot. AI is changing how schools work."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ medicine: a program can now find some diseases in a photo.",
+          "answer": "AI is changing medicine: a program can now find some diseases in a photo.",
+          "ru": "ИИ меняет медицину: программа уже умеет находить некоторые болезни по снимку."
+        },
+        {
+          "text": "AI has ___ my daily routine: I don't write boring emails myself anymore.",
+          "answer": "AI has changed my daily routine: I don't write boring emails myself anymore.",
+          "ru": "ИИ изменил мои рабочие будни: скучные письма я больше сам не пишу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks what you think about AI tools in development. Say what has become faster and what still needs a human.",
+          "ru": "Интервьюер спрашивает, что ты думаешь об ИИ-инструментах в разработке. Скажи, что стало быстрее, а где по-прежнему нужен человек.",
+          "model": "AI is changing how fast we can write code. But someone still has to understand the problem and review the result."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How is AI already part of your life or your work? What do you never trust it with?",
+        "ru": "Как ИИ уже вошёл в твою жизнь или работу? Что ты ему никогда не доверишь?"
+      },
+      "examples": [
+        {
+          "en": "AI is changing the job market.",
+          "ru": "ИИ меняет рынок труда."
+        },
+        {
+          "en": "AI is changing the way people learn languages.",
+          "ru": "ИИ меняет то, как люди учат языки."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.replace-with",
+      "kind": "pattern",
+      "form": "replace … with …",
+      "variants": ["replaced … with …", "replacing … with …", "replaced with …", "replaces … with …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Replace the old thing with the new one: I replaced my laptop with a tablet. Not “replace on”.",
+        "ru": "Сначала старое, потом новое: I replaced my laptop with a tablet. Предлог with, а не on («заменить на»)."
+      },
+      "cues": [
+        {
+          "en": "You sold your old desktop computer and bought a laptop. A friend sees your empty desk. Explain.",
+          "ru": "Ты продал старый компьютер и купил ноутбук. Друг видит пустой стол. Объясни.",
+          "answer": "I replaced my old desktop with a laptop."
+        },
+        {
+          "en": "At the stand-up, say what you did yesterday: you took out an old image library and put in a new one.",
+          "ru": "Расскажи на стендапе, что ты вчера сделал: убрал старую библиотеку для картинок и поставил новую.",
+          "answer": "Yesterday I replaced the old image library with a new one."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Our office ___ paper passes with a phone app, and now nobody forgets them at home.",
+          "answer": "Our office replaced paper passes with a phone app, and now nobody forgets them at home.",
+          "ru": "У нас в офисе бумажные пропуска заменили приложением, и теперь никто не забывает их дома."
+        },
+        {
+          "text": "If you want to eat healthier, try replacing chips ___ nuts.",
+          "answer": "If you want to eat healthier, try replacing chips with nuts.",
+          "ru": "Если хочешь питаться полезнее, попробуй есть вместо чипсов орехи."
+        }
+      ],
+      "situations": [
+        {
+          "en": "People at a party are arguing: will robots take over the job of taxi drivers? You think it will happen, but not soon. Say so.",
+          "ru": "На вечеринке спорят: отберут ли роботы работу у таксистов? Ты думаешь, что да, но нескоро. Скажи это.",
+          "model": "I think companies will replace drivers with self-driving cars one day, but not in the next ten years."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What old thing have you changed for a new one lately? Are you happy with the change?",
+        "ru": "Какую старую вещь ты недавно поменял на новую? Доволен?"
+      },
+      "examples": [
+        {
+          "en": "We replaced the light bulbs with smart ones.",
+          "ru": "Мы заменили лампочки на умные."
+        },
+        {
+          "en": "You can't replace a good teacher with an app.",
+          "ru": "Хорошего учителя приложением не заменишь."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.make-life-easier",
+      "kind": "collocation",
+      "form": "make life easier",
+      "variants": [
+        "makes life easier",
+        "made life easier",
+        "makes my life easier",
+        "made my life easier",
+        "make my life easier",
+        "makes life so much easier",
+        "make your life easier",
+        "making life easier",
+        "make our lives easier",
+        "makes my life so much easier",
+        "made our lives easier"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "One person: make my life easier. Several people: make our lives easier. Not “make life more easy”.",
+        "ru": "О себе: make my life easier. О нескольких людях: make our lives easier. Не говори more easy."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks if a robot vacuum is worth the money. Yours saves you two hours a week, and you love it.",
+          "ru": "Коллега спрашивает, стоит ли робот-пылесос своих денег. Твой экономит тебе два часа в неделю, и ты его обожаешь.",
+          "answer": "Totally! It makes my life so much easier."
+        },
+        {
+          "en": "You wrote a small script that does a boring weekly report for the whole team. Say why you did it.",
+          "ru": "Ты написал маленький скрипт, который делает за всю команду скучный еженедельный отчёт. Скажи, зачем.",
+          "answer": "I just wanted to make our lives easier."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Online banking really ___: I haven't stood in a line for years.",
+          "answer": "Online banking really makes life easier: I haven't stood in a line for years.",
+          "ru": "Онлайн-банк здорово упрощает жизнь: я уже много лет не стоял в очереди."
+        },
+        {
+          "text": "Getting a dishwasher made my life ___ and ended half of our family fights.",
+          "answer": "Getting a dishwasher made my life easier and ended half of our family fights.",
+          "ru": "С посудомойкой мне стало легче жить, и половина семейных ссор прекратилась."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You want your team to start using a tool that formats code automatically. Some people say it's not necessary. Convince them.",
+          "ru": "Ты хочешь, чтобы команда пользовалась инструментом, который сам форматирует код. Кто-то говорит, что это не нужно. Убеди их.",
+          "model": "Let's try it for one sprint. It'll make our lives easier: no more comments about spaces in reviews."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What app, gadget or habit has helped you the most in everyday things? How?",
+        "ru": "Какое приложение, гаджет или привычка больше всего помогли тебе в быту? Чем?"
+      },
+      "examples": [
+        {
+          "en": "Grocery delivery makes life easier for busy parents.",
+          "ru": "Доставка продуктов упрощает жизнь занятым родителям."
+        },
+        {
+          "en": "A second monitor will make your life easier.",
+          "ru": "Со вторым монитором тебе станет гораздо удобнее."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.game-changer",
+      "kind": "idiom",
+      "form": "It's a game changer",
+      "variants": ["a game changer", "a real game changer", "a total game changer", "was a game changer"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Something new that changes everything for the better. Strong and popular, so don't use it for every small thing.",
+        "ru": "Новинка, которая всё меняет к лучшему: «совсем другое дело», «переворот». Слово сильное — не говори так о каждой мелочи."
+      },
+      "cues": [
+        {
+          "en": "You bought noise-canceling headphones, and now you can work anywhere. It has completely changed your workday. Recommend them.",
+          "ru": "Ты купил наушники с шумоподавлением и теперь можешь работать где угодно. Твой рабочий день совершенно изменился. Посоветуй их.",
+          "answer": "You should get a pair. They're a total game changer."
+        },
+        {
+          "en": "Builds used to take twenty minutes. With the new setup, they take two, and the whole team works differently. Describe the effect.",
+          "ru": "Раньше сборка шла двадцать минут. С новыми настройками — две, и вся команда работает по-другому. Опиши эффект.",
+          "answer": "Two minutes, not twenty! It's a game changer for the team."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "When my father got a hearing aid, it was ___. He started going out with friends again.",
+          "answer": "When my father got a hearing aid, it was a game changer. He started going out with friends again.",
+          "ru": "Когда у отца появился слуховой аппарат, всё изменилось. Он снова начал встречаться с друзьями."
+        },
+        {
+          "text": "Learning to touch-type was a real game ___ for me. I write twice as fast now.",
+          "answer": "Learning to touch-type was a real game changer for me. I write twice as fast now.",
+          "ru": "Слепая печать стала для меня настоящим прорывом. Теперь я пишу вдвое быстрее."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks which Android tool has changed your work the most. You love live previews of screens, because you no longer run the app after every change.",
+          "ru": "Интервьюер спрашивает, какой инструмент сильнее всего изменил твою работу с Android. Ты обожаешь превью экранов: больше не нужно запускать приложение после каждой правки.",
+          "model": "For me, Compose previews were a game changer. I don't have to run the app every time I move a button."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What purchase, tool or habit has completely changed your day? What was it like before?",
+        "ru": "Какая покупка, инструмент или привычка полностью изменили твой день? Как было до этого?"
+      },
+      "examples": [
+        {
+          "en": "The dishwasher is a game changer for a family of five.",
+          "ru": "Для семьи из пяти человек посудомойка меняет всё."
+        },
+        {
+          "en": "This new battery could be a game changer.",
+          "ru": "Эта новая батарея может перевернуть рынок."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.install-an-update",
+      "kind": "collocation",
+      "form": "install an update",
+      "variants": [
+        "install the update",
+        "installed the update",
+        "installed an update",
+        "install the latest update",
+        "installed the latest update",
+        "installing an update",
+        "installing the update",
+        "install updates",
+        "installing updates"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Put the new version on your device. Also as a verb: update your phone. The new version itself is the latest version.",
+        "ru": "Установить обновление. Можно и глаголом: update your phone — «обнови телефон». Самая новая версия — the latest version."
+      },
+      "cues": [
+        {
+          "en": "Your mother says her phone is slow and shows the message “New version available”. Tell her what to do.",
+          "ru": "Мама говорит, что телефон тормозит и показывает: «Доступна новая версия». Скажи, что ей сделать.",
+          "answer": "Just install the update, Mom. It should run faster."
+        },
+        {
+          "en": "You join a call ten minutes late: your computer decided to put in new system files and restart itself. Explain.",
+          "ru": "Ты заходишь на созвон с опозданием на десять минут: компьютер решил поставить новые системные файлы и перезагрузиться. Объясни.",
+          "answer": "Sorry, my laptop was installing an update, and I couldn't stop it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't turn off your computer while it's ___, or you may lose your files.",
+          "answer": "Don't turn off your computer while it's installing updates, or you may lose your files.",
+          "ru": "Не выключай компьютер, пока он ставит обновления, а то можешь потерять файлы."
+        },
+        {
+          "text": "After I installed the latest ___, the camera stopped working.",
+          "answer": "After I installed the latest update, the camera stopped working.",
+          "ru": "После последнего обновления у меня перестала работать камера."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A user writes that the app crashes when he opens his profile. You fixed this problem yesterday, and the fix is already in the store. Answer him.",
+          "ru": "Пользователь пишет, что приложение падает при открытии профиля. Вчера ты это исправил, и исправление уже в магазине приложений. Ответь ему.",
+          "model": "Thanks for letting us know. We've already fixed it. Please install the latest update, and it should work."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Do you put new versions on your phone right away, or do you wait? Why?",
+        "ru": "Ты ставишь новые версии на телефон сразу или ждёшь? Почему?"
+      },
+      "examples": [
+        {
+          "en": "Most people never install updates on time.",
+          "ru": "Большинство людей никогда не ставит обновления вовремя."
+        },
+        {
+          "en": "I installed the update overnight.",
+          "ru": "Я поставил обновление на ночь."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.fall-for-a-scam",
+      "kind": "collocation",
+      "form": "fall for a scam",
+      "variants": [
+        "fell for a scam",
+        "fall for it",
+        "fell for it",
+        "falling for a scam",
+        "fall for scams",
+        "fell for that",
+        "fall for that",
+        "fall for phone scams"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Fall for something = believe a trick. A scam is a dishonest plan to get your money. You can also fall for a person: fall in love.",
+        "ru": "Fall for — «купиться, попасться на обман». Scam — мошенническая схема. Fall for a person — уже «влюбиться»."
+      },
+      "cues": [
+        {
+          "en": "Your aunt got a call “from the bank” and gave a stranger her card number. Now the money is gone. Tell your brother what happened.",
+          "ru": "Тёте позвонили «из банка», и она продиктовала незнакомцу номер карты. Теперь денег нет. Расскажи брату, что случилось.",
+          "answer": "Aunt Vera fell for a scam. They took everything from her card."
+        },
+        {
+          "en": "Your friend gets a message: “You've won a car! Send $100.” He's ready to pay. Stop him.",
+          "ru": "Другу пришло сообщение: «Вы выиграли машину! Отправьте 100 долларов». Он готов заплатить. Останови его.",
+          "answer": "Don't fall for it! Nobody gives away cars like that."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Smart people ___ too, especially when they're tired or scared.",
+          "answer": "Smart people fall for scams too, especially when they're tired or scared.",
+          "ru": "Умные люди тоже попадаются мошенникам, особенно когда устали или напуганы."
+        },
+        {
+          "text": "The website looked real, so I ___ for it and typed in my password.",
+          "answer": "The website looked real, so I fell for it and typed in my password.",
+          "ru": "Сайт выглядел как настоящий, и я купился: ввёл свой пароль."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At work, everyone got an email from “the director” with a request to buy gift cards. It looks fake. Warn your colleagues on the morning call.",
+          "ru": "На работе всем пришло письмо от «директора» с просьбой купить подарочные карты. Похоже на подделку. Предупреди коллег на утреннем созвоне.",
+          "model": "Did you all get that email about gift cards? It's not from the director. Please don't fall for it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Has anyone ever tried to trick you online or on the phone? How did you understand it was fake?",
+        "ru": "Тебя когда-нибудь пытались обмануть в интернете или по телефону? Как ты понял, что это обман?"
+      },
+      "examples": [
+        {
+          "en": "I can't believe I fell for that.",
+          "ru": "Поверить не могу, что я на это купился."
+        },
+        {
+          "en": "Older people often fall for phone scams.",
+          "ru": "Пожилые люди часто попадаются на удочку телефонных мошенников."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.go-viral",
+      "kind": "collocation",
+      "form": "go viral",
+      "variants": ["went viral", "gone viral", "goes viral", "going viral"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Spread very fast on the internet. About videos, posts, and jokes; not about a person, unless their video did it.",
+        "ru": "«Завируситься», быстро разлететься по интернету. Говорят о видео, постах, шутках."
+      },
+      "cues": [
+        {
+          "en": "You posted a video of your cat opening the fridge, and three million people watched it in two days. Tell a friend.",
+          "ru": "Ты выложил видео, как твой кот открывает холодильник, и за два дня его посмотрели три миллиона человек. Расскажи другу.",
+          "answer": "You won't believe it: my cat video went viral!"
+        },
+        {
+          "en": "A small bakery near you suddenly has a huge line outside. The reason is one short clip that everyone shared. Explain it to your wife.",
+          "ru": "У маленькой пекарни рядом с вами вдруг выстроилась огромная очередь. Причина — короткий ролик, которым все делились. Объясни жене.",
+          "answer": "Somebody posted a video of their cakes, and it went viral."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Be careful what you post: a stupid joke can ___ in an hour.",
+          "answer": "Be careful what you post: a stupid joke can go viral in an hour.",
+          "ru": "Осторожнее с тем, что выкладываешь: глупая шутка может разлететься за час."
+        },
+        {
+          "text": "His angry review of the hotel has gone ___, and the manager had to apologize.",
+          "answer": "His angry review of the hotel has gone viral, and the manager had to apologize.",
+          "ru": "Его гневный отзыв об отеле разошёлся по всему интернету, и менеджеру пришлось извиниться."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Yesterday a blogger with millions of followers showed your app, and everybody shared the video. The servers can't handle the traffic. Explain it to your director.",
+          "ru": "Вчера блогер с миллионами подписчиков показал ваше приложение, и ролик разлетелся. Серверы не справляются с нагрузкой. Объясни директору.",
+          "model": "A video about our app went viral last night. We got ten times more users than usual, so we're adding servers."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What video, song or meme did everybody around you share recently? Did you like it?",
+        "ru": "Каким видео, песней или мемом недавно делились все вокруг? Тебе понравилось?"
+      },
+      "examples": [
+        {
+          "en": "Nobody knows why some videos go viral.",
+          "ru": "Никто не знает, почему одни видео взлетают, а другие нет."
+        },
+        {
+          "en": "Her speech went viral overnight.",
+          "ru": "Её речь за ночь разлетелась по всему интернету."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.tech-savvy",
+      "kind": "collocation",
+      "form": "tech-savvy",
+      "variants": ["more tech-savvy", "not very tech-savvy", "the most tech-savvy"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Good with computers and phones. Savvy sounds like “SA-vee”. For people who aren't good with them: not very tech-savvy.",
+        "ru": "«На ты с техникой». Savvy произносится «сэ́ви». О тех, кому техника даётся с трудом: not very tech-savvy."
+      },
+      "cues": [
+        {
+          "en": "Your grandfather is eighty, and he fixes his own Wi-Fi and builds websites. Describe him to a friend.",
+          "ru": "Дедушке восемьдесят, а он сам чинит себе вайфай и делает сайты. Опиши его другу.",
+          "answer": "He's eighty, but he's more tech-savvy than most teenagers."
+        },
+        {
+          "en": "Your neighbor asks you to explain online payments. She warns you that she isn't good with computers. What does she say?",
+          "ru": "Соседка просит объяснить ей онлайн-платежи и предупреждает, что с компьютерами не дружит. Что она скажет?",
+          "answer": "I'm not very tech-savvy, so please explain it slowly."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You don't have to be ___ to use this camera. Just press the big button.",
+          "answer": "You don't have to be tech-savvy to use this camera. Just press the big button.",
+          "ru": "Чтобы пользоваться этой камерой, не обязательно разбираться в технике. Просто нажми большую кнопку."
+        },
+        {
+          "text": "My sister is the most tech-___ person in the family, so everyone calls her when the printer breaks.",
+          "answer": "My sister is the most tech-savvy person in the family, so everyone calls her when the printer breaks.",
+          "ru": "Сестра лучше всех в семье разбирается в технике, поэтому, когда ломается принтер, все звонят ей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're planning an app for farmers. Many of them rarely use smartphones. Tell the designer what to remember.",
+          "ru": "Вы планируете приложение для фермеров. Многие из них редко пользуются смартфоном. Скажи дизайнеру, что нужно учесть.",
+          "model": "Remember that many of our users aren't tech-savvy. Let's use big buttons and very short texts."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who helps with phones and computers in your family? How good are the others with them?",
+        "ru": "Кто в твоей семье помогает с телефонами и компьютерами? Как с ними справляются остальные?"
+      },
+      "examples": [
+        {
+          "en": "Kids today are so tech-savvy.",
+          "ru": "Нынешние дети с техникой на ты."
+        },
+        {
+          "en": "We need someone tech-savvy to run the website.",
+          "ru": "Нам нужен человек, который разбирается в технике, чтобы вести сайт."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.old-school",
+      "kind": "collocation",
+      "form": "old-school",
+      "variants": ["pretty old-school", "a bit old-school", "so old-school"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Traditional, from earlier times. Usually friendly and positive: old-school music. Old-fashioned can sound negative.",
+        "ru": "«По старинке», «старой школы». Обычно звучит тепло: old-school music. А old-fashioned может звучать как упрёк: «старомодный»."
+      },
+      "cues": [
+        {
+          "en": "Everyone uses note apps, but you carry a paper notebook and a pencil. A colleague is surprised. Explain with a smile.",
+          "ru": "Все пользуются приложениями для заметок, а ты носишь бумажный блокнот и карандаш. Коллега удивлён. Объясни с улыбкой.",
+          "answer": "What can I say? I'm a bit old-school. I like paper."
+        },
+        {
+          "en": "You find a barbershop from the 1960s: leather chairs, a radio, and hot towels. You love the style. Describe it to a friend.",
+          "ru": "Ты нашёл парикмахерскую из шестидесятых: кожаные кресла, радио, горячие полотенца. Тебе нравится этот стиль. Опиши её другу.",
+          "answer": "You'd love this barbershop. It's so old-school, with leather chairs and a radio."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My boss is pretty ___: he prints every document and signs it by hand.",
+          "answer": "My boss is pretty old-school: he prints every document and signs it by hand.",
+          "ru": "Мой начальник — человек старой закалки: распечатывает каждый документ и подписывает от руки."
+        },
+        {
+          "text": "We played ___ video games all evening, the ones from our childhood.",
+          "answer": "We played old-school video games all evening, the ones from our childhood.",
+          "ru": "Мы весь вечер играли в старые добрые видеоигры, те самые, из детства."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friends plan a trip with five apps and shared tables. You want to take a paper map and just ask local people. Suggest it.",
+          "ru": "Друзья планируют поездку с пятью приложениями и общими таблицами. А ты хочешь взять бумажную карту и спрашивать местных. Предложи это.",
+          "model": "Let's do it old-school this time: a paper map, no plan, and we'll ask the locals where to eat."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you still do the traditional way, without apps or gadgets?",
+        "ru": "Что ты до сих пор делаешь по старинке, без приложений и гаджетов?"
+      },
+      "examples": [
+        {
+          "en": "I still love old-school hip-hop.",
+          "ru": "Я до сих пор люблю старый добрый хип-хоп."
+        },
+        {
+          "en": "She's old-school and writes real letters.",
+          "ru": "Она человек старой школы и пишет настоящие письма."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.turn-it-off-and-on-again",
+      "kind": "formula",
+      "form": "turn it off and on again",
+      "variants": [
+        "turned it off and on again",
+        "turning it off and on again",
+        "turn … off and on again",
+        "turned … off and on again",
+        "Have you tried turning it off and on again?"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The most famous advice in tech support, often a joke. It goes in the middle: turn the router off and on again.",
+        "ru": "Самый известный совет техподдержки, часто звучит как шутка. Объект — в середине: turn the router off and on again."
+      },
+      "cues": [
+        {
+          "en": "Your dad's TV shows a black screen. You don't know the reason, but there's one simple trick that helps almost any device. Give him advice by phone.",
+          "ru": "У папы на телевизоре чёрный экран. Причины ты не знаешь, но есть один простой приём, который помогает почти любой технике. Посоветуй по телефону.",
+          "answer": "Try turning it off and on again. That usually helps."
+        },
+        {
+          "en": "A coworker complains that the printer is stuck again. Ask with a smile if she has done the classic thing: a restart.",
+          "ru": "Коллега жалуется, что принтер опять завис. С улыбкой спроси, пробовала ли она классический приём — перезапуск.",
+          "answer": "Have you tried turning it off and on again?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The internet was gone all morning. Then I turned the router ___, and it came back.",
+          "answer": "The internet was gone all morning. Then I turned the router off and on again, and it came back.",
+          "ru": "Интернета не было всё утро. Потом я выключил и снова включил роутер, и всё заработало."
+        },
+        {
+          "text": "If the app freezes, turn your phone off and ___ and open it one more time.",
+          "answer": "If the app freezes, turn your phone off and on again and open it one more time.",
+          "ru": "Если приложение зависнет, выключи телефон, включи снова и открой его ещё раз."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A client says your app doesn't see the Bluetooth headphones. Before you look for a bug, you want him to restart the headphones. Ask him politely.",
+          "ru": "Клиент говорит, что ваше приложение не видит блютус-наушники. Прежде чем искать баг, ты хочешь, чтобы он перезапустил наушники. Вежливо попроси его.",
+          "model": "Let's start with something simple. Could you turn the headphones off and on again and tell me if they appear?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Something at home stops working: a router, a TV or a laptop. What do you do first?",
+        "ru": "Дома что-то перестало работать: роутер, телевизор или ноутбук. Что ты делаешь первым делом?"
+      },
+      "examples": [
+        {
+          "en": "I turned it off and on again, and it worked. Magic!",
+          "ru": "Я выключил его и включил снова, и всё заработало. Магия!"
+        },
+        {
+          "en": "Step one: turn it off and on again.",
+          "ru": "Шаг первый: выключи и включи снова."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.it-wont",
+      "kind": "pattern",
+      "form": "It won't …",
+      "variants": [
+        "won't load",
+        "won't start",
+        "won't open",
+        "won't turn on",
+        "won't connect",
+        "won't let me …",
+        "won't …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Won't about a thing means it refuses to work right now: The page won't load. It isn't about the future here.",
+        "ru": "Won't о вещи — «никак не хочет», отказывается работать прямо сейчас: The page won't load. О будущем речь не идёт."
+      },
+      "cues": [
+        {
+          "en": "You're trying to open a page with tickets, and you've been looking at a white screen for five minutes. Tell your friend about the problem.",
+          "ru": "Ты пытаешься открыть страницу с билетами и уже пять минут смотришь на белый экран. Скажи другу, что не так.",
+          "answer": "I can't see the prices. The page won't load."
+        },
+        {
+          "en": "You press the power button on your laptop again and again, but nothing happens. Ask a colleague for help.",
+          "ru": "Ты снова и снова нажимаешь кнопку питания на ноутбуке, но ничего не происходит. Попроси коллегу помочь.",
+          "answer": "Can you take a look at my laptop? It won't turn on."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "It's minus thirty outside, and my car ___ start. I'll have to take the bus.",
+          "answer": "It's minus thirty outside, and my car won't start. I'll have to take the bus.",
+          "ru": "На улице минус тридцать, и машина не заводится. Придётся ехать на автобусе."
+        },
+        {
+          "text": "I typed the right password three times, but the site ___ me in.",
+          "answer": "I typed the right password three times, but the site won't let me in.",
+          "ru": "Я трижды ввёл правильный пароль, но сайт меня никак не пускает."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You need to upload your résumé to a job site, but the site refuses to accept your PDF. Contact support: say what's wrong and what you've tried.",
+          "ru": "Тебе нужно загрузить резюме на сайт вакансий, но он не принимает твой PDF. Обратись в поддержку: скажи, что не так и что ты уже пробовал.",
+          "model": "Hi, your site won't accept my résumé. It's a small PDF, and I've already tried two browsers."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "The machine refuses to work. Say it more naturally.",
+            "ru": "Техника отказывается работать. Скажи это естественнее."
+          },
+          "source": "The app doesn't want to open.",
+          "model": "The app won't open."
+        }
+      ],
+      "own": {
+        "en": "What device or program gives you the most trouble? What exactly does it refuse to do?",
+        "ru": "Какое устройство или программа доставляет тебе больше всего хлопот? Что именно она отказывается делать?"
+      },
+      "examples": [
+        {
+          "en": "The door won't open. Try the other key.",
+          "ru": "Дверь не открывается. Попробуй другим ключом."
+        },
+        {
+          "en": "My phone won't connect to the Wi-Fi.",
+          "ru": "Телефон никак не подключается к вайфаю."
+        }
+      ]
+    },
+    {
+      "id": "technology-in-everyday-life.cutting-edge",
+      "kind": "collocation",
+      "form": "cutting-edge",
+      "variants": ["cutting-edge technology", "the cutting edge of …"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "The newest and most advanced. It goes before a noun: cutting-edge technology. Common in ads and job posts, so it sounds a bit formal.",
+        "ru": "«Передовой, самый современный». Стоит перед существительным: cutting-edge technology. Часто встречается в рекламе и вакансиях, звучит чуть официально."
+      },
+      "cues": [
+        {
+          "en": "You visited a hospital where robots help doctors in surgery. It has the most modern equipment in the country. Tell a friend.",
+          "ru": "Ты побывал в больнице, где хирургам помогают роботы. Там самое современное оборудование в стране. Расскажи другу.",
+          "answer": "That hospital is amazing. They use cutting-edge technology."
+        },
+        {
+          "en": "An interviewer asks what attracts you to their research lab. You'd love to work on the most advanced things in the field.",
+          "ru": "Интервьюер спрашивает, чем тебя привлекает их лаборатория. Тебе хочется заниматься самыми передовыми вещами в этой области.",
+          "answer": "I'd love to work on cutting-edge projects, and your team is known for them."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The movie was made with ___ graphics, but the story was boring.",
+          "answer": "The movie was made with cutting-edge graphics, but the story was boring.",
+          "ru": "Фильм сняли с суперсовременной графикой, но сюжет оказался скучным."
+        },
+        {
+          "text": "We don't need ___ tools for this. A simple, proven library is enough.",
+          "answer": "We don't need cutting-edge tools for this. A simple, proven library is enough.",
+          "ru": "Самые передовые инструменты нам тут не нужны. Хватит простой проверенной библиотеки."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend wants to buy the most expensive new laptop just for email and movies. Give him honest advice.",
+          "ru": "Друг хочет купить самый дорогой новый ноутбук только для почты и фильмов. Дай ему честный совет.",
+          "model": "You don't need a cutting-edge laptop for email. Get a good one from last year and save the money."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What modern invention impresses you the most? Where have you seen it?",
+        "ru": "Какое современное изобретение впечатляет тебя больше всего? Где ты его видел?"
+      },
+      "examples": [
+        {
+          "en": "They're building a cutting-edge research center.",
+          "ru": "Они строят суперсовременный исследовательский центр."
+        },
+        {
+          "en": "The stadium has a cutting-edge sound system.",
+          "ru": "На стадионе стоит самая современная акустика."
+        }
+      ]
+    }
+  ]
+}

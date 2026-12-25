@@ -1,0 +1,1576 @@
+{
+  "id": "society-and-news",
+  "stage": 2,
+  "order": 410,
+  "title": {
+    "en": "Society and news",
+    "ru": "Общество и новости"
+  },
+  "benefit": {
+    "en": "Bring up the news, say where you heard it, and share your view on big topics without starting a fight.",
+    "ru": "Заговорить о новостях, сказать, откуда узнал, и обсудить большие темы, ни с кем не поссорившись."
+  },
+  "items": [
+    {
+      "id": "society-and-news.did-you-hear-about",
+      "kind": "formula",
+      "form": "Did you hear about …?",
+      "variants": ["Did you hear about", "Did you hear that …?", "Did you hear"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A natural way to start talking about news. A thing or person: Did you hear about the fire? A whole sentence: Did you hear that they closed the bridge?",
+        "ru": "Естественное начало разговора о новостях. О событии или человеке — about: Did you hear about the fire? Целым предложением — that: Did you hear that they closed the bridge?"
+      },
+      "cues": [
+        {
+          "en": "A huge storm hit the coast last night. You want to bring it up with a colleague at the coffee machine. Start the conversation.",
+          "ru": "Ночью на побережье обрушился сильный шторм. Ты хочешь заговорить об этом с коллегой у кофемашины. Начни разговор.",
+          "answer": "Did you hear about the storm last night?"
+        },
+        {
+          "en": "You've just learned that your favorite café is closing forever. Your friend loves it too. Check if she knows.",
+          "ru": "Ты только что узнал, что ваше любимое кафе закрывается навсегда. Подруга его тоже обожает. Проверь, знает ли она.",
+          "answer": "Did you hear that Luna Café is closing?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the guy who found a gold ring inside a fish?",
+          "answer": "Did you hear about the guy who found a gold ring inside a fish?",
+          "ru": "Слышал про мужика, который нашёл в рыбе золотое кольцо?"
+        },
+        {
+          "text": "Did you ___ about the new bus line? It stops right in front of our office.",
+          "answer": "Did you hear about the new bus line? It stops right in front of our office.",
+          "ru": "Слышал про новый автобусный маршрут? Остановка прямо у нашего офиса."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You meet a neighbor in the elevator. The city is planning to build a park instead of the old parking lot. Bring up the news and ask for an opinion.",
+          "ru": "В лифте ты встречаешь соседа. Вместо старой парковки город собирается разбить парк. Заговори об этой новости и спроси его мнение.",
+          "model": "Hey, did you hear about the new park? They want to build it where the parking lot is. What do you think?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell a friend some news from your city this week. Start with a question.",
+        "ru": "Расскажи другу какую-нибудь новость этой недели из своего города. Начни с вопроса."
+      },
+      "examples": [
+        {
+          "en": "Did you hear about Tom? He's moving to Peru.",
+          "ru": "Слышал про Тома? Он переезжает в Перу."
+        },
+        {
+          "en": "Did you hear about the strike at the airport?",
+          "ru": "Слышал про забастовку в аэропорту?"
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.i-read-somewhere-that",
+      "kind": "formula",
+      "form": "I read somewhere that …",
+      "variants": [
+        "I heard somewhere that …",
+        "I read somewhere …",
+        "I read somewhere",
+        "I saw somewhere that …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use it when you don't remember the source. It also shows you're not a hundred percent sure. Read here is past: say “red”.",
+        "ru": "Говори так, если не помнишь источник. Заодно это значит, что ты не уверен на сто процентов. Read здесь в прошедшем и читается «рэд»."
+      },
+      "cues": [
+        {
+          "en": "You're talking about sleep. You remember an article about cats: they sleep sixteen hours a day. But where was it? Share the fact.",
+          "ru": "Вы говорите о сне. Ты помнишь статью про кошек: они спят по шестнадцать часов в сутки. Но где это было? Поделись фактом.",
+          "answer": "I read somewhere that cats sleep sixteen hours a day."
+        },
+        {
+          "en": "A colleague drinks her fifth coffee today. You saw some article saying four cups is the limit, but you don't remember which one. Tell her.",
+          "ru": "Коллега пьёт сегодня пятый кофе. Ты видел какую-то статью, что четыре чашки — предел, но не помнишь какую. Скажи ей.",
+          "answer": "I read somewhere that you shouldn't have more than four cups a day."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ people make better decisions in the morning. Do you think it's true?",
+          "answer": "I read somewhere that people make better decisions in the morning. Do you think it's true?",
+          "ru": "Я где-то читал, что утром люди принимают более удачные решения. Думаешь, это правда?"
+        },
+        {
+          "text": "I read ___ that the first computer mouse was made of wood.",
+          "answer": "I read somewhere that the first computer mouse was made of wood.",
+          "ru": "Я где-то читал, что первая компьютерная мышь была деревянной."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team is discussing remote work. You remember a study: people at home write code faster but talk to each other less. You're not sure about the source. Mention it.",
+          "ru": "Команда обсуждает удалёнку. Ты помнишь исследование: дома люди пишут код быстрее, но меньше общаются. В источнике ты не уверен. Упомяни об этом.",
+          "model": "I read somewhere that people are faster at home but talk to each other less. I can look for the study if you want."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Share a surprising fact you once saw in an article but can't prove right now.",
+        "ru": "Поделись удивительным фактом, который ты когда-то видел в статье, но сейчас доказать не можешь."
+      },
+      "examples": [
+        {
+          "en": "I read somewhere that laughing is good for your heart.",
+          "ru": "Я где-то читал, что смеяться полезно для сердца."
+        },
+        {
+          "en": "I read somewhere that they're making a second season.",
+          "ru": "Я где-то читал, что снимают второй сезон."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.according-to",
+      "kind": "linker",
+      "form": "according to …",
+      "variants": ["according to", "according to the …"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Name the source of the information: according to the report. Not for your own view: “according to me” is wrong; say in my opinion.",
+        "ru": "Называет источник информации: according to the report. О своём мнении так нельзя: не according to me, а in my opinion."
+      },
+      "cues": [
+        {
+          "en": "Your wife is planning a picnic for Saturday. The weather app shows heavy rain. Tell her and name the source.",
+          "ru": "Жена планирует пикник на субботу. Приложение с погодой показывает сильный дождь. Скажи ей и назови источник.",
+          "answer": "According to the weather app, it's going to rain on Saturday."
+        },
+        {
+          "en": "In a meeting, a manager asks which screen users leave most often. The analytics say it's the payment screen. Answer.",
+          "ru": "На встрече менеджер спрашивает, с какого экрана пользователи уходят чаще всего. По аналитике — с экрана оплаты. Ответь.",
+          "answer": "According to our analytics, it's the payment screen."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ the police, nobody was hurt in the accident.",
+          "answer": "According to the police, nobody was hurt in the accident.",
+          "ru": "По данным полиции, в аварии никто не пострадал."
+        },
+        {
+          "text": "The train leaves at 6:40, ___ to the website, so we have ten minutes.",
+          "answer": "The train leaves at 6:40, according to the website, so we have ten minutes.",
+          "ru": "Судя по сайту, поезд отходит в 6:40, так что у нас десять минут."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A friend says young people don't read books anymore. You've just seen a new survey: they read more than their parents. Disagree politely and use the survey.",
+          "ru": "Друг говорит, что молодёжь больше не читает книг. А ты только что видел новый опрос: молодые читают больше родителей. Вежливо возрази и сошлись на опрос.",
+          "model": "I'm not so sure. According to a new survey, they actually read more than their parents."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Name the source more naturally.",
+            "ru": "Назови источник естественнее."
+          },
+          "source": "The report says that sales went up.",
+          "model": "According to the report, sales went up."
+        }
+      ],
+      "own": {
+        "en": "What did you learn from the news today or this week? Name the source.",
+        "ru": "Что ты узнал из новостей сегодня или на этой неделе? Назови источник."
+      },
+      "examples": [
+        {
+          "en": "According to the map, we're already there.",
+          "ru": "Если верить карте, мы уже на месте."
+        },
+        {
+          "en": "According to my doctor, I need more sun.",
+          "ru": "Врач говорит, что мне нужно больше солнца."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.all-over-the-news",
+      "kind": "idiom",
+      "form": "It's all over the news",
+      "variants": [
+        "all over the news",
+        "it was all over the news",
+        "was all over the news",
+        "it's been all over the news",
+        "all over the internet"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Every channel and site is talking about it. The same way: all over the internet, all over social media.",
+        "ru": "Об этом говорят на всех каналах и сайтах. Так же: all over the internet, all over social media."
+      },
+      "cues": [
+        {
+          "en": "A famous singer has canceled her tour, and every site is writing about it. A friend is surprised that you know. Explain.",
+          "ru": "Известная певица отменила тур, и об этом пишут все сайты. Подруга удивляется, что ты в курсе. Объясни.",
+          "answer": "Of course I know. It's all over the news!"
+        },
+        {
+          "en": "You were hiking without internet for a week. A colleague can't believe that you haven't heard about the blackout in the capital. What does he say?",
+          "ru": "Ты неделю был в походе без интернета. Коллега не верит, что ты не слышал об отключении света в столице. Что он скажет?",
+          "answer": "You haven't heard? It was all over the news!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Did you see the photos of the flood? They're ___.",
+          "answer": "Did you see the photos of the flood? They're all over the news.",
+          "ru": "Видел фотографии наводнения? Их показывают везде."
+        },
+        {
+          "text": "How did you miss it? The wedding was all over the ___ for a week.",
+          "answer": "How did you miss it? The wedding was all over the news for a week.",
+          "ru": "Как ты это пропустил? Об этой свадьбе неделю трубили все."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A big security problem was found in a popular library, and journalists everywhere are writing about it. Your client is worried and calls you. Calm him down.",
+          "ru": "В популярной библиотеке нашли серьёзную уязвимость, и об этом пишут все журналисты. Обеспокоенный клиент звонит тебе. Успокой его.",
+          "model": "I know, it's all over the news. We've checked, and our app doesn't use that library."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What event is everybody talking about right now? How did you find out about it?",
+        "ru": "О каком событии сейчас говорят все? Как ты о нём узнал?"
+      },
+      "examples": [
+        {
+          "en": "The scandal is all over the news.",
+          "ru": "Об этом скандале говорят везде."
+        },
+        {
+          "en": "It's all over the news, but nobody knows the details.",
+          "ru": "Об этом трубят все, но подробностей никто не знает."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.a-controversial-topic",
+      "kind": "collocation",
+      "form": "a controversial topic",
+      "variants": [
+        "It's a controversial topic",
+        "controversial topics",
+        "a very controversial topic",
+        "a pretty controversial topic",
+        "controversial"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "People strongly disagree about it. A safe phrase when you don't want to argue: It's a controversial topic.",
+        "ru": "Тема, о которой жарко спорят. Удобная фраза, когда спорить не хочется: It's a controversial topic."
+      },
+      "cues": [
+        {
+          "en": "At a party, someone asks what you think about eating meat. People get angry about it, and you'd rather stay neutral. Answer carefully.",
+          "ru": "На вечеринке спрашивают, что ты думаешь о том, можно ли есть мясо. Люди из-за этого ссорятся, а ты хочешь остаться в стороне. Ответь осторожно.",
+          "answer": "Well, it's a controversial topic. I think everyone should decide for themselves."
+        },
+        {
+          "en": "A friend is going to give a talk at a family event and wants to speak about politics. Warn her that half of the guests will start to fight.",
+          "ru": "Подруга готовит речь для семейного праздника и хочет говорить о политике. Предупреди её, что половина гостей переругается.",
+          "answer": "I'd choose something else. Politics is a very controversial topic in our family."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Homework is ___ among teachers: some want more of it, and some want none at all.",
+          "answer": "Homework is a controversial topic among teachers: some want more of it, and some want none at all.",
+          "ru": "Домашние задания — спорная тема среди учителей: одни хотят задавать больше, другие — вообще ничего."
+        },
+        {
+          "text": "Our podcast isn't afraid of ___ topics, so we get a lot of angry emails.",
+          "answer": "Our podcast isn't afraid of controversial topics, so we get a lot of angry emails.",
+          "ru": "Наш подкаст не боится спорных тем, поэтому нам приходит много гневных писем."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your colleagues start a loud argument: tabs or spaces in code. You're the host of the meeting and have five minutes left. Make a joke and move on.",
+          "ru": "Коллеги начинают громко спорить: табы или пробелы в коде. Ты ведёшь встречу, осталось пять минут. Пошути и иди дальше.",
+          "model": "Okay, that's a controversial topic, and we only have five minutes. Let's get back to the release."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What subject do people in your country always argue about? Do you like to join in?",
+        "ru": "О чём в твоей стране вечно спорят? Любишь ли ты участвовать?"
+      },
+      "examples": [
+        {
+          "en": "School uniforms are a controversial topic here.",
+          "ru": "Школьная форма у нас — тема спорная."
+        },
+        {
+          "en": "I avoid controversial topics at work.",
+          "ru": "На работе я избегаю спорных тем."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.raise-awareness-of",
+      "kind": "collocation",
+      "form": "raise awareness of …",
+      "variants": [
+        "raising awareness of …",
+        "raised awareness of …",
+        "raise awareness about …",
+        "raises awareness of …",
+        "to raise awareness"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Help more people learn about a problem. No article: raise awareness, not “the awareness”. Use of or about after it.",
+        "ru": "Привлечь внимание к проблеме, чтобы о ней узнали. Артикля нет: raise awareness. Дальше — of или about."
+      },
+      "cues": [
+        {
+          "en": "You're running ten kilometers with a T-shirt about heart disease. A stranger asks why. You want more people to know about this problem.",
+          "ru": "Ты бежишь десять километров в футболке с надписью о болезнях сердца. Незнакомец спрашивает зачем. Ты хочешь, чтобы об этой проблеме узнали больше людей.",
+          "answer": "We're running to raise awareness of heart disease."
+        },
+        {
+          "en": "Your daughter's class is making posters about plastic in the ocean. A friend asks what the project is for.",
+          "ru": "Класс твоей дочки рисует плакаты о пластике в океане. Друг спрашивает, для чего этот проект.",
+          "answer": "They want to raise awareness of plastic in the ocean."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The actor used his fame to ___ mental health problems.",
+          "answer": "The actor used his fame to raise awareness of mental health problems.",
+          "ru": "Актёр использовал свою известность, чтобы привлечь внимание к проблемам психического здоровья."
+        },
+        {
+          "text": "The movie raised ___ of the way animals live on big farms.",
+          "answer": "The movie raised awareness of the way animals live on big farms.",
+          "ru": "Фильм заставил людей задуматься о том, как живут животные на больших фермах."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You think your team forgets about blind users, and the app doesn't work with a screen reader. You'd like to give a short internal talk. Suggest it to your lead.",
+          "ru": "Тебе кажется, что команда забывает о незрячих пользователях, и приложение не работает со скринридером. Ты хочешь сделать короткий внутренний доклад. Предложи это тимлиду.",
+          "model": "I'd like to give a short talk to raise awareness of accessibility. Most of us have never tried our app with a screen reader."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What problem do you think people don't know enough about? How would you tell them?",
+        "ru": "О какой проблеме, по-твоему, люди знают слишком мало? Как бы ты о ней рассказал?"
+      },
+      "examples": [
+        {
+          "en": "The campaign raises awareness of online scams.",
+          "ru": "Кампания рассказывает людям об интернет-мошенниках."
+        },
+        {
+          "en": "One good documentary can raise awareness of a problem.",
+          "ru": "Один хороший документальный фильм может привлечь внимание к проблеме."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.have-the-right-to",
+      "kind": "pattern",
+      "form": "have the right to …",
+      "variants": [
+        "has the right to …",
+        "have a right to …",
+        "had the right to …",
+        "has a right to …",
+        "have no right to …",
+        "had no right to …",
+        "don't have the right to …",
+        "has no right to …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Followed by a verb: the right to know. Or a noun: the right to privacy. The negative is strong: You have no right to read my messages!",
+        "ru": "Дальше глагол: the right to know, или существительное: the right to privacy. Отрицание звучит резко: You have no right to read my messages!"
+      },
+      "cues": [
+        {
+          "en": "Your apartment owner comes in without calling when you're at work. You're angry. Tell him he can't do that by law.",
+          "ru": "Хозяин квартиры заходит без звонка, пока ты на работе. Ты злишься. Скажи ему, что по закону он так не может.",
+          "answer": "You have no right to come in without calling first."
+        },
+        {
+          "en": "A friend is afraid to ask his doctor for the test results. You think every patient can legally see them. Encourage him.",
+          "ru": "Друг стесняется попросить у врача результаты анализов. Ты считаешь, что по закону каждый пациент может их увидеть. Подбодри его.",
+          "answer": "Just ask. You have the right to see your own results."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "In many countries, people ___ vote at eighteen.",
+          "answer": "In many countries, people have the right to vote at eighteen.",
+          "ru": "Во многих странах голосовать можно с восемнадцати лет."
+        },
+        {
+          "text": "Everyone has the ___ to say no, even to their boss.",
+          "answer": "Everyone has the right to say no, even to their boss.",
+          "ru": "Каждый имеет право отказать, даже начальнику."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your app keeps old user data for years. A user writes and asks you to delete everything. A teammate says it's too much work. Argue for the user.",
+          "ru": "Ваше приложение годами хранит старые данные. Пользователь пишет и просит всё удалить. Коллега говорит, что это слишком хлопотно. Вступись за пользователя.",
+          "model": "I know it's extra work, but users have the right to delete their data. Let's do it properly."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What should every worker or tenant be allowed to do by law, in your view?",
+        "ru": "Что, по-твоему, по закону должно быть позволено каждому работнику или съёмщику жилья?"
+      },
+      "examples": [
+        {
+          "en": "You have the right to a refund within fourteen days.",
+          "ru": "Ты имеешь право вернуть деньги в течение четырнадцати дней."
+        },
+        {
+          "en": "Nobody has the right to talk to you like that.",
+          "ru": "Никто не имеет права так с тобой разговаривать."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.the-younger-generation",
+      "kind": "collocation",
+      "form": "the younger generation",
+      "variants": [
+        "younger generation",
+        "the older generation",
+        "older generation",
+        "younger generations",
+        "my parents' generation",
+        "my generation"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Young people as a group. The opposite is the older generation. About yourself: my generation, my parents' generation.",
+        "ru": "Молодёжь как поколение. Наоборот — the older generation. О своих ровесниках: my generation, о родителях: my parents' generation."
+      },
+      "cues": [
+        {
+          "en": "Your uncle says teenagers are lazy. You don't agree: you think they work a lot, just differently. Defend them.",
+          "ru": "Дядя говорит, что подростки ленивые. Ты не согласен: по-твоему, они много работают, просто по-другому. Заступись за них.",
+          "answer": "I don't think the younger generation is lazy. They just work differently."
+        },
+        {
+          "en": "A TV channel is losing viewers under twenty-five. A journalist asks you why. Say that people of this age watch short videos.",
+          "ru": "Телеканал теряет зрителей младше двадцати пяти. Журналист спрашивает тебя почему. Скажи, что люди этого возраста смотрят короткие видео.",
+          "answer": "The younger generation prefers short videos to TV."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ doesn't like phone calls. They'd rather text.",
+          "answer": "The younger generation doesn't like phone calls. They'd rather text.",
+          "ru": "Молодёжь не любит звонить. Им проще написать."
+        },
+        {
+          "text": "My grandpa says the younger ___ has it easy, and then he asks me to fix his tablet.",
+          "answer": "My grandpa says the younger generation has it easy, and then he asks me to fix his tablet.",
+          "ru": "Дедушка говорит, что молодёжи легко живётся, а потом просит меня починить ему планшет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're working on a banking app for students. The designer wants long texts and formal language. Suggest another style and explain why.",
+          "ru": "Вы делаете банковское приложение для студентов. Дизайнер хочет длинные тексты и официальный язык. Предложи другой стиль и объясни почему.",
+          "model": "Our users are students, and the younger generation doesn't read long texts. Let's keep it short and friendly."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How are teenagers today different from you at their age?",
+        "ru": "Чем нынешние подростки отличаются от тебя в их возрасте?"
+      },
+      "examples": [
+        {
+          "en": "The younger generation cares about the planet.",
+          "ru": "Молодому поколению небезразлична судьба планеты."
+        },
+        {
+          "en": "There's a lot we can learn from the younger generation.",
+          "ru": "Нам есть чему поучиться у молодых."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.the-gap-between",
+      "kind": "pattern",
+      "form": "the gap between … and …",
+      "variants": [
+        "gap between … and …",
+        "the gap between",
+        "a gap between … and …",
+        "a huge gap between … and …"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "A big difference between two groups or things. A gap can be wide or huge; it grows, or people close it.",
+        "ru": "Разрыв, большая разница. Разрыв бывает wide или huge, он растёт (grows), его сокращают (close the gap)."
+      },
+      "cues": [
+        {
+          "en": "You visited a city with luxury towers on one side of the street and very poor houses on the other. Tell a friend what shocked you.",
+          "ru": "Ты был в городе, где на одной стороне улицы роскошные башни, а на другой — нищие дома. Расскажи другу, что тебя поразило.",
+          "answer": "I was shocked by the gap between the rich and the poor."
+        },
+        {
+          "en": "In your company, managers earn ten times more than engineers. A colleague asks what you don't like there. Answer.",
+          "ru": "В твоей компании менеджеры получают в десять раз больше инженеров. Коллега спрашивает, что тебе там не нравится. Ответь.",
+          "answer": "The gap between managers' salaries and ours is just too big."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ what politicians say and what they do gets bigger every year.",
+          "answer": "The gap between what politicians say and what they do gets bigger every year.",
+          "ru": "Разрыв между тем, что политики говорят, и тем, что делают, с каждым годом всё больше."
+        },
+        {
+          "text": "There's a huge ___ between city schools and small village schools.",
+          "answer": "There's a huge gap between city schools and small village schools.",
+          "ru": "Между городскими и маленькими сельскими школами огромная разница."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks what was hard about moving from university to your first job. You knew the theory but had never worked with real code in a team. Explain.",
+          "ru": "Интервьюер спрашивает, что было трудным при переходе из университета на первую работу. Теорию ты знал, но с настоящим кодом в команде не работал. Объясни.",
+          "model": "I was surprised by the gap between theory and real projects. My first code reviews taught me more than two years of lectures."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Where do you see a big difference between two groups of people in your country?",
+        "ru": "Между какими двумя группами людей в твоей стране ты видишь большую разницу?"
+      },
+      "examples": [
+        {
+          "en": "The gap between men's and women's pay is getting smaller.",
+          "ru": "Разница в зарплатах мужчин и женщин сокращается."
+        },
+        {
+          "en": "The gap between the first and second teams is only two points.",
+          "ru": "Разрыв между первой и второй командами — всего два очка."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.the-government-should",
+      "kind": "pattern",
+      "form": "The government should …",
+      "variants": [
+        "the government should",
+        "the government shouldn't …",
+        "the government should do more to …",
+        "government should …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Give your opinion about what the state must do. Government goes with the. In American English, the verb is singular: the government is, has.",
+        "ru": "Мнение о том, что должно делать государство. Government — с артиклем the. В американском варианте глагол в единственном числе: the government is, has."
+      },
+      "cues": [
+        {
+          "en": "A doctor friend says hospitals don't have enough nurses. In your view, the state has to pay them more. Say it.",
+          "ru": "Подруга-врач говорит, что в больницах не хватает медсестёр. По-твоему, государство должно платить им больше. Скажи это.",
+          "answer": "I think the government should pay nurses more."
+        },
+        {
+          "en": "You're discussing city traffic with friends. In your opinion, the state has to make trains cheaper. Share your idea.",
+          "ru": "Вы с друзьями обсуждаете пробки. По-твоему, государству надо сделать поезда дешевле. Поделись идеей.",
+          "answer": "The government should make trains cheaper. Then fewer people would drive."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I think ___ help young families buy their first home.",
+          "answer": "I think the government should help young families buy their first home.",
+          "ru": "Я считаю, что государство должно помогать молодым семьям с покупкой первого жилья."
+        },
+        {
+          "text": "In my view, the ___ shouldn't tell people what to eat.",
+          "answer": "In my view, the government shouldn't tell people what to eat.",
+          "ru": "По-моему, государство не должно указывать людям, что им есть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Over lunch, a foreign colleague asks what you'd change in your country's schools. You want more practice with computers and foreign languages. Answer.",
+          "ru": "За обедом иностранный коллега спрашивает, что бы ты изменил в школах своей страны. Ты за то, чтобы было больше практики с компьютерами и языками. Ответь.",
+          "model": "I think the government should spend more on schools. Kids need better computers and real speaking practice."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "If you could talk to the people who run your country for one minute, what would you ask them to do?",
+        "ru": "Если бы у тебя была минута поговорить с теми, кто управляет твоей страной, о чём бы ты попросил?"
+      },
+      "examples": [
+        {
+          "en": "The government should invest more in science.",
+          "ru": "Государство должно больше вкладывать в науку."
+        },
+        {
+          "en": "Some say the government should do more to help small businesses.",
+          "ru": "Некоторые считают, что государство должно больше помогать малому бизнесу."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.climate-change",
+      "kind": "collocation",
+      "form": "climate change",
+      "variants": ["because of climate change", "fight climate change"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "No article: climate change, not “the climate change”. Common verbs: fight, stop, slow down climate change.",
+        "ru": "Без артикля: climate change, а не the climate change. Частые глаголы: fight, stop, slow down."
+      },
+      "cues": [
+        {
+          "en": "It's plus fifteen in January, and the ski resort is closed again. A friend asks why winters are so warm now. Say what you think the global reason is.",
+          "ru": "Январь, плюс пятнадцать, и горнолыжный курорт опять закрыт. Друг спрашивает, почему зимы теперь такие тёплые. Скажи, какая, по-твоему, глобальная причина.",
+          "answer": "I think it's climate change. We hardly get any snow these days."
+        },
+        {
+          "en": "A coworker has sold his car and takes the train everywhere. He's worried about the planet getting hotter. How does he explain his choice?",
+          "ru": "Коллега продал машину и везде ездит на поезде. Его беспокоит, что планета нагревается. Как он объяснит свой выбор?",
+          "answer": "I want to do something about climate change, so I gave up my car."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Farmers are the first to feel ___: the rain comes too late, or it doesn't come at all.",
+          "answer": "Farmers are the first to feel climate change: the rain comes too late, or it doesn't come at all.",
+          "ru": "Изменение климата первыми чувствуют фермеры: дожди приходят слишком поздно или не приходят совсем."
+        },
+        {
+          "text": "Some islands may disappear under water because of ___ change.",
+          "answer": "Some islands may disappear under water because of climate change.",
+          "ru": "Из-за изменения климата некоторые острова могут уйти под воду."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview with a green energy startup, you're asked why you want to work there. The planet's future matters to you, and you want your code to help. Answer.",
+          "ru": "На собеседовании в стартапе по зелёной энергетике спрашивают, почему ты хочешь к ним. Тебе важно будущее планеты, и хочется, чтобы твой код приносил пользу. Ответь.",
+          "model": "I care about climate change, and I'd like my work to help. An app that saves energy is a great way to do that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Has the weather in your area changed since your childhood? How?",
+        "ru": "Изменилась ли погода в твоих краях со времён твоего детства? Как?"
+      },
+      "examples": [
+        {
+          "en": "Climate change affects all of us.",
+          "ru": "Изменение климата касается каждого из нас."
+        },
+        {
+          "en": "Kids learn about climate change at school.",
+          "ru": "О климатических изменениях детям рассказывают в школе."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.im-against",
+      "kind": "pattern",
+      "form": "I'm against …",
+      "variants": [
+        "I am against …",
+        "I'm not against …",
+        "against …",
+        "was against …",
+        "I'm totally against …",
+        "I'm strongly against …"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A noun or -ing comes next: I'm against testing on animals. Not “I'm against to test”. The opposite is I'm for or I'm in favor of.",
+        "ru": "Дальше существительное или -ing: I'm against testing on animals, не I'm against to test. Наоборот — I'm for или I'm in favor of."
+      },
+      "cues": [
+        {
+          "en": "The city wants to cut down old trees to make the road wider. A reporter asks for your opinion. You don't want this to happen.",
+          "ru": "Город хочет вырубить старые деревья, чтобы расширить дорогу. Репортёр спрашивает твоё мнение. Ты этого не хочешь.",
+          "answer": "I'm against it. We need trees more than another lane."
+        },
+        {
+          "en": "Your school is voting: should phones be banned in class? You think a complete ban is a bad idea. Say how you'll vote.",
+          "ru": "В школе голосование: запрещать ли телефоны на уроках? Полный запрет, по-твоему, плохая идея. Скажи, как проголосуешь.",
+          "answer": "I'm against a complete ban. Phones can be useful in class."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ keeping big animals in a small cage. It's cruel.",
+          "answer": "I'm against keeping big animals in a small cage. It's cruel.",
+          "ru": "Я против того, чтобы держать крупных животных в маленькой клетке. Это жестоко."
+        },
+        {
+          "text": "I'm not ___ change, but let's test the new process on one team first.",
+          "answer": "I'm not against change, but let's test the new process on one team first.",
+          "ru": "Я не против перемен, но давайте сначала проверим новый процесс на одной команде."
+        }
+      ],
+      "situations": [
+        {
+          "en": "The manager wants everyone to work on Saturdays until the release. You think people will get tired and make more mistakes. Say no with a reason.",
+          "ru": "Менеджер хочет, чтобы до релиза все работали по субботам. Ты думаешь, что люди устанут и станут чаще ошибаться. Возрази и объясни почему.",
+          "model": "I'm against working on Saturdays. People will get tired and make more mistakes, and we'll lose more time than we save."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What new rule or idea in your city or company would you vote “no” to? Why?",
+        "ru": "Против какого нового правила или идеи в своём городе или компании ты бы проголосовал? Почему?"
+      },
+      "examples": [
+        {
+          "en": "My parents were against the move at first.",
+          "ru": "Родители сначала были против переезда."
+        },
+        {
+          "en": "I'm strongly against smoking in restaurants.",
+          "ru": "Я категорически против курения в ресторанах."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.im-in-favor-of",
+      "kind": "pattern",
+      "form": "I'm in favor of …",
+      "variants": [
+        "I am in favor of …",
+        "in favor of …",
+        "I'm all in favor of …",
+        "were in favor of …",
+        "was in favor of …"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Support an idea. A bit more formal than I'm for it. After of, use a noun or -ing: in favor of moving. American spelling: favor.",
+        "ru": "«Я за». Чуть официальнее, чем I'm for it. После of — существительное или -ing: in favor of moving. В США пишут favor."
+      },
+      "cues": [
+        {
+          "en": "Your team is voting on a four-day week. You like the idea a lot. The team lead asks what you think.",
+          "ru": "Команда голосует за четырёхдневную неделю. Тебе эта идея очень нравится. Тимлид спрашивает, что ты думаешь.",
+          "answer": "I'm in favor of a four-day week. We'd be more focused."
+        },
+        {
+          "en": "Neighbors are discussing a plan to close your street to cars on Sundays. You support it because of the kids. Speak at the meeting.",
+          "ru": "Соседи обсуждают план закрывать вашу улицу для машин по воскресеньям. Ты поддерживаешь его из-за детей. Выскажись на собрании.",
+          "answer": "I'm in favor of the plan. The kids could play outside safely."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Two people voted no, but most of us were ___ the new design.",
+          "answer": "Two people voted no, but most of us were in favor of the new design.",
+          "ru": "Двое проголосовали против, но большинство из нас было за новый дизайн."
+        },
+        {
+          "text": "Who's in ___ of ordering pizza? Raise your hand!",
+          "answer": "Who's in favor of ordering pizza? Raise your hand!",
+          "ru": "Кто за то, чтобы заказать пиццу? Поднимите руку!"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an architecture meeting, people ask if the app should be divided into smaller modules. You support it because builds will be faster, but you'd start with only one. Give your view.",
+          "ru": "На архитектурной встрече спрашивают, стоит ли разбить приложение на модули поменьше. Ты за, потому что ускорится сборка, но начал бы только с одного. Выскажись.",
+          "model": "I'm in favor of splitting the app, because builds will be faster. But I'd start with one module and see how it goes."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say the opposite.",
+            "ru": "Скажи наоборот."
+          },
+          "source": "I'm against the new rule.",
+          "model": "I'm in favor of the new rule."
+        }
+      ],
+      "own": {
+        "en": "What change in your city, office or country would you support?",
+        "ru": "Какое изменение в своём городе, офисе или стране ты бы поддержал?"
+      },
+      "examples": [
+        {
+          "en": "I'm in favor of higher taxes on cigarettes.",
+          "ru": "Я за повышение налогов на сигареты."
+        },
+        {
+          "en": "My wife is in favor of getting a dog. I'm not so sure.",
+          "ru": "Жена за то, чтобы завести собаку. А я не уверен."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.take-for-granted",
+      "kind": "idiom",
+      "form": "take … for granted",
+      "variants": [
+        "took … for granted",
+        "takes … for granted",
+        "taking … for granted",
+        "taken for granted",
+        "taken … for granted"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Stop noticing how valuable something is because you always have it. The object goes in the middle: Don't take your health for granted.",
+        "ru": "Принимать как должное, не ценить. Объект — в середине: Don't take your health for granted."
+      },
+      "cues": [
+        {
+          "en": "There was no hot water in your house for a week. Now you understand how lucky you usually are. Tell a friend.",
+          "ru": "У вас дома неделю не было горячей воды. Теперь ты понимаешь, как тебе обычно везёт. Скажи другу.",
+          "answer": "I'll never take hot water for granted again."
+        },
+        {
+          "en": "Your brother never thanks his wife for everything she does at home. You think he doesn't value it. Tell him honestly.",
+          "ru": "Брат никогда не благодарит жену за всё, что она делает по дому. Ты считаешь, что он этого не ценит. Скажи ему честно.",
+          "answer": "You should thank her more. You take her for granted."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We take the internet ___ until it disappears for a day.",
+          "answer": "We take the internet for granted until it disappears for a day.",
+          "ru": "Мы принимаем интернет как должное, пока он на день не пропадёт."
+        },
+        {
+          "text": "Young people often take peace for ___, but my grandmother never does.",
+          "answer": "Young people often take peace for granted, but my grandmother never does.",
+          "ru": "Молодые часто воспринимают мир как должное, а моя бабушка — никогда."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your colleague quietly fixes the broken builds every week, and nobody notices. Say a few words about him at the retrospective.",
+          "ru": "Коллега каждую неделю тихо чинит сломанные сборки, и никто этого не замечает. Скажи о нём пару слов на ретроспективе.",
+          "model": "I'd like to thank Pavel. He fixes our builds every week, and I think we take it for granted."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What good thing in your life do you sometimes forget to value?",
+        "ru": "Какую хорошую вещь в своей жизни ты иногда забываешь ценить?"
+      },
+      "examples": [
+        {
+          "en": "Don't take your friends for granted.",
+          "ru": "Цени своих друзей."
+        },
+        {
+          "en": "I took my health for granted until I got sick.",
+          "ru": "Я не ценил своё здоровье, пока не заболел."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.double-edged-sword",
+      "kind": "idiom",
+      "form": "It's a double-edged sword",
+      "variants": ["a double-edged sword", "is a double-edged sword", "can be a double-edged sword"],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Something that helps you and hurts you at the same time. Double-edged = sharp on both sides. The w in sword is silent: “sord”.",
+        "ru": "«Палка о двух концах». Буквально — обоюдоострый меч. В слове sword буква w не читается: «сорд»."
+      },
+      "cues": [
+        {
+          "en": "Friends ask if you'd like to be famous. Fame gives you money but takes away your private life. Say that it helps and hurts at once.",
+          "ru": "Друзья спрашивают, хотел бы ты стать знаменитым. Слава даёт деньги, но отнимает личную жизнь. Скажи, что в ней есть и польза, и вред.",
+          "answer": "I'm not sure. Fame is a double-edged sword."
+        },
+        {
+          "en": "A colleague is happy that he can work from bed. But now he works until midnight every day. Comment on this kind of freedom.",
+          "ru": "Коллега рад, что можно работать прямо из кровати. Но теперь он каждый день сидит до полуночи. Прокомментируй такую свободу.",
+          "answer": "Yeah, remote work is a double-edged sword."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Social media is ___: it connects people, but it also makes them lonely.",
+          "answer": "Social media is a double-edged sword: it connects people, but it also makes them lonely.",
+          "ru": "Соцсети — палка о двух концах: они соединяют людей, но от них же люди чувствуют себя одинокими."
+        },
+        {
+          "text": "Being good at everything is a double-edged ___. People keep giving you more work.",
+          "answer": "Being good at everything is a double-edged sword. People keep giving you more work.",
+          "ru": "Уметь всё — палка о двух концах: тебе постоянно подкидывают новую работу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your team wants to use an AI tool to write tests. It's fast, but people may stop thinking about what they test. Give a balanced opinion.",
+          "ru": "Команда хочет, чтобы тесты писал ИИ. Это быстро, но люди могут перестать думать, что именно они проверяют. Выскажи взвешенное мнение.",
+          "model": "It's a double-edged sword. We'll save hours, but someone still has to check that the tests make sense."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What in modern life helps you and causes you problems at the same time?",
+        "ru": "Что в современной жизни одновременно помогает тебе и создаёт проблемы?"
+      },
+      "examples": [
+        {
+          "en": "Tourism is a double-edged sword for small towns.",
+          "ru": "Для маленьких городов туризм — палка о двух концах."
+        },
+        {
+          "en": "A strong memory can be a double-edged sword.",
+          "ru": "Хорошая память бывает и даром, и наказанием."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.people-tend-to",
+      "kind": "pattern",
+      "form": "People tend to …",
+      "variants": [
+        "people tend to",
+        "users tend to …",
+        "people tend not to …",
+        "tend to …",
+        "men tend to …",
+        "kids tend to …"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "A soft way to generalize: usually, but not always. It sounds more polite than All people do this. Negative: People tend not to read instructions.",
+        "ru": "Мягкое обобщение: «обычно люди…». Звучит вежливее, чем All people do this. Отрицание: People tend not to read instructions."
+      },
+      "cues": [
+        {
+          "en": "A friend asks why the gym is full in January and empty in March. Usually, everyone loses motivation after a month or two. Explain the pattern.",
+          "ru": "Друг спрашивает, почему в январе в спортзале толпа, а в марте пусто. Обычно за месяц-другой у всех пропадает мотивация. Объясни эту закономерность.",
+          "answer": "People tend to lose motivation after a couple of months."
+        },
+        {
+          "en": "A designer wants to put important information at the bottom of a long page. In your experience, visitors usually don't get that far. Tell her.",
+          "ru": "Дизайнер хочет поставить важную информацию в самый низ длинной страницы. По твоему опыту, посетители обычно туда не доходят. Скажи ей.",
+          "answer": "People tend to leave before they get to the bottom."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ remember bad news better than good news.",
+          "answer": "People tend to remember bad news better than good news.",
+          "ru": "Люди обычно запоминают плохие новости лучше, чем хорошие."
+        },
+        {
+          "text": "In big cities, people ___ to get married later.",
+          "answer": "In big cities, people tend to get married later.",
+          "ru": "В больших городах обычно женятся позже."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A foreign colleague is moving to your country. She asks why nobody smiles at her on the street. Explain without saying that everyone is the same.",
+          "ru": "К тебе в страну переезжает иностранная коллега. Она спрашивает, почему на улице ей никто не улыбается. Объясни, но не говори, что все одинаковые.",
+          "model": "It's nothing personal. People tend to smile only at friends here. Once they know you, they're really warm."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Make the statement softer.",
+            "ru": "Скажи помягче, без категоричности."
+          },
+          "source": "All people believe what they want to believe.",
+          "model": "People tend to believe what they want to believe."
+        }
+      ],
+      "own": {
+        "en": "What have you noticed about most people in your city: how do they drive, shop or spend weekends?",
+        "ru": "Что ты заметил о большинстве жителей своего города: как они водят, ходят по магазинам, проводят выходные?"
+      },
+      "examples": [
+        {
+          "en": "People tend to spend more when they pay by card.",
+          "ru": "Когда люди платят картой, они обычно тратят больше."
+        },
+        {
+          "en": "People tend to forget how hard it was before.",
+          "ru": "Люди склонны забывать, как трудно было раньше."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.nowadays",
+      "kind": "linker",
+      "form": "Nowadays, …",
+      "variants": ["nowadays", "these days"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Now, compared with the past. More common in writing; in casual talk, people often say these days.",
+        "ru": "«В наше время», в сравнении с прошлым. Чаще в письменной речи; в разговоре обычно говорят these days."
+      },
+      "cues": [
+        {
+          "en": "Your son asks how you met friends as a kid without a phone. Compare: you just knocked on the door, but today everyone texts first.",
+          "ru": "Сын спрашивает, как ты в детстве встречался с друзьями без телефона. Сравни: ты просто стучал в дверь, а в наше время все сначала пишут.",
+          "answer": "We just knocked on the door. Nowadays, everyone texts first."
+        },
+        {
+          "en": "Your grandmother remembers when only rich people could fly. Tell her that the situation is different: a ticket can be cheaper than dinner.",
+          "ru": "Бабушка помнит, как летать могли только богатые. Скажи ей, что теперь всё иначе: билет бывает дешевле ужина.",
+          "answer": "Nowadays, a plane ticket can be cheaper than dinner."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Twenty years ago, we bought CDs. ___, we just stream everything.",
+          "answer": "Twenty years ago, we bought CDs. Nowadays, we just stream everything.",
+          "ru": "Двадцать лет назад мы покупали диски. Сейчас просто слушаем всё онлайн."
+        },
+        {
+          "text": "It's hard to find a job without English ___.",
+          "answer": "It's hard to find a job without English nowadays.",
+          "ru": "В наше время без английского трудно найти работу."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how Android development has changed since you started. Back then, everyone used Java; today, new projects start in Kotlin. Compare.",
+          "ru": "Интервьюер спрашивает, как изменилась Android-разработка с тех пор, как ты начал. Тогда все писали на Java, а сейчас новые проекты начинают на Kotlin. Сравни.",
+          "model": "When I started, everything was in Java. Nowadays, almost every new Android project starts in Kotlin."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How is life in your city today different from life there twenty years ago?",
+        "ru": "Чем жизнь в твоём городе отличается от той, что была двадцать лет назад?"
+      },
+      "examples": [
+        {
+          "en": "Nowadays, kids learn to code in elementary school.",
+          "ru": "Сейчас дети учатся программировать уже в начальной школе."
+        },
+        {
+          "en": "Nobody writes letters nowadays.",
+          "ru": "В наше время никто не пишет писем."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.fake-news",
+      "kind": "collocation",
+      "form": "fake news",
+      "variants": ["It's fake news", "it was fake news"],
+      "cefr": "B1",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "News is singular and has no a: This news is fake, a piece of fake news. Not “a fake news” or “these news”.",
+        "ru": "News — единственное число и без a: This news is fake, a piece of fake news. Нельзя a fake news или these news."
+      },
+      "cues": [
+        {
+          "en": "Your aunt sends you an article saying that chocolate cures the flu. The site is known for made-up stories. Tell her not to believe it.",
+          "ru": "Тётя присылает статью о том, что шоколад лечит грипп. Сайт известен выдуманными историями. Скажи ей, чтобы не верила.",
+          "answer": "That's fake news, Auntie. Chocolate doesn't cure the flu."
+        },
+        {
+          "en": "A friend asks why you deleted your social media accounts. You were tired of all the false stories there.",
+          "ru": "Друг спрашивает, почему ты удалил аккаунты в соцсетях. Ты устал от вранья, которое там публикуют.",
+          "answer": "There was too much fake news. I just got tired of it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Teachers show students how to check sources and spot ___.",
+          "answer": "Teachers show students how to check sources and spot fake news.",
+          "ru": "Учителя показывают школьникам, как проверять источники и распознавать фейки."
+        },
+        {
+          "text": "Before you share that story, make sure it isn't fake ___.",
+          "answer": "Before you share that story, make sure it isn't fake news.",
+          "ru": "Прежде чем делиться этой историей, убедись, что это не фейк."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In the family chat, your cousin posts that all banks will close tomorrow. Everyone is scared, but you've checked the official site, and it isn't true. Calm them down by phone.",
+          "ru": "Двоюродный брат пишет в семейном чате, что завтра закроются все банки. Все напуганы, но ты проверил официальный сайт — это неправда. Успокой родных по телефону.",
+          "model": "Don't panic, it's fake news. I checked the bank's website, and they're open tomorrow as usual."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you check if a story on the internet is true? Have you ever believed a false one?",
+        "ru": "Как ты проверяешь, правдива ли история в интернете? Верил ли ты когда-нибудь выдумке?"
+      },
+      "examples": [
+        {
+          "en": "Fake news spreads faster than the truth.",
+          "ru": "Фейки распространяются быстрее правды."
+        },
+        {
+          "en": "Half of that channel is fake news.",
+          "ru": "На этом канале половина новостей — фейки."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.affect",
+      "kind": "collocation",
+      "form": "affect …",
+      "variants": [
+        "affected …",
+        "affects …",
+        "affecting …",
+        "affect",
+        "affected",
+        "affects",
+        "been affected by …",
+        "was affected by …"
+      ],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Affect is a verb: Rain affects my mood. No preposition: not “affect on”. The noun is effect: have an effect on.",
+        "ru": "Affect — глагол: Rain affects my mood. Предлога нет: не affect on. Существительное — effect: have an effect on."
+      },
+      "cues": [
+        {
+          "en": "Gas prices went up by half. A friend asks if it changed anything for you. No: you go everywhere by bike.",
+          "ru": "Бензин подорожал в полтора раза. Друг спрашивает, изменилось ли от этого что-нибудь для тебя. Нет: ты везде ездишь на велосипеде.",
+          "answer": "It doesn't affect me at all. I ride my bike everywhere."
+        },
+        {
+          "en": "A bug was found in the payment system. Your manager asks how many people had problems. About two hundred, all on old phones.",
+          "ru": "В системе оплаты нашли баг. Менеджер спрашивает, у скольких людей были проблемы. Примерно у двухсот, и все со старыми телефонами.",
+          "answer": "It affected about two hundred users, all on old phones."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Bad sleep ___ your memory, your mood, and even your weight.",
+          "answer": "Bad sleep affects your memory, your mood, and even your weight.",
+          "ru": "Плохой сон влияет на память, настроение и даже вес."
+        },
+        {
+          "text": "Thousands of people were ___ by the flood, and many are still living in tents.",
+          "answer": "Thousands of people were affected by the flood, and many are still living in tents.",
+          "ru": "От наводнения пострадали тысячи людей, и многие до сих пор живут в палатках."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're going to change the way your app stores data. The support team is worried that users will lose something. Reassure them.",
+          "ru": "Ты собираешься изменить способ хранения данных в приложении. Поддержка боится, что пользователи что-нибудь потеряют. Успокой коллег.",
+          "model": "Don't worry, this change won't affect user data. We've tested it on copies of real accounts."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Use a verb, not a noun.",
+            "ru": "Скажи через глагол, а не через существительное."
+          },
+          "source": "The weather has a big effect on my mood.",
+          "model": "The weather really affects my mood."
+        }
+      ],
+      "own": {
+        "en": "What influences your mood or your work the most: weather, sleep, news, people?",
+        "ru": "Что сильнее всего влияет на твоё настроение или работу: погода, сон, новости, люди?"
+      },
+      "examples": [
+        {
+          "en": "The strike affected all flights to Paris.",
+          "ru": "Забастовка затронула все рейсы в Париж."
+        },
+        {
+          "en": "How will the new law affect small shops?",
+          "ru": "Как новый закон скажется на маленьких магазинах?"
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.a-growing-number-of",
+      "kind": "pattern",
+      "form": "a growing number of …",
+      "variants": ["growing number of …", "an increasing number of …"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "More and more. The noun is plural, and so is the verb: A growing number of people work from home.",
+        "ru": "«Всё больше…». Существительное и глагол — во множественном числе: A growing number of people work from home."
+      },
+      "cues": [
+        {
+          "en": "You're telling a foreign friend about your country. Every year, more and more people there buy electric cars. Describe this trend.",
+          "ru": "Ты рассказываешь иностранному другу о своей стране. С каждым годом там всё больше людей покупает электромобили. Опиши эту тенденцию.",
+          "answer": "A growing number of people here are buying electric cars."
+        },
+        {
+          "en": "In a presentation, explain why your app needs a tablet version. Each month, more users open it on a big screen.",
+          "ru": "На презентации объясни, почему приложению нужна версия для планшетов. С каждым месяцем всё больше людей открывает его на большом экране.",
+          "answer": "A growing number of our users are on tablets."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___ restaurants don't accept cash anymore.",
+          "answer": "A growing number of restaurants don't accept cash anymore.",
+          "ru": "Всё больше ресторанов не принимает наличные."
+        },
+        {
+          "text": "A growing ___ of students choose online universities, because they're cheaper.",
+          "answer": "A growing number of students choose online universities, because they're cheaper.",
+          "ru": "Всё больше студентов выбирает онлайн-университеты: они дешевле."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, you're asked why companies share code between Android and iOS. More and more teams want to write the logic only once. Explain the trend.",
+          "ru": "На собеседовании спрашивают, зачем компании делают общий код для Android и iOS. Всё больше команд хочет писать логику один раз. Объясни эту тенденцию.",
+          "model": "A growing number of teams don't want to write the same logic twice. Shared code saves time, and there are fewer bugs."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you see more and more often in your city or profession?",
+        "ru": "Что ты всё чаще замечаешь в своём городе или профессии?"
+      },
+      "examples": [
+        {
+          "en": "A growing number of people live alone.",
+          "ru": "Всё больше людей живёт в одиночку."
+        },
+        {
+          "en": "A growing number of companies hire without a degree.",
+          "ru": "Всё больше компаний берёт на работу без диплома."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.things-have-changed-a-lot",
+      "kind": "formula",
+      "form": "Things have changed a lot",
+      "variants": [
+        "things have changed",
+        "things have changed so much",
+        "a lot has changed",
+        "things changed a lot"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Use the present perfect when you compare the past with today: Things have changed a lot since then.",
+        "ru": "Present perfect, потому что сравниваешь прошлое с сегодняшним днём: Things have changed a lot since then."
+      },
+      "cues": [
+        {
+          "en": "You're visiting your hometown after ten years. There are new streets, new shops, and even a metro. Share your impression with your old neighbor.",
+          "ru": "Ты приехал в родной город спустя десять лет. Новые улицы, новые магазины, даже метро. Поделись впечатлением со старым соседом.",
+          "answer": "Wow, things have changed a lot since I left!"
+        },
+        {
+          "en": "Your father says it's easy to find a job: just walk into an office and ask. That was true in his time. Correct him gently.",
+          "ru": "Отец говорит, что найти работу легко: зайди в контору и спроси. В его время так и было. Мягко поправь его.",
+          "answer": "Things have changed a lot since then, Dad. Now everything's online."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I studied programming fifteen years ago, and ___ since then.",
+          "answer": "I studied programming fifteen years ago, and things have changed a lot since then.",
+          "ru": "Я учился программировать пятнадцать лет назад, и с тех пор многое изменилось."
+        },
+        {
+          "text": "Women couldn't vote here a hundred years ago. Things have ___ a lot.",
+          "answer": "Women couldn't vote here a hundred years ago. Things have changed a lot.",
+          "ru": "Сто лет назад женщины здесь не могли голосовать. Многое с тех пор изменилось."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You left a company three years ago, and now they invite you back. You remember chaos and long nights. The recruiter promises it's different now. How does she put it?",
+          "ru": "Три года назад ты ушёл из компании, а теперь тебя зовут обратно. Ты помнишь хаос и работу по ночам. Рекрутер уверяет, что теперь всё иначе. Как она это скажет?",
+          "model": "I understand your concerns, but things have changed a lot. We have a new CTO, and nobody works at night anymore."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Compare your profession or your town now and ten years ago. What's different?",
+        "ru": "Сравни свою профессию или город сейчас и десять лет назад. Что стало другим?"
+      },
+      "examples": [
+        {
+          "en": "Things have changed a lot around here.",
+          "ru": "Здесь многое изменилось."
+        },
+        {
+          "en": "Things have changed a lot since we had kids.",
+          "ru": "С тех пор как у нас появились дети, всё сильно изменилось."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.it-remains-to-be-seen",
+      "kind": "formula",
+      "form": "It remains to be seen",
+      "variants": [
+        "remains to be seen",
+        "that remains to be seen",
+        "it remains to be seen if …",
+        "it remains to be seen whether …"
+      ],
+      "cefr": "C1",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "We don't know yet; time will show. Often with if or whether: It remains to be seen if it works. A bit formal. In casual talk: We'll see.",
+        "ru": "«Поживём — увидим», пока неясно. Часто с if или whether: It remains to be seen if it works. Звучит чуть официально; проще — We'll see."
+      },
+      "cues": [
+        {
+          "en": "The new mayor has promised to fix all the roads in a year. A neighbor asks if you believe him. It's too early to know.",
+          "ru": "Новый мэр пообещал за год отремонтировать все дороги. Сосед спрашивает, веришь ли ты ему. Пока рано судить.",
+          "answer": "He says all the right things, but it remains to be seen if he'll do it."
+        },
+        {
+          "en": "Your company has hired a new director. A friend asks if things will get better. Nobody can tell at this point. Answer.",
+          "ru": "В твою компанию пришёл новый директор. Друг спрашивает, станет ли лучше. Сейчас этого никто не знает. Ответь.",
+          "answer": "That remains to be seen. She only started last week."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The team has bought three new players. ___ whether they can play together.",
+          "answer": "The team has bought three new players. It remains to be seen whether they can play together.",
+          "ru": "Клуб купил трёх новых игроков. Смогут ли они играть вместе, пока неясно."
+        },
+        {
+          "text": "Will people pay for an app like this? That remains to be ___.",
+          "answer": "Will people pay for an app like this? That remains to be seen.",
+          "ru": "Станут ли люди платить за такое приложение? Время покажет."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You released a new home screen yesterday. The director asks if users like it. You have data for only one day. Be honest and say when you'll know more.",
+          "ru": "Вчера вы выпустили новый главный экран. Директор спрашивает, нравится ли он людям. Данные есть только за один день. Ответь честно и скажи, когда станет яснее.",
+          "model": "The first numbers look good, but it remains to be seen if people keep using it. We'll know more in two weeks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a recent change in your city, company or favorite team. Is it already clear if it was a good idea?",
+        "ru": "Вспомни недавнюю перемену в своём городе, компании или любимой команде. Уже понятно, была ли это хорошая идея?"
+      },
+      "examples": [
+        {
+          "en": "It remains to be seen if the new law will help.",
+          "ru": "Поможет ли новый закон, пока неясно."
+        },
+        {
+          "en": "How long will the peace last? That remains to be seen.",
+          "ru": "Долго ли продержится мир? Время покажет."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.follow-the-news",
+      "kind": "collocation",
+      "form": "follow the news",
+      "variants": [
+        "follow the news",
+        "following the news",
+        "follows the news",
+        "followed the news",
+        "don't follow the news",
+        "stopped following the news",
+        "don't really follow the news"
+      ],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Read or watch the news regularly. News always has the here. You can also follow politics, sports, a team.",
+        "ru": "Следить за новостями. Здесь news всегда с артиклем the. Так же: follow politics, sports, a team."
+      },
+      "cues": [
+        {
+          "en": "A colleague asks what you think about yesterday's elections abroad. You never read or watch such things, because they make you anxious.",
+          "ru": "Коллега спрашивает, что ты думаешь о вчерашних выборах за границей. Ты ничего такого не читаешь и не смотришь: тебе от этого тревожно.",
+          "answer": "Honestly, I don't follow the news. It makes me anxious."
+        },
+        {
+          "en": "A new friend wonders how you know so much about world events. You read three newspapers every morning. Explain.",
+          "ru": "Новый друг удивляется, откуда ты столько знаешь о мировых событиях. Ты каждое утро читаешь три газеты. Объясни.",
+          "answer": "I follow the news pretty closely. I read three papers every morning."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "My grandfather ___ on the radio and knows more than any of us.",
+          "answer": "My grandfather follows the news on the radio and knows more than any of us.",
+          "ru": "Дедушка следит за новостями по радио и знает больше всех нас."
+        },
+        {
+          "text": "I stopped ___ the news last year, and I sleep much better now.",
+          "answer": "I stopped following the news last year, and I sleep much better now.",
+          "ru": "В прошлом году я перестал следить за новостями и теперь сплю гораздо лучше."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At a business dinner, foreign partners start talking about the politics in your country. You'd like to change the subject politely. What do you say?",
+          "ru": "На деловом ужине иностранные партнёры заводят разговор о политике в твоей стране. Ты хочешь вежливо сменить тему. Что скажешь?",
+          "model": "To be honest, I try not to follow the news too closely. But tell me, how was your trip? Did you see the old town?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How do you learn what's happening in the world? How much time a day do you spend on it?",
+        "ru": "Как ты узнаёшь, что происходит в мире? Сколько времени в день на это тратишь?"
+      },
+      "examples": [
+        {
+          "en": "Do you follow the news?",
+          "ru": "Ты следишь за новостями?"
+        },
+        {
+          "en": "I only follow the news about space.",
+          "ru": "Я слежу только за новостями о космосе."
+        }
+      ]
+    },
+    {
+      "id": "society-and-news.the-crime-rate",
+      "kind": "collocation",
+      "form": "the crime rate",
+      "variants": [
+        "crime rate",
+        "crime rates",
+        "a low crime rate",
+        "a high crime rate",
+        "the unemployment rate",
+        "the birth rate"
+      ],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Rate = how often something happens. It's high or low, and it goes up or down. Same pattern: the birth rate, the unemployment rate.",
+        "ru": "Rate — уровень, показатель: он high или low, растёт или падает. По той же модели: the birth rate, the unemployment rate."
+      },
+      "cues": [
+        {
+          "en": "A friend wants to move to your neighborhood and asks if it's safe. Yes: the police say there are very few robberies here. Reassure him.",
+          "ru": "Друг хочет переехать в твой район и спрашивает, безопасно ли там. Да: по данным полиции, ограблений очень мало. Успокой его.",
+          "answer": "It's very safe. The crime rate is really low here."
+        },
+        {
+          "en": "You read that robberies and car thefts in your city have fallen by a third in five years. Share the good news with your wife.",
+          "ru": "Ты прочитал, что за пять лет ограблений и угонов в вашем городе стало на треть меньше. Поделись хорошей новостью с женой.",
+          "answer": "Good news: the crime rate has gone down by a third."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "They put more lights in the streets, and ___ dropped.",
+          "answer": "They put more lights in the streets, and the crime rate dropped.",
+          "ru": "На улицах поставили больше фонарей, и уровень преступности упал."
+        },
+        {
+          "text": "Iceland is famous for its low ___ rate. People often don't lock their doors.",
+          "answer": "Iceland is famous for its low crime rate. People often don't lock their doors.",
+          "ru": "Исландия известна низким уровнем преступности. Люди там часто не запирают двери."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A company offers you a job in another country. Before you say yes, you want to know if it's safe to live there with kids. Ask a colleague who already lives there.",
+          "ru": "Компания предлагает тебе работу в другой стране. Прежде чем согласиться, ты хочешь узнать, безопасно ли там с детьми. Спроси коллегу, который уже там живёт.",
+          "model": "Can I ask you about daily life there? What's the crime rate like? I'd be coming with two kids."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "How safe is your city? Where would you not walk alone at night?",
+        "ru": "Насколько безопасен твой город? Где бы ты не стал гулять ночью один?"
+      },
+      "examples": [
+        {
+          "en": "The crime rate is higher in tourist areas.",
+          "ru": "В туристических районах уровень преступности выше."
+        },
+        {
+          "en": "A low crime rate was one reason we moved here.",
+          "ru": "Низкая преступность — одна из причин, почему мы сюда переехали."
+        }
+      ]
+    }
+  ]
+}

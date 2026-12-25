@@ -1,0 +1,900 @@
+{
+  "id": "phrasal-verbs-tasks-and-documents",
+  "stage": 2,
+  "order": 490,
+  "title": {
+    "en": "Phrasal verbs for tasks and documents",
+    "ru": "Фразовые глаголы: задачи и документы"
+  },
+  "benefit": {
+    "en": "Talk about work the way people really do: hand over a project, send out notes, put together a presentation, fill a teammate in.",
+    "ru": "Говорить о делах так, как говорят на самом деле: передать проект, разослать заметки, собрать презентацию, ввести коллегу в курс дела."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-tasks-and-documents.carry-out",
+      "kind": "phrasal",
+      "form": "carry … out",
+      "variants": ["carried … out", "carrying … out", "carries … out"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Carry out = do something that was planned or ordered: carry out a test, a survey, a plan. It sounds a bit more formal than do. With it, the small word goes last: carry it out. Don't mix it up with carry on = continue.",
+        "ru": "Carry out — провести, выполнить то, что запланировано или поручено: carry out a test, a survey, a plan. Звучит чуть официальнее, чем do. С it — в середине: carry it out. Не путай с carry on — «продолжать»."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks how your team keeps user data safe. Say you do a security check before every big release. Use a slightly formal verb.",
+          "ru": "Интервьюер спрашивает, как ваша команда защищает данные пользователей. Скажи, что перед каждым большим релизом вы проводите проверку безопасности. Выбери чуть более официальный глагол.",
+          "answer": "We carry out a security check before every big release."
+        },
+        {
+          "en": "You read that scientists did a big study on sleep, and short naps turned out to be useful. Tell a friend, like in the news.",
+          "ru": "Ты прочитал, что учёные провели большое исследование сна и короткий дневной сон оказался полезным. Расскажи другу, как в новостях.",
+          "answer": "Scientists carried out a big study on sleep, and it turns out short naps are good for you."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The city is going to ___ repairs on the bridge this summer.",
+          "answer": "The city is going to carry out repairs on the bridge this summer.",
+          "ru": "Этим летом город проведёт ремонт моста."
+        },
+        {
+          "text": "We only came up with the idea. Another team carried it ___.",
+          "answer": "We only came up with the idea. Another team carried it out.",
+          "ru": "Мы только придумали идею. Воплотила её другая команда."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “How did you know what users wanted?” You did a survey of two hundred people, and most of them asked for a dark theme.",
+          "ru": "На собеседовании: «Как вы узнали, чего хотят пользователи?» Вы провели опрос двухсот человек, и большинство попросило тёмную тему.",
+          "model": "We carried out a survey of two hundred users, and most of them asked for a dark theme."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a plan you made and really followed from start to finish.",
+        "ru": "Расскажи о плане, который ты составил и действительно выполнил от начала до конца."
+      },
+      "examples": [
+        {
+          "en": "The doctors carried out a few more tests, just to be safe.",
+          "ru": "Врачи на всякий случай провели ещё несколько анализов."
+        },
+        {
+          "en": "It's a great plan, but who's going to carry it out?",
+          "ru": "План отличный, но кто будет его выполнять?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.hand-over",
+      "kind": "phrasal",
+      "form": "hand … over",
+      "variants": ["handed … over", "handing … over", "hands … over"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Hand over = give something to another person, so now they keep it or take care of it: hand over the keys, hand over a project. With it: hand it over. On a call, I'll hand it over to Maya means “Now Maya will speak.”",
+        "ru": "Hand over — передать что-то другому человеку, чтобы теперь за это отвечал он: hand over the keys, hand over a project. С it — в середине: hand it over. На созвоне I'll hand it over to Maya значит «Передаю слово Майе»."
+      },
+      "cues": [
+        {
+          "en": "It's your last week on the project. Igor will get all your tasks. Tell him you'll give him everything on Thursday.",
+          "ru": "Это твоя последняя неделя на проекте. Все твои задачи достанутся Игорю. Скажи, что передашь ему всё в четверг.",
+          "answer": "I'll hand everything over to you on Thursday, so you'll have a day to ask questions."
+        },
+        {
+          "en": "You're presenting on a call. Your part is finished, and now Maya should talk about the design. Let her speak.",
+          "ru": "Ты выступаешь на созвоне. Твоя часть закончена, теперь про дизайн должна рассказать Майя. Передай ей слово.",
+          "answer": "That's all from me. I'll hand it over to Maya for the design part."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Once the money arrives, I'll ___ the documents for the car.",
+          "answer": "Once the money arrives, I'll hand over the documents for the car.",
+          "ru": "Как только придут деньги, я передам документы на машину."
+        },
+        {
+          "text": "She handed the app ___ to a new team and went on vacation.",
+          "answer": "She handed the app over to a new team and went on vacation.",
+          "ru": "Она передала приложение новой команде и ушла в отпуск."
+        }
+      ],
+      "situations": [
+        {
+          "en": "An interviewer asks how you left your last project. You wrote documentation and gave your work to two teammates in the final two weeks.",
+          "ru": "Интервьюер спрашивает, как ты уходил с прошлого проекта. Ты написал документацию и за последние две недели передал дела двум коллегам.",
+          "model": "I wrote clear documentation and handed my work over to two teammates during my last two weeks."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you gave your work or a duty to someone else. How did it go?",
+        "ru": "Расскажи, как ты передавал кому-то свою работу или обязанность. Как всё прошло?"
+      },
+      "examples": [
+        {
+          "en": "We signed the papers, and the owner handed over the keys.",
+          "ru": "Мы подписали бумаги, и хозяин отдал нам ключи."
+        },
+        {
+          "en": "Never hand your card over to a stranger.",
+          "ru": "Никогда не отдавай свою карту незнакомцу."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.lay-out",
+      "kind": "phrasal",
+      "form": "lay … out",
+      "variants": ["laid … out", "laying … out", "lays … out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Lay out = explain a plan or ideas clearly, part by part: lay out the options. Also put things on a table or a bed so you can see them all: lay out your clothes. The past form is laid: She laid it out for us.",
+        "ru": "Lay out — ясно, по пунктам изложить план или идеи: lay out the options. Ещё — разложить вещи, чтобы всё было видно: lay out your clothes. Прошедшее время — laid: She laid it out for us — «Она нам всё разложила по полочкам»."
+      },
+      "cues": [
+        {
+          "en": "There are three ways to fix the slow search, and your manager has to choose one. Offer to explain them clearly, one after another.",
+          "ru": "Есть три способа починить медленный поиск, и менеджеру нужно выбрать один. Предложи понятно изложить их по порядку.",
+          "answer": "Let me lay out the three options, and then you can decide."
+        },
+        {
+          "en": "A friend always forgets something when she packs. Share your trick: first, you put all your things on the bed so you can see them.",
+          "ru": "Подруга вечно что-то забывает, когда собирает чемодан. Поделись приёмом: сначала ты раскладываешь все вещи на кровати, чтобы всё было видно.",
+          "answer": "I lay everything out on the bed first, and only then I start packing."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "In her talk, the director clearly ___ the plan for the next two years, step by step.",
+          "answer": "In her talk, the director clearly laid out the plan for the next two years, step by step.",
+          "ru": "В своём выступлении директор чётко, шаг за шагом изложила план на ближайшие два года."
+        },
+        {
+          "text": "Sit down, and I'll lay it all ___ for you: the costs, the risks, everything.",
+          "answer": "Sit down, and I'll lay it all out for you: the costs, the risks, everything.",
+          "ru": "Садись, я тебе всё разложу по полочкам: расходы, риски — всё."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “How do you convince a team to change something?” You explain the problem, the price and the benefits in a clear order.",
+          "ru": "На собеседовании: «Как вы убеждаете команду что-то изменить?» Ты по порядку объясняешь проблему, цену и выгоду.",
+          "model": "I lay out the problem, the cost and the benefits, and then I let people ask questions."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Think of a choice you have to make this year. Explain your options clearly, one by one.",
+        "ru": "Подумай о выборе, который тебе предстоит в этом году. Чётко, по одному изложи варианты."
+      },
+      "examples": [
+        {
+          "en": "The article lays out both sides of the argument really well.",
+          "ru": "В статье очень хорошо изложены обе точки зрения."
+        },
+        {
+          "en": "We laid the photos out on the floor and picked the best ten.",
+          "ru": "Мы разложили фотографии на полу и выбрали десять лучших."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.line-up",
+      "kind": "phrasal",
+      "form": "line … up",
+      "variants": ["lined … up", "lining … up", "lines … up"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Line up = organize something so it's ready for later: line up an interview, a speaker, a babysitter. Very common: have something lined up. It also means “stand in line”: People lined up outside the store.",
+        "ru": "Line up — заранее договориться, организовать: line up an interview, a speaker. Очень часто: have something lined up — «уже есть на примете, запланировано». Второе значение — выстроиться в очередь: People lined up outside the store."
+      },
+      "cues": [
+        {
+          "en": "Your friend is quitting her job on Friday. Ask if she already has another one waiting for her.",
+          "ru": "Подруга в пятницу увольняется. Спроси, ждёт ли её уже другая работа.",
+          "answer": "Do you have another job lined up?"
+        },
+        {
+          "en": "This morning you saw fifty people standing one behind another outside a new bakery. Tell a coworker.",
+          "ru": "Утром ты видел, как у новой пекарни друг за другом стояли человек пятьдесят. Расскажи коллеге.",
+          "answer": "People were lining up outside the new bakery this morning. There were like fifty of them!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I've already got three interviews ___ for next week.",
+          "answer": "I've already got three interviews lined up for next week.",
+          "ru": "У меня на следующую неделю уже назначено три собеседования."
+        },
+        {
+          "text": "Fans started to line ___ at six in the morning to get tickets.",
+          "answer": "Fans started to line up at six in the morning to get tickets.",
+          "ru": "Фанаты начали выстраиваться в очередь за билетами в шесть утра."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A coworker thinks you'll be bored on your vacation at home. But you've already organized a bike trip, two concerts and a barbecue.",
+          "ru": "Коллега думает, что ты заскучаешь, проводя отпуск дома. Но ты уже организовал велопоход, два концерта и барбекю.",
+          "model": "No way! I've got a bike trip, two concerts and a barbecue lined up."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Turn it into a question.",
+            "ru": "Преврати это в вопрос."
+          },
+          "source": "She has a babysitter lined up for Saturday.",
+          "model": "Does she have a babysitter lined up for Saturday?"
+        }
+      ],
+      "own": {
+        "en": "What do you already have planned for the next few weeks?",
+        "ru": "Что у тебя уже запланировано на ближайшие недели?"
+      },
+      "examples": [
+        {
+          "en": "We've lined up two great speakers for the meetup.",
+          "ru": "Мы договорились с двумя отличными докладчиками для митапа."
+        },
+        {
+          "en": "The kids lined up by the door and waited for the bus.",
+          "ru": "Дети выстроились у двери и ждали автобус."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.put-in",
+      "kind": "phrasal",
+      "form": "put … in",
+      "variants": ["putting … in", "puts … in"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Put in = spend time or effort on something: put in a lot of work, put in extra hours. Also “send officially”: put in a request for time off. And “install”: put in a new shower. The past form is the same: put.",
+        "ru": "Put in — вложить время или силы: put in a lot of work, put in extra hours. Ещё — подать официально: put in a request for time off. И «установить»: put in a new shower. Прошедшее время такое же: put."
+      },
+      "cues": [
+        {
+          "en": "The demo went great because your teammate worked on it for days. Thank her for all her effort.",
+          "ru": "Демо прошло отлично, потому что коллега готовила его несколько дней. Поблагодари её за все вложенные силы.",
+          "answer": "The demo was great. Thank you for all the work you put in."
+        },
+        {
+          "en": "You want the last week of July off. Tell a coworker you sent the official request yesterday.",
+          "ru": "Ты хочешь взять отпуск в последнюю неделю июля. Скажи коллеге, что вчера подал официальный запрос.",
+          "answer": "I put in a vacation request yesterday. I want the last week of July off."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She ___ ten hours a week learning Kotlin, and it shows.",
+          "answer": "She puts in ten hours a week learning Kotlin, and it shows.",
+          "ru": "Она тратит на изучение Kotlin десять часов в неделю, и это заметно."
+        },
+        {
+          "text": "With languages, you get out what you put ___.",
+          "answer": "With languages, you get out what you put in.",
+          "ru": "С языками так: сколько вложишь, столько и получишь."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “How did you move from testing to Android development?” You studied two hours every evening for a year.",
+          "ru": "На собеседовании: «Как вы перешли из тестирования в Android-разработку?» Ты год занимался по два часа каждый вечер.",
+          "model": "I put in two hours of study every evening for a year, and then I got my first Android job."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What have you spent a lot of time and effort on in the last year?",
+        "ru": "Во что ты вложил много времени и сил за последний год?"
+      },
+      "examples": [
+        {
+          "en": "We're putting in a new shower next month.",
+          "ru": "В следующем месяце мы ставим новый душ."
+        },
+        {
+          "en": "He put in a lot of extra hours before the launch.",
+          "ru": "Перед запуском он много работал сверхурочно."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.bring-in",
+      "kind": "phrasal",
+      "form": "bring … in",
+      "variants": ["brought … in", "bringing … in", "brings … in"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Bring in = ask someone new to join and help: bring in an expert. Also “earn” or “attract”: The app brings in ten thousand a month. The past form is brought. A pronoun goes in the middle: bring her in.",
+        "ru": "Bring in — привлечь нового человека на помощь: bring in an expert. Ещё — приносить доход или клиентов: The app brings in ten thousand a month. Прошедшее время — brought. Местоимение — в середине: bring her in."
+      },
+      "cues": [
+        {
+          "en": "Your team can't solve a security problem alone. Suggest asking an outside expert to join you for two weeks.",
+          "ru": "Ваша команда не может сама решить проблему с безопасностью. Предложи на две недели привлечь эксперта со стороны.",
+          "answer": "Why don't we bring in a security expert for two weeks?"
+        },
+        {
+          "en": "Your cousin's small online store earns her about two thousand dollars a month. Tell a friend how well it's doing.",
+          "ru": "Маленький интернет-магазин твоей двоюродной сестры приносит ей около двух тысяч долларов в месяц. Расскажи другу, как хорошо идут дела.",
+          "answer": "Her online store brings in about two thousand dollars a month."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The new ad was a hit. It ___ thousands of new customers.",
+          "answer": "The new ad was a hit. It brought in thousands of new customers.",
+          "ru": "Новая реклама выстрелила. Она привлекла тысячи новых клиентов."
+        },
+        {
+          "text": "We didn't have enough people, so the company brought ___ two contractors.",
+          "answer": "We didn't have enough people, so the company brought in two contractors.",
+          "ru": "Нам не хватало людей, и компания привлекла двух подрядчиков."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What did you do when testing was too slow?” You asked your manager for a second tester, and the team found bugs much faster.",
+          "ru": "На собеседовании: «Что вы сделали, когда тестирование шло слишком медленно?» Ты попросил у менеджера второго тестировщика, и баги стали находить гораздо быстрее.",
+          "model": "I asked my manager to bring in a second tester, and we started finding bugs much faster."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time you needed help from a specialist, at work or at home.",
+        "ru": "Расскажи, когда тебе пришлось привлечь специалиста — на работе или дома."
+      },
+      "examples": [
+        {
+          "en": "They brought in a new coach, and the team started winning.",
+          "ru": "Они пригласили нового тренера, и команда начала выигрывать."
+        },
+        {
+          "en": "The festival brings in a lot of tourists every summer.",
+          "ru": "Каждое лето фестиваль привлекает много туристов."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.send-out",
+      "kind": "phrasal",
+      "form": "send … out",
+      "variants": ["sent … out", "sending … out", "sends … out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Send out = send something to many people at once: send out invitations, notes, résumés. If there's only one person, just say send: I'll send you the file.",
+        "ru": "Send out — разослать сразу многим: send out invitations, notes, résumés. Если получатель один, говори просто send: I'll send you the file."
+      },
+      "cues": [
+        {
+          "en": "You're getting married in June. A friend asks if the guests have their invitations yet. They'll all get them this week.",
+          "ru": "В июне у тебя свадьба. Друг спрашивает, получили ли гости приглашения. Все получат их на этой неделе.",
+          "answer": "Not yet. We're sending out the invitations this week."
+        },
+        {
+          "en": "A big meeting is over. Promise that everyone will get your notes by email this afternoon.",
+          "ru": "Большая встреча закончилась. Пообещай, что сегодня днём все получат твои заметки по почте.",
+          "answer": "Thanks, everyone. I'll send out the notes this afternoon."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ thirty résumés last month and got four replies.",
+          "answer": "I sent out thirty résumés last month and got four replies.",
+          "ru": "В прошлом месяце я разослал тридцать резюме и получил четыре ответа."
+        },
+        {
+          "text": "Can you send the agenda ___ today so everyone has time to read it?",
+          "answer": "Can you send the agenda out today so everyone has time to read it?",
+          "ru": "Можешь разослать повестку сегодня, чтобы все успели её прочитать?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your app was down for an hour, and users are angry. Your manager asks what to do. You think all of them should get a short apology by email.",
+          "ru": "Приложение час не работало, пользователи злятся. Менеджер спрашивает, что делать. Ты считаешь, что всем им нужно написать короткое письмо с извинениями.",
+          "model": "Let's send out a short email to all users, say we're sorry and explain what happened."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it without naming who did it.",
+            "ru": "Скажи это, не называя, кто это сделал."
+          },
+          "source": "They sent out the invitations on Monday.",
+          "model": "The invitations were sent out on Monday."
+        }
+      ],
+      "own": {
+        "en": "When did you last write to a big group of people at once? What was it about?",
+        "ru": "Когда ты в последний раз писал сразу большой группе людей? О чём?"
+      },
+      "examples": [
+        {
+          "en": "The school sends out a newsletter every Friday.",
+          "ru": "Каждую пятницу школа рассылает новости."
+        },
+        {
+          "en": "HR sent out a survey, but only ten people answered.",
+          "ru": "HR-отдел разослал опрос, но ответили всего десять человек."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.take-down",
+      "kind": "phrasal",
+      "form": "take … down",
+      "variants": ["took … down", "taking … down", "takes … down", "taken … down"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Take down = remove something from a wall or from the internet: take down the poster, take down a post. The opposite is put up. It can also mean “write what someone says”: take down a phone number.",
+        "ru": "Take down — снять со стены или удалить из интернета: take down the poster, take down a post. Противоположное — put up. Ещё может значить «записать то, что говорят»: take down a phone number."
+      },
+      "cues": [
+        {
+          "en": "Your friend posted a terrible photo of you online. Ask her to remove it.",
+          "ru": "Подруга выложила в интернет твою ужасную фотографию. Попроси её убрать.",
+          "answer": "Could you take that photo down, please? I look awful in it."
+        },
+        {
+          "en": "It's the end of February, and the Christmas lights are still on your house. Tell your family it's time to remove them.",
+          "ru": "Конец февраля, а на доме всё ещё висит рождественская гирлянда. Скажи семье, что пора её снять.",
+          "answer": "Okay, it's time to take down the Christmas lights. It's almost spring!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The company ___ the ad after hundreds of complaints.",
+          "answer": "The company took down the ad after hundreds of complaints.",
+          "ru": "После сотен жалоб компания убрала рекламу."
+        },
+        {
+          "text": "We took the old curtains ___ and painted the walls.",
+          "answer": "We took the old curtains down and painted the walls.",
+          "ru": "Мы сняли старые шторы и покрасили стены."
+        }
+      ],
+      "situations": [
+        {
+          "en": "One page on your company's website shows the wrong prices, and customers are confused. Ask the web team to hide it until it's fixed.",
+          "ru": "На одной странице сайта вашей компании неправильные цены, и клиенты путаются. Попроси веб-команду убрать её, пока всё не исправят.",
+          "model": "The prices on this page are wrong. Can you take it down until we fix them?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Is there a photo or a post of yours online that you'd like to remove? Why?",
+        "ru": "Есть ли в интернете твоя фотография или запись, которую ты хотел бы убрать? Почему?"
+      },
+      "examples": [
+        {
+          "en": "The officer took down my name and address.",
+          "ru": "Полицейский записал моё имя и адрес."
+        },
+        {
+          "en": "The tent takes an hour to put up and five minutes to take down.",
+          "ru": "Палатку ставишь час, а снимаешь за пять минут."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.write-down",
+      "kind": "phrasal",
+      "form": "write … down",
+      "variants": ["wrote … down", "writing … down", "writes … down", "written … down"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Write down = put something on paper or in your phone so you don't forget it: write down an address. Say write it down, not “write down it.” For letters and emails, just say write: write an email.",
+        "ru": "Write down — записать на бумаге или в телефоне, чтобы не забыть: write down an address. Говорят write it down, а не write down it. Про письма — просто write: write an email."
+      },
+      "cues": [
+        {
+          "en": "A waiter is taking orders from ten people without a notebook. You're afraid he'll forget something. Give him friendly advice.",
+          "ru": "Официант принимает заказ у десяти человек без блокнота. Ты боишься, что он что-нибудь забудет. По-дружески посоветуй ему, что сделать.",
+          "answer": "There are ten of us. Maybe you should write it down?"
+        },
+        {
+          "en": "A friend asks how you remember new English words. You use a small notebook.",
+          "ru": "Друг спрашивает, как ты запоминаешь новые английские слова. У тебя для этого есть маленький блокнот.",
+          "answer": "I write new words down in a small notebook and read them before bed."
+        },
+        {
+          "en": "You're on the phone, and someone starts giving you an address. Ask them to wait while you find a pen.",
+          "ru": "Ты говоришь по телефону, и тебе начинают диктовать адрес. Попроси подождать, пока ты найдёшь ручку.",
+          "answer": "One second, let me find a pen and write that down."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "If I don't ___ my ideas right away, I forget them.",
+          "answer": "If I don't write down my ideas right away, I forget them.",
+          "ru": "Если я не запишу идею сразу, я её забуду."
+        },
+        {
+          "text": "Did you write ___ what the doctor said?",
+          "answer": "Did you write down what the doctor said?",
+          "ru": "Ты записала, что сказал врач?"
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “How do you make sure nobody forgets what was agreed on a call?” You make a list of decisions during the call and share it.",
+          "ru": "На собеседовании: «Как вы добиваетесь, чтобы никто не забыл договорённости с созвона?» Ты во время созвона составляешь список решений и потом делишься им.",
+          "model": "I write down every decision during the call, and then I share the list with the team."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do you always put on paper or in your phone so you don't forget it?",
+        "ru": "Что ты всегда записываешь на бумаге или в телефоне, чтобы не забыть?"
+      },
+      "examples": [
+        {
+          "en": "I wrote the password down somewhere, but now I can't find it.",
+          "ru": "Я где-то записал пароль, а теперь не могу его найти."
+        },
+        {
+          "en": "Before the interview, write down three questions for them.",
+          "ru": "Перед собеседованием запиши три вопроса, которые хочешь им задать."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.fill-in",
+      "kind": "phrasal",
+      "form": "fill … in",
+      "variants": ["filled … in", "filling … in", "fills … in"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Fill someone in = tell them the news or details they missed: Fill me in on the meeting. With empty fields, fill in = write what's missing: fill in your name (but fill out the whole form). Fill in for someone = do their job while they're away.",
+        "ru": "Fill someone in — ввести в курс дела: Fill me in on the meeting. О пустых полях — вписать: fill in your name (а всю анкету — fill out). Fill in for someone — подменить человека, пока его нет."
+      },
+      "cues": [
+        {
+          "en": "You're back at work after two weeks of vacation. Ask a teammate to tell you all the news about the project.",
+          "ru": "Ты вернулся на работу после двухнедельного отпуска. Попроси коллегу рассказать все новости по проекту.",
+          "answer": "I've been away for two weeks. Can you fill me in?"
+        },
+        {
+          "en": "Lena missed the meeting and doesn't know the new plan. Tell the others you'll explain everything to her after lunch.",
+          "ru": "Лена пропустила встречу и не знает нового плана. Скажи остальным, что после обеда всё ей расскажешь.",
+          "answer": "Don't worry, I'll fill Lena in after lunch."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I missed the first half of the show. Can you ___ on what happened?",
+          "answer": "I missed the first half of the show. Can you fill me in on what happened?",
+          "ru": "Я пропустил первую половину серии. Расскажешь мне, что там было?"
+        },
+        {
+          "text": "Just fill ___ your name and email, and you're done.",
+          "answer": "Just fill in your name and email, and you're done.",
+          "ru": "Просто впиши имя и почту — и готово."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new developer doesn't know why your team is rewriting the login screen. Invite him for coffee and offer to explain the whole story.",
+          "ru": "Новый разработчик не знает, почему ваша команда переписывает экран входа. Позови его на кофе и предложи рассказать всю историю.",
+          "model": "Want to grab a coffee? I'll fill you in on why we're rewriting the login screen."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine you meet a friend you haven't seen for a year. Tell them the most important news they missed.",
+        "ru": "Представь, что встретил друга, с которым не виделся год. Расскажи ему самое важное из того, что он пропустил."
+      },
+      "examples": [
+        {
+          "en": "She filled us in on her trip over dinner.",
+          "ru": "За ужином она рассказала нам всё о своей поездке."
+        },
+        {
+          "en": "Can you fill in for me on Friday? I have to be in court.",
+          "ru": "Можешь подменить меня в пятницу? Мне нужно быть в суде."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.pass-on",
+      "kind": "phrasal",
+      "form": "pass … on",
+      "variants": ["passed … on", "passing … on", "passes … on"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Pass on = give a message, a thing or knowledge to the next person: pass on a message, pass it on to Dana. Careful: pass on something can also mean “politely say no”: I'll pass on dessert.",
+        "ru": "Pass on — передать дальше сообщение, вещь или знания: pass on a message, pass it on to Dana. Осторожно: pass on something бывает и вежливым отказом: I'll pass on dessert — «От десерта откажусь»."
+      },
+      "cues": [
+        {
+          "en": "A client calls, but your manager Dana is out. The client wants her to know that the meeting is now at three. Promise to tell her.",
+          "ru": "Звонит клиент, но твоей начальницы Даны нет на месте. Он хочет, чтобы она знала: встреча теперь в три. Пообещай ей это сообщить.",
+          "answer": "Sure, I'll pass that on to Dana as soon as she's back."
+        },
+        {
+          "en": "Your son has grown out of his winter jacket, but it still looks new. Say your nephew will get it next.",
+          "ru": "Сын вырос из зимней куртки, но она ещё как новая. Скажи, что теперь она достанется племяннику.",
+          "answer": "It still looks new, so we'll pass it on to my nephew."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I ___ your comments to the design team, and they loved them.",
+          "answer": "I passed on your comments to the design team, and they loved them.",
+          "ru": "Я передала твои комментарии дизайнерам, и они в восторге."
+        },
+        {
+          "text": "Class is canceled tomorrow. Please pass it ___ to everyone in your group.",
+          "answer": "Class is canceled tomorrow. Please pass it on to everyone in your group.",
+          "ru": "Завтра занятия не будет. Пожалуйста, передайте всем в своей группе."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “Do you like working with junior developers?” Your first team lead taught you a lot, and now you like to teach others the same things.",
+          "ru": "На собеседовании: «Вам нравится работать с джунами?» Твой первый тимлид многому тебя научил, и теперь тебе нравится учить тому же других.",
+          "model": "I do. My first team lead taught me a lot, and I like passing that knowledge on."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What useful advice from your parents or teachers would you give to younger people?",
+        "ru": "Какой полезный совет родителей или учителей ты передал бы тем, кто младше?"
+      },
+      "examples": [
+        {
+          "en": "Grandma passed her recipes on to all of us.",
+          "ru": "Бабушка передала свои рецепты всем нам."
+        },
+        {
+          "en": "Could you pass on my thanks to the whole team?",
+          "ru": "Передашь мою благодарность всей команде?"
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.move-up",
+      "kind": "phrasal",
+      "form": "move … up",
+      "variants": ["moved … up", "moving … up", "moves … up"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Move up = change something to an earlier time: move the call up to Monday, move it up. The opposite is push back. It also means “get a higher position”: She moved up to team lead.",
+        "ru": "Move up — перенести на более раннее время: move the call up to Monday, move it up. Противоположное — push back. Ещё — подняться выше, получить повышение: She moved up to team lead."
+      },
+      "cues": [
+        {
+          "en": "The demo is on Thursday, but the client is flying home on Wednesday. Ask the team to do it on Tuesday instead.",
+          "ru": "Демо в четверг, но клиент улетает домой в среду. Предложи команде провести его во вторник.",
+          "answer": "Can we move the demo up to Tuesday? The client is leaving on Wednesday."
+        },
+        {
+          "en": "Your friend joined a company as a junior, and three years later she was the team lead. Tell how fast her career went.",
+          "ru": "Подруга пришла в компанию джуном, а через три года стала тимлидом. Расскажи, как быстро она выросла.",
+          "answer": "She started as a junior and moved up to team lead in just three years."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The dentist had a free slot on Monday, so we ___ my appointment by three days.",
+          "answer": "The dentist had a free slot on Monday, so we moved up my appointment by three days.",
+          "ru": "У стоматолога появилось окно в понедельник, и мы перенесли приём на три дня раньше."
+        },
+        {
+          "text": "They moved the deadline ___ by a week, so now we have even less time.",
+          "answer": "They moved the deadline up by a week, so now we have even less time.",
+          "ru": "Дедлайн сдвинули на неделю раньше, и теперь у нас ещё меньше времени."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're having dinner with a friend at eight, but your last train home leaves at nine. Ask to meet earlier.",
+          "ru": "В восемь ты ужинаешь с другом, но твой последний поезд домой уходит в девять. Попроси встретиться пораньше.",
+          "model": "Could we move dinner up to six thirty? My last train leaves at nine."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a time something happened earlier than planned: a trip, a meeting or an exam. Were you ready?",
+        "ru": "Расскажи, как что-то перенесли на более раннее время: поездку, встречу или экзамен. Ты был готов?"
+      },
+      "examples": [
+        {
+          "en": "They moved up our flight, so we have to leave right now.",
+          "ru": "Наш рейс перенесли на более раннее время, так что надо выезжать прямо сейчас."
+        },
+        {
+          "en": "Our team moved up from fifth place to second.",
+          "ru": "Наша команда поднялась с пятого места на второе."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.take-up",
+      "kind": "phrasal",
+      "form": "take … up",
+      "variants": ["took … up", "taking … up", "takes … up", "taken … up"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Take up has two common meanings. Start a new hobby or sport: take up running. Use time or space: The sofa takes up half the room. Don't mix it up with take on = agree to do a job.",
+        "ru": "У take up два частых значения. Начать заниматься чем-то новым: take up running — «начать бегать». Занимать время или место: The sofa takes up half the room. Не путай с take on — «взять на себя работу»."
+      },
+      "cues": [
+        {
+          "en": "A coworker asks what's new with you. You started playing tennis a month ago, and you love it.",
+          "ru": "Коллега спрашивает, что у тебя нового. Месяц назад ты начал играть в теннис, и тебе очень нравится.",
+          "answer": "I took up tennis a month ago, and I love it."
+        },
+        {
+          "en": "There's almost no free space in your living room because of an old piano. Explain why you want to sell it.",
+          "ru": "В гостиной почти нет свободного места из-за старого пианино. Объясни, почему хочешь его продать.",
+          "answer": "That piano takes up half the room, and nobody plays it."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Meetings ___ most of my morning, so I write code after lunch.",
+          "answer": "Meetings take up most of my morning, so I write code after lunch.",
+          "ru": "Встречи занимают почти всё утро, поэтому код я пишу после обеда."
+        },
+        {
+          "text": "She took ___ photography when she retired.",
+          "answer": "She took up photography when she retired.",
+          "ru": "Выйдя на пенсию, она увлеклась фотографией."
+        }
+      ],
+      "situations": [
+        {
+          "en": "People delete your app because it needs two gigabytes on the phone. Explain the problem to the team and suggest clearing old images.",
+          "ru": "Люди удаляют ваше приложение, потому что ему нужно два гигабайта на телефоне. Объясни команде проблему и предложи удалять старые картинки.",
+          "model": "The app takes up two gigabytes, so people delete it. Let's clear old images from the cache automatically."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What hobby or sport would you like to start, and why?",
+        "ru": "Каким хобби или спортом ты хотел бы заняться и почему?"
+      },
+      "examples": [
+        {
+          "en": "My dad took up cooking at sixty.",
+          "ru": "Мой папа увлёкся готовкой в шестьдесят."
+        },
+        {
+          "en": "I won't take up much of your time.",
+          "ru": "Я не займу у вас много времени."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.set-about",
+      "kind": "phrasal",
+      "form": "set about",
+      "variants": ["sets about", "setting about"],
+      "cefr": "B2",
+      "group": "recognition",
+      "why": "rare",
+      "rule": {
+        "en": "Set about = start doing something with energy and a plan. After it, use an -ing verb: set about cleaning the garage. You'll see it in books and articles. In conversation, people just say start or get to work on.",
+        "ru": "Set about — энергично взяться за дело. После него — глагол на -ing: set about cleaning the garage. Встречается в книгах и статьях, а в разговоре говорят просто start или get to work on."
+      },
+      "cues": [],
+      "clozes": [],
+      "situations": [],
+      "transforms": [],
+      "examples": [
+        {
+          "en": "After the storm, the neighbors set about repairing the roofs.",
+          "ru": "После бури соседи взялись чинить крыши."
+        },
+        {
+          "en": "She made a list of the bugs and set about fixing them one by one.",
+          "ru": "Она составила список багов и принялась исправлять их один за другим."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-tasks-and-documents.put-together",
+      "kind": "phrasal",
+      "form": "put … together",
+      "variants": ["putting … together", "puts … together"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Put together = make one thing from parts, people or ideas: put together a desk, a team, a list, a presentation. With it: put it together. The past form is the same: put.",
+        "ru": "Put together — собрать из частей, людей или идей: put together a desk, a team, a list, a presentation. С it — в середине: put it together. Прошедшее время такое же: put."
+      },
+      "cues": [
+        {
+          "en": "You bought a bookshelf. It came in a box, in pieces, with fifty screws. Ask a friend to help you on Saturday.",
+          "ru": "Ты купил книжный шкаф. Он приехал в коробке, по частям, с пятьюдесятью шурупами. Попроси друга помочь в субботу.",
+          "answer": "Can you help me put together a bookshelf on Saturday? There are like fifty screws."
+        },
+        {
+          "en": "Your manager needs a short list of the app's main problems. Say you'll prepare it from crash reports and reviews.",
+          "ru": "Менеджеру нужен короткий список главных проблем приложения. Скажи, что составишь его по отчётам о падениях и отзывам.",
+          "answer": "No problem. I'll put a list together from the crash reports and reviews."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "We have the budget. Now we need to ___ a team of five people.",
+          "answer": "We have the budget. Now we need to put together a team of five people.",
+          "ru": "Бюджет есть. Теперь нужно собрать команду из пяти человек."
+        },
+        {
+          "text": "The crib came in twenty pieces, and it took me three hours to put it ___.",
+          "answer": "The crib came in twenty pieces, and it took me three hours to put it together.",
+          "ru": "Кроватка приехала в виде двадцати деталей, и я собирал её три часа."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “How did you sell your idea to the managers?” In one evening, you made a short presentation with a prototype, and they agreed.",
+          "ru": "На собеседовании: «Как вы убедили менеджеров в своей идее?» За один вечер ты сделал короткую презентацию с прототипом, и они согласились.",
+          "model": "I put together a short presentation with a prototype in one evening, and they said yes."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask who did it.",
+            "ru": "Спроси, кто это сделал."
+          },
+          "source": "Anna put together this report.",
+          "model": "Who put together this report?"
+        }
+      ],
+      "own": {
+        "en": "What was the last thing you built from parts or prepared yourself: furniture, a presentation, a playlist?",
+        "ru": "Что ты в последний раз собрал или составил сам: мебель, презентацию, плейлист?"
+      },
+      "examples": [
+        {
+          "en": "My sister put together a great playlist for the road.",
+          "ru": "Сестра составила отличный плейлист в дорогу."
+        },
+        {
+          "en": "He took the old radio apart and couldn't put it back together.",
+          "ru": "Он разобрал старое радио и не смог собрать обратно."
+        }
+      ]
+    }
+  ]
+}

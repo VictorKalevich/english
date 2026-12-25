@@ -1,0 +1,950 @@
+{
+  "id": "phrasal-verbs-in-conversation",
+  "stage": 2,
+  "order": 510,
+  "title": {
+    "en": "Phrasal verbs in conversation",
+    "ru": "Фразовые глаголы в разговоре"
+  },
+  "benefit": {
+    "en": "React fast and sound natural: stop someone for a second, cheer a friend on, say you can't hear, look back on your experience.",
+    "ru": "Быстро реагировать и звучать естественно: остановить собеседника на секунду, подбодрить друга, сказать, что не разобрал слов, оглянуться на свой опыт."
+  },
+  "items": [
+    {
+      "id": "phrasal-verbs-in-conversation.hang-on",
+      "kind": "phrasal",
+      "form": "hang on",
+      "variants": ["hanging on", "hung on"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Hang on = wait a moment. It means the same as hold on, but it's even more casual: great with friends and teammates, not in a formal email. Hang on to something = keep it: Hang on to your ticket.",
+        "ru": "Hang on — подожди секунду. То же, что hold on, но ещё более разговорное: подходит для друзей и коллег, но не для официального письма. Hang on to something — сохранить, не выбрасывать: Hang on to your ticket."
+      },
+      "cues": [
+        {
+          "en": "Your friend is already at the door, but you can't find your phone. Ask her to wait, very casually.",
+          "ru": "Подруга уже стоит у двери, а ты не можешь найти телефон. Попроси её подождать — совсем по-простому.",
+          "answer": "Hang on, I can't find my phone!"
+        },
+        {
+          "en": "On a team call, a coworker goes to the next slide too fast. You didn't understand one number. Stop him casually.",
+          "ru": "На созвоне коллега слишком быстро переходит к следующему слайду. Ты не понял одну цифру. По-простому останови его.",
+          "answer": "Hang on, where does that number come from?"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Can you ___ for five minutes? I'm parking the car.",
+          "answer": "Can you hang on for five minutes? I'm parking the car.",
+          "ru": "Можешь подождать минут пять? Я паркуюсь."
+        },
+        {
+          "text": "Hang ___, that doesn't sound right.",
+          "answer": "Hang on, that doesn't sound right.",
+          "ru": "Погоди, что-то тут не так."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend says the trip will cost two thousand dollars. Last week she said one thousand. Stop her and ask about it.",
+          "ru": "Подруга говорит, что поездка обойдётся в две тысячи долларов. На прошлой неделе она говорила про тысячу. Останови её и спроси об этом.",
+          "model": "Hang on, didn't you say one thousand last week?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Imagine a friend calls you right now. Ask them to wait and explain what you're doing.",
+        "ru": "Представь, что прямо сейчас звонит друг. Попроси его подождать и объясни, чем ты занят."
+      },
+      "examples": [
+        {
+          "en": "Hang on, I'm almost ready.",
+          "ru": "Подожди, я почти готова."
+        },
+        {
+          "en": "Hang on to the receipt in case the shoes don't fit.",
+          "ru": "Сохрани чек на случай, если туфли не подойдут."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.come-on",
+      "kind": "phrasal",
+      "form": "come on",
+      "variants": ["came on", "coming on", "comes on"],
+      "cefr": "A2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "The meaning depends on your voice. Come on! = hurry up. Come on, you can do it = I believe in you. Oh, come on! = I don't believe it, or that's not fair. About lights, heat or a screen, come on = start working.",
+        "ru": "Смысл зависит от интонации. Come on! — «Быстрее!» Come on, you can do it — «Давай, у тебя получится». Oh, come on! — «Да ладно!», «Ну что такое!» А о свете, отоплении или экране come on — «включиться»."
+      },
+      "cues": [
+        {
+          "en": "You're late for the airport, and your brother is still looking for his shoes. Tell him to be quick.",
+          "ru": "Вы опаздываете в аэропорт, а брат всё ищет ботинки. Поторопи его.",
+          "answer": "Come on, we're going to miss our flight!"
+        },
+        {
+          "en": "At a karaoke party, your friend is too shy to sing. Push her a little in a friendly way.",
+          "ru": "На вечеринке с караоке подруга стесняется петь. По-дружески её подтолкни.",
+          "answer": "Come on, just one song! It'll be fun."
+        },
+        {
+          "en": "A friend says he has never eaten pizza in his life. You don't believe him at all. React.",
+          "ru": "Друг говорит, что ни разу в жизни не ел пиццу. Ты ни капли не веришь. Отреагируй.",
+          "answer": "Oh, come on! Everybody has eaten pizza."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___, you can do it! It's only one more mile.",
+          "answer": "Come on, you can do it! It's only one more mile.",
+          "ru": "Давай, ты сможешь! Осталась всего одна миля."
+        },
+        {
+          "text": "The streetlights come ___ by themselves when it gets dark.",
+          "answer": "The streetlights come on by themselves when it gets dark.",
+          "ru": "Когда темнеет, фонари включаются сами."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your teammate says he fixed the bug in five minutes. You know he spent the whole weekend on it. React with a smile.",
+          "ru": "Коллега говорит, что исправил баг за пять минут. Ты знаешь, что он просидел над ним все выходные. Отреагируй с улыбкой.",
+          "model": "Oh, come on! You spent the whole weekend on it."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Your friend is too lazy to go to the gym today. Cheer them on the way you would in real life.",
+        "ru": "Другу сегодня лень идти в спортзал. Подбодри его так, как сделал бы это в жизни."
+      },
+      "examples": [
+        {
+          "en": "Come on, tell us! We won't laugh.",
+          "ru": "Ну же, расскажи! Мы не будем смеяться."
+        },
+        {
+          "en": "The heat came on in the middle of the night.",
+          "ru": "Посреди ночи включилось отопление."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.call-out",
+      "kind": "phrasal",
+      "form": "call … out",
+      "variants": ["called … out", "calling … out", "calls … out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Call someone out = say openly that they did something wrong: She called him out on it. At work, call out a risk = make people notice it. It also means “say loudly”: call out a name. Don't mix it up with call off = cancel.",
+        "ru": "Call someone out — открыто сказать человеку, что он неправ: She called him out on it. На работе call out a risk — обратить внимание на риск. Ещё — громко назвать: call out a name. Не путай с call off — «отменить»."
+      },
+      "cues": [
+        {
+          "en": "A coworker kept laughing at the new tester's accent. You told him in front of everyone that it wasn't okay. Tell a friend.",
+          "ru": "Коллега всё время смеялся над акцентом новой тестировщицы. Ты при всех сказал ему, что так нельзя. Расскажи другу.",
+          "answer": "He kept making fun of her accent, so I called him out on it."
+        },
+        {
+          "en": "At a coffee shop, a friend asks how he'll know that his drink is ready. The barista will shout his name.",
+          "ru": "В кофейне друг спрашивает, как он узнает, что напиток готов. Бариста громко назовёт его имя.",
+          "answer": "Don't worry, they'll call out your name."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A journalist publicly ___ the company for lying about its prices.",
+          "answer": "A journalist publicly called out the company for lying about its prices.",
+          "ru": "Журналист публично обвинил компанию во лжи о ценах."
+        },
+        {
+          "text": "If I'm rude again, please call me ___ on it.",
+          "answer": "If I'm rude again, please call me out on it.",
+          "ru": "Если я снова нагрублю, скажи мне об этом прямо."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your manager talks about rest but writes to people at midnight. A coworker asks what to do. You think the team should openly tell her at the retro.",
+          "ru": "Менеджер говорит об отдыхе, а сама пишет людям в полночь. Коллега спрашивает, что делать. По-твоему, команде стоит открыто сказать ей об этом на ретро.",
+          "model": "I think we should call her out on it at the retro. Politely, of course."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever told someone openly that they were wrong? How did they react?",
+        "ru": "Случалось ли тебе открыто сказать человеку, что он неправ? Как он отреагировал?"
+      },
+      "examples": [
+        {
+          "en": "She called out two risks in our plan, and she was right.",
+          "ru": "Она указала на два риска в нашем плане и оказалась права."
+        },
+        {
+          "en": "My sister always calls me out when I'm being lazy.",
+          "ru": "Сестра всегда говорит мне прямо, когда я ленюсь."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.make-out",
+      "kind": "phrasal",
+      "form": "make … out",
+      "variants": ["made … out", "making … out", "makes … out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Make out = see, hear or read something with difficulty. It usually goes with can't or could: I can't make out the last word. I can't make it out. Careful: about a couple, make out is slang for “kiss for a long time.”",
+        "ru": "Make out — с трудом разобрать, разглядеть или расслышать. Обычно с can't или could: I can't make out the last word. I can't make it out. Осторожно: о паре make out — сленг, «долго целоваться»."
+      },
+      "cues": [
+        {
+          "en": "The sound on a call is terrible. You hear a voice, but the words aren't clear. Tell the speaker.",
+          "ru": "На созвоне ужасный звук. Голос ты слышишь, но слова неразборчивы. Скажи об этом говорящему.",
+          "answer": "Your sound is really bad. I can't make out what you're saying."
+        },
+        {
+          "en": "You're at the pharmacy with a note from your doctor. The handwriting is so bad that you can't read it. Ask for help.",
+          "ru": "Ты в аптеке с запиской от врача. Почерк такой плохой, что прочитать невозможно. Попроси помочь.",
+          "answer": "Can you help me? I can't make out my doctor's handwriting."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The fog was so thick that we could barely ___ the road.",
+          "answer": "The fog was so thick that we could barely make out the road.",
+          "ru": "Туман был такой густой, что мы едва различали дорогу."
+        },
+        {
+          "text": "There's a name on the back of the photo, but I can't make it ___.",
+          "answer": "There's a name on the back of the photo, but I can't make it out.",
+          "ru": "На обороте фотографии есть имя, но я не могу его разобрать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A user sent a screenshot of an error, but it's tiny and blurry. Tell the support team what the problem is and what you need.",
+          "ru": "Пользователь прислал скриншот ошибки, но он мелкий и размытый. Объясни поддержке, в чём проблема и что тебе нужно.",
+          "model": "The screenshot is too blurry, and I can't make out the error message. Could they send a bigger one?"
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When is it hardest for you to understand spoken English: on calls, in movies, in songs?",
+        "ru": "Когда тебе труднее всего разобрать английскую речь: на созвонах, в фильмах, в песнях?"
+      },
+      "examples": [
+        {
+          "en": "I could just make out a small boat in the distance.",
+          "ru": "Вдалеке я едва различил маленькую лодку."
+        },
+        {
+          "en": "The music was so loud that I couldn't make out a word.",
+          "ru": "Музыка так гремела, что я не мог разобрать ни слова."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.bring-out",
+      "kind": "phrasal",
+      "form": "bring … out",
+      "variants": ["brought … out", "bringing … out", "brings … out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Bring out = make a new product and start selling it: bring out a new phone. Also “make something easier to see or feel”: bring out the flavor, bring out the best in people. The past form is brought.",
+        "ru": "Bring out — выпустить новый продукт: bring out a new phone. Ещё — подчеркнуть, раскрыть: bring out the flavor — «раскрыть вкус», bring out the best in people — «раскрывать в людях лучшее». Прошедшее время — brought."
+      },
+      "cues": [
+        {
+          "en": "Your friend wants to buy an expensive phone. But the same company will start selling a cheaper one this fall. Tell him to wait.",
+          "ru": "Друг хочет купить дорогой телефон. Но эта же компания осенью выпустит модель подешевле. Посоветуй подождать.",
+          "answer": "I'd wait a bit. They're bringing out a cheaper model this fall."
+        },
+        {
+          "en": "Guests ask why there's salt in your chocolate cake. With salt, you can taste the chocolate better.",
+          "ru": "Гости спрашивают, зачем в твоём шоколадном торте соль. С ней вкус шоколада чувствуется сильнее.",
+          "answer": "A little salt brings out the chocolate flavor."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "You should wear blue more often. It really ___ your eyes.",
+          "answer": "You should wear blue more often. It really brings out your eyes.",
+          "ru": "Тебе надо чаще носить синее. Оно очень подчёркивает глаза."
+        },
+        {
+          "text": "The band is bringing ___ a new album in May.",
+          "answer": "The band is bringing out a new album in May.",
+          "ru": "В мае группа выпускает новый альбом."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What kind of manager do you like to work with?” You like someone who trusts people and helps them show their strengths.",
+          "ru": "На собеседовании: «С каким руководителем вам нравится работать?» Тебе нравятся те, кто доверяет людям и помогает им проявить сильные стороны.",
+          "model": "I like managers who trust the team and bring out the best in everyone."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who helps you be your best self, and how do they do it?",
+        "ru": "Кто помогает тебе раскрыть твои лучшие качества и как у него это получается?"
+      },
+      "examples": [
+        {
+          "en": "Losing a game brings out the worst in him.",
+          "ru": "Когда он проигрывает, вылезают его худшие черты."
+        },
+        {
+          "en": "They bring out a big update every fall.",
+          "ru": "Каждую осень они выпускают большое обновление."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.pull-out",
+      "kind": "phrasal",
+      "form": "pull … out",
+      "variants": ["pulled … out", "pulling … out", "pulls … out"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "talk",
+      "rule": {
+        "en": "Pull out = decide not to take part in something you agreed to: pull out of a deal, pull out of a race. With an object, it means “take out”: pull out your phone. About a car: start moving onto the road.",
+        "ru": "Pull out — выйти из дела, на которое уже согласился: pull out of a deal, pull out of a race. С дополнением — достать, вытащить: pull out your phone. О машине — выехать на дорогу."
+      },
+      "cues": [
+        {
+          "en": "A company had promised money for your meetup, but yesterday they changed their mind. Tell the other organizers.",
+          "ru": "Компания обещала дать денег на ваш митап, но вчера передумала. Сообщи остальным организаторам.",
+          "answer": "Bad news: our sponsor pulled out yesterday."
+        },
+        {
+          "en": "At a concert, your favorite song started, and all the people around you took their phones from their pockets to film it. Describe it.",
+          "ru": "На концерте заиграла твоя любимая песня, и все вокруг достали из карманов телефоны, чтобы снимать. Опиши это.",
+          "answer": "When the song started, everyone pulled out their phones."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "She hurt her knee and had to ___ of the race.",
+          "answer": "She hurt her knee and had to pull out of the race.",
+          "ru": "Она повредила колено и вынуждена была сняться с забега."
+        },
+        {
+          "text": "A truck pulled ___ right in front of us, and I hit the brakes.",
+          "answer": "A truck pulled out right in front of us, and I hit the brakes.",
+          "ru": "Прямо перед нами выехал грузовик, и я ударил по тормозам."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You were going to buy a house, but then you learned that the roof was in terrible condition. A friend asks if you're still buying it.",
+          "ru": "Ты собирался купить дом, но потом узнал, что крыша в ужасном состоянии. Друг спрашивает, покупаешь ли ты его.",
+          "model": "No, we pulled out of the deal. The roof is in terrible condition."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever left a project, a trip or a deal after you had agreed to it? Why?",
+        "ru": "Случалось ли тебе выйти из проекта, поездки или сделки, хотя ты уже согласился? Почему?"
+      },
+      "examples": [
+        {
+          "en": "Two teams pulled out of the tournament.",
+          "ru": "Две команды снялись с турнира."
+        },
+        {
+          "en": "She pulled out an old map and showed us the way.",
+          "ru": "Она достала старую карту и показала нам дорогу."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.take-in",
+      "kind": "phrasal",
+      "form": "take … in",
+      "variants": ["took … in", "taking … in", "takes … in", "taken … in"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Take in = understand and remember new information: It's a lot to take in. Also “give a home to”: take in a stray cat. And “look at something with pleasure”: take in the view. A pronoun goes in the middle: take it in.",
+        "ru": "Take in — усвоить, переварить новую информацию: It's a lot to take in. Ещё — приютить: take in a stray cat. И любоваться: take in the view. Местоимение — в середине: take it in."
+      },
+      "cues": [
+        {
+          "en": "On your first day at a new job, you heard about ten systems and met thirty people. A friend asks how it was. It was too much information.",
+          "ru": "В первый день на новой работе тебе рассказали про десять систем и познакомили с тридцатью людьми. Друг спрашивает, как всё прошло. Информации было слишком много.",
+          "answer": "Good, but it was a lot to take in. I met thirty people in one day!"
+        },
+        {
+          "en": "Your aunt has five cats. She found every one of them on the street and gave it a home. Explain why she has so many.",
+          "ru": "У твоей тёти пять кошек. Каждую она нашла на улице и оставила у себя. Объясни, почему их так много.",
+          "answer": "She takes in cats from the street. She's got five of them now."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I read the page twice, but I was too tired to ___ anything.",
+          "answer": "I read the page twice, but I was too tired to take in anything.",
+          "ru": "Я прочитал страницу дважды, но слишком устал, чтобы хоть что-то усвоить."
+        },
+        {
+          "text": "When they said I'd gotten the job, I couldn't take it ___ at first.",
+          "answer": "When they said I'd gotten the job, I couldn't take it in at first.",
+          "ru": "Когда мне сказали, что меня берут, я сначала не мог этого осознать."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're explaining a complex system to new developers. They look lost. Show that you understand them, and suggest a short break.",
+          "ru": "Ты объясняешь новым разработчикам сложную систему. Вид у них растерянный. Покажи, что понимаешь их, и предложи короткий перерыв.",
+          "model": "I know there's a lot to take in here. Let's have a short break, and then I'll answer your questions."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Tell about a day when you got too much new information at once.",
+        "ru": "Расскажи о дне, когда на тебя обрушилось слишком много новой информации."
+      },
+      "examples": [
+        {
+          "en": "We sat on the hill and took in the view.",
+          "ru": "Мы сидели на холме и любовались видом."
+        },
+        {
+          "en": "After the flood, they took in a family with three kids.",
+          "ru": "После наводнения они приютили семью с тремя детьми."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.sit-back",
+      "kind": "phrasal",
+      "form": "sit back",
+      "variants": ["sat back", "sitting back", "sits back"],
+      "cefr": "B1",
+      "group": "familiar",
+      "why": "interview",
+      "rule": {
+        "en": "Sit back = relax in your chair: Sit back and relax. It can also be negative: do nothing when you should act: I can't just sit back and watch.",
+        "ru": "Sit back — откинуться и расслабиться: Sit back and relax. Бывает и с упрёком — сидеть сложа руки: I can't just sit back and watch — «Я не могу просто сидеть и смотреть»."
+      },
+      "cues": [
+        {
+          "en": "After dinner, your guests want to help with the dishes. Tell them to stay in their chairs and rest. You'll do it.",
+          "ru": "После ужина гости хотят помочь с посудой. Скажи, чтобы оставались на местах и отдыхали. Ты всё сделаешь.",
+          "answer": "No, no, just sit back and relax. I'll do it."
+        },
+        {
+          "en": "Your team is making a big mistake. A coworker says it's not your problem. Tell him you can't do nothing and just watch.",
+          "ru": "Ваша команда совершает большую ошибку. Коллега говорит, что это не твоя забота. Скажи, что не можешь просто смотреть и ничего не делать.",
+          "answer": "I can't just sit back and watch the project fail."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "The movie is starting. Turn off your phones, ___ and enjoy!",
+          "answer": "The movie is starting. Turn off your phones, sit back and enjoy!",
+          "ru": "Фильм начинается. Выключайте телефоны, устраивайтесь поудобнее и наслаждайтесь!"
+        },
+        {
+          "text": "He just sits ___ and lets everyone else do the work.",
+          "answer": "He just sits back and lets everyone else do the work.",
+          "ru": "Он просто сидит сложа руки, пока остальные работают."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What do you do if you finish your tasks early?” You don't wait and rest. You help with code reviews or take the next task.",
+          "ru": "На собеседовании: «Что вы делаете, если закончили задачи раньше срока?» Ты не ждёшь и не отдыхаешь, а помогаешь с код-ревью или берёшь следующую задачу.",
+          "model": "I don't just sit back. I help with code reviews or take the next task."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "When do you let yourself relax and do nothing?",
+        "ru": "Когда ты позволяешь себе расслабиться и ничего не делать?"
+      },
+      "examples": [
+        {
+          "en": "Put it in the oven, sit back and wait for an hour.",
+          "ru": "Поставь в духовку, расслабься и подожди час."
+        },
+        {
+          "en": "I like trains: you can sit back and read all the way.",
+          "ru": "Люблю поезда: можно устроиться поудобнее и всю дорогу читать."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.come-off",
+      "kind": "phrasal",
+      "form": "come off",
+      "variants": ["came off", "coming off", "comes off"],
+      "cefr": "B2",
+      "group": "active",
+      "why": "interview",
+      "rule": {
+        "en": "Come off = stop being attached: A button came off. Come off as + adjective = seem that way to other people: He comes off as rude. It means the same as come across as.",
+        "ru": "Come off — оторваться, отвалиться, сойти: A button came off — «Оторвалась пуговица». Come off as + прилагательное — производить впечатление: He comes off as rude — «Он кажется грубым». То же, что come across as."
+      },
+      "cues": [
+        {
+          "en": "You bought a jacket yesterday. This morning, one button was already on the floor. Explain the problem at the store.",
+          "ru": "Вчера ты купил куртку. Сегодня утром одна пуговица уже лежала на полу. Объясни в магазине, в чём проблема.",
+          "answer": "I bought this jacket yesterday, and a button came off this morning."
+        },
+        {
+          "en": "You wrote a very short message to a new client. Now you're worried that it seemed rude. Ask a coworker to read it.",
+          "ru": "Ты написал новому клиенту очень короткое сообщение. Теперь боишься, что оно показалось грубым. Попроси коллегу прочитать.",
+          "answer": "Could you read this? I hope I didn't come off as rude."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Don't worry, the paint on your hands will ___ with soap and water.",
+          "answer": "Don't worry, the paint on your hands will come off with soap and water.",
+          "ru": "Не переживай, краска с рук отмоется водой с мылом."
+        },
+        {
+          "text": "I pulled the door, and the handle came ___ in my hand.",
+          "answer": "I pulled the door, and the handle came off in my hand.",
+          "ru": "Я потянул дверь, и ручка осталась у меня в руке."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your friend practiced interview answers with you. He's afraid people will think he's arrogant. You think he sounds confident. Calm him down.",
+          "ru": "Друг репетировал с тобой ответы для собеседования. Он боится показаться высокомерным. По-твоему, он звучит уверенно. Успокой его.",
+          "model": "Relax, you don't come off as arrogant. You just sound confident."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What do people think of you when they first meet you? Are they right?",
+        "ru": "Каким ты кажешься людям при первой встрече? Они правы?"
+      },
+      "examples": [
+        {
+          "en": "The label won't come off this jar.",
+          "ru": "Этикетка никак не отклеивается от банки."
+        },
+        {
+          "en": "She comes off as shy, but she's actually really funny.",
+          "ru": "Она кажется застенчивой, но на самом деле с ней очень весело."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.look-back",
+      "kind": "phrasal",
+      "form": "look back",
+      "variants": ["looked back", "looking back", "looks back"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Look back = think about the past. Before a noun, add on or at: look back on my first job. In interviews, start with Looking back, … to say how you see things now. Never looked back = things only got better after that.",
+        "ru": "Look back — оглядываться на прошлое. Перед существительным нужен on или at: look back on my first job. На собеседовании удобно начать с Looking back, … — «Оглядываясь назад…». Never looked back — «и ни разу не пожалел»."
+      },
+      "cues": [
+        {
+          "en": "An interviewer asks what you think today about your first big project. From today's point of view, you'd write more tests.",
+          "ru": "Интервьюер спрашивает, что ты сегодня думаешь о своём первом большом проекте. С сегодняшней точки зрения ты писал бы больше тестов.",
+          "answer": "Looking back, I'd write a lot more tests."
+        },
+        {
+          "en": "You and an old friend are talking about your student years. When you think about them now, they make you smile.",
+          "ru": "Вы со старым другом вспоминаете студенческие годы. Сейчас мысли о них вызывают у тебя улыбку.",
+          "answer": "When I look back on those years, I can't help smiling."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "I was so upset at the time, but ___, I'm glad they didn't hire me.",
+          "answer": "I was so upset at the time, but looking back, I'm glad they didn't hire me.",
+          "ru": "Тогда я очень расстроился, но, оглядываясь назад, рад, что меня не взяли."
+        },
+        {
+          "text": "One day you'll look ___ on this and laugh.",
+          "answer": "One day you'll look back on this and laugh.",
+          "ru": "Когда-нибудь ты вспомнишь об этом и посмеёшься."
+        }
+      ],
+      "situations": [
+        {
+          "en": "In an interview: “What changed your career the most?” When you think about the past, it was moving from testing to development five years ago.",
+          "ru": "На собеседовании: «Что сильнее всего изменило вашу карьеру?» Когда ты думаешь о прошлом, это переход из тестирования в разработку пять лет назад.",
+          "model": "When I look back, the biggest change was moving from testing to development five years ago."
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Say it from today's point of view, with -ing at the start.",
+            "ru": "Скажи это с позиции сегодняшнего дня, начни с формы на -ing."
+          },
+          "source": "I was too strict with my team.",
+          "model": "Looking back, I was too strict with my team."
+        }
+      ],
+      "own": {
+        "en": "Think about yourself five years ago. What do you see differently now?",
+        "ru": "Вспомни себя пять лет назад. На что ты теперь смотришь иначе?"
+      },
+      "examples": [
+        {
+          "en": "He quit his office job and never looked back.",
+          "ru": "Он ушёл из офиса и ни разу об этом не пожалел."
+        },
+        {
+          "en": "Looking back at these photos, I can't believe how young we were.",
+          "ru": "Смотрю на эти старые фотографии и не верю, какими молодыми мы были."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.give-out",
+      "kind": "phrasal",
+      "form": "give … out",
+      "variants": ["gave … out", "giving … out", "gives … out", "given … out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Give out = give something to many people: give out free samples. Also “tell private information”: Don't give out your password. Without an object, it means “stop working”: My knees gave out.",
+        "ru": "Give out — раздавать многим: give out free samples. Ещё — сообщать личные данные: Don't give out your password. Без дополнения — отказать, перестать работать: My knees gave out — «Колени подкосились»."
+      },
+      "cues": [
+        {
+          "en": "At the mall, a woman is offering free coffee to everyone who walks by. Call a friend who loves coffee.",
+          "ru": "В торговом центре женщина предлагает бесплатный кофе всем, кто проходит мимо. Позвони другу, который обожает кофе.",
+          "answer": "They're giving out free coffee at the mall. Get over here!"
+        },
+        {
+          "en": "Your daughter got her first phone. Warn her never to tell strangers your home address.",
+          "ru": "У дочки появился первый телефон. Предупреди, чтобы никогда не сообщала незнакомым ваш домашний адрес.",
+          "answer": "Never give out our address to people you don't know."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Every Halloween, we ___ candy to about a hundred kids.",
+          "answer": "Every Halloween, we give out candy to about a hundred kids.",
+          "ru": "Каждый Хеллоуин мы раздаём конфеты примерно сотне детей."
+        },
+        {
+          "text": "After ten miles, my legs just gave ___, and I had to sit down.",
+          "answer": "After ten miles, my legs just gave out, and I had to sit down.",
+          "ru": "Через десять миль ноги просто отказали, и мне пришлось сесть."
+        }
+      ],
+      "situations": [
+        {
+          "en": "You're organizing an Android meetup. A volunteer asks how to help. There are two hundred name tags on the table, and guests are arriving.",
+          "ru": "Ты организуешь митап по Android. Волонтёр спрашивает, чем помочь. На столе двести бейджей, и гости уже подходят.",
+          "model": "Could you stand by the door and give out the name tags?"
+        }
+      ],
+      "transforms": [
+        {
+          "instruction": {
+            "en": "Ask about the place.",
+            "ru": "Спроси, где это."
+          },
+          "source": "They're giving out free tickets.",
+          "model": "Where are they giving out free tickets?"
+        }
+      ],
+      "own": {
+        "en": "If you could give one free thing to everyone in your city, what would it be?",
+        "ru": "Если бы ты мог раздать всем в своём городе что-то одно бесплатно, что бы это было?"
+      },
+      "examples": [
+        {
+          "en": "The teacher gave out the tests, and the room went quiet.",
+          "ru": "Учитель раздал контрольные, и в классе стало тихо."
+        },
+        {
+          "en": "Our old fridge finally gave out last night.",
+          "ru": "Вчера вечером наш старый холодильник окончательно сломался."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.go-around",
+      "kind": "phrasal",
+      "form": "go around",
+      "variants": ["went around", "going around", "goes around"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Go around = move from person to person, about an illness or a rumor: There's a cold going around. Enough to go around = enough for everyone. In a meeting, go around the room = everyone speaks in turn.",
+        "ru": "Go around — ходить, передаваться от человека к человеку, о болезни или слухах: There's a cold going around. Enough to go around — «хватит на всех». На встрече go around the room — высказаться всем по очереди."
+      },
+      "cues": [
+        {
+          "en": "A friend wants to visit you at the office, but half of your coworkers have the flu this week. Warn her.",
+          "ru": "Подруга хочет зайти к тебе в офис, но на этой неделе у половины коллег грипп. Предупреди её.",
+          "answer": "Maybe next week? The flu is going around at the office."
+        },
+        {
+          "en": "You're leading a call with ten people who don't know each other. Ask everyone to say a few words about themselves, one by one.",
+          "ru": "Ты ведёшь созвон, на котором десять незнакомых друг с другом людей. Попроси всех по очереди сказать пару слов о себе.",
+          "answer": "Let's go around and introduce ourselves. I'll start."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "There's a rumor ___ that our office is moving.",
+          "answer": "There's a rumor going around that our office is moving.",
+          "ru": "Ходят слухи, что наш офис переезжает."
+        },
+        {
+          "text": "Take another slice! There's enough pizza to go ___.",
+          "answer": "Take another slice! There's enough pizza to go around.",
+          "ru": "Бери ещё кусок! Пиццы хватит на всех."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your aunt asks if you're really moving to Canada. You're not, but she's the third relative who has heard this story. Answer her.",
+          "ru": "Тётя спрашивает, правда ли, что ты переезжаешь в Канаду. Нет, но она уже третья из родственников, до кого дошла эта история. Ответь ей.",
+          "model": "No, I'm not! I have no idea why that story is going around."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What news or rumor are people around you talking about right now?",
+        "ru": "Какие новости или слухи сейчас ходят среди твоих знакомых?"
+      },
+      "examples": [
+        {
+          "en": "There's a new phone scam going around, so be careful.",
+          "ru": "Сейчас ходит новая схема телефонного мошенничества, так что будь осторожен."
+        },
+        {
+          "en": "We went around the table, and everyone made a toast.",
+          "ru": "Все за столом по очереди сказали тост."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.walk-out",
+      "kind": "phrasal",
+      "form": "walk out",
+      "variants": ["walked out", "walking out", "walks out"],
+      "cefr": "B2",
+      "group": "familiar",
+      "why": "talk",
+      "rule": {
+        "en": "Walk out = leave suddenly before the end because you're angry or bored: walk out of a meeting. Workers walk out when they go on strike. Walk out on someone = leave your partner or family.",
+        "ru": "Walk out — демонстративно уйти, не дождавшись конца, от злости или скуки: walk out of a meeting. О рабочих — начать забастовку. Walk out on someone — бросить партнёра или семью."
+      },
+      "cues": [
+        {
+          "en": "The movie was so bad that you and your wife left after thirty minutes. Tell a friend.",
+          "ru": "Фильм был такой плохой, что вы с женой ушли через полчаса. Расскажи другу.",
+          "answer": "It was so bad that we walked out after thirty minutes."
+        },
+        {
+          "en": "In the middle of a meeting at your office, a client got angry, stood up and left the room. Tell your manager.",
+          "ru": "Посреди встречи в офисе клиент разозлился, встал и ушёл из переговорной. Расскажи менеджеру.",
+          "answer": "He got angry and walked out of the meeting."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "Hundreds of workers ___ yesterday to protest low pay.",
+          "answer": "Hundreds of workers walked out yesterday to protest low pay.",
+          "ru": "Вчера сотни рабочих прекратили работу в знак протеста против низкой зарплаты."
+        },
+        {
+          "text": "He walked ___ on his wife and kids ten years ago.",
+          "answer": "He walked out on his wife and kids ten years ago.",
+          "ru": "Десять лет назад он бросил жену и детей."
+        }
+      ],
+      "situations": [
+        {
+          "en": "At an interview, someone shouted at your friend, but she stayed until the end. She asks what you would have done. You'd have left right away.",
+          "ru": "На собеседовании на твою подругу накричали, но она досидела до конца. Она спрашивает, как поступил бы ты. Ты бы сразу ушёл.",
+          "model": "I would've walked out. Nobody should talk to you like that."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Have you ever left a movie, a lecture or a meeting before the end? Why?",
+        "ru": "Случалось ли тебе уйти с фильма, лекции или встречи до конца? Почему?"
+      },
+      "examples": [
+        {
+          "en": "You can't just walk out in the middle of an argument.",
+          "ru": "Нельзя просто взять и уйти посреди ссоры."
+        },
+        {
+          "en": "Half the class walked out of the exam in protest.",
+          "ru": "Полкласса в знак протеста ушло с экзамена."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.bring-down",
+      "kind": "phrasal",
+      "form": "bring … down",
+      "variants": ["brought … down", "bringing … down", "brings … down"],
+      "cefr": "B2",
+      "group": "core",
+      "why": "interview",
+      "rule": {
+        "en": "Bring down = make a number lower: bring down costs, bring the price down. Bring someone down = make them sad: Don't let it bring you down. Bring down a site = make it stop working. The past form is brought.",
+        "ru": "Bring down — снизить: bring down costs, bring the price down. Bring someone down — расстроить, испортить настроение: Don't let it bring you down. Bring down a site — «положить» сайт. Прошедшее время — brought."
+      },
+      "cues": [
+        {
+          "en": "In an interview, describe your result: crashes were at three percent, and after your work they were under one.",
+          "ru": "На собеседовании расскажи о своём результате: доля падений была три процента, а после твоей работы стала меньше одного.",
+          "answer": "I brought the crash rate down from three percent to under one."
+        },
+        {
+          "en": "Your friend is sad because of one rude comment under her video. Tell her not to let it ruin her mood.",
+          "ru": "Подруга расстроилась из-за одного грубого комментария под своим видео. Скажи, чтобы не давала ему портить себе настроение.",
+          "answer": "Don't let one comment bring you down. People love your videos!"
+        }
+      ],
+      "clozes": [
+        {
+          "text": "A second supermarket in town will ___ food prices.",
+          "answer": "A second supermarket in town will bring down food prices.",
+          "ru": "Второй супермаркет в городе снизит цены на продукты."
+        },
+        {
+          "text": "The doctor gave him something to bring the fever ___.",
+          "answer": "The doctor gave him something to bring the fever down.",
+          "ru": "Врач дал ему что-то, чтобы сбить температуру."
+        }
+      ],
+      "situations": [
+        {
+          "en": "Your online store stopped working on the first day of a big sale. Too many people came at once. Explain to your manager what happened.",
+          "ru": "Ваш интернет-магазин перестал работать в первый день большой распродажи. Пришло слишком много людей сразу. Объясни менеджеру, что случилось.",
+          "model": "Too many people came at once, and the traffic brought down the whole site."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "What makes you sad or ruins your mood, and what do you do about it?",
+        "ru": "Что вгоняет тебя в тоску или портит настроение и как ты с этим справляешься?"
+      },
+      "examples": [
+        {
+          "en": "We need to bring our server costs down this year.",
+          "ru": "В этом году нам нужно снизить расходы на серверы."
+        },
+        {
+          "en": "Gray, rainy weather always brings me down.",
+          "ru": "Серая дождливая погода всегда нагоняет на меня тоску."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.look-out",
+      "kind": "phrasal",
+      "form": "look out",
+      "variants": ["looked out", "looking out", "looks out"],
+      "cefr": "B1",
+      "group": "core",
+      "why": "talk",
+      "rule": {
+        "en": "Look out! = be careful, there's danger right now. Watch out! means the same. Look out for something = try to notice it: look out for ice. Look out for someone = take care of them and protect them.",
+        "ru": "Look out! — «Осторожно!», когда опасность прямо сейчас. То же, что Watch out! Look out for something — смотреть, чтобы не пропустить: look out for ice. Look out for someone — заботиться о ком-то, защищать."
+      },
+      "cues": [
+        {
+          "en": "Your friend is texting and is about to step in front of a bike. Warn him, fast!",
+          "ru": "Друг пишет сообщение и вот-вот шагнёт под велосипед. Быстро предупреди его!",
+          "answer": "Look out! There's a bike!"
+        },
+        {
+          "en": "At school, your big sister always protected you and helped you. Tell a friend about it.",
+          "ru": "В школе старшая сестра всегда тебя защищала и помогала тебе. Расскажи об этом другу.",
+          "answer": "My big sister always looked out for me at school."
+        }
+      ],
+      "clozes": [
+        {
+          "text": "___! That box is about to fall on your head!",
+          "answer": "Look out! That box is about to fall on your head!",
+          "ru": "Осторожно! Эта коробка сейчас упадёт тебе на голову!"
+        },
+        {
+          "text": "It's cold tonight, so look ___ for ice on the road.",
+          "answer": "It's cold tonight, so look out for ice on the road.",
+          "ru": "Сегодня холодно, так что будь внимателен: на дороге может быть лёд."
+        }
+      ],
+      "situations": [
+        {
+          "en": "A new teammate is doing his first release tonight. Calm him down, but warn him about one thing: possible crashes on older phones.",
+          "ru": "Новый коллега сегодня вечером выкатывает свой первый релиз. Успокой его, но предупреди об одном: возможны падения на старых телефонах.",
+          "model": "You'll be fine. Just look out for crashes on older phones."
+        }
+      ],
+      "transforms": [],
+      "own": {
+        "en": "Who always takes care of you, and how? Or who do you protect?",
+        "ru": "Кто всегда о тебе заботится и как? Или кого оберегаешь ты?"
+      },
+      "examples": [
+        {
+          "en": "Look out for emails that ask for your password.",
+          "ru": "Остерегайся писем, в которых просят пароль."
+        },
+        {
+          "en": "It's a small town, and people look out for each other.",
+          "ru": "Это маленький городок, и люди тут заботятся друг о друге."
+        }
+      ]
+    },
+    {
+      "id": "phrasal-verbs-in-conversation.break-off",
+      "kind": "phrasal",
+      "form": "break … off",
+      "variants": ["broke … off", "breaking … off", "breaks … off", "broken … off"],
+      "cefr": "B2",
+      "group": "recognition",
+      "why": "rare",
+      "rule": {
+        "en": "Break off = suddenly end a relationship, an engagement or talks: break off the engagement. You'll see it in the news and in books. In conversation, a couple usually breaks up.",
+        "ru": "Break off — внезапно разорвать отношения, помолвку или переговоры: break off the engagement. Встречается в новостях и книгах. В разговоре о паре обычно говорят break up."
+      },
+      "cues": [],
+      "clozes": [],
+      "situations": [],
+      "transforms": [],
+      "examples": [
+        {
+          "en": "They broke off the engagement a month before the wedding.",
+          "ru": "Они разорвали помолвку за месяц до свадьбы."
+        },
+        {
+          "en": "The two countries broke off talks on Friday.",
+          "ru": "В пятницу две страны прервали переговоры."
+        }
+      ]
+    }
+  ]
+}

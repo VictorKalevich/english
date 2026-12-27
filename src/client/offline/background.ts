@@ -1,5 +1,5 @@
 import { flushReports } from './reports.ts';
-import { flush } from './sync.ts';
+import { restartFlush } from './sync.ts';
 
 /**
  * Отправка очереди без Background Sync (в Safari его нет, research.md R5): при старте, при появлении сети и при
@@ -7,7 +7,7 @@ import { flush } from './sync.ts';
  */
 export function startBackgroundSync(onReturn: () => void): void {
   const send = () => {
-    void flush();
+    void restartFlush();
     void flushReports();
   };
   send();

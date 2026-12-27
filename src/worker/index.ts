@@ -1,7 +1,8 @@
+import { env } from 'cloudflare:workers';
 import { Hono } from 'hono';
 import pkg from '../../package.json';
-import { createAuth } from './auth.ts';
-import type { AppEnv } from './env.ts';
+import { getAuth, warmUpAuth } from './auth.ts';
+import type { AppEnv, Bindings } from './env.ts';
 import { requireAdmin, requireSession } from './middleware/session.ts';
 import { devRoutes } from './routes/dev.ts';
 import { eventRoutes } from './routes/events.ts';
@@ -9,6 +10,8 @@ import { meRoutes } from './routes/me.ts';
 import { adminRoutes } from './routes/admin.ts';
 import { reportRoutes } from './routes/reports.ts';
 import { stateRoutes } from './routes/state.ts';
+
+await warmUpAuth(env as Bindings);
 
 const app = new Hono<AppEnv>().basePath('/api');
 
@@ -21,7 +24,7 @@ app.use('*', async (c, next) => {
 
 app.get('/health', (c) => c.json({ ok: true, version: pkg.version }));
 
-app.on(['GET', 'POST'], '/auth/*', (c) => createAuth(c.env).handler(c.req.raw));
+app.on(['GET', 'POST'], '/auth/*', (c) => getAuth(c.env).handler(c.req.raw));
 
 app.route('/dev', devRoutes);
 

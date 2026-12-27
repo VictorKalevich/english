@@ -1,5 +1,5 @@
 import { Hono } from 'hono';
-import { createAuth } from '../auth.ts';
+import { getAuth } from '../auth.ts';
 import { DEV_LOGIN_PATH, devLoginEnabled } from '../dev-login.ts';
 import type { AppEnv } from '../env.ts';
 
@@ -12,5 +12,5 @@ devRoutes.post('/login', async (c) => {
   const headers = new Headers(c.req.raw.headers);
   headers.set('origin', target.origin);
   headers.set('content-type', 'application/json');
-  return createAuth(c.env).handler(new Request(target, { method: 'POST', headers, body: await c.req.text() }));
+  return getAuth(c.env).handler(new Request(target, { method: 'POST', headers, body: await c.req.text() }));
 });

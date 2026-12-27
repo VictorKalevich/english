@@ -1,6 +1,6 @@
 import { Hono } from 'hono';
 import { z } from 'zod';
-import { createAuth } from '../auth.ts';
+import { getAuth } from '../auth.ts';
 import { getLearner } from '../db/state.ts';
 import type { AppEnv } from '../env.ts';
 
@@ -53,7 +53,7 @@ meRoutes.delete('/', async (c) => {
   const userId = c.get('user').id;
   const db = c.env.DB;
   // Сначала выход: сбрасывает cookie сессии и её кеш, иначе кеш ещё 5 минут считал бы удалённого пользователя вошедшим.
-  const signOut = await createAuth(c.env).api.signOut({ headers: c.req.raw.headers, asResponse: true });
+  const signOut = await getAuth(c.env).api.signOut({ headers: c.req.raw.headers, asResponse: true });
   await db.batch(
     ['answer_event', 'memory_state', 'study_day', 'problem_report', 'learner', 'session', 'account'].map((table) =>
       db.prepare(`DELETE FROM "${table}" WHERE ${table === 'session' || table === 'account' ? '"userId"' : 'user_id'} = ?`).bind(userId),

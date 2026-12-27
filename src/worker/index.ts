@@ -11,7 +11,7 @@ import { adminRoutes } from './routes/admin.ts';
 import { reportRoutes } from './routes/reports.ts';
 import { stateRoutes } from './routes/state.ts';
 
-await warmUpAuth(env as Bindings);
+await warmUpAuth(env as unknown as Bindings);
 
 const app = new Hono<AppEnv>().basePath('/api');
 

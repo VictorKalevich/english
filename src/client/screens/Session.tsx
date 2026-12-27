@@ -8,6 +8,7 @@ import { SpeakingCard } from '../ui/Speaking.tsx';
 import { SyncBadge } from '../ui/SyncBadge.tsx';
 import { AnswerExtras, LeechSheet, ReportProblem, TopicLine } from '../ui/SessionExtras.tsx';
 import { VolumeLine } from '../ui/HomeBlocks.tsx';
+import { NextSessionCard } from '../ui/NextSessionCard.tsx';
 import { todayDone } from '../store/volume.ts';
 import { Summary } from './Summary.tsx';
 
@@ -53,6 +54,30 @@ export function SessionScreen() {
       <main class="ds-page ds-stack" aria-busy="true">
         <div class="ds-skeleton" />
         <div class="ds-skeleton" />
+      </main>
+    );
+  }
+
+  if (phase.value === 'empty' && query.minimal === '1') {
+    const startFull = () => {
+      route('/session', true);
+      void start();
+    };
+    return (
+      <main class="ds-page ds-stack">
+        <div class="ds-card ds-empty">
+          <p class="ds-empty__title">Повторов на сегодня нет</p>
+          <p class="ds-text-sm">
+            Минимальный день — это только повторы, а выученное пока держится в памяти. Остальные задания — в обычном занятии.
+          </p>
+        </div>
+        <NextSessionCard />
+        <button class="ds-btn ds-btn--block" type="button" onClick={startFull}>
+          Начать обычное занятие
+        </button>
+        <button class="ds-btn ds-btn--secondary ds-btn--block" type="button" onClick={() => route('/')}>
+          На главный
+        </button>
       </main>
     );
   }

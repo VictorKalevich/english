@@ -41,6 +41,8 @@ export function createAuth(env: Bindings) {
     },
     advanced: {
       ipAddress: { ipAddressHeaders: ['cf-connecting-ip'] },
+      // Проверка стоит 12 запросов к D1 на каждое обращение; миграции сверяет tests/worker/auth.test.ts
+      database: { validateSchema: false },
     },
     telemetry: { enabled: false },
     plugins: env.DEV_LOGIN === '1' ? [devLoginPlugin] : [],

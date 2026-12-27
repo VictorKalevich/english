@@ -18,11 +18,13 @@ export function AudioButton({ text, label = 'Послушать' }: { text: stri
   );
 }
 
-export function RuToggle({ id, text }: { id: string; text: string }) {
+/** Кнопка «По-русски»; `before` — что поставить перед ней в той же строке. */
+export function RuToggle({ id, text, before }: { id: string; text: string; before?: preact.ComponentChildren }) {
   const [open, setOpen] = useState(false);
   return (
     <>
       <div class="ds-exercise__tools">
+        {before}
         <button class="ds-toggle" type="button" aria-pressed={open} aria-controls={id} onClick={() => setOpen(!open)}>
           По-русски
         </button>
@@ -66,8 +68,7 @@ export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, on
           {view.exercise === 'fix' ? <s>{view.source}</s> : isShadow ? <Highlight text={view.source} forms={view.forms} /> : view.source}
         </p>
       )}
-      {isShadow && <AudioButton text={view.answer} />}
-      <RuToggle id={`ru-${item.id}-${view.exercise}`} text={view.prompt.ru} />
+      <RuToggle id={`ru-${item.id}-${view.exercise}`} text={view.prompt.ru} before={isShadow && <AudioButton text={view.answer} />} />
       {isShadow && view.rule && (
         <div class="ds-rule">
           <p lang="en">

@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — токены v1.6.0
+ * English Coach Design System — токены v1.7.0
  * Единственное место, где разрешены «сырые» значения цветов и размеров.
  * Компоненты (components.css) и страницы используют только var(--ds-*).
  * Тема по умолчанию — системная; data-theme="light" | "dark" на <html> задаёт её явно.
@@ -104,6 +104,9 @@
 
   /* ---------- Размеры ---------- */
   --ds-content-max: 36rem;
+  --ds-content-wide: 60rem;
+  --ds-size-portion: 14rem;
+  --ds-size-dock: 52px;
   --ds-size-dialog: 28rem;
   --ds-size-touch: 44px;
   --ds-size-control: 48px;

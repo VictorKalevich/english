@@ -10,6 +10,7 @@
   "scripts": {
     "dev": "npm run content:build && vite dev",
     "build": "npm run content:build && vite build",
+    "build:ci": "npm test && vite build",
     "preview": "vite preview",
     "deploy": "npm run build && wrangler deploy",
     "typecheck": "wrangler types && tsc -p tsconfig.json && tsc -p tsconfig.worker.json && tsc -p tsconfig.node.json",

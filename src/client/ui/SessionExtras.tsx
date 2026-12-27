@@ -128,12 +128,18 @@ export function TopicLine({ topicId }: { topicId: string }) {
   const topic = manifest.value?.topics.find((t) => t.id === topicId);
   if (!topic) return null;
   return (
-    <div class="ds-card ds-stack">
-      <span class="ds-eyebrow">Тема</span>
-      <p class="ds-text-strong" lang="en">
-        {topic.title.en}
-      </p>
-      <p lang="en">{topic.benefit.en}</p>
+    <div class="ds-card ds-topic">
+      <div class="ds-topic__text">
+        <div class="ds-topic__title">
+          <span class="ds-eyebrow">Тема</span>
+          <p class="ds-text-strong" lang="en">
+            {topic.title.en}
+          </p>
+        </div>
+        <p class="ds-text-sm" lang="en">
+          {topic.benefit.en}
+        </p>
+      </div>
       <RuToggle id={`topic-${topic.id}`} text={`${topic.title.ru}. ${topic.benefit.ru}`} />
     </div>
   );

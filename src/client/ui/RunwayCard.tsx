@@ -13,7 +13,7 @@ export function RunwayCard() {
   const left = runwayDays(remaining, pace);
   if (!runwayWarning(left, remaining)) return null;
   return (
-    <div class="ds-card ds-card--accent" role="status">
+    <div class="ds-card ds-card--accent ds-columns__wide" role="status">
       {remaining === 0
         ? 'Новые выражения закончились — ждём следующую партию. Повторения продолжаются как обычно.'
         : `Новых выражений осталось примерно на ${left} дн. Скоро появится следующая партия.`}

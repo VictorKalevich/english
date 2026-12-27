@@ -9,6 +9,8 @@ export const MAX_PORTIONS = 12;
 export const DEFAULT_NEW_PER_DAY = 8;
 export const MAX_NEW_PER_DAY = 20;
 export const MIN_DAY_REVIEWS = Math.floor((MIN_PORTIONS * PORTION_SECONDS) / TASK_SECONDS.review);
+/** Если повторов меньше чем на 10 минут, минимальный день добирается новыми до этого времени (FR-025). */
+export const MIN_DAY_FILL_SECONDS = 10 * 60;
 export const REVIEWS_PER_PORTION = Math.floor(PORTION_SECONDS / TASK_SECONDS.review);
 
 export interface Volume {

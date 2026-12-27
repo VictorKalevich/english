@@ -32,7 +32,7 @@ import { showToast } from '../ui/Toast.tsx';
 import { applyLocal, ensureData, learner, manifest, memory } from '../store/data.ts';
 import { todayLimits } from '../store/volume.ts';
 import { DAY_SUBJECT } from '../../shared/events.ts';
-import { MIN_DAY_REVIEWS } from '../../shared/plan/volume.ts';
+import { MIN_DAY_FILL_SECONDS, MIN_DAY_REVIEWS } from '../../shared/plan/volume.ts';
 
 /** Пауза дольше 2 минут не считается активным временем (FR-027). */
 const MAX_ACTIVE_MS = 120_000;
@@ -100,8 +100,8 @@ function show(): void {
 }
 
 /**
- * Начать или продолжить сегодняшнее занятие (FR-018, FR-023). Минимальный день — около 10 минут повторов самого
- * важного без новых выражений (FR-025).
+ * Начать или продолжить сегодняшнее занятие (FR-018, FR-023). Минимальный день — около 10 минут: повторы самого
+ * важного, а если их мало — новые выражения (FR-025).
  */
 export async function start(options: { minimal?: boolean } = {}): Promise<void> {
   phase.value = 'loading';
@@ -121,8 +121,9 @@ export async function start(options: { minimal?: boolean } = {}): Promise<void> 
       states: memory.value,
       schedulers,
       currentStage: learner.value?.currentStage ?? 1,
-      newAllowance: options.minimal ? 0 : limits.newAllowance,
+      newAllowance: limits.newAllowance,
       maxReviews: options.minimal ? MIN_DAY_REVIEWS : limits.maxReviews,
+      fillSeconds: options.minimal ? MIN_DAY_FILL_SECONDS : undefined,
       warmupSize: options.minimal ? 0 : undefined,
       speaking: !options.minimal,
     });

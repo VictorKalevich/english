@@ -24,6 +24,8 @@ export interface PlanInput {
   newAllowance: number;
   /** Предел повторов на сегодня; без предела — все, что пора повторить. */
   maxReviews?: number;
+  /** Вводить новые, только пока всё занятие укладывается в это время (минимальный день, FR-025). */
+  fillSeconds?: number;
   warmupSize?: number;
 }
 
@@ -38,6 +40,10 @@ export const TASK_SECONDS: Record<TaskKind, number> = { warmup: 15, review: 25, 
 /** Доля новых выражений из следующего этапа (принцип III, FR-033). */
 export const NEXT_STAGE_SHARE = 0.2;
 export const PORTION_SECONDS = 6 * 60;
+
+function plannedSeconds(tasks: PlannedTask[]): number {
+  return tasks.reduce((sum, task) => sum + TASK_SECONDS[task.kind], 0);
+}
 
 export function endOfToday(now: Date, tzOffset: number): Date {
   return dayStart(addDays(dayKey(now, tzOffset), 1), tzOffset);
@@ -117,29 +123,34 @@ export function planDay(input: PlanInput): DayPlan {
     .slice(0, input.warmupSize ?? 4)
     .map((state): PlannedTask => ({ subjectId: state.subjectId, topicId: index.get(state.subjectId)!.topic, kind: 'warmup' }));
 
-  const news = pickNew(input.manifest, input.states, input.currentStage, input.newAllowance).map(
-    (item): PlannedTask => ({ subjectId: item.id, topicId: item.topic, kind: 'new' }),
-  );
-
   // Перед первой новой порцией ещё не начатой темы — проверка из 5 заданий (FR-019).
-  const withChecks: PlannedTask[] = [];
-  const checked = new Set<string>();
-  for (const task of news) {
-    if (!checked.has(task.topicId)) {
-      checked.add(task.topicId);
-      const topic = input.manifest.topics.find((t) => t.id === task.topicId);
-      const ids = topic ? entryCheckItems(topic, index, input.states) : null;
-      for (const id of ids ?? []) withChecks.push({ subjectId: id, topicId: task.topicId, kind: 'entry_check' });
+  const introduce = (count: number): PlannedTask[] => {
+    const tasks: PlannedTask[] = [];
+    const checked = new Set<string>();
+    for (const item of pickNew(input.manifest, input.states, input.currentStage, count)) {
+      if (!checked.has(item.topic)) {
+        checked.add(item.topic);
+        const topic = input.manifest.topics.find((t) => t.id === item.topic);
+        const ids = topic ? entryCheckItems(topic, index, input.states) : null;
+        for (const id of ids ?? []) tasks.push({ subjectId: id, topicId: item.topic, kind: 'entry_check' });
+      }
+      tasks.push({ subjectId: item.id, topicId: item.topic, kind: 'new' });
     }
-    withChecks.push(task);
+    return tasks;
+  };
+  let news = introduce(input.newAllowance);
+  if (input.fillSeconds !== undefined) {
+    const left = input.fillSeconds - plannedSeconds(reviews);
+    // Состав тем зависит от числа новых (смесь 80/20), поэтому после уменьшения план собирается заново.
+    for (let count = input.newAllowance - 1; news.length > 0 && plannedSeconds(news) > left; count--) news = introduce(count);
   }
 
   const speaking = input.speaking && input.manifest.speaking ? pickSpeaking({ ...input, speaking: input.manifest.speaking }) : null;
 
   return {
-    tasks: [...(warmup.length >= 3 ? warmup : []), ...reviews, ...withChecks, ...(speaking ? [speaking] : [])],
+    tasks: [...(warmup.length >= 3 ? warmup : []), ...reviews, ...news, ...(speaking ? [speaking] : [])],
     dueCount: reviews.length,
-    newCount: news.length,
+    newCount: news.filter((task) => task.kind === 'new').length,
   };
 }
 

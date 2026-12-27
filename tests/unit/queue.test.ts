@@ -9,7 +9,7 @@ import type { AnswerEvent } from '../../src/shared/events.ts';
 import { applyEvent, type MemoryState } from '../../src/shared/srs/apply-event.ts';
 import { getSchedulers, type Schedulers } from '../../src/shared/srs/scheduler.ts';
 import { nextSession } from '../../src/shared/plan/home.ts';
-import { dueToday, planDay, type DayPlan } from '../../src/shared/plan/queue.ts';
+import { dueToday, planDay, TASK_SECONDS, type DayPlan, type PlanInput } from '../../src/shared/plan/queue.ts';
 import { answer, createSession, currentTask, hardItems, isFinished, portionFinished } from '../../src/shared/plan/session.ts';
 
 const TZ = -180;
@@ -88,6 +88,35 @@ describe('план дня', () => {
     const states = new Map(['hi-there', 'how-is-it-going', 'see-you-later'].map((s) => [`greetings.${s}`, stateAfter(`greetings.${s}`, [['review', 12, 3]])]));
     expect(dueToday({ now: NOW, tzOffset: TZ, manifest, states, schedulers })).toHaveLength(3);
     expect(planDay({ now: NOW, tzOffset: TZ, manifest, states, schedulers, currentStage: 1, newAllowance: 0, maxReviews: 2 }).tasks).toHaveLength(2);
+  });
+});
+
+describe('минимальный день (FR-025)', () => {
+  const minimal = (states: PlanInput['states'], newAllowance = 8, fillSeconds = 600) =>
+    planDay({ now: NOW, tzOffset: TZ, manifest, states, schedulers, currentStage: 1, newAllowance, maxReviews: 28, warmupSize: 0, fillSeconds });
+  const seconds = (plan: DayPlan) => plan.tasks.reduce((sum, task) => sum + TASK_SECONDS[task.kind], 0);
+  const due = (...slugs: string[]) => new Map(slugs.map((s) => [`greetings.${s}`, stateAfter(`greetings.${s}`, [['review', 12, 3]])]));
+
+  it('без повторов — проверка темы и новые, пока укладываются в отведённое время', () => {
+    const plan = minimal(new Map(), 8, 300);
+    expect(plan.tasks.map((t) => t.kind)).toEqual([...Array(5).fill('entry_check'), 'new', 'new']);
+    expect(plan.newCount).toBe(2);
+    expect(seconds(plan)).toBeLessThanOrEqual(300);
+  });
+
+  it('повторы идут первыми, новые занимают только оставшееся время', () => {
+    const plan = minimal(due('hi-there', 'see-you-later'), 8, 2 * TASK_SECONDS.review + TASK_SECONDS.new);
+    expect(plan.tasks.map((t) => t.kind)).toEqual(['review', 'review', 'new']);
+  });
+
+  it('повторов хватает на всё время — новых нет', () => {
+    const plan = minimal(due('hi-there', 'see-you-later'), 8, 2 * TASK_SECONDS.review);
+    expect(plan.tasks.map((t) => t.kind)).toEqual(['review', 'review']);
+  });
+
+  it('новых не больше дневной нормы, а при долге — ни одного', () => {
+    expect(minimal(due('hi-there'), 2).newCount).toBe(2);
+    expect(minimal(due('hi-there'), 0).newCount).toBe(0);
   });
 });
 

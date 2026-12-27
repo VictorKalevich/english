@@ -66,9 +66,9 @@ export function SessionScreen() {
     return (
       <main class="ds-page ds-stack">
         <div class="ds-card ds-empty">
-          <p class="ds-empty__title">Повторов на сегодня нет</p>
+          <p class="ds-empty__title">Повторов и новых на сегодня нет</p>
           <p class="ds-text-sm">
-            Минимальный день — это только повторы, а выученное пока держится в памяти. Остальные задания — в обычном занятии.
+            Выученное пока держится в памяти, а новые выражения на сегодня закончились. Говорение — в обычном занятии.
           </p>
         </div>
         <NextSessionCard />

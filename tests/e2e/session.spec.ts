@@ -15,7 +15,7 @@ test('занятие: подсказка, перевод, эталон, оцен
   await page.getByRole('button', { name: 'По-русски' }).first().click();
   await expect(page.locator('.ds-exercise__translation').first()).toBeVisible();
 
-  const reveal = page.getByRole('button', { name: 'Показать ответ' });
+  const reveal = page.getByRole('button', { name: /^(Показать ответ|Повторил вслух)$/ });
   const portionDone = page.getByText('Порция готова');
   for (let i = 0; i < 30; i++) {
     await expect(reveal.or(portionDone)).toBeVisible();

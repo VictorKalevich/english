@@ -24,7 +24,11 @@ test('«Я это знаю» и «Другая ошибка» во время з
     await page.getByRole('button', { name: 'Показать ответ' }).click();
     await page.getByRole('button', { name: /^Трудно/ }).click();
   }
-  await page.getByRole('button', { name: 'Показать ответ' }).click();
+  // Первое новое выражение — повтор за диктором: оценивается знакомство с выражением, а не память (FR-009).
+  await expect(page.getByText('Повтор за диктором')).toBeVisible();
+  await page.getByRole('button', { name: 'Повторил вслух' }).click();
+  await expect(page.getByText('Оценивай не повтор, а само выражение')).toBeVisible();
+  await expect(page.getByRole('button', { name: /^Не вспомнил.*вижу впервые/ })).toBeVisible();
   await page.getByRole('button', { name: 'Другая ошибка' }).click();
   await page.getByRole('button', { name: 'Артикль' }).click();
   await expect(page.getByText(/Ошибка отмечена|Добавлено упражнение/)).toBeVisible();

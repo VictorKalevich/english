@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('без сети порция продолжается, ответы уходят после возврата сети (SC-004)', async ({ page, context }, info) => {
   await page.request.post('/api/dev/login', { data: { email: `offline-${info.project.name}-${Date.now()}@example.test` } });
   await page.goto('/session');
-  const reveal = page.getByRole('button', { name: 'Показать ответ' });
+  const reveal = page.getByRole('button', { name: /^(Показать ответ|Повторил вслух)$/ });
   const answer = async () => {
     await reveal.click();
     await page.getByRole('button', { name: /^Трудно/ }).click();

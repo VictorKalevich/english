@@ -27,6 +27,14 @@ export const RATINGS: Array<{ rating: Rating; label: string; hint: string; modif
   { rating: 4, label: 'Легко', hint: 'сразу', modifier: 'easy' },
 ];
 
+/** Пояснения к тем же оценкам у повтора за диктором: вспоминать там нечего, отмечается знакомство с выражением. */
+export const SHADOW_HINTS: Record<Rating, string> = {
+  1: 'вижу впервые',
+  2: 'узнаю, но сам не скажу',
+  3: 'знаю, но говорю редко',
+  4: 'уже использую в речи',
+};
+
 export function plural(n: number, one: string, few: string, many: string): string {
   const mod10 = n % 10;
   const mod100 = n % 100;

@@ -4,7 +4,7 @@ import type { Item } from '../../shared/content/types.ts';
 import type { Rating } from '../../shared/events.ts';
 import { speak, speakingText, speechStatus } from '../speech/speak.ts';
 import { Highlight } from './Highlight.tsx';
-import { EXERCISE_LABEL, RATINGS, WHY_LABEL } from './labels.ts';
+import { EXERCISE_LABEL, RATINGS, SHADOW_HINTS, WHY_LABEL } from './labels.ts';
 
 export function AudioButton({ text, label = 'Послушать' }: { text: string; label?: string }) {
   const playing = speakingText.value === text;
@@ -82,7 +82,7 @@ export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, on
         </button>
       ) : !revealed ? (
         <button class="ds-btn ds-btn--block" type="button" onClick={onReveal}>
-          Показать ответ
+          {isShadow ? 'Повторил вслух' : 'Показать ответ'}
         </button>
       ) : (
         <div class="ds-stack">
@@ -108,11 +108,17 @@ export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, on
               </p>
             )}
           </div>
-          <div class="ds-rating" role="group" aria-label="Оценка ответа">
+          {isShadow && (
+            <p class="ds-text-sm">
+              Оценивай не повтор, а само выражение <strong lang="en">{item.form}</strong> — насколько оно тебе знакомо. Незнакомое
+              вернётся уже в этом занятии, привычное — через несколько недель.
+            </p>
+          )}
+          <div class="ds-rating" role="group" aria-label={isShadow ? 'Насколько знакомо выражение' : 'Оценка ответа'}>
             {RATINGS.map(({ rating, label, hint, modifier }) => (
               <button class={`ds-rating__btn ds-rating__btn--${modifier}`} type="button" aria-pressed="false" onClick={() => onRate(rating)}>
                 {label}
-                <span class="ds-rating__hint">{hint}</span>
+                <span class="ds-rating__hint">{isShadow ? SHADOW_HINTS[rating] : hint}</span>
                 <span class="ds-rating__key ds-kbd">{rating}</span>
               </button>
             ))}

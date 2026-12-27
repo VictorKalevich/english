@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — компоненты v1.5.0
+ * English Coach Design System — компоненты v1.6.0
  * Только var(--ds-*) из tokens.css: здесь нет «сырых» цветов и px.
  * Именование: .ds-<блок>, .ds-<блок>__<элемент>, .ds-<блок>--<модификатор>.
  * Ширина 30rem в @media — граница «телефон / шире»: в условиях @media переменные CSS не работают.
@@ -9,6 +9,7 @@
 .ds-root, .ds-root *, .ds-root *::before, .ds-root *::after {
   box-sizing: border-box;
   -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
 }
 .ds-root {
   margin: 0;

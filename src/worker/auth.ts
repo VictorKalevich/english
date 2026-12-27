@@ -62,3 +62,26 @@ export function createAuth(env: Bindings) {
 }
 
 export type Auth = ReturnType<typeof createAuth>;
+
+const AUTH_BINDINGS = ['DB', 'BETTER_AUTH_URL', 'BETTER_AUTH_SECRET', 'GOOGLE_CLIENT_ID', 'GOOGLE_CLIENT_SECRET', 'ADMIN_EMAILS', 'DEV_LOGIN'] as const;
+
+let shared: { env: Bindings; auth: Auth } | null = null;
+
+/** Один экземпляр на изолят. После смены секрета Workers может оставить прежний изолят, поэтому привязки сверяются. */
+export function getAuth(env: Bindings): Auth {
+  const current = shared;
+  if (current && AUTH_BINDINGS.every((key) => current.env[key] === env[key])) return current.auth;
+  const auth = createAuth(env);
+  shared = { env, auth };
+  return auth;
+}
+
+/** Собирает экземпляр при запуске изолята: первая сборка не укладывается в 10 мс CPU на запрос. */
+export async function warmUpAuth(env: Bindings): Promise<void> {
+  try {
+    await getAuth(env).api.getSession({ headers: new Headers() });
+  } catch {
+    // Без секретов запуск не должен падать: экземпляр соберёт первый запрос и сам сообщит об ошибке.
+    shared = null;
+  }
+}

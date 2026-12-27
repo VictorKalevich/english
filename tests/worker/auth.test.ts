@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { betterAuth } from 'better-auth';
 import { APIError } from 'better-auth/api';
-import { assertCanRegister, createAuth, isRegistrationOpen } from '../../src/worker/auth.ts';
+import { assertCanRegister, createAuth, getAuth, isRegistrationOpen } from '../../src/worker/auth.ts';
 import type { Bindings } from '../../src/worker/env.ts';
 import { env, login, request } from './helpers.ts';
 
@@ -40,6 +40,27 @@ describe('структура таблиц Better Auth', () => {
     const { db, queries } = recordingDb(env.DB);
     await createAuth({ ...bindings, DB: db }).api.getSession({ headers: new Headers() });
     expect(queries).toEqual([]);
+  });
+});
+
+describe('общий экземпляр Better Auth', () => {
+  it('переиспользуется, а после смены секрета собирается заново', () => {
+    const first = getAuth({ ...bindings });
+    expect(getAuth({ ...bindings })).toBe(first);
+    expect(getAuth({ ...bindings, BETTER_AUTH_SECRET: 'another-secret-another-secret-0123456789' })).not.toBe(first);
+  });
+
+  it('одновременные запросы разных людей не смешиваются', async () => {
+    const people = await Promise.all(Array.from({ length: 8 }, (_, i) => login(`parallel${i}@example.test`)));
+    const calls = Array.from({ length: 80 }, async (_, i) => {
+      const person = people[i % 9];
+      // Без session_data сессия читается из базы, а не из кеша в cookie
+      const cookie = i % 2 ? person?.cookie : person?.cookie.split('; ').filter((part) => !part.includes('session_data')).join('; ');
+      const res = await request('/api/me', { cookie });
+      const body = (await res.json()) as { user?: { id: string } };
+      expect([res.status, body.user?.id]).toEqual(person ? [200, person.userId] : [401, undefined]);
+    });
+    await Promise.all(calls);
   });
 });
 

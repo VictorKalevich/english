@@ -30,8 +30,8 @@
 
 ## R2. Вход через Google — Better Auth на Workers и D1
 
-**Decision**: `better-auth` 1.7.x, база — привязка D1 напрямую (`database: env.DB`), экземпляр создаётся фабрикой на
-запрос в Hono; провайдер Google; кеш сессии в cookie на 5 минут.
+**Decision**: `better-auth` 1.7.x, база — привязка D1 напрямую (`database: env.DB`), один экземпляр на запущенный
+сервер, собранный при его запуске (до 2026-12-28 — фабрика на запрос, см. T116); провайдер Google; кеш сессии в cookie на 5 минут.
 
 **Rationale** (<https://www.better-auth.com/docs/concepts/database>, <https://better-auth.com/docs/guides/cloudflare.md>):
 - С 2026-02 Kysely-адаптер Better Auth сам распознаёт привязку D1 — `kysely-d1` и Drizzle не нужны. Транзакций нет

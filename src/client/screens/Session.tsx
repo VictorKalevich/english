@@ -17,18 +17,16 @@ function PortionHeader() {
   if (!s) return null;
   const share = Math.min(100, Math.round((s.portionSeconds / PORTION_SECONDS) * 100));
   return (
-    <div class="ds-card ds-stack">
-      <div class="ds-row ds-row--between">
-        <div class="ds-portions" aria-label={`Порция ${s.portionNo}`}>
-          {Array.from({ length: s.portionNo }, (_, i) => (
-            <span class={`ds-portions__dot${i + 1 < s.portionNo ? ' ds-portions__dot--done' : ' ds-portions__dot--current'}`} />
-          ))}
-        </div>
-        <span class="ds-row">
-          <SyncBadge />
-          <span class="ds-text-sm ds-text-muted">Порция {s.portionNo}</span>
-        </span>
+    <div class="ds-card ds-portion">
+      <div class="ds-portions" aria-label={`Порция ${s.portionNo}`}>
+        {Array.from({ length: s.portionNo }, (_, i) => (
+          <span class={`ds-portions__dot${i + 1 < s.portionNo ? ' ds-portions__dot--done' : ' ds-portions__dot--current'}`} />
+        ))}
       </div>
+      <span class="ds-portion__label ds-row">
+        <SyncBadge />
+        <span class="ds-text-sm ds-text-muted">Порция {s.portionNo}</span>
+      </span>
       <div class="ds-progress">
         <div class="ds-progress__fill" style={{ '--ds-progress': `${share}%` }} />
       </div>
@@ -119,30 +117,37 @@ export function SessionScreen() {
 
   if (!c) return null;
   const isCheck = c.task.kind === 'entry_check';
+  const withTopic = isCheck || c.task.kind === 'new';
   return (
-    <main class="ds-page ds-stack">
-      <PortionHeader />
-      {(isCheck || c.task.kind === 'new') && <TopicLine topicId={c.task.topicId} />}
-      {c.speaking ? (
-        <SpeakingCard key={c.shownAt} task={c.speaking} phrases={c.phrases ?? []} onRate={(r) => void rate(r)} />
-      ) : (
-        <ExerciseCard
-          key={`${c.task.subjectId}-${c.shownAt}`}
-          item={c.item!}
-          view={c.view!}
-          revealed={c.revealed}
-          warmup={c.task.kind === 'warmup'}
-          label={isCheck ? 'Проверка перед темой' : undefined}
-          onReveal={reveal}
-          onRate={(r) => void rate(r)}
-          onSkip={() => void skip()}
-          extra={isCheck ? <ReportProblem subjectId={c.task.subjectId} /> : <AnswerExtras />}
-        />
-      )}
-      <LeechSheet />
-      <button class="ds-link-btn" type="button" onClick={() => void finish()}>
-        Закончить на сегодня
-      </button>
-    </main>
+    <>
+      <main class="ds-page ds-page--wide ds-stack">
+        <div class={`ds-session-head${withTopic ? ' ds-session-head--topic' : ''}`}>
+          <PortionHeader />
+          {withTopic && <TopicLine topicId={c.task.topicId} />}
+        </div>
+        {c.speaking ? (
+          <SpeakingCard key={c.shownAt} task={c.speaking} phrases={c.phrases ?? []} onRate={(r) => void rate(r)} />
+        ) : (
+          <ExerciseCard
+            key={`${c.task.subjectId}-${c.shownAt}`}
+            item={c.item!}
+            view={c.view!}
+            revealed={c.revealed}
+            warmup={c.task.kind === 'warmup'}
+            label={isCheck ? 'Проверка перед темой' : undefined}
+            onReveal={reveal}
+            onRate={(r) => void rate(r)}
+            onSkip={() => void skip()}
+            extra={isCheck ? <ReportProblem subjectId={c.task.subjectId} /> : <AnswerExtras />}
+          />
+        )}
+        <LeechSheet />
+      </main>
+      <div class="ds-dock">
+        <button class="ds-link-btn" type="button" onClick={() => void finish()}>
+          Закончить на сегодня
+        </button>
+      </div>
+    </>
   );
 }

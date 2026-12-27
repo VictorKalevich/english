@@ -59,15 +59,24 @@ npm run deploy
 
 ## Автовыкат из GitHub (Workers Builds)
 
-Панель Cloudflare → **Workers & Pages → english-coach → Settings → Builds → Connect**:
+После подключения каждый пуш в `main` сам проходит тесты и выкатывается; если тест упал, на сайте остаётся прежняя
+версия. Подключает владелец, один раз:
 
-- репозиторий GitHub `english` (нужно установить GitHub App «Cloudflare Workers & Pages» и дать доступ к репозиторию);
-- ветка выката — `main`;
-- команда сборки — `npm run build`;
-- команда выката — `npx wrangler deploy`;
-- ветки, кроме `main`, — превью-версии (`npx wrangler versions upload`).
+1. <https://dash.cloudflare.com> → аккаунт на основной почте → **Workers & Pages → english-coach → Settings → Builds →
+   Connect**.
+2. Выбрать GitHub, разрешить установку приложения Cloudflare и дать доступ **только к репозиторию `english`**.
+3. Заполнить:
+   - ветка выката (production branch) — `main`;
+   - команда сборки (build command) — `npm run build:ci`;
+   - команда выката (deploy command) — `npx wrangler deploy`;
+   - сборки других веток (non-production branches) — выключить.
+4. Сохранить. Первая сборка начнётся со следующего пуша в `main`; ход и журнал — на вкладке **Builds** / **Deployments**.
 
-Миграции D1 Workers Builds не применяет — новые миграции нужно применить командой выше до выката.
+Версию Node задаёт `.nvmrc`. Бесплатно — 3 000 минут сборки в месяц. Браузерные тесты (`npm run test:e2e`) в эту сборку не
+входят: их запускают на компьютере до пуша.
+
+**Миграции D1 автовыкат не применяет:** у ключа сборки нет прав на базу. Новую миграцию нужно применить командой из
+раздела «Повторный выкат вручную» **до** пуша в `main`.
 
 ## Ручная проверка на устройствах
 

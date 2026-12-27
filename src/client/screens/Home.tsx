@@ -24,7 +24,7 @@ export function Home() {
 
   const name = me.value?.user.name?.split(' ')[0];
   return (
-    <main class="ds-page ds-stack ds-stack--lg">
+    <main class="ds-page ds-page--wide ds-stack ds-stack--lg">
       <div class="ds-stack">
         <p class="ds-eyebrow">English Coach</p>
         <h1 class="ds-title">{name ? `Привет, ${name}!` : 'Привет!'}</h1>
@@ -36,13 +36,13 @@ export function Home() {
         </div>
       )}
       {manifest.value ? (
-        <>
+        <div class="ds-columns">
           <NextSessionCard />
           <RunwayCard />
           <TodayCard />
           <WeekCard />
           <StageCard />
-        </>
+        </div>
       ) : (
         !error && (
           <div class="ds-card ds-stack" aria-busy="true">
@@ -51,12 +51,14 @@ export function Home() {
           </div>
         )
       )}
-      <button class="ds-btn ds-btn--block" type="button" onClick={() => route('/session')} disabled={!manifest.value}>
-        Начать занятие
-      </button>
-      <button class="ds-btn ds-btn--secondary ds-btn--block" type="button" onClick={() => route('/session?minimal=1')} disabled={!manifest.value}>
-        Минимальный день · 10 минут
-      </button>
+      <div class="ds-columns">
+        <button class="ds-btn ds-btn--block" type="button" onClick={() => route('/session')} disabled={!manifest.value}>
+          Начать занятие
+        </button>
+        <button class="ds-btn ds-btn--secondary ds-btn--block" type="button" onClick={() => route('/session?minimal=1')} disabled={!manifest.value}>
+          Минимальный день · 10 минут
+        </button>
+      </div>
       <div class="ds-row ds-row--between">
         <span class="ds-row">
           <button class="ds-link-btn" type="button" onClick={() => route('/settings')}>

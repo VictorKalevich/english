@@ -103,7 +103,8 @@
 
 **Decision**: свой небольшой service worker `public/sw.js` и статический `public/manifest.webmanifest` вместо
 `vite-plugin-pwa`; очередь ответов в IndexedDB (`idb-keyval`); отправка очереди при старте, на `online`, на
-`visibilitychange` → видимая и после каждого ответа.
+`visibilitychange` → видимая и после каждого ответа. Запрос, зависший при обрыве, прерывается (на `online`, при
+возврате на экран и через 20 с), неудачная отправка повторяется через 5 с.
 
 **Rationale**:
 - `vite-plugin-pwa` 2.0 не поддерживает Vite Environment API (PR #903 не влит), а плагин Cloudflare собирает несколько

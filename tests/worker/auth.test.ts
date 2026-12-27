@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
+import { betterAuth } from 'better-auth';
 import { APIError } from 'better-auth/api';
-import { assertCanRegister, isRegistrationOpen } from '../../src/worker/auth.ts';
+import { assertCanRegister, createAuth, isRegistrationOpen } from '../../src/worker/auth.ts';
 import type { Bindings } from '../../src/worker/env.ts';
 import { env, login, request } from './helpers.ts';
 
@@ -9,6 +10,38 @@ const bindings = env as unknown as Bindings;
 async function setRegistration(open: boolean) {
   await env.DB.prepare("UPDATE app_setting SET value = ? WHERE key = 'registration_open'").bind(open ? '1' : '0').run();
 }
+
+/** База, которая записывает тексты запросов. */
+function recordingDb(db: D1Database): { db: D1Database; queries: string[] } {
+  const queries: string[] = [];
+  const proxy = new Proxy(db, {
+    get(target, key) {
+      if (key === 'prepare') {
+        return (sql: string) => {
+          queries.push(sql);
+          return target.prepare(sql);
+        };
+      }
+      const value = Reflect.get(target, key, target);
+      return typeof value === 'function' ? value.bind(target) : value;
+    },
+  });
+  return { db: proxy, queries };
+}
+
+describe('структура таблиц Better Auth', () => {
+  it('миграции соответствуют версии библиотеки', async () => {
+    const { options } = createAuth(bindings);
+    const checked = betterAuth({ ...options, advanced: { ...options.advanced, database: { validateSchema: true } } });
+    await expect(checked.api.getSession({ headers: new Headers() })).resolves.toBeNull();
+  });
+
+  it('не проверяется при запросе', async () => {
+    const { db, queries } = recordingDb(env.DB);
+    await createAuth({ ...bindings, DB: db }).api.getSession({ headers: new Headers() });
+    expect(queries).toEqual([]);
+  });
+});
 
 describe('вход и доступ', () => {
   it('без сессии — 401', async () => {

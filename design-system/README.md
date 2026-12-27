@@ -63,7 +63,7 @@
 | Чек-лист | `ds-checklist`, `ds-checklist__item` (`role="checkbox"`, `aria-checked`), `ds-checklist__mark` | самопроверка после говорения |
 | Переключатель | `ds-toggle` с `aria-pressed` | «По-русски» у подсказки и правила |
 | Метки | `ds-tag` (+`--freq`, `--interview`), `ds-level` | метка «зачем» и уровень CEFR |
-| Упражнение | `ds-exercise`, `__meta`, `__prompt`, `__target`, `__translation`, `__tools`, `__answer`, `__answer-text`, `__note`, `__extra` | карточка задания: подсказка → ответ → оценка |
+| Упражнение | `ds-exercise`, `__meta`, `__prompt`, `__target`, `__translation`, `__tools`, `__answer`, `__answer-text`, `__note`, `__extra` | карточка задания: подсказка → ответ → оценка; постоянная инструкция упражнения — `ds-eyebrow`, а не `__prompt` |
 | Послушать | `ds-audio-btn` (+`--playing`), `__icon` | озвучка эталона голосом браузера |
 | Оценка | `ds-rating`, `__btn` (+`--again`, `--hard`, `--good`, `--easy`), `__hint`, `__key` | четыре кнопки: на узком экране 2 × 2, шире — в ряд; клавиши 1–4 видны только при мыши |
 | Правило | `ds-rule`, `__title`, `__example` | короткое объяснение с примером и кнопкой «По-русски» |

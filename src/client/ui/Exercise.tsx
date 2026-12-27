@@ -4,7 +4,7 @@ import type { Item } from '../../shared/content/types.ts';
 import type { Rating } from '../../shared/events.ts';
 import { speak, speakingText, speechStatus } from '../speech/speak.ts';
 import { Highlight } from './Highlight.tsx';
-import { EXERCISE_LABEL, RATINGS, SHADOW_HINTS, WHY_LABEL } from './labels.ts';
+import { EXERCISE_LABEL, FIXED_INSTRUCTION, RATINGS, SHADOW_HINTS, WHY_LABEL } from './labels.ts';
 
 export function AudioButton({ text, label = 'Послушать' }: { text: string; label?: string }) {
   const playing = speakingText.value === text;
@@ -58,7 +58,7 @@ export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, on
         <span class={why.className}>{why.text}</span>
         <span class="ds-level">{item.cefr}</span>
       </div>
-      <p class="ds-exercise__prompt" lang="en">
+      <p class={FIXED_INSTRUCTION.has(view.exercise) ? 'ds-eyebrow' : 'ds-exercise__prompt'} lang="en">
         {view.prompt.en}
       </p>
       {view.source && (

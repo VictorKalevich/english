@@ -2,7 +2,7 @@ import type { ItemWhy } from '../../shared/content/types.ts';
 import type { Exercise, Rating } from '../../shared/events.ts';
 
 export const EXERCISE_LABEL: Record<Exercise, string> = {
-  shadow: 'Повтор за диктором',
+  shadow: 'Repeat after the speaker',
   cue: 'Подсказка-описание',
   cloze: 'Пропуск в контексте',
   situation: 'Ситуация',
@@ -13,6 +13,9 @@ export const EXERCISE_LABEL: Record<Exercise, string> = {
   timed_question: 'Вопрос с таймером',
   stage_control: 'Контрольное задание',
 };
+
+/** Упражнения с одной и той же инструкцией: она набрана как подпись, чтобы не читалась частью задания. */
+export const FIXED_INSTRUCTION: ReadonlySet<Exercise> = new Set<Exercise>(['shadow', 'cloze', 'fix']);
 
 export const WHY_LABEL: Record<ItemWhy, { text: string; className: string }> = {
   talk: { text: 'часто в разговоре', className: 'ds-tag ds-tag--freq' },

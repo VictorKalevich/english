@@ -69,7 +69,8 @@ npm run deploy
    - ветка выката (production branch) — `main`;
    - команда сборки (build command) — `npm run build:ci`;
    - команда выката (deploy command) — `npx wrangler deploy`;
-   - сборки других веток (non-production branches) — выключить.
+   - галочку **Enable Preview Builds** (Settings → Build → Branch control) — снять. Если её не видно, пропустить: сборки
+     других веток рабочий сайт не меняют. **Disable builds** не нажимать.
 4. Сохранить. Первая сборка начнётся со следующего пуша в `main`; ход и журнал — на вкладке **Builds** / **Deployments**.
 
 Версию Node задаёт `.nvmrc`. Бесплатно — 3 000 минут сборки в месяц. Браузерные тесты (`npm run test:e2e`) в эту сборку не

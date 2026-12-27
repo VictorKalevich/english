@@ -6,7 +6,7 @@ test('в конце занятия — говорение: круги с тай�
   await page.request.post('/api/dev/login', { data: { email: `speaking-${Date.now()}@example.test` } });
   await page.goto('/session');
 
-  const reveal = page.getByRole('button', { name: 'Показать ответ' });
+  const reveal = page.getByRole('button', { name: /^(Показать ответ|Повторил вслух)$/ });
   const more = page.getByRole('button', { name: 'Ещё порцию' });
   const start = page.getByRole('button', { name: /^Начать ·/ });
   for (let i = 0; i < 120; i++) {

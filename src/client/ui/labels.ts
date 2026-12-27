@@ -2,7 +2,7 @@ import type { ItemWhy } from '../../shared/content/types.ts';
 import type { Exercise, Rating } from '../../shared/events.ts';
 
 export const EXERCISE_LABEL: Record<Exercise, string> = {
-  shadow: 'Повтор за диктором',
+  shadow: 'Repeat after the speaker',
   cue: 'Подсказка-описание',
   cloze: 'Пропуск в контексте',
   situation: 'Ситуация',
@@ -13,6 +13,9 @@ export const EXERCISE_LABEL: Record<Exercise, string> = {
   timed_question: 'Вопрос с таймером',
   stage_control: 'Контрольное задание',
 };
+
+/** Упражнения с одной и той же инструкцией: она набрана как подпись, чтобы не читалась частью задания. */
+export const FIXED_INSTRUCTION: ReadonlySet<Exercise> = new Set<Exercise>(['shadow', 'cloze', 'fix']);
 
 export const WHY_LABEL: Record<ItemWhy, { text: string; className: string }> = {
   talk: { text: 'часто в разговоре', className: 'ds-tag ds-tag--freq' },
@@ -26,6 +29,14 @@ export const RATINGS: Array<{ rating: Rating; label: string; hint: string; modif
   { rating: 3, label: 'Хорошо', hint: 'короткая заминка', modifier: 'good' },
   { rating: 4, label: 'Легко', hint: 'сразу', modifier: 'easy' },
 ];
+
+/** Пояснения к тем же оценкам у повтора за диктором: вспоминать там нечего, отмечается знакомство с выражением. */
+export const SHADOW_HINTS: Record<Rating, string> = {
+  1: 'вижу впервые',
+  2: 'узнаю, но сам не скажу',
+  3: 'знаю, но говорю редко',
+  4: 'уже использую в речи',
+};
 
 export function plural(n: number, one: string, few: string, many: string): string {
   const mod10 = n % 10;

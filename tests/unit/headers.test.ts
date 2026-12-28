@@ -13,8 +13,8 @@ describe('заголовки статических файлов (public/_header
     expect(csp).not.toContain('unsafe-eval');
   });
 
-  it('файлы с хешем кешируются навсегда, service worker — нет', () => {
-    expect(headers).toMatch(/\/assets\/\*\n\s+Cache-Control: public, max-age=31536000, immutable/);
+  it('service worker не кешируется, файлы не помечены неизменяемыми: их хранит service worker (research R5)', () => {
     expect(headers).toMatch(/\/sw\.js\n\s+Cache-Control: no-cache/);
+    expect(headers).not.toContain('immutable');
   });
 });

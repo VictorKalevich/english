@@ -84,7 +84,11 @@ content/
       "seconds": [180, 120, 60],
       "model": "Usually I start at around nine…",
       "keyPhrases": ["daily-routine.usually", "work-tasks.work-on"],
-      "checklist": [{ "en": "No long pauses", "ru": "Без долгих пауз" }]
+      "checklist": [
+        { "en": "Morning, work and evening", "ru": "Утро, работа и вечер" },
+        { "en": "Each retelling is faster", "ru": "Каждый пересказ быстрее" },
+        { "en": "No long pauses", "ru": "Без долгих пауз" }
+      ]
     }
   ]
 }

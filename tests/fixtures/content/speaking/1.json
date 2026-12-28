@@ -24,6 +24,14 @@
       ],
       "checklist": [
         {
+          "en": "Morning, work and evening",
+          "ru": "Утро, работа и вечер"
+        },
+        {
+          "en": "Each retelling is faster",
+          "ru": "Каждый пересказ быстрее"
+        },
+        {
           "en": "No long pauses",
           "ru": "Без долгих пауз"
         }

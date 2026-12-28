@@ -1,6 +1,6 @@
 import { expect, test } from '@playwright/test';
 
-test('в конце занятия — говорение: круги с таймером, образец, чек-лист, самооценка', async ({ page }, info) => {
+test('в конце занятия — говорение: круги с таймером, образец, чек-лист, оценка по отметкам', async ({ page }, info) => {
   test.skip(info.project.name !== 'chromium', 'длинный сценарий достаточно проверить в одном браузере');
   test.setTimeout(120_000);
   await page.request.post('/api/dev/login', { data: { email: `speaking-${Date.now()}@example.test` } });
@@ -26,8 +26,14 @@ test('в конце занятия — говорение: круги с тай�
     if (round < 2) await page.getByRole('button', { name: /^Круг/ }).click();
   }
   await expect(page.getByText('Образец ответа')).toBeVisible();
-  await page.getByRole('checkbox').first().click();
-  await expect(page.getByRole('checkbox').first()).toHaveAttribute('aria-checked', 'true');
-  await page.getByRole('button', { name: /^Хорошо/ }).click();
+  await expect(page.locator('.ds-rating')).toHaveCount(0);
+  const items = page.getByRole('checkbox');
+  await expect(items).toHaveCount(4);
+  for (let i = 0; i < 3; i++) await items.nth(i).click();
+  await expect(items.first()).toHaveAttribute('aria-checked', 'true');
+  const sent = page.waitForRequest((request) => request.url().endsWith('/api/events') && (request.postData() ?? '').includes('"kind":"speaking"'));
+  await page.getByRole('button', { name: 'Далее', exact: true }).click();
+  const events = (await sent).postDataJSON().events as Array<{ kind: string; rating: number }>;
+  expect(events.find((event) => event.kind === 'speaking')?.rating).toBe(3);
   await expect(page.getByText(/Занятие закончено|Порция готова/)).toBeVisible();
 });

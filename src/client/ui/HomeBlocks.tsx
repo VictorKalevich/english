@@ -14,6 +14,7 @@ export function TodayCard() {
   const key = dayKey(new Date(), tzOffset());
   const today = days.value.find((d) => d.dayKey === key);
   const minutes = Math.round((today?.activeSeconds ?? 0) / 60);
+  const answers = (today?.reviews ?? 0) + (today?.news ?? 0);
   return (
     <div class="ds-card ds-stack">
       <span class="ds-eyebrow">Сегодня</span>
@@ -27,8 +28,8 @@ export function TodayCard() {
           <span class="ds-stat__label">мин активно</span>
         </div>
         <div class="ds-stat">
-          <span class="ds-stat__value">{(today?.reviews ?? 0) + (today?.news ?? 0)}</span>
-          <span class="ds-stat__label">ответов</span>
+          <span class="ds-stat__value">{answers}</span>
+          <span class="ds-stat__label">{plural(answers, 'ответ', 'ответа', 'ответов')}</span>
         </div>
       </div>
       <VolumeLine done={today?.portions ?? 0} />

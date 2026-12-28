@@ -28,7 +28,7 @@ export function Summary() {
               </li>
             ))}
           </ul>
-          <p class="ds-text-sm ds-text-muted">Эти выражения вернутся раньше остальных.</p>
+          <p class="ds-text-sm ds-text-muted">Это вернётся раньше остального.</p>
         </section>
       )}
       <NextSessionCard />

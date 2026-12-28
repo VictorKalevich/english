@@ -1,5 +1,4 @@
 import { signal } from '@preact/signals';
-import { createStore, del, get, set } from 'idb-keyval';
 import { chooseExercise, type ExerciseView } from '../../shared/content/exercise.ts';
 import type { Item, SpeakingTask } from '../../shared/content/types.ts';
 import type { AnswerEvent, Rating } from '../../shared/events.ts';
@@ -29,15 +28,18 @@ import { enqueue } from '../offline/outbox.ts';
 import { flush } from '../offline/sync.ts';
 import { speak, stopSpeaking } from '../speech/speak.ts';
 import { showToast } from '../ui/Toast.tsx';
-import { applyLocal, ensureData, learner, manifest, memory } from '../store/data.ts';
+import { applyLocal, ensureData, learner, manifest, memory, settleRefresh } from '../store/data.ts';
 import { todayLimits } from '../store/volume.ts';
 import { DAY_SUBJECT } from '../../shared/events.ts';
 import { MIN_DAY_FILL_SECONDS, MIN_DAY_REVIEWS } from '../../shared/plan/volume.ts';
+import { dropSavedSession, readSavedSession, saveSession } from './saved.ts';
 
 /** Пауза дольше 2 минут не считается активным временем (FR-027). */
 const MAX_ACTIVE_MS = 120_000;
+/** Дольше занятие не ждёт свежий прогресс с сервера и собирается по копии с устройства. */
+const FRESH_WAIT_MS = 2_000;
 
-export type Phase = 'idle' | 'loading' | 'task' | 'portion-end' | 'finished' | 'empty';
+export type Phase = 'idle' | 'loading' | 'task' | 'portion-end' | 'finished' | 'empty' | 'error';
 
 export interface CurrentTask {
   task: SessionTask;
@@ -58,8 +60,6 @@ export const leech = signal<string | null>(null);
 /** Провалов подряд, после которых выражение считается трудным. */
 export const LEECH_LAPSES = 6;
 
-const store = createStore('english-coach-session', 'session');
-const KEY = 'current';
 let items = new Map<string, Item>();
 let speakingTasks = new Map<string, SpeakingTask>();
 
@@ -76,7 +76,7 @@ export async function loadSpeakingTasks(): Promise<Map<string, SpeakingTask>> {
 }
 
 async function persist(): Promise<void> {
-  if (session.value) await set(KEY, session.value, store).catch(() => undefined);
+  if (session.value) await saveSession(session.value);
 }
 
 function show(): void {
@@ -85,7 +85,7 @@ function show(): void {
   if (!task) {
     phase.value = 'finished';
     current.value = null;
-    void del(KEY, store).catch(() => undefined);
+    void dropSavedSession();
     return;
   }
   if (task.kind === 'speaking') {
@@ -105,10 +105,21 @@ function show(): void {
  */
 export async function start(options: { minimal?: boolean } = {}): Promise<void> {
   phase.value = 'loading';
+  try {
+    await prepare(options);
+  } catch (error) {
+    console.error(error);
+    phase.value = 'error';
+  }
+}
+
+async function prepare(options: { minimal?: boolean }): Promise<void> {
   await ensureData();
+  await settleRefresh(FRESH_WAIT_MS);
   const m = manifest.value!;
-  const saved = options.minimal ? undefined : await get<Session>(KEY, store).catch(() => undefined);
+  const saved = options.minimal ? undefined : await readSavedSession();
   let s: Session;
+  let created = false;
   if (saved && saved.dayKey === today() && !isFinished(saved)) {
     s = saved;
   } else {
@@ -132,13 +143,14 @@ export async function start(options: { minimal?: boolean } = {}): Promise<void> 
       return;
     }
     s = createSession(crypto.randomUUID(), today(), plan);
-    if (options.minimal) await record(event(DAY_SUBJECT, s, { kind: 'day_minimal' }));
+    created = true;
   }
   speakingTasks = await loadSpeakingTasks();
   const topicIds = s.queue.flatMap((task) =>
     task.kind === 'speaking' ? (speakingTasks.get(task.subjectId)?.keyPhrases ?? []).map((id) => id.split('.')[0]!) : [task.topicId],
   );
   items = await loadItems(m, topicIds);
+  if (created && options.minimal) await record(event(DAY_SUBJECT, s, { kind: 'day_minimal' }));
   session.value = s;
   await persist();
   void flush();
@@ -159,7 +171,7 @@ async function advance(next: Session): Promise<void> {
   if (portionFinished(next)) {
     phase.value = isFinished(next) ? 'finished' : 'portion-end';
     current.value = null;
-    if (isFinished(next)) await del(KEY, store).catch(() => undefined);
+    if (isFinished(next)) await dropSavedSession();
     return;
   }
   show();
@@ -292,7 +304,7 @@ export async function finish(): Promise<void> {
   stopSpeaking();
   phase.value = 'finished';
   current.value = null;
-  await del(KEY, store).catch(() => undefined);
+  await dropSavedSession();
   void flush();
 }
 

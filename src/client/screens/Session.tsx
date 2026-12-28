@@ -38,7 +38,7 @@ export function SessionScreen() {
   const { route, query } = useLocation();
   useEffect(() => {
     if (query.minimal === '1') void start({ minimal: true });
-    else if (phase.value === 'idle' || phase.value === 'finished' || phase.value === 'empty') void start();
+    else if (phase.value === 'idle' || phase.value === 'finished' || phase.value === 'empty' || phase.value === 'error') void start();
   }, []);
 
   const c = current.value;
@@ -52,6 +52,23 @@ export function SessionScreen() {
       <main class="ds-page ds-stack" aria-busy="true">
         <div class="ds-skeleton" />
         <div class="ds-skeleton" />
+      </main>
+    );
+  }
+
+  if (phase.value === 'error') {
+    return (
+      <main class="ds-page ds-stack">
+        <div class="ds-card ds-empty" role="alert">
+          <p class="ds-empty__title">Не получилось собрать занятие</p>
+          <p class="ds-text-sm">Тексты этих заданий ещё не загружены на устройство — нужна сеть.</p>
+        </div>
+        <button class="ds-btn ds-btn--block" type="button" onClick={() => void start({ minimal: query.minimal === '1' })}>
+          Попробовать ещё раз
+        </button>
+        <button class="ds-btn ds-btn--secondary ds-btn--block" type="button" onClick={() => route('/')}>
+          На главный
+        </button>
       </main>
     );
   }

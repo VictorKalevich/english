@@ -3,7 +3,7 @@ import { restartFlush } from './sync.ts';
 
 /**
  * Отправка очереди без Background Sync (в Safari его нет, research.md R5): при старте, при появлении сети и при
- * возврате на экран. `onReturn` — обновить прогресс с других устройств.
+ * возврате на экран. `onReturn` — обновить прогресс с других устройств, когда вернулись на экран или появилась сеть.
  */
 export function startBackgroundSync(onReturn: () => void): void {
   const send = () => {
@@ -11,11 +11,13 @@ export function startBackgroundSync(onReturn: () => void): void {
     void flushReports();
   };
   send();
-  window.addEventListener('online', send);
-  document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState !== 'visible') return;
+  const back = () => {
     send();
     onReturn();
+  };
+  window.addEventListener('online', back);
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') back();
   });
   void requestPersistence();
 }

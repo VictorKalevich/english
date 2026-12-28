@@ -8,9 +8,9 @@ import { validateContent } from '../../src/shared/content/validate.ts';
 import type { AnswerEvent } from '../../src/shared/events.ts';
 import { applyEvent, type MemoryState } from '../../src/shared/srs/apply-event.ts';
 import { getSchedulers, type Schedulers } from '../../src/shared/srs/scheduler.ts';
-import { nextSession } from '../../src/shared/plan/home.ts';
+import { nextSession, type NextSessionInput } from '../../src/shared/plan/home.ts';
 import { dueToday, planDay, TASK_SECONDS, type DayPlan, type PlanInput } from '../../src/shared/plan/queue.ts';
-import { answer, createSession, currentTask, hardItems, isFinished, portionFinished } from '../../src/shared/plan/session.ts';
+import { activeTime, answer, createSession, currentTask, hardItems, isFinished, portionFinished } from '../../src/shared/plan/session.ts';
 
 const TZ = -180;
 const NOW = new Date('2026-12-21T09:00:00Z');
@@ -145,6 +145,25 @@ describe('занятие', () => {
   });
 });
 
+describe('активное время (FR-027)', () => {
+  const minute = 60_000;
+
+  it('пауза дольше 2 минут не считается', () => {
+    expect(activeTime(40_000)).toBe(40_000);
+    expect(activeTime(15 * minute)).toBe(2 * minute);
+  });
+
+  it('у говорения круги засчитываются целиком, а сверх них — не больше 2 минут', () => {
+    const monologue = [180, 120, 60];
+    expect(activeTime(7 * minute, monologue)).toBe(7 * minute);
+    expect(activeTime(30 * minute, monologue)).toBe(8 * minute);
+  });
+
+  it('часы устройства перевели назад — ноль, а не отрицательное время', () => {
+    expect(activeTime(-5000)).toBe(0);
+  });
+});
+
 describe('выбор упражнения', () => {
   it('новое выражение — повтор за диктором', () => {
     expect(chooseExercise(item('hi-there'), null, 'new').exercise).toBe('shadow');
@@ -155,6 +174,14 @@ describe('выбор упражнения', () => {
     expect(['cue', 'cloze']).toContain(chooseExercise(item('hi-there'), { ...base, rung: 2 }, 'review').exercise);
     expect(chooseExercise(item('hi-there'), { ...base, rung: 3 }, 'review').exercise).toBe('situation');
     expect(chooseExercise(item('hi-there'), { ...base, rung: 4 }, 'review').exercise).toBe('own');
+  });
+
+  it('своё предложение называет выражение и чередуется с ситуацией, где его надо вспомнить', () => {
+    const base = { ...stateAfter('greetings.hi-there', [['review', 3, 3]]), rung: 4 as const };
+    const views = [2, 3, 4, 5].map((variantCursor) => chooseExercise(item('hi-there'), { ...base, variantCursor }, 'review'));
+    expect(views.map((view) => view.exercise)).toEqual(['situation', 'own', 'situation', 'own']);
+    expect(views[0]!.source).toBeUndefined();
+    expect(views[1]!.source).toBe(item('hi-there').form);
   });
 
   it('варианты меняются вместе со счётчиком (FR-017)', () => {
@@ -173,22 +200,33 @@ describe('выбор упражнения', () => {
 });
 
 describe('следующее занятие', () => {
+  const next = (overrides: Partial<NextSessionInput>) =>
+    nextSession({ now: NOW, tzOffset: TZ, manifest, states: new Map(), schedulers, currentStage: 1, newLeftToday: 0, newPerDay: 8, ...overrides });
+
   it('у нового ученика — сегодня, с новыми выражениями', () => {
-    const next = nextSession({ now: NOW, tzOffset: TZ, manifest, states: new Map(), newLeftToday: 8, newPerDay: 8, hasUnintroduced: true });
-    expect(next).toMatchObject({ when: 'today', reviews: 0, news: 8 });
+    expect(next({ newLeftToday: 3 })).toMatchObject({ when: 'today', reviews: 0, news: 3, speaking: false });
+  });
+
+  it('минуты — всё занятие, вместе с проверкой темы и говорением (FR-028)', () => {
+    const speaking: Manifest['speaking'] = [{ id: 's1.monologue.a', stage: 1, format: 'monologue_321' }];
+    const seconds = 5 * TASK_SECONDS.entry_check + 3 * TASK_SECONDS.new + TASK_SECONDS.speaking;
+    expect(next({ manifest: { ...manifest, speaking }, newLeftToday: 3 })).toMatchObject({ speaking: true, minutes: Math.round(seconds / 60) });
+  });
+
+  it('повторов не больше, чем войдёт в занятие', () => {
+    const states = new Map(['hi-there', 'how-is-it-going', 'see-you-later'].map((s) => [`greetings.${s}`, stateAfter(`greetings.${s}`, [['review', 12, 3]])]));
+    expect(next({ states, maxReviews: 2 })).toMatchObject({ when: 'today', reviews: 2 });
   });
 
   it('всё сделано — завтра, с повторами, которые подойдут к завтрашнему дню', () => {
     const states = new Map([['greetings.hi-there', stateAfter('greetings.hi-there', [['review', 0, 3]])]]);
-    const next = nextSession({ now: NOW, tzOffset: TZ, manifest, states, newLeftToday: 0, newPerDay: 8, hasUnintroduced: true });
-    expect(next.when).toBe('tomorrow');
-    expect(next.minutes).toBeGreaterThan(0);
+    expect(next({ states })).toMatchObject({ when: 'tomorrow', reviews: 1 });
   });
 
   it('контент пройден — день ближайшего повтора', () => {
     const states = new Map([['greetings.hi-there', stateAfter('greetings.hi-there', [['review', 9, 3], ['review', 6, 3], ['review', 0, 3]])]]);
-    const next = nextSession({ now: NOW, tzOffset: TZ, manifest, states, newLeftToday: 0, newPerDay: 8, hasUnintroduced: false });
-    expect(next.reviews).toBe(1);
-    expect(next.dayKey > '2026-12-21').toBe(true);
+    const later = next({ states, manifest: { ...manifest, topics: [] } });
+    expect(later).toMatchObject({ when: 'later', reviews: 1, news: 0 });
+    expect(later.dayKey > '2026-12-22').toBe(true);
   });
 });

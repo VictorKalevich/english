@@ -53,6 +53,7 @@ export interface ExerciseCardProps {
 export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, onRate, onSkip, extra }: ExerciseCardProps) {
   const why = WHY_LABEL[item.why];
   const isShadow = view.exercise === 'shadow';
+  const isOwn = view.exercise === 'own';
   return (
     <article class="ds-card ds-exercise">
       <div class="ds-exercise__meta">
@@ -63,9 +64,10 @@ export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, on
       <p class={FIXED_INSTRUCTION.has(view.exercise) ? 'ds-eyebrow' : 'ds-exercise__prompt'} lang="en">
         {view.prompt.en}
       </p>
+      {isOwn && <p class="ds-text-sm ds-text-muted">Скажи с этим выражением:</p>}
       {view.source && (
         <p class="ds-exercise__answer-text" lang="en">
-          {view.exercise === 'fix' ? <s>{view.source}</s> : isShadow ? <Highlight text={view.source} forms={view.forms} /> : view.source}
+          {view.exercise === 'fix' ? <s>{view.source}</s> : isShadow || isOwn ? <Highlight text={view.source} forms={view.forms} /> : view.source}
         </p>
       )}
       <RuToggle id={`ru-${item.id}-${view.exercise}`} text={view.prompt.ru} before={isShadow && <AudioButton text={view.answer} />} />
@@ -104,8 +106,7 @@ export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, on
             )}
             {speechStatus.value === 'no-voice' && (
               <p class="ds-exercise__note">
-                В браузере нет американского голоса. Установите голос English (United States) в настройках устройства — а пока
-                ответ виден текстом.
+                В браузере нет американского голоса, поэтому ответ виден только текстом. Как это исправить — в «Настройках».
               </p>
             )}
           </div>

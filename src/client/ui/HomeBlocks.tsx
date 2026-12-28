@@ -107,7 +107,7 @@ export function StageCard() {
       </div>
       <span class="ds-text-sm ds-text-muted">
         {progress.toGate > 0
-          ? `До следующего этапа: ещё ${progress.toGate} ${plural(progress.toGate, 'выражение', 'выражения', 'выражений')} ядра с интервалом от 3 недель`
+          ? `До контрольного задания: ещё ${progress.toGate} ${plural(progress.toGate, 'выражение', 'выражения', 'выражений')} ядра с интервалом от 3 недель`
           : 'Порог этапа достигнут — можно пройти контрольное задание'}
       </span>
       <div>

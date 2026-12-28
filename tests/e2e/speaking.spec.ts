@@ -3,6 +3,8 @@ import { expect, test } from '@playwright/test';
 test('в конце занятия — говорение: круги с таймером, образец, чек-лист, оценка по отметкам', async ({ page }, info) => {
   test.skip(info.project.name !== 'chromium', 'длинный сценарий достаточно проверить в одном браузере');
   test.setTimeout(120_000);
+  // Часы страницы убегут вперёд, а сервер не принимает ответы из будущего
+  await page.clock.install({ time: Date.now() - 10 * 60_000 });
   await page.request.post('/api/dev/login', { data: { email: `speaking-${Date.now()}@example.test` } });
   await page.goto('/session');
 
@@ -22,7 +24,11 @@ test('в конце занятия — говорение: круги с тай�
 
   await start.click();
   for (let round = 0; round < 3; round++) {
-    await page.getByRole('button', { name: 'Закончить раньше' }).click();
+    if (round === 0) {
+      // Перематывать можно только после первого тика: до него таймер ещё не запомнил начало
+      await expect(page.getByRole('timer')).toContainText(/2:5\d/);
+      await page.clock.fastForward('03:00');
+    } else await page.getByRole('button', { name: 'Закончить раньше' }).click();
     if (round < 2) await page.getByRole('button', { name: /^Круг/ }).click();
   }
   await expect(page.getByText('Образец ответа')).toBeVisible();
@@ -33,7 +39,9 @@ test('в конце занятия — говорение: круги с тай�
   await expect(items.first()).toHaveAttribute('aria-checked', 'true');
   const sent = page.waitForRequest((request) => request.url().endsWith('/api/events') && (request.postData() ?? '').includes('"kind":"speaking"'));
   await page.getByRole('button', { name: 'Далее', exact: true }).click();
-  const events = (await sent).postDataJSON().events as Array<{ kind: string; rating: number }>;
-  expect(events.find((event) => event.kind === 'speaking')?.rating).toBe(3);
+  const events = (await sent).postDataJSON().events as Array<{ kind: string; rating: number; activeMs: number }>;
+  const speaking = events.find((event) => event.kind === 'speaking')!;
+  expect(speaking.rating).toBe(3);
+  expect(speaking.activeMs).toBeGreaterThanOrEqual(3 * 60_000);
   await expect(page.getByText(/Занятие закончено|Порция готова/)).toBeVisible();
 });

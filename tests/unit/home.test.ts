@@ -1,8 +1,8 @@
 import { join } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { loadContent } from '../../scripts/content-lib.ts';
-import { indexItems } from '../../src/shared/content/manifest.ts';
-import type { ItemIndexEntry } from '../../src/shared/content/types.ts';
+import { indexItems, topicEntry } from '../../src/shared/content/manifest.ts';
+import type { ItemIndexEntry, TopicIndexEntry } from '../../src/shared/content/types.ts';
 import { validateContent } from '../../src/shared/content/validate.ts';
 import type { AnswerEvent } from '../../src/shared/events.ts';
 import { nextSession, stageProgress, weekLoad } from '../../src/shared/plan/home.ts';
@@ -15,11 +15,13 @@ const DAY = 86_400_000;
 
 let schedulers: Schedulers;
 let items: ItemIndexEntry[];
+let topics: TopicIndexEntry[];
 
 beforeAll(async () => {
   schedulers = await getSchedulers();
   const { content } = validateContent(loadContent(join(import.meta.dirname, '..', 'fixtures'), 'content'));
   items = indexItems(content.topics);
+  topics = content.topics.map((t) => topicEntry(t, ''));
 });
 
 let seq = 0;
@@ -41,8 +43,9 @@ describe('главный экран', () => {
       [new Map([['greetings.hi-there', state('greetings.hi-there', [['review', 0, 3]])]]), 0, false],
       [new Map([['greetings.hi-there', state('greetings.hi-there', [['review', 20, 3]])]]), 0, false],
     ];
-    for (const [states, newLeftToday, hasUnintroduced] of cases) {
-      const next = nextSession({ now: NOW, tzOffset: TZ, manifest: { items }, states, newLeftToday, newPerDay: 8, hasUnintroduced });
+    for (const [states, newLeftToday, hasNew] of cases) {
+      const manifest = { items, topics: hasNew ? topics : [] };
+      const next = nextSession({ now: NOW, tzOffset: TZ, manifest, states, schedulers, currentStage: 1, newLeftToday, newPerDay: 8 });
       expect(['today', 'tomorrow', 'later']).toContain(next.when);
       expect(next.dayKey >= '2026-12-21').toBe(true);
     }

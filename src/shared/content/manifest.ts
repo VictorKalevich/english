@@ -1,4 +1,4 @@
-import type { ItemIndexEntry, Topic, TopicIndexEntry } from './types.ts';
+import type { ItemIndexEntry, Manifest, Topic, TopicIndexEntry } from './types.ts';
 
 export function sortTopics<T extends { stage: number; order: number }>(topics: T[]): T[] {
   return [...topics].sort((a, b) => a.stage - b.stage || a.order - b.order);
@@ -16,6 +16,11 @@ export function indexItems(topics: Topic[]): ItemIndexEntry[] {
       ...(item.errorKind ? { errorKind: item.errorKind } : {}),
     })),
   );
+}
+
+/** Все файлы контента этой версии — пути внутри `/content/`. */
+export function contentFiles(manifest: Pick<Manifest, 'version' | 'topics' | 'speakingFiles'>): string[] {
+  return [`manifest.${manifest.version}.json`, ...manifest.topics.map((topic) => topic.file), ...Object.values(manifest.speakingFiles)];
 }
 
 export function topicEntry(topic: Topic, file: string): TopicIndexEntry {

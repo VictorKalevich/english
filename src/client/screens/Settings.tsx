@@ -26,10 +26,13 @@ export function Settings() {
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
-    void ensureData().then(() => {
-      setVoiceUri(learner.value?.voiceUri ?? null);
-      setAutoplay(learner.value?.autoplay ?? true);
-    });
+    ensureData().then(
+      () => {
+        setVoiceUri(learner.value?.voiceUri ?? null);
+        setAutoplay(learner.value?.autoplay ?? true);
+      },
+      () => undefined,
+    );
     void americanVoices().then(setVoices);
   }, []);
 

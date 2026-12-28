@@ -1,13 +1,13 @@
 import { createStore, get, set } from 'idb-keyval';
 import type { Item, Manifest, SpeakingTask, Topic } from '../../shared/content/types.ts';
 
-const store = createStore('english-coach-content', 'files');
+export const contentStore = createStore('english-coach-content', 'files');
 const memory = new Map<string, unknown>();
 
 /** Файлы контента с хешем в имени неизменяемы: кешируем в памяти и в IndexedDB (research.md R7). */
 async function loadFile<T>(path: string): Promise<T> {
   if (memory.has(path)) return memory.get(path) as T;
-  const cached = await get<T>(path, store).catch(() => undefined);
+  const cached = await get<T>(path, contentStore).catch(() => undefined);
   if (cached !== undefined) {
     memory.set(path, cached);
     return cached;
@@ -16,7 +16,7 @@ async function loadFile<T>(path: string): Promise<T> {
   if (!response.ok) throw new Error(`Не удалось загрузить ${path}`);
   const data = (await response.json()) as T;
   memory.set(path, data);
-  await set(path, data, store).catch(() => undefined);
+  await set(path, data, contentStore).catch(() => undefined);
   return data;
 }
 

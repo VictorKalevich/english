@@ -27,7 +27,7 @@ import { getSchedulers } from '../../shared/srs/scheduler.ts';
 import { loadItems, loadSpeaking } from '../content/loader.ts';
 import { deviceKind, tzOffset } from '../device.ts';
 import { enqueue } from '../offline/outbox.ts';
-import { flush } from '../offline/sync.ts';
+import { flush, flushSoon } from '../offline/sync.ts';
 import { speak, stopSpeaking } from '../speech/speak.ts';
 import { showToast } from '../ui/Toast.tsx';
 import { applyLocal, cards, ensureData, learner, manifest, memory, settleRefresh } from '../store/data.ts';
@@ -185,6 +185,7 @@ async function advance(next: Session): Promise<void> {
   session.value = next;
   await persist();
   if (portionFinished(next)) {
+    void flush();
     phase.value = isFinished(next) ? 'finished' : 'portion-end';
     current.value = null;
     if (isFinished(next)) await dropSavedSession();
@@ -219,7 +220,7 @@ async function record(e: AnswerEvent): Promise<MemoryState | null> {
     showToast('Не хватает памяти устройства: ответ не сохранён. Освободи место и обнови страницу.');
   }
   const state = await applyLocal(e);
-  void flush();
+  flushSoon();
   return state;
 }
 

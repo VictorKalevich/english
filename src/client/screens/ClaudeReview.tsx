@@ -7,6 +7,7 @@ import type { PersonalCard } from '../../shared/personal.ts';
 import { api, ApiError } from '../api/client.ts';
 import { loadItems } from '../content/loader.ts';
 import { tzOffset } from '../device.ts';
+import { flushWithin } from '../offline/sync.ts';
 import { loadSpeakingTasks } from '../session/engine.ts';
 import { applyCards, cards, ensureData, learner, manifest, memory } from '../store/data.ts';
 import { todayKey } from '../store/volume.ts';
@@ -158,6 +159,7 @@ function OwnPhrases() {
   const remove = async (card: PersonalCard) => {
     setBusy(true);
     try {
+      await flushWithin();
       await applyCards((await api<CardsResponse>(`/cards/${card.id}`, { method: 'DELETE' })).cards);
       showToast('Фраза удалена');
     } catch {

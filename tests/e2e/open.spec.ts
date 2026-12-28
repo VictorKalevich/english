@@ -18,6 +18,11 @@ async function answerOne(page: Page): Promise<void> {
   await page.getByRole('button', { name: /^Трудно/ }).click();
 }
 
+/** Пять ответов — пачка, которая уходит сразу (specs/016-cloudflare-load, FR-121). */
+async function answerBatch(page: Page) {
+  for (let i = 0; i < 5; i++) await answerOne(page);
+}
+
 /** Открывает главный экран и ждёт, пока копия прогресса ляжет на устройство. */
 async function openHome(page: Page): Promise<void> {
   await page.goto('/');
@@ -122,7 +127,7 @@ test('выход удаляет копию и неотправленные от�
   await login(page, 'first');
   await page.goto('/session');
   await page.route('**/api/events', (route) => route.abort('connectionfailed'));
-  await answerOne(page);
+  await answerBatch(page);
   await expect(page.locator('.ds-sync')).toBeVisible();
   await page.goto('/');
 
@@ -156,7 +161,7 @@ test('сессия закончилась: вход вместо копии, о�
   const email = await login(page, 'expired');
   await page.goto('/session');
   await page.route('**/api/events', (route) => route.abort('connectionfailed'));
-  await answerOne(page);
+  await answerBatch(page);
   await expect(page.locator('.ds-sync')).toBeVisible();
 
   await context.clearCookies();
@@ -167,11 +172,11 @@ test('сессия закончилась: вход вместо копии, о�
   await page.request.post('/api/dev/login', { data: { email } });
   await page.goto('/');
   await expect(greeting(page)).toBeVisible();
-  await expect.poll(async () => (await (await page.request.get('/api/me/export')).json()).events.length).toBe(1);
+  await expect.poll(async () => (await (await page.request.get('/api/me/export')).json()).events.length).toBe(5);
 
   await page.route('**/api/events', (route) => route.abort('connectionfailed'));
   await page.goto('/session');
-  await answerOne(page);
+  await answerBatch(page);
   await expect(page.locator('.ds-sync')).toBeVisible();
   await context.clearCookies();
   await page.goto('/');
@@ -181,4 +186,24 @@ test('сессия закончилась: вход вместо копии, о�
   await openHome(page);
   await expect(page.locator('.ds-sync')).toHaveCount(0);
   expect((await (await page.request.get('/api/me/export')).json()).events).toEqual([]);
+});
+
+test('в соседней вкладке вошёл другой: ответы прежнего ученика к нему не попадают (FR-128)', async ({ page }) => {
+  await login(page, 'before');
+  await openHome(page);
+  await page.route('**/api/events', (route) => route.abort('connectionfailed'));
+  await page.goto('/session');
+  await answerBatch(page);
+  await expect(page.locator('.ds-sync')).toBeVisible();
+  await page.unroute('**/api/events');
+
+  // Открытая страница, копия прогресса и ответы — прежнего ученика, а сессия уже чужая: страница откроется заново сама
+  await login(page, 'after');
+  await page.evaluate(() => window.dispatchEvent(new Event('online')));
+  await expect(startButton(page)).toBeEnabled({ timeout: 10_000 });
+  await expect(page.locator('.ds-sync')).toHaveCount(0);
+  await openHome(page);
+  const exported = await (await page.request.get('/api/me/export')).json();
+  expect(exported.events).toEqual([]);
+  expect(exported.states ?? []).toEqual([]);
 });

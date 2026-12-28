@@ -34,6 +34,15 @@ describe('POST /api/events', () => {
     expect((await request('/api/events', { method: 'POST', body: JSON.stringify({ events: [event()] }) })).status).toBe(401);
   });
 
+  it('ответы другого ученика не принимает (FR-128)', async () => {
+    const { userId: first } = await login('owner-a@example.test');
+    const { cookie, userId: second } = await login('owner-b@example.test');
+    const body = JSON.stringify({ events: [event()] });
+    expect((await request('/api/events', { method: 'POST', body, cookie, headers: { 'x-owner': first } })).status).toBe(409);
+    expect(await env.DB.prepare('SELECT COUNT(*) AS n FROM answer_event WHERE user_id = ?').bind(second).first()).toEqual({ n: 0 });
+    expect((await request('/api/events', { method: 'POST', body, cookie, headers: { 'x-owner': second } })).status).toBe(200);
+  });
+
   it('принимает ответ, создаёт состояние памяти, итоги дня и первый день', async () => {
     const { cookie, userId } = await login('events1@example.test');
     const e = event();
@@ -55,8 +64,22 @@ describe('POST /api/events', () => {
     const second = await send(cookie, [e]);
     expect(second.body.accepted).toEqual([]);
     expect(second.body.duplicates).toEqual([e.id]);
-    expect(second.body.states).toEqual([]);
-    expect(second.body.days[0]?.activeSeconds ?? first.body.days[0].activeSeconds).toBe(first.body.days[0].activeSeconds);
+    // Устройство могло засчитать ответ поверх свежего прогресса ещё раз: состояние сервера это поправит (FR-126)
+    expect(second.body.states).toEqual(first.body.states);
+    expect(second.body.days).toEqual(first.body.days);
+    expect(second.body.learner).toEqual(first.body.learner);
+  });
+
+  it('пачка из новых и уже принятых ответов: состояния всех выражений, новые засчитаны один раз', async () => {
+    const { cookie } = await login('events-mixed@example.test');
+    const old = event();
+    await send(cookie, [old]);
+    const added = event({ subjectId: OTHER });
+    const { body } = await send(cookie, [old, added]);
+    expect(body.accepted).toEqual([added.id]);
+    expect(body.duplicates).toEqual([old.id]);
+    expect(body.states.map((state: any) => [state.subjectId, state.reps]).sort()).toEqual([[ITEM, 1], [OTHER, 1]].sort());
+    expect(body.days[0]).toMatchObject({ news: 2, reviews: 0, activeSeconds: 40, portions: 1 });
   });
 
   it('событие не по порядку пересобирает состояние так же, как по порядку', async () => {
@@ -119,11 +142,11 @@ describe('POST /api/events', () => {
 
   it('«Другая ошибка» не меняет состояние текущего выражения (SC-007)', async () => {
     const { cookie, userId } = await login('events8@example.test');
-    await send(cookie, [event()]);
+    const first = await send(cookie, [event()]);
     const before = await env.DB.prepare('SELECT * FROM memory_state WHERE user_id = ?').bind(userId).first();
     const res = await send(cookie, [event({ kind: 'other_error', rating: null, errorKind: 'article', answeredAt: new Date().toISOString() })]);
     expect(res.body.accepted).toHaveLength(1);
-    expect(res.body.states).toEqual([]);
+    expect(res.body.states).toEqual(first.body.states);
     const after = await env.DB.prepare('SELECT * FROM memory_state WHERE user_id = ?').bind(userId).first();
     expect(after).toEqual(before);
   });

@@ -6,6 +6,7 @@ import { withPersonal, type PersonalCard } from '../../shared/personal.ts';
 import { applyEvent, type MemoryState } from '../../shared/srs/apply-event.ts';
 import { getSchedulers, retentionFor, type RetentionClass, type Schedulers } from '../../shared/srs/scheduler.ts';
 import { api, ApiError } from '../api/client.ts';
+import { cleanOldFiles } from '../content/cleanup.ts';
 import { loadManifest } from '../content/loader.ts';
 import { pendingEvents } from '../offline/outbox.ts';
 import { setPreferredVoice } from '../speech/speak.ts';
@@ -153,6 +154,7 @@ async function load(): Promise<void> {
     show(snapshot, view);
     stale.value = false;
     await saveSnapshot(snapshot);
+    void cleanOldFiles(view.manifest).catch((error) => console.warn('Старые файлы не удалены', error));
     return;
   }
 }

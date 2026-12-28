@@ -1,6 +1,7 @@
 import { useState } from 'preact/hooks';
 import { useLocation } from 'preact-iso';
 import { api } from '../api/client.ts';
+import { flushWithin } from '../offline/sync.ts';
 import { forgetAccount } from '../store/data.ts';
 import { me } from '../store/session.ts';
 import { Sheet } from '../ui/Sheet.tsx';
@@ -16,6 +17,7 @@ export function MeScreen() {
   const download = async () => {
     setBusy(true);
     try {
+      await flushWithin();
       const res = await fetch('/api/me/export', { credentials: 'same-origin' });
       if (!res.ok) throw new Error(String(res.status));
       const name = /filename="([^"]+)"/.exec(res.headers.get('content-disposition') ?? '')?.[1] ?? 'english-coach-export.json';

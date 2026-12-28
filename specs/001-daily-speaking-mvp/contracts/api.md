@@ -65,6 +65,9 @@
 }
 ```
 
+Заголовок `x-owner` — id ученика, который отвечал. Если он есть и не совпадает с сессией — `409 { "error":
+"other_user" }`, ничего не сохраняется.
+
 Правила проверки:
 
 - 1–50 событий (лимит параметров D1, research R4); `id` — UUID; `kind` и `exercise` — из
@@ -81,7 +84,7 @@
   "accepted": ["5b0c…"],
   "duplicates": [],
   "rejected": [{ "id": "…", "reason": "unknown_subject" }],
-  "states": [ /* обновлённые memory_state по затронутым subjectId */ ],
+  "states": [ /* memory_state всех выражений пачки, в том числе из duplicates */ ],
   "learner": { /* как в /api/state */ },
   "days": [ /* study_day затронутых дней */ ]
 }

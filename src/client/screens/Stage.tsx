@@ -16,11 +16,13 @@ export function StageScreen() {
   const [startedAt, setStartedAt] = useState<number | null>(null);
 
   useEffect(() => {
-    void ensureData().then(async () => {
-      const stage = manifest.value?.stages.find((s) => s.id === (learner.value?.currentStage ?? 1));
-      if (!stage) return;
-      setControl((await loadSpeakingTasks()).get(stage.gate.controlTaskId) ?? null);
-    });
+    ensureData()
+      .then(async () => {
+        const stage = manifest.value?.stages.find((s) => s.id === (learner.value?.currentStage ?? 1));
+        if (!stage) return;
+        setControl((await loadSpeakingTasks()).get(stage.gate.controlTaskId) ?? null);
+      })
+      .catch((error) => console.warn('Контрольное задание не загружено', error));
   }, []);
 
   const m = manifest.value;

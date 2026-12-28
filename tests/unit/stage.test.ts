@@ -44,7 +44,7 @@ describe('этапы', () => {
     expect(controlAvailable(at, 0.8)).toBe(true);
   });
 
-  it('говорение: сначала по сроку, иначе новое задание текущего этапа, контрольное — никогда', () => {
+  it('говорение: новое задание текущего этапа, после нового — повтор, контрольное — никогда', () => {
     const speaking: Manifest['speaking'] = [
       { id: 's1.control.x', stage: 1, format: 'stage_control' },
       { id: 's1.monologue.a', stage: 1, format: 'monologue_321' },
@@ -52,8 +52,10 @@ describe('этапы', () => {
       { id: 's2.question.c', stage: 2, format: 'timed_question' },
     ];
     const now = new Date('2026-12-21T09:00:00Z');
-    expect(pickSpeaking({ now, tzOffset: -180, states: new Map(), currentStage: 1, speaking })?.subjectId).toBe('s1.monologue.a');
-    const due = new Map([['s1.question.b', { ...held('s1.question.b'), due: '2026-12-20T09:00:00.000Z' }]]);
-    expect(pickSpeaking({ now, tzOffset: -180, states: due, currentStage: 1, speaking })?.subjectId).toBe('s1.question.b');
+    const pick = (states: Map<string, MemoryState>) => pickSpeaking({ now, tzOffset: -180, states, currentStage: 1, manifest: { ...manifest, speaking } })?.subjectId;
+    expect(pick(new Map())).toBe('s1.monologue.a');
+    const due = (reps: number) => new Map([['s1.question.b', { ...held('s1.question.b'), reps, due: '2026-12-20T09:00:00.000Z' }]]);
+    expect(pick(due(1))).toBe('s1.question.b');
+    expect(pick(due(2))).toBe('s1.monologue.a');
   });
 });

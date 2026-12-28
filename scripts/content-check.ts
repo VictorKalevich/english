@@ -20,3 +20,4 @@ console.log(`  По этапам: ${line(report.itemsByStage)}`);
 console.log(`  По группам: ${line(report.itemsByGroup)}`);
 console.log(`  По видам: ${line(report.itemsByKind)}`);
 console.log(`  Говорение: ${line(report.speakingByFormat)}`);
+console.log(`  Дорожка собеседований: тем ${report.interviewTopics}`);

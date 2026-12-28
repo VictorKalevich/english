@@ -107,6 +107,11 @@ export const stageSchema = z.strictObject({
 
 export const stagesFileSchema = z.strictObject({ stages: z.array(stageSchema).min(1) });
 
+/** Дорожка собеседований: темы по порядку и задания на говорение к каждой (specs/015-interview-track, FR-111). */
+export const interviewFileSchema = z.strictObject({
+  steps: z.array(z.strictObject({ topic: slug, speaking: z.array(dottedId) })).min(1),
+});
+
 export const speakingTaskSchema = z
   .strictObject({
     id: dottedId,

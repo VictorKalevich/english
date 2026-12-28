@@ -45,6 +45,7 @@ const body = {
   items,
   speaking: content.speaking.map((task) => ({ id: task.id, stage: task.stage, format: task.format })),
   speakingFiles,
+  interview: content.interview,
 };
 const version = hash(JSON.stringify(body));
 const manifest: Manifest = { version, ...body };

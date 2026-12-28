@@ -1,6 +1,6 @@
 import type { z } from 'zod';
-import { speakingFileSchema, stagesFileSchema, topicSchema } from './schema.ts';
-import type { Item, SpeakingTask, Stage, Topic } from './types.ts';
+import { interviewFileSchema, speakingFileSchema, stagesFileSchema, topicSchema } from './schema.ts';
+import type { InterviewStep, Item, SpeakingTask, Stage, Topic } from './types.ts';
 
 export interface SourceFile {
   /** Путь от корня репозитория, с прямыми слешами: content/topics/1/010-small-talk.json */
@@ -13,6 +13,7 @@ export interface ContentInput {
   stages: SourceFile | null;
   topics: SourceFile[];
   speaking: SourceFile[];
+  interview: SourceFile | null;
 }
 
 export interface ContentError {
@@ -26,6 +27,7 @@ export interface Content {
   stages: Stage[];
   topics: Topic[];
   speaking: SpeakingTask[];
+  interview: InterviewStep[];
 }
 
 export interface ContentReport {
@@ -35,6 +37,7 @@ export interface ContentReport {
   itemsByGroup: Record<string, number>;
   itemsByKind: Record<string, number>;
   speakingByFormat: Record<string, number>;
+  interviewTopics: number;
 }
 
 export interface ValidationResult {
@@ -96,7 +99,7 @@ function bump(map: Record<string, number>, key: string) {
 
 export function validateContent(input: ContentInput): ValidationResult {
   const errors: ContentError[] = [];
-  const content: Content = { stages: [], topics: [], speaking: [] };
+  const content: Content = { stages: [], topics: [], speaking: [], interview: [] };
   const fileOf = new Map<string, string>();
 
   if (!input.stages) {
@@ -144,6 +147,12 @@ export function validateContent(input: ContentInput): ValidationResult {
       fileOf.set(task.id, file.path);
       content.speaking.push(task);
     }
+  }
+
+  if (input.interview) {
+    const parsed = interviewFileSchema.safeParse(input.interview.data);
+    if (parsed.success) content.interview = parsed.data.steps;
+    else errors.push(...schemaErrors(input.interview, parsed.error));
   }
 
   const ids = new Map<string, string>();
@@ -217,6 +226,24 @@ export function validateContent(input: ContentInput): ValidationResult {
     }
   }
 
+  const inTrack = new Set<string>();
+  content.interview.forEach((step, i) => {
+    const file = input.interview!.path;
+    const once = (id: string, field: string) => {
+      if (inTrack.has(id)) errors.push({ file, id, field, message: 'повторяется в дорожке' });
+      inTrack.add(id);
+    };
+    once(step.topic, `steps[${i}].topic`);
+    if (!fileOf.has(step.topic)) errors.push({ file, id: step.topic, field: `steps[${i}].topic`, message: `темы ${step.topic} нет в контенте` });
+    step.speaking.forEach((id, j) => {
+      const field = `steps[${i}].speaking[${j}]`;
+      once(id, field);
+      const task = content.speaking.find((t) => t.id === id);
+      if (!task) errors.push({ file, id, field, message: `задания ${id} нет` });
+      else if (task.format === 'stage_control') errors.push({ file, id, field, message: 'контрольное задание этапа в дорожку не входит' });
+    });
+  });
+
   const report: ContentReport = {
     topics: content.topics.length,
     items: items.size,
@@ -224,6 +251,7 @@ export function validateContent(input: ContentInput): ValidationResult {
     itemsByGroup: {},
     itemsByKind: {},
     speakingByFormat: {},
+    interviewTopics: content.interview.length,
   };
   for (const topic of content.topics) {
     for (const item of topic.items) {

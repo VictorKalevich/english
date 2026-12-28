@@ -1,0 +1,114 @@
+{
+  "steps": [
+    {
+      "topic": "about-me",
+      "speaking": [
+        "s1.question.tell-me-about-yourself",
+        "s1.monologue.how-i-got-into-my-job",
+        "s1.question.what-do-you-do"
+      ]
+    },
+    {
+      "topic": "my-job-and-team",
+      "speaking": [
+        "s1.question.current-project",
+        "s1.monologue.the-app-i-work-on",
+        "s1.monologue.my-team"
+      ]
+    },
+    {
+      "topic": "interview-openers-and-closers",
+      "speaking": [
+        "s1.question.questions-for-us",
+        "s1.question.clarify-the-task",
+        "s1.question.explain-unknown-topic"
+      ]
+    },
+    {
+      "topic": "answering-interview-questions",
+      "speaking": [
+        "s1.question.biggest-strength",
+        "s1.question.why-android",
+        "s1.question.hard-bug",
+        "s1.monologue.a-problem-i-solved",
+        "s1.question.something-to-improve"
+      ]
+    },
+    {
+      "topic": "star-situation-and-task",
+      "speaking": []
+    },
+    {
+      "topic": "star-action-and-result",
+      "speaking": [
+        "s2.monologue.a-project-im-proud-of",
+        "s2.question.tight-deadline-story",
+        "s2.monologue.a-failure",
+        "s2.question.helping-a-junior",
+        "s2.question.disagree-with-a-manager",
+        "s2.monologue.a-conflict-at-work"
+      ]
+    },
+    {
+      "topic": "hr-motivation-and-job-change",
+      "speaking": [
+        "s2.question.why-leaving",
+        "s2.question.why-our-company",
+        "s2.monologue.why-i-want-to-change-jobs",
+        "s2.question.five-years"
+      ]
+    },
+    {
+      "topic": "android-topics-in-conversation",
+      "speaking": [
+        "s2.question.viewmodel-and-rotation",
+        "s2.question.coroutines-and-threads",
+        "s2.question.find-a-memory-leak",
+        "s2.question.crash-after-release"
+      ]
+    },
+    {
+      "topic": "explaining-architecture",
+      "speaking": [
+        "s2.monologue.architecture-of-my-app",
+        "s2.question.design-offline-mode",
+        "s2.monologue.explain-something-complex"
+      ]
+    },
+    {
+      "topic": "thinking-out-loud",
+      "speaking": [
+        "s2.question.live-coding-aloud",
+        "s2.question.slow-startup",
+        "s2.question.estimate-a-task",
+        "s2.question.smooth-list"
+      ]
+    },
+    {
+      "topic": "trade-offs-and-technical-choices",
+      "speaking": [
+        "s2.monologue.a-technical-decision",
+        "s2.question.compose-or-xml",
+        "s2.question.choose-a-library",
+        "s2.question.technical-debt"
+      ]
+    },
+    {
+      "topic": "code-review-conversations",
+      "speaking": [
+        "s2.question.code-review-approach",
+        "s2.question.testing-strategy",
+        "s2.question.legacy-code"
+      ]
+    },
+    {
+      "topic": "hr-salary-and-offer",
+      "speaking": [
+        "s2.question.salary-expectations",
+        "s2.question.ask-the-interviewer",
+        "s2.question.respond-to-an-offer",
+        "s2.question.decline-an-offer"
+      ]
+    }
+  ]
+}

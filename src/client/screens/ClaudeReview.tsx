@@ -28,7 +28,7 @@ async function buildTask(): Promise<Task> {
   const tasks = await loadSpeakingTasks();
   const chosen =
     speakingOfDay(m.speaking, states, todayKey(), tz) ??
-    pickSpeaking({ now: new Date(), tzOffset: tz, states, currentStage: stage, speaking: m.speaking })?.subjectId ??
+    pickSpeaking({ now: new Date(), tzOffset: tz, states, currentStage: stage, manifest: m })?.subjectId ??
     m.speaking[0]!.id;
   const speaking = tasks.get(chosen)!;
   const ids = phrasesOfDay(m, states, tz);

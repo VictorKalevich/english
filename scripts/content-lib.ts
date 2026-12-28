@@ -27,10 +27,11 @@ function jsonFiles(dir: string): string[] {
 /** Читает content/ относительно root (по умолчанию — корень репозитория). */
 export function loadContent(root = repoRoot, dir = 'content'): ContentInput {
   const base = join(root, dir);
-  const stagesPath = join(base, 'stages.json');
+  const optional = (name: string) => (existsSync(join(base, name)) ? readJson(root, join(base, name)) : null);
   return {
-    stages: existsSync(stagesPath) ? readJson(root, stagesPath) : null,
+    stages: optional('stages.json'),
     topics: jsonFiles(join(base, 'topics')).map((path) => readJson(root, path)),
     speaking: jsonFiles(join(base, 'speaking')).map((path) => readJson(root, path)),
+    interview: optional('interview.json'),
   };
 }

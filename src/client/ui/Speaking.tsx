@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'preact/hooks';
 import type { SpeakingTask } from '../../shared/content/types.ts';
 import type { Rating } from '../../shared/events.ts';
+import { checklistRating } from '../../shared/plan/speaking.ts';
 import { AudioButton, RuToggle } from './Exercise.tsx';
-import { EXERCISE_LABEL, RATINGS } from './labels.ts';
+import { EXERCISE_LABEL } from './labels.ts';
 
 const format = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.max(0, seconds) % 60).padStart(2, '0')}`;
 
@@ -42,8 +43,7 @@ function Timer({ seconds, label, onDone }: { seconds: number; label: string; onD
   );
 }
 
-function Checklist({ items }: { items: SpeakingTask['checklist'] }) {
-  const [checked, setChecked] = useState<boolean[]>(() => items.map(() => false));
+function Checklist({ items, checked, onToggle }: { items: SpeakingTask['checklist']; checked: boolean[]; onToggle: (index: number) => void }) {
   if (!items.length) return null;
   return (
     <ul class="ds-checklist">
@@ -54,7 +54,7 @@ function Checklist({ items }: { items: SpeakingTask['checklist'] }) {
             type="button"
             role="checkbox"
             aria-checked={checked[i]}
-            onClick={() => setChecked(checked.map((v, j) => (j === i ? !v : v)))}
+            onClick={() => onToggle(i)}
           >
             <span class="ds-checklist__mark" />
             <span>
@@ -72,15 +72,16 @@ export interface SpeakingCardProps {
   /** Формы опорных выражений. */
   phrases: string[];
   onRate?: (rating: Rating) => void;
-  /** Контрольное задание этапа: вместо четырёх оценок — «пройдено / не пройдено». */
+  /** Контрольное задание этапа: вместо оценки по чек-листу — «пройдено / не пройдено». */
   onResult?: (passed: boolean) => void;
 }
 
 type Step = { kind: 'intro' } | { kind: 'round'; index: number } | { kind: 'between'; next: number } | { kind: 'review' };
 
-/** Говорение: монолог 3/2/1, вопрос с таймером или контрольное задание, затем образец, чек-лист и самооценка (FR-031). */
+/** Говорение: монолог 3/2/1, вопрос с таймером или контрольное задание, затем образец, чек-лист; оценка считается по отмеченным пунктам (FR-031). */
 export function SpeakingCard({ task, phrases, onRate, onResult }: SpeakingCardProps) {
   const [step, setStep] = useState<Step>({ kind: 'intro' });
+  const [checked, setChecked] = useState<boolean[]>(() => task.checklist.map(() => false));
   const rounds = task.seconds;
   const topics = task.format === 'stage_control' ? controlTopics(task) : [];
   const finishRound = (index: number) => setStep(index + 1 < rounds.length ? { kind: 'between', next: index + 1 } : { kind: 'review' });
@@ -141,7 +142,12 @@ export function SpeakingCard({ task, phrases, onRate, onResult }: SpeakingCardPr
               Опорные выражения: <span lang="en">{phrases.join(' · ')}</span>
             </p>
           )}
-          <Checklist items={task.checklist} />
+          {!onResult && (
+            <p class="ds-text-sm ds-text-muted">
+              Отметьте, что получилось. Чем меньше отметок, тем раньше задание вернётся.
+            </p>
+          )}
+          <Checklist items={task.checklist} checked={checked} onToggle={(i) => setChecked(checked.map((v, j) => (j === i ? !v : v)))} />
           {onResult ? (
             <div class="ds-stack">
               <button class="ds-btn ds-btn--block" type="button" onClick={() => onResult(true)}>
@@ -152,15 +158,9 @@ export function SpeakingCard({ task, phrases, onRate, onResult }: SpeakingCardPr
               </button>
             </div>
           ) : (
-            <div class="ds-rating" role="group" aria-label="Оценка ответа">
-              {RATINGS.map(({ rating, label, hint, modifier }) => (
-                <button class={`ds-rating__btn ds-rating__btn--${modifier}`} type="button" onClick={() => onRate?.(rating)}>
-                  {label}
-                  <span class="ds-rating__hint">{hint}</span>
-                  <span class="ds-rating__key ds-kbd">{rating}</span>
-                </button>
-              ))}
-            </div>
+            <button class="ds-btn ds-btn--block" type="button" onClick={() => onRate?.(checklistRating(checked.filter(Boolean).length, checked.length))}>
+              Далее
+            </button>
           )}
         </div>
       )}

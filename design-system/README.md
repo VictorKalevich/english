@@ -64,7 +64,7 @@
 | Нагрузка недели | `ds-week`, `ds-week__day` (+`--today`), `ds-week__count`, `ds-week__bar`, `ds-week__fill` с `--ds-week: NN%` | сколько повторов по дням на 7 дней вперёд (главный экран) |
 | Синхронизация | `ds-sync` | «Не отправлено: N» — ответы ещё в очереди устройства |
 | Поля | `ds-field`, `ds-field__label`, `ds-select`, `ds-textarea` | выбор голоса; комментарий к сообщению о проблеме (не ответ на задание — принцип I) |
-| Чек-лист | `ds-checklist`, `ds-checklist__item` (`role="checkbox"`, `aria-checked`), `ds-checklist__mark` | самопроверка после говорения |
+| Чек-лист | `ds-checklist`, `ds-checklist__item` (`role="checkbox"`, `aria-checked`), `ds-checklist__mark` | самопроверка после говорения: по числу отметок программа сама считает оценку, кнопок `ds-rating` рядом нет |
 | Переключатель | `ds-toggle` с `aria-pressed` | «По-русски» у подсказки и правила |
 | Метки | `ds-tag` (+`--freq`, `--interview`), `ds-level` | метка «зачем» и уровень CEFR |
 | Упражнение | `ds-exercise`, `__meta`, `__prompt`, `__target`, `__translation`, `__tools`, `__answer`, `__answer-text`, `__note`, `__extra` | карточка задания: подсказка → ответ → оценка; постоянная инструкция упражнения — `ds-eyebrow`, а не `__prompt` |

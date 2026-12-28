@@ -54,6 +54,11 @@ describe('проверка контента', () => {
     expect(errors).toEqual([expect.stringContaining('s1.monologue.my-day › keyPhrases[0]: выражения greetings.missing нет в контенте')]);
   });
 
+  it('короткий чек-лист говорения', () => {
+    const errors = mutate(({ speaking }) => speaking.tasks[0].checklist.pop());
+    expect(errors).toContainEqual(expect.stringContaining('s1.monologue.my-day › checklist: нужно не меньше трёх пунктов'));
+  });
+
   it('контрольное задание этапа должно существовать', () => {
     const errors = mutate(({ stages }) => (stages.stages[0].gate.controlTaskId = 's1.control.missing'));
     expect(errors).toEqual([expect.stringContaining('gate.controlTaskId: задания s1.control.missing нет')]);

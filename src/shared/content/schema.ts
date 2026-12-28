@@ -131,6 +131,10 @@ export const speakingTaskSchema = z
       const expected = { monologue_321: 'три значения (например, [180, 120, 60])', timed_question: 'одно значение 60–90', stage_control: 'пять значений' }[task.format];
       ctx.addIssue({ code: 'custom', path: ['seconds'], message: `для ${task.format} нужно ${expected}` });
     }
+    // По числу отметок считается оценка: на коротком чек-листе она теряет смысл.
+    if (task.format !== 'stage_control' && task.checklist.length < 3) {
+      ctx.addIssue({ code: 'custom', path: ['checklist'], message: 'нужно не меньше трёх пунктов' });
+    }
   });
 
 export const speakingFileSchema = z.strictObject({ stage: stageId, tasks: z.array(speakingTaskSchema) });

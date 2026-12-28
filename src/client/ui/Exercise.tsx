@@ -1,10 +1,11 @@
-import { useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { ExerciseView } from '../../shared/content/exercise.ts';
 import type { Item } from '../../shared/content/types.ts';
 import type { Rating } from '../../shared/events.ts';
 import { speak, speakingText, speechStatus } from '../speech/speak.ts';
 import { Highlight } from './Highlight.tsx';
 import { EXERCISE_LABEL, FIXED_INSTRUCTION, RATINGS, SHADOW_HINTS, WHY_LABEL } from './labels.ts';
+import { bringIntoView } from './scroll.ts';
 
 export function AudioButton({ text, label = 'Послушать' }: { text: string; label?: string }) {
   const playing = speakingText.value === text;
@@ -43,6 +44,8 @@ export interface ExerciseCardProps {
   warmup?: boolean;
   /** Подпись вместо названия упражнения, например для проверки темы. */
   label?: string;
+  /** Пояснение, зачем это задание; до показа ответа. */
+  intro?: string;
   onReveal: () => void;
   onRate: (rating: Rating) => void;
   onSkip?: () => void;
@@ -50,10 +53,14 @@ export interface ExerciseCardProps {
 }
 
 /** Карточка упражнения по витрине дизайн-системы: подсказка → «Показать ответ» → эталон и оценка. */
-export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, onRate, onSkip, extra }: ExerciseCardProps) {
+export function ExerciseCard({ item, view, revealed, warmup, label, intro, onReveal, onRate, onSkip, extra }: ExerciseCardProps) {
   const why = WHY_LABEL[item.why];
   const isShadow = view.exercise === 'shadow';
   const isOwn = view.exercise === 'own';
+  const answer = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (revealed) bringIntoView(answer.current, 'nearest');
+  }, [revealed]);
   return (
     <article class="ds-card ds-exercise">
       <div class="ds-exercise__meta">
@@ -61,6 +68,7 @@ export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, on
         <span class={why.className}>{why.text}</span>
         <span class="ds-level">{item.cefr}</span>
       </div>
+      {intro && !revealed && <p class="ds-text-sm ds-text-muted">{intro}</p>}
       <p class={FIXED_INSTRUCTION.has(view.exercise) ? 'ds-eyebrow' : 'ds-exercise__prompt'} lang="en">
         {view.prompt.en}
       </p>
@@ -88,45 +96,49 @@ export function ExerciseCard({ item, view, revealed, warmup, label, onReveal, on
           {isShadow ? 'Повторил вслух' : 'Показать ответ'}
         </button>
       ) : (
-        <div class="ds-stack">
-          <div class="ds-exercise__answer">
-            <p class="ds-exercise__answer-text" lang="en">
-              <Highlight text={view.answer} forms={view.forms} />
-            </p>
-            {view.note && <p class="ds-exercise__note">{view.note}</p>}
-            {view.mistake && (
-              <p class="ds-exercise__note" lang="en">
-                {view.mistake.note.en}
+        <>
+          <div class="ds-stack" ref={answer}>
+            <div class="ds-exercise__answer">
+              {!isShadow && (
+                <p class="ds-exercise__answer-text" lang="en">
+                  <Highlight text={view.answer} forms={view.forms} />
+                </p>
+              )}
+              {view.note && <p class="ds-exercise__note">{view.note}</p>}
+              {view.mistake && (
+                <p class="ds-exercise__note" lang="en">
+                  {view.mistake.note.en}
+                </p>
+              )}
+              {!isShadow && (
+                <div>
+                  <AudioButton text={view.answer} />
+                </div>
+              )}
+              {speechStatus.value === 'no-voice' && (
+                <p class="ds-exercise__note">
+                  В браузере нет американского голоса, поэтому ответ виден только текстом. Как это исправить — в «Настройках».
+                </p>
+              )}
+            </div>
+            {isShadow && (
+              <p class="ds-text-sm">
+                Оценивай не повтор, а само выражение <strong lang="en">{item.form}</strong> — насколько оно тебе знакомо. Незнакомое
+                вернётся уже в этом занятии, привычное — через несколько недель.
               </p>
             )}
-            {!isShadow && (
-              <div>
-                <AudioButton text={view.answer} />
-              </div>
-            )}
-            {speechStatus.value === 'no-voice' && (
-              <p class="ds-exercise__note">
-                В браузере нет американского голоса, поэтому ответ виден только текстом. Как это исправить — в «Настройках».
-              </p>
-            )}
-          </div>
-          {isShadow && (
-            <p class="ds-text-sm">
-              Оценивай не повтор, а само выражение <strong lang="en">{item.form}</strong> — насколько оно тебе знакомо. Незнакомое
-              вернётся уже в этом занятии, привычное — через несколько недель.
-            </p>
-          )}
-          <div class="ds-rating" role="group" aria-label={isShadow ? 'Насколько знакомо выражение' : 'Оценка ответа'}>
-            {RATINGS.map(({ rating, label, hint, modifier }) => (
-              <button class={`ds-rating__btn ds-rating__btn--${modifier}`} type="button" aria-pressed="false" onClick={() => onRate(rating)}>
-                {label}
-                <span class="ds-rating__hint">{isShadow ? SHADOW_HINTS[rating] : hint}</span>
-                <span class="ds-rating__key ds-kbd">{rating}</span>
-              </button>
-            ))}
+            <div class="ds-rating" role="group" aria-label={isShadow ? 'Насколько знакомо выражение' : 'Оценка ответа'}>
+              {RATINGS.map(({ rating, label, hint, modifier }) => (
+                <button class={`ds-rating__btn ds-rating__btn--${modifier}`} type="button" aria-pressed="false" onClick={() => onRate(rating)}>
+                  {label}
+                  <span class="ds-rating__hint">{isShadow ? SHADOW_HINTS[rating] : hint}</span>
+                  <span class="ds-rating__key ds-kbd">{rating}</span>
+                </button>
+              ))}
+            </div>
           </div>
           {extra && <div class="ds-exercise__extra">{extra}</div>}
-        </div>
+        </>
       )}
     </article>
   );

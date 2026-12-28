@@ -1,9 +1,10 @@
-import { useEffect, useState } from 'preact/hooks';
+import { useEffect, useRef, useState } from 'preact/hooks';
 import type { SpeakingTask } from '../../shared/content/types.ts';
 import type { Rating } from '../../shared/events.ts';
 import { checklistRating } from '../../shared/plan/speaking.ts';
 import { AudioButton, RuToggle } from './Exercise.tsx';
 import { EXERCISE_LABEL } from './labels.ts';
+import { bringIntoView } from './scroll.ts';
 
 const format = (seconds: number) => `${Math.floor(seconds / 60)}:${String(Math.max(0, seconds) % 60).padStart(2, '0')}`;
 
@@ -78,10 +79,14 @@ export interface SpeakingCardProps {
 
 type Step = { kind: 'intro' } | { kind: 'round'; index: number } | { kind: 'between'; next: number } | { kind: 'review' };
 
-/** Говорение: монолог 3/2/1, вопрос с таймером или контрольное задание, затем образец, чек-лист; оценка считается по отмеченным пунктам (FR-031). */
+/** Говорение: монолог 3/2/1, вопрос с таймером или контрольное задание, затем чек-лист и образец; оценка считается по отмеченным пунктам (FR-031). */
 export function SpeakingCard({ task, phrases, onRate, onResult }: SpeakingCardProps) {
   const [step, setStep] = useState<Step>({ kind: 'intro' });
   const [checked, setChecked] = useState<boolean[]>(() => task.checklist.map(() => false));
+  const review = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (step.kind === 'review') bringIntoView(review.current, 'start');
+  }, [step.kind]);
   const rounds = task.seconds;
   const topics = task.format === 'stage_control' ? controlTopics(task) : [];
   const finishRound = (index: number) => setStep(index + 1 < rounds.length ? { kind: 'between', next: index + 1 } : { kind: 'review' });
@@ -127,27 +132,23 @@ export function SpeakingCard({ task, phrases, onRate, onResult }: SpeakingCardPr
         </button>
       )}
       {step.kind === 'review' && (
-        <div class="ds-stack">
-          <div class="ds-exercise__answer">
-            <p class="ds-exercise__note">Образец ответа</p>
-            <p class="ds-exercise__answer-text" lang="en">
-              {task.model}
-            </p>
-            <div>
-              <AudioButton text={task.model} />
-            </div>
-          </div>
-          {phrases.length > 0 && (
-            <p class="ds-text-sm">
-              Опорные выражения: <span lang="en">{phrases.join(' · ')}</span>
-            </p>
-          )}
+        <div class="ds-stack" ref={review}>
           {!onResult && (
-            <p class="ds-text-sm ds-text-muted">
-              Отметьте, что получилось. Чем меньше отметок, тем раньше задание вернётся.
-            </p>
+            <p class="ds-text-sm ds-text-muted">Отметь, что получилось. Чем меньше отметок, тем раньше задание вернётся.</p>
           )}
           <Checklist items={task.checklist} checked={checked} onToggle={(i) => setChecked(checked.map((v, j) => (j === i ? !v : v)))} />
+          <div class="ds-exercise__answer">
+            <div class="ds-row ds-row--between">
+              <p class="ds-exercise__note">Образец ответа</p>
+              <AudioButton text={task.model} />
+            </div>
+            <p lang="en">{task.model}</p>
+            {phrases.length > 0 && (
+              <p class="ds-exercise__note">
+                Опорные выражения: <span lang="en">{phrases.join(' · ')}</span>
+              </p>
+            )}
+          </div>
           {onResult ? (
             <div class="ds-stack">
               <button class="ds-btn ds-btn--block" type="button" onClick={() => onResult(true)}>

@@ -6,6 +6,8 @@ const store = createStore('english-coach-outbox', 'events');
 
 /** Число неотправленных ответов — для метки на экране (FR-037). */
 export const pendingCount = signal(0);
+/** Последняя отправка не удалась. Обычная отправка в фоне длится доли секунды, и метки о ней нет. */
+export const sendFailed = signal(false);
 
 async function refreshCount(): Promise<void> {
   pendingCount.value = (await entries(store).catch(() => [])).length;

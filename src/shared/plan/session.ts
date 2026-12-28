@@ -108,6 +108,14 @@ export function insertTask(session: Session, task: PlannedTask, gap = 2): Sessio
   return { ...session, queue };
 }
 
+/** Который по счёту вопрос проверки темы на экране и сколько их всего. */
+export function checkPosition(session: Session): { number: number; total: number } | null {
+  const task = currentTask(session);
+  if (task?.kind !== 'entry_check') return null;
+  const ofTopic = (list: SessionTask[]) => list.filter((t) => t.kind === 'entry_check' && t.topicId === task.topicId).length;
+  return { number: ofTopic(session.queue.slice(0, session.index + 1)), total: ofTopic(session.queue) };
+}
+
 /** Ответы проверки темы, если проверка этой темы закончилась на текущем задании. */
 export function finishedEntryCheck(session: Session, topicId: string): Array<{ subjectId: string; rating: Rating | null }> | null {
   const pending = session.queue.slice(session.index).some((task) => task.kind === 'entry_check' && task.topicId === topicId);

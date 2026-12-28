@@ -13,7 +13,7 @@ export function SignOutButton({ class: className }: { class: string }) {
     try {
       await signOut();
     } catch {
-      showToast('Не удалось выйти — проверьте связь');
+      showToast('Не удалось выйти — проверь связь');
       return;
     }
     await forgetAccount();

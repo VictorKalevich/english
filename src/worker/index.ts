@@ -47,7 +47,7 @@ app.notFound((c) => c.json({ error: 'not_found' }, 404));
 
 app.onError((err, c) => {
   console.error(err);
-  return c.json({ error: 'internal', message: 'Что-то пошло не так. Попробуйте ещё раз.' }, 500);
+  return c.json({ error: 'internal', message: 'Что-то пошло не так. Попробуй ещё раз.' }, 500);
 });
 
 export default app;

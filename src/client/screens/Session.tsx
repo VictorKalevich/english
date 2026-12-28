@@ -3,6 +3,7 @@ import { useLocation } from 'preact-iso';
 import { PORTION_SECONDS } from '../../shared/plan/queue.ts';
 import { continuePortion, current, finish, leech, phase, rate, reveal, session, skip, start } from '../session/engine.ts';
 import { useSessionKeys } from '../session/keyboard.ts';
+import { checkPosition } from '../../shared/plan/session.ts';
 import { ExerciseCard } from '../ui/Exercise.tsx';
 import { SpeakingCard } from '../ui/Speaking.tsx';
 import { SyncBadge } from '../ui/SyncBadge.tsx';
@@ -17,7 +18,7 @@ function PortionHeader() {
   if (!s) return null;
   const share = Math.min(100, Math.round((s.portionSeconds / PORTION_SECONDS) * 100));
   return (
-    <div class="ds-card ds-portion">
+    <div class="ds-portion">
       <div class="ds-portions" aria-label={`Порция ${s.portionNo}`}>
         {Array.from({ length: s.portionNo }, (_, i) => (
           <span class={`ds-portions__dot${i + 1 < s.portionNo ? ' ds-portions__dot--done' : ' ds-portions__dot--current'}`} />
@@ -42,6 +43,8 @@ export function SessionScreen() {
   }, []);
 
   const c = current.value;
+  // Новое задание, конец порции и итог открываются с начала, а не там, где остановилась прокрутка
+  useEffect(() => window.scrollTo(0, 0), [phase.value, c?.shownAt]);
   useSessionKeys({
     onRate: c?.revealed && c.task.kind !== 'warmup' && c.task.kind !== 'speaking' && !leech.value ? (r) => void rate(r) : undefined,
     onReveal: c && !c.revealed ? (c.task.kind === 'warmup' ? () => void skip() : reveal) : undefined,
@@ -133,14 +136,14 @@ export function SessionScreen() {
   }
 
   if (!c) return null;
-  const isCheck = c.task.kind === 'entry_check';
-  const withTopic = isCheck || c.task.kind === 'new';
+  const check = checkPosition(session.value!);
+  const withTopic = check !== null || c.task.kind === 'new';
   return (
     <>
       <main class="ds-page ds-page--wide ds-stack">
         <div class={`ds-session-head${withTopic ? ' ds-session-head--topic' : ''}`}>
           <PortionHeader />
-          {withTopic && <TopicLine topicId={c.task.topicId} />}
+          {withTopic && <TopicLine key={`${c.task.topicId}-${check?.number === 1}`} topicId={c.task.topicId} open={check?.number === 1} />}
         </div>
         {c.speaking ? (
           <SpeakingCard key={c.shownAt} task={c.speaking} phrases={c.phrases ?? []} onRate={(r) => void rate(r)} />
@@ -151,11 +154,12 @@ export function SessionScreen() {
             view={c.view!}
             revealed={c.revealed}
             warmup={c.task.kind === 'warmup'}
-            label={isCheck ? 'Проверка перед темой' : undefined}
+            label={check ? `Проверка темы · ${check.number} из ${check.total}` : undefined}
+            intro={check?.number === 1 ? 'Знаешь всё на «Легко» — тему пропустим. Не знаешь — жми «Не вспомнил», это нормально.' : undefined}
             onReveal={reveal}
             onRate={(r) => void rate(r)}
             onSkip={() => void skip()}
-            extra={isCheck ? <ReportProblem subjectId={c.task.subjectId} /> : <AnswerExtras />}
+            extra={check ? <ReportProblem subjectId={c.task.subjectId} /> : <AnswerExtras />}
           />
         )}
         <LeechSheet />

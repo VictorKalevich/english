@@ -199,7 +199,7 @@ async function record(e: AnswerEvent): Promise<MemoryState | null> {
   } catch (error) {
     // Память устройства заполнена: ответ всё равно применяем, но сохранить его в очередь не вышло.
     console.error(error);
-    showToast('Не хватает памяти устройства: ответ не сохранён. Освободите место и обновите страницу.');
+    showToast('Не хватает памяти устройства: ответ не сохранён. Освободи место и обнови страницу.');
   }
   const state = await applyLocal(e);
   void flush();

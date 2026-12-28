@@ -130,7 +130,7 @@ test('выход удаляет копию и неотправленные от�
   await page.route('**/api/auth/sign-out', (route) => route.abort('connectionfailed'));
   await page.getByRole('button', { name: 'Выйти' }).click();
   await page.getByRole('button', { name: 'Всё равно выйти' }).click();
-  await expect(page.getByText('Не удалось выйти — проверьте связь')).toBeVisible();
+  await expect(page.getByText('Не удалось выйти — проверь связь')).toBeVisible();
   await expect(greeting(page)).toBeVisible();
 
   await page.unroute('**/api/auth/sign-out');

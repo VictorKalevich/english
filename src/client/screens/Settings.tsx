@@ -14,7 +14,7 @@ const HOW_TO: Record<ReturnType<typeof deviceKind>, string> = {
   ios: 'iPhone: Safari даёт сайтам только встроенные голоса. Скачанные в настройках (Ava, Zoe) здесь обычно не появляются, а встроенный голос после загрузки его улучшенной версии может пропасть из списка.',
   android: 'Android: Настройки → Специальные возможности → Синтез речи → Google → Установить голосовые данные → English (United States).',
   windows: 'Windows: в Edge доступны онлайн-голоса Natural (Ava, Jenny, Guy) — они звучат лучше всего. Ещё голоса: Параметры → Время и язык → Речь → Добавить голоса.',
-  other: 'Установите голос English (United States) в настройках речи вашей системы.',
+  other: 'Установи голос English (United States) в настройках речи своей системы.',
 };
 
 /** Голос и автопроигрывание эталона (FR-039). */
@@ -44,7 +44,7 @@ export function Settings() {
       showToast('Настройки сохранены');
       route('/');
     } catch {
-      showToast('Не удалось сохранить — проверьте связь');
+      showToast('Не удалось сохранить — проверь связь');
     } finally {
       setSaving(false);
     }

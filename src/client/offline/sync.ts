@@ -2,7 +2,7 @@ import type { EventsResponse } from '../../shared/api.ts';
 import type { AnswerEvent } from '../../shared/events.ts';
 import { api, ApiError } from '../api/client.ts';
 import { mergeServer } from '../store/data.ts';
-import { nextBatch, pendingEvents, removeEvents } from './outbox.ts';
+import { nextBatch, pendingEvents, removeEvents, sendFailed } from './outbox.ts';
 
 /** Пауза перед повтором неудачной отправки: ответы должны дойти в течение минуты после возврата сети (SC-004). */
 const RETRY_MS = 5_000;
@@ -54,6 +54,7 @@ async function run(): Promise<void> {
     try {
       response = await send(batch);
     } catch (error) {
+      sendFailed.value = true;
       if (error instanceof ApiError && error.status === 400) {
         console.error('Сервер отклонил пачку ответов', error);
       }
@@ -61,7 +62,11 @@ async function run(): Promise<void> {
       return;
     }
     // Связь оборвалась посреди ответа сервера
-    if (!response) return retryLater();
+    if (!response) {
+      sendFailed.value = true;
+      return retryLater();
+    }
+    sendFailed.value = false;
     if (response.rejected.length) console.warn('Отклонённые ответы', response.rejected);
     await removeEvents([...response.accepted, ...response.duplicates, ...response.rejected.map((r) => r.id)]);
     await mergeServer(response, await pendingEvents());

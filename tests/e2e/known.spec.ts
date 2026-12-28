@@ -5,7 +5,7 @@ test('проверка темы на «Легко» засчитывает те�
   await page.goto('/session');
   const topic = page.getByText('Small talk basics', { exact: true });
   await expect(topic).toBeVisible();
-  await expect(page.getByText('Проверка перед темой')).toBeVisible();
+  await expect(page.getByText('Проверка темы · 1 из 5')).toBeVisible();
   for (let i = 0; i < 5; i++) {
     await page.getByRole('button', { name: 'Показать ответ' }).click();
     if (isMobile) await page.getByRole('button', { name: /^Легко/ }).click();
@@ -14,7 +14,7 @@ test('проверка темы на «Легко» засчитывает те�
   await expect(page.getByText('Тема засчитана')).toBeVisible();
   // Новые выражения темы убраны из занятия — дальше тема этапа 2 из смеси 80/20, тоже с проверки.
   await expect(topic).toBeHidden();
-  await expect(page.getByText('Проверка перед темой')).toBeVisible();
+  await expect(page.getByText('Проверка темы · 1 из 5')).toBeVisible();
 });
 
 test('«Я это знаю» и «Другая ошибка» во время занятия', async ({ page }, info) => {

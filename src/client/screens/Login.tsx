@@ -3,10 +3,10 @@ import { useLocation } from 'preact-iso';
 import { signInWithGoogle } from '../api/auth.ts';
 
 const ERRORS: Record<string, string> = {
-  registration_closed: 'Регистрация сейчас закрыта. Если вы уже занимались, войдите тем же аккаунтом Google.',
+  registration_closed: 'Регистрация сейчас закрыта. Если у тебя уже есть занятия здесь, войди тем же аккаунтом Google.',
 };
 
-const UNKNOWN = 'Не получилось войти. Попробуйте ещё раз.';
+const UNKNOWN = 'Не получилось войти. Попробуй ещё раз.';
 
 export function Login() {
   const { query } = useLocation();
@@ -31,9 +31,9 @@ export function Login() {
     <main class="ds-page ds-stack ds-stack--lg">
       <div class="ds-stack">
         <p class="ds-eyebrow">English Coach</p>
-        <h1 class="ds-title">Говорите по-английски каждый день</h1>
+        <h1 class="ds-title">Говори по-английски каждый день</h1>
         <p class="ds-text-muted">
-          Короткие устные занятия: подсказка, ваш ответ вслух, эталон с озвучкой. Повторы приходят тогда, когда выражение
+          Короткие устные занятия: подсказка, твой ответ вслух, эталон с озвучкой. Повторы приходят тогда, когда выражение
           вот-вот забудется.
         </p>
       </div>

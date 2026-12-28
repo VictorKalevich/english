@@ -26,10 +26,11 @@ meRoutes.put('/settings', async (c) => {
 meRoutes.get('/export', async (c) => {
   const user = c.get('user');
   const db = c.env.DB;
-  const [events, days, reports] = await db.batch([
+  const [events, days, reports, cards] = await db.batch([
     db.prepare('SELECT * FROM answer_event WHERE user_id = ? ORDER BY answered_at').bind(user.id),
     db.prepare('SELECT * FROM study_day WHERE user_id = ? ORDER BY day_key').bind(user.id),
     db.prepare('SELECT id, subject_id, kind, comment, status, created_at FROM problem_report WHERE user_id = ? ORDER BY created_at').bind(user.id),
+    db.prepare('SELECT id, wrong, better, created_at FROM personal_card WHERE user_id = ? ORDER BY created_at').bind(user.id),
   ]);
   const body = {
     exportedAt: new Date().toISOString(),
@@ -38,6 +39,7 @@ meRoutes.get('/export', async (c) => {
     events: events!.results,
     days: days!.results,
     reports: reports!.results,
+    cards: cards!.results,
   };
   const date = body.exportedAt.slice(0, 10);
   return c.body(JSON.stringify(body, null, 2), 200, {
@@ -55,7 +57,7 @@ meRoutes.delete('/', async (c) => {
   // Сначала выход: сбрасывает cookie сессии и её кеш, иначе кеш ещё 5 минут считал бы удалённого пользователя вошедшим.
   const signOut = await getAuth(c.env).api.signOut({ headers: c.req.raw.headers, asResponse: true });
   await db.batch(
-    ['answer_event', 'memory_state', 'study_day', 'problem_report', 'learner', 'session', 'account'].map((table) =>
+    ['answer_event', 'memory_state', 'study_day', 'problem_report', 'personal_card', 'learner', 'session', 'account'].map((table) =>
       db.prepare(`DELETE FROM "${table}" WHERE ${table === 'session' || table === 'account' ? '"userId"' : 'user_id'} = ?`).bind(userId),
     ).concat(db.prepare('DELETE FROM "user" WHERE id = ?').bind(userId)),
   );

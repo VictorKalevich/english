@@ -4,7 +4,7 @@ import { ensureData, manifest, stale } from '../store/data.ts';
 import { me } from '../store/session.ts';
 import { SyncBadge } from '../ui/SyncBadge.tsx';
 import { SignOutButton } from '../ui/SignOut.tsx';
-import { StageCard, TodayCard, WeekCard } from '../ui/HomeBlocks.tsx';
+import { ClaudeCard, StageCard, TodayCard, WeekCard } from '../ui/HomeBlocks.tsx';
 import { NextSessionCard } from '../ui/NextSessionCard.tsx';
 import { RunwayCard } from '../ui/RunwayCard.tsx';
 
@@ -47,6 +47,7 @@ export function Home() {
           <TodayCard />
           <WeekCard />
           <StageCard />
+          <ClaudeCard />
         </div>
       ) : (
         !error && (

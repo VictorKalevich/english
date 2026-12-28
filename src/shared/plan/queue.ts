@@ -1,5 +1,6 @@
 import type { ExerciseView, TaskKind } from '../content/exercise.ts';
 import type { ItemIndexEntry, Manifest, StageId } from '../content/types.ts';
+import { PERSONAL_TOPIC } from '../personal.ts';
 import { effectiveMode, type MemoryState } from '../srs/apply-event.ts';
 import { retrievability, retentionFor, type Schedulers } from '../srs/scheduler.ts';
 import { addDays, dayKey, dayStart } from './day.ts';
@@ -39,6 +40,8 @@ export interface DayPlan {
 export const TASK_SECONDS: Record<TaskKind, number> = { warmup: 15, review: 25, known_check: 25, entry_check: 20, new: 90, speaking: 300 };
 /** Доля новых выражений из следующего этапа (принцип III, FR-033). */
 export const NEXT_STAGE_SHARE = 0.2;
+/** Новые личные карточки занимают не больше половины нормы новых (specs/014-claude-review, FR-107). */
+export const PERSONAL_SHARE = 0.5;
 export const PORTION_SECONDS = 6 * 60;
 
 export function plannedSeconds(tasks: PlannedTask[]): number {
@@ -123,11 +126,13 @@ export function planDay(input: PlanInput): DayPlan {
     .slice(0, input.warmupSize ?? 4)
     .map((state): PlannedTask => ({ subjectId: state.subjectId, topicId: index.get(state.subjectId)!.topic, kind: 'warmup' }));
 
+  const personal = input.manifest.items.filter((item) => item.topic === PERSONAL_TOPIC && !input.states.has(item.id));
   // Перед первой новой порцией ещё не начатой темы — проверка из 5 заданий (FR-019).
   const introduce = (count: number): PlannedTask[] => {
-    const tasks: PlannedTask[] = [];
+    const fromTopics = pickNew(input.manifest, input.states, input.currentStage, count - Math.min(personal.length, Math.ceil(count * PERSONAL_SHARE)));
+    const tasks = personal.slice(0, Math.max(0, count - fromTopics.length)).map((item): PlannedTask => ({ subjectId: item.id, topicId: item.topic, kind: 'new' }));
     const checked = new Set<string>();
-    for (const item of pickNew(input.manifest, input.states, input.currentStage, count)) {
+    for (const item of fromTopics) {
       if (!checked.has(item.topic)) {
         checked.add(item.topic);
         const topic = input.manifest.topics.find((t) => t.id === item.topic);

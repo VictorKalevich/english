@@ -5,7 +5,7 @@ import { clearReports } from '../offline/reports.ts';
 import { dropSavedSession } from '../session/saved.ts';
 
 /** Прогресс, подтверждённый сервером. Неотправленные ответы сюда не входят: они лежат в очереди и накладываются сверху. */
-export type Snapshot = Pick<StateResponse, 'user' | 'learner' | 'states' | 'days' | 'contentVersion'>;
+export type Snapshot = Pick<StateResponse, 'user' | 'learner' | 'states' | 'days' | 'contentVersion'> & Partial<Pick<StateResponse, 'cards'>>;
 
 const store = createStore('english-coach-state', 'state');
 /** Версия — часть ключа: при смене формата старая копия просто не найдётся. */

@@ -4,6 +4,7 @@ import pkg from '../../package.json';
 import { getAuth, warmUpAuth } from './auth.ts';
 import type { AppEnv, Bindings } from './env.ts';
 import { requireAdmin, requireSession } from './middleware/session.ts';
+import { cardRoutes } from './routes/cards.ts';
 import { devRoutes } from './routes/dev.ts';
 import { eventRoutes } from './routes/events.ts';
 import { meRoutes } from './routes/me.ts';
@@ -33,12 +34,15 @@ app.use('/events', requireSession);
 app.use('/me/*', requireSession);
 app.use('/me', requireSession);
 app.use('/reports', requireSession);
+app.use('/cards', requireSession);
+app.use('/cards/*', requireSession);
 app.use('/admin/*', requireSession, requireAdmin);
 
 app.route('/state', stateRoutes);
 app.route('/events', eventRoutes);
 app.route('/me', meRoutes);
 app.route('/reports', reportRoutes);
+app.route('/cards', cardRoutes);
 app.route('/admin', adminRoutes);
 
 app.get('/me', (c) => c.json({ user: c.get('user'), isAdmin: c.get('isAdmin') }));

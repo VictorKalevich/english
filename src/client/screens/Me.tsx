@@ -54,7 +54,7 @@ export function MeScreen() {
       </section>
       <section class="ds-card ds-stack">
         <span class="ds-eyebrow">Выгрузка</span>
-        <p class="ds-text-muted">Файл JSON со всеми ответами, итогами дней, настройками и сообщениями о проблемах.</p>
+        <p class="ds-text-muted">Файл JSON со всеми ответами, итогами дней, своими фразами, настройками и сообщениями о проблемах.</p>
         <button class="ds-btn ds-btn--block" type="button" disabled={busy} onClick={() => void download()}>
           Выгрузить мои данные
         </button>

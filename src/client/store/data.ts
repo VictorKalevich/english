@@ -2,6 +2,7 @@ import { signal } from '@preact/signals';
 import type { EventsResponse, Learner, StateResponse, StudyDay } from '../../shared/api.ts';
 import type { Manifest } from '../../shared/content/types.ts';
 import type { AnswerEvent } from '../../shared/events.ts';
+import { withPersonal, type PersonalCard } from '../../shared/personal.ts';
 import { applyEvent, type MemoryState } from '../../shared/srs/apply-event.ts';
 import { getSchedulers, retentionFor, type RetentionClass, type Schedulers } from '../../shared/srs/scheduler.ts';
 import { api, ApiError } from '../api/client.ts';
@@ -14,7 +15,10 @@ import { claimDevice, clearDevice, dropSnapshot, readSnapshot, saveSnapshot, typ
 export const learner = signal<Learner | null>(null);
 export const memory = signal<ReadonlyMap<string, MemoryState>>(new Map());
 export const days = signal<StudyDay[]>([]);
+/** Указатель контента вместе с личными карточками. */
 export const manifest = signal<Manifest | null>(null);
+/** Свои фразы из разбора с Claude (specs/014-claude-review). */
+export const cards = signal<PersonalCard[]>([]);
 /** Сервер не ответил: на экране копия прогресса с этого устройства. */
 export const stale = signal(false);
 
@@ -105,7 +109,7 @@ interface View {
 /** Состояние сервера и поверх него — ещё не отправленные ответы. */
 async function prepare(snapshot: Snapshot): Promise<View> {
   loadedSchedulers = await getSchedulers();
-  const m = await loadManifest(snapshot.contentVersion);
+  const m = withPersonal(await loadManifest(snapshot.contentVersion), snapshot.cards ?? []);
   const map = new Map(snapshot.states.map((s) => [s.subjectId, s]));
   await replayPending(map, await pendingEvents(), m);
   return { manifest: m, memory: map };
@@ -117,6 +121,7 @@ function show(snapshot: Snapshot, view: View): void {
   manifest.value = view.manifest;
   learner.value = snapshot.learner;
   days.value = snapshot.days;
+  cards.value = snapshot.cards ?? [];
   memory.value = view.memory;
   me.value = { user, isAdmin };
   setPreferredVoice(snapshot.learner.voiceUri);
@@ -140,8 +145,8 @@ async function load(): Promise<void> {
     }
     if (epoch !== startedAt) return;
     await claimDevice(state.user.id);
-    const { user, learner, states, days, contentVersion } = state;
-    const snapshot: Snapshot = { user, learner, states, days, contentVersion };
+    const { user, learner, states, days, contentVersion, cards } = state;
+    const snapshot: Snapshot = { user, learner, states, days, contentVersion, cards };
     const view = await prepare(snapshot);
     if (epoch !== startedAt) return;
     if (accepted !== before) continue;
@@ -160,6 +165,20 @@ export function applyLearner(next: Learner): void {
   void saveSnapshot(confirmed);
 }
 
+/** Список своих фраз изменился на сервере. */
+export async function applyCards(next: PersonalCard[]): Promise<void> {
+  if (!confirmed) return;
+  const startedAt = epoch;
+  // Прогресс, запрошенный до изменения, пришёл бы со старым списком
+  accepted += 1;
+  confirmed = { ...confirmed, cards: next };
+  void saveSnapshot(confirmed);
+  const m = withPersonal(await loadManifest(confirmed.contentVersion), next);
+  if (epoch !== startedAt) return;
+  manifest.value = m;
+  cards.value = next;
+}
+
 /** Выход или удаление аккаунта: личные данные не остаются ни в памяти, ни на устройстве. */
 export async function forgetAccount(): Promise<void> {
   reset();
@@ -174,6 +193,7 @@ function reset(): void {
   learner.value = null;
   memory.value = new Map();
   days.value = [];
+  cards.value = [];
   manifest.value = null;
   stale.value = false;
 }

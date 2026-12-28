@@ -124,3 +124,19 @@ export function StageCard() {
     </div>
   );
 }
+
+/** Вход в разбор живой речи: сайт не слышит ученика, исправления приходят из его Claude (specs/014-claude-review). */
+export function ClaudeCard() {
+  const { route } = useLocation();
+  return (
+    <div class="ds-card ds-stack ds-stack--sm ds-columns__wide">
+      <span class="ds-eyebrow">Живая речь</span>
+      <p class="ds-text-sm ds-text-muted">Расскажи тему дня своему Claude, а исправленные фразы верни сюда — они придут в повторениях.</p>
+      <div>
+        <button class="ds-link-btn" type="button" onClick={() => route('/claude')}>
+          Разбор с Claude
+        </button>
+      </div>
+    </div>
+  );
+}

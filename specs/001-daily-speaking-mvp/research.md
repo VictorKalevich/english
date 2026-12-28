@@ -195,13 +195,16 @@ List — как ориентир; тексты пишутся заново.
 
 **Decision**: `speechSynthesis` с выбором голоса: только `lang` `en-US` (с нормализацией `en_US`), отбрасываем записи
 с некорректными именами, ранжируем по списку предпочтительных голосов (Edge: «Online (Natural)» Aria/Jenny/Guy/Ava;
-Apple: Ava, Zoe, Allison, Evan, Samantha; Android: Google en-us), затем `localService`. Первый `speak()` — только по
-нажатию (iOS требует жест). Сторож: если `onend` не пришёл за длительность + 3 с, `cancel()` и повтор один раз
+Apple: Ava, Zoe, Allison, Evan, Samantha; Android: Google en-us), затем `localService`. Скачанные голоса Apple Safari
+сайтам не отдаёт, поэтому ставить их ради программы не советуем. Первый `speak()` — только по нажатию (iOS требует
+жест). Сторож: если `onend` не пришёл за длительность + 3 с, `cancel()` и повтор один раз
 (<https://bugs.webkit.org/show_bug.cgi?id=321436>). Нет голоса — показываем текст и подсказку, как установить голос.
 
 **Rationale**: голоса и их качество сильно зависят от устройства (Edge Natural — только онлайн; на Android пакеты
 голосов скачиваются отдельно) (<https://readium.org/speech/docs/WebSpeech.html>,
-<https://blogs.windows.com/msedgedev/2019/08/14/cloud-powered-voices-microsoft-edge-chromium/>).
+<https://blogs.windows.com/msedgedev/2019/08/14/cloud-powered-voices-microsoft-edge-chromium/>). Скачанных голосов нет
+в списке `getVoices()` в Safari: об этом пишет Readium, ошибка WebKit открыта с марта 2025 года, последняя запись в
+ней — ноябрь 2026 (<https://bugs.webkit.org/show_bug.cgi?id=290497>); на iPhone владельца не проверено.
 
 **Проверить на устройстве**: озвучка в приложении на экране «Домой» iPhone (есть сообщение о тишине в iOS 27),
 прерывание при сворачивании — показываем кнопку повтора.

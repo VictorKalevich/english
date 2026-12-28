@@ -8,6 +8,8 @@ export const LEARNING_GAP = 6;
 /** Шаг обучения, который ещё укладывается в занятие. */
 export const LEARNING_WINDOW_MS = 20 * 60_000;
 export const MAX_ATTEMPTS = 4;
+/** Пауза дольше 2 минут не считается активным временем (FR-027). */
+export const MAX_PAUSE_MS = 120_000;
 
 export interface SessionTask extends PlannedTask {
   attempt: number;
@@ -79,6 +81,12 @@ export function answer(session: Session, rating: Rating | null, state: MemorySta
     portionSeconds: session.portionSeconds + TASK_SECONDS[task.kind],
     answered: [...session.answered, { subjectId: task.subjectId, topicId: task.topicId, kind: task.kind, rating, portionNo: session.portionNo }],
   };
+}
+
+/** Активное время задания (FR-027). `timers` — круги говорения в секундах: пока идёт таймер, это не пауза. */
+export function activeTime(elapsedMs: number, timers: number[] = []): number {
+  const limit = MAX_PAUSE_MS + timers.reduce((sum, seconds) => sum + seconds * 1000, 0);
+  return Math.min(limit, Math.max(0, elapsedMs));
 }
 
 /** Выражения, которые в этом занятии давались трудно: хотя бы одна оценка 1 или 2. */

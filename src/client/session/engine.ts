@@ -8,6 +8,7 @@ import type { ErrorKind } from '../../shared/content/types.ts';
 import { entryOutcome } from '../../shared/plan/entry-check.ts';
 import { pickMistakeItem } from '../../shared/plan/other-error.ts';
 import {
+  activeTime,
   answer,
   createSession,
   currentTask,
@@ -34,8 +35,6 @@ import { DAY_SUBJECT } from '../../shared/events.ts';
 import { MIN_DAY_FILL_SECONDS, MIN_DAY_REVIEWS } from '../../shared/plan/volume.ts';
 import { dropSavedSession, readSavedSession, saveSession } from './saved.ts';
 
-/** Пауза дольше 2 минут не считается активным временем (FR-027). */
-const MAX_ACTIVE_MS = 120_000;
 /** Дольше занятие не ждёт свежий прогресс с сервера и собирается по копии с устройства. */
 const FRESH_WAIT_MS = 2_000;
 
@@ -233,7 +232,7 @@ export async function rate(rating: Rating): Promise<void> {
   const now = new Date();
   const kind = c.task.kind === 'known_check' || c.task.kind === 'entry_check' || c.task.kind === 'speaking' ? c.task.kind : 'review';
   const exercise = c.view?.exercise ?? c.speaking!.format;
-  const state = await record(event(c.task.subjectId, s, { kind, exercise, rating, answeredAt: now.toISOString(), activeMs: Math.min(MAX_ACTIVE_MS, Date.now() - c.shownAt) }));
+  const state = await record(event(c.task.subjectId, s, { kind, exercise, rating, answeredAt: now.toISOString(), activeMs: activeTime(now.getTime() - c.shownAt, c.speaking?.seconds) }));
   let next = answer(s, rating, state, now);
   if (c.task.kind === 'entry_check') next = await applyEntryCheck(next, c.task.topicId);
   if (rating === 1 && c.task.kind !== 'entry_check' && state && state.lapses >= LEECH_LAPSES) leech.value = c.task.subjectId;
@@ -313,8 +312,9 @@ export function itemTitle(subjectId: string): string {
 }
 
 /** Контрольное задание этапа вне занятия: пройдено — 3, не пройдено — 1 (FR-032). */
-export async function recordControl(taskId: string, passed: boolean): Promise<void> {
+export async function recordControl(task: SpeakingTask, passed: boolean, startedAt: number): Promise<void> {
   const s = { id: `control-${crypto.randomUUID()}`, dayKey: today(), portionNo: 0 };
-  await record(event(taskId, s, { kind: 'stage_control', exercise: 'stage_control', rating: passed ? 3 : 1 }));
+  const activeMs = activeTime(Date.now() - startedAt, task.seconds);
+  await record(event(task.id, s, { kind: 'stage_control', exercise: 'stage_control', rating: passed ? 3 : 1, activeMs }));
   await flush();
 }

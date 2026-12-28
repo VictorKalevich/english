@@ -12,7 +12,7 @@ import { showToast } from '../ui/Toast.tsx';
 export function StageScreen() {
   const { route } = useLocation();
   const [control, setControl] = useState<SpeakingTask | null>(null);
-  const [running, setRunning] = useState(false);
+  const [startedAt, setStartedAt] = useState<number | null>(null);
 
   useEffect(() => {
     void ensureData().then(async () => {
@@ -28,22 +28,23 @@ export function StageScreen() {
   const stage = m.stages.find((s) => s.id === stageId)!;
   const hasNext = m.stages.some((s) => s.id === stageId + 1);
   const progress = stageProgress(m, memory.value, stageId, stage.gate.coreShare);
-  const available = controlAvailable(progress, stage.gate.coreShare) && hasNext;
+  const available = controlAvailable(progress, stage.gate.coreShare);
   const percent = Math.round(progress.share * 100);
 
   const onResult = async (passed: boolean) => {
-    await recordControl(control!.id, passed);
+    await recordControl(control!, passed, startedAt!);
     await ensureData(true);
-    setRunning(false);
-    showToast(passed ? `Этап ${stageId + 1} открыт!` : 'Ничего страшного — попробуйте через несколько дней');
+    setStartedAt(null);
+    if (!passed) showToast('Ничего страшного — попробуйте через несколько дней');
+    else showToast(hasNext ? `Этап ${stageId + 1} открыт!` : `Этап ${stageId} пройден!`);
     if (passed) route('/');
   };
 
-  if (running && control) {
+  if (startedAt !== null && control) {
     return (
       <main class="ds-page ds-stack">
         <SpeakingCard task={control} phrases={[]} onResult={(passed) => void onResult(passed)} />
-        <button class="ds-link-btn" type="button" onClick={() => setRunning(false)}>
+        <button class="ds-link-btn" type="button" onClick={() => setStartedAt(null)}>
           Отменить
         </button>
       </main>
@@ -72,16 +73,11 @@ export function StageScreen() {
           Порог этапа — {Math.round(stage.gate.coreShare * 100)}% ядра.
         </p>
       </div>
-      {!hasNext ? (
-        <div class="ds-card ds-empty">
-          <p class="ds-empty__title">Это последний этап в текущей партии контента</p>
-          <p class="ds-text-sm">Следующий этап появится с новой партией.</p>
-        </div>
-      ) : available ? (
+      {available ? (
         <div class="ds-card ds-card--accent ds-stack">
           <span class="ds-eyebrow">Контрольное задание</span>
           <p>{control ? control.prompt.ru : 'Загружаем задание…'}</p>
-          <button class="ds-btn ds-btn--block" type="button" disabled={!control} onClick={() => setRunning(true)}>
+          <button class="ds-btn ds-btn--block" type="button" disabled={!control} onClick={() => setStartedAt(Date.now())}>
             Пройти контрольное задание
           </button>
         </div>
@@ -93,6 +89,9 @@ export function StageScreen() {
             задание откроется, когда порог будет достигнут.
           </p>
         </div>
+      )}
+      {!hasNext && (
+        <p class="ds-text-sm ds-text-muted">Это последний этап в текущей партии контента. Следующий появится с новой партией.</p>
       )}
       <button class="ds-link-btn" type="button" onClick={() => route('/')}>
         На главный

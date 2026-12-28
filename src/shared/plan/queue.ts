@@ -41,7 +41,7 @@ export const TASK_SECONDS: Record<TaskKind, number> = { warmup: 15, review: 25, 
 export const NEXT_STAGE_SHARE = 0.2;
 export const PORTION_SECONDS = 6 * 60;
 
-function plannedSeconds(tasks: PlannedTask[]): number {
+export function plannedSeconds(tasks: PlannedTask[]): number {
   return tasks.reduce((sum, task) => sum + TASK_SECONDS[task.kind], 0);
 }
 

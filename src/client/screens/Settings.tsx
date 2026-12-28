@@ -11,7 +11,7 @@ import { showToast } from '../ui/Toast.tsx';
 const SAMPLE = "Hi! I'm your English coach. Let's practice speaking every day.";
 
 const HOW_TO: Record<ReturnType<typeof deviceKind>, string> = {
-  ios: 'iPhone: Настройки → Универсальный доступ → Устный контент → Голоса → English → выберите голос (лучше всего Ava или Zoe, «улучшенное качество»).',
+  ios: 'iPhone: Safari даёт сайтам только встроенные голоса. Скачанные в настройках (Ava, Zoe) здесь обычно не появляются, а встроенный голос после загрузки его улучшенной версии может пропасть из списка.',
   android: 'Android: Настройки → Специальные возможности → Синтез речи → Google → Установить голосовые данные → English (United States).',
   windows: 'Windows: в Edge доступны онлайн-голоса Natural (Ava, Jenny, Guy) — они звучат лучше всего. Ещё голоса: Параметры → Время и язык → Речь → Добавить голоса.',
   other: 'Установите голос English (United States) в настройках речи вашей системы.',

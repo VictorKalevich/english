@@ -9,7 +9,7 @@ export interface ExerciseView {
   exercise: Exercise;
   /** Подсказка на английском и по-русски; у повтора за диктором — инструкция. */
   prompt: Bilingual;
-  /** Фраза до показа ответа: пропуск или исходник трансформации. */
+  /** Фраза до показа ответа: пропуск, исходник трансформации или выражение для своего предложения. */
   source?: string;
   /** Эталон: показывается и озвучивается после «Показать ответ». */
   answer: string;
@@ -54,7 +54,7 @@ function transform(item: Item, cursor: number): ExerciseView | null {
 function own(item: Item, cursor: number): ExerciseView | null {
   if (!item.own) return null;
   const sample = at(item.examples, cursor)!;
-  return { subjectId: item.id, exercise: 'own', prompt: item.own, answer: sample.en, forms: forms(item), note: 'Это пример — сравни со своей фразой.' };
+  return { subjectId: item.id, exercise: 'own', prompt: item.own, source: item.form, answer: sample.en, forms: forms(item), note: 'Это пример с тем же выражением — сравни со своей фразой.' };
 }
 
 function fix(item: Item): ExerciseView | null {
@@ -78,6 +78,7 @@ export function chooseExercise(item: Item, state: MemoryState | null, kind: Task
 
   const isMistake = item.kind === 'mistake';
   // Два вида упражнений чередуются по чётности счётчика, а вариант внутри вида — по половине счётчика.
+  // В своём предложении выражение видно сразу, поэтому на последней ступени память проверяет ситуация.
   const alt = cursor % 2 === 1;
   const v = Math.floor(cursor / 2);
   const options: Array<ExerciseView | null> =
@@ -93,6 +94,8 @@ export function chooseExercise(item: Item, state: MemoryState | null, kind: Task
           ? alt && item.transforms.length
             ? [transform(item, v), situation(item, v)]
             : [situation(item, v), transform(item, v)]
-          : [own(item, cursor), situation(item, cursor)];
+          : alt
+            ? [own(item, v), situation(item, v)]
+            : [situation(item, v), own(item, v)];
   return options.find((option): option is ExerciseView => option !== null) ?? cue(item, cursor) ?? shadow(item, cursor);
 }

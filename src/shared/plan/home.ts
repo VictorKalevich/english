@@ -1,7 +1,7 @@
 import type { Manifest } from '../content/types.ts';
 import { isHeld, type MemoryState } from '../srs/apply-event.ts';
-import { addDays, dayKey, daysBetween } from './day.ts';
-import { TASK_SECONDS } from './queue.ts';
+import { addDays, dayKey, dayStart } from './day.ts';
+import { planDay, plannedSeconds, type PlanInput } from './queue.ts';
 
 export interface NextSession {
   /** `today` — есть работа сегодня; иначе день следующего занятия. */
@@ -9,19 +9,16 @@ export interface NextSession {
   dayKey: string;
   reviews: number;
   news: number;
+  speaking: boolean;
+  /** Всё занятие целиком: с разминкой, проверкой темы и говорением. */
   minutes: number;
 }
 
-export interface NextSessionInput {
-  now: Date;
-  tzOffset: number;
-  manifest: Pick<Manifest, 'items'>;
-  states: ReadonlyMap<string, MemoryState>;
-  /** Сколько новых ещё можно ввести сегодня и есть ли что вводить. */
+export interface NextSessionInput extends Omit<PlanInput, 'newAllowance' | 'fillSeconds' | 'speaking'> {
+  /** Сколько новых ещё можно ввести сегодня. */
   newLeftToday: number;
   /** Новых в день по умолчанию — для оценки следующего дня. */
   newPerDay: number;
-  hasUnintroduced: boolean;
 }
 
 /** Ключ дня, к концу которого предмет надо повторить. */
@@ -29,31 +26,33 @@ function dueDay(state: MemoryState, tzOffset: number): string {
   return dayKey(new Date(state.due), tzOffset);
 }
 
-/** Когда следующее занятие и сколько в нём работы (FR-028, SC-005): ответ есть в любом состоянии. */
+/**
+ * Когда следующее занятие и сколько в нём работы (FR-028, SC-005): ответ есть в любом состоянии. Считает тот же
+ * планировщик, что собирает занятие, поэтому числа совпадают.
+ */
 export function nextSession(input: NextSessionInput): NextSession {
-  const today = dayKey(input.now, input.tzOffset);
-  const items = new Set(input.manifest.items.map((item) => item.id));
-  const perDay = new Map<string, number>();
-  for (const state of input.states.values()) {
-    if (!items.has(state.subjectId)) continue;
-    const day = dueDay(state, input.tzOffset);
-    const key = day < today ? today : day;
-    perDay.set(key, (perDay.get(key) ?? 0) + 1);
-  }
-  const minutes = (reviews: number, news: number) => Math.max(1, Math.round((reviews * TASK_SECONDS.review + news * TASK_SECONDS.new) / 60));
+  const { tzOffset } = input;
+  const today = dayKey(input.now, tzOffset);
+  const estimate = (when: NextSession['when'], day: string, now: Date, newAllowance: number): NextSession => {
+    const plan = planDay({ ...input, now, newAllowance, speaking: true });
+    const speaking = plan.tasks.some((task) => task.kind === 'speaking');
+    return { when, dayKey: day, reviews: plan.dueCount, news: plan.newCount, speaking, minutes: Math.max(1, Math.round(plannedSeconds(plan.tasks) / 60)) };
+  };
+  const hasWork = (next: NextSession) => next.reviews > 0 || next.news > 0;
+  const endOf = (day: string) => new Date(dayStart(addDays(day, 1), tzOffset).getTime() - 1);
 
-  const todayReviews = perDay.get(today) ?? 0;
-  const todayNews = input.hasUnintroduced ? Math.max(0, input.newLeftToday) : 0;
-  if (todayReviews > 0 || todayNews > 0) {
-    return { when: 'today', dayKey: today, reviews: todayReviews, news: todayNews, minutes: minutes(todayReviews, todayNews) };
-  }
-
-  const futureDays = [...perDay.keys()].filter((day) => day > today).sort();
+  const current = estimate('today', today, input.now, input.newLeftToday);
+  if (hasWork(current)) return current;
   const tomorrow = addDays(today, 1);
-  const day = input.hasUnintroduced ? tomorrow : (futureDays[0] ?? tomorrow);
-  const reviews = [...perDay.entries()].filter(([key]) => key > today && key <= day).reduce((sum, [, n]) => sum + n, 0);
-  const news = input.hasUnintroduced ? input.newPerDay : 0;
-  return { when: daysBetween(today, day) === 1 ? 'tomorrow' : 'later', dayKey: day, reviews, news, minutes: minutes(reviews, news) };
+  const next = estimate('tomorrow', tomorrow, endOf(tomorrow), input.newPerDay);
+  if (hasWork(next)) return next;
+  const items = new Set(input.manifest.items.map((item) => item.id));
+  const later = [...input.states.values()]
+    .filter((state) => items.has(state.subjectId))
+    .map((state) => dueDay(state, tzOffset))
+    .filter((day) => day > tomorrow)
+    .sort()[0];
+  return later ? estimate('later', later, endOf(later), input.newPerDay) : next;
 }
 
 export interface WeekDay {

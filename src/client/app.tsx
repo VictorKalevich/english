@@ -3,6 +3,7 @@ import { LocationProvider, Route, Router, useLocation } from 'preact-iso';
 import { startBackgroundSync } from './offline/background.ts';
 import { phase } from './session/engine.ts';
 import { ensureData } from './store/data.ts';
+import { ClaudeReview } from './screens/ClaudeReview.tsx';
 import { Settings } from './screens/Settings.tsx';
 import { StageScreen } from './screens/Stage.tsx';
 import { Admin } from './screens/Admin.tsx';
@@ -78,6 +79,7 @@ export function App() {
         <Route path="/stage" component={StageScreen} />
         <Route path="/admin" component={Admin} />
         <Route path="/me" component={MeScreen} />
+        <Route path="/claude" component={ClaudeReview} />
         <Route path="/" component={Home} />
         <Route default component={Home} />
       </Router>

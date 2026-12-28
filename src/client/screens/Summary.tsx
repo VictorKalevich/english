@@ -35,6 +35,9 @@ export function Summary() {
       <button class="ds-btn ds-btn--block" type="button" onClick={() => route('/')}>
         На главный
       </button>
+      <button class="ds-btn ds-btn--secondary ds-btn--block" type="button" onClick={() => route('/claude')}>
+        Разобрать рассказ с Claude
+      </button>
     </main>
   );
 }

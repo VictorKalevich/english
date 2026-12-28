@@ -21,8 +21,8 @@ export interface ExerciseView {
 
 const at = <T>(list: T[], cursor: number): T | undefined => (list.length ? list[cursor % list.length] : undefined);
 
-const SHADOW: Bilingual = { en: 'Listen and repeat out loud, two or three times.', ru: 'Послушай и повтори вслух два-три раза.' };
-const FIX: Bilingual = { en: 'Say it correctly.', ru: 'Скажи правильно.' };
+export const SHADOW: Bilingual = { en: 'Listen and repeat out loud, two or three times.', ru: 'Послушай и повтори вслух два-три раза.' };
+export const FIX: Bilingual = { en: 'Say it correctly.', ru: 'Скажи правильно.' };
 
 function shadow(item: Item, cursor: number): ExerciseView {
   const example = at(item.examples, cursor)!;

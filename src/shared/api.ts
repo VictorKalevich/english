@@ -1,3 +1,4 @@
+import type { PersonalCard } from './personal.ts';
 import type { MemoryState } from './srs/apply-event.ts';
 
 /** Типы ответов API (contracts/api.md), общие для Worker'а и клиента. */
@@ -24,8 +25,13 @@ export interface StateResponse {
   learner: Learner;
   states: MemoryState[];
   days: StudyDay[];
+  cards: PersonalCard[];
   contentVersion: string;
   serverTime: string;
+}
+
+export interface CardsResponse {
+  cards: PersonalCard[];
 }
 
 export interface EventsResponse {

@@ -3,6 +3,7 @@ import { useLocation } from 'preact-iso';
 import { PORTION_SECONDS } from '../../shared/plan/queue.ts';
 import { continuePortion, current, finish, leech, phase, rate, reveal, session, skip, start } from '../session/engine.ts';
 import { useSessionKeys } from '../session/keyboard.ts';
+import { isPersonalId } from '../../shared/personal.ts';
 import { checkPosition } from '../../shared/plan/session.ts';
 import { ExerciseCard } from '../ui/Exercise.tsx';
 import { SpeakingCard } from '../ui/Speaking.tsx';
@@ -137,7 +138,8 @@ export function SessionScreen() {
 
   if (!c) return null;
   const check = checkPosition(session.value!);
-  const withTopic = check !== null || c.task.kind === 'new';
+  const own = isPersonalId(c.task.subjectId);
+  const withTopic = !own && (check !== null || c.task.kind === 'new');
   return (
     <>
       <main class="ds-page ds-page--wide ds-stack">
@@ -150,12 +152,18 @@ export function SessionScreen() {
         ) : (
           <ExerciseCard
             key={`${c.task.subjectId}-${c.shownAt}`}
-            item={c.item!}
+            item={c.item}
             view={c.view!}
             revealed={c.revealed}
             warmup={c.task.kind === 'warmup'}
             label={check ? `Проверка темы · ${check.number} из ${check.total}` : undefined}
-            intro={check?.number === 1 ? 'Знаешь всё на «Легко» — тему пропустим. Не знаешь — жми «Не вспомнил», это нормально.' : undefined}
+            intro={
+              check?.number === 1
+                ? 'Знаешь всё на «Легко» — тему пропустим. Не знаешь — жми «Не вспомнил», это нормально.'
+                : own && c.task.kind === 'new'
+                  ? 'Эту фразу поправил Claude в твоём рассказе. Скажи её правильно.'
+                  : undefined
+            }
             onReveal={reveal}
             onRate={(r) => void rate(r)}
             onSkip={() => void skip()}

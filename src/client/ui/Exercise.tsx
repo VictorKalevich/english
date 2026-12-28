@@ -38,7 +38,8 @@ export function RuToggle({ id, text, before }: { id: string; text: string; befor
 }
 
 export interface ExerciseCardProps {
-  item: Item;
+  /** Выражение; у личной карточки его нет. */
+  item?: Item;
   view: ExerciseView;
   revealed: boolean;
   warmup?: boolean;
@@ -54,7 +55,7 @@ export interface ExerciseCardProps {
 
 /** Карточка упражнения по витрине дизайн-системы: подсказка → «Показать ответ» → эталон и оценка. */
 export function ExerciseCard({ item, view, revealed, warmup, label, intro, onReveal, onRate, onSkip, extra }: ExerciseCardProps) {
-  const why = WHY_LABEL[item.why];
+  const why = item ? WHY_LABEL[item.why] : { text: 'твоя фраза', className: 'ds-tag' };
   const isShadow = view.exercise === 'shadow';
   const isOwn = view.exercise === 'own';
   const answer = useRef<HTMLDivElement>(null);
@@ -66,7 +67,7 @@ export function ExerciseCard({ item, view, revealed, warmup, label, intro, onRev
       <div class="ds-exercise__meta">
         <span class="ds-eyebrow">{label ?? (warmup ? 'Разминка' : EXERCISE_LABEL[view.exercise])}</span>
         <span class={why.className}>{why.text}</span>
-        <span class="ds-level">{item.cefr}</span>
+        {item && <span class="ds-level">{item.cefr}</span>}
       </div>
       {intro && !revealed && <p class="ds-text-sm ds-text-muted">{intro}</p>}
       <p class={FIXED_INSTRUCTION.has(view.exercise) ? 'ds-eyebrow' : 'ds-exercise__prompt'} lang="en">
@@ -78,13 +79,13 @@ export function ExerciseCard({ item, view, revealed, warmup, label, intro, onRev
           {view.exercise === 'fix' ? <s>{view.source}</s> : isShadow || isOwn ? <Highlight text={view.source} forms={view.forms} /> : view.source}
         </p>
       )}
-      <RuToggle id={`ru-${item.id}-${view.exercise}`} text={view.prompt.ru} before={isShadow && <AudioButton text={view.answer} />} />
+      <RuToggle id={`ru-${view.subjectId}-${view.exercise}`} text={view.prompt.ru} before={isShadow && <AudioButton text={view.answer} />} />
       {isShadow && view.rule && (
         <div class="ds-rule">
           <p lang="en">
             {view.rule.en}
           </p>
-          <RuToggle id={`rule-${item.id}`} text={view.rule.ru} />
+          <RuToggle id={`rule-${view.subjectId}`} text={view.rule.ru} />
         </div>
       )}
       {warmup ? (
@@ -123,7 +124,7 @@ export function ExerciseCard({ item, view, revealed, warmup, label, intro, onRev
             </div>
             {isShadow && (
               <p class="ds-text-sm">
-                Оценивай не повтор, а само выражение <strong lang="en">{item.form}</strong> — насколько оно тебе знакомо. Незнакомое
+                Оценивай не повтор, а само выражение <strong lang="en">{item?.form}</strong> — насколько оно тебе знакомо. Незнакомое
                 вернётся уже в этом занятии, привычное — через несколько недель.
               </p>
             )}

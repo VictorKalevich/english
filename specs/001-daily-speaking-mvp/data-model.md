@@ -191,7 +191,12 @@ known_pending ──known_check 1–2──▶ learning
 | `status` | enum | `open`, `done` |
 | `created_at` | TEXT | |
 
+### personal_card — своя фраза из разбора с Claude
+
+Поля и правила — в [plan.md разбора с Claude](../014-claude-review/plan.md). `subject_id` такой карточки в журнале и в
+памяти — `my.<uuid>`.
+
 ## Удаление и выгрузка
 
 - Удаление аккаунта удаляет строки всех таблиц с этим `user_id` одной пачкой, затем `user` (FR-004).
-- Выгрузка — JSON: профиль, настройки, все `answer_event`, `study_day`, `problem_report` пользователя.
+- Выгрузка — JSON: профиль, настройки, все `answer_event`, `study_day`, `problem_report`, `personal_card` пользователя.

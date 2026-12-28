@@ -1,5 +1,6 @@
 import { signal } from '@preact/signals';
 import { chooseExercise, type ExerciseView } from '../../shared/content/exercise.ts';
+import { isPersonalId, PERSONAL_TOPIC, personalView } from '../../shared/personal.ts';
 import type { Item, SpeakingTask } from '../../shared/content/types.ts';
 import type { AnswerEvent, Rating } from '../../shared/events.ts';
 import { dayKey } from '../../shared/plan/day.ts';
@@ -29,7 +30,7 @@ import { enqueue } from '../offline/outbox.ts';
 import { flush } from '../offline/sync.ts';
 import { speak, stopSpeaking } from '../speech/speak.ts';
 import { showToast } from '../ui/Toast.tsx';
-import { applyLocal, ensureData, learner, manifest, memory, settleRefresh } from '../store/data.ts';
+import { applyLocal, cards, ensureData, learner, manifest, memory, settleRefresh } from '../store/data.ts';
 import { todayLimits } from '../store/volume.ts';
 import { DAY_SUBJECT } from '../../shared/events.ts';
 import { MIN_DAY_FILL_SECONDS, MIN_DAY_REVIEWS } from '../../shared/plan/volume.ts';
@@ -42,7 +43,7 @@ export type Phase = 'idle' | 'loading' | 'task' | 'portion-end' | 'finished' | '
 
 export interface CurrentTask {
   task: SessionTask;
-  /** Выражение и упражнение; у говорения — `speaking` и формы опорных выражений. */
+  /** Выражение и упражнение; у личной карточки — только упражнение, у говорения — `speaking` и формы опорных выражений. */
   item?: Item;
   view?: ExerciseView;
   speaking?: SpeakingTask;
@@ -78,6 +79,15 @@ async function persist(): Promise<void> {
   if (session.value) await saveSession(session.value);
 }
 
+/** Полные тексты по списку тем; у личных карточек их нет — фразы пришли вместе с прогрессом. */
+function loadTexts(topicIds: string[]): Promise<Map<string, Item>> {
+  return loadItems(manifest.value!, topicIds.filter((id) => id !== PERSONAL_TOPIC));
+}
+
+function personalCard(subjectId: string) {
+  return cards.value.find((card) => card.id === subjectId);
+}
+
 function show(): void {
   const s = session.value!;
   const task = currentTask(s);
@@ -91,6 +101,13 @@ function show(): void {
     const speaking = speakingTasks.get(task.subjectId)!;
     const phrases = speaking.keyPhrases.map((id) => items.get(id)?.form).filter((form): form is string => Boolean(form));
     current.value = { task, speaking, phrases, revealed: true, shownAt: Date.now() };
+  } else if (isPersonalId(task.subjectId)) {
+    const card = personalCard(task.subjectId);
+    if (!card) {
+      session.value = removePending(s, (t) => t.subjectId === task.subjectId);
+      return show();
+    }
+    current.value = { task, view: personalView(card, task.kind), revealed: false, shownAt: Date.now() };
   } else {
     const item = items.get(task.subjectId)!;
     current.value = { task, item, view: chooseExercise(item, memory.value.get(task.subjectId) ?? null, task.kind), revealed: false, shownAt: Date.now() };
@@ -148,7 +165,7 @@ async function prepare(options: { minimal?: boolean }): Promise<void> {
   const topicIds = s.queue.flatMap((task) =>
     task.kind === 'speaking' ? (speakingTasks.get(task.subjectId)?.keyPhrases ?? []).map((id) => id.split('.')[0]!) : [task.topicId],
   );
-  items = await loadItems(m, topicIds);
+  items = await loadTexts(topicIds);
   if (created && options.minimal) await record(event(DAY_SUBJECT, s, { kind: 'day_minimal' }));
   session.value = s;
   await persist();
@@ -308,7 +325,7 @@ export async function finish(): Promise<void> {
 }
 
 export function itemTitle(subjectId: string): string {
-  return items.get(subjectId)?.form ?? speakingTasks.get(subjectId)?.topic.en ?? subjectId;
+  return items.get(subjectId)?.form ?? personalCard(subjectId)?.better ?? speakingTasks.get(subjectId)?.topic.en ?? subjectId;
 }
 
 /** Контрольное задание этапа вне занятия: пройдено — 3, не пройдено — 1 (FR-032). */

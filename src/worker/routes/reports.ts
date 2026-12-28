@@ -1,6 +1,6 @@
 import { Hono } from 'hono';
 import { z } from 'zod';
-import { subjectInfo } from '../content.ts';
+import { contentIndex } from '../content.ts';
 import type { AppEnv } from '../env.ts';
 
 export const REPORT_KINDS = ['unnatural', 'translation', 'unclear', 'audio', 'other'] as const;
@@ -19,7 +19,8 @@ reportRoutes.post('/', async (c) => {
   const parsed = reportSchema.safeParse(await c.req.json().catch(() => null));
   if (!parsed.success) return c.json({ error: 'bad_request', message: 'Комментарий — до 500 символов' }, 400);
   const { id, subjectId, kind, comment } = parsed.data;
-  if (!subjectInfo(subjectId)) return c.json({ error: 'unknown_subject' }, 400);
+  // Личные карточки администратору не показываются, поэтому сообщений о них нет
+  if (!contentIndex.subjects[subjectId]) return c.json({ error: 'unknown_subject' }, 400);
   const result = await c.env.DB.prepare(
     `INSERT OR IGNORE INTO problem_report (id, user_id, subject_id, kind, comment, status, created_at)
      VALUES (?, ?, ?, ?, ?, 'open', ?)`,

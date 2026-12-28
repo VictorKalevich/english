@@ -1,5 +1,6 @@
 import { useState } from 'preact/hooks';
 import type { ErrorKind } from '../../shared/content/types.ts';
+import { isPersonalId } from '../../shared/personal.ts';
 import { current, itemTitle, leech, markKnown, reportOtherError, resolveLeech } from '../session/engine.ts';
 import { sendReport, type ReportKind } from '../offline/reports.ts';
 import { showToast } from './Toast.tsx';
@@ -73,7 +74,7 @@ export function AnswerExtras() {
       <button class="ds-link-btn" type="button" onClick={() => void markKnown()}>
         Я это знаю
       </button>
-      {current.value && <ReportProblem subjectId={current.value.task.subjectId} />}
+      {current.value && !isPersonalId(current.value.task.subjectId) && <ReportProblem subjectId={current.value.task.subjectId} />}
       {open && (
         <Sheet title="Где была ошибка?" onClose={() => setOpen(false)}>
           <p class="ds-text-sm ds-text-muted">Текущее выражение это не затронет — на ошибку придёт отдельное упражнение.</p>

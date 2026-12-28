@@ -123,24 +123,30 @@ export function LeechSheet() {
   );
 }
 
-/** Строка о пользе темы перед её проверкой и новыми выражениями (FR-019, принцип II). */
-export function TopicLine({ topicId }: { topicId: string }) {
+/** Тема проверки и новых выражений; `open` — сразу показать, что ученик сможет сказать после неё (FR-019, принцип II). */
+export function TopicLine({ topicId, open: opened = false }: { topicId: string; open?: boolean }) {
+  const [open, setOpen] = useState(opened);
   const topic = manifest.value?.topics.find((t) => t.id === topicId);
   if (!topic) return null;
   return (
-    <div class="ds-card ds-topic">
-      <div class="ds-topic__text">
-        <div class="ds-topic__title">
-          <span class="ds-eyebrow">Тема</span>
-          <p class="ds-text-strong" lang="en">
-            {topic.title.en}
-          </p>
-        </div>
-        <p class="ds-text-sm" lang="en">
-          {topic.benefit.en}
+    <div class="ds-topic">
+      <div class="ds-topic__head">
+        <span class="ds-eyebrow">Тема</span>
+        <p class="ds-text-strong ds-grow" lang="en">
+          {topic.title.en}
         </p>
+        <button class="ds-link-btn" type="button" aria-expanded={open} onClick={() => setOpen(!open)}>
+          {open ? 'Свернуть' : 'О теме'}
+        </button>
       </div>
-      <RuToggle id={`topic-${topic.id}`} text={`${topic.title.ru}. ${topic.benefit.ru}`} />
+      {open && (
+        <>
+          <p class="ds-text-sm" lang="en">
+            {topic.benefit.en}
+          </p>
+          <RuToggle id={`topic-${topic.id}`} text={`${topic.title.ru}. ${topic.benefit.ru}`} />
+        </>
+      )}
     </div>
   );
 }

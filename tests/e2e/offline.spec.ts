@@ -37,10 +37,12 @@ test('отправка, зависшая при обрыве сети, начи�
   await page.getByRole('button', { name: 'Показать ответ' }).click();
   await page.getByRole('button', { name: /^Трудно/ }).click();
   await expect.poll(() => attempts).toBe(1);
-  await expect(page.locator('.ds-sync')).toBeVisible();
+  // Отправка ещё идёт, а не сорвалась — тревожить ученика рано (FR-037)
+  await expect(page.locator('.ds-sync')).toHaveCount(0);
 
   await page.evaluate(() => window.dispatchEvent(new Event('online')));
-  await expect(page.locator('.ds-sync')).toBeHidden();
+  await expect.poll(async () => (await (await page.request.get('/api/me/export')).json()).events.length).toBe(1);
+  await expect(page.locator('.ds-sync')).toHaveCount(0);
 });
 
 test('неудачная отправка повторяется сама, без новых ответов (SC-004)', async ({ page }, info) => {

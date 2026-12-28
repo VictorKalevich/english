@@ -6,7 +6,7 @@ import type { ItemIndexEntry, TopicIndexEntry } from '../../src/shared/content/t
 import { validateContent } from '../../src/shared/content/validate.ts';
 import { ENTRY_CHECK_SIZE, entryCheckItems, entryOutcome } from '../../src/shared/plan/entry-check.ts';
 import { pickMistakeItem } from '../../src/shared/plan/other-error.ts';
-import { createSession, finishedEntryCheck, insertTask, removePending, answer } from '../../src/shared/plan/session.ts';
+import { checkPosition, createSession, finishedEntryCheck, insertTask, removePending, answer } from '../../src/shared/plan/session.ts';
 import type { MemoryState } from '../../src/shared/srs/apply-event.ts';
 
 let items: ItemIndexEntry[];
@@ -54,9 +54,12 @@ describe('проверка перед темой (FR-019)', () => {
       ...topic.items.map((subjectId) => ({ subjectId, topicId: topic.id, kind: 'new' as const })),
     ];
     let session = createSession('s', '2026-12-21', { tasks, dueCount: 0, newCount: 5 });
+    expect(checkPosition(session)).toEqual({ number: 1, total: 5 });
     for (let i = 0; i < 4; i++) session = answer(session, 4, null, new Date());
+    expect(checkPosition(session)).toEqual({ number: 5, total: 5 });
     expect(finishedEntryCheck(session, topic.id)).toBeNull();
     session = answer(session, 4, null, new Date());
+    expect(checkPosition(session)).toBeNull();
     expect(entryOutcome(finishedEntryCheck(session, topic.id)!).topicKnown).toBe(true);
     session = removePending(session, (t) => t.topicId === topic.id && t.kind === 'new');
     expect(session.queue.slice(session.index)).toEqual([]);

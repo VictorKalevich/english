@@ -32,7 +32,7 @@ function NoConnection({ onRetry }: { onRetry: () => void }) {
     <main class="ds-page ds-stack">
       <div class="ds-card ds-empty" role="alert">
         <p class="ds-empty__title">Нет связи с сервером</p>
-        <p class="ds-text-sm">Проверьте интернет и попробуйте ещё раз.</p>
+        <p class="ds-text-sm">Проверь интернет и попробуй ещё раз.</p>
       </div>
       <button class="ds-btn ds-btn--block" type="button" onClick={onRetry}>
         Попробовать ещё раз

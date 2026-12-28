@@ -1,5 +1,5 @@
 /*
- * English Coach Design System — компоненты v1.7.0
+ * English Coach Design System — компоненты v1.8.0
  * Только var(--ds-*) из tokens.css: здесь нет «сырых» цветов и px.
  * Именование: .ds-<блок>, .ds-<блок>__<элемент>, .ds-<блок>--<модификатор>.
  * Ширина в @media: 30rem — граница «телефон / шире», 64rem — компьютер. Числами, потому что в условиях @media переменные CSS не работают.
@@ -78,6 +78,7 @@
   border-top: var(--ds-size-border) solid var(--ds-color-separator);
 }
 /* Элемент, получивший фокус с клавиатуры, не остаётся под закреплённой кнопкой */
+html { scroll-padding-top: calc(var(--ds-safe-top) + var(--ds-space-3)); }
 html:has(.ds-dock) { scroll-padding-bottom: calc(var(--ds-size-dock) + var(--ds-safe-bottom) + var(--ds-space-2)); }
 
 /* ========== Текст ========== */
@@ -476,12 +477,12 @@ html:has(.ds-dock) { scroll-padding-bottom: calc(var(--ds-size-dock) + var(--ds-
 .ds-portions__dot--done { border-color: var(--ds-color-accent); background: var(--ds-color-accent); }
 .ds-portions__dot--current { border-color: var(--ds-color-accent); background: var(--ds-color-accent-soft); }
 
-/* Шапка занятия: порция и тема */
-.ds-session-head { display: grid; gap: var(--ds-space-3); }
+/* Шапка занятия: порция и тема. На телефоне — две тонкие строки без карточек, чтобы заданию хватило экрана */
+.ds-session-head { display: grid; gap: var(--ds-space-1); }
 .ds-portion {
   display: grid;
-  grid-template-columns: 1fr auto;
-  grid-template-areas: 'dots label' 'bar bar';
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: 'dots bar label';
   align-items: center;
   align-content: center;
   gap: var(--ds-space-3);
@@ -489,15 +490,19 @@ html:has(.ds-dock) { scroll-padding-bottom: calc(var(--ds-size-dock) + var(--ds-
 .ds-portion .ds-portions { grid-area: dots; flex-wrap: wrap; }
 .ds-portion__label { grid-area: label; }
 .ds-portion .ds-progress { grid-area: bar; }
-.ds-topic { display: grid; gap: var(--ds-space-3); }
-.ds-topic__text, .ds-topic__title { display: grid; gap: var(--ds-space-1); }
+.ds-topic { display: grid; align-content: center; gap: var(--ds-space-1); }
+.ds-topic__head { display: flex; align-items: center; gap: var(--ds-space-2); min-height: var(--ds-size-touch); }
 @media (min-width: 64rem) {
-  .ds-session-head .ds-card { padding: var(--ds-space-3) var(--ds-space-6); }
+  .ds-session-head { gap: var(--ds-space-3); }
+  .ds-session-head .ds-portion, .ds-session-head .ds-topic {
+    padding: var(--ds-space-2) var(--ds-space-6);
+    border-radius: var(--ds-radius-lg);
+    background: var(--ds-color-surface);
+    box-shadow: var(--ds-shadow-sm);
+  }
+  .ds-session-head:not(.ds-session-head--topic) .ds-portion { padding-block: var(--ds-space-3); }
   .ds-session-head--topic { grid-template-columns: var(--ds-size-portion) minmax(0, 1fr); }
-  .ds-session-head:not(.ds-session-head--topic) .ds-portion { grid-template-columns: auto 1fr auto; grid-template-areas: 'dots bar label'; }
-  .ds-topic { grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: var(--ds-space-4); }
-  .ds-topic__title { grid-template-columns: auto minmax(0, 1fr); align-items: baseline; column-gap: var(--ds-space-3); }
-  .ds-topic .ds-exercise__translation { grid-column: 1 / -1; }
+  .ds-session-head--topic .ds-portion { grid-template-columns: 1fr auto; grid-template-areas: 'dots label' 'bar bar'; }
   .ds-page--wide .ds-exercise { padding: var(--ds-space-5) var(--ds-space-6); }
 }
 
@@ -515,6 +520,7 @@ html:has(.ds-dock) { scroll-padding-bottom: calc(var(--ds-size-dock) + var(--ds-
 /* ========== Сводки ========== */
 .ds-next { display: flex; flex-direction: column; gap: var(--ds-space-1); }
 .ds-next__when { font-size: var(--ds-text-xl); font-weight: var(--ds-weight-bold); line-height: var(--ds-leading-tight); }
+.ds-next__actions { display: grid; gap: var(--ds-space-2); margin-top: var(--ds-space-3); }
 /* Нагрузка на неделю: столбик на день, высота — через --ds-week (0–100%) */
 .ds-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--ds-space-2); align-items: end; }
 .ds-week__day { display: flex; flex-direction: column; align-items: center; gap: var(--ds-space-1); min-width: 0; font-size: var(--ds-text-xs); color: var(--ds-color-text-muted); }

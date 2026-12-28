@@ -3,10 +3,10 @@ import type { Exercise, Rating } from '../../shared/events.ts';
 
 export const EXERCISE_LABEL: Record<Exercise, string> = {
   shadow: 'Repeat after the speaker',
-  cue: 'Подсказка-описание',
-  cloze: 'Пропуск в контексте',
+  cue: 'Как это сказать?',
+  cloze: 'Вставь пропущенное',
   situation: 'Ситуация',
-  transform: 'Трансформация',
+  transform: 'Перефразируй',
   own: 'Своё предложение',
   fix: 'Исправь ошибку',
   monologue_321: 'Монолог 3/2/1',

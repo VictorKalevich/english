@@ -12,7 +12,7 @@ export function Home() {
   const { route } = useLocation();
   const [error, setError] = useState<string | null>(null);
   useEffect(() => {
-    ensureData().catch(() => setError('Не удалось загрузить данные. Проверьте связь и обновите страницу.'));
+    ensureData().catch(() => setError('Не удалось загрузить данные. Проверь связь и обнови страницу.'));
   }, []);
 
   const name = me.value?.user.name?.split(' ')[0];
@@ -35,7 +35,14 @@ export function Home() {
       )}
       {manifest.value ? (
         <div class="ds-columns">
-          <NextSessionCard />
+          <NextSessionCard>
+            <button class="ds-btn ds-btn--block" type="button" onClick={() => route('/session')}>
+              Начать занятие
+            </button>
+            <button class="ds-btn ds-btn--secondary ds-btn--block" type="button" onClick={() => route('/session?minimal=1')}>
+              Минимальный день · 10 минут
+            </button>
+          </NextSessionCard>
           <RunwayCard />
           <TodayCard />
           <WeekCard />
@@ -49,14 +56,6 @@ export function Home() {
           </div>
         )
       )}
-      <div class="ds-columns">
-        <button class="ds-btn ds-btn--block" type="button" onClick={() => route('/session')} disabled={!manifest.value}>
-          Начать занятие
-        </button>
-        <button class="ds-btn ds-btn--secondary ds-btn--block" type="button" onClick={() => route('/session?minimal=1')} disabled={!manifest.value}>
-          Минимальный день · 10 минут
-        </button>
-      </div>
       <div class="ds-row ds-row--between">
         <span class="ds-row">
           <button class="ds-link-btn" type="button" onClick={() => route('/settings')}>

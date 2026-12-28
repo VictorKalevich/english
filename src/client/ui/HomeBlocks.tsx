@@ -37,23 +37,28 @@ export function TodayCard() {
   );
 }
 
-/** Рекомендация на день или калибровка (FR-024, FR-025). */
+/** Рекомендация на день и сколько от неё осталось или калибровка (FR-024, FR-025). */
 export function VolumeLine({ done }: { done: number }) {
   const volume = todayVolume();
   const portionMinutes = Math.round(PORTION_SECONDS / 60);
+  const short = 'Мало времени — минимальный день, 10 минут.';
   if (volume.calibrating) {
     return (
       <p class="ds-text-sm ds-text-muted">
-        Калибровка: день {volume.calibrationDay} из 14. Занимайтесь порциями по {portionMinutes} минут, сколько получится, — так
-        программа узнает ваш реальный темп. Минимум — около 10 минут.
+        День {volume.calibrationDay} из 14: программа узнаёт твой темп. Занимайся порциями по {portionMinutes} минут, сколько получится.{' '}
+        {done === 0 && short}
       </p>
     );
   }
   const recommended = volume.recommended!;
+  const left = recommended - done;
   return (
     <p class="ds-text-sm ds-text-muted">
-      Рекомендация на сегодня: {recommended} {plural(recommended, 'порция', 'порции', 'порций')} (≈ {recommended * portionMinutes} мин),
-      минимум — {volume.minimum} (≈ 10 мин).{done >= recommended ? ' Рекомендация выполнена!' : ''}
+      {left <= 0
+        ? 'Рекомендация на сегодня выполнена, дальше — по желанию.'
+        : done > 0
+          ? `Сделано ${done} из ${recommended} рекомендованных порций, осталось около ${left * portionMinutes} минут.`
+          : `Рекомендация на сегодня: ${recommended} ${plural(recommended, 'порция', 'порции', 'порций')}, около ${recommended * portionMinutes} минут. ${short}`}
     </p>
   );
 }
@@ -98,7 +103,7 @@ export function StageCard() {
         {stage ? ` · ${stage.title.ru}` : ''}
       </span>
       <div class="ds-row ds-row--between">
-        <span class="ds-text-strong">Ядро держится в памяти: {percent}%</span>
+        <span class="ds-text-strong">Главные выражения выучены: {percent}%</span>
         <span class="ds-text-sm ds-text-muted">
           {progress.held} из {progress.core}
         </span>
@@ -108,7 +113,7 @@ export function StageCard() {
       </div>
       <span class="ds-text-sm ds-text-muted">
         {progress.toGate > 0
-          ? `До контрольного задания: ещё ${progress.toGate} ${plural(progress.toGate, 'выражение', 'выражения', 'выражений')} ядра с интервалом от 3 недель`
+          ? `До контрольного задания осталось выучить ${progress.toGate} ${plural(progress.toGate, 'выражение', 'выражения', 'выражений')}`
           : 'Порог этапа достигнут — можно пройти контрольное задание'}
       </span>
       <div>

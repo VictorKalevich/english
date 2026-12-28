@@ -5,6 +5,6 @@ test('вход: сбой сервера виден на странице, кно
   await page.goto('/login');
   const button = page.getByRole('button', { name: 'Войти через Google' });
   await button.click();
-  await expect(page.getByRole('alert')).toHaveText('Не получилось войти. Попробуйте ещё раз.');
+  await expect(page.getByRole('alert')).toHaveText('Не получилось войти. Попробуй ещё раз.');
   await expect(button).toBeEnabled();
 });

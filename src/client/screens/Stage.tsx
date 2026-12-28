@@ -35,7 +35,7 @@ export function StageScreen() {
     await recordControl(control!, passed, startedAt!);
     await ensureData(true);
     setStartedAt(null);
-    if (!passed) showToast('Ничего страшного — попробуйте через несколько дней');
+    if (!passed) showToast('Ничего страшного — попробуй через несколько дней');
     else showToast(hasNext ? `Этап ${stageId + 1} открыт!` : `Этап ${stageId} пройден!`);
     if (passed) route('/');
   };
@@ -60,7 +60,7 @@ export function StageScreen() {
       </div>
       <div class="ds-card ds-stack">
         <div class="ds-row ds-row--between">
-          <span class="ds-text-strong">Ядро держится в памяти: {percent}%</span>
+          <span class="ds-text-strong">Главные выражения выучены: {percent}%</span>
           <span class="ds-text-sm ds-text-muted">
             {progress.held} из {progress.core}
           </span>
@@ -69,8 +69,8 @@ export function StageScreen() {
           <div class="ds-progress__fill" style={{ '--ds-progress': `${percent}%` }} />
         </div>
         <p class="ds-text-sm ds-text-muted">
-          Выражение держится в памяти, когда интервал его повтора — 3 недели и больше или когда вы отметили «Я это знаю».
-          Порог этапа — {Math.round(stage.gate.coreShare * 100)}% ядра.
+          Выражение выучено, когда его пора повторять не чаще раза в 3 недели или когда у него отмечено «Я это знаю».
+          Контрольное задание открывается с {Math.round(stage.gate.coreShare * 100)}%.
         </p>
       </div>
       {available ? (
@@ -85,8 +85,8 @@ export function StageScreen() {
         <div class="ds-card ds-stack">
           <span class="ds-eyebrow">До контрольного задания</span>
           <p>
-            Ещё {progress.toGate} {plural(progress.toGate, 'выражение', 'выражения', 'выражений')} ядра должны закрепиться. Контрольное
-            задание откроется, когда порог будет достигнут.
+            Осталось выучить {progress.toGate} {plural(progress.toGate, 'главное выражение', 'главных выражения', 'главных выражений')}. Потом
+            контрольное задание откроется само.
           </p>
         </div>
       )}

@@ -85,7 +85,7 @@ export function Admin() {
               ? `Учеников: ${runway.learners}. Темпа ещё нет — запас не посчитать.`
               : `Учеников: ${runway.learners}. Наименьший запас новых выражений — примерно на ${runway.minRunwayDays} дн.`}
         </p>
-        <p class="ds-text-sm ds-text-muted">Когда запас меньше двух недель, запустите Claude и попросите следующую партию контента.</p>
+        <p class="ds-text-sm ds-text-muted">Когда запас меньше двух недель, запусти Claude и попроси следующую партию контента.</p>
       </section>
       <section class="ds-stack">
         <div class="ds-row ds-row--between">

@@ -26,7 +26,7 @@ export function MeScreen() {
       link.click();
       setTimeout(() => URL.revokeObjectURL(url), 10_000);
     } catch {
-      showToast('Не удалось выгрузить данные — проверьте связь');
+      showToast('Не удалось выгрузить данные — проверь связь');
     } finally {
       setBusy(false);
     }
@@ -40,7 +40,7 @@ export function MeScreen() {
       route('/login', true);
     } catch {
       setBusy(false);
-      showToast('Не удалось удалить аккаунт — проверьте связь');
+      showToast('Не удалось удалить аккаунт — проверь связь');
     }
   };
 

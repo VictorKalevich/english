@@ -8,7 +8,7 @@ test('минимальный день без повторов добираетс
   await page.request.post('/api/dev/login', { data: { email: `minimal-${info.project.name}-${Date.now()}@example.test` } });
   await page.goto('/');
   await page.getByRole('button', { name: /^Минимальный день/ }).click();
-  await expect(page.getByText('Проверка перед темой')).toBeVisible();
+  await expect(page.getByText('Проверка темы · 1 из 5')).toBeVisible();
   for (let i = 0; i < 5; i++) {
     await page.getByRole('button', { name: 'Показать ответ' }).click();
     await page.getByRole('button', { name: /^Трудно/ }).click();

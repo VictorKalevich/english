@@ -1,4 +1,4 @@
-import { createStore, del, entries, set } from 'idb-keyval';
+import { clear, createStore, del, entries, set } from 'idb-keyval';
 import { api, ApiError } from '../api/client.ts';
 
 export type ReportKind = 'unnatural' | 'translation' | 'unclear' | 'audio' | 'other';
@@ -16,6 +16,10 @@ const store = createStore('english-coach-reports', 'reports');
 export async function sendReport(report: ProblemReport): Promise<void> {
   await set(report.id, report, store).catch(() => undefined);
   await flushReports();
+}
+
+export async function clearReports(): Promise<void> {
+  await clear(store).catch(() => undefined);
 }
 
 export async function flushReports(): Promise<void> {

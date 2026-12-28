@@ -1,5 +1,5 @@
 import { signal } from '@preact/signals';
-import { createStore, del, delMany, entries, set } from 'idb-keyval';
+import { clear, createStore, del, delMany, entries, set } from 'idb-keyval';
 import { compareEvents, MAX_BATCH, type AnswerEvent } from '../../shared/events.ts';
 
 const store = createStore('english-coach-outbox', 'events');
@@ -28,6 +28,11 @@ export async function nextBatch(): Promise<AnswerEvent[]> {
 export async function removeEvents(ids: string[]): Promise<void> {
   if (ids.length === 1) await del(ids[0]!, store);
   else if (ids.length > 1) await delMany(ids, store);
+  await refreshCount();
+}
+
+export async function clearOutbox(): Promise<void> {
+  await clear(store).catch(() => undefined);
   await refreshCount();
 }
 

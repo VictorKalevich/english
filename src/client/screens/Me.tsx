@@ -1,9 +1,10 @@
 import { useState } from 'preact/hooks';
 import { useLocation } from 'preact-iso';
 import { api } from '../api/client.ts';
-import { signOut } from '../api/auth.ts';
+import { forgetAccount } from '../store/data.ts';
 import { me } from '../store/session.ts';
 import { Sheet } from '../ui/Sheet.tsx';
+import { SignOutButton } from '../ui/SignOut.tsx';
 import { showToast } from '../ui/Toast.tsx';
 
 /** Мои данные: выгрузка файлом и удаление аккаунта (история 8, FR-004). */
@@ -35,7 +36,7 @@ export function MeScreen() {
     setBusy(true);
     try {
       await api('/me', { method: 'DELETE', body: { confirm: 'DELETE' } });
-      me.value = null;
+      await forgetAccount();
       route('/login', true);
     } catch {
       setBusy(false);
@@ -49,16 +50,7 @@ export function MeScreen() {
       <section class="ds-card ds-stack">
         <span class="ds-eyebrow">Аккаунт</span>
         <p>{me.value?.user.email}</p>
-        <button
-          class="ds-btn ds-btn--secondary ds-btn--block"
-          type="button"
-          onClick={async () => {
-            await signOut();
-            me.value = null;
-          }}
-        >
-          Выйти
-        </button>
+        <SignOutButton class="ds-btn ds-btn--secondary ds-btn--block" />
       </section>
       <section class="ds-card ds-stack">
         <span class="ds-eyebrow">Выгрузка</span>

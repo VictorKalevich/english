@@ -5,7 +5,7 @@ import { api } from '../api/client.ts';
 import { deviceKind } from '../device.ts';
 import { setPreferredVoice, speak } from '../speech/speak.ts';
 import { americanVoices, pickVoice, supported } from '../speech/voices.ts';
-import { ensureData, learner } from '../store/data.ts';
+import { applyLearner, ensureData, learner } from '../store/data.ts';
 import { showToast } from '../ui/Toast.tsx';
 
 const SAMPLE = "Hi! I'm your English coach. Let's practice speaking every day.";
@@ -39,7 +39,7 @@ export function Settings() {
     setSaving(true);
     try {
       const { learner: updated } = await api<{ learner: Learner }>('/me/settings', { method: 'PUT', body: { voiceUri, autoplay } });
-      learner.value = updated;
+      applyLearner(updated);
       setPreferredVoice(updated.voiceUri);
       showToast('Настройки сохранены');
       route('/');

@@ -24,11 +24,12 @@
 
 ## `GET /api/state`
 
-Всё, что нужно клиенту, чтобы собрать занятие и главный экран.
+Всё, что нужно клиенту, чтобы собрать занятие и главный экран. Единственный запрос при открытии программы; `401` —
+показать вход.
 
 ```json
 {
-  "user": { "id": "…", "name": "…", "email": "…", "role": "learner" },
+  "user": { "id": "…", "name": "…", "email": "…", "image": null, "isAdmin": false },
   "learner": { "firstDay": "2026-12-20", "currentStage": 1, "voiceUri": null, "autoplay": true },
   "states": [
     { "subjectId": "s1.opinions.i-think", "mode": "review", "rung": 3, "due": "…",

@@ -1,4 +1,5 @@
 import { Hono } from 'hono';
+import { OWNER_HEADER } from '../../shared/api.ts';
 import { answerEventSchema, compareEvents, DAY_SUBJECT, eventBatchSchema, timeProblem, type AnswerEvent } from '../../shared/events.ts';
 import { applyEvent, type MemoryEvent, type MemoryState } from '../../shared/srs/apply-event.ts';
 import { replay } from '../../shared/srs/replay.ts';
@@ -6,7 +7,7 @@ import { getSchedulers } from '../../shared/srs/scheduler.ts';
 import { retentionOf, subjectInfo } from '../content.ts';
 import { insertEvents, selectExistingIds, selectSubjectEvents, updateLearnerProgress, upsertDays, type DayDelta } from '../db/events.ts';
 import { dayFromRow, learnerFromRow, stateFromRow, type EventRow, type LearnerRow, type MemoryStateRow, type StudyDayRow } from '../db/rows.ts';
-import { recentDays, selectDays, selectStates, upsertStates } from '../db/state.ts';
+import { selectDays, selectLearner, selectRecentDays, selectStates, upsertStates } from '../db/state.ts';
 import { recommendVolume } from '../../shared/plan/volume.ts';
 import type { AppEnv } from '../env.ts';
 
@@ -21,6 +22,8 @@ interface Rejected {
 eventRoutes.post('/', async (c) => {
   const db = c.env.DB;
   const userId = c.get('user').id;
+  const owner = c.req.header(OWNER_HEADER);
+  if (owner !== undefined && owner !== userId) return c.json({ error: 'other_user', message: 'Это ответы другого ученика' }, 409);
   const batch = eventBatchSchema.safeParse(await c.req.json().catch(() => null));
   if (!batch.success) return c.json({ error: 'bad_request', message: 'Нужна пачка из 1–50 событий' }, 400);
 
@@ -47,9 +50,20 @@ eventRoutes.post('/', async (c) => {
     }
   }
 
-  const existing = valid.length
-    ? new Set((await selectExistingIds(db, [...seen]).all<{ id: string }>()).results.map((row) => row.id))
-    : new Set<string>();
+  const asked = [...new Set(valid.map((event) => event.subjectId))];
+  const dayKeys = [...new Set(valid.map((event) => event.dayKey))];
+  const [existingRows, stateRows, learnerRows, recentRows] = await db.batch([
+    selectExistingIds(db, [...seen]),
+    selectStates(db, userId, asked),
+    selectLearner(db, userId),
+    selectRecentDays(db, userId, 42),
+  ]);
+  const existing = new Set((existingRows!.results as Array<{ id: string }>).map((row) => row.id));
+  const before = new Map((stateRows!.results as MemoryStateRow[]).map((row) => [row.subject_id, stateFromRow(row)]));
+  const recent = (recentRows!.results as StudyDayRow[]).map(dayFromRow);
+  let learner = learnerFromRow((learnerRows!.results as LearnerRow[])[0] ?? null);
+  let days = recent.filter((day) => dayKeys.includes(day.dayKey));
+
   const fresh = valid.filter((event) => {
     if (!existing.has(event.id)) return true;
     duplicates.push(event.id);
@@ -63,10 +77,6 @@ eventRoutes.post('/', async (c) => {
   }
   const subjects = [...bySubject.keys()];
 
-  const before = new Map<string, MemoryState>();
-  if (subjects.length) {
-    for (const row of (await selectStates(db, userId, subjects).all<MemoryStateRow>()).results) before.set(row.subject_id, stateFromRow(row));
-  }
   const outOfOrder = subjects.filter((id) => {
     const state = before.get(id);
     return state !== undefined && bySubject.get(id)!.some((event) => Date.parse(event.answeredAt) < Date.parse(state.lastAnsweredAt));
@@ -115,36 +125,33 @@ eventRoutes.post('/', async (c) => {
     if (event.kind === 'day_minimal') d.minimal = true;
   }
 
-  const dayKeys = [...deltas.keys()];
-  const firstDay = fresh.length ? fresh.map((event) => event.dayKey).sort()[0]! : null;
-  if (dayKeys.length) {
-    const [learnerRow, history] = await Promise.all([
-      db.prepare('SELECT first_day FROM learner WHERE user_id = ?').bind(userId).first<{ first_day: string | null }>(),
-      recentDays(db, userId, 42),
-    ]);
-    const known = new Set(history.map((d) => d.dayKey));
-    const start = [learnerRow?.first_day, firstDay].filter((d): d is string => Boolean(d)).sort()[0] ?? null;
+  if (fresh.length) {
+    const firstDay = fresh.map((event) => event.dayKey).sort()[0]!;
+    const known = new Set(recent.map((d) => d.dayKey));
+    const start = [learner.firstDay, firstDay].filter((d): d is string => Boolean(d)).sort()[0]!;
     for (const d of deltas.values()) {
-      if (!known.has(d.dayKey)) d.recommendedPortions = recommendVolume(d.dayKey, start, history).recommended;
+      if (!known.has(d.dayKey)) d.recommendedPortions = recommendVolume(d.dayKey, start, recent).recommended;
     }
+    const results = await db.batch([
+      insertEvents(db, userId, fresh, now.toISOString()),
+      ...(changed.length ? [upsertStates(db, userId, changed)] : []),
+      ...upsertDays(db, userId, [...deltas.values()]),
+      updateLearnerProgress(db, userId, firstDay, minStage),
+      selectLearner(db, userId),
+      selectDays(db, userId, dayKeys),
+    ]);
+    learner = learnerFromRow((results.at(-2)!.results as LearnerRow[])[0] ?? null);
+    days = (results.at(-1)!.results as StudyDayRow[]).map(dayFromRow);
   }
-  const statements: D1PreparedStatement[] = [];
-  if (fresh.length) statements.push(insertEvents(db, userId, fresh, now.toISOString()));
-  if (changed.length) statements.push(upsertStates(db, userId, changed));
-  statements.push(...upsertDays(db, userId, [...deltas.values()]));
-  if (fresh.length) statements.push(updateLearnerProgress(db, userId, firstDay, minStage));
-  statements.push(db.prepare('SELECT first_day, current_stage, voice_uri, autoplay FROM learner WHERE user_id = ?').bind(userId));
-  statements.push(selectDays(db, userId, dayKeys));
-  const results = await db.batch(statements);
-  const learnerRow = (results.at(-2)!.results as LearnerRow[])[0] ?? null;
-  const dayRows = results.at(-1)!.results as StudyDayRow[];
+  // Состояния уже принятых ответов тоже нужны: устройство могло засчитать их поверх свежего прогресса второй раз
+  const states = new Map([...before, ...changed.map((state) => [state.subjectId, state] as const)]);
 
   return c.json({
     accepted: fresh.map((event) => event.id),
     duplicates,
     rejected,
-    states: changed,
-    learner: learnerFromRow(learnerRow),
-    days: dayRows.map(dayFromRow),
+    states: [...states.values()],
+    learner,
+    days,
   });
 });

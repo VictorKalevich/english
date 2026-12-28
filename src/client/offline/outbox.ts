@@ -9,13 +9,22 @@ export const pendingCount = signal(0);
 /** Последняя отправка не удалась. Обычная отправка в фоне длится доли секунды, и метки о ней нет. */
 export const sendFailed = signal(false);
 
-async function refreshCount(): Promise<void> {
-  pendingCount.value = (await entries(store).catch(() => [])).length;
+/** Копия очереди в памяти: когда вкладка закрывается, читать IndexedDB уже поздно. */
+let queued: AnswerEvent[] = [];
+
+async function refreshQueue(): Promise<void> {
+  queued = await pendingEvents();
+  pendingCount.value = queued.length;
+}
+
+export function queuedNow(): AnswerEvent[] {
+  return queued.slice(0, MAX_BATCH);
 }
 
 export async function enqueue(event: AnswerEvent): Promise<void> {
+  queued = [...queued, event];
   await set(event.id, event, store);
-  await refreshCount();
+  await refreshQueue();
 }
 
 export async function pendingEvents(): Promise<AnswerEvent[]> {
@@ -30,12 +39,12 @@ export async function nextBatch(): Promise<AnswerEvent[]> {
 export async function removeEvents(ids: string[]): Promise<void> {
   if (ids.length === 1) await del(ids[0]!, store);
   else if (ids.length > 1) await delMany(ids, store);
-  await refreshCount();
+  await refreshQueue();
 }
 
 export async function clearOutbox(): Promise<void> {
   await clear(store).catch(() => undefined);
-  await refreshCount();
+  await refreshQueue();
 }
 
-void refreshCount();
+void refreshQueue();

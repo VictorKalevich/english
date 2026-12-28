@@ -34,6 +34,9 @@ export interface CardsResponse {
   cards: PersonalCard[];
 }
 
+/** Чьи ответы в пачке: сервер не примет их, если вошёл уже другой ученик (specs/016-cloudflare-load, FR-128). */
+export const OWNER_HEADER = 'x-owner';
+
 export interface EventsResponse {
   accepted: string[];
   duplicates: string[];

@@ -12,13 +12,15 @@ export interface PlannedTask {
   kind: TaskKind;
 }
 
+type PlanManifest = Pick<Manifest, 'items' | 'topics' | 'interview'> & Partial<Pick<Manifest, 'speaking'>>;
+
 export interface PlanInput {
   now: Date;
   tzOffset: number;
-  manifest: Pick<Manifest, 'items' | 'topics'> & Partial<Pick<Manifest, 'speaking'>>;
+  manifest: PlanManifest;
   states: ReadonlyMap<string, MemoryState>;
   schedulers: Schedulers;
-  /** Добавить говорение в конец занятия (не в минимальный день). */
+  /** Добавить говорение (не в минимальный день). */
   speaking?: boolean;
   currentStage: StageId;
   /** Сколько новых выражений можно ввести сегодня (с учётом уже введённых). */
@@ -38,7 +40,9 @@ export interface DayPlan {
 
 /** Секунды на задание для нарезки порций (research.md R9), пока нет своей статистики ученика. */
 export const TASK_SECONDS: Record<TaskKind, number> = { warmup: 15, review: 25, known_check: 25, entry_check: 20, new: 90, speaking: 300 };
-/** Доля новых выражений из следующего этапа (принцип III, FR-033). */
+/** Доля новых выражений из дорожки собеседований (принцип III, specs/015-interview-track, FR-112). */
+export const INTERVIEW_SHARE = 0.25;
+/** Доля следующего этапа в остальных новых (принцип III, FR-033). */
 export const NEXT_STAGE_SHARE = 0.2;
 /** Новые личные карточки занимают не больше половины нормы новых (specs/014-claude-review, FR-107). */
 export const PERSONAL_SHARE = 0.5;
@@ -88,33 +92,73 @@ export function unintroduced(manifest: Pick<Manifest, 'items' | 'topics'>, state
 }
 
 /**
- * Новые выражения дня: около 80% — текущий этап (недоученное из прошлых — после него), около 20% — следующий, если
- * он есть в контенте (FR-033). Не хватает одного — добираем из другого.
+ * Новые выражения дня: около 25% — дорожка собеседований по её порядку; в остальных около 80% — текущий этап
+ * (недоученное из прошлых — после него), около 20% — следующий, если он есть в контенте (FR-033, FR-112). Не хватает
+ * одного — добираем из другого. Дорожка первой: занятие часто заканчивают раньше, а завтра план собирается заново.
  */
-export function pickNew(manifest: Pick<Manifest, 'items' | 'topics'>, states: ReadonlyMap<string, MemoryState>, currentStage: StageId, count: number): ItemIndexEntry[] {
+export function pickNew(manifest: Pick<Manifest, 'items' | 'topics' | 'interview'>, states: ReadonlyMap<string, MemoryState>, currentStage: StageId, count: number): ItemIndexEntry[] {
   if (count <= 0) return [];
   const all = unintroduced(manifest, states, 2);
-  const current = [...all.filter((item) => item.stage === currentStage), ...all.filter((item) => item.stage < currentStage)];
-  const next = all.filter((item) => item.stage === currentStage + 1);
-  const nextCount = Math.min(next.length, Math.round(count * NEXT_STAGE_SHARE));
-  const fromCurrent = current.slice(0, count - nextCount);
-  const fromNext = next.slice(0, count - fromCurrent.length);
-  return [...fromCurrent, ...fromNext];
+  const trackTopics = (manifest.interview ?? []).map((step) => step.topic);
+  const track = trackTopics.flatMap((topic) => all.filter((item) => item.topic === topic));
+  const rest = all.filter((item) => !trackTopics.includes(item.topic));
+  const current = [...rest.filter((item) => item.stage === currentStage), ...rest.filter((item) => item.stage < currentStage)];
+  const next = rest.filter((item) => item.stage === currentStage + 1);
+
+  const restCount = count - Math.min(track.length, Math.round(count * INTERVIEW_SHARE));
+  const nextCount = Math.min(next.length, Math.round(restCount * NEXT_STAGE_SHARE));
+  const fromCurrent = current.slice(0, restCount - nextCount);
+  const fromNext = next.slice(0, restCount - fromCurrent.length);
+  const fromTrack = track.slice(0, count - fromCurrent.length - fromNext.length);
+  return [...fromTrack, ...fromCurrent, ...fromNext];
 }
 
-/** Говорение в конце занятия: сначала то, что пора повторить, иначе новое задание текущего этапа (FR-031). */
-export function pickSpeaking(input: Pick<PlanInput, 'now' | 'tzOffset' | 'states' | 'currentStage'> & { speaking: Manifest['speaking'] }): PlannedTask | null {
+/** Номер шага дорожки, до которого дошла очередь: первый, где ещё есть невведённые выражения; все пройдены — длина дорожки. */
+export function interviewStep(manifest: Pick<Manifest, 'items' | 'topics' | 'interview'>, states: ReadonlyMap<string, MemoryState>): number {
+  const steps = manifest.interview ?? [];
+  const left = new Set(unintroduced(manifest, states, 2).map((item) => item.topic));
+  const step = steps.findIndex(({ topic }) => left.has(topic));
+  return step === -1 ? steps.length : step;
+}
+
+/**
+ * Говорение: новое задание и то, что пора повторить, чередуются, иначе повторы вытесняют новые вопросы. Новые идут по
+ * очереди из дорожки собеседований и из этапа (FR-031, FR-113); вопросы дорожки приходят вместе со словами для них,
+ * поэтому открыты шаги до текущего включительно.
+ */
+export function pickSpeaking(input: Pick<PlanInput, 'now' | 'tzOffset' | 'states' | 'currentStage' | 'manifest'>): PlannedTask | null {
+  const { manifest, states } = input;
   const limit = endOfToday(input.now, input.tzOffset).getTime();
-  const tasks = input.speaking.filter((task) => task.format !== 'stage_control' && task.stage <= input.currentStage);
+  const tasks = (manifest.speaking ?? []).filter((task) => task.format !== 'stage_control');
   const due = tasks
-    .map((task) => ({ task, state: input.states.get(task.id) }))
+    .map((task) => ({ task, state: states.get(task.id) }))
     .filter(({ state }) => state && effectiveMode(state, input.now) !== 'suspended' && Date.parse(state.due) <= limit)
     .sort((a, b) => Date.parse(a.state!.due) - Date.parse(b.state!.due));
-  const chosen = due[0]?.task ?? tasks.find((task) => !input.states.has(task.id));
-  return chosen ? { subjectId: chosen.id, topicId: 'speaking', kind: 'speaking' } : null;
+
+  const steps = manifest.interview ?? [];
+  const track = new Set(steps.flatMap((step) => step.speaking));
+  const open = steps.slice(0, interviewStep(manifest, states) + 1).flatMap((step) => step.speaking);
+  const fromTrack = open.find((id) => !states.has(id));
+  const fromStage = tasks.find((task) => task.stage <= input.currentStage && !track.has(task.id) && !states.has(task.id))?.id;
+  const done = tasks.filter((task) => states.has(task.id));
+  const trackDone = done.filter((task) => track.has(task.id)).length;
+  const fresh = trackDone <= done.length - trackDone ? (fromTrack ?? fromStage) : (fromStage ?? fromTrack);
+
+  const last = done.map((task) => states.get(task.id)!).sort((a, b) => b.lastAnsweredAt.localeCompare(a.lastAnsweredAt))[0];
+  const repeat = due[0]?.task.id;
+  const chosen = last && last.reps <= 1 ? (repeat ?? fresh) : (fresh ?? repeat);
+  return chosen ? { subjectId: chosen, topicId: 'speaking', kind: 'speaking' } : null;
 }
 
-/** План дня: разминка → повторы → новые выражения по темам (FR-018, FR-022). */
+/** Место говорения: после первой порции, но не внутри проверки темы и не между ней и первым новым (FR-114). */
+function speakingIndex(tasks: PlannedTask[]): number {
+  let seconds = 0;
+  let at = 0;
+  while (at < tasks.length && (seconds < PORTION_SECONDS || tasks[at - 1]?.kind === 'entry_check')) seconds += TASK_SECONDS[tasks[at++]!.kind];
+  return at;
+}
+
+/** План дня: разминка → повторы → новые выражения по темам, говорение — после первой порции (FR-018, FR-022). */
 export function planDay(input: PlanInput): DayPlan {
   const reviews = dueToday(input).slice(0, input.maxReviews ?? Number.POSITIVE_INFINITY);
   const dueIds = new Set(reviews.map((task) => task.subjectId));
@@ -146,14 +190,16 @@ export function planDay(input: PlanInput): DayPlan {
   let news = introduce(input.newAllowance);
   if (input.fillSeconds !== undefined) {
     const left = input.fillSeconds - plannedSeconds(reviews);
-    // Состав тем зависит от числа новых (смесь 80/20), поэтому после уменьшения план собирается заново.
+    // Состав тем зависит от числа новых (доли дорожки и этапов), поэтому после уменьшения план собирается заново.
     for (let count = input.newAllowance - 1; news.length > 0 && plannedSeconds(news) > left; count--) news = introduce(count);
   }
 
-  const speaking = input.speaking && input.manifest.speaking ? pickSpeaking({ ...input, speaking: input.manifest.speaking }) : null;
+  const tasks = [...(warmup.length >= 3 ? warmup : []), ...reviews, ...news];
+  const speaking = input.speaking ? pickSpeaking(input) : null;
+  if (speaking) tasks.splice(speakingIndex(tasks), 0, speaking);
 
   return {
-    tasks: [...(warmup.length >= 3 ? warmup : []), ...reviews, ...news, ...(speaking ? [speaking] : [])],
+    tasks,
     dueCount: reviews.length,
     newCount: news.filter((task) => task.kind === 'new').length,
   };

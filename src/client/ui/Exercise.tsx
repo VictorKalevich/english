@@ -59,9 +59,11 @@ export function ExerciseCard({ item, view, revealed, warmup, label, intro, onRev
   const isShadow = view.exercise === 'shadow';
   const isOwn = view.exercise === 'own';
   const answer = useRef<HTMLDivElement>(null);
+  const noVoice = speechStatus.value === 'no-voice';
+  // Строка про голос появляется позже ответа и сдвигает оценки вниз
   useEffect(() => {
     if (revealed) bringIntoView(answer.current, 'nearest');
-  }, [revealed]);
+  }, [revealed, noVoice]);
   return (
     <article class="ds-card ds-exercise">
       <div class="ds-exercise__meta">
@@ -116,7 +118,7 @@ export function ExerciseCard({ item, view, revealed, warmup, label, intro, onRev
                   <AudioButton text={view.answer} />
                 </div>
               )}
-              {speechStatus.value === 'no-voice' && (
+              {noVoice && (
                 <p class="ds-exercise__note">
                   В браузере нет американского голоса, поэтому ответ виден только текстом. Как это исправить — в «Настройках».
                 </p>

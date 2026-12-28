@@ -1,11 +1,28 @@
 import { expect, test } from '@playwright/test';
+import { dayKey } from '../../src/shared/plan/day.ts';
 
-test('в конце занятия — говорение: круги с таймером, образец, чек-лист, оценка по отметкам', async ({ page }, info) => {
+test('говорение после первой порции: круги с таймером, образец, чек-лист, оценка по отметкам', async ({ page }, info) => {
   test.skip(info.project.name !== 'chromium', 'длинный сценарий достаточно проверить в одном браузере');
   test.setTimeout(120_000);
   // Часы страницы убегут вперёд, а сервер не принимает ответы из будущего
   await page.clock.install({ time: Date.now() - 10 * 60_000 });
   await page.request.post('/api/dev/login', { data: { email: `speaking-${Date.now()}@example.test` } });
+  // Первый вопрос дорожки собеседований уже пройден — следующим идёт монолог 3/2/1
+  const now = new Date(Date.now() - 20 * 60_000);
+  const done = {
+    id: crypto.randomUUID(),
+    subjectId: 's1.question.tell-me-about-yourself',
+    kind: 'speaking',
+    exercise: 'timed_question',
+    rating: 4,
+    answeredAt: now.toISOString(),
+    dayKey: dayKey(now, now.getTimezoneOffset()),
+    activeMs: 60_000,
+    sessionId: 'seed',
+    portionNo: 1,
+    device: 'other',
+  };
+  expect((await (await page.request.post('/api/events', { data: { events: [done] } })).json()).accepted).toHaveLength(1);
   await page.goto('/session');
 
   const reveal = page.getByRole('button', { name: /^(Показать ответ|Повторил вслух)$/ });

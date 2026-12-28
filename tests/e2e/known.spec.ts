@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 test('проверка темы на «Легко» засчитывает тему без изучения', async ({ page, isMobile }, info) => {
   await page.request.post('/api/dev/login', { data: { email: `known-${info.project.name}-${Date.now()}@example.test` } });
   await page.goto('/session');
-  const topic = page.getByText('Small talk basics', { exact: true });
+  const topic = page.getByText('About me', { exact: true });
   await expect(topic).toBeVisible();
   await expect(page.getByText('Проверка темы · 1 из 5')).toBeVisible();
   for (let i = 0; i < 5; i++) {
@@ -12,7 +12,7 @@ test('проверка темы на «Легко» засчитывает те�
     else await page.keyboard.press('Digit4');
   }
   await expect(page.getByText('Тема засчитана')).toBeVisible();
-  // Новые выражения темы убраны из занятия — дальше тема этапа 2 из смеси 80/20, тоже с проверки.
+  // Новые выражения темы убраны из занятия — дальше первая тема этапа, тоже с проверки.
   await expect(topic).toBeHidden();
   await expect(page.getByText('Проверка темы · 1 из 5')).toBeVisible();
 });

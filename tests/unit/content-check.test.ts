@@ -82,6 +82,21 @@ describe('проверка контента', () => {
     expect(errors).toEqual([expect.stringContaining('файл должен называться content/topics/1/020-greetings.json')]);
   });
 
+  it('дорожка собеседований: темы и задания существуют, не повторяются, контрольного задания нет', () => {
+    const track = (steps: unknown) => {
+      const { errors, report } = validateContent({ ...fixture(), interview: { path: 'content/interview.json', data: { steps } } });
+      return { errors: errors.map(formatError), topics: report.interviewTopics };
+    };
+    const control = (fixture().stages!.data as AnyRecord).stages[0].gate.controlTaskId;
+    expect(track([{ topic: 'greetings', speaking: ['s1.monologue.my-day'] }])).toEqual({ errors: [], topics: 1 });
+    expect(track([{ topic: 'missing', speaking: ['s1.question.missing', control] }]).errors).toEqual([
+      expect.stringContaining('steps[0].topic: темы missing нет в контенте'),
+      expect.stringContaining('steps[0].speaking[0]: задания s1.question.missing нет'),
+      expect.stringContaining('steps[0].speaking[1]: контрольное задание этапа в дорожку не входит'),
+    ]);
+    expect(track([{ topic: 'greetings', speaking: [] }, { topic: 'greetings', speaking: [] }]).errors).toEqual([expect.stringContaining('steps[1].topic: повторяется в дорожке')]);
+  });
+
   it('невалидный JSON', () => {
     const input = fixture();
     input.topics[0] = { path: 'content/topics/1/010-greetings.json', data: null, parseError: 'Unexpected token' };

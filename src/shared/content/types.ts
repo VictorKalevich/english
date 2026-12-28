@@ -6,6 +6,7 @@ import type {
   ITEM_KINDS,
   ITEM_WHY,
   SPEAKING_FORMATS,
+  interviewFileSchema,
   itemSchema,
   speakingTaskSchema,
   stageSchema,
@@ -16,6 +17,7 @@ export type Item = z.output<typeof itemSchema>;
 export type Topic = z.output<typeof topicSchema>;
 export type Stage = z.output<typeof stageSchema>;
 export type SpeakingTask = z.output<typeof speakingTaskSchema>;
+export type InterviewStep = z.output<typeof interviewFileSchema>['steps'][number];
 
 export type ItemKind = (typeof ITEM_KINDS)[number];
 export type ItemGroup = (typeof ITEM_GROUPS)[number];
@@ -64,6 +66,8 @@ export interface Manifest {
   items: ItemIndexEntry[];
   speaking: SpeakingIndexEntry[];
   speakingFiles: Record<string, string>;
+  /** Нет в манифесте, который сохранён на устройстве до появления дорожки. */
+  interview?: InterviewStep[];
 }
 
 /** Индекс для Worker'а: проверка событий и целевое удержание. */

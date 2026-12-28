@@ -2,6 +2,7 @@ import { useEffect, useState } from 'preact/hooks';
 import { useLocation } from 'preact-iso';
 import type { SpeakingTask } from '../../shared/content/types.ts';
 import { controlAvailable, stageProgress } from '../../shared/plan/home.ts';
+import { interviewStep } from '../../shared/plan/queue.ts';
 import { loadSpeakingTasks, recordControl } from '../session/engine.ts';
 import { ensureData, learner, manifest, memory } from '../store/data.ts';
 import { plural } from '../ui/labels.ts';
@@ -30,6 +31,9 @@ export function StageScreen() {
   const progress = stageProgress(m, memory.value, stageId, stage.gate.coreShare);
   const available = controlAvailable(progress, stage.gate.coreShare);
   const percent = Math.round(progress.share * 100);
+  const track = m.interview ?? [];
+  const step = interviewStep(m, memory.value);
+  const trackTopic = m.topics.find((topic) => topic.id === track[step]?.topic);
 
   const onResult = async (passed: boolean) => {
     await recordControl(control!, passed, startedAt!);
@@ -87,6 +91,26 @@ export function StageScreen() {
           <p>
             Осталось выучить {progress.toGate} {plural(progress.toGate, 'главное выражение', 'главных выражения', 'главных выражений')}. Потом
             контрольное задание откроется само.
+          </p>
+        </div>
+      )}
+      {track.length > 0 && (
+        <div class="ds-card ds-stack">
+          <span class="ds-eyebrow">Дорожка собеседований</span>
+          {trackTopic ? (
+            <div class="ds-row ds-row--between">
+              <span class="ds-text-strong">Сейчас: {trackTopic.title.ru}</span>
+              <span class="ds-text-sm ds-text-muted">
+                тема {step + 1} из {track.length}
+              </span>
+            </div>
+          ) : (
+            <span class="ds-text-strong">Все темы пройдены</span>
+          )}
+          <p class="ds-text-sm ds-text-muted">
+            {trackTopic
+              ? 'Рассказ о себе, ответы на частые вопросы и рабочие истории. Это четверть новых выражений, и следующего этапа они не ждут.'
+              : 'Выражения дорожки остаются в повторениях, а новые теперь берутся только из этапов.'}
           </p>
         </div>
       )}

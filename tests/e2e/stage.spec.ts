@@ -8,6 +8,14 @@ const core = readdirSync(TOPICS)
   .filter((item) => item.group === 'core')
   .map((item) => item.id);
 
+test('экран этапа показывает, где ученик на дорожке собеседований (FR-116)', async ({ page }, info) => {
+  await page.request.post('/api/dev/login', { data: { email: `track-${info.project.name}-${Date.now()}@example.test` } });
+  await page.goto('/stage');
+  await expect(page.getByText('Дорожка собеседований')).toBeVisible();
+  await expect(page.getByText('Сейчас: О себе')).toBeVisible();
+  await expect(page.getByText('тема 1 из 13')).toBeVisible();
+});
+
 test('последний этап: контрольное задание открывается по порогу, время кругов засчитывается целиком (FR-027, FR-032)', async ({ page }, info) => {
   test.skip(info.project.name !== 'chromium', 'длинный сценарий достаточно проверить в одном браузере');
   // Часы страницы убегут вперёд на 10 минут, а сервер не принимает ответы из будущего
